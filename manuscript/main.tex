@@ -67,13 +67,13 @@ Sixteen of the seventeen have rational argument. They belong to three hypergeome
 \[
 a_n^{(s)}=\frac{(\frac12)_n(\frac1s)_n(1-\frac1s)_n}{n!^3}.
 \]
-A \emph{rational Ramanujan series} is an identity $\sum_n(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ with $z,A,B\in\Q$, $C\in\Q^\times$ and $d$ a positive integer. Each such series comes from a CM point of the corresponding modular curve. Table~\ref{tab:series} lists $21$ of them. To our knowledge these are all rational Ramanujan-type series in the three families with $|z|\le1$ (compare \cite{BB,BBC,ChanCooper}). Ramanujan's sixteen rational series are among them.
+A \emph{rational Ramanujan series} is an identity $\sum_n(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ with $z,A,B\in\Q$, $C\in\Q^\times$ and $d$ a positive integer. Each such series comes from a point of complex multiplication (a CM point) of the corresponding modular curve. Table~\ref{tab:series} lists $21$ of them. To our knowledge these are all rational Ramanujan-type series in the three families with $|z|\le1$ (compare \cite{BB,BBC,ChanCooper}). Ramanujan's sixteen rational series are among them.
 
 Van Hamme \cite{VH} observed that the truncations
 \[
 S_p=\sum_{n=0}^{p-1}(An+B)\,a_n^{(s)}z^n
 \]
-mimic the infinite sums $p$-adically. Zudilin \cite{Zud} conjectured that $S_p\equiv B\left(\frac{\pm d}{p}\right)p\pmod{p^3}$ for every rational Ramanujan series. Chisholm, Deines, Long, Nebe and Swisher \cite{CDLNS} proved the corresponding congruence modulo $p^2$, and Beukers \cite{Beu} proved the congruence modulo $p^3$ at split primes. Many individual cases are known modulo $p^3$, and some modulo $p^4$, by the Wilf--Zeilberger method, hypergeometric transformations and $q$-analogues; see Section~\ref{subsec:literature}. Numerically, the congruences hold modulo $p^4$ once a correction term involving a Dirichlet $L$-value is added. Zhao \cite{ZhaoMO} proposed such a refinement for the series $26390n+1103$, with the constant $-\frac5{1089}$.
+mimic the infinite sums $p$-adically. Zudilin \cite{Zud} conjectured that, for every rational Ramanujan series, $S_p$ is congruent modulo $p^3$ to $Bp$ times a Legendre symbol attached to $d$. Chisholm, Deines, Long, Nebe and Swisher \cite{CDLNS} proved the corresponding congruence modulo $p^2$, and Beukers \cite{Beu} proved the congruence modulo $p^3$ at split primes. Many individual cases are known modulo $p^3$, and some modulo $p^4$, by the Wilf--Zeilberger method, hypergeometric transformations and $q$-analogues; see Section~\ref{subsec:literature}. Numerically, the congruences hold modulo $p^4$ once a correction term involving a Dirichlet $L$-value is added. Zhao \cite{ZhaoMO} proposed such a refinement for the series $26390n+1103$, with the constant $-\frac5{1089}$.
 
 \subsection{The result}
 Let $\chi$ be the odd primitive quadratic character attached to $\sqrt d$: $\chi=\chi_{-4d}$ if $d\equiv1,2\pmod4$ is squarefree, and $\chi=\chi_{-d}$ if $d\equiv3\pmod4$. Write $L(s,\chi)$ for its Dirichlet $L$-function. Its values at negative integers are rational and $p$-integral for $p$ prime to the conductor.
@@ -152,8 +152,8 @@ As far as we know, the remaining cases of Theorem~\ref{thm:main}, the uniform sh
 \subsection{Strategy of the proof}
 The argument has six steps. Each depends on the family only through a short list of constants, collected in Table~\ref{tab:constants}.
 \begin{enumerate}
-\item \emph{Frobenius matrix} (Section~\ref{sec:frob}). We deform the truncated series by $n\mapsto n+v$. The coefficients of $v^0,v^1,v^2$ give the first row of a Frobenius matrix $\Phi(t)$ of the symmetric-square equation over an overconvergent ring, and the coefficient of $v^3$ gives an explicit correction modulo $p^4$. Comparison with the Tate curve at the cusp shows that $\Phi$ is the matrix of crystalline Frobenius.
-\item \emph{Complex multiplication} (Section~\ref{sec:cm}). At the CM value of $t$, the de Rham class $Be_0+Ae_1$ spans a Frobenius-stable line, with eigenvalue $\chi(p)p$. Comparing first components modulo $p^4$ expresses $S_p-B\chi(p)p$ as $p^3$ times an explicit residue $\mathcal D_{3,p}\in\F_p$, built from the truncated series and its first three derivatives in $v$. Theorem~\ref{thm:main} thereby becomes equivalent to the congruence~\eqref{eq:target} between $\mathcal D_{3,p}$ and $L(3-p,\chi)$.
+\item \emph{Frobenius matrix} (Section~\ref{sec:frob}). We deform the truncated series by replacing $n$ by $n+v$, where $v$ is a formal parameter. The coefficients of $v^0,v^1,v^2$ give the first row of a $3\times3$ Frobenius matrix of the symmetric-square equation over an overconvergent ring, and the coefficient of $v^3$ gives an explicit correction modulo $p^4$. Comparison with the Tate curve at the cusp shows that this matrix is the matrix of crystalline Frobenius.
+\item \emph{Complex multiplication} (Section~\ref{sec:cm}). At the CM point, the de Rham class determined by the weight $An+B$ spans a Frobenius-stable line, with eigenvalue $\chi(p)p$. Comparing first components modulo $p^4$ expresses $S_p-B\chi(p)p$ as $p^3$ times an explicit residue $\mathcal D_{3,p}$ modulo $p$ (Section~\ref{subsec:weighted}), built from the truncated series and its first three derivatives in $v$. Theorem~\ref{thm:main} thereby becomes equivalent to the congruence~\eqref{eq:target} between $\mathcal D_{3,p}$ and $L(3-p,\chi)$.
 \item \emph{Eisenstein class} (Section~\ref{sec:eis}). The residue $\mathcal D_{3,p}$ is the value at the CM line of the syntomic realization of a weight-four motivic Eisenstein class, specialized to the CM fibre.
 \item \emph{Global comparison} (Section~\ref{sec:global}). The specialized class lies in $K_3$ of a biquadratic field. Its complex regulators are $D_\ell(\tau_0)$ times algebraic numbers. A genus identity for Epstein zeta functions and Borel's theorem identify the class with a rational multiple of a cyclotomic Bloch element.
 \item \emph{Finite endpoint} (Section~\ref{sec:endpoint}). The syntomic regulator of the Bloch element reduces modulo $p$ to finite dilogarithms at roots of unity, whose sum is $L(3-p,\chi)$.
@@ -164,8 +164,21 @@ Because the whole Frobenius matrix is used, the argument never divides by the tr
 \subsection{Background}
 We use the following standard material. For elliptic curves, complex multiplication and the Tate curve we refer to \cite{Sil09,Sil94,Lan87}; for binary quadratic forms, orders and genus theory to \cite{Cox13,Zag}; for modular forms, theta functions and Ramanujan's series to \cite{DS05,Coo17,BB,Ber98,Wei76}; for $p$-adic differential equations and Frobenius structures to \cite{Dw69,Dw82,DGS94,Ked10,Ked22,KatzDwork}; for crystalline and rigid cohomology to \cite{BO78,LS07}; for the Tate curve and the Frobenius of modular families to \cite{Kat73,Kat76}; for algebraic $K$-theory, Beilinson's regulator and Borel's theorem to \cite{Wei13,Bur02,Blo00,Bei85,Zag91}; and for generalized Bernoulli numbers to \cite{Was97}. Specializations of Eisenstein classes to CM points were first used by Deninger \cite{Den89} and Kings \cite{Kin01} to study Beilinson's conjectures for Hecke characters.
 
-\subsection{Conventions}
-For a discriminant $\Delta$, $\chi_\Delta=(\frac{\Delta}{\cdot})$ is the Kronecker symbol. Generalized Bernoulli numbers $B_{k,\chi}$ are defined with $B_1(x)=x-\frac12$, so that $L(1-k,\chi)=-B_{k,\chi}/k$ for $k\ge1$ \cite[Theorem~4.2]{Was97}. In particular $L(3-p,\chi)$ is a $p$-integral rational number for $p$ prime to the conductor of $\chi$. We write $v_p$ for the $p$-adic valuation and $q=e^{2\pi i\tau}$.
+\subsection{Notation and conventions}
+Throughout, $(a)_n=a(a+1)\cdots(a+n-1)$ is the Pochhammer symbol, $\Z_p$, $\Q_p$ and $\F_p$ are the $p$-adic integers, the $p$-adic numbers and the field with $p$ elements, $|\cdot|$ is the $p$-adic absolute value on $\bar\Q_p$, and $v_p$ is the $p$-adic valuation. For a $p$-adic number $x$ and $k\in\Z$, $O(p^k)$ denotes an element of $p^k\Z_p$, and $x\equiv y\pmod{p^k}$ means $x-y\in p^k\Z_p$. For a power series $f$ in $v$, $[v^j]f$ is the coefficient of $v^j$. Vectors and $3\times3$ matrices are indexed from $0$, so that $\Phi_{ij}$ with $0\le i,j\le2$ are the entries of $\Phi$; $\Phi_{i,*}$ is the $i$-th row; $X^{\mathsf T}$ is the transpose; and $\diag$ is a diagonal matrix. A primed sum $\sum'$ runs over $(m,n)\in\Z^2\setminus\{(0,0)\}$.
+
+We write $q=e^{2\pi i\tau}$ for $\tau$ in the upper half-plane, and
+\[
+E_2=1-24\sum_{n\ge1}\sigma_1(n)q^n,\qquad E_4=1+240\sum_{n\ge1}\sigma_3(n)q^n,\qquad E_6=1-504\sum_{n\ge1}\sigma_5(n)q^n,
+\]
+with $\sigma_k(n)=\sum_{d\mid n}d^k$. The theta functions are $\vartheta_3(q)=\sum_{n\in\Z}q^{n^2}$ and $\vartheta_2(q)=\sum_{n\in\Z}q^{(n+1/2)^2}$, and the Borweins' cubic theta functions \cite{BBG} are
+\[
+\begin{gathered}
+a_3(q)=\sum_{m,n\in\Z}q^{m^2+mn+n^2},\qquad b_3(q)=\sum_{m,n\in\Z}e^{2\pi i(m-n)/3}q^{m^2+mn+n^2},\\ c_3(q)=\sum_{m,n\in\Z}q^{(m+\frac13)^2+(m+\frac13)(n+\frac13)+(n+\frac13)^2}.
+\end{gathered}
+\] The Euler numbers $E_n$ are defined by $1/\cosh x=\sum_nE_nx^n/n!$. For $s\in\C$, $\Li_s(X)=\sum_{n\ge1}X^n/n^s$.
+
+For a discriminant $\Delta$, $\chi_\Delta=(\frac{\Delta}{\cdot})$ is the Kronecker symbol; for an odd prime $l$, $(\frac{a}{l})$ is the Legendre symbol. For a number field $F$, $K_3^{(2)}(F)_\Q$ is the weight-two Adams eigenspace of $K_3(F)\otimes\Q$, which equals $H^1_{\rm mot}(F,\Q(2))$ \cite{Wei13,Bur02}. The Bloch symbol $[u]_2$ of an element $u\in F^\times$ is its class in the Bloch group; when $u$ is a root of unity it defines an element of $K_3^{(2)}(F)_\Q$ \cite{Zag91,Blo00}. Generalized Bernoulli numbers $B_{k,\chi}$ are defined with $B_1(x)=x-\frac12$, so that $L(1-k,\chi)=-B_{k,\chi}/k$ for $k\ge1$ \cite[Theorem~4.2]{Was97}. In particular $L(3-p,\chi)$ is a $p$-integral rational number for $p$ prime to the conductor of $\chi$. We write $v_p$ for the $p$-adic valuation and $q=e^{2\pi i\tau}$.
 
 %======================================================================
 \section{The three families}\label{sec:families}
@@ -193,13 +206,13 @@ satisfy
 \end{equation}
 Both identities follow by direct computation. The square root $\omega$ of the period, $\omega=F_0^{1/2}$, satisfies the second-order equation
 \begin{equation}\label{eq:period2}
-a\,\theta^2\omega-\tfrac N2\,t\,\theta\omega-\epsilon_s\,t\,\omega=0,\qquad \epsilon_s=12,\ 6,\ 4\quad(s=4,3,2),
+a\,\theta^2\omega-\tfrac N2\,t\,\theta\omega-k_s\,t\,\omega=0,\qquad k_s=12,\ 6,\ 4\quad(s=4,3,2),
 \end{equation}
-which is the hypergeometric equation of ${}_2F_1(\frac1{2s},\frac12-\frac1{2s};1;z)$ by Clausen's formula. Only the coefficient $\frac N2$ of $t\theta\omega$ enters below; it equals $-J_{10}/t$.
+which is the hypergeometric equation of ${}_2F_1(\frac1{2s},\frac12-\frac1{2s};1;z)$ by Clausen's formula. Only the coefficient $\frac N2$ of $t\theta\omega$ enters below; it equals $-J_{10}/t$, where $J_{10}$ is the entry of $J$ in row $1$ and column $0$.
 
 \begin{table}[ht]
 \centering\small
-\caption{The constants of the three families.}
+\caption{The constants of the three families. The unit factor $H_p$, the constants $\mu_s$ and $\sigma_p$, and the function $\Psi_p$ are defined in Section~\ref{sec:frob}; $\Theta$, $x$, $\rho$ and $M^{(\ell)}$ in Section~\ref{sec:families}; and the isogeny $\eta$ and its multiplier $\mu$ in Section~\ref{subsec:fricke}.}
 \label{tab:constants}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}llll@{}}
@@ -211,8 +224,8 @@ $(\beta_0,\beta_1,\beta_2)$ & $(24,176,384)$ & $(12,78,162)$ & $(8,48,96)$\\
 $\gamma_s=\beta_0/N$ & $\frac3{32}$ & $\frac19$ & $\frac18$\\
 unit factor $\log H_p(w)$ & $\Psi_p(4w)-4\Psi_p(w)$ & $\Psi_p(2w)+\Psi_p(3w)-5\Psi_p(w)$ & $3\Psi_p(2w)-6\Psi_p(w)$\\
 $\mu_s$ in $H_p\equiv1-\mu_s\sigma_pp^3w^3$ & $10$ & $5$ & $3$\\
-$F_0$ as a modular form $\Theta$ & $2E_2(q^2)-E_2(q)$ & $a_3(q)^2$ & $\theta_3(q)^4$\\
-modulus $x$, $\rho=1-2x$ & $x=\frac{64h}{1+64h}$, $h=\frac{\eta(2\tau)^{24}}{\eta(\tau)^{24}}$ & $x=c_3(q)^3/a_3(q)^3$ & $x=\theta_2^4/\theta_3^4$\\
+$F_0$ as a modular form $\Theta$ & $2E_2(q^2)-E_2(q)$ & $a_3(q)^2$ & $\vartheta_3(q)^4$\\
+modulus $x$, $\rho=1-2x$ & $x=\frac{64h}{1+64h}$, $h=q\prod_{n\ge1}(1+q^n)^{24}$ & $x=c_3(q)^3/a_3(q)^3$ & $x=\vartheta_2^4/\vartheta_3^4$\\
 $M^{(\ell)}=F_0^2\rho$ & $\frac{4E_4(q^2)-E_4(q)}3$ & $\frac{9E_4(q^3)-E_4(q)}8$ & $\frac{16E_4(q^4)-E_4(q)}{15}$\\
 Fricke involution & $\tau\mapsto-1/(2\tau)$ & $\tau\mapsto-1/(3\tau)$ & $\tau\mapsto-1/(4\tau)$\\
 $\eta^*\omega_{-\rho}=\mu\,\omega_\rho$ & $\mu=-\sqrt{-2}$ & $\mu=-\sqrt{-3}$ & $\mu=-2i$\\
@@ -222,22 +235,22 @@ Eisenstein factor $\Lambda_\ell=240/(\ell^2-1)$ & $80$ & $30$ & $16$\\
 \end{table}
 
 \subsection{Modular parametrization}
-In each family put $z=4x(1-x)$ and $\rho=1-2x$, so that $\rho^2=1-z=a(t)$. Here $x$ is the modulus of Table~\ref{tab:constants}: Legendre's $\lambda$ for $\ell=4$, the Borweins' cubic modulus for $\ell=3$, and the level-$2$ modulus for $\ell=2$. With $q=e^{2\pi i\tau}$ and $w$ the canonical Tate differential:
+In each family put $z=4x(1-x)$ and $\rho=1-2x$, so that $\rho^2=1-z=a(t)$. Here $x$ is the modulus of Table~\ref{tab:constants}: Legendre's modulus $\lambda=\vartheta_2^4/\vartheta_3^4$ for $\ell=4$, the Borweins' cubic modulus for $\ell=3$, and the level-$2$ modulus for $\ell=2$. We regard $t$, $x$ and $\rho$ as functions of $\tau$.
 
 \begin{lemma}\label{lem:periods}
 In each family,
 \[
 F_0(t(\tau))=\Theta(\tau),\qquad \frac{dt}{t}=F_0\,\rho\,\frac{dq}{q},\qquad F_0^2\,\rho=M^{(\ell)},
 \]
-where $\Theta=2E_2(q^2)-E_2(q),\ a_3(q)^2,\ \theta_3(q)^4$ for $\ell=2,3,4$ (Table~\ref{tab:constants}; $a_3,c_3$ are the Borweins' cubic theta functions), and $M^{(\ell)}=(\ell^2E_4(q^\ell)-E_4(q))/(\ell^2-1)$.
+where $\Theta=2E_2(q^2)-E_2(q),\ a_3(q)^2,\ \vartheta_3(q)^4$ for $\ell=2,3,4$ (Table~\ref{tab:constants}), and $M^{(\ell)}=(\ell^2E_4(q^\ell)-E_4(q))/(\ell^2-1)$.
 \end{lemma}
 
 \begin{proof}
-For $\ell=4$: Clausen's formula and Jacobi's ${}_2F_1(\frac12,\frac12;1;\lambda)=\theta_3^2$ give $F_0=\theta_3^4$, and Jacobi's $q\,d\lambda/dq=\lambda(1-\lambda)\theta_3^4$ gives $dt/t=d\log(\lambda(1-\lambda))=(1-2\lambda)\theta_3^4\,dq/q$, which is the second identity. The third then reads $\theta_3^4(\theta_3^4-2\theta_2^4)=M^{(4)}$, a classical theta identity. For $\ell=3$ the same statements are the Borweins' cubic analogues \cite{BBG}, with $a_3^3=b_3^3+c_3^3$. For $\ell=2$ they are the level-$2$ analogues \cite{ChanCooper}, \cite[Section~9.2]{Beu}. See also \cite{Coo17} for a uniform treatment of levels $2$, $3$ and $4$.
+For $\ell=4$: Clausen's formula and Jacobi's ${}_2F_1(\frac12,\frac12;1;\lambda)=\vartheta_3^2$ give $F_0=\vartheta_3^4$, and Jacobi's $q\,d\lambda/dq=\lambda(1-\lambda)\vartheta_3^4$ gives $dt/t=d\log(\lambda(1-\lambda))=(1-2\lambda)\vartheta_3^4\,dq/q$, which is the second identity. The third then reads $\vartheta_3^4(\vartheta_3^4-2\vartheta_2^4)=M^{(4)}$, a classical theta identity. For $\ell=3$ the same statements are the Borweins' cubic analogues \cite{BBG}, with $a_3^3=b_3^3+c_3^3$. For $\ell=2$ they are the level-$2$ analogues \cite{ChanCooper}, \cite[Section~9.2]{Beu}. See also \cite{Coo17} for a uniform treatment of levels $2$, $3$ and $4$.
 \end{proof}
 
 \subsection{Elliptic models}\label{subsec:models}
-Over the double cover $\rho^2=1-z$ (the \emph{$\rho$-cover}) we use the following families $E_\rho$, each with a marked cyclic subgroup $C$ of order $\ell$ and a differential $\omega$ normalized so that $c_4(E_\rho,\omega)=E_4/\Theta^2$ and $c_6(E_\rho,\omega)=-E_6/\Theta^3$. Equivalently, $\omega=F_0^{1/2}w$ on the Tate curve.
+Over the double cover $\rho^2=1-z$ (the \emph{$\rho$-cover}) we use the following families $E_\rho$, each with a marked cyclic subgroup $C$ of order $\ell$ and a differential $\omega$ normalized so that the invariants $c_4$, $c_6$ \cite[Section~III.1]{Sil09} of $(E_\rho,\omega)$ are $E_4/\Theta^2$ and $-E_6/\Theta^3$. Equivalently, $\omega=F_0^{1/2}\omega_{\rm can}$ on the Tate curve, where $\omega_{\rm can}$ is its canonical differential \cite[Chapter~V]{Sil94}. We write $\omega_\rho$ when the dependence on $\rho$ matters.
 \begin{itemize}
 \item $\ell=2$: $y^2=x^3-2x^2+\frac{1+\rho}{2}x$, with $\omega=dx/y$ and $C=\{0,(0,0)\}$.
 \item $\ell=3$: $y^2=X^3-27(1+8x)X+54(1-20x-8x^2)$, with $\omega=3\,dX/y$ and $C=\{0,(-9,\pm12\sqrt{-3}\,(1-x))\}$.
@@ -245,31 +258,31 @@ Over the double cover $\rho^2=1-z$ (the \emph{$\rho$-cover}) we use the followin
 \end{itemize}
 The invariants are $c_4=1+14\lambda+\lambda^2$ for $\ell=4$ and $c_4=1+8x$ for $\ell=3$ (with the corresponding $c_6$), and the discriminants are $256\lambda(\lambda-1)^4$ and $\frac1{1728}\cdot64x(1-x)^3$. In each case $C$ is defined over the base, so the pair $(E_\rho,C)$ is a $\Gamma_0(\ell)$-structure.
 
-\subsection{Fricke symmetry and descent}
+\subsection{Fricke symmetry and descent}\label{subsec:fricke}
 The Fricke involution $\tau\mapsto-1/(\ell\tau)$ sends $x\mapsto1-x$. Hence $\rho\mapsto-\rho$ and $z$ is fixed. On $\C/(\Z+\tau\Z)$ the map $u\mapsto u/\tau$ has kernel $\langle1/\ell\rangle$ and image $\C/(\Z+\tau'\Z)$ with $\tau'=-1/(\ell\tau)$. Together with the transformation laws of $\Theta$, this gives an isogeny $\eta_\rho\colon E_\rho\to E_{-\rho}$ with kernel $C$ such that
 \[
-\eta_\rho^*\omega_{-\rho}=\mu\,\omega_\rho,\qquad \mu^2=-\ell,\qquad \eta_{-\rho}\eta_\rho=[-\ell].
+\eta_\rho^*\omega_{-\rho}=\mu\,\omega_\rho,\qquad \mu^2=-\ell,\qquad \eta_{-\rho}\eta_\rho=[-\ell],
 \]
-Consequently
+where $[-\ell]$ is multiplication by $-\ell$. Consequently
 \begin{equation}\label{eq:descent}
 d_\rho=\mu^{-2}\Sym^2(\eta_\rho^*)=-\tfrac1\ell\Sym^2(\eta_\rho^*)
 \end{equation}
-is an involution of the symmetric square, and it is descent data to the $t$-line. In the frame $e_0=\omega\otimes\omega$, $e_1=\nabla_\theta e_0$, $e_2=\nabla_\theta^2e_0$ the Gauss--Manin connection reads $\nabla e=Me\,dt/t$, and the frame is invariant under $d_\rho$.
+is an involution of the symmetric square, and it is descent data to the $t$-line. Let $\nabla$ be the Gauss--Manin connection on the relative de Rham cohomology, and $\nabla_\theta$ its contraction with $\theta$. In the frame $e_0=\omega\otimes\omega$, $e_1=\nabla_\theta e_0$, $e_2=\nabla_\theta^2e_0$ of the symmetric square, the connection reads $\nabla e=Me\,dt/t$, and the frame is invariant under $d_\rho$.
 
 \subsection{The CM points}
-Each series in Table~\ref{tab:series} corresponds to a point $\tau_0$ with $t(\tau_0)=t$ and $\rho(\tau_0)=\sqrt{1-z}>0$ \cite{BB,ChanCooper,Coo17}. The point $\tau_0$ is a root of a primitive positive definite form $Q_{\tau_0}$ of discriminant $D$. The data are in Table~\ref{tab:cm}. Let $K=\Q(\sqrt D)$ and $\kappa=\sqrt D$. Multiplication by $\kappa$ preserves $\Z+\tau_0\Z$, so it defines an endomorphism $\alpha$ of the fibre $E_{\rho_z}$ with $\alpha^*\omega=\kappa\omega$. Let $D_\chi$ be the discriminant of $\chi$, let $D_{\rm real}$ be the discriminant of $\Q(\sqrt{1-z})$ (with $D_{\rm real}=1$ if $1-z$ is a square), and let $\chi_K=\chi_D$ and $\chi_{\rm real}=\chi_{D_{\rm real}}$. Table~\ref{tab:cm} shows that
+Each series in Table~\ref{tab:series} corresponds to a point $\tau_0$ with $t(\tau_0)=t$ and $\rho(\tau_0)=\sqrt{1-z}>0$ \cite{BB,ChanCooper,Coo17}. The point $\tau_0$ is a root of a primitive positive definite form $Q_{\tau_0}$ of discriminant $D$. The data are in Table~\ref{tab:cm}. Let $K=\Q(\sqrt D)$ and $\kappa=\sqrt D$. Multiplication by $\kappa$ preserves $\Z+\tau_0\Z$, so it defines an endomorphism $\alpha$ of the fibre $E_{\rho_z}$ over $\rho_z=\rho(\tau_0)=\sqrt{1-z}$, with $\alpha^*\omega=\kappa\omega$. Let $D_\chi$ be the discriminant of $\chi$, let $D_{\rm real}$ be the discriminant of $\Q(\sqrt{1-z})$ (with $D_{\rm real}=1$ if $1-z$ is a square), and let $\chi_K=\chi_D$ and $\chi_{\rm real}=\chi_{D_{\rm real}}$. Table~\ref{tab:cm} shows that
 \[
-D=D_\chi\,D_{\rm real}\,f_0^2,\qquad f_0=1\text{ except }f_0=2\text{ in Row 8}.
+D=D_\chi\,D_{\rm real}\,\mathfrak f^2,\qquad \mathfrak f=1\text{ except }\mathfrak f=2\text{ in Row 8}.
 \]
-Hence $\bigl(\frac Dq\bigr)=\bigl(\frac{D_\chi}q\bigr)\bigl(\frac{D_{\rm real}}q\bigr)$ for every prime $q\nmid D$, that is,
+Hence $\bigl(\frac D{l}\bigr)=\bigl(\frac{D_\chi}{l}\bigr)\bigl(\frac{D_{\rm real}}{l}\bigr)$ for every prime $l\nmid D$, that is,
 \begin{equation}\label{eq:genuschar}
-\chi_K(q)=\chi(q)\,\chi_{\rm real}(q)\qquad(q\nmid D).
+\chi_K(l)=\chi(l)\,\chi_{\rm real}(l)\qquad(l\nmid D).
 \end{equation}
 In particular $K$ is contained in the genus field $H=\Q(\sqrt{D_\chi},\sqrt{D_{\rm real}})$.
 
 \begin{table}[ht]
 \centering\small
-\caption{CM data: the CM point $\tau_0$, the discriminant $D$ of $Q_{\tau_0}$, the discriminant $D_{\rm real}$ of $\Q(\sqrt{1-z})$ ($1$ if trivial), and $W=D_\ell(\tau_0)\pi^2/(L(2,\chi)L(2,\chi_{\rm real}))$.}
+\caption{CM data: the CM point $\tau_0$; the forms $Q_{\tau_0}$ and $Q_{\ell\tau_0}$, where $(a,b,c)$ stands for $aX^2+bXY+cY^2$; the discriminant $D$ of $Q_{\tau_0}$ (in Rows 5, 15 and 16 the discriminants of $Q_{\tau_0}$ and $Q_{\ell\tau_0}$); the discriminant $D_{\rm real}$ of $\Q(\sqrt{1-z})$ ($1$ if trivial), and $W=D_\ell(\tau_0)\pi^2/(L(2,\chi)L(2,\chi_{\rm real}))$.}
 \label{tab:cm}
 \begin{tabular}{@{}rllllll@{}}
 \toprule
@@ -314,26 +327,26 @@ r_n(v)=\frac{\prod_{j=1}^{4n}(4v+j)}{\prod_{j=1}^n(v+j)^4},\quad
 \frac{\prod_{j=1}^{2n}(2v+j)\prod_{j=1}^{3n}(3v+j)}{\prod_{j=1}^n(v+j)^5},\quad
 \frac{\prod_{j=1}^{2n}(2v+j)^3}{\prod_{j=1}^n(v+j)^6}
 \]
-for $s=4,3,2$. Then $r_n(0)=C_n$, and $(n+v)^3r_n=N(n+v-\frac12)(n+v-\frac1s)(n+v-1+\frac1s)r_{n-1}$. With $G(v,t)=\sum_nr_n(v)t^n$ and $D_v$ the operator $D_0$ with $\theta$ replaced by $\theta+v$, this recurrence gives
+for $s=4,3,2$. Then $r_n(0)=C_n$, and, with $r_{-1}=0$, $(n+v)^3r_n=N(n+v-\frac12)(n+v-\frac1s)(n+v-1+\frac1s)r_{n-1}$. With $G(v,t)=\sum_nr_n(v)t^n$ and $D_v$ the operator $D_0$ with $\theta$ replaced by $\theta+v$, this recurrence gives
 \[
 D_v\,G(v,t)=v^3 .
 \]
-Since $D_0(t^vf)=t^vD_vf$, the functions $Y_j=[v^j](t^vG)=\sum_{i\le j}\frac{(\log t)^{j-i}}{(j-i)!}F_i$, where $F_i=[v^i]G$, satisfy
+Since $D_0(t^vf)=t^vD_vf$, the functions (in which $\log t$ is a formal variable with $\theta\log t=1$) $Y_j=[v^j](t^vG)=\sum_{i\le j}\frac{(\log t)^{j-i}}{(j-i)!}F_i$, where $F_i=[v^i]G$, satisfy
 \begin{equation}\label{eq:DY}
 D_0Y_j=0\quad(j\le2),\qquad D_0Y_3=1 .
 \end{equation}
-For $j\le3$ put $y_j=(Y_j,\theta Y_j,\theta^2Y_j)^{\mathsf T}$, and let $\mathcal Y(t)$ be the $3\times3$ matrix with columns $y_0,y_1,y_2$. Then $\theta\mathcal Y=M\mathcal Y$, and $\mathcal Y(t)=U(t)E(\log t)$, where $U\in GL_3(\Q[[t]])$ with $U(0)=I$, and $E(x)$ is the upper triangular matrix with entries $x^{j-i}/(j-i)!$. Put $T=t^p$, $\Delta=\diag(1,p,p^2)$, and define the Frobenius matrix
+For $j\le3$ put $y_j=(Y_j,\theta Y_j,\theta^2Y_j)^{\mathsf T}$, and let $\mathcal Y(t)$ be the $3\times3$ matrix with columns $y_0,y_1,y_2$. Then $\theta\mathcal Y=M\mathcal Y$, and $\mathcal Y(t)=U(t)\mathsf E(\log t)$, where $U\in GL_3(\Q[[t]])$ with $U(0)=I$, and $\mathsf E(x)$ is the upper triangular matrix with entries $x^{j-i}/(j-i)!$ for $i\le j$; here $GL_3(\Q[[t]])$ is the group of invertible $3\times3$ matrices over $\Q[[t]]$. Put $T=t^p$, $\Delta=\diag(1,p,p^2)$, and define the Frobenius matrix
 \[
 \Phi(t)=U(t)\,\Delta\,U(T)^{-1}.
 \]
-Since $E(px)=\Delta^{-1}E(x)\Delta$ and $\log T=p\log t$, also $\Phi(t)=\mathcal Y(t)\Delta\mathcal Y(T)^{-1}$; the logarithms cancel. Differentiating $\Phi(t)\mathcal Y(T)=\mathcal Y(t)\Delta$ gives
+Since $\mathsf E(px)=\Delta^{-1}\mathsf E(x)\Delta$ and $\log T=p\log t$, also $\Phi(t)=\mathcal Y(t)\Delta\mathcal Y(T)^{-1}$; the logarithms cancel. Differentiating $\Phi(t)\mathcal Y(T)=\mathcal Y(t)\Delta$ gives
 \begin{equation}\label{eq:PhiODE}
 \theta\Phi=M(t)\Phi-p\,\Phi M(T).
 \end{equation}
 For the truncation write $G_p(v,t)=\sum_{n<p}r_n(v)t^n=\sum_jG_j(t)v^j$ and $g_j=G_j\bmod p$. For $n<p$ the denominator of $r_n(v)$ is a product of factors $v+j$ with $1\le j<p$, so $r_n(v)\in\Z_p[[v]]$. Hence $G_j\in\Z_p[t]$, and $G_0=P_p:=\sum_{n<p}C_nt^n$.
 
 \subsection{Interpolation of the unit factors}
-For $r\ge1$ let $h_r=\sum_{j=1}^{p-1}j^{-r}$, and let $P_r(w)$ be the polynomial with $P_r(m)=\sum_{b<m}b^r$. Put
+For $r\ge1$ let $h_r=\sum_{j=1}^{p-1}j^{-r}$, and let $P_r(w)$ be the polynomial in a variable $w$ with $P_r(m)=\sum_{0\le b<m}b^r$ for integers $m\ge0$. Put
 \[
 \Psi_p(w)=\sum_{r\ge1}\frac{(-1)^{r+1}p^rh_r}{r}P_r(w),\qquad \sigma_p=p^{-1}h_2\bmod p,
 \]
@@ -351,17 +364,17 @@ r_{mp}(pv)=r_m(v)\,\frac{H_p(m+v)}{H_p(v)} .
 \end{lemma}
 
 \begin{proof}
-\emph{Bounds.} By the Stirling-number formula $P_r(w)=\sum_{k\le r}S(r,k)\,k!\binom{w}{k+1}$, the coefficients of $P_r$ have valuation $\ge-\lfloor\log_p(r+1)\rfloor$. So the coefficients of the $r$-th summand of $\Psi_p$ have valuation at least $b(r)+v_p(h_r)$, where $b(r)=r-v_p(r)-\lfloor\log_p(r+1)\rfloor$. For $p\ge7$, $b(r)\ge(r+1)/2$ for all $r$, $b(r)\ge4$ for $r\ge4$, and $v_p(h_r)\ge1$ for $1\le r\le p-2$. Since $P_r$ has degree $r+1$ and no constant term, the coefficient $\psi_n$ of $w^n$ in $\Psi_p$ comes from the summands with $r\ge n-1$. Hence $v_p(\psi_n)\ge n/2$ for all $n$, and $v_p(\psi_n)\ge4$ for $n\ge4$ (the summand $r=3$ contributes $3+v_p(h_3)\ge4$).
+\emph{Bounds.} By the formula $P_r(w)=\sum_{k\le r}S(r,k)\,k!\binom{w}{k+1}$, where $S(r,k)$ are the Stirling numbers of the second kind, the coefficients of $P_r$ have valuation $\ge-\lfloor\log_p(r+1)\rfloor$. So the coefficients of the $r$-th summand of $\Psi_p$ have valuation at least $b(r)+v_p(h_r)$, where $b(r)=r-v_p(r)-\lfloor\log_p(r+1)\rfloor$. For $p\ge7$, $b(r)\ge(r+1)/2$ for all $r$, $b(r)\ge4$ for $r\ge4$, and $v_p(h_r)\ge1$ for $1\le r\le p-2$. Since $P_r$ has degree $r+1$ and no constant term, the coefficient $\psi_n$ of $w^n$ in $\Psi_p$ comes from the summands with $r\ge n-1$. Hence $v_p(\psi_n)\ge n/2$ for all $n$, and $v_p(\psi_n)\ge4$ for $n\ge4$ (the summand $r=3$ contributes $3+v_p(h_3)\ge4$).
 
-\emph{Parity.} Put $\phi(w)=\Psi_p(w+1)-\Psi_p(w)=\sum_{j<p}\log(1+pw/j)$. Replacing $j$ by $p-j$ and using $\prod_j(p-j)=\prod_jj$ gives $\phi(-w)=\phi(w-1)$. Since $\Psi_p(0)=0$, it follows that $\Psi_p(-m)=-\Psi_p(m)$ for all integers $m\ge0$. Both sides are analytic on a disc of radius $>1$, so $\Psi_p$ is odd.
+\emph{Parity.} Put $\phi_p(w)=\Psi_p(w+1)-\Psi_p(w)=\sum_{j<p}\log(1+pw/j)$. Replacing $j$ by $p-j$ and using $\prod_j(p-j)=\prod_jj$ gives $\phi_p(-w)=\phi_p(w-1)$. Since $\Psi_p(0)=0$, it follows that $\Psi_p(-m)=-\Psi_p(m)$ for all integers $m\ge0$. Both sides are analytic on a disc of radius $>1$, so $\Psi_p$ is odd.
 
-\emph{The coefficients of $H_p$.} In each family $\log H_p=\sum_ie_i\Psi_p(k_iw)$ with $\sum_ie_ik_i=0$: the triples are $4\cdot1-4\cdot1$, $2+3-5$ and $3\cdot2-6$. So the linear terms cancel and oddness kills the quadratic ones: $\log H_p=\sum_{n\ge3}\eta_nw^n$, with $\eta_n$ satisfying the bounds of $\psi_n$. Modulo $p^4$, Wolstenholme's congruences $h_1\in p^2\Z_p$, $h_2,h_3\in p\Z_p$ and $2h_1+ph_2\equiv0\pmod{p^3}$ give $\Psi_p(w)\equiv\frac{p^2h_2}{6}(w-w^3)$, since the summands $r\ge3$ vanish by the bounds. Hence $\eta_3\equiv-\frac{p^2h_2}6\sum_ie_ik_i^3$. The sums $\sum e_ik_i^3$ are $64-4=60$, $8+27-5=30$ and $24-6=18$, which gives $\mu_s=10,5,3$. Finally $\varpi_n=\sum_{k\ge1}\frac1{k!}\sum_{n_1+\dots+n_k=n,\ n_i\ge3}\eta_{n_1}\cdots\eta_{n_k}$, with $k\le n/3$ and $v_p(k!)\le k/(p-1)$. This gives $v_p(\varpi_n)\ge n/2-n/(3(p-1))\ge n/3$. The terms with $k\ge2$ occur only for $n\ge6$ and have valuation $\ge5$. Hence $\varpi_3=\eta_3$ and $v_p(\varpi_n)\ge4$ for $n\ge4$.
+\emph{The coefficients of $H_p$.} In each family $\log H_p=\sum_i\nu_i\Psi_p(k_iw)$ with integers $k_i,\nu_i$ read off from Table~\ref{tab:constants}, and $\sum_i\nu_ik_i=0$: the sums are $1\cdot4-4\cdot1$, $2+3-5$ and $3\cdot2-6$. So the linear terms cancel and oddness kills the quadratic ones: $\log H_p=\sum_{n\ge3}\tilde\psi_nw^n$, with $\tilde\psi_n$ satisfying the bounds of $\psi_n$. Modulo $p^4$, Wolstenholme's congruences $h_1\in p^2\Z_p$, $h_2,h_3\in p\Z_p$ and $2h_1+ph_2\equiv0\pmod{p^3}$ give $\Psi_p(w)\equiv\frac{p^2h_2}{6}(w-w^3)$, since the summands $r\ge3$ vanish by the bounds. Hence $\tilde\psi_3\equiv-\frac{p^2h_2}6\sum_i\nu_ik_i^3$. The sums $\sum\nu_ik_i^3$ are $64-4=60$, $8+27-5=30$ and $24-6=18$, which gives $\mu_s=10,5,3$. Finally $\varpi_n=\sum_{k\ge1}\frac1{k!}\sum_{n_1+\dots+n_k=n,\ n_i\ge3}\tilde\psi_{n_1}\cdots\tilde\psi_{n_k}$, with $k\le n/3$ and $v_p(k!)\le k/(p-1)$. This gives $v_p(\varpi_n)\ge n/2-n/(3(p-1))\ge n/3$. The terms with $k\ge2$ occur only for $n\ge6$ and have valuation $\ge5$. Hence $\varpi_3=\tilde\psi_3$ and $v_p(\varpi_n)\ge4$ for $n\ge4$.
 
-\emph{Interpolation.} Separate the factors divisible by $p$ in $r_{mp}(pv)$; they give $r_m(v)$. The unit factors contribute $\exp\sum_ie_i\bigl(\Psi_p(k_i(m+v))-\Psi_p(k_iv)\bigr)$, because $\Psi_p(w+1)-\Psi_p(w)=\sum_{j<p}\log(1+pw/j)$. The powers of $(p-1)!$ cancel.
+\emph{Interpolation.} Separate the factors divisible by $p$ in $r_{mp}(pv)$; they give $r_m(v)$. The unit factors contribute $\exp\sum_i\nu_i\bigl(\Psi_p(k_i(m+v))-\Psi_p(k_iv)\bigr)$, because $\Psi_p(w+1)-\Psi_p(w)=\sum_{j<p}\log(1+pw/j)$. The powers of $(p-1)!$ cancel.
 \end{proof}
 
 \subsection{Dwork division}
-Let $\Rp$ be the integral weak completion $\Z_p[t,t^{-1},a(t)^{-1}]^\dagger$ and $\RpQ=\Rp[1/p]$. Its elements are the series $\sum_kx_k$ with $x_k\in\Z_p[t,t^{-1},a(t)^{-1}]$ of degree $O(k)$ and $v_p(x_k)\ge\varepsilon k$ for some $\varepsilon>0$; they converge on a strict neighbourhood of $\{|t|=|a(t)|=1\}$. Since $a(t^p)\equiv a(t)^p\pmod p$, it follows that $a(t^p)^{-1}=a(t)^{-p}(1+pu)^{-1}\in\Rp$ with $u\in\Z_p[t,a(t)^{-1}]$.
+Let $\Rp$ be the integral weak completion $\Z_p[t,t^{-1},a(t)^{-1}]^\dagger$ and $\RpQ=\Rp[1/p]$. Its elements are the series $\sum_kx_k$ with $x_k\in\Z_p[t,t^{-1},a(t)^{-1}]$ of degree at most $Ck$ (as a polynomial in $t,t^{-1},a(t)^{-1}$) and $v_p(x_k)\ge k/C$, for some constant $C>0$; they converge on a strict neighbourhood of $\{|t|=|a(t)|=1\}$. Since $a(t^p)\equiv a(t)^p\pmod p$, it follows that $a(t^p)^{-1}=a(t)^{-p}(1+pu)^{-1}\in\Rp$ with $u\in\Z_p[t,a(t)^{-1}]$.
 
 Let $\partial=T\,d/dT$, and let $\mathcal F_p$ be the operator
 \[
@@ -376,7 +389,7 @@ The following lemma is a special case of the overconvergence theory of Dwork \ci
 \[
 \partial^k=Q_k\,D_0+c_{k,0}+c_{k,1}\partial+c_{k,2}\partial^2 ,
 \]
-where $D_0$ is written in the variable $T$. For $k\le2$, $Q_k=0$ and $c_{k,i}=\delta_{ki}$. For $k\ge3$, $a(T)^{k-2}c_{k,i}$ is a polynomial in $T$ with integer coefficients of degree $\le k-2$, and the constant term $q_k=Q_k(1)$ satisfies $a(T)^{k-2}q_k\in\Z[T]$, of degree $\le k-3$. In particular $c_{3,i}=\beta_iT/a(T)$ and $q_3=1/a(T)$.
+where $D_0$ is written in the variable $T$. For $k\le2$, $Q_k=0$ and $c_{k,i}=\delta_{ki}$ (the Kronecker delta). For $k\ge3$, $a(T)^{k-2}c_{k,i}$ is a polynomial in $T$ with integer coefficients of degree $\le k-2$, and the constant term $q_k=Q_k(1)$ satisfies $a(T)^{k-2}q_k\in\Z[T]$, of degree $\le k-3$. In particular $c_{3,i}=\beta_iT/a(T)$ and $q_3=1/a(T)$.
 \item[(b)] $\lambda_k=p^kG_k$ for $k\le2$. For $k\ge3$, $v_p(\lambda_k)\ge\max(3,k/3)$, and $v_p(\lambda_k)\ge4$ for $k\ge4$. Moreover $\lambda_3\equiv p^3(G_3-\mu_s\sigma_pG_0)\pmod{p^4}$.
 \item[(c)] The series $\mathsf r_i=\sum_k\lambda_k(t)\,c_{k,i}(t^p)$ $(i=0,1,2)$ and $\sum_{k\ge3}\lambda_k(t)\,q_k(t^p)$ converge in $\Rp$, and the second is divisible by $p^3$.
 \end{enumerate}
@@ -427,7 +440,7 @@ In matrix form, $(\mathsf r_0,\mathsf r_1,\mathsf r_2)\,\mathcal Y(T)$ is the fi
 \emph{Invertibility.} By~\eqref{eq:Jrel},
 \[
 \theta(\mathcal Y^{\mathsf T}J\mathcal Y)=\mathcal Y^{\mathsf T}(\theta J+M^{\mathsf T}J+JM)\mathcal Y=0 .
-\] So $U^{\mathsf T}JU=E(\log t)^{-\mathsf T}C\,E(\log t)^{-1}$ for a constant matrix $C$. The left side is a power series in $t$, so it is constant, equal to its value $J_0=J(0)$ at $t=0$; and $E(x)^{\mathsf T}J_0E(x)=J_0$, so $C=J_0$. Since $J_0$ is antidiagonal, $\Delta J_0\Delta=p^2J_0$, and therefore
+\] So $U^{\mathsf T}JU=\mathsf E(\log t)^{-\mathsf T}C\,\mathsf E(\log t)^{-1}$ for a constant matrix $C$. The left side is a power series in $t$, so it is constant, equal to its value $J_0=J(0)$ at $t=0$; and $\mathsf E(x)^{\mathsf T}J_0\mathsf E(x)=J_0$, so $C=J_0$. Since $J_0$ is antidiagonal, $\Delta J_0\Delta=p^2J_0$, and therefore
 \[
 \Phi^{\mathsf T}J(t)\Phi=\mathcal Y(T)^{-\mathsf T}\Delta J_0\Delta\,\mathcal Y(T)^{-1}=p^2J(T).
 \]
@@ -435,7 +448,7 @@ Taking determinants and using $\det J=a^3$ gives $p^{-3}\det\Phi=a(t)^{3(p-1)/2}
 \end{proof}
 
 \subsection{Comparison with crystalline Frobenius}\label{subsec:crys}
-We now show that $\Phi$ is the matrix of the crystalline Frobenius of the family. Let $S$ be the complement of $t\,a(t)=0$ in the $t$-line over $\Z_p$, and let $\mathcal H$ be the rank-three vector bundle with connection on $S_{\Q_p}$ obtained from the symmetric square of the relative de Rham cohomology $H^1_\dR(E_\rho)$ by the descent datum~\eqref{eq:descent}. It has the frame $e=(e_0,e_1,e_2)^{\mathsf T}$, in which $\nabla_\theta e=Me$. We write sections of $\mathcal H$ as row vectors $r$ of functions, standing for $r\,e$; then $\nabla_\theta(r\,e)=(\theta r+rM)\,e$, so $r$ is horizontal if and only if $\theta r=-rM$.
+We now show that $\Phi$ is the matrix of the crystalline Frobenius of the family. Let $S$ be the complement of $t\,a(t)=0$ in the $t$-line over $\Z_p$, and let $\mathcal H$ be the rank-three vector bundle with connection on $S_{\Q_p}$ obtained from the symmetric square of the relative de Rham cohomology $H^1_\dR(E_\rho)$ by the descent datum~\eqref{eq:descent}. It has the frame $e=(e_0,e_1,e_2)^{\mathsf T}$, in which $\nabla_\theta e=Me$. Here $\Z_p((q))$ and similar rings are Laurent series rings. We write sections of $\mathcal H$ as row vectors $r$ of functions, standing for $r\,e$; then $\nabla_\theta(r\,e)=(\theta r+rM)\,e$, so $r$ is horizontal if and only if $\theta r=-rM$.
 
 For a horizontal section $\gamma$ of the dual bundle, the period vector $y=(\langle\gamma,e_0\rangle,\langle\gamma,e_1\rangle,\langle\gamma,e_2\rangle)^{\mathsf T}$ satisfies $\theta y=My$, since $e_{i+1}=\nabla_\theta e_i$ for $i=0,1$. By~\eqref{eq:Jrel}, a row $r$ is horizontal if and only if $r=y^{\mathsf T}J$ for a solution $y$ of $\theta y=My$. Relative rigid cohomology makes $\mathcal H$ an overconvergent $F$-isocrystal on the special fibre of $S$ \cite{BO78,LS07}; for the Frobenius lift $\sigma(t)=t^p$ this is a horizontal isomorphism $F_\sigma\colon\sigma^*\mathcal H\to\mathcal H$ over $\RpQ$. Let $F_\sigma^\vee$ be the dual Frobenius structure on the dual bundle, and define $\Phi_{\rm cris}$ by the rule that, for every horizontal section $\gamma$ of the dual near $t^p$ with period vector $y(t^p)$, the horizontal section $p^2F_\sigma^\vee(\sigma^*\gamma)$ has period vector $\Phi_{\rm cris}(t)\,y(t^p)$. (The factor $p^2$ is the Tate twist that identifies the dual of $\mathcal H$ with $\mathcal H$.) Since $\langle F_\sigma^\vee\sigma^*\gamma,F_\sigma\sigma^*v\rangle=\sigma^*\langle\gamma,v\rangle$, the Frobenius $F_\sigma$ itself acts on rows by $r\mapsto p^2\,r(t^p)\,\Phi_{\rm cris}(t)^{-1}$.
 
@@ -454,19 +467,19 @@ $\Phi_{\rm cris}=\Phi$. Consequently, for every $t_0\in\Z_p$ with $t_0\,a(t_0)\i
 \[
 b\longmapsto b\,\Phi(t_0)\,\Tt(t_0^p,t_0)
 \]
-of the fibre $\mathcal H_{t_0}$, written on row vectors, equals $p^2\Fr_{t_0}^{-1}$, where $\Fr_{t_0}$ is the crystalline Frobenius of the fibre. In particular a line in $\mathcal H_{t_0}$ is stable under $\Fr_{t_0}$ with eigenvalue $\mu$ if and only if it is stable under this endomorphism with eigenvalue $p^2/\mu$.
+of the fibre $\mathcal H_{t_0}$, written on row vectors, equals $p^2\Fr_{t_0}^{-1}$, where $\Fr_{t_0}$ is the crystalline Frobenius of the fibre. In particular a line in $\mathcal H_{t_0}$ is stable under $\Fr_{t_0}$ with eigenvalue $\lambda$ if and only if it is stable under this endomorphism with eigenvalue $p^2/\lambda$.
 \end{proposition}
 
 \begin{proof}
-\emph{Frobenius structures near the cusp.} Since $F_\sigma$ is horizontal, $\Phi_{\rm cris}$ satisfies the same differential equation~\eqref{eq:PhiODE} as $\Phi$. Consequently $\Phi_{\rm cris}(t)\,\mathcal Y(T)\,$ is a solution matrix at $t$, so $\Phi_{\rm cris}(t)=\mathcal Y(t)K\mathcal Y(T)^{-1}$ for a constant matrix $K$, at least on the annulus $1-\varepsilon<|t|<1$, where both sides make sense. Write $K=C_0\Delta$. Since $E(px)=\Delta^{-1}E(x)\Delta$,
+\emph{Frobenius structures near the cusp.} Since $F_\sigma$ is horizontal, $\Phi_{\rm cris}$ satisfies the same differential equation~\eqref{eq:PhiODE} as $\Phi$. Consequently $\Phi_{\rm cris}(t)\,\mathcal Y(T)\,$ is a solution matrix at $t$, so $\Phi_{\rm cris}(t)=\mathcal Y(t)K_0\mathcal Y(T)^{-1}$ for a constant matrix $K_0$, at least on the annulus $\varrho<|t|<1$, where both sides make sense; here $\varrho<1$ is close to $1$. Write $K_0=C_0\Delta$. Since $\mathsf E(px)=\Delta^{-1}\mathsf E(x)\Delta$,
 \[
-\Phi_{\rm cris}(t)=U(t)\,E(\log t)\,C_0\,E(\log t)^{-1}\,\Delta\,U(T)^{-1}.
+\Phi_{\rm cris}(t)=U(t)\,\mathsf E(\log t)\,C_0\,\mathsf E(\log t)^{-1}\,\Delta\,U(T)^{-1}.
 \]
-The left side has no logarithmic terms, so $C_0$ commutes with the nilpotent matrix $\log E(1)$. This matrix is regular nilpotent, so $C_0$ is a polynomial in it, and then $\Phi_{\rm cris}=U(t)\,C_0\Delta\,U(T)^{-1}$ extends analytically to $|t|<1$ with $\Phi_{\rm cris}(0)=C_0\Delta$. It therefore suffices to show that $\Phi_{\rm cris}(0)=\Delta$.
+The left side contains no power of $\log t$, so $C_0$ commutes with the nilpotent matrix $\log\mathsf E(1)$. This matrix is regular nilpotent, so $C_0$ is a polynomial in it, and then $\Phi_{\rm cris}=U(t)\,C_0\Delta\,U(T)^{-1}$ extends analytically to $|t|<1$ with $\Phi_{\rm cris}(0)=C_0\Delta$. It therefore suffices to show that $\Phi_{\rm cris}(0)=\Delta$.
 
-\emph{The Tate curve.} Near $t=0$ we use the branch $\rho=\sqrt{a(t)}=1+O(t)$, on which $\mathcal H$ is the symmetric square of $H^1_\dR(E_\rho)$, and $\sigma$ lifts to this branch by $\rho\mapsto\sqrt{a(t^p)}$. By Lemma~\ref{lem:periods}, the fibre over the formal neighbourhood of $t=0$ is the Tate curve over $\Z_p((q))$, with $\omega=F_0^{1/2}w$, where $w$ is the canonical differential. On the Tate curve $H^1_\dR$ has the basis $w$, $u=\nabla_{q\,d/dq}w$, where $u$ is horizontal; for the Frobenius lift $q\mapsto q^p$, which is induced by $x\mapsto x^p$ on the uniformization $\mathbb G_m\to\mathbb G_m/q^{\Z}$, the crystalline Frobenius is $w\mapsto p\,w$, $u\mapsto u$ \cite{Kat73,Kat76}. Indeed, $(x\mapsto x^p)^*\,dx/x=p\,dx/x$; and the image of the horizontal class $u$ is horizontal, hence a constant multiple of $u$ because $w$ is not horizontal, and the constant is $1$ because Frobenius acts on $H^2$ by $p$. On the symmetric square this gives the eigenvalues $p^2,p,1$ on $w^2$, $2wu$, $2u^2$, which are the values at $q=0$ of $e_0$, $e_1$, $e_2$, because $F_0(0)=\rho(0)=1$ and $dt/t=F_0\rho\,dq/q$. Passing to period vectors, which pair the frame with the dual, Frobenius has the matrix $p^2\cdot\diag(p^2,p,1)^{-1}=\Delta$.
+\emph{The Tate curve.} Near $t=0$ we use the branch $\rho=\sqrt{a(t)}=1+O(t)$, on which $\mathcal H$ is the symmetric square of $H^1_\dR(E_\rho)$, and $\sigma$ lifts to this branch by $\rho\mapsto\sqrt{a(t^p)}$. By Lemma~\ref{lem:periods}, the fibre over the formal neighbourhood of $t=0$ is the Tate curve over $\Z_p((q))$, with $\omega=F_0^{1/2}\omega_{\rm can}$. On the Tate curve $H^1_\dR$ has the basis $\omega_{\rm can}$, $u=\nabla_{q\,d/dq}\omega_{\rm can}$, where $u$ is horizontal; for the Frobenius lift $q\mapsto q^p$, which is induced by $X\mapsto X^p$ on the uniformization $\mathbb G_m\to\mathbb G_m/q^{\Z}$, the crystalline Frobenius is $\omega_{\rm can}\mapsto p\,\omega_{\rm can}$, $u\mapsto u$ \cite{Kat73,Kat76}. Indeed, $\omega_{\rm can}=dX/X$ and $(X\mapsto X^p)^*\,dX/X=p\,dX/X$; and the image of the horizontal class $u$ is horizontal, hence a constant multiple of $u$ because $\omega_{\rm can}$ is not horizontal, and the constant is $1$ because Frobenius acts on $H^2$ by $p$. On the symmetric square this gives the eigenvalues $p^2,p,1$ on $\omega_{\rm can}^2$, $2\omega_{\rm can}u$, $2u^2$, which are the values at $q=0$ of $e_0$, $e_1$, $e_2$, because $F_0(0)=\rho(0)=1$ and $dt/t=F_0\rho\,dq/q$. Passing to period vectors, which pair the frame with the dual, Frobenius has the matrix $p^2\cdot\diag(p^2,p,1)^{-1}=\Delta$.
 
-\emph{Change of Frobenius lift.} By Lemma~\ref{lem:mirror}, $q(t^p)/q(t)^p\in1+t\Z_p[[t]]$, so the lifts $t\mapsto t^p$ and $q\mapsto q^p$ agree at the cusp to first order. The two Frobenius structures differ by the parallel transport from $q(t)^p$ to $q(t^p)$, which is the identity at $t=0$. Hence $\Phi_{\rm cris}(0)=\Delta$, so $C_0=I$ and $\Phi_{\rm cris}=\Phi$ on the annulus. Both are elements of $\RpQ$, and an element of $\RpQ$ that vanishes on an annulus $1-\varepsilon<|t|<1$ is zero; so $\Phi_{\rm cris}=\Phi$.
+\emph{Change of Frobenius lift.} By Lemma~\ref{lem:mirror}, $q(t^p)/q(t)^p\in1+t\Z_p[[t]]$, so the lifts $t\mapsto t^p$ and $q\mapsto q^p$ agree at the cusp to first order. The two Frobenius structures differ by the parallel transport from $q(t)^p$ to $q(t^p)$, which is the identity at $t=0$. Hence $\Phi_{\rm cris}(0)=\Delta$, so $C_0=I$ and $\Phi_{\rm cris}=\Phi$ on the annulus. Both are elements of $\RpQ$, and an element of $\RpQ$ that vanishes on an annulus $\varrho<|t|<1$ is zero; so $\Phi_{\rm cris}=\Phi$.
 
 \emph{Fibres.} The Frobenius of the fibre at $t_0$ is the composite of $F_\sigma$ at $t_0$ with the identification of the fibres at $t_0$ and $\sigma(t_0)=t_0^p$ by parallel transport \cite{BO78,Ked10}. In row notation, $F_\sigma$ at $t_0$ is $r\mapsto p^2r\,\Phi(t_0)^{-1}$ on rows at $t_0^p$, and parallel transport from $t_0$ to $t_0^p$ is $r\mapsto r\,\Tt(t_0^p,t_0)^{-1}$. So $\Fr_{t_0}(b)=p^2\,b\,\Tt^{-1}\Phi(t_0)^{-1}$, which is the assertion.
 \end{proof}
@@ -476,9 +489,9 @@ The only horizontal row vector with entries in $\RpQ$ is $0$.
 \end{lemma}
 
 \begin{proof}
-Let $r$ be such a row and write $r=y^{\mathsf T}J$, where $\theta y=My$ and $y$ has entries in $\RpQ$. On the annulus $1-\varepsilon<|t|<1$ put $w=U(t)^{-1}y$. Then $\theta w=N_0w$ with $N_0=\log E(1)$, the regular nilpotent residue at $t=0$, and $w$ has entries that are Laurent series in $t$. The last component of $w$ is annihilated by $\theta$, hence constant; the middle component has $\theta$-derivative equal to that constant, which forces the constant to vanish, because $\theta$ of a Laurent series has no constant term. Continuing, we find $w=c\,(1,0,0)^{\mathsf T}$, so $y=c\,y_0$ with $y_0=(F_0,\theta F_0,\theta^2F_0)^{\mathsf T}$.
+Let $r$ be such a row and write $r=y^{\mathsf T}J$, where $\theta y=My$ and $y$ has entries in $\RpQ$. On the annulus $\varrho<|t|<1$ put $\tilde y=U(t)^{-1}y$. Then $\theta\tilde y=N_0\tilde y$ with $N_0=\log\mathsf E(1)$, the regular nilpotent residue at $t=0$, and $\tilde y$ has entries that are Laurent series in $t$. The last component of $\tilde y$ is annihilated by $\theta$, hence constant; the middle component has $\theta$-derivative equal to that constant, which forces the constant to vanish, because $\theta$ of a Laurent series has no constant term. Continuing, we find $\tilde y=c\,(1,0,0)^{\mathsf T}$ for a constant $c$, so $y=c\,y_0$ with $y_0=(F_0,\theta F_0,\theta^2F_0)^{\mathsf T}$.
 
-Suppose $c\ne0$. Then $y_0$ has entries in $\RpQ$, and $\Phi(t)y_0(T)=\mathcal Y(t)\Delta\mathcal Y(T)^{-1}y_0(T)=y_0(t)$, since $y_0$ is the first column of $\mathcal Y$. Choose a supersingular $j$-invariant in $\bar\F_p$ that is not the $j$-invariant of a fibre over $a(t)=0$; this is possible since there are at least two supersingular $j$-invariants for $p>200$ \cite[Chapter~V, Section~4]{Sil09}. Let $t_s$ be the Teichm\"uller lift of a parameter over it, so $t_s^{p^k}=t_s$ for some $k$, and $t_s$ and $a(t_s)$ are units. Iterating, $\Phi(t_s)\Phi(t_s^p)\cdots\Phi(t_s^{p^{k-1}})\,y_0(t_s)=y_0(t_s)$, and $y_0(t_s)\ne0$ because a nonzero horizontal section vanishes nowhere. Since $t_s$ is a Teichm\"uller point, no parallel transport is needed, and by Proposition~\ref{prop:crys} the product is $p^{2k}$ times the dual of the $k$-th power of the crystalline Frobenius of the supersingular fibre. By Katz--Messing \cite{KM74}, the eigenvalues of that $k$-th power on $H^1$ are the roots of the characteristic polynomial $x^2-a\,x+p^k$ of the geometric Frobenius, with $p\mid a$, so they have valuation $k/2$. Hence all eigenvalues of the product have valuation $2k-k=k$, and none equals $1$. This contradiction shows that $c=0$.
+Suppose $c\ne0$. Then $y_0$ has entries in $\RpQ$, and $\Phi(t)y_0(T)=\mathcal Y(t)\Delta\mathcal Y(T)^{-1}y_0(T)=y_0(t)$, since $y_0$ is the first column of $\mathcal Y$. Choose a supersingular $j$-invariant in an algebraic closure $\bar\F_p$ of $\F_p$ that is not the $j$-invariant of a fibre over $a(t)=0$; this is possible since there are at least two supersingular $j$-invariants for $p>200$ \cite[Chapter~V, Section~4]{Sil09}. Let $t_s$ be the Teichm\"uller lift of a parameter over it, so $t_s^{p^k}=t_s$ for some $k$, and $t_s$ and $a(t_s)$ are units. Iterating, $\Phi(t_s)\Phi(t_s^p)\cdots\Phi(t_s^{p^{k-1}})\,y_0(t_s)=y_0(t_s)$, and $y_0(t_s)\ne0$ because a nonzero horizontal section vanishes nowhere. Since $t_s$ is a Teichm\"uller point, no parallel transport is needed, and by Proposition~\ref{prop:crys} the product is $p^{2k}$ times the dual of the $k$-th power of the crystalline Frobenius of the supersingular fibre. By Katz--Messing \cite{KM74}, the eigenvalues of that $k$-th power on $H^1$ are the roots of the characteristic polynomial $X^2-\mathrm{tr}_k\,X+p^k$ of the geometric Frobenius, with $p\mid\mathrm{tr}_k$, so they have valuation $k/2$. Hence all eigenvalues of the product have valuation $2k-k=k$, and none equals $1$. This contradiction shows that $c=0$.
 \end{proof}
 
 %======================================================================
@@ -495,25 +508,25 @@ Put $\bvec_0=(B,A,0)$, the row of the class $Be_0+Ae_1$ in the fibre $\mathcal H
 \end{lemma}
 
 \begin{proof}
-\emph{The CM eigenvectors.} Let $F=\Q(\rho_z)$ and $E=E_{\rho_z}$, an elliptic curve over $F$. By~\eqref{eq:genuschar}, $K\subset H$, so the endomorphism $\alpha$ is defined over $H$ \cite[Chapter~II]{Sil94}. Over $\C$, $H^1_\dR(E)=\C\omega\oplus\C\bar\omega$, and $\alpha^*$ acts on $\omega$ by $\kappa$ and on $\bar\omega$ by $\bar\kappa=-\kappa$. Let $\Theta(\tau)=F_0(t(\tau))$ and $y_0=\operatorname{Im}\tau_0$. By Lemma~\ref{lem:periods}, $\omega=\Theta^{1/2}w$ and $\theta=(\Theta\rho)^{-1}q\,d/dq$; the derivative of $w$ along $\tau$ has holomorphic part zero and antiholomorphic part proportional to $\bar\omega$ \cite{Kat76}. So
+\emph{The CM eigenvectors.} Let $E=E_{\rho_z}$, an elliptic curve over $\Q(\rho_z)$. By~\eqref{eq:genuschar}, $K\subset H$, so the endomorphism $\alpha$ is defined over $H$ \cite[Chapter~II]{Sil94}. Over $\C$, $H^1_\dR(E)=\C\omega\oplus\C\bar\omega$, and $\alpha^*$ acts on $\omega$ by $\kappa$ and on $\bar\omega$ by $\bar\kappa=-\kappa$. Recall $\Theta(\tau)=F_0(t(\tau))$, and write $\Theta'=d\Theta/d\tau$. By Lemma~\ref{lem:periods}, $\omega=\Theta^{1/2}\omega_{\rm can}$ and $\theta=(\Theta\rho)^{-1}q\,d/dq$; the derivative of $\omega_{\rm can}$ along $\tau$ has holomorphic part zero and antiholomorphic part proportional to $\bar\omega$ \cite{Kat76}. So
 \[
 \nabla_\theta\omega=\tfrac12\delta_\CM\,\omega+(\text{nonzero multiple of }\bar\omega),\qquad
 \delta_\CM=\frac{1}{2\pi i\,F_0\,\rho_z}\Bigl(\frac{2}{\tau_0-\bar\tau_0}+\frac{\Theta'(\tau_0)}{\Theta(\tau_0)}\Bigr).
 \]
-The definitions give $\theta F_0=\delta_\CM F_0+1/(2\pi y_0\rho_z)$ at $t$. The derivation of Ramanujan's series from modular forms \cite{BB,ChanCooper} consists in showing that $A\delta_\CM+B=0$ at $\tau_0$; the series identity $A\,\theta F_0+BF_0=C\sqrt d/\pi$ is then the relation just displayed, with $C\sqrt d=A/(2y_0\rho_z)$. Thus $\delta_\CM=-B/A$. Hence $\nu=\nabla_\theta\omega+\frac{B}{2A}\omega$ is a nonzero multiple of $\bar\omega$, and $\alpha^*\nu=-\kappa\nu$. Since $B/A\in\Q$, the class $\nu$ is defined over $F$, and the identity $\alpha^*\nu=-\kappa\nu$ holds in $H^1_\dR(E/H)$. On the symmetric square, $\alpha\otimes\alpha$ acts by $\kappa^2=D$ on $\omega\otimes\omega$ and $\nu\otimes\nu$, and by $-\kappa^2=|D|$ on the mixed line spanned by
+The definitions give $\theta F_0=\delta_\CM F_0+1/(2\pi\rho_z\operatorname{Im}\tau_0)$ at $t$. The derivation of Ramanujan's series from modular forms \cite{BB,ChanCooper} consists in showing that $A\delta_\CM+B=0$ at $\tau_0$; the series identity $A\,\theta F_0+BF_0=C\sqrt d/\pi$ is then the relation just displayed, with $C\sqrt d=A/(2\rho_z\operatorname{Im}\tau_0)$. Thus $\delta_\CM=-B/A$. Hence $\nu=\nabla_\theta\omega+\frac{B}{2A}\omega$ is a nonzero multiple of $\bar\omega$, and $\alpha^*\nu=-\kappa\nu$. Since $B/A\in\Q$, the class $\nu$ is defined over $\Q(\rho_z)$, and the identity $\alpha^*\nu=-\kappa\nu$ holds in $H^1_\dR(E/H)$. On the symmetric square, $\alpha\otimes\alpha$ acts by $\kappa^2=D$ on $\omega\otimes\omega$ and $\nu\otimes\nu$, and by $-\kappa^2=|D|$ on the mixed line spanned by
 \[
 \omega\otimes\nu+\nu\otimes\omega=e_1+\tfrac BA\,e_0=A^{-1}(Be_0+Ae_1).
 \]
 
 \emph{Rationality.} An automorphism of $H$ that sends $\kappa$ to $-\kappa$ sends $\alpha$ to the endomorphism acting on $\omega$ by $-\kappa$, which is $-\alpha$; so $\alpha\otimes\alpha$ is invariant under all automorphisms of $H$. The isogeny $\eta_\rho$ of~\eqref{eq:descent} intertwines the CM endomorphisms of $E_\rho$ and $E_{-\rho}$ up to sign, by the same argument, so $\alpha\otimes\alpha$ commutes with the descent datum. Hence $\alpha\otimes\alpha$ defines an endomorphism of $\mathcal H_t$ over $\Q$, and the mixed line, its $|D|$-eigenspace, is a $\Q$-line in $\mathcal H_t$, spanned by $\bvec_0$.
 
-\emph{Frobenius stability.} Fix an embedding $H\subset\bar\Q_p$, let $\mathfrak P$ be the prime above $p$, which is unramified, and let $\varphi$ be the semilinear crystalline Frobenius on $H^1_\dR(E/H_{\mathfrak P})$, the curve having good reduction at $\mathfrak P$. Functoriality of crystalline cohomology gives $\varphi\circ\alpha^*=(\alpha^{\Fr})^*\circ\varphi$, where $\alpha^{\Fr}$ is the conjugate of $\alpha$ by the Frobenius automorphism of $H_{\mathfrak P}$; by the previous paragraph $\alpha^{\Fr}=\pm\alpha$. So $\varphi$ commutes with $\alpha\otimes\alpha$ on the symmetric square. After descent, the Frobenius $\Fr_t$ of $\mathcal H_t$ is linear and commutes with $\alpha\otimes\alpha$, so it preserves the mixed line. By Proposition~\ref{prop:crys}, the line spanned by $\bvec_0$ is an eigenline of $b\mapsto b\,\Phi(t)\Tt(t^p,t)$, with eigenvalue $\lambda_p\in\Q_p$.
+\emph{Frobenius stability.} Fix an embedding $H\subset\bar\Q_p$, let $\mathfrak P$ be the prime of $H$ above $p$ determined by it, which is unramified, let $H_{\mathfrak P}$ be the completion, and let $\Fr_{\mathfrak P}$ be the semilinear crystalline Frobenius on $H^1_\dR(E/H_{\mathfrak P})$, the curve having good reduction at $\mathfrak P$. Functoriality of crystalline cohomology gives $\Fr_{\mathfrak P}\circ\alpha^*=(\alpha^{\Fr})^*\circ\Fr_{\mathfrak P}$, where $\alpha^{\Fr}$ is the conjugate of $\alpha$ by the Frobenius automorphism of $H_{\mathfrak P}$; by the previous paragraph $\alpha^{\Fr}=\pm\alpha$. So $\Fr_{\mathfrak P}$ commutes with $\alpha\otimes\alpha$ on the symmetric square. After descent, the Frobenius $\Fr_t$ of $\mathcal H_t$ is linear and commutes with $\alpha\otimes\alpha$, so it preserves the mixed line. By Proposition~\ref{prop:crys}, the line spanned by $\bvec_0$ is an eigenline of $b\mapsto b\,\Phi(t)\Tt(t^p,t)$, with eigenvalue $\lambda_p\in\Q_p$.
 
-\emph{The eigenvalue.} Let $\mathsf q(b)=b\,J^{-1}b^{\mathsf T}$, a quadratic form on rows. If $y$ is a solution of $\theta y=My$ and $r=y^{\mathsf T}J$, then $\mathsf q(r)=y^{\mathsf T}Jy$, which is constant by~\eqref{eq:Jrel}; so parallel transport preserves $\mathsf q$. The identity $\Phi^{\mathsf T}J(t)\Phi=p^2J(t^p)$ of Proposition~\ref{prop:Phi} gives $\Phi J(t^p)^{-1}\Phi^{\mathsf T}=p^2J(t)^{-1}$, so $\mathsf q(\bvec_0\Phi(t)\Tt)=p^2\,\mathsf q(\bvec_0)$. A direct computation from the shape of $J$ gives $\mathsf q(\bvec_0)=-A^2/a(t)$, which is a $p$-adic unit. Hence $\lambda_p^2=p^2$.
+\emph{The eigenvalue.} Let $\mathsf q(b)=b\,J^{-1}b^{\mathsf T}$, a quadratic form on rows $b$. If $y$ is a solution of $\theta y=My$ and $r=y^{\mathsf T}J$, then $\mathsf q(r)=y^{\mathsf T}Jy$, which is constant by~\eqref{eq:Jrel}; so parallel transport preserves $\mathsf q$. The identity $\Phi^{\mathsf T}J(t)\Phi=p^2J(t^p)$ of Proposition~\ref{prop:Phi} gives $\Phi J(t^p)^{-1}\Phi^{\mathsf T}=p^2J(t)^{-1}$, so $\mathsf q(\bvec_0\Phi(t)\Tt)=p^2\,\mathsf q(\bvec_0)$. A direct computation from the shape of $J$ gives $\mathsf q(\bvec_0)=-A^2/a(t)$, which is a $p$-adic unit. Hence $\lambda_p^2=p^2$.
 \end{proof}
 
 \subsection{The weighted truncation}\label{subsec:weighted}
-Let $V=A\theta+B$, let $q_p=(t^{p-1}-1)/p\bmod p$ be the Fermat quotient of $t$, and define in $\F_p$
+Let $V=A\theta+B$, let $q_p=(t^{p-1}-1)/p\bmod p$ be the Fermat quotient of $t$, recall $R_p=g_3-\mu_s\sigma_pg_0$ from Section~\ref{sec:frob}, and define in $\F_p$
 \begin{align*}
 \mathcal D_{2,p}&=(Vg_2+Ag_1)(t)+q_p(Vg_1+Ag_0)(t)+\tfrac{q_p^2}{2}Vg_0(t),\\
 \mathcal D_{3,p}&=(Vg_3+Ag_2)(t)+q_p(Vg_2+Ag_1)(t)+\tfrac{q_p^2}{2}(Vg_1+Ag_0)(t)+\Bigl(\tfrac{q_p^3}{6}-\mu_s\sigma_p\Bigr)Vg_0(t).
@@ -527,9 +540,9 @@ S_p\equiv B\,\chi(p)\,p-\frac{\beta_0t}{a(t)}\,p^3\mathcal D_{3,p}\pmod{p^4},\qq
 \end{proposition}
 
 \begin{proof}
-Write $\Tt=\Tt(t^p,t)$. By Lemma~\ref{lem:CMline}, $\bvec_0\Phi(t)\Tt=\lambda_p\bvec_0$. Put $\Delta_p=\log(t^p/t)=pq_p+O(p^2)$. Since $\Tt=I+\Delta_pM+\frac{\Delta_p^2}2(M^2+\theta M)+O(\Delta_p^3)$ and the first column of $M$ is $(0,0,\beta_0t/a)^{\mathsf T}$, the first column of $\Tt$ is $\Tt_{00}=1+O(p^3)$, $\Tt_{10}=\frac{\Delta_p^2}2\frac{\beta_0t}{a}+O(p^3)$ and $\Tt_{20}=\Delta_p\frac{\beta_0t}{a}+O(p^2)$; here $a=a(t)$. Put $\mathbf c=\bvec_0\Phi(t)$. The column divisibility of Proposition~\ref{prop:Phi} gives $c_1\in p\Z_p$ and $c_2\in p^2\Z_p$, and the first component of the eigen-equation then gives $c_0\in p\Z_p$, which is $Vg_0(t)=0$. Modulo $p^3$ it also gives $S_p\equiv c_0\equiv\lambda_pB$.
+Write $\Tt=\Tt(t^p,t)$. By Lemma~\ref{lem:CMline}, $\bvec_0\Phi(t)\Tt=\lambda_p\bvec_0$. Put $\Delta_p=\log(t^p/t)=pq_p+O(p^2)$. Since $\Tt=I+\Delta_pM+\frac{\Delta_p^2}2(M^2+\theta M)+O(\Delta_p^3)$ and the first column of $M$ is $(0,0,\beta_0t/a)^{\mathsf T}$, the first column of $\Tt$ is $\Tt_{00}=1+O(p^3)$, $\Tt_{10}=\frac{\Delta_p^2}2\frac{\beta_0t}{a}+O(p^3)$ and $\Tt_{20}=\Delta_p\frac{\beta_0t}{a}+O(p^2)$; here $a=a(t)$. Put $\mathbf c=(c_0,c_1,c_2)=\bvec_0\Phi(t)$. The column divisibility of Proposition~\ref{prop:Phi} gives $c_1\in p\Z_p$ and $c_2\in p^2\Z_p$, and the first component of the eigen-equation then gives $c_0\in p\Z_p$, which is $Vg_0(t)=0$. Modulo $p^3$ it also gives $S_p\equiv c_0\equiv\lambda_pB$.
 
-\emph{The sign.} We apply \cite[Theorem~1]{CDLNS} with $d=s$ and $\lambda_d=z$. Its hypotheses hold: $z\in\Q$; the curve has CM; $p$ is unramified in $\Q(\sqrt{1-z})$ and prime to the discriminant of the curve; $z$ and $B/A$ are $p$-adic units; and $|z|<1$, except for Row~1. Row~1 ($z=-1$) is covered by \cite[Remark~2]{CDLNS}, and also directly by Sun's theorem $S_p\equiv(\frac{-1}p)p+p^3E_{p-3}\pmod{p^4}$ \cite[Theorem~1.1]{SunIll}, which holds for every odd prime. The theorem gives $S_p\equiv\mathrm{sgn}\cdot\bigl(\frac{1-z}{p}\bigr)Bp\pmod{p^2}$, where $\mathrm{sgn}=1$ if and only if the curve is ordinary at $p$, that is, by Deuring, if and only if $\chi_K(p)=1$. Since $\bigl(\frac{1-z}{p}\bigr)=\chi_{\rm real}(p)$, \eqref{eq:genuschar} gives $S_p\equiv\chi(p)Bp\pmod{p^2}$, hence $\lambda_p=\chi(p)p$.
+\emph{The sign.} We apply \cite[Theorem~1]{CDLNS}; in the notation of that paper, $d=s$ and $\lambda_d=z$. Its hypotheses hold: $z\in\Q$; the curve has CM; $p$ is unramified in $\Q(\sqrt{1-z})$ and prime to the discriminant of the curve; $z$ and $B/A$ are $p$-adic units; and $|z|<1$, except for Row~1. Row~1 ($z=-1$) is covered by \cite[Remark~2]{CDLNS}, and also directly by Sun's theorem $S_p\equiv(\frac{-1}p)p+p^3E_{p-3}\pmod{p^4}$ \cite[Theorem~1.1]{SunIll}, which holds for every odd prime. The theorem gives $S_p\equiv\mathrm{sgn}\cdot\bigl(\frac{1-z}{p}\bigr)Bp\pmod{p^2}$, where $\mathrm{sgn}=1$ if and only if the curve is ordinary at $p$, that is, by Deuring's criterion \cite[Chapter~13]{Lan87}, if and only if $\chi_K(p)=1$. Since $\bigl(\frac{1-z}{p}\bigr)=\chi_{\rm real}(p)$, \eqref{eq:genuschar} gives $S_p\equiv\chi(p)Bp\pmod{p^2}$, hence $\lambda_p=\chi(p)p$.
 
 \emph{The correction.} By Proposition~\ref{prop:Phi}, $c_0=B\Phi_{00}+A\Phi_{10}$ with $\Phi_{10}=\theta\Phi_{00}+p\,\Phi_{02}\beta_0T/a(T)$, and similarly for $c_1,c_2$. Since $(A\theta+B)P_p=\sum_{n<p}(An+B)C_nt^n$, which is $S_p$ at the CM value, and $T/a(T)\equiv t/a(t)\pmod p$, this gives
 \[
@@ -563,7 +576,7 @@ $\xi$ has entries in $\Rp$, and
 \[
 \xi\equiv\frac1{a(t^p)}\bigl(R_p,\ \theta R_p+g_2,\ \theta^2R_p+2\theta g_2+g_1\bigr)^{\mathsf T}\pmod p .
 \]
-It satisfies $\theta\xi-M\xi=\fvec_2/a(t)-p^{-2}\Phi(t)\fvec_2/a(t^p)$ with $\fvec_2=(0,0,1)^{\mathsf T}$.
+It satisfies $\theta\xi-M\xi=\fvec_2/a(t)-p^{-2}\Phi(t)\fvec_2/a(t^p)$ with $\fvec_2=(0,0,1)^{\mathsf T}$; here $\xi_0,\xi_1,\xi_2$ are the entries of $\xi$.
 \end{lemma}
 
 \begin{proof}
@@ -578,9 +591,9 @@ which lies in $\Rp$ by Lemma~\ref{lem:division}(c). Modulo $p$, only $k=3$ survi
 \emph{The other entries.} The first two components of the differential equation read $\xi_1=\theta\xi_0+p^{-2}\Phi_{02}/a(T)$ and $\xi_2=\theta\xi_1+p^{-2}\Phi_{12}/a(T)$. By Proposition~\ref{prop:Phi}, $p^{-2}\Phi_{02}\equiv G_2$ and $p^{-2}\Phi_{12}\equiv\theta G_2+G_1\pmod p$. Since $\theta$ of a function of $T$ is divisible by $p$, this gives the stated reductions, and shows that $\xi_1,\xi_2\in\Rp$.
 \end{proof}
 
-For a column $y$ put $Q(y)=y^{\mathsf T}J(t)$, and set
+For a column vector $y$ put $\mathcal Q(y)=y^{\mathsf T}J(t)$, a row vector, and set
 \[
-a_\rig=\frac1{\Lambda_\ell}\,Q(\xi),\qquad a_\dR=\frac{e_0}{\Lambda_\ell}\,\frac{dt}{t},\qquad \Lambda_\ell=\frac{240}{\ell^2-1}.
+a_\rig=\frac1{\Lambda_\ell}\,\mathcal Q(\xi),\qquad a_\dR=\frac{e_0}{\Lambda_\ell}\,\frac{dt}{t},\qquad \Lambda_\ell=\frac{240}{\ell^2-1}.
 \]
 By \eqref{eq:Jrel} these satisfy the syntomic equation
 \[
@@ -588,26 +601,27 @@ By \eqref{eq:Jrel} these satisfy the syntomic equation
 \]
 
 \subsection{The motivic Eisenstein class}
-On the marked curve $(E_\rho,C)$ let $\phi_\ell$ be the torsion distribution on $E[\ell]$ whose Fourier character, for the pairing $e\bigl((am+bn)/\ell\bigr)$ with $P=(a+b\tau)/\ell$, is
+On the marked curve $(E_\rho,C)$ let $\phi_\ell$ be the $\Q$-valued function on the $\ell$-torsion $E_\rho[\ell]$ whose Fourier transform, for the pairing $\exp\bigl(2\pi i(am+bn)/\ell\bigr)$ between $P=(a+b\tau)/\ell\in E_\rho[\ell]$ and $(m,n)\in(\Z/\ell)^2$, is
 \[
-c_{\phi_\ell}(m,n)=\ell^2\,\mathbf 1_{\ell\mid m}+\mathfrak b_\ell+\mathfrak c_\ell\,\mathbf 1_{\ell\mid m,\ \ell\mid n}.
+c_{\phi_\ell}(m,n)=\ell^2\,\mathbf 1_{\ell\mid m}+\mathfrak b_\ell+\mathfrak c_\ell\,\mathbf 1_{\ell\mid m,\ \ell\mid n},
 \]
-The constants are fixed by $\mathfrak b_\ell+\mathfrak c_\ell\ell^{-4}=-1$ and $\phi_\ell(0)=0$. Explicitly, $\phi_\ell$ is a combination of $\sum_{P\in C\setminus0}[P]$ and $\sum_{P\in E[\ell]\setminus C}[P]$. For example, $\phi_4=\frac45\sum_{C\setminus0}[P]-\frac{16}5\sum_{E[4]\setminus C}[P]$. In particular $\phi_\ell$ depends only on $C$, so it is defined over the base. Let $N\ge5$ be an integer divisible by $\ell$ and prime to $p$. Let $S'_\rho\to S_\rho$ be the finite \'etale cover of the $\rho$-cover $S_\rho$ of $S$ over which $E_\rho[N]$ becomes constant. A choice of basis of $E_\rho[N]$ defines a morphism from $S'_\rho$ to the modular curve $Y(N)$, along which we pull back the motivic Eisenstein classes $\mathrm{Eis}^2_{\mathrm{mot},b,N}$ of \cite[Theorem~4.1.1]{KLZ} (from $Y_1(N)$ through the natural map $Y(N)\to Y_1(N)$). We form the combination of these classes, over the $N$-torsion points $b$, that corresponds to the distribution $\phi_\ell$, and multiply it by $-1/(2N^2)$. Since $\phi_\ell$ depends only on $C$, the combination is invariant under the covering group of $S'_\rho/S_\rho$, and its normalized trace is a class
+where $\mathbf 1$ denotes an indicator function and $\mathfrak b_\ell,\mathfrak c_\ell$ are rational constants.
+The constants are fixed by $\mathfrak b_\ell+\mathfrak c_\ell\ell^{-4}=-1$ and $\phi_\ell(0)=0$. Explicitly, writing $[P]$ for the indicator function of $P$, $\phi_\ell$ is a combination of $\sum_{P\in C\setminus0}[P]$ and $\sum_{P\in E[\ell]\setminus C}[P]$. For example, $\phi_4=\frac45\sum_{C\setminus0}[P]-\frac{16}5\sum_{E[4]\setminus C}[P]$. In particular $\phi_\ell$ depends only on $C$, so it is defined over the base. Let $N\ge5$ be an integer divisible by $\ell$ and prime to $p$. Let $S'_\rho\to S_\rho$ be the finite \'etale cover of the $\rho$-cover $S_\rho$ of $S$ over which $E_\rho[N]$ becomes constant. A choice of basis of $E_\rho[N]$ defines a morphism from $S'_\rho$ to the modular curve $Y(N)$ of full level $N$, along which we pull back the motivic Eisenstein classes $\mathrm{Eis}^2_{\mathrm{mot},b,N}$ of \cite[Theorem~4.1.1]{KLZ} (from the modular curve $Y_1(N)$ of level $\Gamma_1(N)$ through the natural map $Y(N)\to Y_1(N)$); here $b$ runs over the nonzero $N$-torsion points used in \cite{KLZ}. We form the combination of these classes, over the $N$-torsion points $b$, that corresponds to the distribution $\phi_\ell$, and multiply it by $-1/(2N^2)$. Since $\phi_\ell$ depends only on $C$, the combination is invariant under the covering group of $S'_\rho/S_\rho$, and its normalized trace is a class
 \[
 \mathcal X\in H^3_{\rm mot}(\mathcal E\times_{S_\rho}\mathcal E,\Q(3))
 \]
 in the symmetric-tensor part, where $\mathcal E=E_\rho$. Realizations commute with pullback and with finite \'etale traces, so the realizations of $\mathcal X$ are computed from those of the classes of \cite{KLZ}.
 
 \begin{lemma}\label{lem:dR}
-The de Rham realization of $\mathcal X$ on the Tate curve is $\frac12F_{4,\phi_\ell}\,w^{[2]}\,dq/q$, where
+The de Rham realization of $\mathcal X$ on the Tate curve is $\frac12F_{4,\phi_\ell}\,\omega_{\rm can}^{[2]}\,dq/q$, where $\omega_{\rm can}^{[2]}=\omega_{\rm can}\otimes\omega_{\rm can}$ and
 \[
 F_{4,\phi_\ell}(\tau)=\frac3{8\pi^4}\sum_{(m,n)\ne(0,0)}\frac{c_{\phi_\ell}(m,n)}{(m\tau+n)^4}=\frac{\ell^2-1}{120}M^{(\ell)}(q).
 \]
-Hence the de Rham realization equals $a_\dR$. The real-analytic realization has middle coefficient $-\frac14F^{\rm an}_{0,2,\phi_\ell}=-D_\ell(\tau)$ in the basis $w\,\eta_\infty$ of \cite[Section~4.4]{KLZ}, where $F^{\rm an}_{0,2,\phi_\ell}=\frac{y^2}{\pi^2}\sum'c_{\phi_\ell}(m,n)|m\tau+n|^{-4}=4D_\ell(\tau)$.
+Hence the de Rham realization equals $a_\dR$. The real-analytic realization has middle coefficient $-\frac14F^{\rm an}_{0,2,\phi_\ell}=-D_\ell(\tau)$ along the basis vector $\omega_{\rm can}\,\eta_\infty$, where $\eta_\infty$ is the antiholomorphic class of \cite[Section~4.4]{KLZ}, normalized by $\langle\omega_{\rm can},\eta_\infty\rangle=-1$; here $y=\operatorname{Im}\tau$ and $F^{\rm an}_{0,2,\phi_\ell}=\frac{y^2}{\pi^2}\sum'c_{\phi_\ell}(m,n)|m\tau+n|^{-4}=4D_\ell(\tau)$.
 \end{lemma}
 
 \begin{proof}
-By \cite[Proposition~4.3.3]{KLZ}, with $F_{k+2,b}$ as in \cite[Definition~4.3.1 and Remark~4.4.4]{KLZ}, the de Rham realization of $\mathrm{Eis}^k_{\mathrm{mot},b,N}$ is $-N^kF_{k+2,b}\,v^{[0,k]}\otimes dq/q$, with
+By \cite[Proposition~4.3.3]{KLZ}, with $F_{k+2,b}$ as in \cite[Definition~4.3.1 and Remark~4.4.4]{KLZ}, the de Rham realization of $\mathrm{Eis}^k_{\mathrm{mot},b,N}$ is $-N^kF_{k+2,b}\,v^{[0,k]}\otimes dq/q$, where $v^{[0,k]}$ is the basis vector of the $k$-th tensor symmetric power used in \cite{KLZ}, which corresponds to $\omega_{\rm can}^{\otimes k}$, and
 \[
 F_{k+2,b}=(-1)^k\frac{\Gamma(k+2)}{(2\pi i)^{k+2}}\sum{}'\frac{e^{2\pi imb/N}}{(m\tau+n)^{k+2}}.
 \]
@@ -615,30 +629,30 @@ With $k=2$ and the factor $-1/(2N^2)$, the characters combine to $c_{\phi_\ell}$
 \[
 \sum{}'\frac{c_{\phi_\ell}(m,n)}{(m\tau+n)^4}=\frac{\pi^4}{45}\bigl(\ell^2E_4(\ell\tau)-E_4(\tau)\bigr)=\frac{\pi^4(\ell^2-1)}{45}M^{(\ell)} .
 \]
-By Lemma~\ref{lem:periods}, $w^{[2]}=e_0/F_0$ and $dq/q=dt/(tF_0\rho)$, so
+By Lemma~\ref{lem:periods}, $\omega_{\rm can}^{[2]}=e_0/F_0$ and $dq/q=dt/(tF_0\rho)$, so
 \[
-\tfrac12F_{4,\phi_\ell}\,w^{[2]}\,\frac{dq}q=\frac{\ell^2-1}{240}\cdot\frac{M^{(\ell)}}{F_0^2\rho}\,e_0\,\frac{dt}t=a_\dR .
+\tfrac12F_{4,\phi_\ell}\,\omega_{\rm can}^{[2]}\,\frac{dq}q=\frac{\ell^2-1}{240}\cdot\frac{M^{(\ell)}}{F_0^2\rho}\,e_0\,\frac{dt}t=a_\dR .
 \]
 The real-analytic statement follows from \cite[Proposition~4.4.5]{KLZ} by the same splitting, using $\sum'|m+n\tau|^{-4}=4\pi^2\G(\tau)/y^2$.
 \end{proof}
 
 \subsection{Syntomic cohomology with coefficients}
-We recall the facts we need from \cite{Ban02} and \cite[Section~2 and Appendix~A]{BK}. Let $X$ be a smooth affine curve over $\Z_p$ with a smooth compactification whose boundary is \'etale over $\Z_p$, and let $\sigma$ be a lift of Frobenius to the weak completion of $X$; the theory allows any such overconvergent lift \cite[Definition~A.9]{BK}. Let $V$ be the symmetric square of the relative first cohomology of an elliptic curve over $X$, with its Gauss--Manin connection, Hodge filtration and Frobenius structure $F_\sigma$. Rigid syntomic cohomology $H^i_{\rm syn}(X,V(n))$ is the cohomology of the mapping fibre of the map
+We recall the facts we need from \cite{Ban02} and \cite[Section~2 and Appendix~A]{BK}. Let $X$ be a smooth affine curve over $\Z_p$ with a smooth compactification whose boundary is \'etale over $\Z_p$, and let $\sigma$ be a lift of Frobenius to the weak completion of $X$; the theory allows any such overconvergent lift \cite[Definition~A.9]{BK}. Let $V$ be the symmetric square of the relative first cohomology of an elliptic curve over $X$, with its Gauss--Manin connection, Hodge filtration and Frobenius structure $F_\sigma$. For an integer $n$, $V(n)$ is the Tate twist, with Frobenius divided by $p^n$ and Hodge filtration shifted by $n$. Rigid syntomic cohomology $H^i_{\rm syn}(X,V(n))$ is the cohomology of the mapping fibre of the map
 \[
 \mathrm R\Gamma_\rig(X,V)\oplus F^n\mathrm R\Gamma_\dR(X_{\Q_p},V)\longrightarrow \mathrm R\Gamma_\rig(X,V)\oplus\mathrm R\Gamma_\dR(X_{\Q_p},V)
 \]
-given by $(x,\omega)\mapsto\bigl((1-p^{-n}F_\sigma)x,\;x-\omega\bigr)$ computed with overconvergent de Rham complexes. For $n=3$ the twisted coefficient has $F^0=0$, and \cite[Proposition~A.16]{BK} shows that a class in $H^1_{\rm syn}(X,V(3))$ is the same as a pair $(\alpha,\omega)$, where $\alpha$ is an overconvergent section of $V$, $\omega$ is an algebraic $1$-form with values in the appropriate step of the Hodge filtration, and $\nabla\alpha=\omega-p^{-3}F_\sigma(\sigma^*\omega)$; there are no coboundaries. In our frame on the $t$-line this equation is the syntomic equation displayed after Lemma~\ref{lem:xi}. The resulting group does not depend on the choice of $\sigma$: by \cite[Proposition~2.6]{BK} it is canonically isomorphic to a group defined in terms of Besser's rigid syntomic cohomology of the fibre product, which is independent of auxiliary data \cite[Theorem~7.5]{Bes00}.
+given by $(x,\Omega)\mapsto\bigl((1-p^{-n}F_\sigma)x,\;x-\Omega\bigr)$ computed with overconvergent de Rham complexes. For $n=3$ the twisted coefficient has $F^0=0$, and \cite[Proposition~A.16]{BK} shows that a class in $H^1_{\rm syn}(X,V(3))$ is the same as a pair $(\mathsf a,\Omega)$, where $\mathsf a$ is an overconvergent section of $V$, $\Omega$ is an algebraic $1$-form with values in the appropriate step of the Hodge filtration, and $\nabla\mathsf a=\Omega-p^{-3}F_\sigma(\sigma^*\Omega)$; there are no coboundaries. In our frame on the $t$-line this equation is the syntomic equation displayed after Lemma~\ref{lem:xi}. The resulting group does not depend on the choice of $\sigma$: by \cite[Proposition~2.6]{BK} it is canonically isomorphic to a group defined in terms of Besser's rigid syntomic cohomology of the fibre product, which is independent of auxiliary data \cite[Theorem~7.5]{Bes00}.
 
 \begin{proposition}\label{prop:syn}
 After pullback to the $\rho$-cover, the pair $(a_\rig,a_\dR)$ represents the syntomic realization of $\mathcal X$ on the locus $t\,a(t)\ne0$.
 \end{proposition}
 
 \begin{proof}
-We work on $X=S_\rho$ and on its cover $S'_\rho$. The lift $\sigma(t)=t^p$ extends to $S_\rho$ by $\rho\mapsto\sqrt{a(t^p)}$, an overconvergent function because $a(t^p)/a(t)^p\in1+p\Rp$, and then uniquely to the finite \'etale cover $S'_\rho$. By the preceding paragraph, the syntomic realization of $\mathcal X$ is a pair $(\alpha,\omega)$ satisfying $\nabla\alpha=\omega-p^{-3}F_\sigma(\sigma^*\omega)$.
+We work on $X=S_\rho$ and on its cover $S'_\rho$, and write $V$ for the symmetric square of the relative cohomology of $E_\rho$. The lift $\sigma(t)=t^p$ extends to $S_\rho$ by $\rho\mapsto\sqrt{a(t^p)}$, an overconvergent function because $a(t^p)/a(t)^p\in1+p\Rp$, and then uniquely to the finite \'etale cover $S'_\rho$. By the preceding paragraph, the syntomic realization of $\mathcal X$ is a pair $(\mathsf a,\Omega)$ satisfying $\nabla\mathsf a=\Omega-p^{-3}F_\sigma(\sigma^*\Omega)$.
 
-\emph{De Rham components.} The syntomic realization maps to the de Rham realization, which is compatible with pullback. By Lemma~\ref{lem:dR}, $\omega=a_\dR$.
+\emph{De Rham components.} The syntomic realization maps to the de Rham realization, which is compatible with pullback. By Lemma~\ref{lem:dR}, $\Omega=a_\dR$.
 
-\emph{Rigid components.} By Lemma~\ref{lem:xi} and~\eqref{eq:Jrel}, the pair $(a_\rig,a_\dR)$ satisfies the same equation, with $F_\sigma$ given by Proposition~\ref{prop:crys}. So $\alpha-a_\rig$ is an overconvergent horizontal section of $V$. The proof of Lemma~\ref{lem:nohor} applies on $S_\rho$ and on $S'_\rho$: near a cusp above $t=0$ one uses a local parameter $t^{1/e}$ in place of $t$, and supersingular fibres exist over $S'_\rho$ as over $S$. Hence $\alpha=a_\rig$.
+\emph{Rigid components.} By Lemma~\ref{lem:xi} and~\eqref{eq:Jrel}, the pair $(a_\rig,a_\dR)$ satisfies the same equation, with $F_\sigma$ given by Proposition~\ref{prop:crys}. So $\mathsf a-a_\rig$ is an overconvergent horizontal section of $V$. The proof of Lemma~\ref{lem:nohor} applies on $S_\rho$ and on $S'_\rho$: near a cusp above $t=0$ one uses a local parameter $t^{1/e}$ in place of $t$, where $e$ is the ramification index, and supersingular fibres exist over $S'_\rho$ as over $S$. Hence $\mathsf a=a_\rig$.
 
 \emph{Descent.} The frame $e$ is invariant under $d_\rho$, and so are $a_\rig$ and $a_\dR$, which are defined on the $t$-line.
 \end{proof}
@@ -654,16 +668,16 @@ I=y(t^p),\qquad \xi_\CM=\xi(t)+p^{-3}\Phi(t)\,I .
 \]
 
 \begin{lemma}\label{lem:spec}
-The pullback of the syntomic realization of $\mathcal X$ to the CM fibre is represented by $Q(\xi_\CM)/\Lambda_\ell$, and
+The pullback of the syntomic realization of $\mathcal X$ to the CM fibre is represented by $\mathcal Q(\xi_\CM)/\Lambda_\ell$, and
 \[
 a(t)\bigl(B(\xi_\CM)_0+A(\xi_\CM)_1\bigr)=\mathcal D_{3,p}\qquad\text{in }\F_p .
 \]
 \end{lemma}
 
 \begin{proof}
-\emph{The representative.} The function $y$ converges on the disc $|u-t|\le p^{-1}$, which contains $t^p$. By~\eqref{eq:Jrel}, the row $P=Q(y)/\Lambda_\ell$ satisfies $\theta P+PM=\Lambda_\ell^{-1}(\fvec_2/a)^{\mathsf T}J=\Lambda_\ell^{-1}\fvec_0^{\mathsf T}$, so $P$ is a primitive of $a_\dR$ on the disc with $P(t)=0$. Hence the pair $\bigl(a_\rig-P+p^{-3}F_\sigma(\sigma^*P),0\bigr)$ is cohomologous on the disc to $(a_\rig,a_\dR)$ and has vanishing de Rham component. By \cite[Lemma~4.10]{BdJ}, whose proof uses only the cone structure of the syntomic complex and therefore applies with coefficients, the pullback to the point $t$ is represented by the value of its rigid component at $t$. Since $P(t)=0$ and $p^{-3}F_\sigma(\sigma^*P)(t)=p^{-3}\,Q\bigl(\Phi(t)\,y(t^p)\bigr)/\Lambda_\ell$ by Proposition~\ref{prop:crys}, this value is $Q(\xi(t)+p^{-3}\Phi(t)I)/\Lambda_\ell=Q(\xi_\CM)/\Lambda_\ell$.
+\emph{The representative.} The function $y$ converges on the disc $|u-t|\le p^{-1}$, which contains $t^p$. By~\eqref{eq:Jrel}, the row $P=\mathcal Q(y)/\Lambda_\ell$ satisfies $\theta P+PM=\Lambda_\ell^{-1}(\fvec_2/a)^{\mathsf T}J=\Lambda_\ell^{-1}\fvec_0^{\mathsf T}$, so $P$ is a primitive of $a_\dR$ on the disc with $P(t)=0$. Hence the pair $\bigl(a_\rig-P+p^{-3}F_\sigma(\sigma^*P),0\bigr)$ is cohomologous on the disc to $(a_\rig,a_\dR)$ and has vanishing de Rham component. By \cite[Lemma~4.10]{BdJ}, whose proof uses only the cone structure of the syntomic complex and therefore applies with coefficients, the pullback to the point $t$ is represented by the value of its rigid component at $t$. Since $P(t)=0$ and $p^{-3}F_\sigma(\sigma^*P)(t)=p^{-3}\,\mathcal Q\bigl(\Phi(t)\,y(t^p)\bigr)/\Lambda_\ell$ by Proposition~\ref{prop:crys}, this value is $\mathcal Q(\xi(t)+p^{-3}\Phi(t)I)/\Lambda_\ell=\mathcal Q(\xi_\CM)/\Lambda_\ell$.
 
-\emph{The vector $I$.} Put $\Delta_p=\log(t^p/t)=pq_p+O(p^2)$. Expanding $y$ in powers of $\log(u/t)$ gives $I=\sum_{k\ge1}\frac{\Delta_p^k}{k!}\,y^{(k)}$, where $y^{(1)}=\fvec_2/a$ and $y^{(k+1)}=My^{(k)}+\theta y^{(k)}$. The first three of these vectors begin $(0,0,a^{-1})$, $(0,a^{-1},*)$ and $(a^{-1},*,*)$, so
+\emph{The vector $I$.} Put $\Delta_p=\log(t^p/t)=pq_p+O(p^2)$. Expanding $y(u)$ in powers of $\log(u/t)$ gives $I=\sum_{k\ge1}\frac{\Delta_p^k}{k!}\,y^{(k)}$, where $y^{(1)}=\fvec_2/a$ and $y^{(k+1)}=My^{(k)}+\theta y^{(k)}$. The first three of these vectors begin, with $*$ denoting entries that do not matter, $(0,0,a^{-1})$, $(0,a^{-1},*)$ and $(a^{-1},*,*)$, so
 \[
 I_2=\frac{\Delta_p}{a}+O(p^2),\qquad I_1=\frac{\Delta_p^2}{2a}+O(p^3),\qquad I_0=\frac{\Delta_p^3}{6a}+O(p^4).
 \]
@@ -684,42 +698,42 @@ evaluated at $t$. By Lemma~\ref{lem:xi}, and since $a(t^p)\equiv a(t)$, also $a\
 \section{The global comparison}\label{sec:global}
 
 \subsection{The specialized class and the CM pairing}
-Let $H=\Q(\sqrt{D_\chi},\sqrt{D_{\rm real}})$, or $\Q(\sqrt{D_\chi})$ if $D_{\rm real}=1$, and let $E=E_{\rho_z}$, $\pi\colon E\to\operatorname{Spec}H$ and $\gamma_\alpha\colon E\to E\times E$, $P\mapsto(P,\alpha P)$. Specialize $\mathcal X$ to $E\times E$, and apply $\gamma_\alpha^*$ followed by $\pi_*$:
+Let $H=\Q(\sqrt{D_\chi},\sqrt{D_{\rm real}})$, or $\Q(\sqrt{D_\chi})$ if $D_{\rm real}=1$, and let $E=E_{\rho_z}$, regarded over $H$. Let $\pi\colon E\to\operatorname{Spec}H$ be the structure map and $\gamma_\alpha\colon E\to E\times E$, $P\mapsto(P,\alpha P)$, the graph of $\alpha$. Specialize $\mathcal X$ to $E\times E$, and apply $\gamma_\alpha^*$ followed by $\pi_*$:
 \[
 \beta=\pi_*\gamma_\alpha^*\bigl(\mathcal X|_{E\times E}\bigr)\in H^1_{\rm mot}(H,\Q(2))=K_3^{(2)}(H)_\Q .
 \]
-Realization functors commute with pullbacks. For the proper pushforward $\pi_*$ the syntomic realization commutes as well: rigid syntomic cohomology is represented by a motivic ring spectrum \cite[Proposition~3.5.2]{DM}, and for such spectra the regulator commutes with Gysin maps of projective morphisms \cite[Theorem~2.1.6(4)]{DM}. The same holds for the Beilinson regulator to Deligne cohomology \cite{Bur02}. On realizations, $\gamma_\alpha^*(v\otimes w)=v\cup\alpha^*w$ by the K\"unneth formula, and $\pi_*$ is the trace, so on symmetric tensors the composite is the functional
+Realization functors commute with pullbacks. For the proper pushforward $\pi_*$ the syntomic realization commutes as well: rigid syntomic cohomology is represented by a motivic ring spectrum \cite[Proposition~3.5.2]{DM}, and for such spectra the regulator commutes with Gysin maps of projective morphisms \cite[Theorem~2.1.6(4)]{DM}. The same holds for the Beilinson regulator to Deligne cohomology \cite{Bur02}. On realizations, $\gamma_\alpha^*(v\otimes v')=v\cup\alpha^*v'$ by the K\"unneth formula, and $\pi_*$ is the trace, so on symmetric tensors the composite is the functional
 \[
-b_\alpha(v\otimes w)=\langle\alpha^*v,w\rangle,
+b_\alpha(v\otimes v')=\langle\alpha^*v,v'\rangle,
 \]
 where $\langle\ ,\ \rangle$ is the cup-product pairing on $H^1$.
 
-We normalize the pairing by $\langle\omega,\nabla_\theta\omega\rangle=-1/\rho_z$, which corresponds to $\langle w,\nabla_{q\,d/dq}w\rangle=-1$ on the Tate curve via $\omega=F_0^{1/2}w$ and $\theta=(F_0\rho)^{-1}q\,d/dq$. The opposite convention changes the sign of $b_\alpha$, and hence of both sides of every identity below. Write $\nabla_\theta\omega=\nu-\frac B{2A}\omega$, with $\nu$ as in the proof of Lemma~\ref{lem:CMline}. Since $\langle\omega,\omega\rangle=0$, $\alpha^*\omega=\kappa\omega$ and $\alpha^*\nu=-\kappa\nu$,
+We normalize the pairing by $\langle\omega,\nabla_\theta\omega\rangle=-1/\rho_z$, which corresponds to $\langle\omega_{\rm can},\nabla_{q\,d/dq}\omega_{\rm can}\rangle=-1$ on the Tate curve via $\omega=F_0^{1/2}\omega_{\rm can}$ and $\theta=(F_0\rho)^{-1}q\,d/dq$. The opposite convention changes the sign of $b_\alpha$, and hence of both sides of every identity below. Write $\nabla_\theta\omega=\nu-\frac B{2A}\omega$, with $\nu$ as in the proof of Lemma~\ref{lem:CMline}. Since $\langle\omega,\omega\rangle=0$, $\alpha^*\omega=\kappa\omega$ and $\alpha^*\nu=-\kappa\nu$,
 \[
 b_\alpha(e_0)=\kappa\langle\omega,\omega\rangle=0,\qquad
 b_\alpha(e_1)=\kappa\langle\omega,\nabla_\theta\omega\rangle+\langle\alpha^*\nabla_\theta\omega,\omega\rangle=2\kappa\langle\omega,\nu\rangle=-\frac{2\kappa}{\rho_z}.
 \]
-Differentiating $e_1$ and using~\eqref{eq:period2} gives $b_\alpha(e_2)=\bigl(\frac{Nt}{2a}-\frac BA\bigr)b_\alpha(e_1)$. Since the middle and last entries of $Q(\xi)$ are $-\frac N2t\,\xi_0-a\,\xi_1$ and $a\,\xi_0$, we obtain
+Differentiating $e_1$ and using~\eqref{eq:period2} gives $b_\alpha(e_2)=\bigl(\frac{Nt}{2a}-\frac BA\bigr)b_\alpha(e_1)$. Since the middle and last entries of $\mathcal Q(\xi)$ are $-\frac N2t\,\xi_0-a\,\xi_1$ and $a\,\xi_0$, we obtain
 \begin{equation}\label{eq:bQ}
-b_\alpha\Bigl(\frac{Q(\xi_\CM)}{\Lambda_\ell}\Bigr)=\frac{2\kappa\,a}{\Lambda_\ell A\,\rho_z}\bigl(B(\xi_\CM)_0+A(\xi_\CM)_1\bigr)\equiv\frac{2\kappa\,\rho_z}{\Lambda_\ell A}\cdot\frac{\mathcal D_{3,p}}{a(t)}\pmod p,
+b_\alpha\Bigl(\frac{\mathcal Q(\xi_\CM)}{\Lambda_\ell}\Bigr)=\frac{2\kappa\,a}{\Lambda_\ell A\,\rho_z}\bigl(B(\xi_\CM)_0+A(\xi_\CM)_1\bigr)\equiv\frac{2\kappa\,\rho_z}{\Lambda_\ell A}\cdot\frac{\mathcal D_{3,p}}{a(t)}\pmod p,
 \end{equation}
 by Lemma~\ref{lem:spec} and $\rho_z^2=a(t)$.
 
 \subsection{Normalization of the regulators}\label{subsec:norm}
-We use the Beilinson regulator $\mathrm{reg}_\infty$ to Deligne cohomology \cite{Bei85,Bur02} for complex embeddings, and the syntomic regulator $\mathrm{reg}_p$ in the normalization of \cite{BdJ}, for which the regulator of a Bloch element $[u]_2$ is Coleman's dilogarithm $\Li_{2,p}(u)$ \cite[Theorem~1.12 and Proposition~7.14]{BdJ}. The realizations of the Eisenstein classes are those of \cite{KLZ}. These conventions are consistent with one another up to an overall sign, which depends on the normalization of the regulator maps and on the identification of $v^{[0,2]}$ in the homology of \cite{KLZ} with $w^{[2]}$ in cohomology \cite[Remark~4.16]{BBdJR}. We write $\varepsilon\in\{\pm1\}$ for the product of these signs. It depends neither on the series nor on $p$, and it is determined in Section~\ref{sec:endpoint}.
+For an embedding $\iota\colon H\to\C$ we use the Beilinson regulator $\mathrm{reg}_\iota\colon K_3^{(2)}(H)_\Q\to i\mathbb R$ to Deligne cohomology \cite{Bei85,Bur02}. For an embedding of $H$ in $\bar\Q_p$, which lands in the unramified extension $H\otimes_\Q\Q_p$ (or a factor of it), we use the syntomic regulator $\mathrm{reg}_p$ in the normalization of \cite{BdJ}, for which the regulator of a Bloch element $[u]_2$ is Coleman's $p$-adic dilogarithm $\Li_{2,p}(u)$ \cite[Theorem~1.12 and Proposition~7.14]{BdJ}. The realizations of the Eisenstein classes are those of \cite{KLZ}. These conventions are consistent with one another up to an overall sign, which depends on the normalization of the regulator maps and on the identification of $v^{[0,2]}$ in the homology of \cite{KLZ} with $\omega_{\rm can}^{[2]}$ in cohomology \cite[Remark~4.16]{BBdJR}. We write $\varepsilon\in\{\pm1\}$ for the product of these signs. It depends neither on the series nor on $p$, and it is determined in Section~\ref{sec:endpoint}.
 
 \subsection{Complex regulators}
-By Lemma~\ref{lem:dR} and $b_\alpha(w\,\eta_\infty)=-2\kappa$ (the same computation as for $b_\alpha(e_1)$), the complex regulator of $\beta$ at the embedding of $H$ in $\C$ that sends $\rho_z$ to the positive square root and $\kappa$ to $i\sqrt{|D|}$ is
+Let $\iota\colon H\to\C$ be the embedding that sends $\rho_z$ to the positive square root and $\kappa$ to $i\sqrt{|D|}$. By Lemma~\ref{lem:dR} and $b_\alpha(\omega_{\rm can}\,\eta_\infty)=-2\kappa$ (the same computation as for $b_\alpha(e_1)$),
 \[
-\mathrm{reg}_\infty(\beta)=2\kappa\,D_\ell(\tau_0),
+\mathrm{reg}_\iota(\beta)=2\kappa\,D_\ell(\tau_0),
 \]
-up to the sign $\varepsilon$. The other embeddings differ from this one by an element $g$ of $\mathrm{Gal}(H/\Q)$, and the regulator of $\beta$ at the embedding $\iota\circ g$ is the regulator, at $\iota$, of the class built by the same construction from the conjugate data $(g(\rho_z),g(\kappa))$. Since $\rho_z\in\Q(\sqrt{D_{\rm real}})$ and $\kappa\in\Q(\sqrt{D_\chi}\sqrt{D_{\rm real}})$, there are three cases.
+up to the sign $\varepsilon$. The other embeddings are $\iota\circ g$ with $g$ in the Galois group $\mathrm{Gal}(H/\Q)$, and the regulator of $\beta$ at the embedding $\iota\circ g$ is the regulator, at $\iota$, of the class built by the same construction from the conjugate data $(g(\rho_z),g(\kappa))$. Since $\rho_z\in\Q(\sqrt{D_{\rm real}})$ and $\kappa\in\Q(\sqrt{D_\chi}\sqrt{D_{\rm real}})$, there are three cases.
 \begin{enumerate}
 \item If $g$ fixes $\sqrt{D_\chi}$ and moves $\sqrt{D_{\rm real}}$, then $g(\rho_z)=-\rho_z$ and $g(\kappa)=-\kappa$. The fibre $E_{-\rho_z}$ corresponds to the Fricke image $-1/(\ell\tau_0)$. Since $\G$ is invariant under $SL_2(\Z)$, $D_\ell(-1/(\ell\tau))=\G(-1/\tau)-\G(-1/(\ell\tau))=\G(\tau)-\G(\ell\tau)=-D_\ell(\tau)$. The regulator is $2(-\kappa)(-D_\ell(\tau_0))=2\kappa D_\ell(\tau_0)$.
 \item If $g$ moves $\sqrt{D_\chi}$ and fixes $\sqrt{D_{\rm real}}$, then $g(\kappa)=-\kappa$ and $\rho_z$ is fixed. The CM point becomes $-\bar\tau_0$, and $D_\ell(-\bar\tau)=D_\ell(\tau)$ because $|m-n\bar\tau|=|m-n\tau|$. The regulator is $-2\kappa D_\ell(\tau_0)$.
 \item If $g$ moves both, the two previous cases combine, and the regulator is $-2\kappa D_\ell(\tau_0)$.
 \end{enumerate}
-In each case the regulator at $\iota\circ g$ equals $\chi'(g)\cdot2\kappa D_\ell(\tau_0)$, where $\chi'(g)=\pm1$ according as $g$ fixes or moves $\sqrt{D_\chi}$.
+In each case $\mathrm{reg}_{\iota\circ g}(\beta)$ equals $\chi'(g)\cdot2\kappa D_\ell(\tau_0)$, where $\chi'(g)=\pm1$ according as $g$ fixes or moves $\sqrt{D_\chi}$.
 
 \subsection{The genus identity}
 For a primitive positive definite form $Q$ of discriminant $\Delta$, let
@@ -729,13 +743,13 @@ Z(Q;s)=\sum_{(m,n)\ne(0,0)}Q(m,n)^{-s}.
 \begin{equation}\label{eq:GZ}
 \G(\tau)=\frac{|\Delta|}{16\pi^2}\,Z(Q;2).
 \end{equation}
-Primitive forms of discriminant $\Delta$ correspond to classes of invertible ideals of the order $\mathcal O_\Delta$ of discriminant $\Delta$, and the integers represented by a form are the norms of the ideals in its class \cite[Theorem~7.7]{Cox13}. Hence $Z(Q;s)=w_\Delta\sum_{\mathfrak a}N\mathfrak a^{-s}$, where $\mathfrak a$ runs over the integral invertible ideals in the class of $Q$ and $w_\Delta$ is the number of units of $\mathcal O_\Delta$. Write $\Delta=d_1d_2f_0^2$ with fundamental discriminants $d_1,d_2$ (one of which may be $1$), and let $\chi^{(\Delta)}_{d_1,d_2}$ be the associated genus character of $\mathcal O_\Delta$; on an ideal of norm $n$ prime to $d_1$ its value is $\chi_{d_1}(n)$. By the theorem of Kaneko and Mizuno \cite{KM20} (see also \cite[Theorem~4.3]{Ibu23}),
+Here $Q(m,n)=Q_1m^2+Q_2mn+Q_3n^2$. Primitive forms of discriminant $\Delta$ correspond to classes of invertible ideals of the order $\mathcal O_\Delta$ of discriminant $\Delta$ in $\Q(\sqrt\Delta)$, and the integers represented by a form are the norms of the ideals in its class \cite[Theorem~7.7]{Cox13}. Hence $Z(Q;s)=w_\Delta\sum_{\mathfrak a}N\mathfrak a^{-s}$, where $\mathfrak a$ runs over the integral invertible ideals in the class of $Q$, $N\mathfrak a$ is the norm, and $w_\Delta$ is the number of units of $\mathcal O_\Delta$. Write $\Delta=d_1d_2\mathfrak f^2$ with fundamental discriminants $d_1,d_2$ (one of which may be $1$), and let $\chi^{(\Delta)}_{d_1,d_2}$ be the associated genus character of $\mathcal O_\Delta$; on an ideal of norm $n$ prime to $d_1$ its value is $\chi_{d_1}(n)$. By the theorem of Kaneko and Mizuno \cite{KM20} (see also \cite[Theorem~4.3]{Ibu23}),
 \begin{equation}\label{eq:KM}
-\sum_{\mathfrak a}\frac{\chi^{(\Delta)}_{d_1,d_2}(\mathfrak a)}{N\mathfrak a^{s}}=L(s,\chi_{d_1})\,L(s,\chi_{d_2})\prod_{q\mid f_0}\mathcal E_q(s),
+\sum_{\mathfrak a}\frac{\chi^{(\Delta)}_{d_1,d_2}(\mathfrak a)}{N\mathfrak a^{s}}=L(s,\chi_{d_1})\,L(s,\chi_{d_2})\prod_{l\mid\mathfrak f}\mathcal E_l(s),
 \end{equation}
-where $m_q=v_q(f_0)$ and
+where, for a prime $l$ dividing $\mathfrak f$ and $m_l=v_l(\mathfrak f)$,
 \[
-\mathcal E_q(s)=\frac{(1-\chi_{d_1}(q)q^{-s})(1-\chi_{d_2}(q)q^{-s})-q^{m_q(1-2s)-1}(q^{1-s}-\chi_{d_1}(q))(q^{1-s}-\chi_{d_2}(q))}{1-q^{1-2s}} .
+\mathcal E_l(s)=\frac{(1-\chi_{d_1}(l)l^{-s})(1-\chi_{d_2}(l)l^{-s})-l^{m_l(1-2s)-1}(l^{1-s}-\chi_{d_1}(l))(l^{1-s}-\chi_{d_2}(l))}{1-l^{1-2s}} .
 \]
 The sum is over all integral invertible ideals of $\mathcal O_\Delta$.
 
@@ -748,17 +762,23 @@ with the tabulated rational number $W$, where $L(2,\chi_{\rm real})=\zeta(2)$ if
 \end{lemma}
 
 \begin{proof}
-\emph{Two classes.} In the $18$ rows other than Rows 5, 15 and 16, the discriminant $D$ has class number two, $Q_{\ell\tau_0}$ is the principal form and $Q_{\tau_0}$ the other one, and $w_D=2$. Take $d_1=D_\chi$ and $d_2=D_{\rm real}$, so that $D=d_1d_2f_0^2$ with $f_0=1$, except $f_0=2$ in Row~8. The genus character is $1$ on the principal class and $-1$ on the other: $Q_{\tau_0}$ represents an integer $n$ prime to $D$ with $\chi_{D_\chi}(n)=-1$, namely $n=3,7,5,11,5,7,17,5,7,3,5,5,7,7,11,13,31,19$ in Rows $1,2,3,4,6,7,8,9,10,11,12,13,14,17,18,19,20,21$. By~\eqref{eq:GZ} and~\eqref{eq:KM},
+\emph{Two classes.} In the $18$ rows other than Rows 5, 15 and 16, the discriminant $D$ has class number two, $Q_{\ell\tau_0}$ is the principal form and $Q_{\tau_0}$ the other one, and $w_D=2$. Take $d_1=D_\chi$ and $d_2=D_{\rm real}$, so that $D=d_1d_2\mathfrak f^2$ with $\mathfrak f$ as in Section~\ref{sec:families}. The genus character is $1$ on the principal class and $-1$ on the other: $Q_{\tau_0}$ represents an integer $n$ prime to $D$ with $\chi_{D_\chi}(n)=-1$, namely
+\[
+\begin{array}{c|cccccccccccccccccc}
+\text{Row}&1&2&3&4&6&7&8&9&10&11&12&13&14&17&18&19&20&21\\\hline
+n&3&7&5&11&5&7&17&5&7&3&5&5&7&7&11&13&31&19
+\end{array}
+\] By~\eqref{eq:GZ} and~\eqref{eq:KM},
 \[
 D_\ell(\tau_0)=\frac{|D|}{16\pi^2}\bigl(Z(Q_{\ell\tau_0};2)-Z(Q_{\tau_0};2)\bigr)=\frac{|D|}{8\pi^2}\,L(2,\chi)L(2,\chi_{\rm real})\,\mathcal E,
 \]
-where $\mathcal E$ is the product in~\eqref{eq:KM} at $s=2$. So $W=|D|\mathcal E/8$. For $f_0=1$, $\mathcal E=1$ and $W=|D|/8$. In Row~8, $D=-60$, $d_1=-3$, $d_2=5$, $q=2$, $m_2=1$, and
+where $\mathcal E$ is the product in~\eqref{eq:KM} at $s=2$, and $\zeta$ denotes the Riemann zeta function below. So $W=|D|\mathcal E/8$. For $\mathfrak f=1$, $\mathcal E=1$ and $W=|D|/8$. In Row~8, $D=-60$, $d_1=-3$, $d_2=5$, $\mathfrak f=2$, $l=2$, $m_2=1$, and
 \[
 \mathcal E=\frac{(1+\frac14)(1+\frac14)-\frac18(\frac12+1)(\frac12+1)}{1-\frac18}=\frac{13}8,
 \]
 so $W=\frac{60}8\cdot\frac{13}8=\frac{195}{16}$.
 
-\emph{One class.} In Rows 5, 15 and 16, $\tau_0$ and $\ell\tau_0$ are roots of the principal forms of discriminants $D_1$ and $D_2=\ell^2D_1$, which are $(-3,-27)$, $(-4,-16)$ and $(-7,-28)$, each of class number one, in the field $K$ with $\chi_K=\chi$. Take $d_1=1$ and $d_2=d_K$; then the genus character is trivial, and~\eqref{eq:KM} gives $Z(Q;2)=w_\Delta\,\zeta(2)L(2,\chi)\,\mathcal E_\Delta$. The values of $w_\Delta\mathcal E_\Delta$ are $6$ and $\frac{50}{27}$ for $\Delta=-3,-27$, then $4$ and $\frac74$ for $-4,-16$, and $2$ and $\frac54$ for $-7,-28$. By~\eqref{eq:GZ},
+\emph{One class.} In Rows 5, 15 and 16, $\tau_0$ and $\ell\tau_0$ are roots of the principal forms of discriminants $D_1$ and $D_2=\ell^2D_1$, which are $(-3,-27)$, $(-4,-16)$ and $(-7,-28)$, each of class number one, in the field $K$ with $\chi_K=\chi$. Take $d_1=1$ and $d_2=d_K$, the discriminant of $K$; then the genus character is trivial, and~\eqref{eq:KM} gives $Z(Q;2)=w_\Delta\,\zeta(2)L(2,\chi)\,\mathcal E_\Delta$, where $\zeta$ is the Riemann zeta function and $\mathcal E_\Delta$ is the product in~\eqref{eq:KM} at $s=2$. The values of $w_\Delta\mathcal E_\Delta$ are $6$ and $\frac{50}{27}$ for $\Delta=-3,-27$, then $4$ and $\frac74$ for $-4,-16$, and $2$ and $\frac54$ for $-7,-28$. By~\eqref{eq:GZ},
 \[
 W=\frac{|D_2|\,w_{D_2}\mathcal E_{D_2}-|D_1|\,w_{D_1}\mathcal E_{D_1}}{16},
 \]
@@ -770,11 +790,11 @@ Let $f$ be the conductor of $\chi$, let $\zeta=e^{2\pi i/f}$, and let $G(\chi)=\
 \[
 c_\chi=\frac12\sum_{a\bmod f}\chi(a)\,[\zeta^a]_2\in K_3^{(2)}(\Q(\zeta))_\Q .
 \]
-Each Bloch symbol $[\zeta^a]_2$ is a cycle, since $\zeta^a$ is torsion \cite{Zag91}. The element $c_\chi$ lies in the $\chi$-eigenspace, so it descends to $\Q(\sqrt{D_\chi})$; let $c_H$ be its image in $K_3^{(2)}(H)_\Q$. Its complex regulator is \cite{Zag91,Blo00}
+Each Bloch symbol $[\zeta^a]_2$ defines an element of $K_3^{(2)}(\Q(\zeta))_\Q$ because $\zeta^a$ is a root of unity \cite{Zag91}. The element $c_\chi$ lies in the $\chi$-eigenspace, so it descends to $\Q(\sqrt{D_\chi})$; let $c_H$ be its image in $K_3^{(2)}(H)_\Q$. At $\iota$ its regulator is \cite{Zag91,Blo00}
 \[
-\mathrm{reg}_\infty(c_H)=\frac12\sum_a\chi(a)P_2(\zeta^a)=\frac12G(\chi)L(2,\chi),\qquad P_2(X)=i\sum_{n\ge1}\frac{\operatorname{Im}(X^n)}{n^2}\ \ (|X|=1),
+\mathrm{reg}_\iota(c_H)=\frac12\sum_a\chi(a)P_2(\zeta^a)=\frac12G(\chi)L(2,\chi),\qquad P_2(X)=i\sum_{n\ge1}\frac{\operatorname{Im}(X^n)}{n^2}\ \ (|X|=1),
 \]
-where the last step is the Fourier expansion of $\chi$. At the embedding $\iota\circ g$ it is $\chi'(g)\cdot\frac12G(\chi)L(2,\chi)$.
+where $\operatorname{Im}$ denotes the imaginary part and the last step is the Fourier expansion of $\chi$. At the embedding $\iota\circ g$ it is $\chi'(g)\cdot\frac12G(\chi)L(2,\chi)$.
 
 \begin{proposition}\label{prop:K}
 $\beta=m\,c_H$ in $K_3^{(2)}(H)_\Q$, up to the sign $\varepsilon$, with
@@ -787,14 +807,14 @@ m=\frac{4\kappa\,D_\ell(\tau_0)}{G(\chi)\,L(2,\chi)}\in\Q .
 By Lemma~\ref{lem:genus},
 \[
 m=4\,\frac{\kappa}{G(\chi)}\,W\,\frac{L(2,\chi_{\rm real})}{\pi^2}.
-\] Here $\kappa/G(\chi)=\sqrt{|D|/|D_\chi|}=f_0\sqrt{D_{\rm real}}$, and $\sqrt{D_{\rm real}}\,L(2,\chi_{\rm real})/\pi^2$ is rational, by the functional equation together with the formula $L(-1,\chi_{\rm real})=-B_{2,\chi_{\rm real}}/2$ \cite[Theorem~4.2]{Was97} (for $D_{\rm real}=1$, $L(2,\chi_{\rm real})/\pi^2=\frac16$). So $m\in\Q$. By the previous two subsections, the regulators of $\beta$ and $m\,c_H$ agree at every complex embedding of $H$. By Borel's theorem \cite{Bor}, \cite{Bur02}, the regulator is injective on $K_3^{(2)}(H)_\Q$, which proves the claim.
+\] Here $\kappa/G(\chi)=\sqrt{|D|/|D_\chi|}=\mathfrak f\sqrt{D_{\rm real}}$, and $\sqrt{D_{\rm real}}\,L(2,\chi_{\rm real})/\pi^2$ is rational, by the functional equation together with the formula $L(-1,\chi_{\rm real})=-B_{2,\chi_{\rm real}}/2$ \cite[Theorem~4.2]{Was97} (for $D_{\rm real}=1$, $L(2,\chi_{\rm real})/\pi^2=\frac16$). So $m\in\Q$. By the previous two subsections, the regulators of $\beta$ and $m\,c_H$ agree at every complex embedding of $H$. By Borel's theorem \cite{Bor}, \cite{Bur02}, the regulator is injective on $K_3^{(2)}(H)_\Q$, which proves the claim.
 \end{proof}
 
 %======================================================================
 \section{The finite endpoint and the proof of the main theorem}\label{sec:endpoint}
 
 \begin{proposition}[finite endpoint]\label{prop:endpoint}
-Let $\Lambda_p(X)=\bigl(\sum_{n=1}^{p-1}X^n/n^2\bigr)/(1-X^p)$. Then
+Let $\Lambda_p(X)=\bigl(\sum_{n=1}^{p-1}X^n/n^2\bigr)/(1-X^p)$, and let $\Fr$ be the Frobenius automorphism of $H\otimes_\Q\Q_p$, which acts on the target of $\mathrm{reg}_p$. Then
 \[
 \begin{gathered}
 \sum_{a\bmod f}\chi(a)\Lambda_p(\zeta^a)\equiv G(\chi)\,L(3-p,\chi)\pmod p,\\
@@ -804,7 +824,7 @@ Let $\Lambda_p(X)=\bigl(\sum_{n=1}^{p-1}X^n/n^2\bigr)/(1-X^p)$. Then
 \end{proposition}
 
 \begin{proof}
-The rational function $\Li_{3-p}(X)=(X\frac d{dX})^{p-3}\frac X{1-X}$ reduces modulo $p$ to $\Lambda_p(X)$, because $n^{p-3}\equiv n^{-2}\pmod p$ for $p\nmid n$. Fourier expansion gives $\sum_a\chi(a)\Li_s(\zeta^a)=G(\chi)L(s,\chi)$ for all $s$, and at $s=3-p$ this is the first congruence. For the second, \cite[Theorem~1.12, Remark~1.13 and Proposition~7.14]{BdJ} show that $\mathrm{reg}_p([u]_2)=\Li_{2,p}(u)$, Coleman's dilogarithm, and that $(1-p^{-2}\Fr)\mathrm{reg}_p$ sends $[u]_2$ to
+The rational function $\Li_{3-p}(X)=(X\frac d{dX})^{p-3}\frac X{1-X}$ reduces modulo $p$ to $\Lambda_p(X)$, because $n^{p-3}\equiv n^{-2}\pmod p$ for $p\nmid n$. Fourier expansion gives $\sum_a\chi(a)\Li_s(\zeta^a)=G(\chi)L(s,\chi)$ for all $s$ (by analytic continuation in $s$), and at $s=3-p$ this is the first congruence. For the second, \cite[Theorem~1.12, Remark~1.13 and Proposition~7.14]{BdJ} show that $\mathrm{reg}_p([u]_2)=\Li_{2,p}(u)$, Coleman's dilogarithm, and that $(1-p^{-2}\Fr)\mathrm{reg}_p$ sends $[u]_2$ to
 \[
 \Li_2^{(p)}(u)=\Li_{2,p}(u)-p^{-2}\Li_{2,p}(u^p),
 \]
