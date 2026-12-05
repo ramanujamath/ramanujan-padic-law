@@ -872,20 +872,10 @@ Theorem~\ref{thm:main} holds for all $21$ series and all primes $5\le p<200$ not
 \end{proposition}
 
 \begin{proof}
-Both sides were computed modulo $p^4$ in exact arithmetic. The truncated sum $S_p$ is computed from the term ratio $a_{n+1}^{(s)}z^{n+1}/(a_n^{(s)}z^n)$, whose denominator $(n+1)^3$ is prime to $p$ for $n<p-1$. For $p<200$ the value $L(3-p,\chi)=-B_{p-2,\chi}/(p-2)$ is computed as a rational number from the generalized Bernoulli number, including the primes that divide the conductor of $\chi$; in all cases it is $p$-integral, and $c$ is $p$-integral for every $p$ not dividing the denominator of $z$. For $p=1103$ and $p=1123$, $L(3-p,\chi)$ is computed modulo $p$ from Bernoulli numbers modulo $p$. The code is available at the address given under Data availability.
+Both sides were computed modulo $p^4$ in exact arithmetic. The truncated sum $S_p$ is computed from the term ratio $a_{n+1}^{(s)}z^{n+1}/(a_n^{(s)}z^n)$, whose denominator $(n+1)^3$ is prime to $p$ for $n<p-1$. For $p<200$ the value $L(3-p,\chi)=-B_{p-2,\chi}/(p-2)$ is computed as a rational number from the generalized Bernoulli number, including the primes that divide the conductor of $\chi$; in all cases it is $p$-integral, and $c$ is $p$-integral for every $p$ not dividing the denominator of $z$. For $p=1103$ and $p=1123$, $L(3-p,\chi)$ is computed modulo $p$ from Bernoulli numbers modulo $p$. The code is available at \url{https://github.com/ramanujamath/ramanujan-padic-law}.
 \end{proof}
 
 Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes the proof of Theorem~\ref{thm:main}.
-
-\section*{Statements and declarations}
-\noindent\textbf{Funding.} The author received no financial support for this work.
-
-\noindent\textbf{Competing interests.} The author declares no competing interests.
-
-\noindent\textbf{Data availability.} The computations of Section~\ref{sec:small}, and numerical checks of the intermediate statements, are available at \url{https://github.com/ramanujamath/ramanujan-padic-law}.
-
-\noindent\textbf{Use of generative AI.} Generative AI tools assisted with the development and checking of mathematical arguments, computational verification, and preparation of the manuscript. The author is responsible for the final content.
-
 
 \begin{thebibliography}{99}
 \bibitem{Ban02} K.~Bannai, Syntomic cohomology as a $p$-adic absolute Hodge cohomology, \emph{Math. Z.} \textbf{242} (2002), 443--480.
