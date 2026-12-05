@@ -38,7 +38,8 @@ For the 1103 series this gives c = −5/1089 (Zhao's constant). For (42n+5)/64�
 
 | Path | Contents |
 |---|---|
-| `paper/all21.tex`, `paper/all21.pdf` | Manuscript: the law, the input table for levels 2, 3 and 4, and the status |
+| `manuscript/main.tex`, `manuscript/main.pdf` | **Self-contained manuscript** (16 pp.): full proof for all 21 series, independent of the unrefereed 1103 preprint |
+| `paper/all21.tex`, `paper/all21.pdf` | Working summary: the law, the input table for levels 2, 3 and 4, and the status |
 | `notes/` | Working notes: `step1_level4` (Frobenius matrix), `step2_level4` (model, Fricke, CM line), `step3_level4` (Eisenstein normalization), `levels34` (levels 3 and 4 combined) |
 | `data/law_table.csv` | The 21 series with χ and the constant c |
 | `data/c_formula_check.csv` | The closed formula for c against the fitted constants, with D_real and W |
