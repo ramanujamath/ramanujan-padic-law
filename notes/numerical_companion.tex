@@ -1,0 +1,68 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\CM}{\mathrm{CM}}
+\begin{document}
+\title{Numerical companion to ``Ramanujan's rational series for $1/\pi$ modulo fourth powers of primes''}
+\maketitle
+This note collects numerical material that is not needed for the proofs in the paper: a worked example of the quantities of Section~4 of the paper, and the list of checks performed by \texttt{scripts/check\_manuscript.py}. Only the check \texttt{main} (Proposition~8.1 of the paper) is part of a proof. Statement numbers refer to the paper.
+
+\section{A worked example at $p=13$}\label{sec:example}
+
+This section gives the quantities of Section 4 for two series at $p=13$, so that the definitions can be tested independently. Both rows are outside the standing assumption $p>200$, but Proposition 4.2 and~(4.1) hold for them, as for every admissible $p\ge11$ we tested. All values are residues in $\F_{13}$ except $S_{13}$. The values are printed by check \texttt{example}.
+
+\emph{Row~4}, $\sum\frac{(\frac12)_n^3}{n!^3}(42n+5)\frac1{64^n}=\frac{16}\pi$: here $s=2$, $\ell=4$, $A=42$, $B=5$, $t=1/4096$, $\chi=\chi_{-4}$ and $D=-112$. Since $\chi_K(13)=\bigl(\frac{-112}{13}\bigr)=-1$, the prime $13$ is supersingular for the CM curve, and indeed the truncated period $g_0(t)=P_{13}(t)$ vanishes modulo $13$.
+
+\emph{Row~19}, $\sum\frac{(\frac12)_n(\frac14)_n(\frac34)_n}{n!^3}(280n+19)\frac1{9801^n}=\frac{18\sqrt{11}}{\pi}$: here $s=4$, $\ell=2$, $A=280$, $B=19$, $t=1/(256\cdot9801)$, $\chi=\chi_{-11}$ and $D=-88$. Since $\chi_K(13)=1$, the prime $13$ is ordinary.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Quantity & Row 4 & Row 19\\
+\midrule
+$t$, $a(t)$, $q_p$, $\sigma_p$ & $1,\ 2,\ 3,\ 12$ & $10,\ 2,\ 2,\ 12$\\
+$g_0(t),\dots,g_3(t)$ & $0,\ 0,\ 2,\ 8$ & $5,\ 3,\ 10,\ 6$\\
+$(\theta g_0)(t),\dots,(\theta g_3)(t)$ & $0,\ 1,\ 11,\ 3$ & $5,\ 10,\ 9,\ 11$\\
+$(Vg_0)(t),\dots,(Vg_3)(t)$ & $0,\ 3,\ 4,\ 10$ & $0,\ 10,\ 6,\ 9$\\
+$\mathcal D_{2,p}$, $\mathcal D_{3,p}$ & $0,\ 9$ & $0,\ 2$\\
+$S_{13}\bmod 13^4$ & $6656$ & $15132$\\
+$\chi(13)$ & $1$ & $-1$\\
+$(S_{13}-B\chi(13)\cdot13)/13^3$ & $3$ & $7$\\
+$-\beta_0t\,\mathcal D_{3,p}/a(t)$ & $-8\cdot1\cdot9/2\equiv3$ & $-24\cdot10\cdot2/2\equiv7$\\
+$L(-10,\chi)$ & $E_{10}/2=-50521/2\equiv5$ & $8$\\
+$c$, $c\,L(-10,\chi)$ & $-2,\ 3$ & $-\frac5{24},\ 7$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In both columns $Vg_0(t)=0$ and $\mathcal D_{2,p}=0$, as Proposition 4.2 predicts. The rows $(S_{13}-B\chi(13)\cdot13)/13^3$, $-\beta_0t\,\mathcal D_{3,p}/a(t)$ and $c\,L(-10,\chi)$ give three expressions for $(S_p-B\chi(p)p)/p^3$ modulo $p$. Proposition 4.2 asserts that the first two agree, and~(4.1) that the last two agree; Theorem 1.1 is the agreement of the first and the last. For Row~4, the agreement $3=3$ is Sun's congruence $S_p\equiv5p-p^3E_{p-3}$ at $p=13$.
+
+%======================================================================
+\section{Machine checks}\label{sec:checks}
+
+The script \texttt{scripts/check\_manuscript.py} in the repository listed under Data availability performs the checks below. It uses the notation of this paper ($A$ the slope, $B$ the constant term), needs only Python~3 with \texttt{sympy} and \texttt{mpmath}, and runs in about a minute. Each check prints \texttt{PASS} or \texttt{FAIL}; all of them pass. Run \texttt{python3 check\_manuscript.py} for all checks, or name individual checks as arguments.
+
+\begin{longtable}{@{}p{0.14\textwidth}p{0.25\textwidth}p{0.53\textwidth}@{}}
+\toprule
+Check & Statement & What is verified\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\texttt{ops} & (2.1), (2.2), (3.1) & Symbolically: $\theta J+M^{\mathsf T}J+JM=0$ and $\det J=a^3$; $\beta_0=N\gamma_s$; the recurrence for $r_n(v)$; $D_0F_0=0$ and~(2.2) to $O(t^{25})$; $D_vG=v^3$ to $O(t^7)$.\\
+\texttt{division} & Lemma 3.2(a) & The degree and integrality bounds for $c_{k,i}$ and $q_k$, $3\le k\le12$, all three families.\\
+\texttt{Hp} & Lemma 3.1 & $r_{mp}(pv)\equiv r_m(v)\bigl(1-\mu_s\sigma_pp^3((m+v)^3-v^3)\bigr)\pmod{p^4,\,v^4}$ for $m=1,2$ and $p\in\{5,7,11,\dots,23\}$, which tests $\mu_s$ and the absence of linear and quadratic terms modulo $p^4$.\\
+\texttt{periods} & Lemma 2.1 & All three identities for $\ell=2,3,4$, as exact $q$-series to $O(q^{30})$.\\
+\texttt{genuschar} & (2.4) & $\chi_K(p)=\chi(p)\chi_{\rm real}(p)$, all $21$ rows, all good $p<800$.\\
+\texttt{weighted} & Proposition 4.2 & $Vg_0(t)=0$, $\mathcal D_{2,p}=0$ and the congruence for $S_p$, all $21$ rows, admissible $11\le p<100$.\\
+\texttt{target} & (4.1) & $\mathcal D_{3,p}/a(t)=-c\,L(3-p,\chi)/(\beta_0t)$ in $\F_p$, all $21$ rows, admissible $11\le p<100$.\\
+\texttt{main} & Theorem 1.1, Proposition 8.1 & All $21$ rows, all $5\le p<200$ with $p\nmid\mathrm{den}(z)$; Row~20 at $p=1103$; Row~21 at $p=1123$.\\
+\texttt{numerical} & Lemma 4.1, Lemma 6.1, Theorem 1.2 & To $30$ digits: $z(\tau_0)=z$ and $\delta_\CM=-B/A$; the values $W$ of Table 3; the values $c$ of Table 1 from the formula of Theorem 1.2.\\
+\texttt{endpoint} & Proposition 7.1 & The first congruence in $\F_p[\zeta_f]$, $f\in\{3,4,7,8,11,15\}$, $17\le p<60$.\\
+\texttt{example} & Section~\ref{sec:example} & Prints the table of Section~\ref{sec:example}.\\
+\end{longtable}
+
+
+\end{document}

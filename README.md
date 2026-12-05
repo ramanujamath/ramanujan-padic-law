@@ -40,8 +40,9 @@ For the 1103 series this gives c = −5/1089 (Zhao's constant). For (42n+5)/64�
 
 | Path | Contents |
 |---|---|
-| `manuscript/main.tex`, `manuscript/main.pdf` | **Self-contained manuscript** (22 pp.): full proof for all 21 series, independent of the unrefereed 1103 preprint. Section 1.5 is a guide for the referee; Appendices A–C give the notation, a worked example at p = 13 and the list of machine checks |
-| `scripts/referee_check.py` | **One script for the referee**: one check per numbered statement of the manuscript, in its notation (about a minute) |
+| `manuscript/main.tex`, `manuscript/main.pdf` | **Manuscript** (22 pp.): full proof for all 21 series, in journal form |
+| `notes/numerical_companion.tex`, `.pdf` | Worked example at p = 13 and the list of numerical checks (not needed for the proofs) |
+| `scripts/check_manuscript.py` | One check per numbered statement of the manuscript, in its notation (about a minute); only the check `main` is part of a proof |
 | `paper/all21.tex`, `paper/all21.pdf` | Working summary: the law, the input table for levels 2, 3 and 4, and the status |
 | `notes/` | Working notes: `step1_level4` (Frobenius matrix), `step2_level4` (model, Fricke, CM line), `step3_level4` (Eisenstein normalization), `levels34` (levels 3 and 4 combined) |
 | `data/law_table.csv` | The 21 series with χ and the constant c |
@@ -56,7 +57,7 @@ Python 3 with `sympy` and `mpmath`:
 
 ```sh
 cd scripts
-python3 referee_check.py          # every check named in Appendix C of the manuscript (about a minute)
+python3 check_manuscript.py       # every check listed in notes/numerical_companion.pdf (about a minute)
 python3 check_law.py 140        # the law, all 21 series, p < 140
 python3 verify_inputs.py all    # all inputs (a few minutes)
 ```

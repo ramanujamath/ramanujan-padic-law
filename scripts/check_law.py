@@ -4,7 +4,7 @@ with a_n = (1/2)_n(1/s)_n(1-1/s)_n / n!^3, chi = chi_D the odd quadratic charact
 Checks every row of law_table.csv for primes 7 <= p < PMAX (default 140), skipping primes dividing z, A, D or c.
 L(3-p, chi_D) = -B_{p-2,chi}/(p-2), generalized Bernoulli number (B_1 = -1/2).  Pure Python + sympy.
 NOTE: in this script B is the SLOPE and A the CONSTANT TERM, the reverse of the manuscript.
-scripts/referee_check.py repeats these checks in the manuscript's notation.
+scripts/check_manuscript.py repeats these checks in the manuscript's notation.
 """
 import csv, sys, math, sympy as sp
 from fractions import Fraction as Fr

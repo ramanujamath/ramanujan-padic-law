@@ -10,7 +10,7 @@ Series are written sum (B n + A) a_n z^n with a_n = (1/2)_n (1/s)_n (1-1/s)_n / 
 Usage: python3 verify_inputs.py [weighted|cm|genus|endpoint|cformula|all]   (needs sympy, mpmath)
 
 NOTE: in this script B is the SLOPE and A the CONSTANT TERM, the reverse of the manuscript.
-scripts/referee_check.py repeats these checks in the manuscript's notation.
+scripts/check_manuscript.py repeats these checks in the manuscript's notation.
 """
 import sys, math
 from fractions import Fraction as Fr
