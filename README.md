@@ -6,10 +6,12 @@ This repository contains a mod p⁴ law for all 21 rational Ramanujan-type serie
 
 ## The law
 
-For a series Σ (Bn + A) aₙ zⁿ = C√d/π with aₙ = (½)ₙ(1/s)ₙ(1−1/s)ₙ/n!³, put S(p) = Σ_{n<p}(Bn + A) aₙ zⁿ. Then for every good prime p,
+For a series Σ (An + B) aₙ zⁿ = C√d/π with aₙ = (½)ₙ(1/s)ₙ(1−1/s)ₙ/n!³, put S(p) = Σ_{n<p}(An + B) aₙ zⁿ. Then for every prime p ≥ 5 not dividing the denominator of z,
 
-    S(p) ≡ A·χ(p)·p + c·p³·L(3−p, χ)   (mod p⁴),
-    c = −κ_ℓ · z·B·D_ℓ(τ₀) / (√(1−z) · L(2, χ)),   κ_ℓ = γ_s · 240/(ℓ²−1).
+    S(p) ≡ B·χ(p)·p + c·p³·L(3−p, χ)   (mod p⁴),
+    c = −κ_ℓ · z·A·D_ℓ(τ₀) / (√(1−z) · L(2, χ)),   κ_ℓ = γ_s · 240/(ℓ²−1).
+
+(A is the slope and B the constant term, as in the manuscript. The older scripts `check_law.py` and `verify_inputs.py` use the reverse letters.)
 
 The symbols are as follows.
 
@@ -38,7 +40,8 @@ For the 1103 series this gives c = −5/1089 (Zhao's constant). For (42n+5)/64�
 
 | Path | Contents |
 |---|---|
-| `manuscript/main.tex`, `manuscript/main.pdf` | **Self-contained manuscript** (16 pp.): full proof for all 21 series, independent of the unrefereed 1103 preprint |
+| `manuscript/main.tex`, `manuscript/main.pdf` | **Self-contained manuscript** (22 pp.): full proof for all 21 series, independent of the unrefereed 1103 preprint. Section 1.5 is a guide for the referee; Appendices A–C give the notation, a worked example at p = 13 and the list of machine checks |
+| `scripts/referee_check.py` | **One script for the referee**: one check per numbered statement of the manuscript, in its notation (about a minute) |
 | `paper/all21.tex`, `paper/all21.pdf` | Working summary: the law, the input table for levels 2, 3 and 4, and the status |
 | `notes/` | Working notes: `step1_level4` (Frobenius matrix), `step2_level4` (model, Fricke, CM line), `step3_level4` (Eisenstein normalization), `levels34` (levels 3 and 4 combined) |
 | `data/law_table.csv` | The 21 series with χ and the constant c |
@@ -53,6 +56,7 @@ Python 3 with `sympy` and `mpmath`:
 
 ```sh
 cd scripts
+python3 referee_check.py          # every check named in Appendix C of the manuscript (about a minute)
 python3 check_law.py 140        # the law, all 21 series, p < 140
 python3 verify_inputs.py all    # all inputs (a few minutes)
 ```
