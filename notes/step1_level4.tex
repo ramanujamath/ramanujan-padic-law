@@ -1,0 +1,107 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{remark}[proposition]{Remark}
+\title{Level 4, part 1: the Frobenius matrix and the weighted truncation}
+\author{Sumit Kumar Jha}
+\date{5 December 2026}
+\begin{document}
+\maketitle
+
+This note transfers Section~2 (the Frobenius matrix) and Section~3.3 (the finite correction) of the $1103$ paper to the family $\sum_n(An+B)\binom{2n}{n}^3t^n$. We write $t=z/64$, where $z$ is the Pochhammer argument. Equation numbers in parentheses refer to the $1103$ paper. The level-2 constants $256$, $(24,176,384)$, $10\sigma_p$ and $24z$ become $64$, $(8,48,96)$, $3\sigma_p$ and $8t$. Everything else in those two sections goes through word for word.
+
+\section{The deformation and the operator}
+Put $a(t)=1-64t$, $\theta=t\,d/dt$, and
+\[
+r_n(v)=\Bigl(\frac{\prod_{j=1}^{2n}(2v+j)}{\prod_{j=1}^{n}(v+j)^2}\Bigr)^3=64^n\frac{(\frac12+v)_n^3}{(1+v)_n^3},\qquad G(v,t)=\sum_{n\ge0}r_n(v)t^n,
+\]
+so that $r_n(0)=\binom{2n}{n}^3$. The recurrence $(n+v)^3r_n=8(2n+2v-1)^3r_{n-1}$ gives $D_vG=v^3$ for
+\[
+D_0=a\theta^3-96t\theta^2-48t\theta-8t,
+\]
+the replacement for~(2.2). The companion matrix and the matrix $J$ of~(2.10) become
+\[
+M(t)=\begin{pmatrix}0&1&0\\0&0&1\\ \frac{8t}{a}&\frac{48t}{a}&\frac{96t}{a}\end{pmatrix},\qquad
+J(t)=\begin{pmatrix}-16t&-32t&a\\-32t&-a&0\\a&0&0\end{pmatrix}.
+\]
+These satisfy $\theta J+M^{\mathsf T}J+JM=0$ and $\det J=a^3$. The relations~(2.11) and the invertibility argument then hold unchanged. We found $J$ by solving the linear system for a symmetric $J$ with entries of degree at most one in $t$, and checked it symbolically. The same computation reproduces the level-2 matrix of~(2.10).
+
+\section{The unit factors}
+With $h_r$, $P_r$ and $L_p$ as in~(2.4), put
+\[
+H_p(w)=\exp\bigl(3L_p(2w)-6L_p(w)\bigr).
+\]
+
+\begin{lemma}\label{lem:Hp4}
+$H_p$ is analytic on a disc of radius greater than one, its coefficients of $w$ and $w^2$ vanish, and
+\[
+H_p(w)\equiv1-3\sigma_p\,p^3w^3\pmod{p^4},\qquad r_{mp}(pv)=r_m(v)\,\frac{H_p(m+v)}{H_p(v)} .
+\]
+\end{lemma}
+
+\begin{proof}
+This is the proof of Lemma~2.1 with $(4,4)$ replaced by $(2,6)$ and an overall factor $3$. The linear terms cancel because $3\cdot2-6=0$, and $L_p$ is odd. From $L_p(w)\equiv\frac{p^2h_2}{6}(w-w^3)\pmod{p^4}$ we get $3L_p(2w)-6L_p(w)\equiv\frac{p^2h_2}{6}(-18w^3)=-3\sigma_pp^3w^3$. At level 2 the same computation gives $-60\cdot\frac{p^2h_2}{6}w^3=-10\sigma_pp^3w^3$, as in~(2.5). For the interpolation, separate the factors of $r_{mp}(pv)$ divisible by $p$. They give $r_m(v)$. The unit factors contribute $\exp\bigl(3[L_p(2m+2v)-L_p(2v)]-6[L_p(m+v)-L_p(v)]\bigr)$.
+\end{proof}
+
+Put $R_p(t)=g_3(t)-3\sigma_p\,g_0(t)$, with $g_j$ as in~(2.3).
+
+\begin{proposition}[analogue of Proposition~2.2]\label{prop:Phi4}
+The Frobenius matrix $\Phi(t)=U(t)\operatorname{diag}(1,p,p^2)U(t^p)^{-1}$ is overconvergent and invertible, and its column $j$ is divisible by $p^j$. Its first row satisfies
+\[
+(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(P_p,\,pG_1,\,p^2G_2)+p^3R_p(t)\,\frac{t^p}{a(t^p)}\,(8,48,96)\pmod{p^4}.
+\]
+\end{proposition}
+
+\begin{proof}
+The proof of Proposition~2.2 applies verbatim, with Lemma~\ref{lem:Hp4} in place of Lemma~2.1 and the reduction
+\[
+\partial^3=a(T)^{-1}D_0+\frac{T}{a(T)}\bigl(8+48\partial+96\partial^2\bigr),
+\]
+which we checked symbolically.
+\end{proof}
+
+\section{The weighted truncation}
+For a rational series of the family with CM value $t=z/64$, put $W=A\theta+B$, let $q_p$ be the Fermat quotient of $t$, and define $D_{2,p}$ as in~(3.4) and
+\[
+D_{3,p}=(Wg_3+Ag_2)(t)+q_p(Wg_2+Ag_1)(t)+\tfrac{q_p^2}{2}(Wg_1+Ag_0)(t)+\Bigl(\tfrac{q_p^3}{6}-3\sigma_p\Bigr)Wg_0(t).
+\]
+
+\begin{proposition}[analogue of Proposition~3.3]\label{prop:weighted4}
+For primes $p>7$ that do not divide $t\,a(t)\,AB$,
+\[
+S_p\equiv B\chi(p)p-\frac{8t}{a(t)}\,p^3D_{3,p}\pmod{p^4},\qquad Wg_0(t)=0,\qquad D_{2,p}=0 .
+\]
+\end{proposition}
+
+The proof of Proposition~3.3 transfers once the CM eigenline (Lemma~3.2) is available at the four level-4 CM points. The Taylor-transport entries become $\mathcal T_{10}=\frac{\Delta_p^2}{2}\frac{8t}{a}+O(p^3)$ and $\mathcal T_{20}=\Delta_p\frac{8t}{a}+O(p^2)$. For the sign of $\lambda_p$, \cite[Theorem~1]{CDLNS} is used with $d=2$ in place of $d=4$.
+
+\begin{lemma}[numerical check]
+For each of the four rational series
+\[
+(4n+1,\ z=-1),\quad (6n+1,\ z=\tfrac14),\quad (6n+1,\ z=-\tfrac18),\quad (42n+5,\ z=\tfrac1{64}),
+\]
+and every prime $11\le p<150$ not dividing $tAB$ ($31$ primes for each series), the three statements of Proposition~\ref{prop:weighted4} hold exactly. The script \texttt{check\_level4\_frobenius.py} performs the check.
+\end{lemma}
+
+The check uses only the definitions of $g_j$, $q_p$ and $\sigma_p$ and the exact value of $S_p$ modulo $p^4$. It therefore tests the two level-specific constants, the row $(8,48,96)$ through $8t/a$ and the coefficient $3\sigma_p$, together with the correctness of the analogues of Propositions~2.2 and~3.3.
+
+\section{Consistency with the Eisenstein step}
+Comparing Proposition~\ref{prop:weighted4} with the law $S_p\equiv B\chi(p)p+c\,p^3L(3-p,\chi)$ gives
+\[
+\frac{D_{3,p}}{a(t)}=-\frac{c}{8t}\,L(3-p,\chi)\quad\text{in }\mathbb F_p .
+\]
+By the companion note on Step~3, $c=-2\,zB\,D_4(\tau_0)/(\sqrt{1-z}\,L(2,\chi))$ with $z=64t$. The two notes together therefore predict
+\[
+\frac{D_{3,p}}{a(t)}=\frac{16\,B\,D_4(\tau_0)}{\sqrt{1-z}\,L(2,\chi)}\,L(3-p,\chi).
+\]
+This is the level-4 form of~(6.1), $D_{3,p}/a(z)=960A\,L(3-p,\chi)/(rs_z)$. The factor $16=240/(4^2-1)$ replaces the level-2 factor $80$, and the global comparison (Step~4) supplies the rational number $D_4(\tau_0)\sqrt{D_{\rm real}}/L(2,\chi)$.
+
+\begin{remark}
+What remains at level 4: the CM eigenline (Lemma~3.2) at the four CM points, including the explicit model with its degree-4 Fricke isogeny; the finite endpoint for $\chi_{-4}$ and $\chi_{-8}$; and the KLZ input at auxiliary full level. The analogue of the Taylor-transport bookkeeping in Lemma~4.3 is formal once these are in place.
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{CDLNS} S.~Chisholm, A.~Deines, L.~Long, G.~Nebe and H.~Swisher, \emph{$p$-adic analogues of Ramanujan type formulas for $1/\pi$}, Mathematics \textbf{1} (2013), 9--30.
+\end{thebibliography}
+\end{document}
