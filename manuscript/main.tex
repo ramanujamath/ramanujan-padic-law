@@ -144,7 +144,8 @@ Ramanujan's seventeenth series has an irrational argument involving the golden r
 Several cases of Theorem~\ref{thm:main} were known.
 \begin{itemize}
 \item Row 1, Bauer's series: Z.-W.~Sun \cite{SunIll} proved $S_p\equiv(\frac{-1}{p})p+p^3E_{p-3}\pmod{p^4}$, refining Mortenson's congruence modulo $p^3$ \cite{Mort}. Since $E_{p-3}=2L(3-p,\chi_{-4})$, this is the case $c=2$.
-\item Row 2: Sun \cite{SunE} conjectured $S_p\equiv(\frac{-1}{p})p-p^3E_{p-3}\pmod{p^4}$, and Mao and Wen \cite{MaoWen} proved it.
+\item Row 2: Sun \cite{SunE} conjectured $S_p\equiv(\frac{-1}{p})p-p^3E_{p-3}\pmod{p^4}$, and Mao and Wen \cite[Theorem~1.1]{MaoWen} proved it for $p>3$.
+\item Row 11: Mao and Wen \cite[Theorem~1.2]{MaoWen} proved $S_p\equiv3(\frac{-1}{p})p+3p^3E_{p-3}\pmod{p^4}$, a congruence of Sun. This is the case $c=6$.
 \item Row 4: Sun \cite{SunE} conjectured $S_p\equiv5(\frac{-1}{p})p-p^3E_{p-3}\pmod{p^4}$, and Hu and Mao \cite{HuMao} proved it. The half sum is Van Hamme's (K.2), proved by Osburn and Zudilin \cite{OZ}.
 \item Row 20: Zhao \cite{ZhaoMO} conjectured the case $c=-\frac5{1089}$. Z.-H.~Sun \cite{SunZH26} states the congruence modulo $p^3$ for primes with $(\frac{-58}p)=1$.
 \end{itemize}
@@ -415,7 +416,7 @@ S_p\equiv B\,\chi(p)\,p-\frac{\beta_0t}{a(t)}\,p^3D_{3,p}\pmod{p^4},\qquad Wg_0(
 \begin{proof}
 Let $\Tt=\Tt(t^p,t)$ be the Taylor transport for $\theta y=My$ from $t$ to $t^p$; both points lie in one residue disc where the connection is regular. By Lemma~\ref{lem:CMline}, the row $\bvec_0=(B,A,0)$ satisfies $\bvec_0\Phi(t)\Tt=\lambda_p\bvec_0$. With $\Delta_p=\log(t^p/t)=pq_p+O(p^2)$, the first column of $\Tt$ is $\Tt_{00}=1+O(p^3)$, $\Tt_{10}=\frac{\Delta_p^2}2\frac{\beta_0t}{a}+O(p^3)$ and $\Tt_{20}=\Delta_p\frac{\beta_0t}{a}+O(p^2)$. Put $\mathbf c=\bvec_0\Phi(t)$. The column divisibility of Proposition~\ref{prop:Phi} gives $c_1\in p\Z_p$ and $c_2\in p^2\Z_p$, and the first component of the eigen-equation then gives $c_0\in p\Z_p$, which is $Wg_0(t)=0$. Modulo $p^3$ it also gives $S_p\equiv c_0\equiv\lambda_pB$.
 
-\emph{The sign.} We apply \cite[Theorem~1]{CDLNS} with $d=s$ and $\lambda_d=z$. Its hypotheses hold: $z\in\Q$; the curve has CM; $p$ is unramified in $\Q(\sqrt{1-z})$ and prime to the discriminant of the curve; $z$ and $B/A$ are $p$-adic units; and $|z|<1$, except for Row~1. Row~1 ($z=-1$) is covered by \cite[Remark~2]{CDLNS}, and also directly by the known congruence $S_p\equiv(\frac{-1}p)p\pmod{p^3}$ of Mortenson \cite{Mort}. The theorem gives $S_p\equiv\mathrm{sgn}\cdot\bigl(\frac{1-z}{p}\bigr)Bp\pmod{p^2}$, where $\mathrm{sgn}=1$ if and only if the curve is ordinary at $p$, that is, by Deuring, if and only if $\chi_K(p)=1$. Since $\bigl(\frac{1-z}{p}\bigr)=\chi_{\rm real}(p)$, \eqref{eq:genuschar} gives $S_p\equiv\chi(p)Bp\pmod{p^2}$, hence $\lambda_p=\chi(p)p$.
+\emph{The sign.} We apply \cite[Theorem~1]{CDLNS} with $d=s$ and $\lambda_d=z$. Its hypotheses hold: $z\in\Q$; the curve has CM; $p$ is unramified in $\Q(\sqrt{1-z})$ and prime to the discriminant of the curve; $z$ and $B/A$ are $p$-adic units; and $|z|<1$, except for Row~1. Row~1 ($z=-1$) is covered by \cite[Remark~2]{CDLNS}, and also directly by Sun's theorem $S_p\equiv(\frac{-1}p)p+p^3E_{p-3}\pmod{p^4}$ \cite[Theorem~1.1]{SunIll}, which holds for every odd prime. The theorem gives $S_p\equiv\mathrm{sgn}\cdot\bigl(\frac{1-z}{p}\bigr)Bp\pmod{p^2}$, where $\mathrm{sgn}=1$ if and only if the curve is ordinary at $p$, that is, by Deuring, if and only if $\chi_K(p)=1$. Since $\bigl(\frac{1-z}{p}\bigr)=\chi_{\rm real}(p)$, \eqref{eq:genuschar} gives $S_p\equiv\chi(p)Bp\pmod{p^2}$, hence $\lambda_p=\chi(p)p$.
 
 \emph{The correction.} Proposition~\ref{prop:Phi} gives
 \[
@@ -483,7 +484,7 @@ Hence the de Rham realization equals $a_\dR$. The real-analytic realization has 
 \end{lemma}
 
 \begin{proof}
-By \cite[Proposition~4.3.3 and Remark~4.4.4]{KLZ}, the de Rham realization of $\mathrm{Eis}^k_{\mathrm{mot},b,N}$ is $-N^kF_{k+2,b}\,v^{[0,k]}\otimes dq/q$, with $F_{k+2,b}=(-1)^k\frac{\Gamma(k+2)}{(2\pi i)^{k+2}}\sum'e^{2\pi imb/N}(m\tau+n)^{-k-2}$. With $k=2$ and the factor $-1/(2N^2)$, the characters combine to $c_{\phi_\ell}$. Now split the sum by divisibility. The terms with $\ell\mid m$ give the sum at $\ell\tau$; those with $\ell\mid m,n$ give $\ell^{-4}$ times the full sum; and $\sum'(m\tau+n)^{-4}=\pi^4E_4(\tau)/45$. So
+By \cite[Proposition~4.3.3]{KLZ}, with $F_{k+2,b}$ as in \cite[Definition~4.3.1 and Remark~4.4.4]{KLZ}, the de Rham realization of $\mathrm{Eis}^k_{\mathrm{mot},b,N}$ is $-N^kF_{k+2,b}\,v^{[0,k]}\otimes dq/q$, with $F_{k+2,b}=(-1)^k\frac{\Gamma(k+2)}{(2\pi i)^{k+2}}\sum'e^{2\pi imb/N}(m\tau+n)^{-k-2}$. With $k=2$ and the factor $-1/(2N^2)$, the characters combine to $c_{\phi_\ell}$. Now split the sum by divisibility. The terms with $\ell\mid m$ give the sum at $\ell\tau$; those with $\ell\mid m,n$ give $\ell^{-4}$ times the full sum; and $\sum'(m\tau+n)^{-4}=\pi^4E_4(\tau)/45$. So
 \[
 \sum{}'\frac{c_{\phi_\ell}(m,n)}{(m\tau+n)^4}=\frac{\pi^4}{45}\bigl(\ell^2E_4(\ell\tau)-E_4(\tau)\bigr)=\frac{\pi^4(\ell^2-1)}{45}M^{(\ell)} .
 \]
@@ -495,7 +496,7 @@ After pullback to the $s$-cover, the pair $(a_\rig,a_\dR)$ represents the syntom
 \end{proposition}
 
 \begin{proof}
-We work in rigid syntomic cohomology with coefficients, as in \cite[Section~2 and Appendix~A]{BK}. The coefficient $\TSym^2H^1(\mathcal E)(3)$ has $F^0=0$. By \cite[Proposition~A.16]{BK}, a class in $H^1_{\rm syn}$ is then the same as a pair (rigid section, de Rham form in $F^{-1}$) satisfying the syntomic equation, and there are no coboundaries. Lemma~\ref{lem:xi} and Lemma~\ref{lem:dR} provide such a pair, whose de Rham component is that of $\mathcal X$. Two rigid sections with the same de Rham form differ by a horizontal section of $\Sym^2$. The monodromy is Zariski-dense in $SL_2$, so there is no such section, and the rigid component is unique. We use the Frobenius lift $t\mapsto t^p$. Syntomic cohomology does not depend on the choice of overconvergent Frobenius lift \cite{Bes00}, and the characterization of the Eisenstein class by its de Rham realization \cite[Proposition~2.9]{BK} holds on the whole modular curve, so the restriction to the ordinary locus in \cite[Theorem~5.11]{BK} is not needed.
+We work in rigid syntomic cohomology with coefficients, as in \cite[Section~2 and Appendix~A]{BK}. The coefficient $\TSym^2H^1(\mathcal E)(3)$ has $F^0=0$. By \cite[Proposition~A.16]{BK}, a class in $H^1_{\rm syn}$ is then the same as a pair (rigid section, de Rham form in $F^{-1}$) satisfying the syntomic equation, and there are no coboundaries. Lemma~\ref{lem:xi} and Lemma~\ref{lem:dR} provide such a pair, whose de Rham component is that of $\mathcal X$. Two rigid sections with the same de Rham form differ by a horizontal section of $\Sym^2$. The monodromy is Zariski-dense in $SL_2$, so there is no such section, and the rigid component is unique. We use the Frobenius lift $t\mapsto t^p$; by \cite[Definition~A.9]{BK} any overconvergent lift may be used. The resulting group does not depend on the choice: by \cite[Proposition~2.6]{BK} it is canonically isomorphic to a group defined in terms of Besser's rigid syntomic cohomology of the fibre product, and Besser's group is independent of auxiliary data \cite[Theorem~7.5]{Bes00} (as recalled in \cite[\S2]{BK}). The characterization of the Eisenstein class by its de Rham realization \cite[Proposition~2.9]{BK} holds on the whole modular curve, so the restriction to the ordinary locus in \cite[Theorem~5.11]{BK} is not needed.
 \end{proof}
 
 \subsection{Specialization at the CM point}
@@ -594,11 +595,11 @@ Let $\Lambda_p(X)=\bigl(\sum_{n=1}^{p-1}X^n/n^2\bigr)/(1-X^p)$, and let $\mathrm
 \end{proposition}
 
 \begin{proof}
-The rational function $\Li_{3-p}(X)=(X\frac d{dX})^{p-3}\frac X{1-X}$ reduces modulo $p$ to $\Lambda_p(X)$, because $n^{p-3}\equiv n^{-2}$ for $p\nmid n$. Fourier expansion gives $\sum_a\chi(a)\Li_s(\zeta^a)=G(\chi)L(s,\chi)$ for all $s$, and at $s=3-p$ this is the first congruence. By \cite[Theorem~4.14]{BBdJR}, $\mathrm{reg}_p([\xi]_2)=\Li_{2,p}(\xi)$ is Coleman's dilogarithm. Coleman's limit formula \cite{Col} gives $(1-p^{-2}\Fr)\Li_{2,p}(\xi)=\lim_k(1-\xi^{p^k})^{-1}\sum_{0<n<p^k,\,p\nmid n}\xi^n/n^2$, and each term of the sequence is $\equiv\Lambda_p(\xi)\pmod p$. Summing with $\frac12\chi(a)$ proves the second congruence. We checked the first congruence in exact arithmetic in $\F_p[\zeta_f]$ for all six conductors $f\in\{3,4,7,8,11,15\}$ and all primes $17\le p<60$.
+The rational function $\Li_{3-p}(X)=(X\frac d{dX})^{p-3}\frac X{1-X}$ reduces modulo $p$ to $\Lambda_p(X)$, because $n^{p-3}\equiv n^{-2}$ for $p\nmid n$. Fourier expansion gives $\sum_a\chi(a)\Li_s(\zeta^a)=G(\chi)L(s,\chi)$ for all $s$, and at $s=3-p$ this is the first congruence. By \cite[Theorem~1.12, Remark~1.13 and Proposition~7.14]{BdJ} (see also \cite[Theorem~4.14]{BBdJR}), $\mathrm{reg}_p([\xi]_2)=\pm\Li_{2,p}(\xi)$ is Coleman's dilogarithm, and the Gros normalization $(1-p^{-2}\Fr)\mathrm{reg}_p$ sends $[\xi]_2$ to $\Li_2^{(p)}(\xi)=\Li_{2,p}(\xi)-p^{-2}\Li_{2,p}(\xi^p)$, whose expansion at $0$ is $\sum_{p\nmid k}z^k/k^2$ \cite[Remark~1.13]{BdJ}, \cite[Th\'eor\`eme~2.22]{Gros}. The sign is fixed in \cite[Proposition~7.14]{BdJ}; in any case a sign error would change $c$ to $-c$, which the numerical verification excludes. Coleman's limit formula \cite{Col} gives $(1-p^{-2}\Fr)\Li_{2,p}(\xi)=\lim_k(1-\xi^{p^k})^{-1}\sum_{0<n<p^k,\,p\nmid n}\xi^n/n^2$, and each term of the sequence is $\equiv\Lambda_p(\xi)\pmod p$. Summing with $\frac12\chi(a)$ proves the second congruence. We checked the first congruence in exact arithmetic in $\F_p[\zeta_f]$ for all six conductors $f\in\{3,4,7,8,11,15\}$ and all primes $17\le p<60$.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
-Let $p$ be as in Section~\ref{sec:cm}. The value of the specialized class at the CM line can be computed in two ways. First, by Lemma~\ref{lem:spec} and~\eqref{eq:bQ}, it is $\frac{2\kappa s_z}{\Lambda_\ell A}\cdot\frac{D_{3,p}}{a(t)}$ modulo $p$. Second, with the field convention of \cite[Definition~4.6]{BdJ}, a class represented by $(0,x)$ corresponds to $(1-p^{-2}\Fr)^{-1}x$, so this value is $(1-p^{-2}\Fr)\mathrm{reg}_p(\beta)$. Here we use that the syntomic regulator commutes with the pullback $\gamma_\alpha^*$ and with the proper pushforward $\pi_*$ \cite{CCM}. By Propositions~\ref{prop:K} and~\ref{prop:endpoint},
+Let $p$ be as in Section~\ref{sec:cm}. The value of the specialized class at the CM line can be computed in two ways. First, by Lemma~\ref{lem:spec} and~\eqref{eq:bQ}, it is $\frac{2\kappa s_z}{\Lambda_\ell A}\cdot\frac{D_{3,p}}{a(t)}$ modulo $p$. Second, with the field convention of \cite[Definition~4.6]{BdJ}, a class represented by $(0,x)$ corresponds to $(1-p^{-2}\Fr)^{-1}x$, so this value is $(1-p^{-2}\Fr)\mathrm{reg}_p(\beta)$. Here we use that the syntomic regulator commutes with the pullback $\gamma_\alpha^*$ and with the pushforward $\pi_*$ along the smooth projective morphism $\pi$: rigid syntomic cohomology is represented by a motivic ring spectrum \cite[Proposition~3.5.2]{DM}, and for such spectra the regulator commutes with Gysin maps of projective morphisms \cite[Theorem~2.1.6(4)]{DM}. By Propositions~\ref{prop:K} and~\ref{prop:endpoint},
 \[
 (1-p^{-2}\Fr)\mathrm{reg}_p(\beta)\equiv m\cdot\tfrac12G(\chi)L(3-p,\chi)=\frac{2\kappa\,D_\ell(\tau_0)}{L(2,\chi)}\,L(3-p,\chi)\pmod p .
 \]
@@ -623,17 +624,17 @@ At $p=1103$ one has $\chi_{-8}(1103)=-1$, $L(-1100,\chi_{-8})\equiv182\pmod{1103
 %======================================================================
 \section{Comments on the inputs}\label{sec:comments}
 
-For the reader's convenience we list the results from the literature that the proof uses, together with the precise statements needed.
+For the reader's convenience we list the results from the literature that the proof uses, with the statements checked against the cited sources.
 \begin{enumerate}
-\item The rigid syntomic formalism with coefficients, and the characterization of classes with $F^0=0$ by pairs \cite[Proposition~A.16, Proposition~2.9]{BK}.
-\item Independence of rigid syntomic cohomology from the choice of overconvergent Frobenius lift, with coefficients \cite{Bes00}.
-\item The pullback formula for syntomic classes along a point not fixed by the Frobenius lift \cite[Lemma~4.10]{BdJ}.
-\item Compatibility of the syntomic regulator with Gysin maps for smooth projective morphisms \cite{CCM}.
-\item The motivic Eisenstein classes and their de Rham and real-analytic realizations \cite[Theorem~4.1.1, Propositions~4.3.3, 4.4.5, Remark~4.4.4]{KLZ}.
-\item The complex and syntomic regulators of Bloch elements of number fields \cite[Theorems~4.7, 4.14]{BBdJR}, Coleman's limit formula for $\Li_{2,p}$ \cite{Col}, and Borel's theorem \cite{Bor}.
-\item The $p$-adic congruences modulo $p^2$ of \cite[Theorem~1]{CDLNS}, used only for the sign of $\lambda_p$.
+\item Rigid syntomic cohomology with coefficients, and the description of classes with $F^0=0$ by pairs (rigid section, de Rham form): \cite[Definition~A.9, Proposition~A.16]{BK}. The characterization of the syntomic Eisenstein class by its de Rham realization on the whole modular curve: \cite[Proposition~2.9]{BK}. The identification with constant-coefficient groups: \cite[Proposition~2.6]{BK}.
+\item Independence of the auxiliary data, in particular of the Frobenius lift: Besser's construction \cite[Theorem~7.5]{Bes00}, transported to coefficients by \cite[Proposition~2.6]{BK}.
+\item The pullback of a syntomic class to a point not fixed by the Frobenius lift: \cite[Lemma~4.10]{BdJ}, whose proof uses only the cone structure of the syntomic complex. The normalization of the field regulator: \cite[Definition~4.6]{BdJ}.
+\item Compatibility of the syntomic regulator with Gysin maps of projective morphisms: \cite[Proposition~3.5.2, Theorem~2.1.6(4)]{DM}. (This statement is sometimes attributed to \cite{CCM}; by \cite[Remark~2.1.7]{DM}, the published version of \cite{CCM} does not contain it.)
+\item The motivic Eisenstein classes and their realizations: \cite[Theorem~4.1.1, Definition~4.3.1, Proposition~4.3.3, Remark~4.4.4, Proposition~4.4.5]{KLZ}.
+\item The syntomic regulator of cyclotomic elements: \cite[Theorem~1.12, Remark~1.13, Proposition~7.14]{BdJ}, extending Gros \cite{Gros}; see also \cite[Theorems~4.7, 4.14, Remark~4.16]{BBdJR}. Coleman's limit formula for $\Li_{2,p}$ \cite{Col}. Borel's theorem \cite{Bor}.
+\item The congruences modulo $p^2$ of \cite[Theorem~1]{CDLNS}, used only for the sign of $\lambda_p$.
 \end{enumerate}
-Items (2) and (4) are used in standard form, but we have not located statement numbers that cover exactly the coefficient systems used here. The identification of $v^{[0,2]}$ in the homology of \cite{KLZ} with $w^{[2]}$ in cohomology involves two dualities, so no sign arises; the final constant would detect a sign error in any case. The same points are flagged in \cite{Anon1103}. The overconvergence of the division in Proposition~\ref{prop:Phi} can also be deduced from \cite{BV-III,BV-zeta}.
+The regulator formulas in \cite{BdJ,BBdJR} are stated up to a sign that depends on normalizations (see \cite[Remark~4.16]{BBdJR}). Similarly, the identification of $v^{[0,2]}$ in the homology of \cite{KLZ} with $w^{[2]}$ in cohomology involves two dualities. A global sign error in these conventions would replace $c$ by $-c$ in Theorem~\ref{thm:main}, and the exact verification in Section~\ref{sec:small} rules this out. The overconvergence of the division in Proposition~\ref{prop:Phi} can also be deduced from \cite{BV-III,BV-zeta}.
 
 \begin{thebibliography}{99}
 \bibitem{BK} K.~Bannai and G.~Kings, $p$-adic elliptic polylogarithm, $p$-adic Eisenstein series and Katz measure, \emph{Amer. J. Math.} \textbf{132} (2010), 1609--1654.
@@ -650,12 +651,14 @@ Items (2) and (4) are used in standard form, but we have not located statement n
 \bibitem{ChanCooper} H.~H.~Chan and S.~Cooper, Rational analogues of Ramanujan's series for $1/\pi$, \emph{Math. Proc. Cambridge Philos. Soc.} \textbf{153} (2012), 361--383.
 \bibitem{CCM} B.~Chiarellotto, A.~Ciccioni and N.~Mazzari, Cycle classes and the syntomic regulator, \emph{Algebra Number Theory} \textbf{7} (2013), 533--566.
 \bibitem{CDLNS} S.~Chisholm, A.~Deines, L.~Long, G.~Nebe and H.~Swisher, $p$-adic analogues of Ramanujan type formulas for $1/\pi$, \emph{Mathematics} \textbf{1} (2013), 9--30.
+\bibitem{DM} F.~D\'eglise and N.~Mazzari, The rigid syntomic ring spectrum, \emph{J. Inst. Math. Jussieu} \textbf{14} (2015), 753--799, \url{https://doi.org/10.1017/S1474748014000152}.
+\bibitem{Gros} M.~Gros, R\'egulateurs syntomiques et valeurs de fonctions $L$ $p$-adiques II, \emph{Invent. Math.} \textbf{115} (1994), 61--79.
 \bibitem{Col} R.~F.~Coleman, Dilogarithms, regulators and $p$-adic $L$-functions, \emph{Invent. Math.} \textbf{69} (1982), 171--208.
 \bibitem{SunIll} Z.-W.~Sun, A refinement of a congruence result by van Hamme and Mortenson, \emph{Illinois J. Math.} \textbf{56} (2012), 967--979.
 \bibitem{HuMao} D.-W.~Hu and G.-S.~Mao, On an extension of a van Hamme supercongruence, \emph{Ramanujan J.} \textbf{42} (2017), 713--723.
 \bibitem{Anon1103} Anonymous, Ramanujan's 1103 supercongruence modulo fourth powers of primes, preprint (not refereed), \url{https://github.com/ramanujamath/zhao-1103-supercongruence}.
 \bibitem{KLZ} G.~Kings, D.~Loeffler and S.~L.~Zerbes, Rankin--Eisenstein classes for modular forms, \emph{Amer. J. Math.} \textbf{142} (2020), 79--138.
-\bibitem{MaoWen} G.-S.~Mao and C.-W.~Wen, Proof of two supercongruences conjectured by Z.-W. Sun, preprint, arXiv:1910.00779.
+\bibitem{MaoWen} G.-S.~Mao and C.-W.~Wen, On two supercongruences of truncated hypergeometric series ${}_4F_3$, \emph{Ramanujan J.} (2021), \url{https://doi.org/10.1007/s11139-021-00400-3}; arXiv:1910.00779.
 \bibitem{Mort} E.~Mortenson, A $p$-adic supercongruence conjecture of van Hamme, \emph{Proc. Amer. Math. Soc.} \textbf{136} (2008), 4321--4328.
 \bibitem{OZ} R.~Osburn and W.~Zudilin, On the (K.2) supercongruence of Van Hamme, \emph{J. Math. Anal. Appl.} \textbf{433} (2016), 706--711.
 \bibitem{Ram} S.~Ramanujan, Modular equations and approximations to $\pi$, \emph{Quart. J. Math.} \textbf{45} (1914), 350--372.
