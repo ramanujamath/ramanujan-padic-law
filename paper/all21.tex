@@ -154,14 +154,49 @@ The CM eigenline condition holds at all eleven points to $10$ digits, with $s(\t
 In all $18$ cases with the two-class structure, at every level, $W=|D|/8$, where $D$ is the common discriminant of $Q_{\tau_0}$ and $Q_{\ell\tau_0}$; the exception is $D=-60$, where an Euler factor at $2$ enters. Combined with $\mathcal G(\tau)=\frac{|D|}{16\pi^2}Z(Q_\tau;2)$, this is just the statement $D_\ell(\tau_0)=\frac{|D|}{16\pi^2}\cdot2L(2,\chi)L(2,\chi_{\rm real})$.
 \end{remark}
 
+
+\section{The three class-number-one cases}\label{sec:euler}
+For $7n+1$ and $65n+8$ (level $2$) and $5n+1$ (level $3$), the points $\tau_0$ and $\ell\tau_0$ give discriminants $D_1$ and $D_2=\ell^2D_1$, each of class number one, in the same field $K$. With $\mathcal G(\tau)=\frac{|D|}{16\pi^2}Z(Q_\tau;2)$ one needs $Z(Q;2)$ for the principal form of each discriminant. Splitting the lattice sums by the parity (or residue mod $3$) of the coordinates and using $Z(Q_K;s)=w_K\zeta(s)L(s,\chi_K)$ for the maximal order gives
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+$Q$ & $D$ & $Z(Q;2)/\bigl(\zeta(2)L(2,\chi_K)\bigr)$ & \\
+\midrule
+$x^2+y^2$ & $-4$ & $4$ & \\
+$x^2+4y^2$ & $-16$ & $\frac74$ & \\
+$x^2+xy+2y^2$ & $-7$ & $2$ & \\
+$x^2+7y^2$ & $-28$ & $\frac54$ & \\
+$x^2+xy+y^2$ & $-3$ & $6$ & \\
+$x^2+xy+7y^2$ & $-27$ & $\frac{50}{27}$ & \\
+\bottomrule
+\end{tabular}
+\end{center}
+All six values were identified to $30$ digits, and each follows from an elementary splitting. For example, put $T=\sum'(a^2+b^2)^{-2}=4\zeta(2)L(2,\chi_{-4})$ and split it by the parities of $(a,b)$: $EE$ for both even, $OO$ for both odd, $U$ for exactly one even. Then $EE=T/16$. The map $(a,b)\mapsto(\frac{a+b}2,\frac{a-b}2)$ gives $OO=2^{-2}U$, so $U=\frac34T$. Hence $Z(x^2+4y^2;2)$, which is the sum over $b$ even, equals $EE+\frac12U=\frac7{16}T=\frac74\zeta(2)L(2,\chi_{-4})$. The cases $D=-28$ (splitting modulo $2$) and $D=-27$ (modulo $3$) are the same computation. Hence
+\[
+D_2(i)=\tfrac{1}{16\pi^2}\bigl(16\cdot\tfrac74-4\cdot4\bigr)\zeta(2)L(2,\chi_{-4})=\tfrac34\,\zeta(2)L(2,\chi_{-4})/\pi^2,
+\]
+and in the same way $W=\frac{28\cdot\frac54-7\cdot2}{16}=\frac{21}{16}$ for $65n+8$ and $W=\frac{27\cdot\frac{50}{27}-3\cdot6}{16}=2$ for $5n+1$. These are exactly the values in the tables (with $\chi_{\rm real}$ trivial, so $L(2,\chi_{\rm real})=\zeta(2)$). For $D=-60$ the same splitting at $2$ gives $Z(Q_{15\tau})-Z(Q_\tau)=2\cdot\frac{13}{8}L(2,\chi_{-3})L(2,\chi_5)$, where the factor $\frac{13}8$ is the Euler factor at $2$ coming from the non-maximal order.
+
+\section{The sign of the Frobenius eigenvalue}\label{sec:sign}
+Lemma~3.2 of the $1103$ paper leaves $\lambda_p=\pm p$ and fixes the sign with \cite[Theorem~1]{CDLNS}. That theorem covers all three families: $d=2,3,4$ there are our $s=2,3,4$, with $\lambda_d=z$. Its hypotheses are:
+\begin{enumerate}
+\item $\mathbb Q(z)$ is totally real, which holds since $z\in\mathbb Q$;
+\item the curve $E_d(z)$ has CM, which holds at our CM points;
+\item $|z|<1$;
+\item $p$ is unramified in $\mathbb Q(\sqrt{1-z})$ and prime to the discriminant of $E_d(z)$;
+\item $z$ and $a=B/A$ are $p$-adic units.
+\end{enumerate}
+The conclusion is $S_p/A\equiv\mathrm{sgn}\cdot\bigl(\frac{1-z}{p}\bigr)p\pmod{p^2}$, with $\mathrm{sgn}=1$ exactly when $E_d(z)$ is ordinary at $p$, that is, by Deuring, when $\chi_K(p)=1$. Since $\bigl(\frac{1-z}{p}\bigr)=\chi_{\rm real}(p)$, the theorem gives $S_p\equiv A\,\chi_K(p)\chi_{\rm real}(p)\,p$. We checked that $\chi_K\chi_{\rm real}=\chi$ for all $21$ series (on all primes $<800$ away from the excluded set), so the theorem gives $\lambda_p=\chi(p)p$ in every case. Hypothesis~(3) holds for $20$ of the $21$ series. The exception is Bauer's series $4n+1$ with $z=-1$. That case is covered by \cite[Remark~2]{CDLNS}, which extends the theorem to totally real singular moduli with $|z|\ge1$. It is also covered directly by the known congruence $S_p\equiv(\frac{-1}{p})p\pmod{p^3}$ (Van Hamme's (B.2), proved by Mortenson).
+
+The excluded primes for each series are those dividing $6\,z\,AB\,d_K\,D_{\rm real}$ (for $1103$: $2,3,5,7,11,13,29,1103$). These are finitely many and are settled by direct computation, as in Appendix~A of the $1103$ paper.
+
 \section{Status}
 \begin{theorem}[conditional]\label{thm:cond}
 Assume the items of the $1103$ paper marked for checking. These are: the duality identification in its Section~4.2, the independence of the Frobenius lift with coefficients [Bes00], Gysin compatibility [CCM], and the explicit overconvergence constants. Then the argument of that paper, with the inputs (F)--(End) above, proves Conjecture~\ref{conj:law} for all $21$ series (four at level $4$, six at level $3$, eleven at level $2$), for all primes $p$ not dividing $6zA(1-z)D$, up to finitely many exceptional primes, which are settled by direct computation.
 \end{theorem}
 
 \begin{remark}
-Two points are still only numerically confirmed. The first is the Galois sign argument of Lemma~3.2, which needs \cite{CDLNS} at $d=2$ and $d=3$; we checked its output, $S_p\equiv A\chi(p)p\pmod{p^3}$, for all $21$ series. The second is the genus identity for $D=-60$ and $D=-3,-27$, where the exact Euler factors should be written out. Neither is expected to cause difficulty. For $7n+1$, $65n+8$ and $5n+1$ the exact Euler factors in (G) are only identified numerically.
-\end{remark}
+The sign step (Section~\ref{sec:sign}) and the Euler factors (Section~\ref{sec:euler}) are now settled. What remains is not series-dependent: the items marked for checking in the $1103$ paper itself.\end{remark}
 
 \begin{thebibliography}{9}
 \bibitem{CDLNS} S.~Chisholm, A.~Deines, L.~Long, G.~Nebe and H.~Swisher, \emph{$p$-adic analogues of Ramanujan type formulas for $1/\pi$}, Mathematics \textbf{1} (2013), 9--30.
