@@ -1,0 +1,90 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,booktabs}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{remark}[proposition]{Remark}
+\title{Level 4, part 2: the family, the Fricke isogeny and the CM eigenline}
+\author{}
+\date{5 December 2026}
+\begin{document}
+\maketitle
+
+This note gives the level-4 replacements for Section~3.1 (the elliptic family) and Section~3.2 (the CM line) of the $1103$ paper. The notation is that of the two earlier level-4 notes: $q=e^{2\pi i\tau}$, $\lambda=\theta_2^4/\theta_3^4$, $z=4\lambda(1-\lambda)$, $s=1-2\lambda$, $F_0=\theta_3^4$.
+
+\section{The family}
+\begin{proposition}\label{prop:model}
+Let
+\[
+E_\lambda:\ y^2=x\bigl(x^2-2(1+\lambda)x+(1-\lambda)^2\bigr),\qquad \omega=\frac{dx}{y}.
+\]
+\begin{enumerate}
+\item In terms of $s$, $E_s:\ y^2=x\bigl(x^2-(3-s)x+\tfrac14(1+s)^2\bigr)$, and $\Delta(E_\lambda)=256\lambda(\lambda-1)^4$.
+\item With respect to $\omega$, the invariants are $c_4=1+14\lambda+\lambda^2=E_4/\theta_3^8$ and $c_6=-(1-33\lambda-33\lambda^2+\lambda^3)=-E_6/\theta_3^{12}$. Hence $j(E_\lambda)=j(\tau)$, and $\omega=F_0^{1/2}w$ for the canonical Tate differential $w$. This is the analogue of~(3.2).
+\item The point $T=(0,0)$ has order $2$. The points $\pm P$ with $x(P)=1-\lambda$ satisfy $2P=T$, and $y(P)^2=-4\lambda(1-\lambda)^2$. So $C=\{0,T,\pm P\}$ is a cyclic subgroup of order $4$, rational over $\mathbb Q(\lambda)$: this is the $\Gamma_0(4)$-structure.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For $y^2=x(x^2+ax+b)$ one has $c_4=16(a^2-3b)$ and $c_6=-32a(2a^2-9b)$ for $dx/(2y)$. Rescaling to $dx/y$ divides these by $2^4$ and $2^6$. The identities $E_4/\theta_3^8=1+14\lambda+\lambda^2$ and $E_6/\theta_3^{12}=1-33\lambda-33\lambda^2+\lambda^3$ are classical, and we confirmed them numerically to $40$ digits. The model was found by solving for $a$ and $b$ polynomial in $\lambda$, and $j(E_\lambda)=j(\tau)$ was checked numerically. The rest is direct substitution.
+\end{proof}
+
+The model is the level-4 counterpart of $y^2=x^3-2x^2+\frac{1+s}{2}x$ in~(3.1). The fibres over $z=0$, that is over $\lambda\in\{0,1\}$, are the cusps.
+
+\section{The Fricke isogeny and the descent datum}
+\begin{lemma}\label{lem:fricke}
+Under $\tau\mapsto\tau'=-1/(4\tau)$ we have $\lambda\mapsto1-\lambda$, so $s\mapsto-s$ and $z\mapsto z$. The isogeny $\eta_s\colon E_s\to E_{-s}$ with kernel $C$ has degree $4$, and
+\[
+\eta_s^*\omega_{-s}=-2i\,\omega_s,\qquad \eta_{-s}\eta_s=[-4].
+\]
+Consequently
+\[
+d_s=-\tfrac14\operatorname{Sym}^2(\eta_s^*)
+\]
+is descent data for the symmetric square to the $z$-line. It is an involution, and $b_s\circ d_s=-b_{-s}$ as in Step~2 of Lemma~3.2.
+\end{lemma}
+
+\begin{proof}
+On $\mathbb C/(\mathbb Z+\tau\mathbb Z)$ the map $u\mapsto u/\tau$ has kernel $\langle\frac14\rangle$ and image lattice $\mathbb Z+\tau'\mathbb Z$, so it pulls $w'$ back to $w/\tau$. Jacobi's transformation $\theta_3(-1/(4\tau))^2=-2i\tau\,\theta_3(\tau)^2$ then gives $\eta^*\omega'=-2i\,\omega$. Composing with the map back gives $u\mapsto u/(\tau\tau')=-4u$. So $d_s\circ d_{-s}=\frac1{16}\operatorname{Sym}^2([-4]^*)=1$. For the functional, $\langle\eta^*v,\eta^*w\rangle=4\langle v,w\rangle$, so $b_s\circ d_s=-\frac14\cdot4\,b_{-s}=-b_{-s}$. At level 2 the factors were $-u=-\sqrt{-2}$, $[-2]$, $-\frac12$ and $2$. The identities $\lambda(\tau)+\lambda(-1/(4\tau))=1$ and $\theta_3(\tau')^2/(\tau\theta_3(\tau)^2)=-2i$ were also checked numerically to $40$ digits.
+\end{proof}
+
+\section{The CM points and the eigenline}
+For the four rational series of the family, the CM data are:
+\begin{center}
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+series & $z$ & $\tau_0$ & $s(\tau_0)$ & $K$ & $\chi$ & $\chi_{\rm real}$\\
+\midrule
+$4n+1$ & $-1$ & $\frac12+\frac{i}{\sqrt2}$ & $\sqrt2$ & $\mathbb Q(\sqrt{-2})$ & $\chi_{-4}$ & $\chi_8$\\
+$6n+1$ & $\frac14$ & $\frac{i\sqrt3}{2}$ & $\frac{\sqrt3}{2}$ & $\mathbb Q(\sqrt{-3})$ & $\chi_{-4}$ & $\chi_{12}$\\
+$6n+1$ & $-\frac18$ & $\frac12+i$ & $\frac{3}{2\sqrt2}$ & $\mathbb Q(i)$ & $\chi_{-8}$ & $\chi_8$\\
+$42n+5$ & $\frac1{64}$ & $\frac{i\sqrt7}{2}$ & $\frac{3\sqrt7}{8}$ & $\mathbb Q(\sqrt{-7})$ & $\chi_{-4}$ & $\chi_{28}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In each case $s(\tau_0)$ is the positive square root of $1-z$. In each case, also, $\chi\chi_{\rm real}$ is the quadratic character of $K$, and $\chi$ is the character with the property used in part~(a) of Lemma~3.2.
+
+\begin{proposition}\label{prop:eigen}
+Let $\Theta(\tau)=F_0(z(\tau))$ and
+\[
+\delta_{\rm CM}=\frac{1}{2\pi i\,F_0\,s}\Bigl(\frac{2}{\tau_0-\bar\tau_0}+\frac{\Theta'(\tau_0)}{\Theta(\tau_0)}\Bigr),
+\]
+where the prefactor is $z/z'(\tau_0)$ by Lemma~1 of the Step~3 note. Then $\delta_{\rm CM}=-B/A$ for each of the four series. Equivalently, $Be_0+Ae_1$ spans the mixed CM eigenline, which is~(3.5) at level 4.
+\end{proposition}
+
+\begin{proof}[Verification]
+Numerically to $15$ digits: $\delta_{\rm CM}=-\frac14,-\frac16,-\frac16,-\frac5{42}$, which equals $-B/A$ for $(A,B)=(4,1),(6,1),(6,1),(42,5)$. As in the $1103$ paper, the identity is equivalent to Ramanujan's evaluation $A\,\theta F_0(z)+BF_0(z)=C/\pi$ together with $\theta F_0(z)=\delta_{\rm CM}F_0(z)+1/(2\pi y_0s_z)$. The four evaluations are classical: Bauer's series and Ramanujan's (28), (29), together with the $z=-\frac18$ series. So the numerical check confirms the normalizations rather than the identities themselves.
+\end{proof}
+
+\begin{remark}
+With these replacements, Lemma~3.2 transfers. The Galois argument uses $H=K(\sqrt{D_{\rm real}})$, and the sign is again fixed by \cite[Theorem~1]{CDLNS}, now with $d=2$. Combined with part~1 (Frobenius matrix and weighted truncation) and Step~3 (Eisenstein normalization), the remaining level-4 inputs are the following.
+\begin{enumerate}
+\item The genus identities $D_4(\tau_0)=W\,L(2,\chi)L(2,\chi_{\rm real})/\pi^2$ with $W=4,6,8,14$. The lattices $\mathbb Z+\tau_0\mathbb Z$ have discriminants $-32,-48,-64,-112$. Each of these has class number $2$ and one class per genus (they are idoneal), so the Epstein-zeta difference over the two classes is exactly the genus-character product, as in~(5.2).
+\item The finite endpoint for $\chi_{-4}$ and $\chi_{-8}$.
+\item The KLZ input at an auxiliary full level, which goes through exactly as at level 2.
+\end{enumerate}
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{CDLNS} S.~Chisholm, A.~Deines, L.~Long, G.~Nebe and H.~Swisher, \emph{$p$-adic analogues of Ramanujan type formulas for $1/\pi$}, Mathematics \textbf{1} (2013), 9--30.
+\end{thebibliography}
+\end{document}

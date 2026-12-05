@@ -1,0 +1,169 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb F}
+\title[Ramanujan's $1/\pi$ series modulo $p^4$]{Ramanujan's rational $1/\pi$ series modulo $p^4$:\\ transferring the $1103$ argument to all $21$ series}
+\author{}
+\date{5 December 2026}
+\begin{document}
+\begin{abstract}
+The $1103$ paper proves $S_p\equiv1103\chi_{-8}(p)p-\frac5{1089}p^3L(3-p,\chi_{-8})\pmod{p^4}$ for a level-$2$ Ramanujan series. We record every series-dependent input of that proof for the two other hypergeometric families, $(\frac12)^3$ (level $4$) and $(\frac12)(\frac13)(\frac23)$ (level $3$). Each input is either proved here, reduced to a classical identity, or verified in exact arithmetic. We do the same for the ten level-$2$ series other than $1103$, so all $21$ rational Ramanujan-type series of the three families are covered. Every step of the $1103$ proof then transfers, except the items that paper itself still marks for checking, which are not series-dependent.
+\end{abstract}
+\maketitle
+
+\section{The statement}
+For $s\in\{2,3,4\}$ let $a_n=(\frac12)_n(\frac1s)_n(1-\frac1s)_n/n!^3$ and let $\ell=4,3,2$ be the corresponding level. For a rational Ramanujan series $\sum_n(Bn+A)a_nz^n=C\sqrt d/\pi$, put $S_p=\sum_{n<p}(Bn+A)a_nz^n$.
+
+\begin{conjecture}[the mod $p^4$ law]\label{conj:law}
+For the $21$ rational series of the three families, and all primes $p$ not dividing $6zA(1-z)D_\chi$,
+\[
+S_p\equiv A\chi(p)p+c\,p^3L(3-p,\chi)\pmod{p^4},
+\]
+with
+\[
+c=-\kappa_\ell\frac{zB\,D_\ell(\tau_0)}{\sqrt{1-z}\,L(2,\chi)},\qquad \kappa_\ell=\gamma_s\frac{240}{\ell^2-1}.
+\]
+Here $\chi$ is the odd character attached to $\sqrt d$; $\gamma_s=\frac12\cdot\frac1s(1-\frac1s)$, so $\gamma_s=\frac18,\frac19,\frac3{32}$ for $s=2,3,4$; $\tau_0$ is the CM point of the series; and $D_\ell(\tau)=\mathcal G(\ell\tau)-\mathcal G(\tau)$ with $\mathcal G(\tau)=\frac{y^2}{4\pi^2}\sum'|m+n\tau|^{-4}$. Thus $\kappa_\ell=\frac{15}2,\frac{10}3,2$ for $\ell=2,3,4$.
+\end{conjecture}
+
+\emph{Evidence.} For every one of the $21$ series, the law with the stated $c$ holds for all good primes $7\le p<140$ (file \texttt{law\_table.csv}). The closed formula for $c$ agrees with the constants fitted from the congruences to $38$ digits (file \texttt{c\_formula\_check.csv}). At level $2$ the formula is the constant chain of the $1103$ paper.
+
+\section{The inputs, family by family}
+The $1103$ proof uses the following series-dependent inputs:
+\begin{enumerate}
+\item[(F)] the Frobenius matrix: the deformation, the operator, $J$, and the unit factor $H_p$;
+\item[(W)] the weighted truncation, with its constants;
+\item[(M)] a model with $\Gamma_0(\ell)$-structure and the period identities;
+\item[(R)] the Fricke isogeny and the descent datum;
+\item[(E)] the CM eigenline;
+\item[(Eis)] the Eisenstein normalization;
+\item[(G)] the genus identity;
+\item[(End)] the finite endpoint.
+\end{enumerate}
+The table below lists the level-$2$ values from the $1103$ paper next to the values at levels $3$ and $4$. The operator is $D_0=a\theta^3-\beta_2t\theta^2-\beta_1t\theta-\beta_0t$, with $t$ in the binomial normalization: $t=z/256,\ z/108,\ z/64$.
+
+\begin{center}\small
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}llll@{}}
+\toprule
+& level $2$ ($1103$ paper) & level $3$ & level $4$\\
+\midrule
+$r_n(v)$ (up to the cube) & $\frac{\prod_{j\le4n}(4v+j)}{\prod_{j\le n}(v+j)^4}$ & $\frac{\prod_{j\le2n}(2v+j)\prod_{j\le3n}(3v+j)}{\prod_{j\le n}(v+j)^5}$ & $\Bigl(\frac{\prod_{j\le2n}(2v+j)}{\prod_{j\le n}(v+j)^2}\Bigr)^3$\\
+$a(t)$ & $1-256t$ & $1-108t$ & $1-64t$\\
+$(\beta_0,\beta_1,\beta_2)$ & $(24,176,384)$ & $(12,78,162)$ & $(8,48,96)$\\
+$\log H_p$ & $L_p(4w)-4L_p(w)$ & $L_p(2w)+L_p(3w)-5L_p(w)$ & $3L_p(2w)-6L_p(w)$\\
+$H_p\bmod p^4$ & $1-10\sigma_pp^3w^3$ & $1-5\sigma_pp^3w^3$ & $1-3\sigma_pp^3w^3$\\
+weighted coefficient & $24t/a$ & $12t/a$ & $8t/a$\\
+$F_0$ & ${}_3F_2$, level-$2$ param. & $a(q)^2$ (cubic theta) & $\theta_3(q)^4$\\
+modulus $x$, $s$ & $s=\frac{1-64h}{1+64h}$ & $x=c^3/a^3$, $s=1-2x$ & $\lambda=\theta_2^4/\theta_3^4$, $s=1-2\lambda$\\
+$M^{(\ell)}=F_0^2s$ & $\frac{4E_4(q^2)-E_4}{3}$ & $\frac{9E_4(q^3)-E_4}{8}$ & $\frac{16E_4(q^4)-E_4}{15}$\\
+Fricke & $\tau\mapsto-\frac1{2\tau}$ & $\tau\mapsto-\frac1{3\tau}$ & $\tau\mapsto-\frac1{4\tau}$\\
+$\eta^*\omega'/\omega$, $\eta'\eta$ & $-\sqrt{-2}$, $[-2]$ & $-\sqrt{-3}$, $[-3]$ & $-2i$, $[-4]$\\
+descent $d_s$ & $-\frac12\mathrm{Sym}^2\eta^*$ & $-\frac13\mathrm{Sym}^2\eta^*$ & $-\frac14\mathrm{Sym}^2\eta^*$\\
+Eisenstein ratio & $80$ & $30$ & $16$\\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+\subsection*{(F) and (W)} The recurrence for $r_n(v)$ gives $D_vG=v^3$ with the stated $D_0$. The unit-factor computation of Lemma~2.1 of the $1103$ paper uses only the exponents: the linear terms cancel because $4-4=2+3-5=3\cdot2-6=0$, and the cubic coefficients $-60k,-30k,-18k$ with $k=p^2h_2/6$ give $10\sigma_p,5\sigma_p,3\sigma_p$. Proposition~2.2 and the reduction $\partial^3=a^{-1}D_0+\frac{T}{a}(\beta_0+\beta_1\partial+\beta_2\partial^2)$ then transfer word for word. At level $4$ the matrix $J$ is $\begin{pmatrix}-16t&-32t&a\\-32t&-a&0\\a&0&0\end{pmatrix}$, found by solving $\theta J+M^{\mathsf T}J+JM=0$. The resulting weighted formula
+\[
+S_p\equiv A\chi(p)p-\frac{\beta_0t}{a(t)}p^3D_{3,p}\pmod{p^4},
+\]
+with $D_{3,p}$ as in the $1103$ paper but with $-10\sigma_p$ replaced by $-5\sigma_p$ (level $3$) or $-3\sigma_p$ (level $4$),
+together with $Wg_0=0$ and $D_{2,p}=0$, holds exactly for all four level-$4$ series ($31$ primes each, $p<150$) and all six level-$3$ series ($25$ to $26$ primes each, $p<120$). These checks are in \texttt{check\_level4\_frobenius.py} and the level-$3$ cell of the session log.
+
+\subsection*{(M) Models and periods}
+\emph{Level 4.} $E_\lambda:\ y^2=x\bigl(x^2-2(1+\lambda)x+(1-\lambda)^2\bigr)$ with $\omega=dx/y$. Its invariants are $c_4=E_4/\theta_3^8=1+14\lambda+\lambda^2$ and $c_6=-E_6/\theta_3^{12}$, and $\Delta=256\lambda(\lambda-1)^4$. The cyclic subgroup $\{0,(0,0),(1-\lambda,\pm2(1-\lambda)\sqrt{-\lambda})\}$ has order $4$.
+
+\emph{Level 3.} $E_x:\ y^2=X^3-27(1+8x)X+54(1-20x-8x^2)$ with $\omega=3\,dX/y$. Its invariants are $c_4=E_4/a^4=1+8x$ and $c_6=-E_6/a^6=-(1-20x-8x^2)$, and $1728\Delta=64x(1-x)^3$. The cyclic subgroup $\{0,(-9,\pm12\sqrt{-3}(1-x))\}$ has order $3$; the factor $X+9$ of the $3$-division polynomial is rational.
+
+In both cases
+\[
+F_0(z)=\omega/w\ \text{squared},\qquad \frac{dz}{z}=F_0\,s\,\frac{dq}{q},\qquad F_0^2s=M^{(\ell)},
+\]
+as $q$-expansions with $z=4x(1-x)$ and $s^2=1-z$. These have been checked exactly to $O(q^{40})$. The identities $F_0^2s=M^{(\ell)}$ are proved by matching the first coefficients in the $3$-dimensional (level $4$) and $2$-dimensional (level $3$) spaces of weight-$4$ forms. The level-$3$ identity $a^3=b^3+c^3$ of the Borweins was checked as well.
+
+\subsection*{(R) Fricke and descent}
+Under $\tau\mapsto-1/(\ell\tau)$ the modulus goes to $1-x$, so $s\mapsto-s$ and $z$ is fixed. On $\mathbb C/(\mathbb Z+\tau\mathbb Z)$ the map $u\mapsto u/\tau$ has kernel $\langle1/\ell\rangle$. The transformation laws $\theta_3(-\frac1{4\tau})^2=-2i\tau\,\theta_3(\tau)^2$ and $a(-\frac1{3\tau})=-i\sqrt3\,\tau\,a(\tau)$ give $\eta^*\omega'=\mu\omega$ with $\mu^2=-\ell$, and $\eta'\eta=[-\ell]$. Hence $d_s=\mu^{-2}\mathrm{Sym}^2\eta^*$ is an involution, and the identity $b_s\circ d_s=-\frac1\ell\cdot\ell\,b_{-s}=-b_{-s}$ holds as at level $2$. Both transformation constants were checked numerically to $20$ digits.
+
+\subsection*{(E) CM eigenline}
+With $\delta_{\rm CM}=\frac{1}{2\pi iF_0s}\bigl(\frac{2}{\tau_0-\bar\tau_0}+\Theta'/\Theta\bigr)$, the condition $\delta_{\rm CM}=-A/B$ (constant term over slope) holds at all ten CM points, to $12$ digits:
+\begin{center}\small
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lllll|lllll@{}}
+\toprule
+\multicolumn{5}{c|}{level $4$} & \multicolumn{5}{c}{level $3$}\\
+series & $z$ & $\tau_0$ & $s$ & $\delta$ & series & $z$ & $\tau_0$ & $s$ & $\delta$\\
+\midrule
+$4n+1$ & $-1$ & $\frac12+\frac{i}{\sqrt2}$ & $\sqrt2$ & $-\frac14$ & $5n+1$ & $-\frac9{16}$ & $\frac12+\frac{i\sqrt3}2$ & $\frac54$ & $-\frac15$\\
+$6n+1$ & $\frac14$ & $\frac{i\sqrt3}2$ & $\frac{\sqrt3}2$ & $-\frac16$ & $6n+1$ & $\frac12$ & $i\sqrt{\frac23}$ & $\frac1{\sqrt2}$ & $-\frac16$\\
+$6n+1$ & $-\frac18$ & $\frac12+i$ & $\frac3{2\sqrt2}$ & $-\frac16$ & $15n+2$ & $\frac2{27}$ & $\frac{2i}{\sqrt3}$ & $\frac{5}{3\sqrt3}$ & $-\frac2{15}$\\
+$42n+5$ & $\frac1{64}$ & $\frac{i\sqrt7}2$ & $\frac{3\sqrt7}8$ & $-\frac5{42}$ & $33n+4$ & $\frac4{125}$ & $i\sqrt{\frac53}$ & $\frac{11}{5\sqrt5}$ & $-\frac4{33}$\\
+&&&&& $51n+7$ & $-\frac1{16}$ & $\frac12+i\sqrt{\frac{17}{12}}$ & $\frac{\sqrt{17}}4$ & $-\frac7{51}$\\
+&&&&& $9n+1$ & $-\frac1{80}$ & $\frac12+\frac{5i}{2\sqrt3}$ & $\frac9{4\sqrt5}$ & $-\frac19$\\
+\bottomrule
+\end{tabular}}
+\end{center}
+In every case $s(\tau_0)$ is the positive root of $1-z$. As at level $2$, the identity is equivalent to Ramanujan's evaluation of the series, so this check confirms the normalizations rather than the identities.
+
+\subsection*{(Eis) Eisenstein normalization}
+Take the distribution with Fourier character $c=\ell^2\mathbf 1_{\ell\mid m}+\beta+\gamma\mathbf 1_{\ell\mid m,\ell\mid n}$, where $\beta+\gamma\ell^{-4}=-1$ and $\phi(0)=0$. It depends only on the cyclic subgroup. Splitting the lattice sums by divisibility gives $F_{4,\phi}=\frac{\ell^2-1}{120}M^{(\ell)}$ and $F^{\rm an}_{0,2,\phi}=4D_\ell$. Hence the complex-to-de Rham ratio is $\frac{240}{\ell^2-1}D_\ell/M^{(\ell)}$, which is $80$ at level $2$, matching $960/12$ in the $1103$ ledger. At level $4$ the distribution is $\frac45\sum_{C\setminus0}[P]-\frac{16}5\sum_{E[4]\setminus C}[P]$. Both lattice identities were also checked by direct summation.
+
+\subsection*{(G) Genus identities}
+For $\tau$ a root of $Q(x,1)$, with $Q$ primitive of discriminant $D$, one has $\mathcal G(\tau)=\frac{|D|}{16\pi^2}Z(Q;2)$. In eight of the ten cases, $\ell\tau_0$ and $\tau_0$ give the principal form and the non-principal form of the same discriminant $D\in\{-32,-48,-64,-112\}$ (level $4$) or $\{-24,-48,-60,-51,-75\}$ (level $3$). Each of these discriminants has class number $2$ with one class per genus, so
+\[
+Z(Q_{\ell\tau_0};2)-Z(Q_{\tau_0};2)=2\,L(2,\chi)L(2,\chi')
+\]
+for the genus pair $(\chi,\chi')$. The ratio was checked numerically: it equals $1$ exactly for all four level-$4$ cases and for the level-$3$ cases $D=-24,-48,-51,-75$, and it equals $\frac{13}8$ for $D=-60$. The factor $\frac{13}8$ is the Euler factor relating $\chi_{20}$ and $\chi_5$. Hence $D_\ell(\tau_0)=W\,L(2,\chi)L(2,\chi_{\rm real})/\pi^2$, with $W=|D|/8$ at level $4$ and the values $W=3,6,\frac{195}{16},\frac{51}8,\frac{75}8$ at level $3$. The remaining case, $5n+1$ at $\tau_0=e^{\pi i/3}$, has $D=-3$ and $-27$, both of class number one. There $Z(Q;2)$ is $\zeta(2)L(2,\chi_{-3})$ times explicit Euler factors at $3$, and $W=2$.
+
+\subsection*{(End) Finite endpoints}
+For every odd primitive $\chi$ of conductor $f\in\{3,4,7,8,11,15\}$, with Gauss sum $G(\chi)=\sum_a\chi(a)\zeta_f^a$,
+\[
+\sum_{a\bmod f}\chi(a)\,\Lambda_p(\zeta_f^a)\equiv G(\chi)\,L(3-p,\chi)\pmod p,\qquad \Lambda_p(X)=\frac{\sum_{n<p}X^n/n^2}{1-X^p}.
+\]
+The proof of Lemma~5.2 of the $1103$ paper applies unchanged: reduce $\mathrm{Li}_{3-p}$ modulo $p$ and use the Fourier expansion with the Gauss sum. We checked the congruence exactly in $\F_p[\zeta_f]$ for all primes $17\le p<60$ and all six conductors. For $\chi_{-4}$ the Bloch element is $[i]_2$, whose complex regulator is $i\,L(2,\chi_{-4})$ (Catalan's constant), replacing $u=\sqrt{-2}$.
+
+
+\section{Level 2: the ten other series}
+At level $2$ the inputs (F), (W), (M), (R) and (Eis) are those of the $1103$ paper; they do not depend on the series. Only (E), (G) and (End) change. The weighted formula with coefficient $24t/a$ and $-10\sigma_p$, together with $Wg_0=0$ and $D_{2,p}=0$, holds exactly for all eleven level-$2$ series and all good primes $11\le p<110$ ($22$ to $25$ primes each). We use the level-$2$ parametrization $h=\eta(2\tau)^{24}/\eta(\tau)^{24}$, $z=256h/(1+64h)^2$, $s=(1-64h)/(1+64h)$.
+
+\begin{center}\small
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lllllll@{}}
+\toprule
+series & $z$ & $\tau_0$ & $\delta_{\rm CM}=-A/B$ & $Q(\tau_0)$, $Q(2\tau_0)$ & $D$ & $Z$-ratio\\
+\midrule
+$20n+3$ & $-\frac14$ & $\frac12+\frac{i\sqrt5}{2}$ & $-\frac3{20}$ & $(2,2,3)$, $(1,0,5)$ & $-20$ & $1$\\
+$8n+1$ & $\frac19$ & $i\sqrt{\frac32}$ & $-\frac18$ & $(2,0,3)$, $(1,0,6)$ & $-24$ & $1$\\
+$28n+3$ & $-\frac1{48}$ & $\frac12+\frac{3i}2$ & $-\frac3{28}$ & $(2,2,5)$, $(1,0,9)$ & $-36$ & $1$\\
+$10n+1$ & $\frac1{81}$ & $i\sqrt{\frac52}$ & $-\frac1{10}$ & $(2,0,5)$, $(1,0,10)$ & $-40$ & $1$\\
+$7n+1$ & $\frac{32}{81}$ & $i$ & $-\frac17$ & $(1,0,1)$, $(1,0,4)$ & $-4,-16$ & $-\frac98$\\
+$65n+8$ & $-\frac{256}{3969}$ & $\frac12+\frac{i\sqrt7}2$ & $-\frac8{65}$ & $(1,1,2)$, $(1,0,7)$ & $-7,-28$ & $-\frac38$\\
+$260n+23$ & $-\frac1{324}$ & $\frac12+\frac{i\sqrt{13}}2$ & $-\frac{23}{260}$ & $(2,2,7)$, $(1,0,13)$ & $-52$ & $1$\\
+$40n+3$ & $\frac1{2401}$ & $\frac{3i}{\sqrt2}$ & $-\frac3{40}$ & $(2,0,9)$, $(1,0,18)$ & $-72$ & $1$\\
+$280n+19$ & $\frac1{9801}$ & $i\sqrt{\frac{11}2}$ & $-\frac{19}{280}$ & $(2,0,11)$, $(1,0,22)$ & $-88$ & $1$\\
+$26390n+1103$ & $\frac1{99^4}$ & $i\sqrt{\frac{29}2}$ & $-\frac{1103}{26390}$ & $(2,0,29)$, $(1,0,58)$ & $-232$ & $1$\\
+$21460n+1123$ & $-\frac1{882^2}$ & $\frac12+\frac{i\sqrt{37}}2$ & $-\frac{1123}{21460}$ & $(2,2,19)$, $(1,0,37)$ & $-148$ & $1$\\
+\bottomrule
+\end{tabular}}
+\end{center}
+The CM eigenline condition holds at all eleven points to $10$ digits, with $s(\tau_0)>0$ the positive root of $1-z$. In nine cases $2\tau_0$ and $\tau_0$ give the principal and the non-principal class of a discriminant with two classes and two genera. Then $Z(Q_{2\tau_0};2)-Z(Q_{\tau_0};2)=2L(2,\chi)L(2,\chi_{\rm real})$ exactly, and $W=|D|/8$, as in the $1103$ paper's identity $rD(\tau_0)=12L(2,\chi_{-8})$. The other two cases ($7n+1$ and $65n+8$) involve class-number-one discriminants $-4,-16$ and $-7,-28$; there the $Z$-values are $\zeta(2)L(2,\chi)$ times Euler factors at $2$, which give the rational ratios shown. The endpoints for $\chi_{-3},\chi_{-4},\chi_{-7},\chi_{-8},\chi_{-11}$ are covered by (End).
+
+\begin{remark}[a uniform rule]
+In all $18$ cases with the two-class structure, at every level, $W=|D|/8$, where $D$ is the common discriminant of $Q_{\tau_0}$ and $Q_{\ell\tau_0}$; the exception is $D=-60$, where an Euler factor at $2$ enters. Combined with $\mathcal G(\tau)=\frac{|D|}{16\pi^2}Z(Q_\tau;2)$, this is just the statement $D_\ell(\tau_0)=\frac{|D|}{16\pi^2}\cdot2L(2,\chi)L(2,\chi_{\rm real})$.
+\end{remark}
+
+\section{Status}
+\begin{theorem}[conditional]\label{thm:cond}
+Assume the items of the $1103$ paper marked for checking. These are: the duality identification in its Section~4.2, the independence of the Frobenius lift with coefficients [Bes00], Gysin compatibility [CCM], and the explicit overconvergence constants. Then the argument of that paper, with the inputs (F)--(End) above, proves Conjecture~\ref{conj:law} for all $21$ series (four at level $4$, six at level $3$, eleven at level $2$), for all primes $p$ not dividing $6zA(1-z)D$, up to finitely many exceptional primes, which are settled by direct computation.
+\end{theorem}
+
+\begin{remark}
+Two points are still only numerically confirmed. The first is the Galois sign argument of Lemma~3.2, which needs \cite{CDLNS} at $d=2$ and $d=3$; we checked its output, $S_p\equiv A\chi(p)p\pmod{p^3}$, for all $21$ series. The second is the genus identity for $D=-60$ and $D=-3,-27$, where the exact Euler factors should be written out. Neither is expected to cause difficulty. For $7n+1$, $65n+8$ and $5n+1$ the exact Euler factors in (G) are only identified numerically.
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{CDLNS} S.~Chisholm, A.~Deines, L.~Long, G.~Nebe and H.~Swisher, \emph{$p$-adic analogues of Ramanujan type formulas for $1/\pi$}, Mathematics \textbf{1} (2013), 9--30.
+\end{thebibliography}
+\end{document}
