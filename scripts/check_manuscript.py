@@ -1,26 +1,27 @@
-"""Referee checks for the manuscript "Ramanujan's rational series for 1/pi modulo fourth powers of primes".
+"""Numerical checks of the statements of the manuscript "Ramanujan's rational series for 1/pi modulo fourth powers of primes".
 
 Notation is the manuscript's: a series is  sum_n (A n + B) a_n^{(s)} z^n = C sqrt(d)/pi,
 so A is the SLOPE and B the CONSTANT TERM.  (The older scripts in this folder use the opposite letters.)
 
-Each check is labelled by the statement of the manuscript it tests.
+Only the check `main` (Proposition 8.1, the primes below 200 and p = 1103, 1123) is part of the proof.
+The other checks test intermediate statements independently of their proofs; see notes/numerical_companion.pdf.
 
-  ops        (1), (2), (5)          theta J + M^T J + J M = 0, det J = a^3, beta_0 = N gamma_s, recurrence of r_n(v),
-                                    D_0 F_0 = 0, D_v G = v^3, period equation (2)                  [exact, symbolic]
+  ops        (2.1), (2.2), (3.1)    theta J + M^T J + J M = 0, det J = a^3, beta_0 = N gamma_s, recurrence of r_n(v),
+                                    D_0 F_0 = 0, D_v G = v^3, period equation (2.2)                [exact, symbolic]
   division   Lemma 3.2(a)           a^(k-2) c_{k,i} in Z[T] of degree <= k-2; a^(k-2) q_k of degree <= k-3   [exact]
   Hp         Lemma 3.1              r_{mp}(pv) = r_m(v)(1 - mu sigma_p p^3((m+v)^3 - v^3)) mod (p^4, v^4)   [exact]
   periods    Lemma 2.1              F_0(t(q)) = Theta, dt/t = F_0 rho dq/q, F_0^2 rho = M^(l)       [exact, q-series]
-  genuschar  (4)                    chi_K = chi * chi_real on primes < 800                          [exact]
+  genuschar  (2.4)                  chi_K = chi * chi_real on primes < 800                          [exact]
   weighted   Proposition 4.2        V g_0(t) = 0, D_{2,p} = 0, S_p = B chi(p) p - (beta_0 t/a) p^3 D_{3,p}  [exact]
-  target     (8)                    D_{3,p}/a(t) = -c L(3-p,chi)/(beta_0 t) in F_p                    [exact]
+  target     (4.1)                  D_{3,p}/a(t) = -c L(3-p,chi)/(beta_0 t) in F_p                    [exact]
   main       Theorem 1.1, Prop. 8.1 all 21 series, all primes 5 <= p < 200 with p not dividing den(z),
                                     and Row 20 at p = 1103, Row 21 at p = 1123                       [exact]
-  numerical  Lemma 4.1, Lemma 6.1,  delta_CM = -B/A and z(tau_0) = z; W of Table 4; c from the formula
+  numerical  Lemma 4.1, Lemma 6.1,  delta_CM = -B/A and z(tau_0) = z; W of Table 3; c from the formula
              Theorem 1.2            of Theorem 1.2                                                   [30 digits]
   endpoint   Proposition 7.1        sum_a chi(a) Lambda_p(zeta^a) = G(chi) L(3-p,chi) mod p          [exact]
-  example    Appendix B             the intermediate quantities for Rows 4 and 19 at p = 13
+  example    companion note         the intermediate quantities for Rows 4 and 19 at p = 13
 
-Usage:  python3 referee_check.py [check ...]      (default: all; needs sympy and mpmath)
+Usage:  python3 check_manuscript.py [check ...]      (default: all; needs sympy and mpmath)
 """
 import sys, math
 from fractions import Fraction as Fr

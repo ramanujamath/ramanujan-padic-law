@@ -17,3 +17,16 @@ Each statement that `manuscript/main.tex` cites was compared against the arXiv t
 | Regulators of Bloch elements | Besser–Buckingham–de Jeu–Roblot Thms 4.7, 4.14, Remark 4.16 | Confirmed. Remark 4.16 notes that the formulas hold up to sign. The manuscript now says that a sign error would flip c, which the exact checks exclude. |
 | Coleman's limit formula | Coleman, Invent. Math. 69 (1982) | Not checked (no arXiv version). Besser–de Jeu Remark 1.13 gives the same normalization. |
 | Gros | Invent. Math. 115 (1994) 61–79, Théorème 2.22 | Locator taken from Besser–de Jeu Remark 1.13 and their bibliography. Not read. |
+
+## Added in the journal-style revision (Dec 2026)
+
+| Citation | Used for | Status |
+|---|---|---|
+| Ibukiyama, arXiv:2303.14983, Theorem 4.3 | Genus L-function of a quadratic order, eq. (6.3) | Read (arXiv PDF); formula matches the one used |
+| Kaneko–Mizuno, J. LMS 102 (2020) 69–98, doi:10.1112/jlms.12313 | Same formula (original source) | Not read in full; statement taken from Ibukiyama Thm 4.3 and the Kim–Mizuno restatement. All 21 values of W follow from it exactly |
+| Katz–Messing, Invent. 23 (1974) 73–77 | Crystalline vs geometric Frobenius at a supersingular point (Lemma 3.6) | DOI checked; not read in full |
+| Katz 1973 (LNM 350), Katz 1976 (Ann. 104) | Frobenius of the Tate curve (Prop. 3.5); now also justified directly in the text | DOIs checked; not read in full |
+| Cox, Primes of the form x^2+ny^2, Thm 7.7 | Forms vs ideals of orders | Locator from memory; not checked |
+| Washington, Cyclotomic Fields, Thm 4.2 | L(1-n,chi) = -B_{n,chi}/n | Locator from memory; not checked |
+| Silverman AEC Ch. V §4; ATAEC Ch. II | Supersingular j-invariants; CM | Locators from memory; not checked |
+| Background books (Berthelot–Ogus, Le Stum, Kedlaya, Dwork, Dwork–Gerotto–Sullivan, Weibel, Burgos Gil, Bloch, Cooper, Berndt, Weil, Lang, Diamond–Shurman), Beilinson 1985, Zagier 1991, Deninger 1989, Kings 2001, Bannai 2002, Dwork 1969, Katz "Travaux de Dwork", Kedlaya 2022 | Cited as background without locators | DOIs or Crossref records checked |
