@@ -32,7 +32,7 @@ For the 1103 series this gives c = −5/1089 (Zhao's constant). For (42n+5)/64�
   - the Eisenstein normalization;
   - the genus identity;
   - the finite endpoint.
-- **What the result is conditional on.** Theorem 3 of `paper/all21.pdf` assumes the items still marked `AUTHOR-CHECK` in the 1103 paper. None of these depend on the series. Two inputs are only identified numerically: the exact Euler factors in the genus identity for three series (7n+1, 65n+8, 5n+1), and the application of Chisholm–Deines–Long–Nebe–Swisher at d = 2, 3 for the sign.
+- **What the result is conditional on.** Theorem 3 of `paper/all21.pdf` assumes the items still marked `AUTHOR-CHECK` in the 1103 paper. None of these depend on the series. Every series-dependent input is now settled: Section 4 writes out the exact Euler factors for 7n+1, 65n+8, 5n+1 and D = −60, and Section 5 checks the hypotheses of Chisholm–Deines–Long–Nebe–Swisher for all 21 series, so the Frobenius sign is χ(p)·p in every case (Bauer's series, with z = −1, via their Remark 2 or Mortenson's proof of (B.2)).
 
 ## Layout
 
