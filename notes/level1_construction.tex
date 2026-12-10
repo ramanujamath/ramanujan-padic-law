@@ -910,6 +910,59 @@ What is still missing is a denominator bound for $c'$, equivalently for $m$. Thr
 (c) an explicit computation of $\beta$: $Z$ is a curve on a CM K3 surface, and if it is rational, $\pi_*(\{x,y,z\}|_Z)$ is an explicit element of the Bloch group of $H$, to be compared with the cyclotomic element.
 None of these is done.
 
+\section{Route (c): the extra curve, explicitly}\label{sec:routec}
+\subsection{The K3 surface as a twisted base change}
+On the fibre $\varphi=\lambda$ put $X=zx$, $Y=zy$. Then $x+y+z+\frac1{xyz^3}=\lambda$ becomes
+\[
+X+Y+\frac1{XY}=w,\qquad w=z(\lambda-z).
+\]
+So $\mathcal Y_\lambda$ is birationally the base change of the rational elliptic surface $\mathcal E\colon X+Y+1/(XY)=w$ along the double cover $z\mapsto w$, branched at $w_0=\lambda^2/4$ and $w=\infty$.
+Put $p=XY$. A direct computation shows that $x_W=-XY$, $2y_W+wx_W+1=XY(X-Y)$ identify $\mathcal E$ with the Tate normal form
+\[
+y_W^2+w\,x_Wy_W+y_W=x_W^3,\qquad j=\frac{w^3(w^3-24)^3}{w^3-27},
+\]
+which has three $I_1$ fibres ($w^3=27$) and an $I_9$ fibre at $\infty$. Hence its Mordell--Weil group is finite. The base change has fibres $I_{18}$ and $6I_1$, so $\rho=2+17+\mathrm{rk}\,MW$.
+This gives $\rho=19$ generically, as in Lemma~\ref{lem:NSgen}, and at a CM point the extra class $Z$ is, up to $NS_{\rm gen}$, a section of infinite order.
+Since the deck involution acts by $-1$ on it, $Z$ comes from a point of the quadratic twist by $w_0-w$. Writing the anti-invariant part as $y_W+\frac12(wx_W+1)=u\,g(w)$ with $u=z-\lambda/2$, $u^2=w_0-w$, the condition is
+\[
+(w_0-w)\,g(w)^2=x(w)^3+\tfrac14\bigl(w\,x(w)+1\bigr)^2,\qquad w_0^3=\frac{j}{64}.
+\]
+For nine of the eleven series $j$ is a cube, so $w_0$ is rational: $w_0=-\frac{15}4,5,-8,\frac{33}2,-24,\frac{255}4,-240,-1320,-160080$ for $d=7,8,11,16,19,28,43,67,163$. For $d=12,27$, $w_0$ is a cube root of a rational number.
+
+\subsection{$d=8$}
+With $\deg x=2$ the leading coefficient forces $x_2=-\frac14$. Elimination (Gr\"obner basis, \texttt{scripts/level1\_section\_search.py}) leaves the single condition
+\[
+(w_0-5)(w_0^2+5w_0+25)=0,
+\]
+i.e.\ $w_0^3=125$, $j=8000$: \emph{a quadratic section exists exactly at $d=8$}. It is
+\[
+x_W=-\tfrac14w^2+\tfrac94w-\tfrac{21}4,\qquad g=\mp\tfrac{i}8\,(3w^2-23w+43),
+\]
+and in the coordinates of $\varphi$ (with $\lambda=2\sqrt5$)
+\[
+Z\colon\quad x=-\frac{\bar Q(z)^2}{2z\,Q(z)},\qquad y=-\frac{Q(z)^2}{2z\,\bar Q(z)},\qquad Q(z)=z^2-(2\sqrt5+i)z+4+\sqrt5\,i,
+\]
+where $\bar Q$ is $Q$ with $i\mapsto-i$. This satisfies $\varphi=\lambda$ identically. $Z\cong\mathbb P^1_z$ is defined over $\Q(i,\sqrt5)$; on the descended model over $\Q$ its class has character $\chi_{-20}$, as Proposition~\ref{prop:eps} requires.
+
+\emph{Boundary points.} $Z$ meets $\mathcal D$ in six points:
+\begin{itemize}
+\item $z=0$ on the genus-one facet curve $C_F$, valuation vector $(-1,-1,1)$;
+\item $z=\infty$ on the line facet $\{x+y+z=0\}$, with facet coordinate $-\frac12$;
+\item the two roots of $Q$ and the two roots of $\bar Q$, on the exceptional curves over the edges dual to $(1,-2,0)$ and $(-2,1,0)$.
+\end{itemize}
+At a root $r$ of $Q$, $\bar Q(r)=2i(r-\sqrt5)=2e^{\pm2\pi i/3}$, so the residue of $\{x,y,z\}|_Z$ is $(-r^{-3})\wedge r$, which is torsion; the same holds at the roots of $\bar Q$.
+At $z=\infty$ the residue is $(-\frac12)\wedge(-\frac12)$, also torsion. At $z=0$ the leading coefficients are $A_0=-\bar\pi^2/(2\pi)$ and $B_0=-\pi^2/(2\bar\pi)$, with $\pi=4+\sqrt5\,i$ ($\pi\bar\pi=21$). The residue is $A_0\wedge B_0=\frac13\,\delta[\xi_8]_2$ modulo torsion, where
+\[
+\xi_8=-A_0^2B_0=\frac{\bar\pi^3}{8}=\frac{4-43\sqrt5\,i}{8},\qquad 1-\xi_8=\overline{\xi_8}=\frac{\pi^3}8 .
+\]
+Both $\xi_8$ and $1-\xi_8$ are $S$-units of $H=\Q(\sqrt{-5})$, with $S=\{2,3,7\}$.
+
+\subsection{What remains on this route}
+(1) The pushforward: $\beta=\pi_*(\Xi_1|_Z)$ is $\pm\frac13[\xi_8]_2$ plus the image of the generic symbol under Goncharov's residue map for $\Lambda^3\bar\Q(z)^\times$, which consists of cross-ratio dilogarithms of the six boundary points. One has to fix that formula and its signs. Numerically $D(\xi_8)/(\sqrt{20}L(2,\chi_{-20}))$ is not a recognizable rational, consistent with $\delta[\xi_8]_2=\xi_8\wedge\bar\xi_8\ne0$: the cross-ratio terms must cancel it.
+(2) Exactness: show $N\beta=M\,c_H$ in the Bloch group of $H$. This is finite linear algebra on the exceptional $S$-units ($x$ and $1-x$ both $S$-units) modulo $5$-term relations, as in Belabas--Gangl and Zagier--Gangl. Its output is an exact rational $m$, with no denominator bound needed.
+(3) Constants: convert $m$ into $c'$ exactly. This needs $Z^2=-2$, the exact Yukawa coupling $\langle\omega,\nabla_\theta^2\omega\rangle$ (the factor $r$ of Lemma~\ref{lem:ratcomp}), and $b_Z(v_{\tau_0})$.
+Carried out for $d=8$, this proves $c'=c=-\frac{15}2$ for that series and fixes $\varepsilon=+1$ for all eleven. The other series need sections of higher degree.
+
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), \S8) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
 $\tilde H_1(\tau)+\tau^2\tilde H_1(-1/\tau)=\mu\,\zeta(3)(\tau^2+1)$ with $\mu=62$, using the hypergeometric expansion of $\sqrt{E_4}$. They note that no purely modular proof is given.
