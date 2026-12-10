@@ -566,4 +566,36 @@ $\varphi=x+y+z+\frac1{xyz^3}$, and that the extension is compatible with the des
 $\mathrm{diag}(1,p,p^2)$ in the Frobenius frame; for rank three there is no $\zeta_p(3)$ correction. The integrality of the model at $p>200$, and the definition of $Z$ over $H$ with the
 character $\chi$, also need to be written out. The B$_1$ Mahler measures (Section~\ref{sec:DK}) check Proposition~\ref{prop:uniqHodge} numerically for the torus pairing.
 \end{remark}
+
+\subsection*{Verification of (A) and (C)}
+\textbf{(A).} Doran--Kerr (\emph{Algebraic K-theory of toric hypersurfaces}, Thm.~1.7) prove for $n=3$ that if $\varphi$ is reflexive and tempered, (a) the general resolved fibre $\tilde X^\lambda$ is
+nonsingular apart from certain $A_1$-points, (b) the irregularity locus lies in a specified set, and (c) either a surjectivity condition holds or $K$ is totally real and the irreducible
+components of the boundary $\tilde D$ are nonsingular and defined over $K$, then the coordinate symbol completes to a family of motivic classes $\Xi\in H^3_{\mathcal M}(\tilde{\mathcal X}_-,\Q(3))$.
+Its regulator period is $(2\pi i)^{2}\{\log t+\sum_m[\varphi^m]_0t^m/m\}$ (their Thm.~2.2). Their temperedness is the vanishing of the face symbols in $K$-theory $\otimes\Q$, and for $2$-faces this means
+torsion in $K_2$ of the function fields of the facet curves; rationality of those curves is not required. For $\varphi=x+y+z+\frac1{xyz^3}$ (checked in \texttt{scripts/level1\_dk\_check.py}):
+\begin{itemize}
+\item reflexive: the dual vertices $(1,1,1),(1,1,-1),(1,-5,1),(-5,1,1)$ are integral; the lattice points of $\Delta$ are the four vertices, $0$ and $(0,0,-1)$; the dual polytope has $18$ lattice points;
+\item regular ($\Delta$-regular): all six edges have lattice length $1$, so each edge polynomial is a binomial $x^a+x^b$ with the single reduced zero $x^{a-b}=-1$; the facet curve
+$X^2Y+XY^2+1=0$ is smooth in the torus; the other three facets are unimodular triangles (lines);
+\item tempered: edges have root-of-unity coordinates; on the three line facets $K_2$ of $\Q(t)$-lines kills the symbol; on the genus-one facet the symbol is torsion by the isogeny argument of
+Section~\ref{sec:DK};
+\item (a) holds with no $A_1$-points (regular hypersurface in the maximal crepant resolution of a toric $3$-fold); (b) holds since the irregularity locus is empty; (c)(ii) holds with $K=\Q$:
+the boundary components are the four facet curves (nonsingular, since they meet the toric boundary only in the rational edge points, away from the fixed points) and the
+exceptional $\mathbb P^1$'s over the edges, all defined over $\Q$.
+\end{itemize}
+So $\Xi$ exists over the $\lambda$-line. The argument of Theorem~\ref{thm:B1} can be run on the $\lambda$-line itself (the Frobenius lift $\lambda\mapsto\lambda^p$ induces $t\mapsto t^p$, $p\nmid6$).
+The CM fibres $\lambda_0^6=j(\tau_0)$ are defined over $\Q(\lambda_0)$, and the conjugate fibres $\zeta\lambda_0$ are identified with $\lambda_0$ by $(x,y,z)\mapsto(\zeta x,\zeta y,\zeta z)$, which
+preserves $\Xi$ modulo torsion. So the Galois bookkeeping of the complex regulators is unchanged, with $H$ enlarged by $\lambda_0$.
+
+\textbf{(C).} $D_0$ is irreducible, so by Dwork's uniqueness theorem the crystalline Frobenius structure on its solution $F$-isocrystal is unique up to a constant: $\Phi_{\rm cris}=c\,\Phi$,
+with $\Phi$ the Dwork matrix of Section~3 of the manuscript. Both $\Phi_{\rm cris}$ and $\Phi$ satisfy $\Phi^{\mathsf T}J(t)\Phi=p^2J(t^p)$ (compatibility with the cup product, Tate twist $2$),
+so $c^2=1$. At $t=0$, $\Phi(0)=\Delta$, whose $(0,0)$ entry is the Frobenius on the weight-$0$ part of the limiting mixed Hodge structure. That part is spanned by the class dual to the vanishing
+torus $T$, a Tate class $\Q(0)$ defined over $\Q$, on which crystalline Frobenius acts by $1$. So $c=1$.
+Hence $c=1$ and $\Phi_{\rm cris}=\Phi$.
+
+\textbf{What this leaves.} With (A) from Doran--Kerr and (C) from Dwork uniqueness, Theorem~\ref{thm:B1} proves the \emph{form} of the level-one law: for $p>200$ not dividing the denominator of $c'$,
+$S(p)\equiv B\chi(p)p+c'p^3L(3-p,\chi)$ with $c'\in\Q$ given by the closed formula of Theorem~\ref{thm:closed}. The identification $c'=c$ (the tabulated rationals) is numerical, to $70$ digits; a proof needs
+a bound on the denominator of $m$. Details still to be written out in full: the integral model of the family at $p>200$, the definition of $Z$ over $H$ and its character, and the
+exact rational normalization between $\Xi$ and $\frac1{120}e_0\,dt/t$.
+
 \end{document}
