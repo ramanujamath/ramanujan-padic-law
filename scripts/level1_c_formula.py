@@ -1,5 +1,8 @@
 """Level-1 family (1/2)(1/6)(5/6): the character chi and the constant c of the mod p^4 law.
 
+SUPERSEDED for c (Dec 2026): the exact closed form X = R(E6/E4^{1/2}) is checked in level1_closed_form.py.
+The leading-term formula below is kept for the record.
+
 1. chi.  Exact rule, checked for all 11 series in data/law_table_level1.csv:
        chi_D = chi_{d_K} * chi_{Q(sqrt(1-z))},   z = 1728/j(tau0),   1 - z = E6(tau0)^2 / E4(tau0)^3.
    The same rule reproduces the level-4 1103 series (D = -8 = disc(-232*29)) and the level-2 series

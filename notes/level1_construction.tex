@@ -9,7 +9,7 @@
 \newtheorem{remark}[theorem]{Remark}
 \newcommand{\Q}{\mathbb{Q}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\HH}{\mathbb{H}}
 \newcommand{\G}{\mathcal{G}}
-\title[The level-one family: the missing class]{The level-one family $(\tfrac12)(\tfrac16)(\tfrac56)$: structure of the missing class\\ (working notes, December 2026)}
+\title[The level-one family: the regulator]{The level-one family $(\tfrac12)(\tfrac16)(\tfrac56)$: the regulator in closed form\\ (working notes, December 2026)}
 \begin{document}
 \sloppy
 \maketitle
@@ -17,10 +17,12 @@
 \begin{abstract}
 These notes record what is established, and what is still missing, in extending the mod $p^4$ law of
 \texttt{manuscript/main.tex} to the eleven rational Ramanujan series of level one, Chudnovsky's included.
-Sections 2 and~3 are proved; the identities in Section~1 are classical; \eqref{eq:law} is numerical. Section 4 isolates the missing ingredient (Conjecture~4.3): a motivic class with boundary at $j=1728$ and
-prescribed regulator. Even granting it, the transfer of the remaining steps of the level-$\ell$ proof to level one has
-not been checked line by line. Section 5 records the
-numerical targets that any proof of that computation must reproduce.
+Sections 2 and~3 are proved; the identities in Section~1 are classical; \eqref{eq:law} is numerical.
+Section~4 gives the archimedean regulator in closed form (Theorem~\ref{thm:closed}, numerical to $45$ digits, and $70$ digits for $c$):
+it is the real-analytic Eichler lift $\mathcal R(h)$ of the weight-four function $h=F^2\sqrt{1-z}=E_6/E_4^{1/2}$.
+The same formula, with $h$ the weight-four Eisenstein series of level $\ell$, \emph{is} the level-$\ell$ regulator of the manuscript
+(Proposition~\ref{prop:uniform}, proved). So all four levels follow one rule. Section~5 shows that $h$ is not a modular form,
+which is exactly why there is no Eisenstein class from a modular curve at level one. Section~6 states the one missing input precisely.
 \end{abstract}
 
 \section{The series and the law}
@@ -82,8 +84,7 @@ In \texttt{manuscript/main.tex} the $\chi$-isotypic class comes from Fricke desc
 and the regulator is $2\kappa\,D_\ell(\tau_0)$ with $D_\ell=\G(\ell\tau)-\G(\tau)$,
 $\G(\tau)=\frac{(\operatorname{Im}\tau)^2}{4\pi^2}\sum'|m+n\tau|^{-4}$.
 At level one $SL_2(\Z)$ has no element playing the role of $W_\ell$ in its normaliser; the structural replacement is
-the boundary of Proposition~\ref{prop:H1}. Why the regulator's leading term is the $\ell\to1$ limit of
-$\kappa_\ell D_\ell$ (Proposition~\ref{prop:main}) is \emph{not} explained by anything proved here.
+the boundary of Proposition~\ref{prop:H1}. Section~\ref{sec:closed} identifies what replaces $D_\ell$.
 
 \begin{lemma}[$H^1$ of the naive twist]\label{lem:naive}
 If $\epsilon$ is the order-two character of $SL_2(\Z)$ through $SL_2(\Z/2)\cong S_3$, then
@@ -92,45 +93,120 @@ This concerns the naive twist only; the actual $\mathbb V$ is described in Propo
 $H^1$ in Proposition~\ref{prop:H1}.
 \end{lemma}
 
-\section{The missing archimedean computation}
-\begin{proposition}[numerical, 45 digits]\label{prop:main}
+\section{The regulator in closed form}\label{sec:closed}
 Write $X(\tau_0):=-c\sqrt{1-z}\,L(2,\chi)\cdot\frac{3}{25\,zA}$ for the regulator that \eqref{eq:law} requires
-($\tfrac{25}3=120\gamma_6$, $\gamma_6=\tfrac12\cdot\tfrac16\cdot\tfrac56$). Then
-\[X(\tau_0)=y\,\partial_y\G(\tau_0)-\frac{\zeta(3)}{120\pi y_0}+\Delta X(\tau_0),\qquad
-|\Delta X/X|\le7\cdot10^{-3},\ 8\cdot10^{-11},\ 3\cdot10^{-17}\ (d=7,67,163).\]
-\end{proposition}
-The main term is the formal $\ell\to1$ limit of $\kappa_\ell D_\ell$; this is a heuristic, not a derivation. The term
-$-\zeta(3)/(120\pi y)=-\zeta(-3)\zeta(3)/(\pi y)$ was found numerically.
+($\tfrac{25}3=120\gamma_6$, $\gamma_6=\tfrac12\cdot\tfrac16\cdot\tfrac56$). At level $\ell\in\{2,3,4\}$ the same normalization gives
+$X_\ell=\frac{2}{\ell^2-1}D_\ell=\frac{2}{\ell^2-1}\bigl(\G(\ell\tau)-\G(\tau)\bigr)$, because $\kappa_\ell=120\gamma_s\cdot\frac{2}{\ell^2-1}$.
 
-\begin{proposition}\label{prop:W1728}
-Let $f_n=q^{-n}+O(q)$ be the weight $-2$ weakly holomorphic basis ($f_1=E_4E_6/\Delta$) and $R_{-2}$ the raising
-operator. Since $E_6(i)=0$,
-\[\sum_{n\ge1}R_{-2}f_n(i)\,q^n=2\pi\cdot1728\,\frac{\Delta E_4}{E_6^2}=2\pi\,\frac{z\,E_4}{1-z}.\]
+\subsection{The Eichler lift}
+For a $q$-series $h=\sum_{n\ge0}h_nq^n$ with $h_0=1$ that converges for $\operatorname{Im}\tau>y_h$, and a number $L_3$, put
+\begin{equation}\label{eq:R}
+\mathcal R(h)(\tau)=\frac{\pi^2}{90}\,y^2-\frac{L_3}{240\pi y}+\frac1{120}\sum_{n\ge1}\frac{h_n}{n^2}\Bigl(1+\frac1{2\pi ny}\Bigr)e^{-2\pi ny}\cos(2\pi nx)\qquad(y>y_h).
+\end{equation}
+Every term is an eigenfunction of the hyperbolic Laplacian with eigenvalue $s(1-s)$, $s=2$. For real $h_n$ and $x\in\{0,\tfrac12\}$ the
+non-constant part is
+\[
+\frac{\pi^2 i}{60\,y}\int_\tau^{i\infty}\bigl(h(w)-1\bigr)(w-\tau)(w-\bar\tau)\,dw,
+\]
+the Eichler integral of $h$ against the binary quadratic form $(w-\tau)(w-\bar\tau)$ of the point $\tau$; this follows from
+$\int_\tau^{i\infty}e^{2\pi inw}(w-\tau)(w-\bar\tau)\,dw=-\frac{iy}{2\pi^2n^2}\bigl(1+\frac1{2\pi ny}\bigr)q^n$.
+When $h(i/y)=\varepsilon\,y^4h(iy)$ with $\varepsilon=\pm1$ we always take $L_3=L(h,3)$, the value at $s=3$ of the regularized Mellin transform
+$L(h,s)=\frac{(2\pi)^s}{\Gamma(s)}\Lambda(s)$,
+\[
+\Lambda(s)=\int_1^\infty\bigl(h(iy)-1\bigr)\bigl(y^{s-1}+\varepsilon\,y^{3-s}\bigr)\,dy-\frac1s+\frac{\varepsilon}{s-4}.
+\]
+For a modular form of level one this is the usual $L$-function; for example $L(E_4,3)=240\,\zeta(3)\zeta(0)=-120\,\zeta(3)$.
+
+\begin{proposition}[the level-$\ell$ regulator, proved]\label{prop:uniform}
+For $\ell\ge2$ let $h_\ell=\bigl(\ell^2E_4(\ell\tau)-E_4(\tau)\bigr)/(\ell^2-1)$. Then
+\[
+X_\ell=\frac{2}{\ell^2-1}\bigl(\G(\ell\tau)-\G(\tau)\bigr)=\mathcal R(h_\ell),\qquad L(h_\ell,3)=\frac{120\,\zeta(3)}{\ell(\ell+1)}.
+\]
+Moreover, for $\ell=2,3,4$, $h_\ell=F^2\sqrt{1-z}$, where $F={}_3F_2(\tfrac12,\tfrac1s,1-\tfrac1s;1,1;z)$ is the weight-two form of the family and $z$ its Hauptmodul.
 \end{proposition}
 \begin{proof}
-Duke--Jenkins: $\sum_{m\ge1}f_m(w)q^m=\frac{E_4E_6(w)}{\Delta(w)}\cdot\frac{E_4(\tau)}{j(\tau)-j(w)}$. At $w=i$ only the
-$w$-derivative of $E_4E_6/\Delta$ survives in $R_{-2}$, and $(E_4E_6)'(i)=E_4(i)E_6'(i)=-\pi iE_4(i)^3$.
+$\G=\frac{\pi^2}{180}E(\tau,2)$ has Fourier expansion
+$\G(\tau)=\frac{\pi^2}{180}y^2+\frac{\zeta(3)}{4\pi y}+\sum_{n\ge1}\frac{\sigma_3(n)}{n^2}\bigl(1+\frac1{2\pi ny}\bigr)e^{-2\pi ny}\cos(2\pi nx)$
+(this is the expansion used in \texttt{scripts/level1\_c\_formula.py}). The $n$-th coefficient of $\G(\ell\tau)$ is
+$\sigma_3(n/\ell)/(n/\ell)^2=\ell^2\sigma_3(n/\ell)/n^2$ (zero unless $\ell\mid n$), so the non-constant part of $\frac2{\ell^2-1}(\G(\ell\tau)-\G(\tau))$ is
+$\frac1{120}\sum\frac{a_n}{n^2}(\cdots)$ with $\sum a_nq^n=\frac{240}{\ell^2-1}\sum(\ell^2\sigma_3(n/\ell)-\sigma_3(n))q^n=h_\ell-1$.
+The constant term is $\frac{\pi^2}{90}y^2-\frac{\zeta(3)}{2\pi\ell(\ell+1)y}$, and $L(h_\ell,s)=\frac{\ell^{2-s}-1}{\ell^2-1}L(E_4,s)$ gives
+$L(h_\ell,3)=\frac{120\zeta(3)}{\ell(\ell+1)}$. The last statement is the identity $M^{(\ell)}=F_0^2\rho$ used in the proof of the de Rham lemma (\texttt{lem:dR}) of
+\texttt{manuscript/main.tex}; both sides are modular forms of weight four on $\Gamma_0(\ell)$, and \texttt{scripts/level1\_closed\_form.py}
+checks $30$ coefficients, beyond the Sturm bound.
 \end{proof}
 
-\begin{conjecture}[open]\label{lem:open}
-There is a class in $H^1_{\mathcal M}$ of the family with coefficients in $\mathbb V(2)$, with non-zero boundary
-component at $z=1$ (Proposition~\ref{prop:H1}), whose archimedean regulator at $\tau_0$ equals $X(\tau_0)$ of
-Proposition~\ref{prop:main}. Its Fourier data are expected to involve Proposition~\ref{prop:W1728}.
-\end{conjecture}
+\subsection{Level one}
+At level one $F=E_4^{1/2}$ and $1-z=E_6^2/E_4^3$, so the rule of Proposition~\ref{prop:uniform} suggests
+\[
+h_1:=F^2\sqrt{1-z}=\frac{E_6}{E_4^{1/2}}=1-624q+64368q^2-12403776q^3+2449464432q^4-\cdots\in\Z[[q]],
+\]
+which converges for $y>\sqrt3/2$ and satisfies $h_1(i/y)=-y^4h_1(iy)$.
 
-\begin{remark}[what has been ruled out]
-$\Delta X$ is \emph{not} reproduced (residual $\ge10^{-7}$, coefficients not natural) by: Fourier or Eichler-type
-$\sigma_{-3}(n)P(ny)q^n$ corrections; Fourier parts of $E(\tau,s)$ and $\partial_sE(\tau,s)$ at $s=2$ with their
-Euler derivatives; single Hecke neighbours $\ell=2,3,5,7$ and signed Hecke-lift traces; the scalar higher Green's
-function on the diagonal (twisted or not, with or without CM-line phase); $y\,\partial_y\log(1-z)$; combinations of
-$y^k\log(1-z)$, $\mathrm{Li}_2(z)$, $z/(1-z)$; and $\Psi=-\sum_n\frac{w_n}{n^2}(1+\frac1{2\pi ny})\cos(2\pi nx)e^{-2\pi ny}$
-with $y\partial_y\Psi$, where $\sum w_nq^n=1728\Delta E_4/E_6^2$. The last failure has residual $2\cdot10^{-4}$.
+\begin{theorem}[numerical]\label{thm:closed}
+For all eleven series, $X(\tau_0)=\mathcal R(h_1)(\tau_0)$ with $L(h_1,3)=62\,\zeta(3)$. Equivalently, uniformly at all four levels,
+\[
+c=-\frac{120\,\gamma_s\,z\,A}{\sqrt{1-z}\,L(2,\chi)}\;\mathcal R\bigl(F^2\sqrt{1-z}\bigr)(\tau_0).
+\]
+At level one the agreement is to all $45$ digits of \texttt{data/level1\_deltaX.json} for $X$, and to $70$ digits for the eleven rational
+constants $c$ (from $20$ for $d=7$ to $\tfrac5{36992}$ for $d=163$). The value $L(h_1,3)=62\,\zeta(3)$ holds to $30$ digits
+(\texttt{scripts/level1\_closed\_form.py}).
+\end{theorem}
+
+\begin{remark}[how it was found, and the old correction]
+The working conjecture $X\approx y\partial_y\G-\zeta(3)/(120\pi y)$ has the right constant term
+$\frac{\pi^2}{90}y^2-\frac{31\zeta(3)}{120\pi y}$, which is the constant term of $\mathcal R(h_1)$ since $\frac{62}{240}=\frac{31}{120}$; and
+$y\partial_y$ of $e^{-t}(1+\frac1t)$ is $-e^{-t}(t+1+\frac1t)$, which is why the old correction $\Delta X$ had $q$-coefficient
+$2\pi y-\frac{21}5(1+\frac1{2\pi y})$. Peeling off the Fourier coefficients of $X$ from the $45$-digit table gave
+$5n^2b_n=-26,\,2682,\,-516824,\,102061018$ for $n\le4$, which are $\frac1{24}$ times the coefficients of $E_6/E_4^{1/2}$.
+None of the candidates in the earlier list of failures has this shape. The earlier remark that the Fourier data
+``involve Proposition~\ref{prop:W1728}'' was wrong.
 \end{remark}
 
-\section{Numerical targets}
-$\Delta X(\tau_0)$ to 45 digits for all eleven $d$ is in \texttt{data/level1\_deltaX.json}, in the conventions of
-\texttt{scripts/level1\_c\_formula.py}. If Conjecture~\ref{lem:open} is proved with an explicit
-formula, the remaining steps (Frobenius matrix, weighted truncation, CM line, finite endpoint) carry over from
-\texttt{manuscript/main.tex}, Sections~3, 4 and~7, and \eqref{eq:law} would be expected to follow; this transfer has not been verified.
+\begin{remark}
+In Theorem~\ref{thm:closed} the derivative $y\partial_y$ plays no role, and no Hecke operator or Green's function appears:
+$X$ is again a Laplace eigenfunction with $s=2$, like $D_\ell$. The only change from level $\ell$ is the weight-four function fed into $\mathcal R$.
+In the manuscript, $h_\ell=M^{(\ell)}$ is (up to the factor $\frac{\ell^2-1}{240}$) the de Rham realization $\frac12F_{4,\phi_\ell}$ of the Eisenstein class (\texttt{lem:dR}),
+and $\mathcal R(h_\ell)$ is its real-analytic realization. So Theorem~\ref{thm:closed} says what the de Rham realization of the missing level-one class must be.
+\end{remark}
+
+\begin{proposition}[old Proposition 4.4, kept for reference]\label{prop:W1728}
+Let $f_n=q^{-n}+O(1)$ be the weight $-2$ weakly holomorphic basis ($f_1=E_4E_6/\Delta$) and $R_{-2}$ the raising operator. Then
+$R_{-2}f_n(i)=2\pi\cdot1728\,P_n(1728)$, where $f_n=f_1P_n(j)$. (These numbers do not occur in $X$.)
+\end{proposition}
+
+\section{Why there is no Eisenstein class from a modular curve (proved)}
+\begin{proposition}\label{prop:notmodular}
+$h_1=E_6/E_4^{1/2}$ is not a meromorphic function on $\HH$; hence $h_1\,\omega_{\rm can}^{\otimes2}\,dq/q$ is not the de Rham realization of
+any Eisenstein class (or any class) pulled back from a modular curve $Y(N)$.
+\end{proposition}
+\begin{proof}
+$E_4$ has a simple zero at $\rho=e^{2\pi i/3}$ (valence formula) and $E_6(\rho)\ne0$, so $h_1$ changes sign under continuation around $\rho$.
+The de Rham realizations of the Eisenstein classes on $Y(N)$ (Kings--Loeffler--Zerbes, Proposition~4.3.3, as used in the manuscript), and of any class on $Y(N)$ restricted to the Tate curve, are given by modular forms of level $N$, which are holomorphic on $\HH$.
+\end{proof}
+Geometrically: the series lives on the $\rho$-cover $S_\rho$, $\rho^2=1-z$, which is branched over $j=1728$ and $j=0$. A cover of
+$SL_2(\Z)\backslash\HH$ by $\Gamma\backslash\HH$, with $\Gamma$ of finite index, cannot be branched to order two over the elliptic point of order three, so $S_\rho$ is not a modular curve; this is Proposition~\ref{prop:notmodular} again.
+At level $\ell$, by contrast, $h_\ell$ is a modular form on $\Gamma_0(\ell)$, which is why the manuscript could use the classes of Kings--Loeffler--Zerbes.
+The sign change of $h_1$ around $\rho$ plays the role of the Fricke sign $D_\ell(-1/(\ell\tau))=-D_\ell(\tau)$ in the subsection on complex regulators of the manuscript.
+
+\section{What remains}
+\begin{conjecture}[the missing input]\label{lem:open}
+On the $\rho$-cover $S_\rho$ of the level-one $t$-line there is a class
+$\mathcal X_1\in H^3_{\rm mot}(\mathcal E\times_{S_\rho}\mathcal E,\Q(3))$ in the symmetric-tensor part whose de Rham realization on the Tate curve is
+$\frac1{120}h_1\,\omega_{\rm can}^{[2]}\,dq/q$ and whose real-analytic realization has middle coefficient $-\mathcal R(h_1)$ along $\omega_{\rm can}\eta_\infty$.
+\end{conjecture}
+At level $\ell$ these two statements are the de Rham lemma (\texttt{lem:dR}) of the manuscript for $\frac2{\ell^2-1}\mathcal X$. Granting Conjecture~\ref{lem:open}, and granting
+that the manuscript's sections on the Frobenius matrix, the weighted truncation and the overconvergent primitive (\texttt{lem:xi}), the syntomic identification and the specialization transfer to $s=6$, which has
+not been checked line by line, the global comparison goes through with one change. The genus identity (\texttt{lem:genus}) is replaced by Borel's theorem:
+$\beta$ lies in the $\chi'$-part of $K_3^{(2)}(H)_\Q$, which has rank one, so $m=4\kappa X/(G(\chi)L(2,\chi))$ is automatically rational, and
+\eqref{eq:law} follows with $c$ as in Theorem~\ref{thm:closed}. The Galois bookkeeping of the complex-regulator subsection needs the sign change of Proposition~\ref{prop:notmodular}
+in place of the Fricke involution. What would then still be numerical is only the \emph{value} of each rational $c$ (known to $70$ digits), and the evaluation $L(h_1,3)=62\zeta(3)$.
+
+\begin{remark}[open questions]
+(1) Prove $L(h_1,3)=62\,\zeta(3)$. Note $62\ne\frac{120}{\ell(\ell+1)}\big|_{\ell=1}=60$.
+(2) Construct $\mathcal X_1$, perhaps by descent from a modular curve through a cover on which $\sqrt{E_4}$ becomes single-valued after a
+change of the elliptic family, or directly from the Clausen square $\mathbb V=\mathrm{Sym}^2\mathbb W$ and the boundary classes of Proposition~\ref{prop:H1}.
+(3) Prove the genus-type evaluation $\mathcal R(h_1)(\tau_0)\in\Q^\times\cdot\frac{\sqrt{1-z}}{zA}L(2,\chi)$ directly, without $\mathcal X_1$.
+\end{remark}
 
 \end{document}

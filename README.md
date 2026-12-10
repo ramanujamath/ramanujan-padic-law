@@ -47,10 +47,19 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
   S(p) ≡ 13591409·(−40020/p)·p + (5/36992)·p³·L(3−p, χ₋₄₀₀₂₀) (mod p⁴).
 - **The character, exactly:** χ = χ_{d_K}·χ_{ℚ(√(1−z))}, using 1 − z = E₆²/E₄³. This rule also gives
   D = −8 for the 1103 series and D = −4 for (42n+5)/64ⁿ.
-- **The constant c, leading term only:** c ≈ −(25/3)·zA·[y∂_y𝒢(τ₀) − ζ(3)/(120πy₀)] / (√(1−z)·L(2, χ)), the ℓ → 1 limit
-  of κ_ℓ·D_ℓ plus a −ζ(−3)ζ(3)/(πy) term. Relative error 7·10⁻³ at d = 7, 8·10⁻¹¹ at d = 67, 3·10⁻¹⁷ at d = 163
-  (`scripts/level1_c_formula.py`). An exponentially small correction is still missing, so this is not yet a closed form,
-  and the level-1 version of the proof (no Fricke descent on X(1)) is not written.
+- **The constant c, in closed form (numerical, Dec 2026).** One rule covers all four levels:
+
+      c = −120γ_s · zA · ℛ(F²√(1−z))(τ₀) / (√(1−z) · L(2, χ)),
+      ℛ(h)(τ) = (π²/90)y² − L(h,3)/(240πy) + (1/120) Σₙ hₙ n⁻² (1 + 1/(2πny)) e^{−2πny} cos(2πnx).
+
+  Here F is the weight-2 form of the family and h = F²√(1−z) has weight 4.
+  - At level ℓ = 2, 3, 4, h = (ℓ²E₄(ℓτ) − E₄)/(ℓ² − 1), and ℛ(h) is exactly 2D_ℓ/(ℓ²−1). This is proved (`notes/level1_construction.pdf`, Prop. 4.1).
+  - At level 1, h = E₆/E₄^{1/2} and L(h,3) = 62ζ(3). This reproduces all 11 constants c to 70 digits, and the regulator to all 45 stored digits
+    (`scripts/level1_closed_form.py`). It replaces the old leading-term approximation of `scripts/level1_c_formula.py`.
+- **What is still missing for a proof.** E₆/E₄^{1/2} is not a modular form: it changes sign around ρ = e^{2πi/3}. So no Eisenstein class from a modular curve
+  has this de Rham realization, and that is the precise level-1 obstruction. The missing input is a motivic class on the ρ-cover with de Rham
+  realization (1/120)h·ω²dq/q (Conjecture 6.1 of the notes). Given that class, Borel's theorem would replace the genus identity. The transfer of the
+  Frobenius-matrix steps to s = 6 has not been checked line by line.
 
 ## Layout
 
@@ -66,6 +75,9 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 | `scripts/check_law.py` | Exact check of the mod p⁴ law |
 | `scripts/verify_inputs.py` | Checks of the weighted formula (exact), CM eigenline, genus identity, formula for c (numerical) and finite endpoints (exact) |
 | `scripts/check_level4_frobenius.py` | The level-4 weighted formula on its own |
+| `notes/level1_construction.tex`, `.pdf` | Level-1 family: the local system, the closed form of the regulator, and what remains |
+| `scripts/check_law_level1.py`, `data/law_table_level1.csv` | The level-1 law for the 11 series, p < 170 |
+| `scripts/level1_closed_form.py` | The closed form ℛ(E₆/E₄^{1/2}) against the 45-digit regulators and the 11 constants c (under a minute) |
 
 ## Running
 
