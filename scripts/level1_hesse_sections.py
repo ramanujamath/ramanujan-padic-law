@@ -187,6 +187,28 @@ if __name__ == '__main__':
           '  /(Im tau0 R) =', mp.nstr(D19 / (mp.sqrt(19) / 2 * R19), 45))
     print('     R(h1)((1+sqrt-19)/2) - 4 sqrt114/95 L(2,chi_-24) =', mp.nstr(R19 - 4 * mp.sqrt(114) / 95 * L24, 3))
 
+    # (4f) d = 28: found by hesse_homotopy.c and msolve (exact over Q), shape (7,2), w0 = 255/4, lam = sqrt(255):
+    #      E = 263169/128 - 14985/32 t + 139/8 t^2 - t^3/6,
+    #      M = i (87723/64 - 1755/16 t + 9/4 t^2 - t^3/81),   R = W^2 + 156 W + 2439.
+    tt = sp.symbols('t')
+    E28 = sp.Rational(263169, 128) - sp.Rational(14985, 32) * tt + sp.Rational(139, 8) * tt ** 2 - tt ** 3 / 6
+    M28 = sp.I * (sp.Rational(87723, 64) - sp.Rational(1755, 16) * tt + sp.Rational(9, 4) * tt ** 2 - tt ** 3 / 81)
+    P28 = sp.expand(E28.subs(tt, ss ** 2) + ss * M28.subs(tt, ss ** 2))
+    W28 = sp.Rational(255, 4) - ss ** 2
+    R28 = sp.expand(W28 ** 2 + 156 * W28 + 2439)
+    print('(4f) d = 28: Hesse identity', sp.expand(P28 ** 3 + P28.subs(ss, -ss) ** 3 + W28 * R28 * P28 * P28.subs(ss, -ss) - R28 ** 3))
+    v28 = []
+    for ea in (1, -1):
+        for el in (1, -1):
+            Pc = [mp.mpc(sp.re(sp.N(c, 70)), ea * sp.im(sp.N(c, 70))) for c in reversed(sp.Poly(P28, ss).all_coeffs())]
+            Rc = [mp.mpf(sp.N(c, 70)) for c in reversed(sp.Poly(R28, ss).all_coeffs())]
+            v28.append((beta_D_general(Pc, Rc, el * mp.sqrt(255)), ea * el))   # sqrt(-255) = i sqrt(255)
+    D28 = mp.fsum(c * v for v, c in v28) / 4; L255 = Lchi(-255); R28v = mp.mpf(X['28']['X'])
+    print('     trivial part', mp.nstr(mp.fsum(v for v, _ in v28) / 4, 3),
+          '  D_chi/(sqrt255 L(2,chi_-255)) =', mp.nstr(D28 / (mp.sqrt(255) * L255), 45),
+          '  /(Im tau0 R) =', mp.nstr(D28 / (mp.sqrt(7) * R28v), 45))
+    print('     R(h1)(i sqrt7) / L(2,chi_-255) =', mp.identify(abs(D28) / (40 * mp.sqrt(7)) / L255, ['sqrt(255)', 'sqrt(7)', 'sqrt(1785)', 'sqrt(105)', 'sqrt(51)', 'sqrt(15)', 'sqrt(17)', 'sqrt(85)']))
+
     # (5) exact consequence at d = 12: R(h1)(i sqrt3) = (15/4) sqrt15 L / (40 sqrt3) = (3 sqrt5/32) L
     z, A = sp.Rational(4, 125), 11
     Lsym = sp.Symbol('L', positive=True)
