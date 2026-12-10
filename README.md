@@ -94,6 +94,7 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 | `scripts/check_level4_frobenius.py` | The level-4 weighted formula on its own |
 | `scripts/hesse_homotopy.c`, `scripts/hesse_sweep.py` | C homotopy solver for Hesse sections and its sweep driver (build: `gcc -O2 -march=native -o hesse_homotopy hesse_homotopy.c -lm`) |
 | `scripts/hesse_norm_mixed.py`, `scripts/hesse_norm_numeric.py` | Norm-form search with mixed multiplicities D = c t F_e G₁G₂²G₃³, numerical multistart plus 120-digit refinement; found d = 67 |
+| `scripts/hesse_norm_163.py`, `scripts/hesse_norm_roots.py` | d = 163 search: high-precision filtering of near-solutions (residual ~ e^{−π√d}) and a root parametrization (imaginary, sign-alternating roots of B; real roots of G) |
 | `scripts/level1_norm_sections.py` | Rebuilds and verifies the d = 43, 67 sections; computes D_χ, ℛ(h₁) and c′ |
 | `scripts/hesse_norm.py` | Norm-form search for d = 8k+3 (Ψ = κηB³), solved with msolve; d = 43 in 0.5 s |
 | `scripts/hesse_guided.py`, `scripts/hesse_reduced.py` | Guided least-squares search (structured starts) and the reduced k-unknown search from the divisor of D |

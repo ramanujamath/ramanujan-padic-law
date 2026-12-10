@@ -62,7 +62,8 @@ def system_mixed(d, e, g1, g2, g3, msign):
         eta = sp.Integer(1); Fe = sp.expand((W ** 3 - 27).subs(sub))
     else:
         raise ValueError
-    c, kk = sp.symbols('cc kk')
+    fix = os.environ.get('FIXCK') == '1'          # c = -1, kappa = -2 i msign (d = 19, 43, 67)
+    c, kk = (sp.Integer(-1), sp.Integer(-2 * msign)) if fix else sp.symbols('cc kk')
     D = sp.expand(c * s ** 2 * Fe * G1 * G2 ** 2 * G3 ** 3)
     R1 = sp.expand(G1 * G2 * G3 * L)
     N = sp.expand(D - 3 * Ws * R1)
@@ -78,8 +79,8 @@ def system_mixed(d, e, g1, g2, g3, msign):
     for j in range(2 * k, Dd.degree() + 1, 2):
         eqs += split(Dd.coeff_monomial(s ** j))
     eqs = [sp.expand(x) for x in eqs if sp.expand(x) != 0]
-    vars_ = c1 + c2 + cb + gg + [c, kk]
-    degs = [g1 - j for j in range(g1)] + [g2 - j for j in range(g2)] + [l - j for j in range(l)] + [2 * (g3 - i) for i in range(g3)] + [0, 0]
+    vars_ = c1 + c2 + cb + gg + ([] if fix else [c, kk])
+    degs = [g1 - j for j in range(g1)] + [g2 - j for j in range(g2)] + [l - j for j in range(l)] + [2 * (g3 - i) for i in range(g3)] + ([] if fix else [0, 0])
     pieces = dict(A1=A1, A2=A2, B=B, G3w=G3w, eta=eta, k=k, w0=w0)
     return eqs, vars_, degs, pieces
 
