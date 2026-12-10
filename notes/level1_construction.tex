@@ -28,7 +28,7 @@ which is exactly why there is no Eisenstein class from a modular curve at level 
 conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
 Gamma quotients at the conifold, and Proposition~4.5 proves the oddness of $\mathcal R(h_1)$ under $\tau\mapsto-1/\tau$. Section~9 rewrites $c$ through an $SL_2(\Z)$-invariant function $\Psi$.
 \emph{Status (December 2026).} Sections 10--13 replace Conjecture~\ref{lem:open} by the Doran--Kerr class of a K3 family. Theorem~\ref{thm:final} proves the law with a constant $c'\in\Q$ given in closed form;
-$c'$ agrees with the tabulated $c$ to $69$ digits. For $d=7,8,11,12,16,19,27,28,43$, Section~\ref{sec:routec} constructs the extra curve explicitly (Hesse sections, Subsections~\ref{subsec:hesse} and~\ref{subsec:normform}), and Theorems~\ref{thm:d8} and~\ref{thm:d7d12} prove $c'=c$ ($20$, $-\frac{15}2$, $15$, $-\frac58$, $-\frac54$, $\frac52$, $\frac5{12}$, $-\frac5{81}$, $\frac5{64}$); this also fixes the sign $\varepsilon=+1$ for all eleven series. Two things remain: the literature citations to check, and the equality $c'=c$ for the two largest series ($d=67,163$). Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
+$c'$ agrees with the tabulated $c$ to $69$ digits. For $d=7,8,11,12,16,19,27,28,43,67$, Section~\ref{sec:routec} constructs the extra curve explicitly (Hesse sections, Subsections~\ref{subsec:hesse} and~\ref{subsec:normform}), and Theorems~\ref{thm:d8} and~\ref{thm:d7d12} prove $c'=c$ ($20$, $-\frac{15}2$, $15$, $-\frac58$, $-\frac54$, $\frac52$, $\frac5{12}$, $-\frac5{81}$, $\frac5{64}$, $\frac5{104}$); this also fixes the sign $\varepsilon=+1$ for all eleven series. Two things remain: the literature citations to check, and the equality $c'=c$ for the largest series ($d=163$, Chudnovsky's). Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
 \end{abstract}
 
 \section{The series and the law}
@@ -1217,7 +1217,7 @@ Substituting into Theorem~\ref{thm:final} gives the values of $c'$:
 \end{itemize}
 \end{proof}
 
-So the law with the tabulated constant is now proved, under the cited inputs, for $d=7,8,11,12,16,19,27,28$, and for $d=43$ by Subsection~\ref{subsec:normform}. For $d=67,163$ the pattern predicts sections of height $\frac{67}2,\frac{163}2$, of the norm form with $(k,e,\deg G)=(8,2,2)$ and $(20,2,6)$.
+So the law with the tabulated constant is now proved, under the cited inputs, for $d=7,8,11,12,16,19,27,28$, and for $d=43,67$ by Subsection~\ref{subsec:normform}. For $d=163$ the pattern predicts a section of height $\frac{163}2$ of the norm form with $(k,e,\deg G)=(20,2,6)$.
 The shapes found so far are $(\deg P,\deg_wR)=(1,1),(2,0),(3,2),(3,0),(4,1),(5,3),(7,4),(7,2)$ for $d=7,8,11,12,16,19,27,28$; those for $d=11,19,27$ carry the shared factor $s$. For $d\equiv3\pmod8$ ($d=11,19$) they suggest $(2k+1,k+1)$ for $d=8k+3$, that is $(11,6)$, $(17,9)$ and $(41,21)$ for $d=43,67,163$. With the shared factor imposed ($P(0)=0$ and $R=(W-w_0)R_1$), the first of these has $16$ unknowns. That is out of reach of a total-degree homotopy ($3^{16}$ paths), and a Gröbner basis over $\mathbb F_{32003}$ did not finish in $10$ minutes.
 
 \emph{Search optimizations.}
@@ -1273,6 +1273,21 @@ R=s^2(s^2+147)(s^8+531s^6+91728s^4+5539107s^2+85766121)
 \mathcal R(h_1)\bigl(\tfrac{1+\sqrt{-43}}2\bigr)=\tfrac{3\sqrt{645}}{86}\,L(2,\chi_{-15}),\qquad c'=c=\tfrac5{64}.
 \]
 The argument of Theorem~\ref{thm:d7d12} applies verbatim: $h(S)=\frac{43}2$, so $\mu^2\in\frac1{387}\Z$.
+
+\emph{$d=67$} ($k=8$, $w_0=-1320$, $\lambda=4\sqrt{-330}$). The same pure-cube shape holds, $(e,\deg G)=(2,2)$, now with $\eta=s-21\sqrt{-3}$ and $\kappa=+2i$ (as at $d=19$; at $d=43$ the signs are $\eta=s+9\sqrt{-3}$ and $\kappa=-2i$). Multistart Levenberg--Marquardt on the $10$ rational unknowns $(B,G,c,\kappa/i)$ found it (\texttt{scripts/hesse\_norm\_mixed.py}); a refinement to $120$ digits gives integers:
+\[
+G=W^2+858W+90729,\qquad B=s^6+7\sqrt{-3}\,s^5+2367s^4+13824\sqrt{-3}\,s^3+1544265s^2+6305121\sqrt{-3}\,s+195458751 .
+\]
+The rebuilt section has integer coefficients, with $\deg P=17$, and
+\[
+R=-s^2(s^4+1782s^2+700569)(s^{12}+4881s^{10}+9271827s^8+8539592022s^6+3833028073683s^4+722943868699953s^2+38204123342480001)
+\]
+(\texttt{data/level1\_section\_d67.json}, \texttt{scripts/level1\_norm\_sections.py}). The Hesse equation holds identically. Moreover $D_\chi(\beta)=-\frac{220}{13}\sqrt{330}\,L(2,\chi_{-1320})$ and $D_\chi(\beta)/(y_0\mathcal R(h_1)(\tau_0))=-40$, so
+\[
+\mathcal R(h_1)\bigl(\tfrac{1+\sqrt{-67}}2\bigr)=\tfrac{11\sqrt{22110}}{871}\,L(2,\chi_{-1320}),\qquad c'=c=\tfrac5{104},
+\]
+and as before $h(S)=\frac{67}2$ and $\mu^2\in\frac1{603}\Z$.
+In this search every other splitting of $D$ (mixed multiplicities $D=c\,tF_eG_1G_2^2G_3^3$) gives only near-solutions with residual $10^{-11}$--$10^{-9}$, close to $e^{-\pi\sqrt{67}}\approx 7\cdot10^{-12}$; these are not genuine (at $100$ digits they stall at the same residual).
 
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), 24--49, \S2.3 and Table~1) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
