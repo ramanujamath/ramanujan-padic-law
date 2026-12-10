@@ -25,7 +25,7 @@ The same formula, with $h$ the weight-four Eisenstein series of level $\ell$, \e
 which is exactly why there is no Eisenstein class from a modular curve at level one. Section~6 transfers the manuscript's Sections~2--4 to $s=6$
 (checked), with the twist isomorphism $(x,y)\mapsto(-x,iy)$ in place of the Fricke isogeny. Section~7 shows that the eleven congruences follow from a single
 conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
-Gamma quotients at the conifold.
+Gamma quotients at the conifold, and Proposition~4.5 proves the oddness of $\mathcal R(h_1)$ under $\tau\mapsto-1/\tau$. Section~9 rewrites $c$ through an $SL_2(\Z)$-invariant function $\Psi$.
 \end{abstract}
 
 \section{The series and the law}
@@ -182,10 +182,30 @@ So the archimedean constant $L(h,3)$ is the $\zeta(3)$-term of the Gamma class o
 corresponding term of the $p$-adic Gamma factor $H_p$. Section~\ref{sec:L3} turns this into a proof at level one.
 \end{remark}
 
-\begin{proposition}[numerical]\label{prop:Sodd}
-$\mathcal R(h_1)(-1/\tau)=-\mathcal R(h_1)(\tau)$ for $\tau$ near $i$ (checked to $23$--$33$ digits at five points; the continuation of $E_4^{1/2}$ is
-along paths that avoid the orbit of $\rho$). In particular $\mathcal R(h_1)(i)=0$, which is equivalent to the definition of $L(h_1,3)$.
+\begin{proposition}\label{prop:Sodd}
+Let $D\subset\HH$ be a simply connected open set that contains the imaginary axis and avoids the $SL_2(\Z)$-orbit of $\rho=e^{2\pi i/3}$, with $SD=D$, and define
+$\mathcal R(h_1)$ on $D$ by \eqref{eq:R}, with its non-constant part written as the Eichler integral along paths in $D$ (the branch of $E_4^{1/2}$ positive on the
+imaginary axis). Then $\mathcal R(h_1)(-1/\tau)=-\mathcal R(h_1)(\tau)$ on $D$. In particular $\mathcal R(h_1)(i)=0$.
 \end{proposition}
+\begin{proof}
+Put $Q_\tau(w)=(w-\tau)(w-\bar\tau)$, $r=|\tau|^2$, and $\Phi(\tau)=\int_\tau^{i\infty}(h_1-1)Q_\tau\,dw$, split at $i$. On $D$, $h_1(-1/w)=-w^4h_1(w)$ (on the axis
+$E_4^{1/2}(i/y)=y^2E_4^{1/2}(iy)$ and $E_6(i/y)=-y^6E_6(iy)$; then continue), and $Q_{-1/\tau}(-1/w)=Q_\tau(w)/(w^2r)$. Substituting $u=-1/w$,
+\begin{gather*}
+r\,\Phi(-1/\tau)+\Phi(\tau)=m_2-(\tau+\bar\tau)m_1+r\,m_0-\int_\tau^i(1+w^{-4})Q_\tau(w)\,dw,\\
+m_k=\int_i^{i\infty}(h_1-1)w^k\,dw+\int_0^i(h_1+w^{-4})w^k\,dw .
+\end{gather*}
+On the axis, $u\mapsto1/u$ turns the second integral into $-\int_1^\infty(h_1(iu)-1)u^{2-k}du$, so
+$m_k=i^{k+1}\int_1^\infty(h_1(iu)-1)(u^k-u^{2-k})\,du$: $m_1=0$ and $m_0=m_2=-i(\Lambda(3)-\frac23)$. The non-constant part of $\mathcal R$ is
+$\frac1{120}\operatorname{Re}\bigl(\frac{2\pi^2i}y\Phi\bigr)$ and $\operatorname{Im}(-1/\tau)=y/r$, so the period terms contribute
+$\frac{\pi^2}{60y}(\Lambda(3)-\frac23)(1+r)$; with $L(h_1,3)=4\pi^3\Lambda(3)$ the $\Lambda(3)$ part cancels the transformed $1/y$ terms of \eqref{eq:R} exactly.
+What remains is the elementary identity
+\[
+\tfrac{\pi^2}{90}\Bigl(y^2+\tfrac{y^2}{r^2}\Bigr)-\tfrac{\pi^2(1+r)}{90\,y}-\tfrac1{120}\operatorname{Re}\Bigl(\tfrac{2\pi^2i}{y}\bigl[A(i)-A(\tau)\bigr]\Bigr)=0,\quad
+A(w)=\tfrac{w^3}3-xw^2+rw-\tfrac1w+\tfrac{x}{w^2}-\tfrac{r}{3w^3},
+\]
+($A$ is a primitive of $(1+w^{-4})Q_\tau$), which holds identically in $x,y$ (checked symbolically).
+\end{proof}
+Numerically, along the straight path from $-1/\tau_0$ to $i$ (on which $|E_4|\ge1.46$), $\mathcal R(h_1)(-1/\tau_0)=-X(\tau_0)$ to $10^{-26}$ at all eleven CM points.
 This is the level-one form of $D_\ell(-1/(\ell\tau))=-D_\ell(\tau)$; see Section~\ref{sec:transfer}.
 
 \begin{remark}[how it was found, and the old correction]
@@ -291,7 +311,7 @@ known only to $70$ digits; this could be settled by a denominator bound for $m$.
 (1) Done: $L(h_1,3)=62\,\zeta(3)$ is Theorem~\ref{thm:L3}. (The formula $\frac{120}{\ell(\ell+1)}$ would give $60$ at $\ell=1$; it is $2\mu_s$ that is uniform.)
 (2) Construct $\mathcal X_1$, perhaps by descent from a modular curve through a cover on which $\sqrt{E_4}$ becomes single-valued after a
 change of the elliptic family, or directly from the Clausen square $\mathbb V=\mathrm{Sym}^2\mathbb W$ and the boundary classes of Proposition~\ref{prop:H1}.
-(3) Prove the genus-type evaluation $\mathcal R(h_1)(\tau_0)\in\Q^\times\cdot\frac{\sqrt{1-z}}{zA}L(2,\chi)$ directly, without $\mathcal X_1$.
+(3) Prove the genus-type evaluation $\mathcal R(h_1)(\tau_0)\in\Q^\times\cdot\frac{\sqrt{1-z}}{zA}L(2,\chi)$ directly, without $\mathcal X_1$; equivalently, the CM-value statement for the invariant function $\Psi$ of Section~\ref{sec:Psi}.
 \end{remark}
 
 
@@ -378,6 +398,30 @@ Numerically (\texttt{scripts/level1\_conifold.py}, $45$ digits) $\tau_0=-7.35743
 $\tau_2-4\pi^2\tau_0=1\cdot10^{-32}$. The residues are $R_{1/6}=-0.0123324\ldots$, $R_{1/2}=0.3767870\ldots$, $R_{5/6}=-1.3644546\ldots$; the cotangent formula
 reproduces $\tau_0,\tau_1,\tau_2$, and $1+\sum R_p=0$, to the $10^{-8}$ accuracy of the residue sums. The two ingredients are now visible separately: $62$ is
 the Gamma class $-[v^3]\log C(v)$, and $4\pi^2=\pi^2\csc^2\frac\pi6$ comes from the position of the poles of $\Gamma(1+6s)$.
+\end{remark}
+
+
+\section{An $SL_2(\Z)$-invariant form of the constant}\label{sec:Psi}
+Since $\rho=E_6/E_4^{3/2}$ also satisfies $\rho(-1/\tau)=-\rho(\tau)$, $\rho(\tau+1)=\rho(\tau)$, and changes sign exactly where $h_1$ does (around the orbit of
+$e^{2\pi i/3}$), the quotient
+\[
+\Psi(\tau):=\frac{\mathcal R(h_1)(\tau)}{\rho(\tau)}=\mathcal R\bigl(F_0^2\rho\bigr)/\rho
+\]
+should be a single-valued $SL_2(\Z)$-invariant real-analytic function on $\HH$ minus the orbit of $i$; it tends to $0$ at the orbit of $e^{2\pi i/3}$, is bounded near
+$i$, and $\Psi=\frac{\pi^2}{90}y^2-\frac{31\zeta(3)}{120\pi y}+O(y^2e^{-2\pi y})$ at the cusp. Numerically, $\Psi(\gamma\tau)=\Psi(\tau)$ for $\gamma=ST,\,TS,\,(ST)^2$ at
+two test points (12 digits), with $\mathcal R$ computed by path integration. In these terms the constant of \eqref{eq:law} is, at every level,
+\[
+c=-120\,\gamma_s\,\frac{zA\;\Psi_\ell(\tau_0)}{L(2,\chi)},\qquad \Psi_\ell=\frac{\mathcal R(F_0^2\rho)}{\rho},
+\]
+since $\rho(\tau_0)=\sqrt{1-z}$; for $\ell=2,3,4$, $\Psi_\ell=\frac{2}{\ell^2-1}D_\ell/\rho$ is invariant under $\Gamma_0(\ell)$ and the Fricke involution.
+So the remaining archimedean statement (Remark~7.3(3)) is: \emph{the CM values of the invariant function $\Psi$ at the eleven class-number-one points are
+rational multiples of $L(2,\chi_{d_K}\chi_{\Q(\sqrt{1-z})})/(zA)$.}
+
+\begin{remark}[literature]
+For level four, Sun and Zhou (arXiv:2602.12091, 2026) evaluate Ramanujan-type series with second-order harmonic numbers through the Eichler integral of $E_4$
+and Epstein zeta values at CM points; this is the series form of the genus identity used in the manuscript. Zhou (arXiv:2503.05599) treats the
+$\binom{2k}k\binom{3k}k\binom{6k}{3k}$ family only with first-order harmonic numbers (logarithms of rationals at Chudnovsky's argument) and remarks that there is no
+automorphic interpretation for the parameter $a=-\frac16$. This matches Proposition~\ref{prop:notmodular}. We found no level-one evaluation in terms of $L(2,\chi)$ in the literature.
 \end{remark}
 
 \end{document}
