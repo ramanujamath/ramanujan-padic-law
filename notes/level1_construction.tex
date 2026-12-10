@@ -18,13 +18,14 @@
 These notes record what is established, and what is still missing, in extending the mod $p^4$ law of
 \texttt{manuscript/main.tex} to the eleven rational Ramanujan series of level one, Chudnovsky's included.
 Sections 2 and~3 are proved; the identities in Section~1 are classical; \eqref{eq:law} is numerical.
-Section~4 gives the archimedean regulator in closed form (Theorem~\ref{thm:closed}, numerical to $45$ digits, and $70$ digits for $c$):
+Section~4 gives the archimedean regulator in closed form (Theorem~\ref{thm:closed}, numerical to $45$ digits, and $70$ digits for $c$; its constant is proved in Section~8):
 it is the real-analytic Eichler lift $\mathcal R(h)$ of the weight-four function $h=F^2\sqrt{1-z}=E_6/E_4^{1/2}$.
 The same formula, with $h$ the weight-four Eisenstein series of level $\ell$, \emph{is} the level-$\ell$ regulator of the manuscript
 (Proposition~\ref{prop:uniform}, proved). So all four levels follow one rule. Section~5 shows that $h$ is not a modular form,
 which is exactly why there is no Eisenstein class from a modular curve at level one. Section~6 transfers the manuscript's Sections~2--4 to $s=6$
 (checked), with the twist isomorphism $(x,y)\mapsto(-x,iy)$ in place of the Fricke isogeny. Section~7 shows that the eleven congruences follow from a single
-conjecture: the existence of a motivic class with the de Rham realization of Section~4.
+conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
+Gamma quotients at the conifold.
 \end{abstract}
 
 \section{The series and the law}
@@ -155,13 +156,13 @@ h_1:=F^2\sqrt{1-z}=\frac{E_6}{E_4^{1/2}}=1-624q+64368q^2-12403776q^3+2449464432q
 which converges for $y>\sqrt3/2$ and satisfies $h_1(i/y)=-y^4h_1(iy)$.
 
 \begin{theorem}[numerical]\label{thm:closed}
-For all eleven series, $X(\tau_0)=\mathcal R(h_1)(\tau_0)$ with $L(h_1,3)=62\,\zeta(3)$. Equivalently, uniformly at all four levels,
+For all eleven series, $X(\tau_0)=\mathcal R(h_1)(\tau_0)$, where $L(h_1,3)=62\,\zeta(3)$ (proved in Theorem~\ref{thm:L3}). Equivalently, uniformly at all four levels,
 \[
 c=-\frac{120\,\gamma_s\,z\,A}{\sqrt{1-z}\,L(2,\chi)}\;\mathcal R\bigl(F^2\sqrt{1-z}\bigr)(\tau_0).
 \]
 At level one the agreement is to all $45$ digits of \texttt{data/level1\_deltaX.json} for $X$, and to $70$ digits for the eleven rational
-constants $c$ (from $20$ for $d=7$ to $\tfrac5{36992}$ for $d=163$). The value $L(h_1,3)=62\,\zeta(3)$ holds to $30$ digits
-(\texttt{scripts/level1\_closed\_form.py}).
+constants $c$ (from $20$ for $d=7$ to $\tfrac5{36992}$ for $d=163$). The value $L(h_1,3)=62\,\zeta(3)$ is checked to $30$ digits by direct integration (\texttt{scripts/level1\_closed\_form.py}) and
+proved in Section~\ref{sec:L3}; only the identity $X=\mathcal R(h_1)$ at the CM points is numerical.
 \end{theorem}
 
 \begin{proposition}[the two constants are uniform]\label{prop:mu}
@@ -170,7 +171,7 @@ $\mu_s=10,5,3$ for $\ell=2,3,4$ and, for $s=6$, $\log H_p=\Psi_p(6w)-\Psi_p(3w)-
 \[
 L(h_\ell,3)=2\mu_s\,\zeta(3)\qquad(\ell=2,3,4),
 \]
-and Theorem~\ref{thm:closed} says that the same holds at level one: $L(h_1,3)=62\,\zeta(3)=2\mu_6\,\zeta(3)$.
+and the same holds at level one: $L(h_1,3)=62\,\zeta(3)=2\mu_6\,\zeta(3)$ (Theorem~\ref{thm:L3}).
 \end{proposition}
 \begin{proof}
 $\frac{120}{\ell(\ell+1)}=20,10,6$ and $2\mu_s=20,10,6$.
@@ -178,9 +179,7 @@ $\frac{120}{\ell(\ell+1)}=20,10,6$ and $2\mu_s=20,10,6$.
 \begin{remark}
 $2\mu_s\zeta(3)=-[v^3]\sum_i\nu_i\log\Gamma(1+k_iv)$, since $\log\Gamma(1+x)=-\gamma x+\sum_{k\ge2}(-1)^k\zeta(k)x^k/k$ and $\sum_i\nu_ik_i=0$.
 So the archimedean constant $L(h,3)$ is the $\zeta(3)$-term of the Gamma class of the family, as the $p$-adic constant $\mu_s\sigma_p$ is the
-corresponding term of the $p$-adic Gamma factor $H_p$. This is the expected shape of a proof of $L(h_1,3)=62\zeta(3)$: write
-$\int_1^\infty(h_1(iy)-1)(y^2-1)\,dy$ in the variable $t$, using $h\,dq/q=F_0\,dt/t$ and $y^2F_0\in\Q Y_2+\Q Y_1+\Q F_0$ (Clausen), and continue
-$\theta^{-1}(t^vG)$ to the conifold $t=1/N$ by a Barnes integral.
+corresponding term of the $p$-adic Gamma factor $H_p$. Section~\ref{sec:L3} turns this into a proof at level one.
 \end{remark}
 
 \begin{proposition}[numerical]\label{prop:Sodd}
@@ -289,10 +288,96 @@ known only to $70$ digits; this could be settled by a denominator bound for $m$.
 (Remark~\ref{rem:exc}).
 
 \begin{remark}[open questions]
-(1) Prove $L(h_1,3)=62\,\zeta(3)=2\mu_6\zeta(3)$, the Gamma-class identity of Proposition~\ref{prop:mu}. (Note that the formula $\frac{120}{\ell(\ell+1)}$ would give $60$ at $\ell=1$; it is $2\mu_s$, not $\frac{120}{\ell(\ell+1)}$, that is uniform.)
+(1) Done: $L(h_1,3)=62\,\zeta(3)$ is Theorem~\ref{thm:L3}. (The formula $\frac{120}{\ell(\ell+1)}$ would give $60$ at $\ell=1$; it is $2\mu_s$ that is uniform.)
 (2) Construct $\mathcal X_1$, perhaps by descent from a modular curve through a cover on which $\sqrt{E_4}$ becomes single-valued after a
 change of the elliptic family, or directly from the Clausen square $\mathbb V=\mathrm{Sym}^2\mathbb W$ and the boundary classes of Proposition~\ref{prop:H1}.
 (3) Prove the genus-type evaluation $\mathcal R(h_1)(\tau_0)\in\Q^\times\cdot\frac{\sqrt{1-z}}{zA}L(2,\chi)$ directly, without $\mathcal X_1$.
+\end{remark}
+
+
+\section{Proof that $L(h_1,3)=62\,\zeta(3)$}\label{sec:L3}
+Notation: $t=1/j=z/1728$, $C(x)=\Gamma(1+6x)/(\Gamma(1+3x)\Gamma(1+x)^3)$, so $C_n=C(n)=\frac{(6n)!}{(3n)!\,n!^3}$;
+$r_n(v)=C(n+v)/C(v)$, $G(v,t)=\sum_nr_n(v)t^n$, $F_i=[v^i]G$, and $Y_k=[v^k](t^vG)$, so $Y_0=F_0$, $Y_1=F_0\log t+F_1$,
+$Y_2=\frac12F_0\log^2t+F_1\log t+F_2$. Put $t_1=1/1728$ (the conifold $z=1$, i.e.\ $\tau=i$).
+
+\begin{lemma}[classical inputs]\label{lem:L3inputs}
+(a) $\log q=Y_1/F_0$, i.e.\ $q=t\exp(F_1/F_0)$ inverts $t=1/j(q)$. (b) $F_1^2=2F_0F_2$, i.e.\ $Y_1^2=2F_0Y_2$.
+\end{lemma}
+\begin{proof}
+(a) is the classical mirror map for $1/j$: $F_0$ and $Y_1$ span the solutions of $D_0$ with at most a simple logarithm, and the ratio of periods is $2\pi i\tau$
+(normalized by $t=q+O(q^2)$). (b) $D_0$ is the symmetric square of the ${}_2F_1(\frac1{12},\frac5{12};1)$ operator (Clausen), whose Frobenius solutions
+$\omega_0=F_0^{1/2}$ and $\omega_1=\omega_0\log t+g$, $g(0)=0$, give the solutions $\omega_0^2,\omega_0\omega_1,\frac12\omega_1^2$ of $D_0$; these have the
+logarithmic leading terms of $Y_0,Y_1,Y_2$ and vanishing constant terms of the non-logarithmic parts, so they are $Y_0,Y_1,Y_2$, and $Y_1^2=2Y_0Y_2$.
+Both are checked as power series to $25$ terms (\texttt{scripts/level1\_conifold.py}).
+\end{proof}
+
+\begin{lemma}[reduction to the conifold]\label{lem:L3red}
+Let $P(v)=\sum_{n\ge0}r_n(v)\,t_1^{n+v}/(n+v)$ and $A_k=[v^k]P$. Then $L(h_1,3)=A_2-2\pi^2A_0$.
+\end{lemma}
+\begin{proof}
+On $\tau=iy$, $y\ge1$, the parameter $t=1/j(iy)$ decreases from $t_1$ to $0$. By Lemma~\texttt{lem:periods} at level one (Section~\ref{sec:transfer}),
+$h_1\,dq/q=F_0\,dt/t$; also $dq/q=-2\pi\,dy$, and by Lemma~\ref{lem:L3inputs}, $-2\pi y=Y_1/F_0$ and $y^2F_0=Y_2/(2\pi^2)$. Put $P(v,t)=\sum_nr_n(v)t^{n+v}/(n+v)$. Since $\theta_tP(v,t)=t^vG(v,t)=\sum_kY_kv^k$, the coefficient $[v^k]P(v,t)$ is a primitive of $Y_k$, and
+$[v^k]P(v,t)=\frac{(\log t)^{k+1}}{(k+1)!}+o(1)$ as $t\to0$. The coefficients of $r_n(v)t_1^n$ are $O(n^{-3/2}\log^kn)$, so the series converge at $t_1$ and are continuous there (Abel).
+For $Y>1$ and $t_Y=t(iY)$, $\log t_Y=-2\pi Y+O(e^{-2\pi Y})$, and
+\[
+\int_1^Yh_1(y^2-1)\,dy=\frac1{2\pi}\int_{t_Y}^{t_1}\Bigl(\frac{Y_2}{2\pi^2}-F_0\Bigr)\frac{dt}t
+=\frac{A_2}{4\pi^3}-\frac{A_0}{2\pi}+\frac{Y^3}3-Y+o(1).
+\]
+Subtracting $\int_1^Y(y^2-1)\,dy=\frac{Y^3}3-Y+\frac23$ and letting $Y\to\infty$ gives $\Lambda(3)=\frac{A_2}{4\pi^3}-\frac{A_0}{2\pi}$, and $L(h_1,3)=4\pi^3\Lambda(3)$.
+\end{proof}
+
+Write $P(v)=T(v)/C(v)$ with $T(v)=\sum_{n\ge0}f(n+v)$, $f(s)=C(s)\,1728^{-s}/s$, and $T(v)=\sum_{k\ge-1}\tau_kv^k$ ($\tau_{-1}=1$).
+Since $\log\Gamma(1+x)=-\gamma x+\sum_{k\ge2}(-1)^k\zeta(k)x^k/k$,
+\[
+\log C(v)=\sum_{k\ge2}\frac{(-1)^k\zeta(k)}k\,(6^k-3^k-3)\,v^k=2\pi^2v^2-62\,\zeta(3)\,v^3+O(v^4),
+\]
+because $12\zeta(2)=2\pi^2$ and $\frac{216-27-3}3=62$. Hence $A_0=\tau_0$, $A_2=\tau_2-2\pi^2\tau_0+62\zeta(3)$, and by Lemma~\ref{lem:L3red}
+\begin{equation}\label{eq:L3tau}
+L(h_1,3)=62\,\zeta(3)+\bigl(\tau_2-4\pi^2\tau_0\bigr).
+\end{equation}
+
+\begin{proposition}\label{prop:lattice}
+$\tau_2=4\pi^2\tau_0$.
+\end{proposition}
+\begin{proof}
+\emph{Poles and zeros of $f$.} $\Gamma(1+6s)$ has simple poles at $s=-m/6$, $m\ge1$. For $m$ even, $1+3s=1-\frac m2$ is a non-positive integer and $1/\Gamma(1+3s)$
+cancels the pole; for $m\equiv0\pmod6$, $1/\Gamma(1+s)^3$ adds a triple zero. So $f$ has a simple pole at $s=0$ with residue $C(0)=1$, simple poles at
+$s=-k/6$ for odd $k$, triple zeros at the negative integers, and no other poles.
+
+\emph{Decay.} By Stirling, $C(s)1728^{-s}=\kappa\,s^{-3/2}(1+O(1/s))$ uniformly in $|\arg s|\le\pi-\varepsilon$ (the exponential terms cancel because
+$1728=6^6/3^3$ and $\sum_i\nu_ik_i=0$). Near the negative axis, the reflection formula $\Gamma(1+x)\Gamma(-x)=-\pi/\sin\pi x$ gives
+$C(s)=-\pi^{-3}\,\frac{\sin(3\pi s)\sin^3(\pi s)}{\sin(6\pi s)}\cdot\frac{\Gamma(-3s)\Gamma(-s)^3}{\Gamma(-6s)}$, where the trigonometric factor
+$\sin^3(\pi s)/(2\cos3\pi s)$ is bounded on horizontal lines away from its poles $s\in\frac16+\frac13\Z$, and the Gamma quotient times $1728^{-s}$ is
+$O(|s|^{-3/2})$ by Stirling for $-s$. Hence
+$|f(s)|\le K|s|^{-5/2}$ for $|s|\ge1$ outside discs of radius $\frac1{20}$ about the poles.
+
+\emph{The lattice sum.} So $\Pi(v)=\sum_{n\in\Z}f(n+v)$ converges locally uniformly off the poles, is $1$-periodic and meromorphic, with simple poles
+only at $v\equiv0$ (residue $1$) and $v\equiv p\in\{\frac16,\frac12,\frac56\}$ (residue $R_p$, the sum of the residues of $f$ at the poles $s\equiv p$), and
+$\Pi(v)\to0$ as $|\operatorname{Im}v|\to\infty$, since $\sum_n(n^2+Y^2)^{-5/4}\to0$. The function
+$\Pi(v)-\pi\cot\pi v-\sum_pR_p\,\pi\cot\pi(v-p)$ is entire, periodic and bounded, hence constant; its limits at $\pm i\infty$ are $\pm i\pi(1+\sum_pR_p)$, so
+both vanish:
+\[
+\Pi(v)=\pi\cot\pi v+\sum_{p\in\{\frac16,\frac12,\frac56\}}R_p\,\pi\cot\pi(v-p),\qquad 1+R_{1/6}+R_{1/2}+R_{5/6}=0 .
+\]
+
+\emph{Back to $T$.} $T(v)=\Pi(v)-\sum_{m\ge1}f(v-m)$, and by the triple zeros and the decay bound the last sum is $O(v^3)$ near $v=0$. So $\tau_0,\tau_1,\tau_2$
+are the Laurent coefficients of the cotangent sum. The terms $\pi\cot\pi v$ and $\pi\cot\pi(v-\frac12)=-\pi\tan\pi v$ are odd. For $p=\frac16,\frac56$,
+$\pi\cot\pi(v-p)$ has $[v^0]=-\pi\cot\pi p$ and $[v^2]=-\pi^3\csc^2(\pi p)\cot(\pi p)$, and $\csc^2\frac\pi6=\csc^2\frac{5\pi}6=4$. Hence
+$\tau_2=4\pi^2\tau_0$.
+\end{proof}
+
+\begin{theorem}\label{thm:L3}
+$L(h_1,3)=62\,\zeta(3)=2\mu_6\,\zeta(3)$.
+\end{theorem}
+\begin{proof}
+\eqref{eq:L3tau} and Proposition~\ref{prop:lattice}.
+\end{proof}
+
+\begin{remark}
+Numerically (\texttt{scripts/level1\_conifold.py}, $45$ digits) $\tau_0=-7.35743497205196\ldots$, $\tau_1=47.3447664254903\ldots$, and
+$\tau_2-4\pi^2\tau_0=1\cdot10^{-32}$. The residues are $R_{1/6}=-0.0123324\ldots$, $R_{1/2}=0.3767870\ldots$, $R_{5/6}=-1.3644546\ldots$; the cotangent formula
+reproduces $\tau_0,\tau_1,\tau_2$, and $1+\sum R_p=0$, to the $10^{-8}$ accuracy of the residue sums. The two ingredients are now visible separately: $62$ is
+the Gamma class $-[v^3]\log C(v)$, and $4\pi^2=\pi^2\csc^2\frac\pi6$ comes from the position of the poles of $\Gamma(1+6s)$.
 \end{remark}
 
 \end{document}

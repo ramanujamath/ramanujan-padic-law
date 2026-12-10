@@ -58,7 +58,10 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
     (`scripts/level1_closed_form.py`). It replaces the old leading-term approximation of `scripts/level1_c_formula.py`.
 - **Exceptional primes.** At every prime 5 ≤ p < 200 not dividing den(z), the law holds for all 11 series except at the two primes dividing den(c): d = 67 at p = 13 (holds mod p³) and d = 163 at p = 17 (holds mod p²). There p | L(3−p, χ). So the level-1 statement is for p ∤ den(z)·den(c) (`scripts/check_level1_steps.py main`).
 - **The manuscript's Sections 2–4 at s = 6 (checked).** The constants are N = 1728, β = (120, 1104, 2592), γ = 5/72 and μ = 31. With them, `scripts/check_level1_steps.py` runs the manuscript's own checks: the operator identities, Dwork division, the unit factor, the parametrization F₀ = E₄^{1/2}, the CM line, the weighted truncation and the target congruence (4.1). All pass. The Fricke isogeny becomes the twist isomorphism (x, y) ↦ (−x, iy), with μ² = −1 = −ℓ, and τ ↦ −1/τ flips ρ = E₆/E₄^{3/2}. ℛ(h₁) is odd under it (numerical), as D_ℓ is under Fricke.
-- **Uniform ζ(3) constant.** L(h,3) = 2μ_s·ζ(3) at all four levels: 20, 10, 6 for ℓ = 2, 3, 4 (exact), and 62 = 2·31 at level 1 (30 digits). This is the ζ(3) term of the Gamma class Σ ν log Γ(1 + kv).
+- **Uniform ζ(3) constant, proved at level 1.** L(h,3) = 2μ_s·ζ(3) at all four levels: 20, 10, 6 for ℓ = 2, 3, 4, and 62 = 2·31 at level 1. Section 8 of the notes proves the level-1 value:
+  - The Mellin integral reduces to the conifold sum T(v) = Σₙ C(n+v)·1728^{−(n+v)}/(n+v), with C(x) = Γ(1+6x)/(Γ(1+3x)Γ(1+x)³). That gives L = 62ζ(3) + (τ₂ − 4π²τ₀), and 62 is the Gamma class: −[v³] log C(v) = 62ζ(3).
+  - The lattice sum Σ_{n∈ℤ} f(n+v) is a finite sum of cotangents. Since csc²(π/6) = 4, this forces τ₂ = 4π²τ₀.
+  - `scripts/level1_conifold.py` checks every step (τ₂ − 4π²τ₀ = 10⁻³² at 45 digits).
 - **What is still missing for a proof.** E₆/E₄^{1/2} is not a modular form: it changes sign around ρ = e^{2πi/3}. So no Eisenstein class from a modular curve
   has this de Rham realization, and that is the precise level-1 obstruction. The missing input is a motivic class on the ρ-cover with de Rham
   realization (1/120)h·ω²dq/q (Conjecture 7.1 of the notes). Theorem 7.2 of the notes shows that this one conjecture gives all 11 congruences
@@ -81,6 +84,7 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 | `notes/level1_construction.tex`, `.pdf` | Level-1 family: the local system, the closed form of the regulator, and what remains |
 | `scripts/check_law_level1.py`, `data/law_table_level1.csv` | The level-1 law for the 11 series, p < 170 |
 | `scripts/check_level1_steps.py` | The manuscript's checks of Sections 2–4 with the s = 6 constants, and the law at every prime p < 200 (about two minutes) |
+| `scripts/level1_conifold.py` | The conifold sum behind L(h₁,3) = 62ζ(3), and exact checks of the mirror map and the Clausen relation |
 | `scripts/level1_closed_form.py` | The closed form ℛ(E₆/E₄^{1/2}) against the 45-digit regulators and the 11 constants c (under a minute) |
 
 ## Running
