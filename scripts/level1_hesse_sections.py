@@ -61,6 +61,23 @@ def beta_D_general(Pc, Rc, lam):
                              + sum(BW((b - r) / b) for b in q for r in rho))
 
 
+def beta_D_general_common(Pc, Rc, lam):
+    """As beta_D_general, but allowing common roots of P, P~, R (terms [0]_2 = 0 are dropped)."""
+    P = lambda s: sum(c * s ** i for i, c in enumerate(Pc)); R = lambda s: sum(c * s ** i for i, c in enumerate(Rc))
+    def rz(cs):
+        while len(cs) > 1 and abs(cs[-1]) == 0: cs = cs[:-1]
+        k = 0
+        while k < len(cs) and cs[k] == 0: k += 1          # exact roots s = 0
+        rest = cs[k:]
+        roots = [mp.mpc(0)] * k + (list(mp.polyroots(list(reversed(rest)), maxsteps=200, extraprec=200)) if len(rest) > 1 else [])
+        return [x + lam / 2 for x in roots]
+    p = rz(Pc); q = [lam - x for x in p]; rho = rz(Rc)
+    B = lambda x: mp.mpf(0) if abs(x) < mp.mpf(10) ** -40 else BW(x)
+    pp = (P(-lam / 2) / R(-lam / 2)) ** 3
+    return BW(pp) / 3 + 3 * (sum(B((a - b) / a) for a in p for b in q) - sum(B((a - r) / a) for a in p for r in rho)
+                             + sum(B((b - r) / b) for b in q for r in rho))
+
+
 def Lchi(D):
     f = abs(D)
     return mp.fsum(int(sp.kronecker_symbol(D, a)) * mp.zeta(2, mp.mpf(a) / f) for a in range(1, f + 1)) / f ** 2
@@ -124,6 +141,37 @@ if __name__ == '__main__':
     print('(4b) d = 7: D_chi/(sqrt15 L(2,chi_-15)) =', mp.nstr(D7 / (mp.sqrt(15) * L15), 45),
           '  /(Im tau0 R) =', mp.nstr(D7 / (mp.sqrt(7) / 2 * R7), 45))
     print('     R(h1)((1+sqrt-7)/2) - sqrt105/112 L =', mp.nstr(R7 - mp.sqrt(105) / 112 * L15, 3))
+
+    # (4c) d = 11: found by hesse_homotopy.c, (deg P, deg_w R) = (4, 2), integer coefficients:
+    #      P = s (s^2 - 4 s + 7), R = s^2 (s^2 + 3) = (W + 5)(W + 8), w0 = -8, lam = 4 sqrt(-2).
+    #      P, P~ and R share the root s = 0; the formula still applies with D(0) = 0.
+    ss = sp.symbols('s')
+    P11, R11p = ss * (ss ** 2 - 4 * ss + 7), ss ** 2 * (ss ** 2 + 3)
+    print('(4c) d = 11: Hesse identity', sp.expand(P11 ** 3 + P11.subs(ss, -ss) ** 3 + (-8 - ss ** 2) * R11p * P11 * P11.subs(ss, -ss) - R11p ** 3))
+    Pc = [mp.mpf(c) for c in reversed(sp.Poly(P11, ss).all_coeffs())]; Rc = [mp.mpf(c) for c in reversed(sp.Poly(R11p, ss).all_coeffs())]
+    v11 = [beta_D_general_common(Pc, Rc, sg * 4j * mp.sqrt(2)) for sg in (1, -1)]
+    D11 = (v11[0] - v11[1]) / 2; L8 = Lchi(-8); R11 = mp.mpf(X['11']['X'])
+    print('     D_chi/(sqrt8 L(2,chi_-8)) =', mp.nstr(D11 / (mp.sqrt(8) * L8), 45),
+          '  /(Im tau0 R) =', mp.nstr(D11 / (mp.sqrt(11) / 2 * R11), 45))
+    print('     R(h1)((1+sqrt-11)/2) - 8 sqrt22/165 L(2,chi_-8) =', mp.nstr(R11 - 8 * mp.sqrt(22) / 165 * L8, 3))
+
+    # (4d) d = 16: found by hesse_homotopy.c, (deg P, deg_w R) = (4, 1):
+    #      P = -147/8 + 9 s^2 - s^4/2 + sqrt(-2) s (49/4 - 3 s^2/2),  R = W + 57,  w0 = 33/2, lam = sqrt(66).
+    a2 = sp.sqrt(2) * sp.I
+    P16 = -sp.Rational(147, 8) + 9 * ss ** 2 - ss ** 4 / 2 + a2 * ss * (sp.Rational(49, 4) - sp.Rational(3, 2) * ss ** 2)
+    R16p = sp.Rational(33, 2) - ss ** 2 + 57
+    print('(4d) d = 16: Hesse identity', sp.expand(P16 ** 3 + P16.subs(ss, -ss) ** 3 + (sp.Rational(33, 2) - ss ** 2) * R16p * P16 * P16.subs(ss, -ss) - R16p ** 3))
+    v16 = []
+    for ea in (1, -1):
+        for el in (1, -1):
+            Pc = [mp.mpc(sp.re(sp.N(c, 70)), ea * sp.im(sp.N(c, 70))) for c in reversed(sp.Poly(P16, ss).all_coeffs())]
+            Rc = [mp.mpf(sp.N(c, 70)) for c in reversed(sp.Poly(R16p, ss).all_coeffs())]
+            v16.append((beta_D_general(Pc, Rc, el * mp.sqrt(66)), ea * el))   # sqrt(-132) = sqrt(-2) sqrt(66)
+    D16 = mp.fsum(c * v for v, c in v16) / 4; L132 = Lchi(-132); R16 = mp.mpf(X['16']['X'])
+    print('     trivial part', mp.nstr(mp.fsum(v for v, _ in v16) / 4, 3),
+          '  D_chi/(sqrt132 L(2,chi_-132)) =', mp.nstr(D16 / (mp.sqrt(132) * L132), 45),
+          '  /(Im tau0 R) =', mp.nstr(D16 / (2 * R16), 45))
+    print('     R(h1)(2i) - 11 sqrt33/160 L(2,chi_-132) =', mp.nstr(R16 - 11 * mp.sqrt(33) / 160 * L132, 3))
 
     # (5) exact consequence at d = 12: R(h1)(i sqrt3) = (15/4) sqrt15 L / (40 sqrt3) = (3 sqrt5/32) L
     z, A = sp.Rational(4, 125), 11
