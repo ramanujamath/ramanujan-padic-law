@@ -173,6 +173,20 @@ if __name__ == '__main__':
           '  /(Im tau0 R) =', mp.nstr(D16 / (2 * R16), 45))
     print('     R(h1)(2i) - 11 sqrt33/160 L(2,chi_-132) =', mp.nstr(R16 - 11 * mp.sqrt(33) / 160 * L132, 3))
 
+    # (4e) d = 19: found by hesse_homotopy.c, shape (5, 3), integer coefficients:
+    #      P = s (s^2 + 3 s + 27)(s^2 + 9 s + 27),  R = (W^3 + 51 W^2 + 801 W + 3672) = -s^2 (s^4 + 21 s^2 + 81),
+    #      w0 = -24, lam = 4 sqrt(-6).
+    P19 = ss * (ss ** 2 + 3 * ss + 27) * (ss ** 2 + 9 * ss + 27)
+    W19 = -24 - ss ** 2
+    R19p = sp.expand(W19 ** 3 + 51 * W19 ** 2 + 801 * W19 + 3672)
+    print('(4e) d = 19: Hesse identity', sp.expand(P19 ** 3 + P19.subs(ss, -ss) ** 3 + W19 * R19p * P19 * P19.subs(ss, -ss) - R19p ** 3))
+    Pc = [mp.mpf(c) for c in reversed(sp.Poly(P19, ss).all_coeffs())]; Rc = [mp.mpf(c) for c in reversed(sp.Poly(R19p, ss).all_coeffs())]
+    v19 = [beta_D_general_common(Pc, Rc, sg * 4j * mp.sqrt(6)) for sg in (1, -1)]
+    D19 = (v19[0] - v19[1]) / 2; L24 = Lchi(-24); R19 = mp.mpf(X['19']['X'])
+    print('     D_chi/(sqrt24 L(2,chi_-24)) =', mp.nstr(D19 / (mp.sqrt(24) * L24), 45),
+          '  /(Im tau0 R) =', mp.nstr(D19 / (mp.sqrt(19) / 2 * R19), 45))
+    print('     R(h1)((1+sqrt-19)/2) - 4 sqrt114/95 L(2,chi_-24) =', mp.nstr(R19 - 4 * mp.sqrt(114) / 95 * L24, 3))
+
     # (5) exact consequence at d = 12: R(h1)(i sqrt3) = (15/4) sqrt15 L / (40 sqrt3) = (3 sqrt5/32) L
     z, A = sp.Rational(4, 125), 11
     Lsym = sp.Symbol('L', positive=True)
