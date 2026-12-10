@@ -3,6 +3,9 @@
   1. genus rule chi = chi_K * chi_real for all 11 rows;
   2. the closed form c' = -(25/3) z A R(h1)(tau0) / (sqrt(1-z) L(2,chi)) against the tabulated c,
      with a majorant bound for the tail of the q-series of h1 = E6/sqrt(E4);
+  4. (last block) the chi-irregular primes 7 <= p < 3000 (p | L(3-p,chi)) and v_p of the p-adic L-value
+     L_p(2, chi*omega^{-1}) == -(1/f) sum_{r<p^2, p!|r} r^{-2} g2(r mod f)  (mod p^2), g2 built with (p^2)^{-1} mod f;
+     this is -B_{k,chi}/k with k = p^2-p-1, by the Kummer congruence.
   3. the mod p^4 law with the tabulated c at the three primes p > 200 dividing B
      (263, 10177, 1045493) and at all good primes 211 <= p < PMAX (default 3000).
 
@@ -93,6 +96,25 @@ def law(d, p):
     return (S_mod(A, B, j, p) - rhs) % M == 0
 
 
+def _vpow(base, e, m):
+    res = np.ones_like(base); b = base % m
+    while e:
+        if e & 1: res = (res * b) % m
+        b = (b * b) % m; e >>= 1
+    return res
+
+
+def Lp2_mod_p2(D, p):
+    f, M = abs(D), p * p
+    c = np.array([int(sp.kronecker_symbol(D, u)) if math.gcd(u, f) == 1 else 0 for u in range(f)], dtype=float)
+    h = ((np.arange(f, dtype=np.int64) * pow(M, -1, f)) % f).astype(float)
+    g = np.rint(np.fft.irfft(np.fft.rfft(c) * np.conj(np.fft.rfft(h)), n=f)).astype(np.int64)
+    r = np.arange(1, M, dtype=np.int64); r = r[r % p != 0]
+    ri = _vpow(r, p * p - p - 1, M)
+    s = int(np.sum((ri * ri % M) * (g[r % f] % M) % M) % M)
+    return (-s * pow(f, -1, M)) % M
+
+
 def fund_disc(n):
     s = 1 if n > 0 else -1; core = 1
     for q, e in sp.factorint(abs(n)).items():
@@ -159,3 +181,16 @@ if __name__ == '__main__':
         summary[d] = dict(holds=ok, fails=fail, failed=failed, regular_primes=reg, log_product_regular=round(logP, 1))
         print(d, summary[d])
     json.dump(summary, open(os.path.join(here, '..', 'data', f'level1_law_check_211_{PMAX}.json'), 'w'), indent=1)
+
+    irr = {}
+    for d, r in rows.items():
+        D = int(r['chi=psi (disc)']); c = Fr(r['c']); j = int(r['j']); A, B = AB(r)
+        bad = set(sp.primefactors(6 * d * abs(j) * abs(j - 1728) * A * abs(D)))
+        lst = []
+        for p in sp.primerange(7, 3000):
+            if p not in bad and L_mod_p(D, p) == 0:
+                lst.append(dict(p=int(p), vp_Lp2='1' if Lp2_mod_p2(D, p) % (p * p) else '>=2',
+                                vp_c=-int(sp.multiplicity(p, c.denominator))))
+        irr[d] = dict(bad_primes=[int(q) for q in sorted(bad)], irregular=lst)
+        print('irregular', d, irr[d])
+    json.dump(irr, open(os.path.join(here, '..', 'data', 'level1_irregular_primes.json'), 'w'), indent=1)

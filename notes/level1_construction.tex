@@ -28,7 +28,7 @@ which is exactly why there is no Eisenstein class from a modular curve at level 
 conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
 Gamma quotients at the conifold, and Proposition~4.5 proves the oddness of $\mathcal R(h_1)$ under $\tau\mapsto-1/\tau$. Section~9 rewrites $c$ through an $SL_2(\Z)$-invariant function $\Psi$.
 \emph{Status (December 2026).} Sections 10--13 replace Conjecture~\ref{lem:open} by the Doran--Kerr class of a K3 family. Theorem~\ref{thm:final} proves the law with a constant $c'\in\Q$ given in closed form;
-$c'$ agrees with the tabulated $c$ to $69$ digits. Two things remain: the equality $c'=c$, which needs a bound on the denominator of $c'$ (Section~\ref{subsec:item1}), and four literature citations to check.
+$c'$ agrees with the tabulated $c$ to $69$ digits. Two things remain: four literature citations to check, and the equality $c'=c$. Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
 \end{abstract}
 
 \section{The series and the law}
@@ -859,7 +859,52 @@ Hence:
 If $\mathrm{den}(c')<10^{1000}$ for one series, then $\varepsilon=+1$; if it holds for a given series, then $c'=c$ for that series. In that case the law of~\eqref{eq:law} holds with the tabulated $c$ for every prime $p\ge5$ not dividing $\mathrm{den}(z)\,\mathrm{den}(c)$: the theorem covers $p>200$ with $p\nmid\mathrm{den}(c)$, and the finitely many remaining primes are checked directly (Remark~\ref{rem:exc}).
 \end{corollary}
 
-What is still missing is a denominator bound for $c'$, equivalently for $m$. Lemma~\ref{lem:padicden} shows that the only primes $p>200$ that can divide $\mathrm{den}(c')$ are the primes with $p\mid L(3-p,\chi)$. Three routes:
+\subsubsection*{Sharpening at irregular primes}
+Write $\ell_p=v_p\bigl(L_p(2,\chi\omega^{-1})\bigr)$. By the Kummer congruence ($k=p^2-p-1\equiv-1\pmod{p-1}$, and $(1+p)^{-p(p-1)}\equiv1\pmod{p^2}$),
+$L_p(2,\chi\omega^{-1})\equiv-B_{k,\chi}/k\pmod{p^2}$. The method of Section~13.4, with $p^2$ in place of $p$, gives
+\[
+L_p(2,\chi\omega^{-1})\equiv-\frac1f\sum_{\substack{r<p^2\\ p\nmid r}}r^{-2}\,g_2(r\bmod f)\pmod{p^2},\qquad g_2(c)=\sum_{u\bmod f}\chi(u)\bigl((u-c)\,\overline{p^2}\bmod f\bigr),
+\]
+which was validated against the exact $B_{k,\chi}$ at five pairs $(\chi,p)$.
+
+\begin{lemma}\label{lem:irr}
+Let $p$ be good, and assume the exact form $(1-p^{-2}\mathrm{Fr})\mathrm{reg}_p(c_H)=u\cdot\frac12G(\chi)L_p(2,\chi\omega^{-1})$ with $u$ a $p$-adic unit \emph{[Coleman; check the exact statement in BdJ]}. Then $v_p(c')\ge-\ell_p$. If moreover $S(p)\equiv B\chi(p)p\pmod{p^4}$, then $v_p(c')\ge1-\ell_p$.
+\end{lemma}
+\begin{proof}
+$m\,L_p$ is $p$-integral, because $\mathrm{reg}_p(\beta)$ is. The proof of the main theorem gives $S(p)-B\chi(p)p\equiv p^3\cdot u'\cdot(mL_p\bmod p)\pmod{p^4}$ with $u'$ a unit; this needs only the integrality of $mL_p$, not of $m$.
+\end{proof}
+
+\noindent\emph{Data} (\texttt{data/level1\_irregular\_primes.json}), for good primes $7\le p<3000$:
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+$d$ & irregular $p$ (with $\ell_p$) & $v_p(c)$\\
+\midrule
+$7,\ 12,\ 43$ ($\chi_{-15}$) & $17,29,2579$ (all $\ell_p=1$) & $0$\\
+$8$ & $109,733$ ($1$) & $0$\\
+$11$ & $1019$ ($1$) & $0$\\
+$16$ & $41$ ($1$) & $0$\\
+$19$ & $1097$ ($1$) & $0$\\
+$27$ & none & --\\
+$28$ & $383$ ($1$) & $0$\\
+$67$ & $\mathbf{13}$ ($1$), $79,503,1301$ ($1$) & $-1$ at $13$, else $0$\\
+$163$ & $\mathbf{17}$ ($\ell_{17}\ge2$) & $-2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+This is a sharp test of Lemma~\ref{lem:irr} (granting the argument at $p=13,17$, below the standing bound $200$). The two primes at which the law fails modulo $p^4$ are exactly where the bound $v_p(c)\ge-\ell_p$ is attained: $p=13$ for $d=67$, and $p=17$ for $d=163$. At every other irregular prime the law holds modulo $p^4$ and $c$ is $p$-integral, as the lemma predicts.
+Hence the theory accounts for every prime $p\ge7$ outside the bad set that divides a tabulated denominator.
+
+\subsubsection*{What exactly remains}
+By Lemmas~\ref{lem:padicden} and~\ref{lem:irr} and the data, if $\varepsilon c'\ne c$ then $\mathrm{den}(c')$ is a product of
+\begin{itemize}
+\item[(i)] powers of the \emph{bad primes} of the series: the primes dividing $6\,d\,j(j-1728)A\,D_\chi$, e.g.\ $\{2,3,5,7,11,19,23,29,127,163\}$ for $d=163$, together with the primes $<200$ if the standing bound is kept;
+\item[(ii)] irregular primes $p\ge3000$ with $S(p)\not\equiv B\chi(p)p\pmod{p^4}$, each to a power at most $\ell_p$.
+\end{itemize}
+and it exceeds $e^{2730}\cdot10^{69}/\mathrm{den}(c)$. Every tabulated denominator involves only $2$, $3$ and the two irregular primes $13$, $17$.
+Local methods cannot close the gap. (ii) is an infinite set, and at the bad primes (i) the $p$-adic method gives no information at all: the CM fibre is either outside the residue disc where the Frobenius matrix converges ($p\mid j$), or has bad reduction ($p\mid j-1728$). A global input is needed.
+
+What is still missing is a denominator bound for $c'$, equivalently for $m$. Three routes:
 (a) integral $K$-theory: $\beta$ lies in a lattice $\frac1N K_3(\mathcal O_H[\frac16])$ with $N$ explicit, and the regulator of a lattice generator is known by the Lichtenbaum conjecture for abelian fields (Huber--Kings, Burns--Greither), at the cost of computing $|K_2(\mathcal O_H)|$;
 (b) a direct CM evaluation of $\mathcal R(h_1)(\tau_0)$, i.e.\ Remark~7.3(3), the level-one genus identity;
 (c) an explicit computation of $\beta$: $Z$ is a curve on a CM K3 surface, and if it is rational, $\pi_*(\{x,y,z\}|_Z)$ is an explicit element of the Bloch group of $H$, to be compared with the cyclotomic element.
