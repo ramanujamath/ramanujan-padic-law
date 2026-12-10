@@ -444,4 +444,28 @@ ratio contains the primes $13,23,37,307,\dots$ of the Euler factors $\mathcal E_
 evaluation.
 \end{itemize}
 
+
+\section{Towards Conjecture~\ref{lem:open}: a K3 family and coordinate symbols (exploratory)}\label{sec:DK}
+\textbf{The family.} The Laurent polynomial $\varphi=x+y+z+\frac1{xyz^3}$ has $\mathrm{CT}(\varphi^{6n})=\frac{(6n)!}{(3n)!\,n!^3}=C_n$ and $\mathrm{CT}(\varphi^m)=0$ for $6\nmid m$.
+Its Newton polytope (vertices $e_1,e_2,e_3,(-1,-1,-3)$) is reflexive: the facet normals $(1,1,1),(1,1,-1),(1,-5,1),(-5,1,1)$ are integral and every facet
+lies at lattice distance $1$. So $\{\varphi=k\}$, $k^6=1/t=j$, is a family of K3 surfaces (the mirror of the sextic in $\mathbb P(1,1,1,3)$) with period $F_0$,
+and its transcendental local system is $\mathbb V$ (Section~2). At a CM point the fibre acquires an extra algebraic class on which Galois acts by $\chi$; this is the
+CM line of the manuscript.
+
+\textbf{Why this is a candidate.} For tempered $\varphi$, Doran--Kerr's coordinate symbol $\{x,y,z\}$ extends to a family of classes in
+$H^3_{\mathcal M}(X_t,\Q(3))$ whose higher normal function $V$ satisfies $\theta V\propto F_0$. That is the de Rham datum $a_\dR\propto e_0\,dt/t$ of Section~\ref{sec:transfer}, with no
+modular curve involved. Pairing its regulator with the CM algebraic class gives an element of $K_3$ of $\Q(\sqrt{D_\chi})$, i.e.\ a multiple of $L(2,\chi)$, as
+Theorem~\ref{thm:conditional} requires. Pairing it with the torus gives the Mahler measure $m(k-\varphi)=\log k-\sum_{n\ge1}C_n/(6n\,k^{6n})$, the
+level-one analogue of the families $f_2,f_3,f_4$ that Samart evaluated at CM points as $r_1L'(g,0)+r_2L'(\chi,-1)$ by Eisenstein--Kronecker lattice sums.
+
+\textbf{The obstruction found.} $\varphi$ is \emph{not} tempered. The facet $\mathrm{conv}(e_1,e_2,(-1,-1,-3))$ has the interior lattice point $(0,0,-1)$,
+and on it $\varphi$ restricts to $X+Y+\frac1{XY}$, which defines a genus-one curve. Putting a coefficient $c$ at the interior point makes the facet curve
+nodal for $c=-3$, but it changes the period sequence: $\mathrm{CT}\bigl((\varphi+c/z)^m\bigr)=1,0,2c,0,6c^2,0,20c^3+120,\dots$ (e.g.\ $1,6,54,660,10710,\dots$ for $c=3$).
+So the open task is a \emph{tempered} Laurent polynomial with period sequence $C_n$, presumably a mutation of $\varphi$.
+At the four CM points with $j>0$ ($d=8,12,16,28$), $m(k-\varphi)$ was computed to $60$ digits. Integer-relation searches against $L'(\chi,-1)$ and
+crude weight-$3$ lattice sums found nothing, which is inconclusive: the lattice sums had only $15$ digits and the weight-$3$ forms were guesses.
+
+\textbf{Denominators of $c$.} The primes $p\ge5$ dividing a denominator of $c$ (13 for $d=67$, 17 for $d=163$) divide $L(3-p,\chi)$, but not conversely:
+for $p<400$, $p\mid L(3-p,\chi)$ also for $p=17,29$ ($\chi_{-15}$), $109$ ($d=8$), $41$ ($d=16$), $7,383$ ($d=28$), $79$ ($d=67$), with no effect on $c$.
+
 \end{document}
