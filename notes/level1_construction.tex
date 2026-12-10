@@ -499,4 +499,54 @@ is strong evidence that \emph{$\mathcal X_1$ is a rational multiple of the Doran
 extension of $\{x,y,z\}$ over the compactified B$_1$ family (temperedness, plus the non-reflexive polytope); (b) the identification of its de Rham realization with
 $\frac1{120}e_0\,dt/t$ up to a rational factor; and (c) the syntomic compatibility, which for such symbols is the setting of Asakura's work on $p$-adic regulators of hypergeometric fibrations.
 
+
+\section{Reduction of Conjecture~\ref{lem:open} to the B$_1$ symbol}\label{sec:B1red}
+Let $\pi\colon\mathcal Y\to S'$ be the B$_1$ family $\{f=\lambda\}$ (suitably compactified and resolved) over the $\lambda$-line, $\lambda^2=1/t$, and let
+$\xi=\{x,y,z\}\in H^3_{\mathcal M}(\mathcal Y^\circ,\Q(3))$ be the coordinate symbol on the complement $\mathcal Y^\circ$ of the toric boundary.
+Since $f(-x,-y,-z)=-f(x,y,z)$, the map $(x,y,z)\mapsto(-x,-y,-z)$ identifies the fibres over $\pm\lambda$, and $\{-x,-y,-z\}=\{x,y,z\}$ in $\Q$-coefficients;
+so the family and $\xi$ descend to the $t$-line $S$.
+
+\begin{proposition}[de Rham realization]\label{prop:B1dR}
+Let $\omega_t$ be the residue of $\frac{dx}x\wedge\frac{dy}y\wedge\frac{dz}z/(1-f/\lambda)$, normalized so that its period over the vanishing torus $T$ is $F_0(t)$. Then the
+transcendental part of the de Rham realization of $\xi$ is $-\frac12\,[\omega_t]\,\frac{dt}t$.
+\end{proposition}
+\begin{proof}
+By Deninger's theorem, $\langle\mathrm{reg}(\xi_\lambda),T\rangle=m(\lambda-f)=\operatorname{Re}\bigl(\log\lambda-\sum_{m\ge1}\mathrm{CT}(f^m)/(m\lambda^m)\bigr)$ for $|\lambda|$ large. Differentiating termwise,
+$\theta_\lambda\,m=\operatorname{Re}\sum_{m\ge0}\mathrm{CT}(f^m)\lambda^{-m}=\operatorname{Re}F_0(\lambda^{-2})$, the period of $\omega$ over $T$. The Gauss--Manin derivative of the normal function is the period of
+its de Rham realization, which is therefore $\omega\otimes d\lambda/\lambda=-\frac12\,\omega\otimes dt/t$.
+\end{proof}
+
+Under an identification of the transcendental local system of the K3 family with $\mathbb V$ (both are the solution system of $D_0$, irreducible), $[\omega_t]$ and $e_0=\omega\otimes\omega$
+have the same period $F_0$, so they agree up to the rational index of the lattice comparison. Hence $a_\dR(\xi)=-60\,a_\dR(\mathcal X_1)$ up to that rational factor.
+
+\begin{proposition}[the Hodge realization is determined]\label{prop:uniqHodge}
+Two classes in $H^1_{\mathcal M}(S,\mathbb V(3))$ whose de Rham realizations agree in $H^1_\dR(S,\mathbb V)$ have the same absolute Hodge realization. The real
+regulator of a class with $a_\dR=\frac1{120}e_0\,dt/t$, paired with the $(1,1)$-vector $Q_\tau/\operatorname{Im}\tau$, is $\mathcal R(h_1)(\tau)$ up to the normalization of the twist.
+\end{proposition}
+\begin{proof}[Sketch]
+$H^0(S,\mathbb V)=0$ (Proposition~\ref{prop:H1}), so $H^1_{\mathcal H}(S,\mathbb V(3))\cong\mathrm{Hom}_{\rm MHS}(\Q,H^1(S,\mathbb V)(3))$, which injects into $H^1_\dR$. The real regulator is a single-valued real-analytic section
+whose derivative is the real part of $a_\dR$. Two such sections differ by a single-valued flat real section, and there are none. The Eichler integral (Section~4.1) is a primitive of
+$h_1\,dq/q=F_0\,dt/t$ along the $(1,1)$-direction. By Proposition~\ref{prop:Sodd} it is single-valued exactly when the $1/y$ constant is $L(h_1,3)$, and the $y^2$ term is forced by the
+constant term $a_0=1$ (a term $c_0|\tau|^2/y$ would violate $T$-invariance).
+\end{proof}
+
+\begin{theorem}[conditional on two geometric inputs]\label{thm:B1}
+Assume (A) $\xi$ extends to a class on the compactified, descended B$_1$ family over $S$, and (B) there is an algebraic correspondence identifying the transcendental motive of
+that family with $\mathrm{Sym}^2h^1$ of the elliptic family $E_\rho$ (with its descent), compatibly with the CM endomorphism at $\tau_0$. Then $\mathcal X_1:=r\,\xi$, for a suitable
+$r\in\Q^\times$, satisfies Conjecture~\ref{lem:open}. Hence Theorem~\ref{thm:conditional} gives the eleven level-one congruences, Chudnovsky's included, for $p>200$ not dividing the
+denominator of $c$.
+\end{theorem}
+\begin{proof}
+By Propositions~\ref{prop:B1dR} and~\ref{prop:uniqHodge}, $r\xi$ has de Rham realization $\frac1{120}e_0\,dt/t$ and real-analytic realization $\mathcal R(h_1)$. The syntomic identification
+(Proposition~\texttt{prop:syn} of the manuscript) uses only the de Rham realization and Lemma~\texttt{lem:nohor}, so it applies to $r\xi$ unchanged.
+\end{proof}
+
+\begin{remark}[status of (A) and (B), and the numerical check]
+For (A), $f$ is tempered (Section~\ref{sec:DK}), which is the Doran--Kerr condition for $\{x,y,z\}$ to have trivial residues along the toric boundary. Its Newton polytope is $3\Delta-(1,1,1)$ with
+$\Delta$ the tetrahedron of $xy+yz+zx+1$, which is not reflexive, so the compactification needs the resolution of the cubed facets; this has not been carried out.
+(B) is a Shioda--Inose-type statement for a one-parameter family of Picard rank $19$; it holds over $\C$ at the level of Hodge structures by the shared Picard--Fuchs operator, but its
+motivic form has not been checked. The B$_1$ Mahler measures of Section~\ref{sec:DK} are the torus pairings of the same section. That their Dirichlet parts are the simple multiples
+$\frac{15}2,10,\frac{15}2$ of $\frac{\sqrt{|d_K|}}\pi X(\tau_0)$ is the numerical check of Proposition~\ref{prop:uniqHodge} at the CM points.
+\end{remark}
+
 \end{document}
