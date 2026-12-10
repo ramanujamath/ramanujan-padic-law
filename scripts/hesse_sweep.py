@@ -5,8 +5,14 @@ For each accepted solution [P : P~ : R] the script computes D(beta) at the real 
 lambda = +-sqrt(4 w0) (Proposition prop:hessebeta) and prints D(beta)/(Im(tau0) R(h1)(tau0)).
 For the known cases d = 7, 8, 12 this ratio is +-40.
 
-Usage:  python3 hesse_sweep.py d n m [procs]        (builds the C solver if needed)
-        python3 hesse_sweep.py d all NMAX           (all (n, m) with n + 1 + m <= NMAX)
+Usage:  python3 hesse_sweep.py d n m [s]           one shape (s: shared-factor mode)
+        python3 hesse_sweep.py d all NMAX           all shapes with at most NMAX unknowns
+        python3 hesse_sweep.py d plan NMAX          only shapes allowed by Shioda's formula (below), stop at first hit
+
+Pruning (plan mode).  The six sections found so far all have height h(S) = 2 Im(tau0)^2 = d/2.  For a shape
+(n, m) with P, R coprime, x_W = -P P~ / R^2 has S.O = 2m at the roots of R and max(0, n - 2m - 2) at z = oo,
+so h = 4 + 2 S.O - contr with contr = i(18 - i)/18 from the I_18 fibre.  In shared-factor mode (s | P, s^2 | R)
+S.O = 2m - 1 + max(0, n - 2m - 2).  A shape is run only if its h_max - d/2 is one of the possible contr values.
 """
 import json, os, subprocess, sys, math
 import mpmath as mp
@@ -32,11 +38,39 @@ def w0_of(d):
     return r if j > 0 else -r
 
 
-def run(n, m, w0, procs=2, seed=1):
-    N = n // 2 + 1 + (n + 1) // 2 + m
+CONTR = sorted({i * (18 - i) / 18 for i in range(18)})
+
+
+def unknowns(n, m, sfac):
+    return n // 2 + 1 + (n + 1) // 2 + m - (2 if sfac and m > 0 else (1 if sfac else 0))
+
+
+def hmax(n, m, sfac):
+    SO = (2 * m - 1 if sfac and m > 0 else 2 * m) + max(0, n - 2 * m - 2)
+    return 4 + 2 * SO
+
+
+def plan(d, NMAX):
+    h0 = d / 2
+    jobs = []
+    for sf in (False, True):
+        for m in range(0, NMAX):
+            for n in range(1, 2 * NMAX + 2):
+                if sf and m == 0: continue
+                N = unknowns(n, m, sf)
+                if N > NMAX or N < 1: continue
+                diff = hmax(n, m, sf) - h0
+                if any(abs(diff - c) < 1e-9 for c in CONTR):
+                    jobs.append((N, n, m, sf))
+    return sorted(jobs)
+
+
+def run(n, m, w0, procs=2, seed=1, sfac=False):
+    N = unknowns(n, m, sfac)
     total = 3 ** N
     cuts = [total * k // procs for k in range(procs + 1)]
-    ps = [subprocess.Popen([EXE, str(n), str(m), mp.nstr(w0, 17), str(cuts[k]), str(cuts[k + 1]), str(seed)],
+    ps = [subprocess.Popen([EXE, str(n), str(m), mp.nstr(w0, 17), str(cuts[k]), str(cuts[k + 1]), str(seed),
+                            's' if sfac else '-'],
                            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True) for k in range(procs)]
     sols, info = [], []
     for p in ps:
@@ -119,18 +153,30 @@ if __name__ == '__main__':
     mp.mp.dps = 30
     build()
     d = int(sys.argv[1])
+    stop = False
     if sys.argv[2] == 'all':
         NMAX = int(sys.argv[3])
-        jobs = [(n, m) for m in range(0, NMAX) for n in range(1, NMAX) if n // 2 + 1 + (n + 1) // 2 + m <= NMAX]
+        jobs = sorted((unknowns(n, m, False), n, m, False) for m in range(0, NMAX) for n in range(1, 2 * NMAX)
+                      if unknowns(n, m, False) <= NMAX)
+    elif sys.argv[2] == 'plan':
+        jobs = plan(d, int(sys.argv[3])); stop = True
+        print(f'd={d}: h0 = {d / 2}; {len(jobs)} shapes to run:', [(n, m, 's' if sf else '') for _, n, m, sf in jobs], flush=True)
     else:
-        jobs = [(int(sys.argv[2]), int(sys.argv[3]))]
-    procs = int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[2] != 'all' else 2
+        sf = len(sys.argv) > 4 and sys.argv[4] == 's'
+        jobs = [(unknowns(int(sys.argv[2]), int(sys.argv[3]), sf), int(sys.argv[2]), int(sys.argv[3]), sf)]
     w0 = w0_of(d)
-    for n, m in jobs:
-        sols, info, total = run(n, m, w0, procs)
+    import time
+    for N, n, m, sf in jobs:
+        t0 = time.time()
+        sols, info, total = run(n, m, w0, 2, sfac=sf)
         sols = dedupe(sols)
         rows = analyse(d, n, m, sols)
-        good = [r for r in rows if r[0] == 'ok']
-        ratios = sorted({mp.nstr(r[1], 12) for r in good if r[1] is not None})
-        print(f'd={d} (n,m)=({n},{m}) paths={total}: {len(sols)} distinct solutions, {len(good)} nondegenerate;'
-              f' D(beta)/(y0 R) = {ratios}', flush=True)
+        ratios = sorted({mp.nstr(r[1], 12) for r in rows if r[1] is not None})
+        hit = any(abs(abs(r[1]) - 40) < 1e-6 for r in rows if r[1] is not None)
+        print(f'd={d} shape ({n},{m}){" s" if sf else ""} N={N} paths={total}: {len(sols)} solutions;'
+              f' D(beta)/(y0 R) = {ratios}  [{time.time() - t0:.0f}s]{"  HIT" if hit else ""}', flush=True)
+        if hit and stop:
+            for (res, R0, cond, vals), r in zip(sols, rows):
+                if r[1] is not None and abs(abs(r[1]) - 40) < 1e-6:
+                    print('  section:', ' '.join(f'{v.real:.15g}{v.imag:+.3g}j' for v in vals), flush=True)
+            break

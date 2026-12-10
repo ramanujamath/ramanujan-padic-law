@@ -1210,7 +1210,17 @@ Substituting into Theorem~\ref{thm:final} gives the values of $c'$:
 \end{proof}
 
 So the law with the tabulated constant is now proved, under the cited inputs, for $d=7,8,11,12,16,19$. For the remaining CM points $d=27,28,43,67,163$, the pattern predicts sections of height $h=2y_0^2=\frac{27}2,14,\frac{43}2,\frac{67}2,\frac{163}2$.
-The shapes found so far are $(\deg P,\deg_wR)=(1,1),(2,0),(3,2),(3,0),(4,1),(5,3)$ for $d=7,8,11,12,16,19$. For $d\equiv3\pmod8$ ($d=11,19$) they suggest $(2k+1,k+1)$ for $d=8k+3$, that is $(11,6)$, $(17,9)$ and $(41,21)$ for $d=43,67,163$. With $e_0=r_0=0$ imposed, the first of these has $16$ unknowns, which is out of reach of a total-degree homotopy ($3^{16}$ paths). It needs a structured ansatz or a monodromy solver.
+The shapes found so far are $(\deg P,\deg_wR)=(1,1),(2,0),(3,2),(3,0),(4,1),(5,3)$ for $d=7,8,11,12,16,19$. For $d\equiv3\pmod8$ ($d=11,19$) they suggest $(2k+1,k+1)$ for $d=8k+3$, that is $(11,6)$, $(17,9)$ and $(41,21)$ for $d=43,67,163$. With the shared factor imposed ($P(0)=0$ and $R=(W-w_0)R_1$), the first of these has $16$ unknowns. That is out of reach of a total-degree homotopy ($3^{16}$ paths), and a Gröbner basis over $\mathbb F_{32003}$ did not finish in $10$ minutes.
+
+\emph{Search optimizations.}
+\begin{enumerate}
+\item The homotopy solver now discards endpoints at which the full Jacobian is singular. These lie on positive-dimensional degenerate components; at $d=19$, shape $(5,3)$, there were $953$--$1563$ of them, and now none.
+\item A shared-factor mode imposes $s\mid P$ and $s^2\mid R$, which removes two unknowns.
+\item The driver runs only the shapes whose maximal height $h_{\max}$, by Shioda's formula, can drop to $d/2$ by one of the possible $I_{18}$ contributions $i(18-i)/18$.
+\end{enumerate}
+With these, each of the six known sections is recovered in at most $2$\,s, with exactly the $\pm$ pair of solutions.
+For rational $w_0$, \texttt{scripts/hesse\_singular.py} solves a shape exactly with Singular; for $w_0$ a cube root, it works over $\Q(a)$ with $a^3$ cube-free. It solves $d=19$, shape $(5,3)$ with shared factor, in $2$\,s, and the ideal has exactly the two points found above.
+At $d=28$, the screen over $\mathbb F_{32003}$ shows that $14$ of the shapes Shioda's formula allows with at most $9$ unknowns have no solution. The others timed out or were not reached.
 
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), 24--49, \S2.3 and Table~1) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that

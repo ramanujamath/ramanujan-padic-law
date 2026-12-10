@@ -15,9 +15,11 @@
  * Unknowns and equations are rescaled by powers of |w0| (E ~ |w0|^(m+1), R ~ |w0|^m, t ~ |w0|), so that
  * large CM points (d = 43, 67, 163) stay well conditioned.
  *
- * Usage:  hesse_homotopy n m w0 [first_path] [last_path] [seed]
+ * Usage:  hesse_homotopy n m w0 [first_path] [last_path] [seed] [s|-] [mincond]
+ *   s        impose e_0 = r_0 = 0 (P and R share the factor s, as at d = 11, 19): two fewer unknowns
+ *   mincond  reject endpoints where the full Jacobian is singular (pivot ratio of J^H J, default 1e-14)
  * Output (stdout): one line per accepted endpoint:
- *   SOL  resid  |R(w0)|  |P(0)|  then the N unknowns as re im pairs (order e_0.., o_0.., r_0..r_{m-1}).
+ *   SOL  resid  |R(w0)|  cond  then all unknowns as re im pairs (order e_0.., o_0.., r_0..r_{m-1}).
  * Build: gcc -O2 -march=native -o hesse_homotopy hesse_homotopy.c -lm
  * (gcc 13 with -O3 -march=native miscompiles the path tracker here: every path fails; -O2 and -O3 are fine.)
  */
@@ -31,7 +33,8 @@ typedef double complex cplx;
 #define MAXD 128
 #define MAXN 40
 
-static int n, m, NE, NO, N, Q;     /* sizes: E coeffs, M coeffs, unknowns, equations */
+static int n, m, NE, NO, N, Q;     /* sizes: E coeffs, M coeffs, free unknowns, equations */
+static int Nf, sfac, freeidx[MAXN];  /* full unknown count; shared-factor mode; free -> full index */
 static double w0;
 static cplx Cmix[MAXN][MAXD];      /* random mixing matrix */
 static cplx gam;                   /* gamma */
@@ -52,10 +55,19 @@ static void evalF_raw(const cplx *x, cplx *F, cplx J[][MAXN]) {
     for (int k = 0; k <= m; k++) for (int i = 0; i <= m; i++) Wp[k][i] = 0;
     Wp[0][0] = 1;
     for (int k = 1; k <= m; k++) pmul(Wp[k - 1], k - 1, W, 1, Wp[k]);
-    for (int k = 0; k <= m; k++) {
-        cplx c = (k == m) ? 1 : x[NE + NO + k];
-        for (int i = 0; i <= k; i++) R[i] += c * Wp[k][i];
+    /* R = Bc + sum_k r_k B_k.  Normal mode: B_k = W^k, Bc = W^m.
+       Shared-factor mode: R = (W - w0) R1 = -t R1, R1 = W^(m-1) + sum_{k<m-1} r'_k W^k. */
+    static cplx Bk[MAXN][MAXN]; cplx Bc[MAXN] = {0};
+    for (int k = 0; k <= m; k++) for (int i = 0; i <= m; i++) Bk[k][i] = 0;
+    if (!sfac) {
+        for (int k = 0; k < m; k++) for (int i = 0; i <= k; i++) Bk[k][i] = Wp[k][i];
+        for (int i = 0; i <= m; i++) Bc[i] = Wp[m][i];
+    } else {
+        for (int k = 0; k < m - 1; k++) for (int i = 0; i <= k; i++) Bk[k][i + 1] = -Wp[k][i];
+        for (int i = 0; i <= m - 1; i++) Bc[i + 1] = -Wp[m - 1][i];
     }
+    for (int i = 0; i <= m; i++) R[i] = Bc[i];
+    for (int k = 0; k < m; k++) for (int i = 0; i <= m; i++) R[i] += x[NE + NO + k] * Bk[k][i];
     int dR = m;
     cplx E2[MAXD], E3[MAXD], M2[MAXD], tM2[MAXD], EtM2[MAXD], G[MAXD], WR[MAXD], WRG[MAXD], R2[MAXD], R3[MAXD];
     pmul(E, dE, E, dE, E2); pmul(E2, 2 * dE, E, dE, E3);
@@ -107,8 +119,8 @@ static void evalF_raw(const cplx *x, cplx *F, cplx J[][MAXN]) {
         int db = (dG + 1 > 2 * dR) ? dG + 1 : 2 * dR;
         for (int i = 0; i <= db; i++) base[i] = (i <= dG + 1 ? WG[i] : 0) - (i <= 2 * dR ? 3 * R2[i] : 0);
         for (int k = 0; k < m; k++) {
-            pmul(Wp[k], k, base, db, tmp);
-            for (int j = 0; j < Q; j++) J[j][NE + NO + k] = (j <= k + db) ? tmp[j] : 0;
+            pmul(Bk[k], m, base, db, tmp);
+            for (int j = 0; j < Q; j++) J[j][NE + NO + k] = (j <= m + db) ? tmp[j] : 0;
         }
     }
     (void)tmp2;
@@ -120,17 +132,37 @@ static void setup_scaling(void) {
     double L = fabs(w0) > 1 ? fabs(w0) : 1, a = m + 1;
     for (int i = 0; i < NE; i++) scx[i] = pow(L, a - i);
     for (int i = 0; i < NO; i++) scx[NE + i] = pow(L, a - 0.5 - i);
-    for (int k = 0; k < m; k++) scx[NE + NO + k] = pow(L, m - k);
+    for (int k = 0; k < m; k++) scx[NE + NO + k] = pow(L, (sfac ? m - 1 : m) - k);
     for (int j = 0; j < Q; j++) sce[j] = pow(L, 3 * a - j);
 }
 static void evalF(const cplx *xh, cplx *F, cplx J[][MAXN]) {
-    cplx x[MAXN];
-    for (int k = 0; k < N; k++) x[k] = xh[k] * scx[k];
-    evalF_raw(x, F, J);
+    cplx x[MAXN] = {0};
+    static cplx Jf[MAXD][MAXN];
+    for (int k = 0; k < N; k++) x[freeidx[k]] = xh[k] * scx[freeidx[k]];
+    evalF_raw(x, F, J ? Jf : NULL);
     for (int j = 0; j < Q; j++) {
         F[j] /= sce[j];
-        if (J) for (int k = 0; k < N; k++) J[j][k] *= scx[k] / sce[j];
+        if (J) for (int k = 0; k < N; k++) J[j][k] = Jf[j][freeidx[k]] * scx[freeidx[k]] / sce[j];
     }
+}
+
+/* conditioning of the full system at x: ratio of smallest to largest LU pivot of J^H J (0 = singular) */
+static double full_cond(const cplx *x) {
+    static cplx F[MAXD], JF[MAXD][MAXN], a[MAXN][MAXN];
+    evalF(x, F, JF);
+    for (int i = 0; i < N; i++) for (int k = 0; k < N; k++) {
+        cplx s = 0; for (int j = 0; j < Q; j++) s += conj(JF[j][i]) * JF[j][k]; a[i][k] = s;
+    }
+    double pmin = 1e300, pmax = 0;
+    for (int c = 0; c < N; c++) {
+        int p = c; double best = cabs(a[c][c]);
+        for (int r = c + 1; r < N; r++) if (cabs(a[r][c]) > best) { best = cabs(a[r][c]); p = r; }
+        if (p != c) for (int j = 0; j < N; j++) { cplx t = a[c][j]; a[c][j] = a[p][j]; a[p][j] = t; }
+        if (best < pmin) pmin = best; if (best > pmax) pmax = best;
+        if (best == 0) return 0;
+        for (int r = c + 1; r < N; r++) { cplx f = a[r][c] / a[c][c]; for (int j = c; j < N; j++) a[r][j] -= f * a[c][j]; }
+    }
+    return pmax > 0 ? pmin / pmax : 0;
 }
 
 /* square target system G = C F, start S_i = x_i^3 - 1 ; H = (1-tau) gam S + tau G */
@@ -252,7 +284,14 @@ int main(int argc, char **argv) {
     n = atoi(argv[1]); m = atoi(argv[2]); w0 = atof(argv[3]);
     long first = argc > 4 ? atol(argv[4]) : 0, last = argc > 5 ? atol(argv[5]) : -1;
     unsigned seed = argc > 6 ? (unsigned)atol(argv[6]) : 12345u;
-    NE = n / 2 + 1; NO = (n + 1) / 2; N = NE + NO + m;
+    sfac = argc > 7 && argv[7][0] == 's';
+    NE = n / 2 + 1; NO = (n + 1) / 2; Nf = NE + NO + m;
+    /* shared-factor mode: P(0) = 0 and R(W = w0) = 0, i.e. s | P and s^2 | R (as at d = 11, 19) */
+    N = 0;
+    for (int k = 0; k < Nf; k++) {
+        if (sfac && (k == 0 || (m > 0 && k == NE + NO + m - 1))) continue;
+        freeidx[N++] = k;
+    }
     /* degree of F in t */
     int dE = NE - 1, dM = NO - 1;
     int d1 = 3 * dE, d2 = NO ? dE + 2 * dM + 1 : 0, d3 = m + 1 + (NO ? (2 * dE > 2 * dM + 1 ? 2 * dE : 2 * dM + 1) : 2 * dE), d4 = 3 * m;
@@ -264,6 +303,7 @@ int main(int argc, char **argv) {
     gam = cexp(2 * M_PI * I * urand());
     for (int i = 0; i < N; i++) for (int j = 0; j < Q; j++) Cmix[i][j] = crandn();
     long total = 1; for (int i = 0; i < N; i++) total *= 3;
+    double mincond = argc > 8 ? atof(argv[8]) : 1e-14;
     if (last < 0 || last > total) last = total;
     fprintf(stderr, "n=%d m=%d w0=%g: N=%d unknowns, Q=%d equations, %ld paths [%ld,%ld)\n", n, m, w0, N, Q, total, first, last);
     long reached = 0, accepted = 0;
@@ -275,13 +315,22 @@ int main(int argc, char **argv) {
         reached++;
         double res = full_newton(x, 30);
         if (!(res < 1e-11) || vnorm(x, N) > 1e6) continue;     /* reject points at (numerical) infinity */
-        /* nondegeneracy data: |R(W = w0)| = |R at t = 0| and |P(0)| = |E(0)| */
-        for (int i = 0; i < N; i++) x[i] *= scx[i];             /* back to actual coefficients */
+        double cond = full_cond(x);
+        if (cond < mincond) continue;                          /* singular: on a positive-dimensional component */
+        cplx xf[MAXN] = {0};
+        for (int i = 0; i < N; i++) xf[freeidx[i]] = x[i] * scx[freeidx[i]];   /* actual coefficients */
+        if (sfac && m > 0) {                                   /* R = (W - w0) R1: back to the coefficients of R */
+            cplx rp[MAXN], rr[MAXN];
+            for (int k = 0; k < m - 1; k++) rp[k] = xf[NE + NO + k];
+            rp[m - 1] = 1;
+            for (int k = 0; k < m; k++) rr[k] = (k > 0 ? rp[k - 1] : 0) - w0 * rp[k];
+            for (int k = 0; k < m; k++) xf[NE + NO + k] = rr[k];
+        }
         cplx R0 = 1;                                           /* R(W) at W = w0, i.e. at s = 0: Horner */
-        for (int k = m - 1; k >= 0; k--) R0 = R0 * w0 + x[NE + NO + k];
+        for (int k = m - 1; k >= 0; k--) R0 = R0 * w0 + xf[NE + NO + k];
         accepted++;
-        printf("SOL %.3e %.6e %.6e", res, cabs(R0), cabs(x[0]));
-        for (int i = 0; i < N; i++) printf(" %.17g %.17g", creal(x[i]), cimag(x[i]));
+        printf("SOL %.3e %.6e %.3e", res, cabs(R0), cond);
+        for (int i = 0; i < Nf; i++) printf(" %.17g %.17g", creal(xf[i]), cimag(xf[i]));
         printf("\n");
         fflush(stdout);
     }
