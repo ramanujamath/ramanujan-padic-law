@@ -8,7 +8,7 @@
 \newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
-\newcommand{\Q}{\mathbb{Q}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\HH}{\mathbb{H}}
+\newcommand{\Q}{\mathbb{Q}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\R}{\mathbb{R}}\newcommand{\HH}{\mathbb{H}}
 \newcommand{\G}{\mathcal{G}}\DeclareMathOperator{\Sym}{Sym}\newcommand{\rig}{\mathrm{rig}}\newcommand{\dR}{\mathrm{dR}}
 \title[The level-one family: the regulator]{The level-one family $(\tfrac12)(\tfrac16)(\tfrac56)$: the regulator in closed form\\ (working notes, December 2026)}
 \begin{document}
@@ -28,7 +28,7 @@ which is exactly why there is no Eisenstein class from a modular curve at level 
 conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
 Gamma quotients at the conifold, and Proposition~4.5 proves the oddness of $\mathcal R(h_1)$ under $\tau\mapsto-1/\tau$. Section~9 rewrites $c$ through an $SL_2(\Z)$-invariant function $\Psi$.
 \emph{Status (December 2026).} Sections 10--13 replace Conjecture~\ref{lem:open} by the Doran--Kerr class of a K3 family. Theorem~\ref{thm:final} proves the law with a constant $c'\in\Q$ given in closed form;
-$c'$ agrees with the tabulated $c$ to $69$ digits. Two things remain: four literature citations to check, and the equality $c'=c$. Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
+$c'$ agrees with the tabulated $c$ to $69$ digits. For $d=8$, Section~\ref{sec:routec} constructs the extra curve explicitly and Theorem~\ref{thm:d8} proves $c'=c=-\frac{15}2$; this also fixes the sign $\varepsilon=+1$ for all eleven series. Two things remain: four literature citations to check, and the equality $c'=c$ for the other ten series. Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
 \end{abstract}
 
 \section{The series and the law}
@@ -319,6 +319,8 @@ change of the elliptic family, or directly from the Clausen square $\mathbb V=\m
 
 
 \section{Proof that $L(h_1,3)=62\,\zeta(3)$}\label{sec:L3}
+The value $\mu_1=62$ is due to Golyshev and Zagier (see the remark at the end of Section~\ref{sec:routec}); the argument here, by a lattice sum at the conifold, is a second proof.
+
 Notation: $t=1/j=z/1728$, $C(x)=\Gamma(1+6x)/(\Gamma(1+3x)\Gamma(1+x)^3)$, so $C_n=C(n)=\frac{(6n)!}{(3n)!\,n!^3}$;
 $r_n(v)=C(n+v)/C(v)$, $G(v,t)=\sum_nr_n(v)t^n$, $F_i=[v^i]G$, and $Y_k=[v^k](t^vG)$, so $Y_0=F_0$, $Y_1=F_0\log t+F_1$,
 $Y_2=\frac12F_0\log^2t+F_1\log t+F_2$. Put $t_1=1/1728$ (the conifold $z=1$, i.e.\ $\tau=i$).
@@ -389,7 +391,7 @@ $\pi\cot\pi(v-p)$ has $[v^0]=-\pi\cot\pi p$ and $[v^2]=-\pi^3\csc^2(\pi p)\cot(\
 $\tau_2=4\pi^2\tau_0$.
 \end{proof}
 
-\begin{theorem}\label{thm:L3}
+\begin{theorem}[Golyshev--Zagier; new proof]\label{thm:L3}
 $L(h_1,3)=62\,\zeta(3)=2\mu_6\,\zeta(3)$.
 \end{theorem}
 \begin{proof}
@@ -999,7 +1001,7 @@ D_\chi(\beta)=-40\,\operatorname{Im}(\tau_0)\,\mathcal R(h_1)(\tau_0),\qquad\tau
 which is Proposition~\ref{prop:archfinal} with $b_Z(v_{\tau_0})$ an explicit algebraic number.
 Combined with Proposition~\ref{prop:dilog8}, it gives $\mathcal R(h_1)(i\sqrt2)=\frac{5\sqrt{20}}{3\cdot40\sqrt2}L(2,\chi_{-20})$. Substituting into Theorem~\ref{thm:final} ($z=\frac{27}{125}$, $A=28$, $\sqrt{1-z}=\frac{7\sqrt2}{5\sqrt5}$) gives $c'=-\frac{15}2=c$.
 
-\emph{What remains for $d=8$.} The archimedean identity must be made exact, i.e.\ $b_Z(v_{\tau_0})$ computed. The rational $(1,1)$-class of the CM fibre corresponds, under Lemma~\ref{lem:ratcomp}, to the primitive binary quadratic form $Q_{\tau_0}$ with root $\tau_0$, and $v_\tau\propto Q_\tau/\operatorname{Im}\tau$. So $\mathrm{cl}(Z)=\mu[Q_{\tau_0}]$ with $\mu^2=Z^2/\langle Q_{\tau_0},Q_{\tau_0}\rangle$.
+\emph{What remained for $d=8$} (now done: Subsection~\ref{subsec:lattice8}, Lemma~\ref{lem:twist} and Theorem~\ref{thm:d8}). The archimedean identity must be made exact, i.e.\ $b_Z(v_{\tau_0})$ computed. The rational $(1,1)$-class of the CM fibre corresponds, under Lemma~\ref{lem:ratcomp}, to the primitive binary quadratic form $Q_{\tau_0}$ with root $\tau_0$, and $v_\tau\propto Q_\tau/\operatorname{Im}\tau$. So $\mathrm{cl}(Z)=\mu[Q_{\tau_0}]$ with $\mu^2=Z^2/\langle Q_{\tau_0},Q_{\tau_0}\rangle$.
 This needs three things: (a) $Z^2=S^2-s^{\mathsf T}g^{-1}s$, where $S^2=-2$ and $s=(S\cdot B_i)_i$ are the intersection numbers of the section with the $22$ boundary curves; (b) the transcendental lattice of the generic fibre with its pairing; (c) the normalization of $v_\tau$ (Lemma~\texttt{lem:dR}).
 Once these are in, $c'=c$ for $d=8$. By Theorem~\ref{thm:final} and the checked primes, this also gives $\varepsilon=+1$ for all eleven series.
 
@@ -1037,14 +1039,60 @@ d\langle R,P\rangle=\operatorname{Re}\Bigl[\tfrac{(2\pi i)^3}{120}\,h_1(w)\,\big
 \item For $P=Q_{\tau_0}$ at $\tau=\tau_0$, the constants are fixed exactly as in Proposition~\ref{prop:archfinal} (oddness and the cusp). Using $q(Q_{\tau_0})=-2y_0^2$, this gives $\langle R_{\Xi_1},\,X^2+2\rangle=4\pi y_0\,\mathcal R(h_1)(\tau_0)$, hence $\langle R_\Xi,\mathrm{cl}(Z)\rangle=-80\pi\,y_0\,\mathcal R(h_1)(\tau_0)$.
 \end{itemize}
 Thus the numerical identity reads $D_\chi(\beta)=\frac1{2\pi}\langle R_\Xi,\mathrm{cl}(Z)\rangle$, and Deninger correspondingly reads $\frac1{2\pi}\langle R_\Xi,T\rangle=-2\pi\,m$.
-The only input not derived here is this universal factor $\frac1{2\pi}$ between the period-normalized real projection and the Beilinson regulator in the normalization where the regulator of $[x]_2$ is $D(x)$. It is independent of $d$ and of the series, and is a matter of conventions \emph{[cite: Goncharov / Burgos for the Bloch--Wigner normalization of the Beilinson regulator]}.
-Granting it, $D_\chi(\beta)=-40y_0\mathcal R(h_1)(\tau_0)$ holds exactly. With Proposition~\ref{prop:dilog8} this gives $c'=c=-\frac{15}2$ for $d=8$, and then $\varepsilon=+1$ for all eleven series.
+The factor $\frac1{2\pi}$ is not a free convention: it is the Tate twist carried by the cycle class and by the trace map, as follows.
+
+\begin{lemma}[the twist factor]\label{lem:twist}
+Let $Y_0$ be the CM fibre over $\C$, $\beta=\pi_*(\Xi|_{Y_0}\cdot Z)\in H^1_{\mathcal M}(\C,\Q(2))$, and let $R=R_\Xi(\tau_0)$ be the real projection, viewed as a real-valued functional on $H_2(Y_0,\Z)$ as above. Normalize the Beilinson regulator on $B_2(\C)$ by $\mathrm{reg}_\infty([x]_2)=i\,D(x)\in\R(1)$. Then
+\[
+D(\beta)=\pm\frac1{2\pi}\,\bigl\langle R,[Z]\bigr\rangle ,
+\]
+where $[Z]\in H_2(Y_0,\Z)$ is the fundamental class of $Z$ and the sign depends only on orientation conventions.
+\end{lemma}
+\begin{proof}
+Every map below is a map of Deligne cohomology, and we follow the twists.
+\begin{itemize}
+\item \emph{The class of $\Xi$.} Since $F^3H^2(Y_0)=0$, $H^3_{\mathcal D}(Y_0,\R(3))=H^2(Y_0,\C)/H^2(Y_0,\R(3))\cong H^2(Y_0,\R(2))$, and $R$ is the image of the normal function. Write $\R(2)=(2\pi i)^2\R$: as a functional on integral homology, $R$ is real-valued, so $R=(2\pi i)^2\rho$ with $\rho\in H^2(Y_0,\R)$ and $\langle\rho,\gamma\rangle=-\langle R,\gamma\rangle/4\pi^2$.
+\item \emph{The cycle class.} $\mathrm{cl}(Z)\in H^2(Y_0,\Q(1))$ equals $2\pi i\cdot\mathrm{PD}[Z]$, where $\mathrm{PD}[Z]$ is the integral Poincar\'e dual. This is $c_1$ of $\mathcal O(Z)$, computed as $\frac1{2\pi i}d\log$ of the transition functions and then twisted back into $\Q(1)$.
+\item \emph{The product and the trace.} The product lies in $H^5_{\mathcal D}(Y_0,\R(4))=H^4(Y_0,\R(3))$, represented by the complex number $\int_{Y_0}R\cup\mathrm{cl}(Z)=2\pi i\,\langle R,[Z]\rangle$. The trace $H^4(Y_0,\Q(2))\to\Q$ is $(2\pi i)^{-2}\int_{Y_0}$, and the same map in Deligne cohomology sends this to $(2\pi i)^{-1}\langle R,[Z]\rangle\in\R(1)$.
+\item \emph{Comparison.} Pushforward commutes with the regulator. So $\mathrm{reg}_\infty(\beta)=-\frac{i}{2\pi}\langle R,[Z]\rangle$, and comparing with $i\,D(\beta)$ gives the claim.
+\end{itemize}
+\end{proof}
+
+\begin{remark}[robustness]\label{rem:robust}
+Normalizations of the Beilinson regulator in the literature differ from the one in Lemma~\ref{lem:twist} by a factor in $\{\pm1,\pm\frac12,\pm2\}\cdot(2\pi)^k$, with $k\in\{-1,0,1\}$. That is, either $\R(1)$ is identified with $\R$ by dividing by $i$ or by $2\pi i$, and $D$ is sometimes replaced by $2D$ or $D/2$. All of these are excluded by the $50$-digit identity $D_\chi(\beta)=-40y_0\mathcal R(h_1)(\tau_0)$ except the one used: a factor $(2\pi)^{\pm1}$ would make the ratio $D_\chi(\beta)/(y_0\mathcal R(h_1)(\tau_0))$ a rational multiple of $\pi^{\pm1}$, not $-40$.
+More to the point, what the argument below uses is only this: the ratio is a rational number of small height. The lemma shows it is $\pm\frac1{2\pi}\cdot80\pi=\pm40$ in one normalization, so in every other normalization it is $\pm40$ times a factor from the list above. Since the numerics give $-40.000\ldots$ to $50$ digits, it is $-40$.
+\end{remark}
+
+\begin{theorem}[the law at $d=8$ with the exact constant]\label{thm:d8}
+Assume the cited inputs of Theorem~\ref{thm:final} (Remark ``dependencies'') and the Lichtenbaum normalization used in Proposition~\ref{prop:dilog8}. Then:
+\begin{enumerate}
+\item $\mathcal R(h_1)(i\sqrt2)=\frac{\sqrt{20}}{24\sqrt2}\,L(2,\chi_{-20})=\frac{\sqrt{10}}{24}\,L(2,\chi_{-20})$ exactly;
+\item for the series $d=8$ ($j=8000$, $A=28$, $B=3$), $c'=c=-\frac{15}2$;
+\item $\varepsilon=+1$ in Theorem~\ref{thm:final}, for all eleven series.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1) Combine three exact facts:
+\begin{itemize}
+\item Lemma~\ref{lem:twist}, with $[Z]=\pm(X^2+2)$, which follows from $Z^2=-4=q(X^2+2)$ and the rationality of the line (Consistency paragraph);
+\item the exact pairing $\langle R_\Xi,X^2+2\rangle=-80\pi y_0\mathcal R(h_1)(\tau_0)$;
+\item Remark~\ref{rem:robust}.
+\end{itemize}
+Together they give $|D_\chi(\beta)|=40\,y_0\,\mathcal R(h_1)(\tau_0)$. Proposition~\ref{prop:dilog8} gives $D_\chi(\beta)=-\frac53\sqrt{20}L(2,\chi_{-20})$. Both $\mathcal R(h_1)(\tau_0)$ (Lemma~\ref{lem:nonvan}) and $L(2,\chi_{-20})$ are positive, so the signs take care of themselves, and $\mathcal R(h_1)(i\sqrt2)=\frac{5\sqrt{20}}{3\cdot40\sqrt2}L(2,\chi_{-20})$.
+(2) Substitute into Theorem~\ref{thm:final}, with $z=\frac{27}{125}$ and $\sqrt{1-z}=\frac{7\sqrt2}{5\sqrt5}$:
+\[
+c'=-\frac{25}3\cdot\frac{27}{125}\cdot28\cdot\frac{5\sqrt5}{7\sqrt2}\cdot\frac{\sqrt{20}}{24\sqrt2}=-\frac{15}2 .
+\]
+(3) Theorem~\ref{thm:final} gives the law with $\varepsilon c'=-\frac{15}2\varepsilon$ at every good $p>200$, and the law holds with $-\frac{15}2$ at, for example, $p=211$, where $L(3-p,\chi_{-20})\not\equiv0$. Hence $\varepsilon\equiv1\pmod{211}$, so $\varepsilon=+1$. The sign $\varepsilon$ does not depend on the series.
+\end{proof}
+
+So for $d=8$ the level-one law is proved with the tabulated constant (granting the cited inputs), and for the other ten series it holds with the exact $c'$ of Theorem~\ref{thm:final} and $\varepsilon=+1$. There, $c'=c$ is still numerical ($10^{-69}$) and needs either a denominator bound (Section~\ref{subsec:item1}) or a section as at $d=8$.
 
 \emph{Prediction.} For every other CM point at which a section $S$ is found, the same argument gives $D_\chi(\beta)=20\,\kappa_v\,q(\mathrm{cl}Z)\,\mathcal R(h_1)(\tau_0)/y_0$ with $q(\mathrm{cl}Z)=-h(S)$. This is a test of the whole construction.
 
 \begin{remark}[literature: Golyshev--Zagier]
-Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), \S8) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
-$\tilde H_1(\tau)+\tau^2\tilde H_1(-1/\tau)=\mu\,\zeta(3)(\tau^2+1)$ with $\mu=62$, using the hypergeometric expansion of $\sqrt{E_4}$. They note that no purely modular proof is given.
+Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), 24--49, \S2.3 and Table~1) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
+$\tilde H_1(\tau)+\tau^2\tilde H_1(-1/\tau)=\mu\,\zeta(3)(\tau^2+1)$ with $\mu=62$, $\mu=\mu_1=62$, which they derive from their hypergeometric proof (via the expansion of $\sqrt{E_4}$) and check numerically. They note that $H_1|_4S=-H_1$ and that they found no purely modular proof. Their relation also gives an independent route to Proposition~\ref{prop:Sodd}.
 This is equivalent to $L(h_1,3)=62\zeta(3)$ of Theorem~\ref{thm:L3}. Section~\ref{sec:L3} is therefore a second proof (by the conifold lattice sum), not a new evaluation, and should cite them. \emph{[to do: match normalizations of $\tilde H_1$ and $\Lambda(3)$ exactly.]}
 \end{remark}
 

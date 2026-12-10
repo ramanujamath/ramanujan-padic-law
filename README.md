@@ -72,7 +72,7 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 - **Reduction to standard inputs (notes, Section 11).** The reflexive model φ = x + y + z + 1/(xyz³), with CT(φ⁶ⁿ) = Cₙ, is in fact tempered. Its genus-one facet curve is a 3:1 isogenous image of the line u + v + 1 = 0, so the boundary symbol is torsion; the previous note saying otherwise was wrong.
   - **(A)** Every hypothesis of Doran–Kerr's Theorem 1.7 (n = 3) is checked for φ (`scripts/level1_dk_check.py`): reflexive, Δ-regular, tempered, boundary components nonsingular and defined over ℚ. So the coordinate symbol extends to a family of motivic classes.
   - **(C)** Dwork's uniqueness of Frobenius structures gives Φ_cris = c·Φ. Compatibility with the cup product gives c² = 1, and the weight-0 Tate class at the maximal-unipotent-monodromy point gives c = 1.
-  - **Result.** Theorem 11.3 now gives the *form* of the level-1 law for p > 200 not dividing the denominator of c′, with c′ ∈ ℚ given by the closed formula ℛ(E₆/E₄^{1/2}). That c′ equals the tabulated c is numerical (70 digits) and would need a denominator bound. The integral model, the CM class Z over H and the exact normalization constant are still to be written out in full.
+  - **Result.** Theorem 11.3 now gives the *form* of the level-1 law for p > 200 not dividing the denominator of c′, with c′ ∈ ℚ given by the closed formula ℛ(E₆/E₄^{1/2}). For d = 8 (j = 8000), Sections 14.3–14.5 build the extra curve Z explicitly, evaluate β = π_*(Ξ·Z) in the Bloch group of ℚ(√−5), and prove ℛ(h₁)(i√2) = (√10/24)·L(2,χ₋₂₀). So c′ = c = −15/2 for that series, and the sign ε = +1 for all eleven (Theorem 14.4, `scripts/level1_d8_exact.py`). For the other ten series c′ = c is numerical (70 digits) and would need a denominator bound or a similar section. The value L(h₁,3) = 62ζ(3) is due to Golyshev–Zagier (Izv. Math. 2016); Section 8 is a second proof. The integral model, the CM class Z over H and the exact normalization constant are still to be written out in full.
 - **What is still missing for a proof.** E₆/E₄^{1/2} is not a modular form: it changes sign around ρ = e^{2πi/3}. So no Eisenstein class from a modular curve
   has this de Rham realization, and that is the precise level-1 obstruction. The missing input is a motivic class on the ρ-cover with de Rham
   realization (1/120)h·ω²dq/q (Conjecture 7.1 of the notes). Theorem 7.2 of the notes shows that this one conjecture gives all 11 congruences
@@ -92,6 +92,7 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 | `scripts/check_law.py` | Exact check of the mod p⁴ law |
 | `scripts/verify_inputs.py` | Checks of the weighted formula (exact), CM eigenline, genus identity, formula for c (numerical) and finite endpoints (exact) |
 | `scripts/check_level4_frobenius.py` | The level-4 weighted formula on its own |
+| `scripts/level1_d8_exact.py` | d = 8: the exact value of ℛ(h₁)(i√2) and c′ = c = −15/2 |
 | `notes/level1_construction.tex`, `.pdf` | Level-1 family: the local system, the closed form of the regulator, and what remains |
 | `scripts/check_law_level1.py`, `data/law_table_level1.csv` | The level-1 law for the 11 series, p < 170 |
 | `scripts/check_level1_steps.py` | The manuscript's checks of Sections 2–4 with the s = 6 constants, and the law at every prime p < 200 (about two minutes) |
