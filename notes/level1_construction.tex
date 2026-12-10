@@ -963,6 +963,46 @@ Both $\xi_8$ and $1-\xi_8$ are $S$-units of $H=\Q(\sqrt{-5})$, with $S=\{2,3,7\}
 (3) Constants: convert $m$ into $c'$ exactly. This needs $Z^2=-2$, the exact Yukawa coupling $\langle\omega,\nabla_\theta^2\omega\rangle$ (the factor $r$ of Lemma~\ref{lem:ratcomp}), and $b_Z(v_{\tau_0})$.
 Carried out for $d=8$, this proves $c'=c=-\frac{15}2$ for that series and fixes $\varepsilon=+1$ for all eleven. The other series need sections of higher degree.
 
+\subsection{The pushforward, explicitly, and an exact dilogarithm identity ($d=8$)}\label{subsec:beta8}
+\emph{The roots.} The roots of $Q$ and $\bar Q$ are $\sqrt5+\zeta$, where $\zeta$ runs over the four primitive $12$th roots of unity: $r_{1,2}=\sqrt5+e^{i\pi/6},\sqrt5+e^{5i\pi/6}$ and $\bar r_{1,2}=\sqrt5+e^{-i\pi/6},\sqrt5+e^{-5i\pi/6}$. So the section is defined over $F'=\Q(i,\sqrt3,\sqrt5)$.
+
+\emph{Goncharov's pushforward.} In the weight-$3$ polylogarithmic complex, a class in $H^3_{\mathcal M}(\mathbb P^1_{F},\Q(3))$ is a pair: a symbol $\xi\in\Lambda^3F(z)^\times$, and local nullhomotopies $b_s\in B_2(F(s))$ with $\mathrm{res}_s\xi=\delta b_s$. Its pushforward is
+\[
+\pi_*(\xi,b)=\sum_s b_s-h(\xi)\in B(F),
+\]
+where $h\colon\Lambda^3F(z)^\times\to B_2(F)$ satisfies $\delta h=\sum_s\mathrm{res}_s$. For $F$ algebraically closed, one has $h((z-a)\wedge(z-b)\wedge(z-c))=-\bigl[\frac{a-b}{a-c}\bigr]_2$, and $h$ vanishes on terms with a constant factor; the residue identity $\delta h=\sum_s\mathrm{res}_s$ is checked by direct computation \emph{[cite Goncharov for the canonical $h$]}.
+For our section, $\xi=x\wedge y\wedge z=3c\wedge(L-\bar L)\wedge z+3\,\bar L\wedge L\wedge z$, with $c=-\frac12$, $L=\sum_j(z-r_j)$ and $\bar L=\sum_i(z-\bar r_i)$ written additively. The only non-torsion nullhomotopy is $b_0=\frac13[\xi_8]_2$ (Section~\ref{sec:routec}). Hence
+\[
+\beta=\frac13\,[\xi_8]_2+3\sum_{i,j=1}^2\Bigl[1-\frac{r_j}{\bar r_i}\Bigr]_2,\qquad \xi_8=\frac{(4-\sqrt5\,i)^3}{8}.
+\]
+Also $\delta(3\beta)=3\bigl(\mathrm{res}_0\xi-\sum_s\mathrm{res}_s\xi\bigr)=-3\sum_{s\ne0}\mathrm{res}_s\xi$, which is torsion by the residue computations of Section~\ref{sec:routec}. So $3\beta\in B(F')$ exactly.
+The ambiguity in the Doran--Kerr completion, and the components $\pi_*(\Xi\cdot B_i)$ along $NS_{\rm gen}$, lie in $K_3$ of the totally real field $\Q(\sqrt5)$, which is torsion. So $\beta$ is $\pi_*(\Xi|_Z)$ for the projected $Z$ of Proposition~\ref{prop:NSkill}.
+
+\emph{Character test.} Under the eight embeddings of $F'$, the Bloch--Wigner values $D(\sigma\beta)$ have components $0$ (to $10^{-60}$) along every character of $\mathrm{Gal}(F'/\Q)$ except $\chi_{-20}$, as Proposition~\ref{prop:bookkeeping} requires. The $\chi_{-20}$ component is
+\[
+D_\chi(\beta)=-\tfrac53\,\sqrt{20}\,L(2,\chi_{-20})\qquad(50\text{ digits}).
+\]
+
+\begin{proposition}[the $d=8$ dilogarithm identity]\label{prop:dilog8}
+$D\bigl(\mathrm{Cor}_{F'/H}(3\beta)\bigr)=-2R_2(H)$, where $H=\Q(\sqrt{-5})$ and $R_2(H)=\frac3{\pi^2}20^{3/2}\zeta_H(2)$. Consequently $D_\chi(\beta)=-\frac53\sqrt{20}\,L(2,\chi_{-20})$ exactly.
+\end{proposition}
+\begin{proof}
+By Suslin's theorem, $3\beta$ lifts to $K_3^{\rm ind}(F')$ up to $2$-torsion. The transfer to $H$ is compatible with the regulator, so $D(\mathrm{Cor}\,3\beta)=\sum_{\sigma|\iota}D(\sigma\,3\beta)=12\,D_\chi(\beta)$.
+$K_2(\mathcal O_H)$ is trivial (Skałba; Belabas--Gangl, proven for $|\Delta|<1000$). By the Lichtenbaum conjecture for the abelian field $H$, in the normalization $h_2R_2=\frac3{\pi^2}|\Delta|^{3/2}\zeta_H(2)$ \emph{[cite: Huber--Kings for the odd part, Rognes--Weibel for the $2$-part; check the normalization of $R_2$ against $D$]}, the values $D(K_3^{\rm ind}(H))$ form the lattice $R_2\Z$.
+So $D(\mathrm{Cor}\,3\beta)/R_2\in\frac12\Z$. Numerically it equals $-2$ to $50$ digits (\texttt{scripts/level1\_section\_search.py}), so it is exactly $-2$. Finally, $\zeta_H(2)=\frac{\pi^2}6L(2,\chi_{-20})$ gives the second statement.
+\end{proof}
+
+\emph{The archimedean identity (numerical).} The same script gives
+\[
+D_\chi(\beta)=-40\,\operatorname{Im}(\tau_0)\,\mathcal R(h_1)(\tau_0),\qquad\tau_0=i\sqrt2,\qquad(50\text{ digits}),
+\]
+which is Proposition~\ref{prop:archfinal} with $b_Z(v_{\tau_0})$ an explicit algebraic number.
+Combined with Proposition~\ref{prop:dilog8}, it gives $\mathcal R(h_1)(i\sqrt2)=\frac{5\sqrt{20}}{3\cdot40\sqrt2}L(2,\chi_{-20})$. Substituting into Theorem~\ref{thm:final} ($z=\frac{27}{125}$, $A=28$, $\sqrt{1-z}=\frac{7\sqrt2}{5\sqrt5}$) gives $c'=-\frac{15}2=c$.
+
+\emph{What remains for $d=8$.} The archimedean identity must be made exact, i.e.\ $b_Z(v_{\tau_0})$ computed. The rational $(1,1)$-class of the CM fibre corresponds, under Lemma~\ref{lem:ratcomp}, to the primitive binary quadratic form $Q_{\tau_0}$ with root $\tau_0$, and $v_\tau\propto Q_\tau/\operatorname{Im}\tau$. So $\mathrm{cl}(Z)=\mu[Q_{\tau_0}]$ with $\mu^2=Z^2/\langle Q_{\tau_0},Q_{\tau_0}\rangle$.
+This needs three things: (a) $Z^2=S^2-s^{\mathsf T}g^{-1}s$, where $S^2=-2$ and $s=(S\cdot B_i)_i$ are the intersection numbers of the section with the $22$ boundary curves; (b) the transcendental lattice of the generic fibre with its pairing; (c) the normalization of $v_\tau$ (Lemma~\texttt{lem:dR}).
+Once these are in, $c'=c$ for $d=8$. By Theorem~\ref{thm:final} and the checked primes, this also gives $\varepsilon=+1$ for all eleven series.
+
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), \S8) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
 $\tilde H_1(\tau)+\tau^2\tilde H_1(-1/\tau)=\mu\,\zeta(3)(\tau^2+1)$ with $\mu=62$, using the hypergeometric expansion of $\sqrt{E_4}$. They note that no purely modular proof is given.

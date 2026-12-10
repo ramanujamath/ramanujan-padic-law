@@ -42,3 +42,42 @@ if __name__ == '__main__':
     A0 = sp.simplify(sp.limit(z * x, z, 0)); B0 = sp.simplify(sp.limit(z * y, z, 0))
     xi = sp.radsimp(sp.expand(-A0 ** 2 * B0))
     print('z = 0: A0 =', A0, ' B0 =', B0, '  xi_8 = -A0^2 B0 =', sp.expand(xi), '  1 - xi_8 =', sp.radsimp(1 - xi))
+
+    # ---- the pushforward beta = (1/3)[xi_8]_2 + 3 sum_{i,j} [1 - r_j/rbar_i]_2  (Section 14.4)
+    import itertools, math
+    import mpmath as mp
+    mp.mp.dps = 60
+
+    def BW(a):
+        a = mp.mpc(a); return mp.im(mp.polylog(2, a)) + mp.arg(1 - a) * mp.log(abs(a))
+
+    def Dbeta(ei, e3, e5):
+        I = ei * mp.mpc(0, 1); s3 = e3 * mp.sqrt(3); s5 = e5 * mp.sqrt(5)
+        r = [s5 + (s3 + I) / 2, s5 + (-s3 + I) / 2]; rb = [s5 + (s3 - I) / 2, s5 + (-s3 - I) / 2]   # sqrt5 + 12th roots of 1
+        return BW((4 - s5 * I) ** 3 / 8) / 3 + 3 * sum(BW(1 - rj / rbi) for rbi in rb for rj in r)
+
+    sig = list(itertools.product([1, -1], repeat=3))
+    vals = {s: Dbeta(*s) for s in sig}
+    chars = {'-4': lambda e: e[0], '12': lambda e: e[1], '5': lambda e: e[2], '-3': lambda e: e[0] * e[1],
+             '-20': lambda e: e[0] * e[2], '60': lambda e: e[1] * e[2], '-15': lambda e: e[0] * e[1] * e[2], '1': lambda e: 1}
+    proj = {k: sum(f(s) * vals[s] for s in sig) / 8 for k, f in chars.items()}
+    print('character components of D(beta):', {k: mp.nstr(v, 10) for k, v in proj.items()})
+    L2 = sum(int(sp.kronecker_symbol(-20, a)) * mp.zeta(2, mp.mpf(a) / 20) for a in range(1, 21) if math.gcd(a, 20) == 1) / 400
+    print('chi_-20 component / (sqrt20 L(2,chi_-20)) =', mp.nstr(proj['-20'] / (mp.sqrt(20) * L2), 50))
+    zetaH2 = mp.zeta(2) * L2
+    R2 = 3 * mp.mpf(20) ** 1.5 * zetaH2 / mp.pi ** 2          # covolume, #K_2 O_{Q(sqrt-5)} = 1
+    print('D(Cor_{F/H} 3 beta) / R_2 =', mp.nstr(12 * proj['-20'] / R2, 50))
+    # archimedean side: R(h1)(tau0), tau0 = i sqrt2
+    from fractions import Fraction as Fr
+    N = 60
+    sg = lambda n, k: sum(t ** k for t in sp.divisors(n))
+    E4 = [Fr(1)] + [Fr(240 * sg(n, 3)) for n in range(1, N)]; E6 = [Fr(1)] + [Fr(-504 * sg(n, 5)) for n in range(1, N)]
+    gg = [Fr(1)] + [Fr(0)] * (N - 1)
+    for n in range(1, N):
+        g2 = [sum(gg[i] * gg[m - i] for i in range(m + 1)) for m in range(n)]
+        gg[n] = -(sum(g2[m] * E4[n - m] for m in range(1, n)) + sum(gg[i] * gg[n - i] for i in range(1, n)) + g2[0] * E4[n]) / 2
+    hh = [sum(E6[i] * gg[n - i] for i in range(n + 1)) for n in range(N)]
+    y0 = mp.sqrt(2)
+    R = mp.pi ** 2 / 90 * y0 ** 2 - 62 * mp.zeta(3) / (240 * mp.pi * y0) + sum(
+        mp.mpf(int(hh[n])) / n ** 2 * (1 + 1 / (2 * mp.pi * n * y0)) * mp.e ** (-2 * mp.pi * n * y0) for n in range(1, N)) / 120
+    print('D_chi(beta) / (Im(tau0) R(h1)(tau0)) =', mp.nstr(proj['-20'] / (y0 * R), 50))
