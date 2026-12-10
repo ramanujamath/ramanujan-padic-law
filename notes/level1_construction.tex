@@ -28,7 +28,7 @@ which is exactly why there is no Eisenstein class from a modular curve at level 
 conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
 Gamma quotients at the conifold, and Proposition~4.5 proves the oddness of $\mathcal R(h_1)$ under $\tau\mapsto-1/\tau$. Section~9 rewrites $c$ through an $SL_2(\Z)$-invariant function $\Psi$.
 \emph{Status (December 2026).} Sections 10--13 replace Conjecture~\ref{lem:open} by the Doran--Kerr class of a K3 family. Theorem~\ref{thm:final} proves the law with a constant $c'\in\Q$ given in closed form;
-$c'$ agrees with the tabulated $c$ to $69$ digits. For $d=7,8,11,12,16,19,27,28$, Section~\ref{sec:routec} constructs the extra curve explicitly (Hesse sections, Subsection~\ref{subsec:hesse}), and Theorems~\ref{thm:d8} and~\ref{thm:d7d12} prove $c'=c$ ($20$, $-\frac{15}2$, $15$, $-\frac58$, $-\frac54$, $\frac52$, $\frac5{12}$, $-\frac5{81}$); this also fixes the sign $\varepsilon=+1$ for all eleven series. Two things remain: the literature citations to check, and the equality $c'=c$ for the three largest series ($d=43,67,163$). Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
+$c'$ agrees with the tabulated $c$ to $69$ digits. For $d=7,8,11,12,16,19,27,28,43$, Section~\ref{sec:routec} constructs the extra curve explicitly (Hesse sections, Subsections~\ref{subsec:hesse} and~\ref{subsec:normform}), and Theorems~\ref{thm:d8} and~\ref{thm:d7d12} prove $c'=c$ ($20$, $-\frac{15}2$, $15$, $-\frac58$, $-\frac54$, $\frac52$, $\frac5{12}$, $-\frac5{81}$, $\frac5{64}$); this also fixes the sign $\varepsilon=+1$ for all eleven series. Two things remain: the literature citations to check, and the equality $c'=c$ for the two largest series ($d=67,163$). Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
 \end{abstract}
 
 \section{The series and the law}
@@ -1217,7 +1217,7 @@ Substituting into Theorem~\ref{thm:final} gives the values of $c'$:
 \end{itemize}
 \end{proof}
 
-So the law with the tabulated constant is now proved, under the cited inputs, for $d=7,8,11,12,16,19,27,28$. For the remaining CM points $d=43,67,163$, the pattern predicts sections of height $h=2y_0^2=\frac{43}2,\frac{67}2,\frac{163}2$.
+So the law with the tabulated constant is now proved, under the cited inputs, for $d=7,8,11,12,16,19,27,28$, and for $d=43$ by Subsection~\ref{subsec:normform}. For $d=67,163$ the pattern predicts sections of height $\frac{67}2,\frac{163}2$, of the norm form with $(k,e,\deg G)=(8,2,2)$ and $(20,2,6)$.
 The shapes found so far are $(\deg P,\deg_wR)=(1,1),(2,0),(3,2),(3,0),(4,1),(5,3),(7,4),(7,2)$ for $d=7,8,11,12,16,19,27,28$; those for $d=11,19,27$ carry the shared factor $s$. For $d\equiv3\pmod8$ ($d=11,19$) they suggest $(2k+1,k+1)$ for $d=8k+3$, that is $(11,6)$, $(17,9)$ and $(41,21)$ for $d=43,67,163$. With the shared factor imposed ($P(0)=0$ and $R=(W-w_0)R_1$), the first of these has $16$ unknowns. That is out of reach of a total-degree homotopy ($3^{16}$ paths), and a Gröbner basis over $\mathbb F_{32003}$ did not finish in $10$ minutes.
 
 \emph{Search optimizations.}
@@ -1231,6 +1231,48 @@ For rational $w_0$, \texttt{scripts/hesse\_singular.py} solves a shape exactly w
 \texttt{scripts/hesse\_msolve.py} uses msolve (F4/FGLM; from the PyPI package \texttt{passagemath-msolve}). It also uses the symmetry $s\mapsto-s$ to fix $o_{\rm top}=1$ whenever the top equation reads $c(o_{\rm top}^2-1)=0$, so that a section is a single point. With this, $d=19$ is solved over $\Q$ in $0.1$\,s, and the answer is the one rational point $(324,12,729,81,153,27)$.
 Its plan sweep is hybrid. Singular screens each shape over $\mathbb F_{65521}$ first; it is fast and robust on empty or positive-dimensional ideals, on which msolve~0.8.0 can stall. msolve takes the shapes on which Singular times out; for example $d=28$, shape $(7,1)$, which took over $240$\,s in Singular, is shown empty by msolve in $23$\,s.
 At $d=28$, every shape Shioda's formula allows with at most $9$ unknowns is empty over $\mathbb F_{65521}$. The first nonempty one, $(7,2)$ with $10$ unknowns (Shioda's $h_{\max}=14=d/2$ exactly), is the section above. msolve took $69$\,s over $\mathbb F_p$ and $860$\,s over $\Q$; the homotopy took $199$\,s. At $d=43$, shape $(11,6)$ with shared factor (15 unknowns after fixing $o_{\rm top}$), msolve had not finished after $20$ minutes.
+
+\subsection{The sections at $d=8k+3$: a norm form}\label{subsec:normform}
+At $d=11,19,27$ the sections have shape $(2k+1,k+1)$ with $d=8k+3$, and they carry the shared factor. In general, $\deg P$ is the norm of the generator of the CM order in every case found ($2,3,4,7$ and $\frac{d+1}4$), which suggests that the section is the graph of the CM endomorphism.
+Write $P=sP_1=E(t)+sM(t)$, $E=tE_1$, $R=-tR_1(W)$, with $t=s^2$, $W=w_0-t$, and $R_1$, $M$ monic of degree $k$.
+
+\begin{proposition}[the divisor of $D$ and the norm form]\label{prop:normform}
+Put $D=6E_1+WR_1$, $X=WR_1$, $\Phi=XE_1^2-2E_1^3-R_1^3$. Then:
+\begin{enumerate}
+\item the Hesse equation is equivalent to $M^2D=t\Phi$;
+\item $\Phi\equiv R_1^3(W^3-27)/27\pmod D$, so $D\mid tR_1^3(W^3-27)$;
+\item if $D=c\,t\,F_eG^3$ with $F_eH_e=W^3-27$, $\deg F_e=e$ and $R_1=GR_2$, then
+\[
+108\,M^2+t\,N^2=\tfrac4c\,R_2^3H_e,\qquad N:=D-3X=G\,(c\,tF_eG^2-3WR_2).
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Divide the Hesse equation by $t^2$. (2) Use $6E_1\equiv-X\pmod D$. (3) Substitute $E_1=(D-X)/6$: then $108\,\Phi=-D^3+6D^2X-9DX^2+4X^3-108R_1^3$, and $4X^3-108R_1^3=4R_1^3(W^3-27)$. Divide $t\Phi$ by $D$.
+\end{proof}
+
+With $t=s^2$, the left side of (3) is $\Psi(s)\Psi(-s)$, where $\Psi=\sqrt{108}\,M+i\,sN$. So $\Psi$ is a product of roots of $R_2^3H_e$ in $s$.
+In the cases computed, $\Psi=\kappa\,\eta(s)B(s)^3$ with $B(s)B(-s)=R_2(w_0-s^2)$ and $\eta(s)\eta(-s)=H_e(w_0-s^2)$; also $c=-1$, $\kappa=-2i$, $e\equiv k\pmod 3$ and $\deg G=(k-e)/3$. Explicitly:
+\begin{itemize}
+\item $d=11$: $D=-t(W-3)$;
+\item $d=19$: $D=-t(W^2+3W+9)$;
+\item $d=27$: $D=-t(W+7a)^3$.
+\end{itemize}
+So the unknowns are only $B$ (degree $k-\deg G$), $\eta$ (fixed by $H_e$ up to a finite choice), $G$, $c$ and $\kappa$. The equations are $\eta\tilde\eta=H_e$, $\mathrm{Odd}(\Psi)=i\,sN$, $\mathrm{Even}(\Psi)=\sqrt{108}\,M$ with $M$ monic of degree $k$, and $\deg(D-WR_1)\le k-1$.
+For $d=43$ ($k=5$) this is $10$ unknowns of low degree instead of $15$ cubic ones. msolve solves it in $0.5$\,s over $\mathbb F_p$, where the direct system did not finish in $15$ minutes; \texttt{scripts/hesse\_norm.py}.
+
+\emph{$d=43$} ($w_0=-240$, $\lambda=8\sqrt{-15}$): $G=W+93$, $\eta=s+9\sqrt{-3}$, $B=s^4-3\sqrt{-3}\,s^3+252s^2-539\sqrt{-3}\,s+9261$, giving integer polynomials
+\[
+P=s^{11}-72s^{10}+3150s^9-97412s^8+2318337s^7-43736616s^6+663019343s^5-7983661140s^4+75645718722s^3-504304791480s^2+2382840139743s,
+\]
+\[
+R=s^2(s^2+147)(s^8+531s^6+91728s^4+5539107s^2+85766121)
+\]
+(\texttt{data/level1\_section\_d43.json}). The Hesse equation holds identically. Then $D_\chi(\beta)=30\sqrt{15}\,L(2,\chi_{-15})$, $D_\chi(\beta)/(y_0\mathcal R(h_1)(\tau_0))=40$, and
+\[
+\mathcal R(h_1)\bigl(\tfrac{1+\sqrt{-43}}2\bigr)=\tfrac{3\sqrt{645}}{86}\,L(2,\chi_{-15}),\qquad c'=c=\tfrac5{64}.
+\]
+The argument of Theorem~\ref{thm:d7d12} applies verbatim: $h(S)=\frac{43}2$, so $\mu^2\in\frac1{387}\Z$.
 
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), 24--49, \S2.3 and Table~1) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
