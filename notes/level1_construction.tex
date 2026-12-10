@@ -5,6 +5,7 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \newcommand{\Q}{\mathbb{Q}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\HH}{\mathbb{H}}
@@ -508,7 +509,7 @@ $\xi=\{x,y,z\}\in H^3_{\mathcal M}(\mathcal Y^\circ,\Q(3))$ be the coordinate sy
 Since $f(-x,-y,-z)=-f(x,y,z)$, the map $(x,y,z)\mapsto(-x,-y,-z)$ identifies the fibres over $\pm\lambda$, and $\{-x,-y,-z\}=\{x,y,z\}$ in $\Q$-coefficients;
 so the family and $\xi$ descend to the $t$-line $S$.
 
-\begin{proposition}[de Rham realization]\label{prop:B1dR}
+\begin{proposition}[de Rham realization; superseded by Proposition~\ref{prop:dRexact}]\label{prop:B1dR}
 Let $\omega_t$ be the residue of $\frac{dx}x\wedge\frac{dy}y\wedge\frac{dz}z/(1-f/\lambda)$, normalized so that its period over the vanishing torus $T$ is $F_0(t)$. Then the
 transcendental part of the de Rham realization of $\xi$ is $-\frac12\,[\omega_t]\,\frac{dt}t$.
 \end{proposition}
@@ -574,7 +575,7 @@ components of the boundary $\tilde D$ are nonsingular and defined over $K$, then
 Its regulator period is $(2\pi i)^{2}\{\log t+\sum_m[\varphi^m]_0t^m/m\}$ (their Thm.~2.2). Their temperedness is the vanishing of the face symbols in $K$-theory $\otimes\Q$, and for $2$-faces this means
 torsion in $K_2$ of the function fields of the facet curves; rationality of those curves is not required. For $\varphi=x+y+z+\frac1{xyz^3}$ (checked in \texttt{scripts/level1\_dk\_check.py}):
 \begin{itemize}
-\item reflexive: the dual vertices $(1,1,1),(1,1,-1),(1,-5,1),(-5,1,1)$ are integral; the lattice points of $\Delta$ are the four vertices, $0$ and $(0,0,-1)$; the dual polytope has $18$ lattice points;
+\item reflexive: the dual vertices $(1,1,1),(1,1,-1),(1,-5,1),(-5,1,1)$ are integral; the lattice points of $\Delta$ are the four vertices, $0$ and $(0,0,-1)$; the dual polytope $\Delta^\circ$ has $39$ lattice points: the origin, $4$ vertices, $18$ in the relative interiors of edges and $16$ in the relative interiors of facets (an earlier version said $18$ lattice points in all; $18$ is the number of edge-interior points);
 \item regular ($\Delta$-regular): all six edges have lattice length $1$, so each edge polynomial is a binomial $x^a+x^b$ with the single reduced zero $x^{a-b}=-1$; the facet curve
 $X^2Y+XY^2+1=0$ is smooth in the torus; the other three facets are unimodular triangles (lines);
 \item tempered: edges have root-of-unity coordinates; on the three line facets $K_2$ of $\Q(t)$-lines kills the symbol; on the genus-one facet the symbol is torsion by the isogeny argument of
@@ -597,5 +598,143 @@ Hence $c=1$ and $\Phi_{\rm cris}=\Phi$.
 $S(p)\equiv B\chi(p)p+c'p^3L(3-p,\chi)$ with $c'\in\Q$ given by the closed formula of Theorem~\ref{thm:closed}. The identification $c'=c$ (the tabulated rationals) is numerical, to $70$ digits; a proof needs
 a bound on the denominator of $m$. Details still to be written out in full: the integral model of the family at $p>200$, the definition of $Z$ over $H$ and its character, and the
 exact rational normalization between $\Xi$ and $\frac1{120}e_0\,dt/t$.
+
+\section{Normalization, the N\'eron--Severi part, and the syntomic realization}\label{sec:NS}
+This section addresses three gaps in the argument of Section~\ref{sec:B1red}: the normalization of $\Xi$, the components of $\Xi$ and $Z$ along the generic
+N\'eron--Severi group (which Theorem~\ref{thm:B1} ignored), and syntomic cohomology with K3 coefficients (the manuscript uses Bannai--Kings, which is written for $\Sym^2$ of an
+elliptic curve). Proposition~\ref{prop:B1dR} is replaced by Proposition~\ref{prop:dRexact}, which needs neither Deninger's theorem nor the model $B_1$. Statements marked
+\emph{[cite]} rest on a published result whose exact statement still has to be checked against the source.
+
+\subsection{The integral model}
+Let $\Sigma$ be the fan over a regular, fine, star triangulation of $\partial\Delta^\circ$ (one exists: a placing triangulation of the $38$ nonzero lattice points, origin placed first).
+Every triangle lies on a facet at lattice distance $1$ from the origin and is unimodular in that facet, so every cone of $\Sigma$ is unimodular and $\mathbb P_\Sigma$ is a smooth projective toric
+threefold over $\Z$. Put
+\[
+\mathcal U=\operatorname{Spec}\Z[\tfrac16][\lambda,\lambda^{-1},(\lambda^6-1728)^{-1}],\qquad \mathcal Y=\overline{\{\varphi=\lambda\}}\subset\mathbb P_\Sigma\times\mathcal U .
+\]
+
+\begin{lemma}\label{lem:model}
+$\mathcal Y\to\mathcal U$ is smooth and projective, with K3 fibres. The boundary $\mathcal D=\mathcal Y\smallsetminus\{xyz\ne0\}$ is a relative normal crossings divisor whose $22$ components are constant in $\lambda$ and
+defined over $\Z[\frac16]$: the four facet curves of $\Delta$ (three lines and the genus-one curve $C_F\colon X^2Y+XY^2+1=0$, smooth away from $3$) and one $\mathbb P^1$ for each of the $18$ edge-interior points of $\Delta^\circ$.
+\end{lemma}
+\begin{proof}
+Smoothness is Batyrev's transversality argument for $\Delta$-regular hypersurfaces in smooth toric varieties, which is independent of the characteristic; so it suffices to check $\Delta$-regularity over every field $k$ of characteristic $\ne2,3$
+and every $\lambda\in k^\times$ with $\lambda^6\ne1728$. Every face polynomial other than $\varphi-\lambda$ itself is independent of $\lambda$, since $\lambda$ sits at the interior point $0$. The six edge polynomials are binomials $x^a+x^b$ with
+the single simple zero $x^{a-b}=-1$. Three facets are unimodular triangles, whose polynomials define lines. On the fourth, $\partial_X=Y(2X+Y)$ and $\partial_Y=X(X+2Y)$ vanish together on the torus only if $3X=0$. For $\varphi-\lambda$, write $w=1/(xyz^3)$: then
+$x\partial_x\varphi=x-w$, $y\partial_y\varphi=y-w$, $z\partial_z\varphi=z-3w$, so a critical point has $x=y=w$, $z=3w$, $27w^6=1$ and $\varphi=6w$, whence $\lambda^6=6^6/27=1728$.
+Divisors of $\mathbb P_\Sigma$ attached to facet-interior points of $\Delta^\circ$ miss $\mathcal Y$. A divisor attached to a point in the relative interior of an edge $\theta^\circ$ of $\Delta^\circ$ meets each fibre in $l^*(\theta)+1=1$ curve, since every edge $\theta$ of $\Delta$ has lattice length~$1$. A divisor attached to a vertex of $\Delta^\circ$ meets each fibre in the corresponding facet curve.
+The lattice-point counts were checked by enumeration.
+\end{proof}
+
+\begin{lemma}[generic N\'eron--Severi group]\label{lem:NSgen}
+For every geometric fibre in characteristic $0$, the classes $[B_1],\dots,[B_{22}]$ of the boundary components span a sublattice $NS_{\rm gen}$ of rank $19$ of $NS(\mathcal Y_\lambda)$, with nondegenerate intersection form.
+Its orthogonal complement $T\subset R^2\pi_*$ (in any cohomology theory) has rank $3$ and is the transcendental local system $\mathbb V$ of Section~2. For very general $\lambda$, $NS(\mathcal Y_\lambda)_\Q=NS_{{\rm gen},\Q}$.
+\end{lemma}
+\begin{proof}
+The rank of the span of the toric divisor classes is $l(\Delta^\circ)-4-\sum_{\Gamma^\circ}l^*(\Gamma^\circ)=39-4-16=19$, and the correction term $\sum_{\theta}l^*(\theta^\circ)l^*(\theta)$ vanishes because $l^*(\theta)=0$ for every edge
+$\theta$ of $\Delta$. In that case the formula of Batyrev and Rohsiepe says that this span is the Picard lattice of the generic member \emph{[cite: Rohsiepe, Lattice polarized toric K3 surfaces; Batyrev 1994]}. A sublattice of signature $(1,18)$ in $NS$ is nondegenerate.
+The transcendental part has rank $22-19=3$, and its periods are those of $\omega_\lambda$, which satisfy the irreducible operator $D_0$; so it is $\mathbb V$.
+\end{proof}
+
+\subsection{Item 2: the de Rham realization, exactly}
+Let $\Omega=\frac{dx}x\wedge\frac{dy}y\wedge\frac{dz}z$, and on the total space put $\omega_\lambda=\lambda\,\Omega/d\varphi$, the Gelfand--Leray form. It is a relative $2$-form defined over $\Q(\lambda)$, and its fibrewise class is the residue class
+that extends to the canonical holomorphic $2$-form of the K3 fibre.
+
+\begin{proposition}\label{prop:dRexact}
+(a) On $\mathcal Y_{\mathcal U}$, $\Omega=\frac{d\lambda}\lambda\wedge\omega_\lambda=-\frac16\,\frac{dt}t\wedge\omega_\lambda$, and $\Omega$ is holomorphic on $\mathcal Y_{\mathcal U}$.
+(b) Let $T_\lambda\in H_2(\mathcal Y_\lambda,\Z)$ be the vanishing torus, oriented suitably. Then $\int_{T_\lambda}\omega_\lambda=(2\pi i)^2F_0(t)$ for $|\lambda|$ large.
+(c) The de Rham realization of $\Xi$ is $a_\dR(\Xi)=-\frac16\,[\omega_\lambda]\otimes\frac{dt}t$ in $\Gamma(\mathcal U,F^2T_\dR\otimes\Omega^1)$. Its $NS_{\rm gen}$-component is zero.
+\end{proposition}
+\begin{proof}
+(a) On $\{\varphi=\lambda\}$ we have $d\varphi=d\lambda$ and $d\varphi\wedge(\Omega/d\varphi)=\Omega$. The residue form is the canonical form of the anticanonical hypersurface (Batyrev), and $\lambda$ is a unit on $\mathcal U$.
+(b) $\frac1{(2\pi i)^3}\int_{|x|=|y|=|z|=1}\Omega/(1-\varphi/\lambda)=\sum_m\mathrm{CT}(\varphi^m)\lambda^{-m}=F_0(t)$. For $|\lambda|$ large the torus $T^3$ is homologous, in the complement of $\mathcal Y_\lambda$,
+to the tube over $T_\lambda$. Since $\Omega/(1-\varphi/\lambda)=-\lambda\,\Omega/(\varphi-\lambda)$, whose residue is $-\omega_\lambda$, the residue theorem gives $\int_{T_\lambda}\omega_\lambda=\pm(2\pi i)^2F_0$; choose the orientation that makes the sign $+$.
+(c) The de Rham realization of a class in $H^3_{\mathcal M}(\mathcal Y_{\mathcal U},\Q(3))$ lies in $H^3(\mathcal Y_{\mathcal U},F^3\Omega^\bullet)=H^0(\mathcal Y_{\mathcal U},\Omega^3)$, because the total space has dimension $3$, and restriction to the dense open torus part $\mathcal Y^\circ$
+is injective on $H^0(\Omega^3)$. On $\mathcal Y^\circ$, $\Xi=\{x,y,z\}$. The de Rham Chern class of a unit $f$ is $d\log f$ and realizations are multiplicative, so the realization is $\Omega$ \emph{[cite, sign convention: e.g.\ Esnault--Viehweg; Besser for the syntomic version]}.
+Under the Leray filtration ($F^3H^2=0$ for a K3), $H^0(\Omega^3)\ni\Omega$ maps to the section $\omega_\lambda\otimes d\lambda/\lambda$ of $F^2R^2\pi_*\otimes\Omega^1_{\mathcal U}$, which is (a). Since $\omega_\lambda$ is of type $(2,0)$ and $NS$ is of type $(1,1)$, its $NS$-component vanishes.
+\end{proof}
+
+\begin{corollary}\label{cor:norm}
+In the frame $e^K_0=[\omega_\lambda]$, $e^K_1=\nabla_\theta e^K_0$, $e^K_2=\nabla_\theta^2e^K_0$ of $T_\dR$ ($\theta=t\,d/dt=-\frac16\lambda\,d/d\lambda$), the connection matrix is the matrix $M$ of the level-one column of Section~\ref{sec:transfer}, and
+\[
+\Xi_1:=-\tfrac1{20}\,\Xi\qquad\text{satisfies}\qquad a_\dR(\Xi_1)=\tfrac1{120}\,e^K_0\,\frac{dt}t ,
+\]
+which is the normalization $a_\dR=\frac1{120}e_0\,dt/t$ of Section~\ref{sec:transfer} and Conjecture~\ref{lem:open}.
+\end{corollary}
+\begin{proof}
+The periods of $e^K_0$ over horizontal Betti classes are $(2\pi i)^2$ times solutions of $D_0$. Since de Rham classes are determined by their periods, $D_0$ annihilates $e^K_0$, and the frame is cyclic with matrix $M$ ($D_0=(1-1728t)\theta^3-2592t\theta^2-1104t\theta-120t$). Then $-\frac16\cdot(-\frac1{20})=\frac1{120}$.
+\end{proof}
+
+\begin{lemma}[rational comparison with the elliptic frame]\label{lem:ratcomp}
+Let $\Theta_\dR$ be the horizontal isomorphism $e_i\mapsto e^K_i$ from $\Sym^2$ of the $E_\rho$ model (Section~\ref{sec:transfer}, after descent) to $T_\dR$. Then $\Theta_\dR\otimes\C=c\cdot\Theta_B$ for an isomorphism $\Theta_B$ of $\Q$-local systems and some $c\in\Q^\times$.
+Consequently: (i) $\Theta_\dR$ is an isomorphism of $\Q$-variations of Hodge structure up to a rational scalar; (ii) the cup products satisfy $\langle e^K_i,e^K_j\rangle=r\langle e_i,e_j\rangle$ with $r\in\Q^\times$;
+(iii) at a CM point the rational $(1,1)$-line of $T_{\lambda_0}$ is spanned by $Be^K_0+Ae^K_1$, so $\rho(\mathcal Y_{\lambda_0})=20$.
+\end{lemma}
+\begin{proof}
+The two $\Q$-local systems become isomorphic over $\C$ (same monodromy). Since the monodromy is absolutely irreducible (Zariski dense in $SO_3$), $\mathrm{Hom}_\Q$ is one-dimensional and nonzero, which gives $\Theta_B$. A horizontal isomorphism over $\C$ is unique up to a scalar, so $\Theta_\dR\otimes\C=c\,\Theta_B$.
+$\Theta_B$ maps the monodromy-invariant rational line at the point of maximal unipotent monodromy, spanned by $T_\lambda$, to the line spanned by $\gamma_0\otimes\gamma_0$, by a rational factor. Both $e_0$ and $e^K_0$ have period $(2\pi i)^2F_0$ over these classes, so $c\in\Q^\times$.
+(i) $F^2$ and $F^1$ are spanned by $e_0$ and by $e_0,e_1$ on both sides. (ii) The horizontal symmetric forms on an irreducible system form a line, and both forms are defined over $\Q(t)$. (iii) By the manuscript's Lemma~\texttt{lem:CMline}, transported by (i), $Be_0+Ae_1$ spans a rational $(1,1)$-line.
+By Lefschetz $(1,1)$ that line is algebraic, and it is unique, because a rank-$3$ Hodge structure of K3 type with two independent rational $(1,1)$ classes would have a rational transcendental lattice of rank $\le1$.
+\end{proof}
+
+\begin{remark}
+The sign convention in Proposition~\ref{prop:dRexact}(c) is absorbed into the global sign $\varepsilon$ of the manuscript. $\varepsilon$ is independent of the series and of $p$, and it is fixed by one exact check at a single prime. The factors $r$ and $c$ do not enter $c'$: the $p$-adic and the archimedean pairings with $Z$ are computed with the same cup product
+on the same K3 fibre, and $c'$ is a ratio of the two (see Section~\ref{subsec:item5}).
+\end{remark}
+
+\subsection{Item 4: the N\'eron--Severi part is killed motivically}
+Choose a point $s$ of $\mathcal Y$ in the intersection of two boundary components; it is constant in $\lambda$ and defined over $\Z[\frac16]$. Choose $19$ of the $B_i$ that span $NS_{\rm gen}$, let $g$ be their Gram matrix and $g^{ij}$ the entries of $g^{-1}$, and put
+\[
+\pi_T=\Delta_{\mathcal Y/\mathcal U}-[s\times_{\mathcal U}\mathcal Y]-[\mathcal Y\times_{\mathcal U}s]-\sum_{i,j}g^{ij}\,[B_i\times B_j\times\mathcal U]\ \in\ CH^2(\mathcal Y\times_{\mathcal U}\mathcal Y)_\Q ,
+\]
+the relative version of the Kahn--Murre--Pedrini transcendental projector. Every term is defined over $\mathcal U$ (over $\Z[\frac16]$), and $\pi_T^{\mathsf t}=\pi_T$.
+
+\begin{proposition}\label{prop:NSkill}
+(a) In each realization (Betti, de Rham, crystalline/rigid, $\ell$-adic), $\pi_T$ acts on $R^b\pi_*$ as $0$ for $b\ne2$ and on $R^2\pi_*$ as the orthogonal projection onto $T$.
+(b) Let $Z\in NS(\mathcal Y_{\lambda_0,\bar\Q})_\Q$ span the orthogonal complement of $NS_{\rm gen}$ (Lemma~\ref{lem:ratcomp}(iii)). Then $\pi_{T*}Z=Z$ in $CH^1(\mathcal Y_{\lambda_0})_\Q$, and $\mathrm{Gal}(\bar\Q/\Q(\lambda_0))$ acts on $\Q Z$ by a character of order at most two.
+(c) $\beta:=\pi_*(\Xi_1|_{\lambda_0}\cdot Z)=\pi_*\bigl((\pi_T^*\Xi_1)|_{\lambda_0}\cdot Z\bigr)$.
+\end{proposition}
+\begin{proof}
+(a) On $R^0$ and $R^4$ the diagonal acts as $1$ and exactly one of $[s\times\mathcal Y]$, $[\mathcal Y\times s]$ acts as $1$; the $B_i\times B_j$ terms act only on $R^2$, as $x\mapsto\sum g^{ij}\langle x,B_i\rangle B_j$. $R^1=R^3=0$.
+(b) On a K3 surface $CH^1=NS$. The terms of $\pi_T$ other than $\Delta$ send $Z$ to $\sum g^{ij}\langle Z,B_i\rangle B_j=0$ and to $0$ (a point meets a curve in codimension $3$). Galois preserves $NS_{\rm gen}$ (its classes are defined over $\Q$), hence its orthogonal complement, a $\Q$-line.
+(c) Projection formula and $\pi_T^{\mathsf t}=\pi_T$.
+\end{proof}
+
+So only $\pi_T^*\Xi_1$ enters, and its realizations live in $H^1(\mathcal U,T(3))$. The $NS_{\rm gen}$-part of the realization of $\Xi$ is not zero in general. (Its Hodge part lies in $NS\otimes\mathrm{Ext}^1_{\rm VMHS}(\Q,\Q(2))$, which by Griffiths transversality is constant on $\mathcal U$; it comes from classes supported on the boundary.) It is irrelevant to $\beta$.
+This also absorbs the non-uniqueness of the Doran--Kerr completion: two completions differ by a class supported on $\mathcal D$, which $\pi_T$ kills.
+
+\subsection{Item 5: syntomic realization with K3 coefficients}\label{subsec:item5}
+Fix $p>200$ (and $p\nmid AB\,d\,j(j-1728)$, see the review) and work over $\mathcal U_{\Z_p}$ with the Frobenius lift $\sigma(\lambda)=\lambda^p$, which is overconvergent on the weak completion since $\lambda^{6p}-1728\equiv(\lambda^6-1728)^p\pmod p$, and induces $t\mapsto t^p$.
+
+\emph{(a) Integrality.} $x,y,z$ are units on $\mathcal Y^\circ_{\Z_p}$, so $\{x,y,z\}\in H^3_{\mathcal M}(\mathcal Y^\circ_{\Z_p},\Q(3))$. The obstructions to completing it across $\mathcal D$, in Doran--Kerr's argument, lie in motivic cohomology of the strata of $\mathcal D$ ($K_2$ of the boundary curves and $K_1$ of their intersection points). For smooth $\Z_p$-models these groups inject, after $\otimes\Q$, into those of the generic fibres.
+This follows from the localization sequence together with the fact that $K_1$ and $K_2$ of finite fields, and $K_2$ of curves over finite fields, are torsion. So the vanishing proved over $\Q$ gives a completion $\Xi\in H^3_{\mathcal M}(\mathcal Y_{\Z_p},\Q(3))$, unique modulo classes supported on $\mathcal D$, which $\pi_T$ kills.
+\emph{[to do: check this step by step against Doran--Kerr's proof of their Thm.~1.7.]}
+
+\emph{(b) Leray, without a degeneration theorem.} By Proposition~\ref{prop:NSkill}(a), $R\pi_*$ of the rigid and of the filtered de Rham complexes, cut by $\pi_T$, is $T[-2]$ in a single degree. Hence
+$H^3_{\rm syn}(\mathcal Y,3)^{\pi_T}\cong H^1_{\rm syn}(\mathcal U,T(3))$, the cohomology of the cone of
+$(x,\Omega)\mapsto((1-p^{-3}F_\sigma)x,\,x-\Omega)$ on $R\Gamma_\rig(\mathcal U,T)\oplus F^3R\Gamma_\dR(\mathcal U,T)$. This needs only the Leray spectral sequence for relative rigid and de Rham cohomology of a smooth proper morphism
+\emph{[cite: relative rigid cohomology of smooth proper morphisms, e.g.\ Berthelot, Tsuzuki, Lazda]}, and Besser's rigid syntomic cohomology is functorial for relative correspondences \emph{[DM, as in the manuscript]}.
+Since $F^0(T(3))=F^3T=0$, the argument of [BK, Prop.~A.16] applies verbatim: a class is a pair $(\mathsf a,\Omega)$ with $\nabla\mathsf a=\Omega-p^{-3}F_\sigma(\sigma^*\Omega)$, and there are no coboundaries.
+That argument uses only the cone and $F^0=0$, not the elliptic origin of $\Sym^2$.
+
+\emph{(c) Identification.} By Corollary~\ref{cor:norm}, $\Omega=a_\dR(\Xi_1)=\frac1{120}e^K_0\,dt/t$. By (C) of Section~\ref{sec:B1red}, $F_\sigma$ has matrix $\Phi$ in the frame $e^K$, so $(a_\rig,a_\dR)$ of Section~\ref{sec:transfer} satisfies the same equation.
+Lemma~\texttt{lem:nohor} is a statement about $\Phi$ alone, so it holds, and $\mathsf a=a_\rig$. This is \texttt{prop:syn} for $\pi_T^*\Xi_1$. Specialization (\texttt{lem:spec}, via [BdJ, Lemma~4.10]) and compatibility with $\pi_*$ ([DM]) are unchanged.
+
+\emph{(d) The pairing.} Let $b_Z(v)=\langle v,\mathrm{cl}(Z)\rangle$. By Lemma~\ref{lem:ratcomp}(ii),(iii), $\mathrm{cl}_\dR(Z)\in\Q^\times(Be^K_0+Ae^K_1)$, so $b_Z=q\cdot b_\alpha\circ\Theta_\dR^{-1}$ for a constant $q$ (absorbing $r$, $c$ and the scale of $Z$).
+The archimedean side is $\langle\mathrm{reg}_\infty(\Xi_1),\mathrm{cl}(Z)\rangle=-\mathcal R(h_1)(\tau_0)\,b_Z(v_{\tau_0})$, where $v_\tau=\Theta(\omega_{\rm can}\eta_\infty)$, granted Proposition~\ref{prop:uniqHodge} on the $\lambda$-line.
+Both sides of the global comparison therefore carry the same factor $q$, and $c'=-\frac{25}3zA\,\mathcal R(h_1)(\tau_0)/(\sqrt{1-z}\,L(2,\chi))$ up to the sign $\varepsilon$, exactly as stated in Theorem~\ref{thm:conditional}.
+
+\subsection{What items 2, 4, 5 now leave}
+\begin{itemize}
+\item Four citations to check, marked \emph{[cite]} or \emph{[to do]} above: the Batyrev--Rohsiepe spanning statement (Lemma~\ref{lem:NSgen}); the $d\log$ normalization of the de Rham class of a symbol; the Leray sequence for relative rigid cohomology; and Doran--Kerr's completion over $\Z_p$ (item 5(a)).
+\item Proposition~\ref{prop:uniqHodge} must be re-proved on the $\lambda$-line, where $H^1_!\ne0$. A weight argument shows that $\mathrm{Hom}_{\rm MHS}(\Q,H^1_!(3))=0$, but this is not yet written out.
+\item Not touched here: the Galois character of $Z$, i.e.\ that it equals $\chi$ (item 3); $c'=c$ (item 1); the primes $263$, $10177$, $1045493$ dividing $B$; and the Galois bookkeeping over $\Q(\lambda_0)$.
+\end{itemize}
+
+\begin{remark}[literature: Golyshev--Zagier]
+Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), \S8) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
+$\tilde H_1(\tau)+\tau^2\tilde H_1(-1/\tau)=\mu\,\zeta(3)(\tau^2+1)$ with $\mu=62$, using the hypergeometric expansion of $\sqrt{E_4}$. They note that no purely modular proof is given.
+This is equivalent to $L(h_1,3)=62\zeta(3)$ of Theorem~\ref{thm:L3}. Section~\ref{sec:L3} is therefore a second proof (by the conifold lattice sum), not a new evaluation, and should cite them. \emph{[to do: match normalizations of $\tilde H_1$ and $\Lambda(3)$ exactly.]}
+\end{remark}
 
 \end{document}
