@@ -1003,6 +1003,45 @@ Combined with Proposition~\ref{prop:dilog8}, it gives $\mathcal R(h_1)(i\sqrt2)=
 This needs three things: (a) $Z^2=S^2-s^{\mathsf T}g^{-1}s$, where $S^2=-2$ and $s=(S\cdot B_i)_i$ are the intersection numbers of the section with the $22$ boundary curves; (b) the transcendental lattice of the generic fibre with its pairing; (c) the normalization of $v_\tau$ (Lemma~\texttt{lem:dR}).
 Once these are in, $c'=c$ for $d=8$. By Theorem~\ref{thm:final} and the checked primes, this also gives $\varepsilon=+1$ for all eleven series.
 
+\subsection{The constant $40$: lattice data}\label{subsec:lattice8}
+\emph{The elliptic fibration.} The map $z$ is an elliptic fibration of $\mathcal Y_\lambda$. Its singular and boundary fibres are as follows:
+\begin{itemize}
+\item over $z=0$, the smooth genus-one facet curve $C_F$ (the only lattice point of $\Delta^\circ$ with $u_3=-1$ is the vertex $(1,1,-1)$);
+\item over $z=\infty$, an $I_{18}$ formed by the $18$ boundary lattice points of the facet $u_3=1$ (a triangle with sides of lattice length $6$);
+\item six $I_1$ fibres.
+\end{itemize}
+The horizontal boundary curves are the divisors of $(1,1,0)$, $(1,-2,0)$ and $(-2,1,0)$, the edge-interior points with $u_3=0$. They are the three $3$-torsion sections $O=T_{(1,1,0)}$, $T_{(1,-2,0)}$, $T_{(-2,1,0)}$. This accounts for all $1+18+3=22$ boundary curves, and $NS_{\rm gen}=U\oplus A_{17}$ with its $3$-torsion overlattice, of discriminant $18/9=2$.
+Hence $T_{\rm gen}\cong U\oplus\langle2\rangle$. Identify it with binary forms $aX^2+2bX+c$ with $q=2(b^2-ac)$. Then the period is $(X-\tau)^2$, the vanishing torus is the constant form $1$ (the primitive monodromy-invariant isotropic vector), and the real $(1,1)$-vector is $Q_\tau=(X-\tau)(X-\bar\tau)$ with $q(Q_\tau)=-2y^2$.
+
+\emph{The section.} The section $S$ of Section~\ref{sec:routec} meets $T_{(1,-2,0)}$ at the two roots of $Q$ and $T_{(-2,1,0)}$ at the two roots of $\bar Q$. It does not meet $O$: $x$ and $y$ have no common pole at finite $z$.
+At $z=\infty$ it meets the vertex component $D_{(1,1,1)}$ of $I_{18}$, at the point with facet coordinate $-\frac12$. $O$ meets the same component, along the edge $(1,1,0)\to(1,1,1)$ of $\Delta^\circ$, but at a different point.
+So Shioda's formula gives $h(S)=2\chi+2\,S\!\cdot\!O-\sum_v\mathrm{contr}_v=4$. As a check, $\langle S,T\rangle=2+0+0-2-0=0$ for both nonzero torsion sections, since $T_{(1,-2,0)}$ meets the vertex component $D_{(1,-5,1)}$, at position $6$ on the cycle.
+Hence the projected class has $Z^2=-h(S)=-4$.
+
+\emph{Consistency.} The rational $(1,1)$-class at $\tau_0=i\sqrt2$ is orthogonal to $(X-\tau_0)^2$, which forces it to be $\pm(X^2+2)$, with $q=2(0-2)=-4$. This matches $Z^2=-4$ from the geometry. Its orthogonal complement $\{(a,b,-2a)\}$ has $q=4a^2+2b^2$, i.e.\ $T(\mathcal Y_{\lambda_0})\cong\langle2\rangle\oplus\langle4\rangle$, of discriminant $-8$: the singular K3 surface with CM by $\Z[\sqrt{-2}]$, as it must be.
+
+\emph{The constant.} The $(1,1)$-coefficient of $r_\Xi$ is $20\,\mathcal R(h_1)$, since $\Xi=-20\,\Xi_1$ (Proposition~\ref{prop:archfinal}). With $v_\tau=\kappa_v\,Q_\tau/y$,
+\[
+\langle r_\Xi(\tau_0),\mathrm{cl}(Z)\rangle=20\,\mathcal R(h_1)(\tau_0)\cdot\kappa_v\frac{q(X^2+2)}{y_0}=-\frac{80\,\kappa_v}{\sqrt2}\,\mathcal R=-40\,\kappa_v\,y_0\,\mathcal R(h_1)(\tau_0).
+\]
+So the numerical identity $D_\chi(\beta)=-40y_0\mathcal R(h_1)(\tau_0)$ is \emph{equivalent} to $\kappa_v=1$, together with the convention that the Bloch--Wigner value equals the regulator pairing.
+Both are universal normalizations, independent of $d$; they fix how $\omega_{\rm can}\eta_\infty$ (with $\langle\omega_{\rm can},\eta_\infty\rangle=-1$) sits in the K3 lattice. All the $d$-dependence ($Z^2$, $y_0$, the factor $20$) is now exact.
+\emph{Removing $\kappa_v$: the period computation.} Work directly with the lattice instead of through the elliptic frame. With $T=1$ and the orientation of Proposition~\ref{prop:dRexact}(b), the de Rham class $e_0=[\omega_\lambda]$ pairs with a rational form $P$ to give $(2\pi i)^2F_0\cdot B\bigl(P,(X-\tau)^2\bigr)=-(2\pi i)^2F_0\,P(\tau)$, where $B$ is the polar form of $q$.
+So the period-normalized real projection $R$ of the normal function of $\Xi_1$ satisfies
+\[
+d\langle R,P\rangle=\operatorname{Re}\Bigl[\tfrac{(2\pi i)^3}{120}\,h_1(w)\,\bigl(-P(w)\bigr)\,dw\Bigr]
+\]
+($a_\dR=\frac1{120}e_0\,dt/t$ and $F_0\,dt/t=h_1\,dq/q=2\pi i\,h_1\,dw$).
+\begin{itemize}
+\item For $P=1$ this integrates to $\langle R_\Xi,T\rangle=-4\pi^2\,m(\lambda-\varphi)$, where $m(\lambda-\varphi)=-\frac16\operatorname{Re}(\log q+\sum h_nq^n/n)$ is the Mahler measure: Deninger's theorem in this normalization.
+\item For $P=Q_{\tau_0}$ at $\tau=\tau_0$, the constants are fixed exactly as in Proposition~\ref{prop:archfinal} (oddness and the cusp). Using $q(Q_{\tau_0})=-2y_0^2$, this gives $\langle R_{\Xi_1},\,X^2+2\rangle=4\pi y_0\,\mathcal R(h_1)(\tau_0)$, hence $\langle R_\Xi,\mathrm{cl}(Z)\rangle=-80\pi\,y_0\,\mathcal R(h_1)(\tau_0)$.
+\end{itemize}
+Thus the numerical identity reads $D_\chi(\beta)=\frac1{2\pi}\langle R_\Xi,\mathrm{cl}(Z)\rangle$, and Deninger correspondingly reads $\frac1{2\pi}\langle R_\Xi,T\rangle=-2\pi\,m$.
+The only input not derived here is this universal factor $\frac1{2\pi}$ between the period-normalized real projection and the Beilinson regulator in the normalization where the regulator of $[x]_2$ is $D(x)$. It is independent of $d$ and of the series, and is a matter of conventions \emph{[cite: Goncharov / Burgos for the Bloch--Wigner normalization of the Beilinson regulator]}.
+Granting it, $D_\chi(\beta)=-40y_0\mathcal R(h_1)(\tau_0)$ holds exactly. With Proposition~\ref{prop:dilog8} this gives $c'=c=-\frac{15}2$ for $d=8$, and then $\varepsilon=+1$ for all eleven series.
+
+\emph{Prediction.} For every other CM point at which a section $S$ is found, the same argument gives $D_\chi(\beta)=20\,\kappa_v\,q(\mathrm{cl}Z)\,\mathcal R(h_1)(\tau_0)/y_0$ with $q(\mathrm{cl}Z)=-h(S)$. This is a test of the whole construction.
+
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), \S8) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
 $\tilde H_1(\tau)+\tau^2\tilde H_1(-1/\tau)=\mu\,\zeta(3)(\tau^2+1)$ with $\mu=62$, using the hypergeometric expansion of $\sqrt{E_4}$. They note that no purely modular proof is given.
