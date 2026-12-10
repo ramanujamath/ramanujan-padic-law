@@ -37,6 +37,74 @@ def w0_exact(d):
     return sp.sign(c) * r[0]
 
 
+def system_structured(d, var=None):
+    """Structured norm form (all observed at d = 11, 19, 27, 43): c = -1, kappa = -2i, eta = s + m sqrt(-3) with
+    m^2 = (3 - w0)/3 (e = 2), B alternating: b_j = beta_j * sqrt(-3)^((deg B - j) mod 2) with beta_j rational,
+    G rational.  sqrt(-3) = I r / 6 with I^2 = -1, r^2 = 108."""
+    k = (d - 3) // 8
+    w0 = w0_exact(d)
+    if var is None:
+        e = k % 3; var = (1, e, (k - e) // 3)
+    eps, e, g = var
+    if e != 2:
+        raise ValueError('structured mode implemented for e = 2 (k = 2 mod 3: d = 19, 43, 67, 163)')
+    s, W = sp.symbols('s W')
+    I, r = sp.symbols('I r')
+    q = I * r / 6                                                     # sqrt(-3)
+    m2 = sp.Rational(3 - w0, 3); m = sp.sqrt(m2)
+    if not m.is_rational:
+        raise ValueError('(3 - w0)/3 is not a square')
+    nB = k - g
+    beta = list(sp.symbols(f'b0:{nB}')); gg = list(sp.symbols(f'g0:{g}'))
+    B = s ** nB + sum(beta[j] * q ** ((nB - j) % 2) * s ** j for j in range(nB))
+    eta = s + int(os.environ.get('MSIGN', '1')) * m * q
+    Gw = W ** g + sum(x * W ** i for i, x in enumerate(gg))
+    Fe = W ** 2 + 3 * W + 9
+    sub = {W: w0 - s ** 2}
+    R2s = sp.expand(B * B.subs(s, -s))
+    Gs = sp.expand(Gw.subs(sub)); Fes = sp.expand(Fe.subs(sub)); Ws = w0 - s ** 2
+    if os.environ.get('FREEC') == '1':
+        c, kk = sp.symbols('cc kk'); kap = kk * I
+    else:
+        c = -1; kap = -2 * int(os.environ.get('KSIGN', '1')) * I   # d=43: -2i; d=19: +2i (with q = I r/6)
+    N = sp.expand(Gs * (c * s ** 2 * Fes * Gs ** 2 - 3 * Ws * R2s))
+    Psi = sp.Poly(sp.expand(kap * eta * B ** 3), s)
+    even = sum(Psi.coeff_monomial(s ** j) * s ** j for j in range(0, Psi.degree() + 1, 2))
+    odd = sum(Psi.coeff_monomial(s ** j) * s ** j for j in range(1, Psi.degree() + 1, 2))
+    red = lambda ex: sp.expand(sp.expand(ex).subs(I ** 2, -1)).subs(r ** 2, 108)
+    def reduce_IR(ex):
+        P_ = sp.Poly(sp.expand(ex), I, r)
+        out = 0
+        for (a_, b_), cf in P_.terms():
+            out += cf * (-1) ** (a_ // 2) * 108 ** (b_ // 2) * I ** (a_ % 2) * r ** (b_ % 2)
+        return sp.expand(out)
+    eqs = []
+    for ex in sp.Poly(sp.expand(odd - I * s * N), s).coeffs():
+        ex = reduce_IR(ex)
+        # split along the basis 1, I, r, I r over Q
+        P_ = sp.Poly(ex, I, r)
+        for mon in [(0, 0), (1, 0), (0, 1), (1, 1)]:
+            cf = P_.coeff_monomial(I ** mon[0] * r ** mon[1])
+            if cf != 0: eqs.append(cf)
+    Ev = sp.Poly(sp.expand(even), s)
+    for j in range(2 * k + 2, Ev.degree() + 1, 2):
+        ex = reduce_IR(Ev.coeff_monomial(s ** j)); P_ = sp.Poly(ex, I, r)
+        for mon in [(0, 0), (1, 0), (0, 1), (1, 1)]:
+            cf = P_.coeff_monomial(I ** mon[0] * r ** mon[1])
+            if cf != 0: eqs.append(cf)
+    ex = reduce_IR(Ev.coeff_monomial(s ** (2 * k)) - r); P_ = sp.Poly(ex, I, r)
+    for mon in [(0, 0), (1, 0), (0, 1), (1, 1)]:
+        cf = P_.coeff_monomial(I ** mon[0] * r ** mon[1])
+        if cf != 0: eqs.append(cf)
+    D = sp.expand(c * s ** 2 * Fes * Gs ** 3); WR1 = sp.expand(Ws * Gs * R2s)
+    Dd = sp.Poly(sp.expand(D - WR1), s)
+    for j in range(2 * k, Dd.degree() + 1, 2):
+        eqs.append(reduce_IR(Dd.coeff_monomial(s ** j)))
+    eqs = [sp.expand(x) for x in eqs if sp.expand(x) != 0]
+    vars_ = beta + gg + ([c, kk] if os.environ.get('FREEC') == '1' else [])
+    return eqs, vars_, (k, w0, var)
+
+
 def system(d, var=None):
     k = (d - 3) // 8
     w0 = w0_exact(d)
@@ -93,7 +161,10 @@ def msolve(eqs, vars_, p=0, timeout=3600):
 if __name__ == '__main__':
     d = int(sys.argv[1])
     var = tuple(int(x) for x in sys.argv[2:5]) if len(sys.argv) > 4 else None
-    eqs, vars_, (k, w0, var) = system(d, var)
+    structured = os.environ.get('STRUCTURED', '1') == '1' and d in (19, 43, 67, 163)
+    eqs, vars_, (k, w0, var) = (system_structured if structured else system)(d, var)
+    if structured:
+        print('structured mode: c = -1, kappa = -2i, eta = s + m sqrt(-3), B alternating, rational unknowns', flush=True)
     print(f'd={d} k={k} w0={w0} variant (eps,e,g)={var}: {len(vars_)} unknowns, {len(eqs)} equations', flush=True)
     txt, dt = msolve(eqs, vars_, 65521)
     print(f'  F_p Groebner basis ({dt:.1f}s):'); print('  ' + txt.split('#---')[-1].strip()[:1500].replace('\n', '\n  '))
