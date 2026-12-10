@@ -1,0 +1,136 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,booktabs}
+\usepackage[margin=1in]{geometry}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb{Q}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\HH}{\mathbb{H}}
+\newcommand{\G}{\mathcal{G}}
+\title[The level-one family: the missing class]{The level-one family $(\tfrac12)(\tfrac16)(\tfrac56)$: structure of the missing class\\ (working notes, December 2026)}
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+These notes record what is established, and what is still missing, in extending the mod $p^4$ law of
+\texttt{manuscript/main.tex} to the eleven rational Ramanujan series of level one, Chudnovsky's included.
+Sections 2 and~3 are proved; the identities in Section~1 are classical; \eqref{eq:law} is numerical. Section 4 isolates the missing ingredient (Conjecture~4.3): a motivic class with boundary at $j=1728$ and
+prescribed regulator. Even granting it, the transfer of the remaining steps of the level-$\ell$ proof to level one has
+not been checked line by line. Section 5 records the
+numerical targets that any proof of that computation must reproduce.
+\end{abstract}
+
+\section{The series and the law}
+For $d\in\{7,8,11,12,16,19,27,28,43,67,163\}$ let $\tau_0$ be the CM point of discriminant $-d$
+($\tau_0=\sqrt{-d}/2$ if $4\mid d$, else $(1+\sqrt{-d})/2$), $j=j(\tau_0)\in\Z$ and $z=1728/j$.
+With $s=E_2^*(\tau_0)E_4(\tau_0)/E_6(\tau_0)\in\Q$ and $B/A=(1-s)/6$ in lowest terms,
+\[\sum_{n\ge0}(An+B)\frac{(6n)!}{(3n)!\,n!^3}\,j^{-n}=\frac{C}{\pi},\qquad C^2\in\Q,\]
+which for $d=163$ is Chudnovsky's series. These identities are classical (from
+$F=E_4^{1/2}$ and $xF'=E_4^{1/2}(E_2E_4-E_6)/(6E_6)$); the table is in \texttt{data/law\_table\_level1.csv}.
+Numerically, for every prime $7\le p<170$ not dividing $d\,j\,(j-1728)AB$,
+\begin{equation}\label{eq:law}
+S(p):=\sum_{n<p}(An+B)\frac{(6n)!}{(3n)!\,n!^3}\,j^{-n}\equiv B\,\chi(p)\,p+c\,p^3L(3-p,\chi)\pmod{p^4},
+\end{equation}
+with the $\chi$ and $c\in\Q$ of the table (\texttt{scripts/check\_law\_level1.py}).
+
+\section{The local system and the character (proved)}
+By Clausen's identity ${}_3F_2(\tfrac16,\tfrac12,\tfrac56;1,1;z)={}_2F_1(\tfrac1{12},\tfrac5{12};1;z)^2$, the
+${}_3F_2$ local system $\mathbb V$ on $\mathbb P^1\smallsetminus\{0,1,\infty\}$ is $\mathrm{Sym}^2\mathbb W$, where
+$\mathbb W$ is the ${}_2F_1(\tfrac1{12},\tfrac5{12};1)$ system.
+
+\begin{proposition}\label{prop:W}
+The local monodromies of $\mathbb W$ are unipotent at $z=0$, a reflection (eigenvalues $1,-1$) at $z=1$, and of
+determinant $-1$ at $z=\infty$. Hence $\det\mathbb W$ is the quadratic character of $\sqrt{1-z}$. The projective monodromy is the
+$(\infty,2,3)$ triangle group $PSL_2(\Z)$, acting holomorphically; the determinant $-1$ enters only through scalars
+($\pm i$ times elements of $SL_2(\Z)$), so $\mathbb V=\mathrm{Sym}^2\mathbb W$ is $\mathrm{Sym}^2$ of an
+$SL_2(\Z)$-valued lift tensored with a character of $\pi_1(\mathbb P^1\smallsetminus\{0,1,\infty\})$ that is \emph{not}
+a character of $PSL_2(\Z)$.
+\end{proposition}
+\begin{proof}
+The exponents of ${}_2F_1(a,b;c;z)$ are $\{0,1-c\}$, $\{0,c-a-b\}$, $\{a,b\}$ at $0,1,\infty$; here
+$\{0,0\}$, $\{0,\tfrac12\}$, $\{\tfrac1{12},\tfrac5{12}\}$, so the determinants are $1$, $-1$, $e^{2\pi i/2}=-1$. The exponent differences $0,\tfrac12,\tfrac13$ give the
+triangle group $(\infty,2,3)$ as projective monodromy (Schwarz).
+\end{proof}
+
+\begin{remark}[correction]
+An earlier version of these notes asserted that the projective monodromy is $PGL_2(\Z)$ with anti-holomorphic
+determinant $-1$ elements, and drew conclusions about a ``real locus'' and a normal derivative. That assertion is false
+(over $\C$, $PGL_2=PSL_2$ projectively) and those conclusions have been withdrawn.
+\end{remark}
+
+\begin{proposition}\label{prop:H1}
+$\dim H^1(\mathbb P^1\smallsetminus\{0,1,\infty\},\mathbb V)=3$ and $H^1_!=0$. The three classes are boundary
+classes: one at $z=0$ (the cusp) and two at $z=1$ ($j=1728$); none at $z=\infty$.
+\end{proposition}
+\begin{proof}
+$\chi(\mathbb P^1\smallsetminus3\text{ pts})=-1$ and $H^0=0$ give $\dim H^1=3$. The local invariants of
+$\mathrm{Sym}^2$ of the monodromies in Proposition~\ref{prop:W} have dimensions $1,2,0$ (eigenvalues
+$1,1,1$; $1,-1,1$; $e^{\pi i/3},-1,e^{5\pi i/3}$), and $\dim H^1_!=(3-2)\cdot3-(1+2+0)=0$.
+\end{proof}
+
+\begin{remark}
+The character in \eqref{eq:law} is $\chi=\chi_{d_K}\cdot\chi_{\Q(\sqrt{1-z})}$ in all eleven cases; the second factor is
+$\det\mathbb W$ (Proposition~\ref{prop:W}). The same rule reproduces the level-4 character $-8$ of the 1103 series and the
+level-2 character $-4$ of $(42n+5)/64^n$.
+\end{remark}
+
+\section{Why the level-$\ell$ argument degenerates (proved)}
+In \texttt{manuscript/main.tex} the $\chi$-isotypic class comes from Fricke descent: $W_\ell$ normalizes $\Gamma_0(\ell)$
+and the regulator is $2\kappa\,D_\ell(\tau_0)$ with $D_\ell=\G(\ell\tau)-\G(\tau)$,
+$\G(\tau)=\frac{(\operatorname{Im}\tau)^2}{4\pi^2}\sum'|m+n\tau|^{-4}$.
+At level one $SL_2(\Z)$ has no element playing the role of $W_\ell$ in its normaliser; the structural replacement is
+the boundary of Proposition~\ref{prop:H1}. Why the regulator's leading term is the $\ell\to1$ limit of
+$\kappa_\ell D_\ell$ (Proposition~\ref{prop:main}) is \emph{not} explained by anything proved here.
+
+\begin{lemma}[$H^1$ of the naive twist]\label{lem:naive}
+If $\epsilon$ is the order-two character of $SL_2(\Z)$ through $SL_2(\Z/2)\cong S_3$, then
+$H^1(SL_2(\Z),\mathrm{Sym}^2\otimes\epsilon)=0$. (By $PSL_2(\Z)\cong\Z/2*\Z/3$: $\dim=3-2-1+0$.)
+This concerns the naive twist only; the actual $\mathbb V$ is described in Proposition~\ref{prop:W}, and its
+$H^1$ in Proposition~\ref{prop:H1}.
+\end{lemma}
+
+\section{The missing archimedean computation}
+\begin{proposition}[numerical, 45 digits]\label{prop:main}
+Write $X(\tau_0):=-c\sqrt{1-z}\,L(2,\chi)\cdot\frac{3}{25\,zA}$ for the regulator that \eqref{eq:law} requires
+($\tfrac{25}3=120\gamma_6$, $\gamma_6=\tfrac12\cdot\tfrac16\cdot\tfrac56$). Then
+\[X(\tau_0)=y\,\partial_y\G(\tau_0)-\frac{\zeta(3)}{120\pi y_0}+\Delta X(\tau_0),\qquad
+|\Delta X/X|\le7\cdot10^{-3},\ 8\cdot10^{-11},\ 3\cdot10^{-17}\ (d=7,67,163).\]
+\end{proposition}
+The main term is the formal $\ell\to1$ limit of $\kappa_\ell D_\ell$; this is a heuristic, not a derivation. The term
+$-\zeta(3)/(120\pi y)=-\zeta(-3)\zeta(3)/(\pi y)$ was found numerically.
+
+\begin{proposition}\label{prop:W1728}
+Let $f_n=q^{-n}+O(q)$ be the weight $-2$ weakly holomorphic basis ($f_1=E_4E_6/\Delta$) and $R_{-2}$ the raising
+operator. Since $E_6(i)=0$,
+\[\sum_{n\ge1}R_{-2}f_n(i)\,q^n=2\pi\cdot1728\,\frac{\Delta E_4}{E_6^2}=2\pi\,\frac{z\,E_4}{1-z}.\]
+\end{proposition}
+\begin{proof}
+Duke--Jenkins: $\sum_{m\ge1}f_m(w)q^m=\frac{E_4E_6(w)}{\Delta(w)}\cdot\frac{E_4(\tau)}{j(\tau)-j(w)}$. At $w=i$ only the
+$w$-derivative of $E_4E_6/\Delta$ survives in $R_{-2}$, and $(E_4E_6)'(i)=E_4(i)E_6'(i)=-\pi iE_4(i)^3$.
+\end{proof}
+
+\begin{conjecture}[open]\label{lem:open}
+There is a class in $H^1_{\mathcal M}$ of the family with coefficients in $\mathbb V(2)$, with non-zero boundary
+component at $z=1$ (Proposition~\ref{prop:H1}), whose archimedean regulator at $\tau_0$ equals $X(\tau_0)$ of
+Proposition~\ref{prop:main}. Its Fourier data are expected to involve Proposition~\ref{prop:W1728}.
+\end{conjecture}
+
+\begin{remark}[what has been ruled out]
+$\Delta X$ is \emph{not} reproduced (residual $\ge10^{-7}$, coefficients not natural) by: Fourier or Eichler-type
+$\sigma_{-3}(n)P(ny)q^n$ corrections; Fourier parts of $E(\tau,s)$ and $\partial_sE(\tau,s)$ at $s=2$ with their
+Euler derivatives; single Hecke neighbours $\ell=2,3,5,7$ and signed Hecke-lift traces; the scalar higher Green's
+function on the diagonal (twisted or not, with or without CM-line phase); $y\,\partial_y\log(1-z)$; combinations of
+$y^k\log(1-z)$, $\mathrm{Li}_2(z)$, $z/(1-z)$; and $\Psi=-\sum_n\frac{w_n}{n^2}(1+\frac1{2\pi ny})\cos(2\pi nx)e^{-2\pi ny}$
+with $y\partial_y\Psi$, where $\sum w_nq^n=1728\Delta E_4/E_6^2$. The last failure has residual $2\cdot10^{-4}$.
+\end{remark}
+
+\section{Numerical targets}
+$\Delta X(\tau_0)$ to 45 digits for all eleven $d$ is in \texttt{data/level1\_deltaX.json}, in the conventions of
+\texttt{scripts/level1\_c\_formula.py}. If Conjecture~\ref{lem:open} is proved with an explicit
+formula, the remaining steps (Frobenius matrix, weighted truncation, CM line, finite endpoint) carry over from
+\texttt{manuscript/main.tex}, Sections~3, 4 and~7, and \eqref{eq:law} would be expected to follow; this transfer has not been verified.
+
+\end{document}
