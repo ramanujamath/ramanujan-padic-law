@@ -28,7 +28,7 @@ which is exactly why there is no Eisenstein class from a modular curve at level 
 conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
 Gamma quotients at the conifold, and Proposition~4.5 proves the oddness of $\mathcal R(h_1)$ under $\tau\mapsto-1/\tau$. Section~9 rewrites $c$ through an $SL_2(\Z)$-invariant function $\Psi$.
 \emph{Status (December 2026).} Sections 10--13 replace Conjecture~\ref{lem:open} by the Doran--Kerr class of a K3 family. Theorem~\ref{thm:final} proves the law with a constant $c'\in\Q$ given in closed form;
-$c'$ agrees with the tabulated $c$ to $69$ digits. For $d=8$, Section~\ref{sec:routec} constructs the extra curve explicitly and Theorem~\ref{thm:d8} proves $c'=c=-\frac{15}2$; this also fixes the sign $\varepsilon=+1$ for all eleven series. Two things remain: four literature citations to check, and the equality $c'=c$ for the other ten series. Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
+$c'$ agrees with the tabulated $c$ to $69$ digits. For $d=7,8,12$, Section~\ref{sec:routec} constructs the extra curve explicitly (Hesse sections, Subsection~\ref{subsec:hesse}), and Theorems~\ref{thm:d8} and~\ref{thm:d7d12} prove $c'=c$ ($20$, $-\frac{15}2$, $-\frac58$); this also fixes the sign $\varepsilon=+1$ for all eleven series. Two things remain: the literature citations to check, and the equality $c'=c$ for the other eight series. Section~\ref{subsec:item1} reduces the latter to bounding the exponents of a few explicit bad primes in $\mathrm{den}(c')$ and excluding unusual irregular primes $p\ge3000$; this needs a global input.
 \end{abstract}
 
 \section{The series and the law}
@@ -1089,6 +1089,107 @@ c'=-\frac{25}3\cdot\frac{27}{125}\cdot28\cdot\frac{5\sqrt5}{7\sqrt2}\cdot\frac{\
 So for $d=8$ the level-one law is proved with the tabulated constant (granting the cited inputs), and for the other ten series it holds with the exact $c'$ of Theorem~\ref{thm:final} and $\varepsilon=+1$. There, $c'=c$ is still numerical ($10^{-69}$) and needs either a denominator bound (Section~\ref{subsec:item1}) or a section as at $d=8$.
 
 \emph{Prediction.} For every other CM point at which a section $S$ is found, the same argument gives $D_\chi(\beta)=20\,\kappa_v\,q(\mathrm{cl}Z)\,\mathcal R(h_1)(\tau_0)/y_0$ with $q(\mathrm{cl}Z)=-h(S)$. This is a test of the whole construction.
+
+\subsection{Sections as points on the Hesse cubic: $d=7$ and $d=12$}\label{subsec:hesse}
+The search for sections becomes much easier in Hesse coordinates.
+
+\begin{lemma}[Hesse form]\label{lem:hesse}
+Let $w=z(\lambda-z)$ and, for a polynomial $f(z)$, write $\tilde f(z)=f(\lambda-z)$.
+\begin{enumerate}
+\item Let $P\in\C[z]$ and $R\in\C[w]$ satisfy
+\begin{equation}\label{eq:hesse}
+P^3+\tilde P^3+w\,R\,P\tilde P=R^3 .
+\end{equation}
+Then $x=-\dfrac{P^2}{z\tilde PR}$, $y=-\dfrac{\tilde P^2}{zPR}$ define a section of the fibration $z$ of $\mathcal Y_\lambda$, anti-invariant under the deck involution.
+\item Conversely, every anti-invariant section for which $x_W$ is a polynomial in $w$ arises in this way with $R=1$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Put $a=P/R$ and $b=\tilde P/R$, so that $a^3+b^3+wab=1$. With $X=zx=-a^2/b$ and $Y=zy=-b^2/a$,
+\[
+X+Y+\frac1{XY}=\frac{1-a^3-b^3}{ab}=w .
+\]
+(2) Write $s=z-\lambda/2$, so that $u=w_0-w=s^2$. Put $A=sg-\frac12(wx_W+1)$ and $B=sg+\frac12(wx_W+1)$. Then $AB=x_W^3$ and $B-A=wx_W+1$, so $A$ and $B$ are coprime polynomials, and $A(z)=-B(\lambda-z)$.
+Since their product is a cube, $A=-a^3$ and $B=\tilde a^3$ for a polynomial $a$ (after rescaling), and then $x_W=-a\tilde a$.
+\end{proof}
+
+In $s$ and $t=s^2$, write $P=E(t)+sM(t)$. Then \eqref{eq:hesse} reads
+\[
+2E^3+6EtM^2+(w_0-t)R\,(E^2-tM^2)=R^3 ,
+\]
+a small polynomial system in the coefficients. Eliminating them (\texttt{scripts/level1\_hesse\_sections.py}) gives the following conditions on $w_0$, with $w_0^3=j/64$:
+\begin{itemize}
+\item $R=1$ and $\deg P=2$: $w_0^3=125$, i.e.\ $j=8000$, so $d=8$ (Section~\ref{sec:routec});
+\item $R=1$ and $\deg P=3,4,5$: only $j=8000$ and $4w_0^3=3375$, i.e.\ $j=54000$, so $d=12$;
+\item $\deg_wR=1$ and $\deg P=1$: $64w_0^3=-3375$, i.e.\ $j=-3375$, so $d=7$.
+\end{itemize}
+The solutions are as follows.
+\begin{itemize}
+\item $d=7$, $\lambda=\sqrt{-15}$: $P=-\frac32-s$ and $R=-\frac34-s^2$. These are defined over $\Q(\sqrt{-15})=H$ itself.
+\item $d=12$, $\lambda=\sqrt{30k}=\sqrt{15}\,k^2$ with $k=2^{1/3}$: $P=\frac k4-\frac{ik^2}4s-\frac16s^2+\frac{ik}{18}s^3$ and $R=1$.
+\end{itemize}
+
+\begin{proposition}[the pushforward for a Hesse section]\label{prop:hessebeta}
+Let $(P,R)$ solve \eqref{eq:hesse}, with $P$, $\tilde P$, $R$ pairwise coprime with simple roots, and $P(0)R(0)\ne0$. Let $p_i$, $q_j=\lambda-p_j$ and $\rho_k$ be the roots in $z$ of $P$, $\tilde P$ and $R$, and put $\pi_0=(P(0)/R(0))^3$. Then $3\beta\in B(F')$, where $F'$ is the field generated by these roots, and
+\[
+\beta=\frac13[\pi_0]_2+3\Bigl(\sum_{i,j}\Bigl[\frac{p_i-q_j}{p_i}\Bigr]_2-\sum_{i,k}\Bigl[\frac{p_i-\rho_k}{p_i}\Bigr]_2+\sum_{j,k}\Bigl[\frac{q_j-\rho_k}{q_j}\Bigr]_2\Bigr).
+\]
+\end{proposition}
+\begin{proof}
+In additive notation, the non-constant part of $\xi=x\wedge y\wedge z$ is
+\[
+(2P-\tilde P-R-Z)\wedge(2\tilde P-P-R-Z)\wedge Z=3\,(P\wedge\tilde P-P\wedge R+\tilde P\wedge R)\wedge Z ,
+\]
+where $Z$ stands for $z$. So Goncharov's $h$ gives the last three sums. The residues are as follows; each is computed from leading coefficients.
+\begin{itemize}
+\item At a root of $P$, the residue is $(-\tilde P^3/(zR)^3)\wedge z$. This is torsion, because $\tilde P^3=R^3$ there by \eqref{eq:hesse}. The roots of $\tilde P$ are the same with the roles exchanged.
+\item At a root of $R$, the residue is $(P/\tilde P)^3\wedge z$. This is torsion, because $P^3=-\tilde P^3$ there.
+\item At $z=\infty$, the residue is $(\pm\alpha)\wedge(\pm\alpha)$, where $\alpha$ is the leading coefficient of $P$. This is torsion.
+\item At $z=0$, where $w=0$, \eqref{eq:hesse} gives $\pi_0+(\tilde P(0)/R(0))^3=1$. Writing $A,B,C$ for $P(0),\tilde P(0),R(0)$, the residue is
+\[
+(2A-B-C)\wedge(2B-A-C)=3(A-C)\wedge(B-C)=\tfrac13\,\pi_0\wedge(1-\pi_0)=\tfrac13\,\delta[\pi_0]_2 .
+\]
+\end{itemize}
+For $R=1$ and $\deg P=2$ this is the formula of Section~\ref{subsec:beta8}.
+\end{proof}
+
+\noindent\emph{Numerics} (\texttt{scripts/level1\_hesse\_sections.py}, $60$ digits; $D_\chi$ is the $\chi$-component over the embeddings of $F'$, and the trivial component vanishes to $10^{-60}$):
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+$d$ & $\chi$ & $D_\chi(\beta)/(\sqrt{|D_\chi|}L(2,\chi))$ & $D_\chi(\beta)/(y_0\mathcal R(h_1)(\tau_0))$ & $c'$\\
+\midrule
+$7$ & $\chi_{-15}$ & $-\frac54$ & $-40$ & $20$\\
+$8$ & $\chi_{-20}$ & $\pm\frac53$ & $\pm40$ & $-\frac{15}2$\\
+$12$ & $\chi_{-15}$ & $-\frac{15}4$ & $-40$ & $-\frac58$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The sign at $d=8$ depends on the choice between $S$ and $-S$ and of the embedding of $H$. The constant $-40$ is the same in all three cases. By Lemma~\ref{lem:twist} and the computation of Subsection~\ref{subsec:lattice8}, $|D_\chi(\beta)|=20\,h(S)\,\mathcal R(h_1)(\tau_0)/y_0$, so this says $h(S)=2y_0^2=-q(Q_{\tau_0})$. In other words, in all three cases the section projects to $\pm Q_{\tau_0}=\pm(X-\tau_0)(X-\bar\tau_0)$ itself. The three heights are $4$, $6$ and $\frac72$.
+At $d=12$, Shioda's formula gives this directly: $x_W$ has degree $6$ in $z$, so $S\cdot O=1$ at $z=\infty$ and $h=4+2=6$. At $d=7$, $x_W$ has double poles at the two roots of $R$, so $h=8-\mathrm{contr}_\infty$, and $h=\frac72$ means that $S$ meets the component $9$ of $I_{18}$.
+
+\begin{theorem}[$d=7$ and $d=12$]\label{thm:d7d12}
+Under the hypotheses of Theorem~\ref{thm:d8}:
+\begin{enumerate}
+\item $\mathcal R(h_1)\bigl(\frac{1+\sqrt{-7}}2\bigr)=\frac{\sqrt{105}}{112}\,L(2,\chi_{-15})$, and $c'=c=20$ for $d=7$;
+\item $\mathcal R(h_1)(i\sqrt3)=\frac{3\sqrt5}{32}\,L(2,\chi_{-15})$, and $c'=c=-\frac58$ for $d=12$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+There are two rationality statements, each with bounded denominators, plus the numerics.
+\begin{itemize}
+\item \emph{The Bloch-group side.} By Proposition~\ref{prop:hessebeta}, $3\beta\in B(F')$. By Suslin, Borel and the Lichtenbaum normalization used in Proposition~\ref{prop:dilog8}, $D(\mathrm{Cor}_{F'/H}3\beta)$ lies in $\frac12R_2(H)\Z$, where $R_2(H)=15^{3/2}L(2,\chi_{-15})/(2h_2)$ and $h_2=|K_2(\mathcal O_H)|$ is small \emph{[cite: Belabas--Gangl's table, $d=-15$]}. Hence $D_\chi(\beta)/(\sqrt{15}L(2,\chi_{-15}))$ is a rational number with an explicitly bounded denominator (dividing a small multiple of $h_2[F':H]$), and the numerics identify it as $-\frac54$, resp.\ $-\frac{15}4$.
+\item \emph{The archimedean side.} By Lemma~\ref{lem:twist} and Lemma~\ref{lem:ratcomp}(iii), the projection of $S$ is $\mu\,Q_{\tau_0}$ with $\mu\in\Q$, and $|D_\chi(\beta)|=40\,\mu^2y_0\,\mathcal R(h_1)(\tau_0)$. Shioda's formula gives $h(S)=2\mu^2y_0^2\in\frac1{18}\Z$, so $\mu^2\in\frac1{63}\Z$ for $d=7$ and $\mu^2\in\frac1{108}\Z$ for $d=12$. The numerics give $\mu^2=1$ to $45$ digits, so $\mu^2=1$.
+\end{itemize}
+Substituting into Theorem~\ref{thm:final} gives the values of $c'$:
+\begin{itemize}
+\item $d=7$: $z=-\frac{64}{125}$, $A=63$, $\sqrt{1-z}=\frac{3\sqrt{21}}{5\sqrt5}$;
+\item $d=12$: $z=\frac4{125}$, $A=11$, $\sqrt{1-z}=\frac{11}{5\sqrt5}$.
+\end{itemize}
+\end{proof}
+
+So the law with the tabulated constant is now proved, under the cited inputs, for $d=7,8,12$. The two primes dividing tabulated denominators are $13$ and $17$, at $d=67$ and $d=163$, and neither is among these three.
+The searches above found no sections of the shapes tried at the other eight CM points. The heights such sections would need are $h=2y_0^2$: $\frac{11}2,8,\frac{19}2,\frac{27}2,14,\frac{43}2,\frac{67}2,\frac{163}2$ for $d=11,16,19,27,28,43,67,163$. Shioda's formula suggests where to look: $\deg_wR=1$ for $d=11,16$, and $\deg_wR\ge2$ for $d\ge19$. These are larger searches.
 
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), 24--49, \S2.3 and Table~1) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that

@@ -1,0 +1,134 @@
+"""Level 1, route (c): sections of the CM fibres as points on the Hesse cubic (notes, Section 14.7).
+
+On the fibre x + y + z + 1/(x y z^3) = lambda put w = z(lambda - z).  An anti-invariant section of
+the elliptic fibration z with no finite pole of x is the same thing as a polynomial a(z) with
+
+        a(z)^3 + a~(z)^3 + w a(z) a~(z) = 1,      a~(z) = a(lambda - z),                    (H)
+
+via x = -a^2/(z a~), y = -a~^2/(z a).  In s = z - lambda/2, t = s^2, w = w0 - t (w0 = lambda^2/4),
+write a = E(t) + s M(t); then (H) is 2E^3 + 6 E t M^2 + (w0 - t)(E^2 - t M^2) = 1.
+
+This script
+ (1) eliminates the coefficients for deg a = 2, 3, 4 and prints the condition on w0
+     (w0^3 = j/64): only j = 8000 (d = 8) and j = 54000 (d = 12) occur;
+ (2) solves (H) exactly at d = 12 (w0 = 15 k/2, k = 2^(1/3));
+ (3) evaluates beta = (1/3)[a(0)^3]_2 + 3 sum_{i,j} [1 - r~_i / r_j]_2 (r_j roots of a, r~ = lambda - r)
+     under the 12 embeddings of Q(k, i, lambda), projects to the character chi_-15 and compares
+     with sqrt(15) L(2, chi_-15) and with Im(tau0) R(h1)(tau0), tau0 = i sqrt3;
+ (4) re-derives the d = 8 value with the same general formula, as a check;
+ (5) computes c' = -(25/3) z A R(h1)(tau0) / (sqrt(1-z) L(2,chi)) from the exact identity.
+Usage: python3 level1_hesse_sections.py   (about 5 s)
+"""
+import json, os
+import mpmath as mp
+import sympy as sp
+
+here = os.path.dirname(os.path.abspath(__file__))
+t, w0 = sp.symbols('t w0')
+
+
+def system(n, w0v=w0):
+    ae = sp.symbols(f'e0:{n // 2 + 1}'); ao = sp.symbols(f'o0:{(n + 1) // 2}')
+    E = sum(c * t ** i for i, c in enumerate(ae)); M = sum(c * t ** i for i, c in enumerate(ao))
+    eq = sp.expand(2 * E ** 3 + 6 * E * t * M ** 2 + (w0v - t) * (E ** 2 - t * M ** 2) - 1)
+    return [c for c in sp.Poly(eq, t).all_coeffs() if c != 0], list(ae) + list(ao)
+
+
+def BW(x):
+    x = mp.mpc(x)
+    return mp.im(mp.polylog(2, x)) + mp.arg(1 - x) * mp.log(abs(x))
+
+
+def beta_D(coeffs_s, lam):
+    """coeffs_s: coefficients of a(s), low -> high, s = z - lam/2.  Returns D(beta)."""
+    a = lambda s: sum(c * s ** i for i, c in enumerate(coeffs_s))
+    sr = mp.polyroots(list(reversed(coeffs_s)), maxsteps=200, extraprec=200)
+    r = [s + lam / 2 for s in sr]; rt = [lam - x for x in r]
+    p = a(-lam / 2) ** 3
+    return BW(p) / 3 + 3 * sum(BW(1 - x / y) for x in rt for y in r)
+
+
+def beta_D_general(Pc, Rc, lam):
+    """Sections with a denominator: [P : P~ : R] on P^3 + P~^3 + w R P P~ = R^3, R even in s.
+    Pc, Rc: coefficients of P(s), R(s) (low -> high).  Returns D(beta) with
+    beta = (1/3)[(P(0)/R(0))^3] + 3( sum[(p-q)/p] - sum[(p-rho)/p] + sum[(q-rho)/q] ),
+    p, q, rho the roots in z of P, P~, R."""
+    P = lambda s: sum(c * s ** i for i, c in enumerate(Pc)); R = lambda s: sum(c * s ** i for i, c in enumerate(Rc))
+    rz = lambda cs: [x + lam / 2 for x in mp.polyroots(list(reversed(cs)), maxsteps=200, extraprec=200)]
+    p = rz(Pc); q = [lam - x for x in p]; rho = rz(Rc)
+    pp = (P(-lam / 2) / R(-lam / 2)) ** 3
+    return BW(pp) / 3 + 3 * (sum(BW((a - b) / a) for a in p for b in q) - sum(BW((a - r) / a) for a in p for r in rho)
+                             + sum(BW((b - r) / b) for b in q for r in rho))
+
+
+def Lchi(D):
+    f = abs(D)
+    return mp.fsum(int(sp.kronecker_symbol(D, a)) * mp.zeta(2, mp.mpf(a) / f) for a in range(1, f + 1)) / f ** 2
+
+
+if __name__ == '__main__':
+    mp.mp.dps = 60
+    print('(1) conditions on w0 for polynomial sections of degree n:')
+    for n in (2, 3, 4):
+        eqs, vs = system(n)
+        G = sp.groebner(eqs, *vs, w0, order='lex')
+        print('   n =', n, ':', sp.factor(G.exprs[-1]))
+
+    k = sp.symbols('k')
+    eqs, vs = system(3, sp.Rational(15, 2) * k)
+    G = sp.groebner(eqs + [k ** 3 - 2], *vs, k, order='lex')
+    print('(2) d = 12 (w0 = 15k/2, k^3 = 2):', [sp.factor(g) for g in G.exprs])
+    # solution: a(s) = k/4 - (i k^2/4) s - s^2/6 + (i k/18) s^3
+    X = json.load(open(os.path.join(here, '..', 'data', 'level1_deltaX.json')))
+    vals = []
+    for m in range(3):
+        kk = mp.cbrt(2) * mp.exp(2j * mp.pi * m / 3)
+        for ii in (1j, -1j):
+            for sg in (1, -1):
+                lam = sg * mp.sqrt(30 * kk)
+                Dv = beta_D([kk / 4, -ii * kk ** 2 / 4, -mp.mpf(1) / 6, ii * kk / 18], lam)
+                chi = 1 if mp.im(ii * lam / kk ** 2) > 0 else -1      # i*lam/k^2 = +-sqrt(-15)
+                vals.append((Dv, chi))
+    Dchi = mp.fsum(c * v for v, c in vals) / 12
+    L15 = Lchi(-15); R12 = mp.mpf(X['12']['X'])
+    print('(3) d = 12: trivial part', mp.nstr(mp.fsum(v for v, _ in vals) / 12, 3),
+          '  D_chi(beta)/(sqrt15 L(2,chi_-15)) =', mp.nstr(Dchi / (mp.sqrt(15) * L15), 45))
+    print('    D(Cor 3beta)/(15^(3/2) L/2) =', mp.nstr(18 * Dchi / (mp.mpf(15) ** 1.5 * L15 / 2), 45))
+    print('    D_chi(beta)/(Im(tau0) R(h1)(tau0)) =', mp.nstr(Dchi / (mp.sqrt(3) * R12), 45))
+
+    # (4) d = 8 with the same formula: solve (H) at w0 = 5
+    eqs, vs = system(2, sp.Integer(5))
+    sol = [s for s in sp.solve(eqs, vs, dict=True)]
+    s0 = sol[0]
+    print('    d = 8 solution:', s0)
+    e0, e1, o0 = [s0[v] for v in vs]
+    cs = [e0, o0, e1]
+    vals8 = []
+    # embeddings of Q(i, sqrt5, sqrt3) acting on the coefficients and on lam = 2 sqrt5
+    I, s5 = sp.I, sp.sqrt(5)
+    for ei in (1, -1):
+        for e5 in (1, -1):
+            csn = [complex(sp.N(sp.sympify(c).subs(I, ei * I).subs(s5, e5 * s5), 60)) for c in cs]
+            lam = 2 * e5 * mp.sqrt(5)
+            Dv = beta_D([mp.mpc(c) for c in csn], lam)
+            vals8.append((Dv, ei * e5))
+    D8 = mp.fsum(c * v for v, c in vals8) / 4
+    L20 = Lchi(-20)
+    print('(4) d = 8 by the general formula: D_chi/(sqrt20 L(2,chi_-20)) =', mp.nstr(D8 / (mp.sqrt(20) * L20), 30),
+          '  /(Im tau0 R) =', mp.nstr(D8 / (mp.sqrt(2) * mp.mpf(X['8']['X'])), 30))
+
+    # (4b) d = 7: degree-1 section with denominator, P = -3/2 - s, R = -3/4 - s^2, lam = sqrt(-15)
+    vals7 = [(beta_D_general([-mp.mpf(3) / 2, -1], [-mp.mpf(3) / 4, 0, -1], sg * 1j * mp.sqrt(15)), sg) for sg in (1, -1)]
+    D7 = (vals7[0][0] - vals7[1][0]) / 2
+    R7 = mp.mpf(X['7']['X'])
+    print('(4b) d = 7: D_chi/(sqrt15 L(2,chi_-15)) =', mp.nstr(D7 / (mp.sqrt(15) * L15), 45),
+          '  /(Im tau0 R) =', mp.nstr(D7 / (mp.sqrt(7) / 2 * R7), 45))
+    print('     R(h1)((1+sqrt-7)/2) - sqrt105/112 L =', mp.nstr(R7 - mp.sqrt(105) / 112 * L15, 3))
+
+    # (5) exact consequence at d = 12: R(h1)(i sqrt3) = (15/4) sqrt15 L / (40 sqrt3) = (3 sqrt5/32) L
+    z, A = sp.Rational(4, 125), 11
+    Lsym = sp.Symbol('L', positive=True)
+    Rsym = 3 * sp.sqrt(5) / 32 * Lsym
+    cprime = sp.simplify(-sp.Rational(25, 3) * z * A * Rsym / (sp.sqrt(1 - z) * Lsym))
+    print('(5) R(h1)(i sqrt3) - 3 sqrt5/32 L(2,chi_-15) =', mp.nstr(R12 - 3 * mp.sqrt(5) / 32 * L15, 3),
+          "   c' =", cprime, '(table: -5/8)')
