@@ -1,0 +1,79 @@
+{
+ "7": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 383,
+  "log_product_regular": 2735.9
+ },
+ "8": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 383,
+  "log_product_regular": 2737.2
+ },
+ "11": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 383,
+  "log_product_regular": 2736.9
+ },
+ "12": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 383,
+  "log_product_regular": 2735.9
+ },
+ "16": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 384,
+  "log_product_regular": 2743.8
+ },
+ "19": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 383,
+  "log_product_regular": 2736.8
+ },
+ "27": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 384,
+  "log_product_regular": 2743.8
+ },
+ "28": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 383,
+  "log_product_regular": 2737.8
+ },
+ "43": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 383,
+  "log_product_regular": 2735.9
+ },
+ "67": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 382,
+  "log_product_regular": 2730.4
+ },
+ "163": {
+  "holds": 384,
+  "fails": 0,
+  "failed": [],
+  "regular_primes": 384,
+  "log_product_regular": 2743.8
+ }
+}

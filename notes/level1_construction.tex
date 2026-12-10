@@ -27,6 +27,8 @@ which is exactly why there is no Eisenstein class from a modular curve at level 
 (checked), with the twist isomorphism $(x,y)\mapsto(-x,iy)$ in place of the Fricke isogeny. Section~7 shows that the eleven congruences follow from a single
 conjecture: the existence of a motivic class with the de Rham realization of Section~4. Section~8 proves $L(h_1,3)=62\zeta(3)$ by a lattice sum of
 Gamma quotients at the conifold, and Proposition~4.5 proves the oddness of $\mathcal R(h_1)$ under $\tau\mapsto-1/\tau$. Section~9 rewrites $c$ through an $SL_2(\Z)$-invariant function $\Psi$.
+\emph{Status (December 2026).} Sections 10--13 replace Conjecture~\ref{lem:open} by the Doran--Kerr class of a K3 family. Theorem~\ref{thm:final} proves the law with a constant $c'\in\Q$ given in closed form;
+$c'$ agrees with the tabulated $c$ to $69$ digits. Two things remain: the equality $c'=c$, which needs a bound on the denominator of $c'$ (Section~\ref{subsec:item1}), and four literature citations to check.
 \end{abstract}
 
 \section{The series and the law}
@@ -730,6 +732,138 @@ Both sides of the global comparison therefore carry the same factor $q$, and $c'
 \item Proposition~\ref{prop:uniqHodge} must be re-proved on the $\lambda$-line, where $H^1_!\ne0$. A weight argument shows that $\mathrm{Hom}_{\rm MHS}(\Q,H^1_!(3))=0$, but this is not yet written out.
 \item Not touched here: the Galois character of $Z$, i.e.\ that it equals $\chi$ (item 3); $c'=c$ (item 1); the primes $263$, $10177$, $1045493$ dividing $B$; and the Galois bookkeeping over $\Q(\lambda_0)$.
 \end{itemize}
+
+\section{The remaining items: the character of $Z$, the archimedean realization, the primes dividing $B$, and $c'$}\label{sec:final}
+
+\subsection{Descent to the $t$-line}
+The group scheme $\mu_6$ acts on $\mathcal Y_{\mathcal U}$ over $\Z[\frac16]$ by $(x,y,z,\lambda)\mapsto(\zeta x,\zeta y,\zeta z,\zeta\lambda)$, since $\varphi(\zeta x,\zeta y,\zeta z)=\zeta\varphi$. It acts freely on the base, so the quotient
+$\mathcal Y'\to\mathcal U_t=\operatorname{Spec}\Z[\frac16][t,t^{-1},(1-1728t)^{-1}]$, $t=\lambda^{-6}$, is again smooth and projective with K3 fibres. The action preserves every boundary component, the point $s$ and hence $\pi_T$.
+We have $s_\zeta^*\{x,y,z\}=\{x,y,z\}$ modulo terms $\{\zeta,\cdot,\cdot\}$, which are $6$-torsion. Any two completions differ by classes supported on $\mathcal D$, so $\pi_T^*\Xi_1$ is $\mu_6$-invariant in $H^3_{\mathcal M}(-,\Q(3))$. By the transfer for the finite \'etale quotient, it is therefore the pullback of a class $\Xi'_1$ on $\mathcal Y'$.
+The fibre $\mathcal Y'_{t_0}$ over $t_0=1/j(\tau_0)\in\Q$ is a K3 surface over $\Q$, with good reduction at every $p\nmid6\,j(j-1728)$. From now on the CM fibre is $\mathcal Y'_{t_0}$.
+
+\subsection{Item 3: the Galois character of $Z$}
+Let $Z$ span $NS_{\rm gen}^\perp\subset NS(\mathcal Y'_{t_0,\bar\Q})_\Q$ (Proposition~\ref{prop:NSkill}). $G_\Q$ acts on $\Q Z$ through a character $\epsilon$ with $\epsilon^2=1$.
+
+\begin{lemma}\label{lem:epsFrob}
+For every prime $p>200$ with $p\nmid6\,d\,j(j-1728)A$, the eigenvalue $\lambda_p$ of Lemma~\texttt{lem:CMline} (transported by Lemma~\ref{lem:ratcomp}) equals $\epsilon(p)\,p$.
+\end{lemma}
+\begin{proof}
+The fibre has good reduction at $p$. The crystalline cycle class is Frobenius-equivariant: $F(\mathrm{cl}(Z))=p\,\mathrm{cl}(\mathrm{Frob}_p^*Z)=p\,\epsilon(p)\,\mathrm{cl}(Z)$. By Lemma~\ref{lem:ratcomp}(iii), $\mathrm{cl}(Z)$ spans the line of $\mathbf b_0=(B,A,0)$. By (C) and the manuscript's Proposition~\texttt{prop:crys}, the map $b\mapsto b\Phi\mathsf T$ is $p^2F^{-1}$, so its eigenvalue on that line is $p^2/(p\epsilon(p))=\epsilon(p)p$.
+This uses only $p\nmid A$; divisibility of $B$ by $p$ plays no role.
+\end{proof}
+
+\begin{proposition}\label{prop:eps}
+$\epsilon=\chi$ for all eleven series. Consequently $\lambda_p=\chi(p)p$ for every $p$ as in Lemma~\ref{lem:epsFrob}, including $p\mid B$.
+\end{proposition}
+\begin{proof}
+For $p\nmid B$ as well, the manuscript's argument for $\lambda_p=\chi(p)p$ applies unchanged at level one. It uses
+\begin{itemize}
+\item Chisholm--Deines--Long--Nebe--Swisher [CDLNS, Thm.~1] (their paper covers $d=2,3,4,6$, and $|z|<1$ in all eleven rows), which gives $S_p\equiv\pm\bigl(\frac{1-z}p\bigr)Bp \pmod{p^2}$, with the sign $+$ exactly when the CM curve is ordinary at $p$;
+\item Deuring's criterion for ordinarity;
+\item the rule $\chi=\chi_K\chi_{\rm real}$.
+\end{itemize}
+The rule was checked exactly for all eleven rows: the fundamental discriminant of $d_K D_{\rm real}$ is the tabulated $D_\chi$ (e.g.\ $d=163$: $-163\cdot6523260\mapsto-40020$). By Lemma~\ref{lem:epsFrob}, $\epsilon(p)=\chi(p)$ for all but finitely many primes. Two quadratic characters that agree on a set of primes of density one are equal.
+\end{proof}
+
+\begin{proposition}[Galois bookkeeping]\label{prop:bookkeeping}
+Let $H=\Q(\sqrt{D_\chi})$. Some nonzero multiple of $Z$ is defined over $H$; let $\beta=\pi_*(\Xi'_1|_{t_0}\cdot Z)\in K_3^{(2)}(H)_\Q$. Then $g(\beta)=\chi(g)\beta$ for $g\in\mathrm{Gal}(H/\Q)$. So $\beta$ lies in the $\chi$-part, which has rank one because $\chi$ is odd ($D_\chi<0$), by Borel. Hence $\beta=m\,c_H$ with $m\in\Q$.
+\end{proposition}
+\begin{proof}
+$\Q Z$ is $G_\Q$-stable with character $\chi$, so it is fixed by $G_H$. By Hochschild--Serre, $\mathrm{Pic}(\mathcal Y'_{t_0,H})\to NS(\mathcal Y'_{t_0,\bar\Q})^{G_H}$ has finite cokernel. Since $\Xi'_1$ is defined over $\Q$, $g(\beta)=\pi_*(\Xi'_1\cdot g(Z))=\chi(g)\beta$.
+\end{proof}
+This replaces the case analysis of the complex-regulator subsection of the manuscript and the use of Proposition~\ref{prop:Sodd} there: the regulator is needed at one embedding only.
+
+\subsection{Item 8: the archimedean realization}
+\begin{proposition}\label{prop:archfinal}
+Let $\tau_0$ be the CM point, $v_\tau=\Theta(\omega_{\rm can}\eta_\infty)$ the real $(1,1)$-vector of the fibre at $\tau$, and $r$ the real regulator (a section of $T_{\mathbb R}(2)$) of $\pi_T^*\Xi'_1$. Then the $(1,1)$-component of $r(\tau)$ is $-\mathcal R(h_1)(\tau)\,v_\tau$. Hence
+\[
+\mathrm{reg}_\iota(\beta)=-\mathcal R(h_1)(\tau_0)\,b_Z(v_{\tau_0}).
+\]
+\end{proposition}
+\begin{proof}
+\emph{Shape of $r$.} Since $F^0(T(3))=F^3T=0$, the normal function $\nu$ is a multivalued holomorphic section of $T_\C$, well defined modulo $T_\Q(3)$, with $\nabla\nu=a_\dR(\Xi'_1)$. Then $r$ is the projection of $\nu$ to $T_{\mathbb R}(2)$; it is single-valued and real-analytic.
+
+\emph{Uniqueness.} If $r$ and $r'$ come from two normal functions with the same $a_\dR$, then $r-r'$ is the projection of a flat section. A single-valued flat real section is zero, because $H^0(\mathcal U_t,T)=0$ ($T$ is irreducible). This needs only $H^0=0$, not $H^1_!=0$; so Proposition~\ref{prop:uniqHodge} holds on any base, the $\lambda$-line included.
+
+\emph{A candidate.} On $\HH$ put $\nu_c(\tau)=\frac{2\pi i}{120}\int_\tau^{i\infty}(h_1(w)-1)(w-X)^2\,dw+P(\tau,X)$, where $P$ is the polynomial primitive of the constant term. Then $\nabla\nu_c=a_\dR$, $\nu_c$ is $T$-invariant, and the $(1,1)$-component of its projection $r_c$ is $-(\mathcal R(h_1)-\frac{L_3}{240\pi y})\,v_\tau$ (Section~4.1).
+The constants $\frac1{120}$ and $\frac{\pi^2}{90}$ are those of the level-$\ell$ case, where the same local recipe applied to $h_\ell$ reproduces the KLZ realization $-D_\ell=-\frac{\ell^2-1}2\mathcal R(h_\ell)$ for $a_\dR=\frac{\ell^2-1}{240}h_\ell\,\omega_{\rm can}^{[2]}dq/q$ (manuscript, Lemma~\texttt{lem:dR}, and Proposition~\ref{prop:uniform}). The recipe is linear in $h$ and local at the cusp.
+
+\emph{Fixing the flat term.} $r$ and $r_c$ have the same $\nabla$-data, so $r-r_c$ is the projection of a flat section. It is $T$-invariant, and the $T$-invariants of $\Sym^2$ are spanned by the constant polynomial $1$, whose $(1,1)$-component is a multiple of $v_\tau/y$. So the $(1,1)$-coefficient of $r$ is $-\mathcal R(h_1)+b/y$ for a real constant $b$.
+
+\emph{Oddness.} $r$ is single-valued on the $t$-line, where the local system is $\Sym^2(W_{SL_2})\otimes\det\mathbb W$ with $\det\mathbb W(S)=-1$ (Proposition~\ref{prop:W}), and $v_{S\tau}=S\,v_\tau$. Hence the $(1,1)$-coefficient $m(\tau)$ of $r$ satisfies $m(-1/\tau)=-m(\tau)$.
+By Proposition~\ref{prop:Sodd}, $\mathcal R(h_1)$ is odd. But $b/y\mapsto b|\tau|^2/y$ is odd only for $b=0$. So $m=-\mathcal R(h_1)$. The displayed formula follows because $\mathrm{cl}(Z)$ is of type $(1,1)$, so only the $(1,1)$-component of $r$ pairs with it.
+\end{proof}
+
+\begin{lemma}[nonvanishing]\label{lem:nonvan}
+$\mathcal R(h_1)(\tau_0)>0$ for all eleven $\tau_0$; hence $\beta\ne0$, $m\ne0$, $c'\ne0$.
+\end{lemma}
+\begin{proof}
+$h_1\in\Z[[q]]$ (computed to $90$ terms), and $|h_n|\le[x^n]M(x)$ with $M(x)=(1+504\sum\sigma_5(k)x^k)(1-240\sum\sigma_3(k)x^k)^{-1/2}$, a series with nonnegative coefficients. Since $M(0.0035)<8.2$, the tail of~\eqref{eq:R} after $90$ terms at $\tau_0$ is below $10^{-105}$ (for $d=7$; smaller for the others).
+The truncated sums are $0.1186\ldots$ ($d=7$), increasing to $4.4532\ldots$ ($d=163$); see \texttt{scripts/check\_level1\_final.py}.
+\end{proof}
+
+\subsection{Item 6: the primes dividing $B$}
+By Proposition~\ref{prop:eps}, the hypothesis $p\nmid B$ is not needed: the manuscript uses it only through CDLNS. The three primes $p>200$ dividing some $B$ are therefore covered by Theorem~\ref{thm:final}.
+They were also checked directly, with $S(p)$ computed modulo $p^4$ with $p$-adic valuation tracking and $L(3-p,\chi)\bmod p$ from
+\[
+B_{p-2,\chi}\equiv\frac{p-2}{f}\sum_{r=1}^{p-1}r^{-2}\,g(r\bmod f)\pmod p,\qquad g(c)=\sum_{u\bmod f}\chi(u)\,\bigl((u-c)\bar p\bmod f\bigr),
+\]
+where $f=|D_\chi|$ and $p\bar p\equiv1\pmod f$. This formula comes from $B_{k,\chi}\equiv(pf)^{-1}\sum_{a\le pf}\chi(a)a^k\pmod p$. It was validated against the exact Bernoulli formula at seven primes.
+\begin{center}\small
+\begin{tabular}{llll}
+\toprule
+$d$ & $p$ ($p\mid B$) & $L(3-p,\chi)\bmod p$ & law mod $p^4$\\
+\midrule
+$43$ & $263$ & $188$ & holds\\
+$67$ & $10177$ & $7786$ & holds\\
+$163$ & $1045493$ & $275468$ & holds\\
+\bottomrule
+\end{tabular}
+\end{center}
+Moreover the law with the tabulated $c$ holds at all $384$ good primes $211\le p<3000$, for each of the eleven series (\texttt{data/level1\_law\_check\_211\_3000.json}).
+
+\subsection{The theorem}
+\begin{theorem}\label{thm:final}
+Fix one of the eleven level-one series and put
+\[
+c'=-\frac{25}{3}\,\frac{zA\,\mathcal R(h_1)(\tau_0)}{\sqrt{1-z}\,L(2,\chi)} .
+\]
+Then $c'\in\Q^\times$, and for every prime $p>200$ with $p\nmid6\,d\,j(j-1728)A\,D_\chi\,\mathrm{den}(c')$,
+\[
+\sum_{n<p}(An+B)\frac{(6n)!}{(3n)!\,n!^3}\,j^{-n}\equiv B\chi(p)\,p+\varepsilon\,c'\,p^3L(3-p,\chi)\pmod{p^4},
+\]
+with a sign $\varepsilon=\pm1$ independent of the series and of $p$. Numerically, $|c'-c|<10^{-69}$ for the tabulated $c$ in all eleven cases.
+\end{theorem}
+\begin{proof}
+Sections 2--4 of the manuscript transfer as in Section~\ref{sec:transfer}, with the Frobenius structure fixed by (C). The syntomic class is identified by Section~\ref{subsec:item5} and Corollary~\ref{cor:norm}, and the N\'eron--Severi part is removed by Proposition~\ref{prop:NSkill}. The CM line and $\lambda_p$ come from Lemma~\ref{lem:ratcomp}(iii) and Proposition~\ref{prop:eps}.
+The global comparison is Proposition~\ref{prop:bookkeeping} together with Proposition~\ref{prop:archfinal}. Since the $p$-adic and archimedean pairings are both $b_Z$, the factor $q$ cancels. The finite endpoint (\texttt{prop:endpoint}) is unchanged.
+\end{proof}
+
+\begin{remark}[dependencies]
+The proof uses four published results whose exact statements still have to be checked against the sources: (i) Rohsiepe's description of the generic Picard lattice when the toric correction term vanishes (Lemma~\ref{lem:NSgen}; see also Whitcher's survey); (ii) the $d\log$ normalization of de Rham and syntomic Chern classes of symbols (Proposition~\ref{prop:dRexact}); (iii) the Leray sequence for relative rigid cohomology of a smooth proper morphism (Section~\ref{subsec:item5}(b)); (iv) Doran--Kerr's completion theorem, and its validity over $\Z_p$ (Section~\ref{subsec:item5}(a)). CDLNS has been checked to cover $d=6$.
+\end{remark}
+
+\subsection{Item 1: what is still missing for $c'=c$ and $\varepsilon=+1$}\label{subsec:item1}
+\begin{lemma}\label{lem:padicden}
+Let $p>200$ be good and assume $p\nmid L(3-p,\chi)$. Then $v_p(c')\ge0$. If moreover the law holds at $p$ with the tabulated $c$, then $\varepsilon c'\equiv c\pmod p$.
+\end{lemma}
+\begin{proof}
+In the exact identity $\mathrm{reg}_p(\beta)=m\,\mathrm{reg}_p(c_H)$, the left side is $p$-integral: it is $b_Z$ of $\mathcal Q(\xi_{\rm CM})/120$, and $\xi_{\rm CM}$ is $p$-integral by Lemma~\texttt{lem:xi}. Also $(1-p^{-2}\mathrm{Fr})\mathrm{reg}_p(c_H)\equiv\frac12G(\chi)L(3-p,\chi)\pmod p$ is a unit. So $v_p(m)\ge0$, hence $v_p(c')\ge0$, and comparing the two congruences gives the second claim.
+\end{proof}
+
+So if $\varepsilon c'\ne c$, the numerator of $\varepsilon c'-c$ is divisible by every one of the $\ge382$ regular primes $211\le p<3000$ checked above, whose product exceeds $e^{2730}$.
+If $\varepsilon=+1$, then $|c'-c|<10^{-69}$, which forces $\mathrm{den}(c')>e^{2730}\cdot10^{69}/\mathrm{den}(c)$. If $\varepsilon=-1$, then $|\varepsilon c'-c|\approx2|c|$, which forces $\mathrm{den}(c')>e^{2730}/(2|c|\,\mathrm{den}(c))$.
+Hence:
+
+\begin{corollary}\label{cor:conditional}
+If $\mathrm{den}(c')<10^{1000}$ for one series, then $\varepsilon=+1$; if it holds for a given series, then $c'=c$ for that series. In that case the law of~\eqref{eq:law} holds with the tabulated $c$ for every prime $p\ge5$ not dividing $\mathrm{den}(z)\,\mathrm{den}(c)$: the theorem covers $p>200$ with $p\nmid\mathrm{den}(c)$, and the finitely many remaining primes are checked directly (Remark~\ref{rem:exc}).
+\end{corollary}
+
+What is still missing is a denominator bound for $c'$, equivalently for $m$. Lemma~\ref{lem:padicden} shows that the only primes $p>200$ that can divide $\mathrm{den}(c')$ are the primes with $p\mid L(3-p,\chi)$. Three routes:
+(a) integral $K$-theory: $\beta$ lies in a lattice $\frac1N K_3(\mathcal O_H[\frac16])$ with $N$ explicit, and the regulator of a lattice generator is known by the Lichtenbaum conjecture for abelian fields (Huber--Kings, Burns--Greither), at the cost of computing $|K_2(\mathcal O_H)|$;
+(b) a direct CM evaluation of $\mathcal R(h_1)(\tau_0)$, i.e.\ Remark~7.3(3), the level-one genus identity;
+(c) an explicit computation of $\beta$: $Z$ is a curve on a CM K3 surface, and if it is rational, $\pi_*(\{x,y,z\}|_Z)$ is an explicit element of the Bloch group of $H$, to be compared with the cyclotomic element.
+None of these is done.
 
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), \S8) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
