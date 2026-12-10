@@ -56,10 +56,13 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
   - At level ℓ = 2, 3, 4, h = (ℓ²E₄(ℓτ) − E₄)/(ℓ² − 1), and ℛ(h) is exactly 2D_ℓ/(ℓ²−1). This is proved (`notes/level1_construction.pdf`, Prop. 4.1).
   - At level 1, h = E₆/E₄^{1/2} and L(h,3) = 62ζ(3). This reproduces all 11 constants c to 70 digits, and the regulator to all 45 stored digits
     (`scripts/level1_closed_form.py`). It replaces the old leading-term approximation of `scripts/level1_c_formula.py`.
+- **Exceptional primes.** At every prime 5 ≤ p < 200 not dividing den(z), the law holds for all 11 series except at the two primes dividing den(c): d = 67 at p = 13 (holds mod p³) and d = 163 at p = 17 (holds mod p²). There p | L(3−p, χ). So the level-1 statement is for p ∤ den(z)·den(c) (`scripts/check_level1_steps.py main`).
+- **The manuscript's Sections 2–4 at s = 6 (checked).** The constants are N = 1728, β = (120, 1104, 2592), γ = 5/72 and μ = 31. With them, `scripts/check_level1_steps.py` runs the manuscript's own checks: the operator identities, Dwork division, the unit factor, the parametrization F₀ = E₄^{1/2}, the CM line, the weighted truncation and the target congruence (4.1). All pass. The Fricke isogeny becomes the twist isomorphism (x, y) ↦ (−x, iy), with μ² = −1 = −ℓ, and τ ↦ −1/τ flips ρ = E₆/E₄^{3/2}. ℛ(h₁) is odd under it (numerical), as D_ℓ is under Fricke.
+- **Uniform ζ(3) constant.** L(h,3) = 2μ_s·ζ(3) at all four levels: 20, 10, 6 for ℓ = 2, 3, 4 (exact), and 62 = 2·31 at level 1 (30 digits). This is the ζ(3) term of the Gamma class Σ ν log Γ(1 + kv).
 - **What is still missing for a proof.** E₆/E₄^{1/2} is not a modular form: it changes sign around ρ = e^{2πi/3}. So no Eisenstein class from a modular curve
   has this de Rham realization, and that is the precise level-1 obstruction. The missing input is a motivic class on the ρ-cover with de Rham
-  realization (1/120)h·ω²dq/q (Conjecture 6.1 of the notes). Given that class, Borel's theorem would replace the genus identity. The transfer of the
-  Frobenius-matrix steps to s = 6 has not been checked line by line.
+  realization (1/120)h·ω²dq/q (Conjecture 7.1 of the notes). Theorem 7.2 of the notes shows that this one conjecture gives all 11 congruences
+  for p > 200, p ∤ den(c), Chudnovsky's included. Borel's theorem replaces the genus identity, and the exact value of each c then rests only on the 70-digit match.
 
 ## Layout
 
@@ -77,6 +80,7 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 | `scripts/check_level4_frobenius.py` | The level-4 weighted formula on its own |
 | `notes/level1_construction.tex`, `.pdf` | Level-1 family: the local system, the closed form of the regulator, and what remains |
 | `scripts/check_law_level1.py`, `data/law_table_level1.csv` | The level-1 law for the 11 series, p < 170 |
+| `scripts/check_level1_steps.py` | The manuscript's checks of Sections 2–4 with the s = 6 constants, and the law at every prime p < 200 (about two minutes) |
 | `scripts/level1_closed_form.py` | The closed form ℛ(E₆/E₄^{1/2}) against the 45-digit regulators and the 11 constants c (under a minute) |
 
 ## Running

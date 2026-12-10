@@ -8,7 +8,7 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \newcommand{\Q}{\mathbb{Q}}\newcommand{\Z}{\mathbb{Z}}\newcommand{\C}{\mathbb{C}}\newcommand{\HH}{\mathbb{H}}
-\newcommand{\G}{\mathcal{G}}
+\newcommand{\G}{\mathcal{G}}\DeclareMathOperator{\Sym}{Sym}\newcommand{\rig}{\mathrm{rig}}\newcommand{\dR}{\mathrm{dR}}
 \title[The level-one family: the regulator]{The level-one family $(\tfrac12)(\tfrac16)(\tfrac56)$: the regulator in closed form\\ (working notes, December 2026)}
 \begin{document}
 \sloppy
@@ -22,7 +22,9 @@ Section~4 gives the archimedean regulator in closed form (Theorem~\ref{thm:close
 it is the real-analytic Eichler lift $\mathcal R(h)$ of the weight-four function $h=F^2\sqrt{1-z}=E_6/E_4^{1/2}$.
 The same formula, with $h$ the weight-four Eisenstein series of level $\ell$, \emph{is} the level-$\ell$ regulator of the manuscript
 (Proposition~\ref{prop:uniform}, proved). So all four levels follow one rule. Section~5 shows that $h$ is not a modular form,
-which is exactly why there is no Eisenstein class from a modular curve at level one. Section~6 states the one missing input precisely.
+which is exactly why there is no Eisenstein class from a modular curve at level one. Section~6 transfers the manuscript's Sections~2--4 to $s=6$
+(checked), with the twist isomorphism $(x,y)\mapsto(-x,iy)$ in place of the Fricke isogeny. Section~7 shows that the eleven congruences follow from a single
+conjecture: the existence of a motivic class with the de Rham realization of Section~4.
 \end{abstract}
 
 \section{The series and the law}
@@ -37,6 +39,15 @@ Numerically, for every prime $7\le p<170$ not dividing $d\,j\,(j-1728)AB$,
 S(p):=\sum_{n<p}(An+B)\frac{(6n)!}{(3n)!\,n!^3}\,j^{-n}\equiv B\,\chi(p)\,p+c\,p^3L(3-p,\chi)\pmod{p^4},
 \end{equation}
 with the $\chi$ and $c\in\Q$ of the table (\texttt{scripts/check\_law\_level1.py}).
+
+\begin{remark}[exceptional primes]\label{rem:exc}
+Checked at \emph{every} prime $5\le p<200$ not dividing the denominator of $z$ (\texttt{check\_level1\_steps.py main}), \eqref{eq:law} holds
+except at the two primes that divide the denominator of $c$: $p=13$ for $d=67$ ($c=\frac5{104}$), where it holds only modulo $p^3$,
+and $p=17$ for $d=163$ ($c=\frac5{36992}=\frac5{2^7\cdot17^2}$), where it holds only modulo $p^2$. At both, $p\mid L(3-p,\chi)$, so $c\,p^3L(3-p,\chi)$
+needs $L(3-p,\chi)$ beyond its residue mod $p$, which the finite endpoint of the manuscript does not control. In the proof, these are the primes
+dividing the denominator of $m$ in $\beta=m\,c_H$. No such prime occurs at levels $2,3,4$, where every prime $p\ge5$ in a denominator of $c$ divides
+the denominator of $z$. So the level-one statement is for $p\nmid\operatorname{den}(z)\operatorname{den}(c)$.
+\end{remark}
 
 \section{The local system and the character (proved)}
 By Clausen's identity ${}_3F_2(\tfrac16,\tfrac12,\tfrac56;1,1;z)={}_2F_1(\tfrac1{12},\tfrac5{12};1;z)^2$, the
@@ -153,6 +164,31 @@ constants $c$ (from $20$ for $d=7$ to $\tfrac5{36992}$ for $d=163$). The value $
 (\texttt{scripts/level1\_closed\_form.py}).
 \end{theorem}
 
+\begin{proposition}[the two constants are uniform]\label{prop:mu}
+Let $\mu_s=\frac16\sum_i\nu_ik_i^3$ be the constant of the unit factor $\log H_p=\sum_i\nu_i\Psi_p(k_iw)$ (Lemma~\texttt{lem:Hp} of the manuscript), so that
+$\mu_s=10,5,3$ for $\ell=2,3,4$ and, for $s=6$, $\log H_p=\Psi_p(6w)-\Psi_p(3w)-3\Psi_p(w)$ and $\mu_6=\frac{216-27-3}6=31$. Then
+\[
+L(h_\ell,3)=2\mu_s\,\zeta(3)\qquad(\ell=2,3,4),
+\]
+and Theorem~\ref{thm:closed} says that the same holds at level one: $L(h_1,3)=62\,\zeta(3)=2\mu_6\,\zeta(3)$.
+\end{proposition}
+\begin{proof}
+$\frac{120}{\ell(\ell+1)}=20,10,6$ and $2\mu_s=20,10,6$.
+\end{proof}
+\begin{remark}
+$2\mu_s\zeta(3)=-[v^3]\sum_i\nu_i\log\Gamma(1+k_iv)$, since $\log\Gamma(1+x)=-\gamma x+\sum_{k\ge2}(-1)^k\zeta(k)x^k/k$ and $\sum_i\nu_ik_i=0$.
+So the archimedean constant $L(h,3)$ is the $\zeta(3)$-term of the Gamma class of the family, as the $p$-adic constant $\mu_s\sigma_p$ is the
+corresponding term of the $p$-adic Gamma factor $H_p$. This is the expected shape of a proof of $L(h_1,3)=62\zeta(3)$: write
+$\int_1^\infty(h_1(iy)-1)(y^2-1)\,dy$ in the variable $t$, using $h\,dq/q=F_0\,dt/t$ and $y^2F_0\in\Q Y_2+\Q Y_1+\Q F_0$ (Clausen), and continue
+$\theta^{-1}(t^vG)$ to the conifold $t=1/N$ by a Barnes integral.
+\end{remark}
+
+\begin{proposition}[numerical]\label{prop:Sodd}
+$\mathcal R(h_1)(-1/\tau)=-\mathcal R(h_1)(\tau)$ for $\tau$ near $i$ (checked to $23$--$33$ digits at five points; the continuation of $E_4^{1/2}$ is
+along paths that avoid the orbit of $\rho$). In particular $\mathcal R(h_1)(i)=0$, which is equivalent to the definition of $L(h_1,3)$.
+\end{proposition}
+This is the level-one form of $D_\ell(-1/(\ell\tau))=-D_\ell(\tau)$; see Section~\ref{sec:transfer}.
+
 \begin{remark}[how it was found, and the old correction]
 The working conjecture $X\approx y\partial_y\G-\zeta(3)/(120\pi y)$ has the right constant term
 $\frac{\pi^2}{90}y^2-\frac{31\zeta(3)}{120\pi y}$, which is the constant term of $\mathcal R(h_1)$ since $\frac{62}{240}=\frac{31}{120}$; and
@@ -189,21 +225,71 @@ $SL_2(\Z)\backslash\HH$ by $\Gamma\backslash\HH$, with $\Gamma$ of finite index,
 At level $\ell$, by contrast, $h_\ell$ is a modular form on $\Gamma_0(\ell)$, which is why the manuscript could use the classes of Kings--Loeffler--Zerbes.
 The sign change of $h_1$ around $\rho$ plays the role of the Fricke sign $D_\ell(-1/(\ell\tau))=-D_\ell(\tau)$ in the subsection on complex regulators of the manuscript.
 
+\section{Transfer of the manuscript's Sections 2--4 to $s=6$ (checked)}\label{sec:transfer}
+The manuscript's Sections~2--4 (families, Frobenius matrix, CM line and weighted truncation) use the family only through the constants of
+its Table~2 and a few structural inputs. The level-one column is:
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+$C_n$, $N$ & $\frac{(6n)!}{(3n)!\,n!^3}$, $1728$ \quad ($t=z/1728=1/j$)\\
+$(\beta_0,\beta_1,\beta_2)$, $\gamma_6$, $k_6$ & $(120,1104,2592)$, $\frac5{72}$, $60$ \quad ($\omega=F_0^{1/2}$ solves the ${}_2F_1(\frac1{12},\frac5{12};1)$ equation)\\
+unit factor, $\mu_6$ & $\Psi_p(6w)-\Psi_p(3w)-3\Psi_p(w)$ \ ($\sum\nu_ik_i=0$), \quad $31$\\
+$F_0$, $\rho$, $F_0^2\rho$ & $E_4^{1/2}$, \ $E_6/E_4^{3/2}$, \ $E_6/E_4^{1/2}$ \quad ($dt/t=F_0\rho\,dq/q$)\\
+model $E_\rho$ & $y^2=x^3-\frac1{48}x+\frac{\rho}{864}$ \quad ($c_4=1$, $c_6=-\rho$, $j=1728/z$)\\
+``Fricke'' & $\tau\mapsto-1/\tau$, $\rho\mapsto-\rho$;\ \ $\eta_\rho(x,y)=(-x,iy)$, $\mu=i$, $\mu^2=-1=-\ell$, $\eta_{-\rho}\eta_\rho=[-1]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\texttt{scripts/check\_level1\_steps.py} runs the manuscript's own checks with this column: the operator identities (2.1)--(2.3) and the recurrence of
+$r_n(v)$ (exact); Dwork division, Lemma~3.2, for $k\le12$ (exact); the unit factor, Lemma~3.1, with $\mu_6=31$ (exact, seven primes); the
+parametrization $F_0=E_4^{1/2}$, $dt/t=F_0\rho\,dq/q$, $F_0^2\rho=E_6/E_4^{1/2}$ (exact, $30$ terms); the CM line $\delta_{\rm CM}=-B/A$
+at all eleven points ($30$ digits); the weighted truncation, Proposition~4.2, and the target congruence (4.1), for all eleven series at all good
+primes $11\le p<100$ (exact; $15$ to $21$ primes per series); and the twist isomorphism. All pass.
+
+The structural inputs also hold at $s=6$, for the following reasons.
+\begin{itemize}
+\item \emph{Mirror map} (\texttt{lem:mirror}): $t=1/j$, so $q(t)=t+744t^2+\dots\in t\Z[[t]]$.
+\item \emph{Tate curve} (\texttt{prop:crys}): with $\omega=F_0^{1/2}\omega_{\rm can}$, $(E_\rho,\omega)$ has $c_4=E_4/F_0^2=1$ and $c_6=-E_6/F_0^3=-\rho$,
+and $F_0^{1/2}=E_4^{1/4}$, $\rho\in\Z_p[[q]]$ for $p\ge5$, because $E_4\in1+16\Z[[q]]$.
+\item \emph{Descent} (equation \texttt{eq:descent} of the manuscript): $d_\rho=\mu^{-2}\Sym^2(\eta_\rho^*)=-\Sym^2(\eta_\rho^*)$ is an involution, since
+$\eta_{-\rho}\eta_\rho=[-1]$ acts trivially on $\Sym^2$. Unlike the level-$\ell$ isogeny, $\eta_\rho$ is defined only over $\Q(i)$, but $\Sym^2(\eta_\rho^*)$
+commutes with $\mathrm{Gal}(\Q(i)/\Q)$ up to the sign $\Sym^2(\bar\eta^*)=\Sym^2((-\eta)^*)=\Sym^2(\eta^*)$, so $d_\rho$ is defined over $\Q$.
+\item \emph{CM line} (\texttt{lem:CMline}): the rule $\chi_K=\chi\cdot\chi_{\rm real}$ holds for the eleven series (Section~1), so $K\subset H$; and $\eta_\rho$,
+an isomorphism, intertwines the CM endomorphisms of $E_{\rho}$ and $E_{-\rho}$ up to sign.
+\item \emph{Sign of Frobenius}: $\lambda_p=\chi(p)p$ is the mod $p^2$ (Chisholm--Deines--Long--Nebe--Swisher type) statement, which the exact checks confirm at every tested prime.
+\end{itemize}
+The overconvergent primitive $\xi$ (\texttt{lem:xi}) uses only Section~3, so it exists at $s=6$ as well, and its de Rham partner is
+$a_\dR=\frac1{120}e_0\,dt/t=\frac1{120}h_1\,\omega_{\rm can}^{[2]}\,dq/q$. This is the de Rham realization in Conjecture~\ref{lem:open}.
+
 \section{What remains}
 \begin{conjecture}[the missing input]\label{lem:open}
 On the $\rho$-cover $S_\rho$ of the level-one $t$-line there is a class
 $\mathcal X_1\in H^3_{\rm mot}(\mathcal E\times_{S_\rho}\mathcal E,\Q(3))$ in the symmetric-tensor part whose de Rham realization on the Tate curve is
 $\frac1{120}h_1\,\omega_{\rm can}^{[2]}\,dq/q$ and whose real-analytic realization has middle coefficient $-\mathcal R(h_1)$ along $\omega_{\rm can}\eta_\infty$.
 \end{conjecture}
-At level $\ell$ these two statements are the de Rham lemma (\texttt{lem:dR}) of the manuscript for $\frac2{\ell^2-1}\mathcal X$. Granting Conjecture~\ref{lem:open}, and granting
-that the manuscript's sections on the Frobenius matrix, the weighted truncation and the overconvergent primitive (\texttt{lem:xi}), the syntomic identification and the specialization transfer to $s=6$, which has
-not been checked line by line, the global comparison goes through with one change. The genus identity (\texttt{lem:genus}) is replaced by Borel's theorem:
-$\beta$ lies in the $\chi'$-part of $K_3^{(2)}(H)_\Q$, which has rank one, so $m=4\kappa X/(G(\chi)L(2,\chi))$ is automatically rational, and
-\eqref{eq:law} follows with $c$ as in Theorem~\ref{thm:closed}. The Galois bookkeeping of the complex-regulator subsection needs the sign change of Proposition~\ref{prop:notmodular}
-in place of the Fricke involution. What would then still be numerical is only the \emph{value} of each rational $c$ (known to $70$ digits), and the evaluation $L(h_1,3)=62\zeta(3)$.
+At level $\ell$ these two statements are the de Rham lemma (\texttt{lem:dR}) of the manuscript for $\frac2{\ell^2-1}\mathcal X$.
+
+\begin{theorem}[conditional]\label{thm:conditional}
+Assume Conjecture~\ref{lem:open}. Then for each of the eleven level-one series there is a rational number $c'$ such that
+$S(p)\equiv B\chi(p)p+c'p^3L(3-p,\chi)\pmod{p^4}$ for all primes $p>200$ not dividing the denominator of $c'$, and $c'=-\frac{25}3\,zA\,\mathcal R(h_1)(\tau_0)/(\sqrt{1-z}\,L(2,\chi))$.
+By Theorem~\ref{thm:closed}, $c'$ agrees with the tabulated $c$ to $70$ digits.
+\end{theorem}
+\begin{proof}[Sketch]
+Sections~2--4 and the overconvergent primitive transfer as in Section~\ref{sec:transfer}. Proposition~\texttt{prop:syn} of the manuscript uses only the
+de Rham realization and Lemma~\texttt{lem:nohor}, so with $\mathcal X_1$ in place of $\mathcal X$ it identifies $(a_\rig,a_\dR)$ with the syntomic realization of
+$\mathcal X_1$; specialization (\texttt{lem:spec}) and the CM pairing are unchanged. At the embedding $\iota$ the complex regulator of $\beta$ is
+$2\kappa\,\mathcal R(h_1)(\tau_0)$. The Galois cases of the complex-regulator subsection go through with Proposition~\ref{prop:Sodd} in place of
+the Fricke sign: moving $\sqrt{D_{\rm real}}$ sends $\rho_z\mapsto-\rho_z$, the fibre $E_{-\rho_z}$ corresponds to $-1/\tau_0$, and
+$2(-\kappa)\mathcal R(h_1)(-1/\tau_0)=2\kappa\mathcal R(h_1)(\tau_0)$. So $\beta$ lies in the $\chi'$-part of $K_3^{(2)}(H)_\Q$, which has rank one by Borel;
+hence $\beta=m\,c_H$ with $m=4\kappa\mathcal R(h_1)(\tau_0)/(G(\chi)L(2,\chi))$, and $m\in\Q$ follows, with no genus identity needed. The finite endpoint is
+unchanged.
+\end{proof}
+So the eleven level-one congruences, Chudnovsky's included, follow from Conjecture~\ref{lem:open} alone, except for two things. The exact value of each $c$ is
+known only to $70$ digits; this could be settled by a denominator bound for $m$. The primes $p<200$ are checked directly
+(Remark~\ref{rem:exc}).
 
 \begin{remark}[open questions]
-(1) Prove $L(h_1,3)=62\,\zeta(3)$. Note $62\ne\frac{120}{\ell(\ell+1)}\big|_{\ell=1}=60$.
+(1) Prove $L(h_1,3)=62\,\zeta(3)=2\mu_6\zeta(3)$, the Gamma-class identity of Proposition~\ref{prop:mu}. (Note that the formula $\frac{120}{\ell(\ell+1)}$ would give $60$ at $\ell=1$; it is $2\mu_s$, not $\frac{120}{\ell(\ell+1)}$, that is uniform.)
 (2) Construct $\mathcal X_1$, perhaps by descent from a modular curve through a cover on which $\sqrt{E_4}$ becomes single-valued after a
 change of the elliptic family, or directly from the Clausen square $\mathbb V=\mathrm{Sym}^2\mathbb W$ and the boundary classes of Proposition~\ref{prop:H1}.
 (3) Prove the genus-type evaluation $\mathcal R(h_1)(\tau_0)\in\Q^\times\cdot\frac{\sqrt{1-z}}{zA}L(2,\chi)$ directly, without $\mathcal X_1$.
