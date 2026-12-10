@@ -468,4 +468,35 @@ crude weight-$3$ lattice sums found nothing, which is inconclusive: the lattice 
 \textbf{Denominators of $c$.} The primes $p\ge5$ dividing a denominator of $c$ (13 for $d=67$, 17 for $d=163$) divide $L(3-p,\chi)$, but not conversely:
 for $p<400$, $p\mid L(3-p,\chi)$ also for $p=17,29$ ($\chi_{-15}$), $109$ ($d=8$), $41$ ($d=16$), $7,383$ ($d=28$), $79$ ($d=67$), with no effect on $c$.
 
+
+\subsection*{The tempered model $B_1$ and its Mahler measures (numerical, December 2026)}
+Golyshev's $(N,d)$-modular families are pullbacks of the twisted symmetric square of the universal elliptic curve over $X_0(N)$ to a cyclic cover of degree $d$;
+our family is $(N,d)=(1,2)$, matching the Fano threefold $V_1$ of index $2$ and degree $8$. In the list of Landau--Ginzburg potentials of arXiv:2009.09701 (Table~3) this is
+\[
+B_1:\qquad f=\frac{(xy+yz+zx+1)^3}{xyz},\qquad \mathrm{CT}(f^{2n})=\frac{(6n)!}{(3n)!\,n!^3}=C_n,\quad \mathrm{CT}(f^{2n+1})=0,
+\]
+(coefficient of $(xyz)^{2n}$ in $(xy+yz+zx+1)^{6n}$), with modular datum $E_4^{1/2}(2\tau)$. That paper's Eisenstein--Kronecker theorem for Mahler measures explicitly excludes $B_1$ and $V_2$,
+the level-one cases. Unlike $\varphi$, $f$ is tempered: each facet polynomial is the cube of a unit-triangle polynomial such as $(xy+yz+zx)^3$ or $(1+xy+yz)^3$, whose curve is a line,
+and the edge polynomials are binomial cubes. So the Doran--Kerr symbol $\{x,y,z\}$ on $\{f=\lambda\}$ is the natural candidate for $\mathcal X_1$.
+
+For $\lambda^2=j(\tau_0)>4096$, $m(\lambda-f)=\log\lambda-\sum_{n\ge1}C_n/(2n\,j^n)$, and PSLQ at $40$ digits (tolerance $10^{-30}$; \texttt{scripts/level1\_mahler\_B1.py found}) gives, with $g_d$ the weight-three theta series
+$\frac12\sum_{\alpha\in\mathcal O_{-d}}\alpha^2q^{N\alpha}$ of the order of discriminant $-d$, and its levels fixed by the functional equation,
+\begin{align*}
+d=8:&\quad m=\tfrac1{48}L'(g_8\otimes\chi_{-20},0)+\tfrac18L'(\chi_{-20},-1),\\
+d=12:&\quad m=\tfrac1{12}L'(g_{12}\otimes\chi_{5},0)+\tfrac14L'(\chi_{-15},-1),\\
+d=16:&\quad m=\tfrac1{4352}L'(g_{16}\otimes\chi_{-132},0)+\tfrac1{64}L'(\chi_{-132},-1).
+\end{align*}
+In each case the Dirichlet character is exactly the $\chi=\chi_{D_\chi}$ of the law \eqref{eq:law}, and the twist of the CM form is $\chi_{D_\chi}$ (equivalently $\chi_{\rm real}$, up to the
+CM character). Moreover the Dirichlet part is a simple multiple of our regulator:
+\[
+r_2\,L'(\chi,-1)=\rho_d\,\frac{\sqrt{|d_K|}}{\pi}\,X(\tau_0),\qquad \rho_8=\tfrac{15}2,\ \rho_{12}=10,\ \rho_{16}=\tfrac{15}2 .
+\]
+The same pipeline reproduces Samart's $f_2(256)=\frac43\bigl(L'(g_{48},0)+2L'(\chi_{-4},-1)\bigr)$ for your level-four family. For $d=28$ the twist's newform level was not found within the coefficient budget.
+
+\textbf{Interpretation.} The Mahler measure is the regulator of $\{x,y,z\}$ on the B$_1$ fibre paired with the torus cycle; its Dirichlet part is the component along the algebraic
+class that appears at the CM point, i.e.\ the CM line. That this component is a simple rational multiple of $X(\tau_0)$, the regulator that the mod-$p^4$ law requires,
+is strong evidence that \emph{$\mathcal X_1$ is a rational multiple of the Doran--Kerr symbol of $B_1$}. Turning this into a proof of Conjecture~\ref{lem:open} requires: (a) the
+extension of $\{x,y,z\}$ over the compactified B$_1$ family (temperedness, plus the non-reflexive polytope); (b) the identification of its de Rham realization with
+$\frac1{120}e_0\,dt/t$ up to a rational factor; and (c) the syntomic compatibility, which for such symbols is the setting of Asakura's work on $p$-adic regulators of hypergeometric fibrations.
+
 \end{document}

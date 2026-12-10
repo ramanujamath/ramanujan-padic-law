@@ -64,7 +64,11 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
   - `scripts/level1_conifold.py` checks every step (τ₂ − 4π²τ₀ = 10⁻³² at 45 digits).
 - **Fricke sign at level 1, proved.** ℛ(h₁)(−1/τ) = −ℛ(h₁)(τ) is now Proposition 4.5 of the notes, proved by an Eichler-integral computation in which the L(h₁,3) term cancels. It is checked at the 11 points −1/τ₀ by path integration (10⁻²⁶).
 - **An invariant form of c.** Ψ = ℛ(h₁)/ρ, with ρ = E₆/E₄^{3/2}, is SL₂(ℤ)-invariant (checked to 10⁻²⁰), and c = −120γ_s·zA·Ψ(τ₀)/L(2,χ) at every level (notes, Section 9). The one remaining archimedean statement is that Ψ's values at the 11 CM points are rational multiples of L(2,χ)/(zA). Sun–Zhou (arXiv:2602.12091) do the level-4 analogue with Epstein zeta values. We found no level-1 evaluation in the literature.
-- **A candidate route to the missing class (notes, Section 10).** φ = x + y + z + 1/(xyz³) has constant terms C_n and a reflexive Newton polytope, so its level sets form a K3 family with our periods. A Doran–Kerr coordinate symbol on a tempered version would give the motivic class with no modular curve. φ itself isn't tempered (one facet curve has genus 1), and the obvious fix changes the periods. Finding a tempered Laurent polynomial with period sequence C_n is the next concrete task.
+- **A candidate for the missing class (notes, Section 10).** Our family is Golyshev's level-1, index-2 family B₁, with tempered Laurent polynomial f = (xy+yz+zx+1)³/(xyz) and CT(f^{2n}) = Cₙ. Its Mahler measure at the CM points d = 8, 12, 16 is (numerical, 30 digits)
+
+      m(λ − f) = r₁·L′(g_d ⊗ χ, 0) + r₂·L′(χ_{D_χ}, −1),   with χ_{D_χ} exactly the character of the law,
+
+  and the Dirichlet part equals ρ·(√|d_K|/π)·X(τ₀), with ρ = 15/2, 10, 15/2. So the Doran–Kerr symbol {x, y, z} of B₁ carries our regulator, which makes it the natural candidate for the missing class (`scripts/level1_mahler_B1.py found`). The same pipeline reproduces Samart's level-4 evaluation f₂(256).
 - **What is still missing for a proof.** E₆/E₄^{1/2} is not a modular form: it changes sign around ρ = e^{2πi/3}. So no Eisenstein class from a modular curve
   has this de Rham realization, and that is the precise level-1 obstruction. The missing input is a motivic class on the ρ-cover with de Rham
   realization (1/120)h·ω²dq/q (Conjecture 7.1 of the notes). Theorem 7.2 of the notes shows that this one conjecture gives all 11 congruences
