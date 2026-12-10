@@ -209,6 +209,33 @@ if __name__ == '__main__':
           '  /(Im tau0 R) =', mp.nstr(D28 / (mp.sqrt(7) * R28v), 45))
     print('     R(h1)(i sqrt7) / L(2,chi_-255) =', mp.identify(abs(D28) / (40 * mp.sqrt(7)) / L255, ['sqrt(255)', 'sqrt(7)', 'sqrt(1785)', 'sqrt(105)', 'sqrt(51)', 'sqrt(15)', 'sqrt(17)', 'sqrt(85)']))
 
+    # (4g) d = 27: found by hesse_homotopy.c (plan mode), shape (7,4) with shared factor; a = 3^(1/3), w0 = -40 a:
+    #      E = -79860 a t - 3608 t^2 - 12 a^2 t^3,   M = 336743 + 11979 a^2 t + 255 a t^2 + t^3,
+    #      R = W^4 + 101 a W^3 + 3499 a^2 W^2 + 141381 W + 572040 a.
+    aa = sp.symbols('a')
+    E27 = -79860 * aa * tt - 3608 * tt ** 2 - 12 * aa ** 2 * tt ** 3
+    M27 = 336743 + 11979 * aa ** 2 * tt + 255 * aa * tt ** 2 + tt ** 3
+    P27 = sp.expand(E27.subs(tt, ss ** 2) + ss * M27.subs(tt, ss ** 2))
+    W27 = -40 * aa - ss ** 2
+    R27 = sp.expand(W27 ** 4 + 101 * aa * W27 ** 3 + 3499 * aa ** 2 * W27 ** 2 + 141381 * W27 + 572040 * aa)
+    H27 = sp.expand(P27 ** 3 + P27.subs(ss, -ss) ** 3 + W27 * R27 * P27 * P27.subs(ss, -ss) - R27 ** 3)
+    print('(4g) d = 27: Hesse identity mod a^3 - 3:', sp.rem(sp.Poly(H27, aa), sp.Poly(aa ** 3 - 3, aa)).as_expr() == 0)
+    v27 = []
+    for k in range(3):
+        av = mp.cbrt(3) * mp.exp(2j * mp.pi * k / 3)
+        for el in (1, -1):
+            lam = el * mp.sqrt(-160 * av)
+            Pc = [mp.mpc(complex(sp.Poly(P27, ss).coeff_monomial(ss ** i).subs(aa, sp.Float(0)) if False else 0)) for i in range(8)]
+            Pc = [sp.lambdify(aa, sp.Poly(P27, ss).coeff_monomial(ss ** i), 'mpmath')(av) for i in range(8)]
+            Rc = [sp.lambdify(aa, sp.Poly(R27, ss).coeff_monomial(ss ** i), 'mpmath')(av) for i in range(9)]
+            chi = 1 if mp.im(av * lam / 2) > 0 else -1           # sqrt(-120) = a lam / 2
+            v27.append((beta_D_general_common([mp.mpc(c) for c in Pc], [mp.mpc(c) for c in Rc], lam), chi))
+    D27 = mp.fsum(c * v for v, c in v27) / 6; L120 = Lchi(-120); R27v = mp.mpf(X['27']['X'])
+    print('     trivial part', mp.nstr(mp.fsum(v for v, _ in v27) / 6, 3),
+          '  D_chi/(sqrt120 L(2,chi_-120)) =', mp.nstr(D27 / (mp.sqrt(120) * L120), 45),
+          '  /(Im tau0 R) =', mp.nstr(D27 / (mp.sqrt(27) / 2 * R27v), 45))
+    print('     R(h1)((1+sqrt-27)/2) / L(2,chi_-120) =', mp.identify(abs(D27) / (40 * mp.sqrt(27) / 2) / L120, ['sqrt(10)', 'sqrt(30)', 'sqrt(90)', 'sqrt(2)', 'sqrt(5)']))
+
     # (5) exact consequence at d = 12: R(h1)(i sqrt3) = (15/4) sqrt15 L / (40 sqrt3) = (3 sqrt5/32) L
     z, A = sp.Rational(4, 125), 11
     Lsym = sp.Symbol('L', positive=True)
