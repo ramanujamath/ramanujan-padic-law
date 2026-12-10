@@ -36,6 +36,22 @@ For the 1103 series this gives c = −5/1089 (Zhao's constant). For (42n+5)/64�
   - the finite endpoint.
 - **What the result is conditional on.** Theorem 3 of `paper/all21.pdf` assumes the items still marked `AUTHOR-CHECK` in the 1103 paper. None of these depend on the series. Every series-dependent input is now settled: Section 4 writes out the exact Euler factors for 7n+1, 65n+8, 5n+1 and D = −60, and Section 5 checks the hypotheses of Chisholm–Deines–Long–Nebe–Swisher for all 21 series, so the Frobenius sign is χ(p)·p in every case (Bauer's series, with z = −1, via their Remark 2 or Mortenson's proof of (B.2)).
 
+## Level-1 family (1/2)(1/6)(5/6), including Chudnovsky's series (numerical, Dec 2026)
+
+The family s = 6 has exactly 11 rational series, one for each class-number-one CM point with j ≠ 0, 1728
+(d = 7, 8, 11, 12, 16, 19, 27, 28, 43, 67, 163; z = 1728/j). Each comes from B/A = (1 − E₂*E₄/E₆)/6 at the CM point;
+d = 163 gives Chudnovsky's 545140134n + 13591409.
+
+- **The law holds numerically** for all 11 series and all good primes 7 ≤ p < 170, with no failures
+  (`scripts/check_law_level1.py`, `data/law_table_level1.csv`). For Chudnovsky's series:
+  S(p) ≡ 13591409·(−40020/p)·p + (5/36992)·p³·L(3−p, χ₋₄₀₀₂₀) (mod p⁴).
+- **The character, exactly:** χ = χ_{d_K}·χ_{ℚ(√(1−z))}, using 1 − z = E₆²/E₄³. This rule also gives
+  D = −8 for the 1103 series and D = −4 for (42n+5)/64ⁿ.
+- **The constant c, leading term only:** c ≈ −(25/3)·zA·[y∂_y𝒢(τ₀) − ζ(3)/(120πy₀)] / (√(1−z)·L(2, χ)), the ℓ → 1 limit
+  of κ_ℓ·D_ℓ plus a −ζ(−3)ζ(3)/(πy) term. Relative error 7·10⁻³ at d = 7, 8·10⁻¹¹ at d = 67, 3·10⁻¹⁷ at d = 163
+  (`scripts/level1_c_formula.py`). An exponentially small correction is still missing, so this is not yet a closed form,
+  and the level-1 version of the proof (no Fricke descent on X(1)) is not written.
+
 ## Layout
 
 | Path | Contents |
