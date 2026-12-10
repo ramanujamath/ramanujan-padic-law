@@ -93,6 +93,7 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 | `scripts/verify_inputs.py` | Checks of the weighted formula (exact), CM eigenline, genus identity, formula for c (numerical) and finite endpoints (exact) |
 | `scripts/check_level4_frobenius.py` | The level-4 weighted formula on its own |
 | `scripts/hesse_homotopy.c`, `scripts/hesse_sweep.py` | C homotopy solver for Hesse sections and its sweep driver (build: `gcc -O2 -march=native -o hesse_homotopy hesse_homotopy.c -lm`) |
+| `scripts/hesse_msolve.py` | msolve (F4/FGLM, from the PyPI package `passagemath-msolve`) version: fixes the sign of P's leading coefficient where the top equation allows it, hybrid plan sweep (Singular screen over F_p, msolve for hard shapes, exact solve over Q) |
 | `scripts/hesse_singular.py` | Exact Groebner-basis version of the search (Singular; Q, Q(a) or F_p), with the same Shioda-pruned plan |
 | `scripts/level1_hesse_sections.py` | Hesse-cubic sections: elimination, d = 7 and 12 sections, β and the exact constants |
 | `scripts/level1_d8_exact.py` | d = 8: the exact value of ℛ(h₁)(i√2) and c′ = c = −15/2 |

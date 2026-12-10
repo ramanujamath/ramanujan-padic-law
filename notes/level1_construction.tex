@@ -1220,7 +1220,9 @@ The shapes found so far are $(\deg P,\deg_wR)=(1,1),(2,0),(3,2),(3,0),(4,1),(5,3
 \end{enumerate}
 With these, each of the six known sections is recovered in at most $2$\,s, with exactly the $\pm$ pair of solutions.
 For rational $w_0$, \texttt{scripts/hesse\_singular.py} solves a shape exactly with Singular; for $w_0$ a cube root, it works over $\Q(a)$ with $a^3$ cube-free. It solves $d=19$, shape $(5,3)$ with shared factor, in $2$\,s, and the ideal has exactly the two points found above.
-At $d=28$, the screen over $\mathbb F_{32003}$ shows that $14$ of the shapes Shioda's formula allows with at most $9$ unknowns have no solution. The others timed out or were not reached.
+\texttt{scripts/hesse\_msolve.py} uses msolve (F4/FGLM; from the PyPI package \texttt{passagemath-msolve}). It also uses the symmetry $s\mapsto-s$ to fix $o_{\rm top}=1$ whenever the top equation reads $c(o_{\rm top}^2-1)=0$, so that a section is a single point. With this, $d=19$ is solved over $\Q$ in $0.1$\,s, and the answer is the one rational point $(324,12,729,81,153,27)$.
+Its plan sweep is hybrid. Singular screens each shape over $\mathbb F_{65521}$ first; it is fast and robust on empty or positive-dimensional ideals, on which msolve~0.8.0 can stall. msolve takes the shapes on which Singular times out; for example $d=28$, shape $(7,1)$, which took over $240$\,s in Singular, is shown empty by msolve in $23$\,s.
+At $d=28$, every shape Shioda's formula allows with at most $9$ unknowns is empty over $\mathbb F_{65521}$. At $d=43$, shape $(11,6)$ with shared factor (15 unknowns after fixing $o_{\rm top}$), msolve had not finished after $20$ minutes.
 
 \begin{remark}[literature: Golyshev--Zagier]
 Golyshev and Zagier (\emph{Proof of the gamma conjecture for Fano 3-folds of Picard rank one}, Izv.\ Math.\ 80 (2016), 24--49, \S2.3 and Table~1) treat $H_1=E_6/\sqrt{E_4}$ and its Eichler integral $\tilde H_1$, and show that
