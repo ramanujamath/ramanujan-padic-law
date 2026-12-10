@@ -69,11 +69,10 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
       m(λ − f) = r₁·L′(g_d ⊗ χ, 0) + r₂·L′(χ_{D_χ}, −1),   with χ_{D_χ} exactly the character of the law,
 
   and the Dirichlet part equals ρ·(√|d_K|/π)·X(τ₀), with ρ = 15/2, 10, 15/2. So the Doran–Kerr symbol {x, y, z} of B₁ carries our regulator, which makes it the natural candidate for the missing class (`scripts/level1_mahler_B1.py found`). The same pipeline reproduces Samart's level-4 evaluation f₂(256).
-- **Reduction to two geometric inputs (notes, Section 11).**
-  - The de Rham realization of the B₁ symbol is −½·ω_t·dt/t. Deninger's theorem with termwise differentiation of the Mahler measure gives this, so it is −60 times the class required.
-  - Since H⁰(S, V) = 0, the de Rham class fixes the whole Hodge realization, whose regulator is then ℛ(h₁). The ζ(3) constant is forced by single-valuedness.
-  - The syntomic step of the manuscript uses only the de Rham realization, so it carries over.
-  - Theorem 11.3: the 11 congruences follow from (A) the extension of {x, y, z} over the compactified, descended B₁ family, and (B) a motivic Shioda–Inose-type identification of its transcendental part with Sym² of the elliptic family.
+- **Reduction to standard inputs (notes, Section 11).** The reflexive model φ = x + y + z + 1/(xyz³), with CT(φ⁶ⁿ) = Cₙ, is in fact tempered. Its genus-one facet curve X + Y + 1/(XY) = 0 is a 3:1 isogenous image of the line u + v + 1 = 0, so the boundary symbol is torsion; the previous note saying otherwise was wrong. So the Doran–Kerr symbol {x, y, z} applies.
+  - Its de Rham realization is a rational multiple of ω·dt/t (Deninger). Since H⁰(S, V) = 0, its regulator is then forced to be ℛ(h₁).
+  - Running the manuscript's argument on the K3 family itself, with the algebraic class that appears at a CM point in place of the CM endomorphism, removes the need for a Shioda–Inose identification.
+  - Theorem 11.3: the 11 congruences follow from (A) the Doran–Kerr extension for this reflexive tempered φ and (C) the standard crystalline comparison Φ(0) = diag(1, p, p²) at the maximal-unipotent-monodromy point.
 - **What is still missing for a proof.** E₆/E₄^{1/2} is not a modular form: it changes sign around ρ = e^{2πi/3}. So no Eisenstein class from a modular curve
   has this de Rham realization, and that is the precise level-1 obstruction. The missing input is a motivic class on the ρ-cover with de Rham
   realization (1/120)h·ω²dq/q (Conjecture 7.1 of the notes). Theorem 7.2 of the notes shows that this one conjecture gives all 11 congruences

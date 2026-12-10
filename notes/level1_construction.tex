@@ -458,10 +458,12 @@ modular curve involved. Pairing its regulator with the CM algebraic class gives 
 Theorem~\ref{thm:conditional} requires. Pairing it with the torus gives the Mahler measure $m(k-\varphi)=\log k-\sum_{n\ge1}C_n/(6n\,k^{6n})$, the
 level-one analogue of the families $f_2,f_3,f_4$ that Samart evaluated at CM points as $r_1L'(g,0)+r_2L'(\chi,-1)$ by Eisenstein--Kronecker lattice sums.
 
-\textbf{The obstruction found.} $\varphi$ is \emph{not} tempered. The facet $\mathrm{conv}(e_1,e_2,(-1,-1,-3))$ has the interior lattice point $(0,0,-1)$,
-and on it $\varphi$ restricts to $X+Y+\frac1{XY}$, which defines a genus-one curve. Putting a coefficient $c$ at the interior point makes the facet curve
-nodal for $c=-3$, but it changes the period sequence: $\mathrm{CT}\bigl((\varphi+c/z)^m\bigr)=1,0,2c,0,6c^2,0,20c^3+120,\dots$ (e.g.\ $1,6,54,660,10710,\dots$ for $c=3$).
-So the open task is a \emph{tempered} Laurent polynomial with period sequence $C_n$, presumably a mutation of $\varphi$.
+\textbf{Temperedness (corrected).} An earlier version of this section said that $\varphi$ is not tempered. That was wrong. The facet $\mathrm{conv}(e_1,e_2,(-1,-1,-3))$ has the interior point
+$(0,0,-1)$, and its face polynomial $X+Y+\frac1{XY}$ defines the genus-one curve $C_F\colon X^2Y+XY^2+1=0$. But the monomial map $u=X^2Y$, $v=XY^2$ (a $3{:}1$ isogeny of tori) sends $C_F$ onto the line
+$u+v+1=0$, and $\{u,v\}=\{X^2Y,XY^2\}=3\{X,Y\}$ modulo torsion. On the line, $\{u,v\}=\{u,-1-u\}$ is torsion by the Steinberg relation $\{-u,1+u\}=0$.
+Hence $\{X,Y\}|_{C_F}$ is torsion in $K_2(\Q(C_F))$. (Consistently, $m(X^2Y+XY^2+1)=m(1+u+v)=L'(\chi_{-3},-1)=0.32306594\ldots$, which comes from Jensen boundary terms, as for Smyth's $m(1+x+y)$.)
+The other facets are unit triangles (lines) and the edges are binomials with coefficients $1,1$. So $\varphi$ is reflexive \emph{and} tempered, and the Doran--Kerr construction applies to it directly.
+The model B$_1$ below describes the same open K3 surfaces (adjoining $w=(xyz)^{1/3}$ turns $f$ into $h^3$ with $h$ equivalent to $\varphi$), and its coordinate symbol is $3\{x,y,z\}$ of the $\varphi$-model.
 At the four CM points with $j>0$ ($d=8,12,16,28$), $m(k-\varphi)$ was computed to $60$ digits. Integer-relation searches against $L'(\chi,-1)$ and
 crude weight-$3$ lattice sums found nothing, which is inconclusive: the lattice sums had only $15$ digits and the weight-$3$ forms were guesses.
 
@@ -476,8 +478,8 @@ our family is $(N,d)=(1,2)$, matching the Fano threefold $V_1$ of index $2$ and 
 B_1:\qquad f=\frac{(xy+yz+zx+1)^3}{xyz},\qquad \mathrm{CT}(f^{2n})=\frac{(6n)!}{(3n)!\,n!^3}=C_n,\quad \mathrm{CT}(f^{2n+1})=0,
 \]
 (coefficient of $(xyz)^{2n}$ in $(xy+yz+zx+1)^{6n}$), with modular datum $E_4^{1/2}(2\tau)$. That paper's Eisenstein--Kronecker theorem for Mahler measures explicitly excludes $B_1$ and $V_2$,
-the level-one cases. Unlike $\varphi$, $f$ is tempered: each facet polynomial is the cube of a unit-triangle polynomial such as $(xy+yz+zx)^3$ or $(1+xy+yz)^3$, whose curve is a line,
-and the edge polynomials are binomial cubes. So the Doran--Kerr symbol $\{x,y,z\}$ on $\{f=\lambda\}$ is the natural candidate for $\mathcal X_1$.
+the level-one cases. Its facet polynomials are cubes of unit-triangle polynomials. They are non-reduced, so after resolution the boundary curve $C_F$ of the $\varphi$-model reappears; the two models
+give the same symbol up to the factor $3$ (see the corrected temperedness paragraph above).
 
 For $\lambda^2=j(\tau_0)>4096$, $m(\lambda-f)=\log\lambda-\sum_{n\ge1}C_n/(2n\,j^n)$, and PSLQ at $40$ digits (tolerance $10^{-30}$; \texttt{scripts/level1\_mahler\_B1.py found}) gives, with $g_d$ the weight-three theta series
 $\frac12\sum_{\alpha\in\mathcal O_{-d}}\alpha^2q^{N\alpha}$ of the order of discriminant $-d$, and its levels fixed by the functional equation,
@@ -530,23 +532,38 @@ $h_1\,dq/q=F_0\,dt/t$ along the $(1,1)$-direction. By Proposition~\ref{prop:Sodd
 constant term $a_0=1$ (a term $c_0|\tau|^2/y$ would violate $T$-invariance).
 \end{proof}
 
-\begin{theorem}[conditional on two geometric inputs]\label{thm:B1}
-Assume (A) $\xi$ extends to a class on the compactified, descended B$_1$ family over $S$, and (B) there is an algebraic correspondence identifying the transcendental motive of
-that family with $\mathrm{Sym}^2h^1$ of the elliptic family $E_\rho$ (with its descent), compatibly with the CM endomorphism at $\tau_0$. Then $\mathcal X_1:=r\,\xi$, for a suitable
-$r\in\Q^\times$, satisfies Conjecture~\ref{lem:open}. Hence Theorem~\ref{thm:conditional} gives the eleven level-one congruences, Chudnovsky's included, for $p>200$ not dividing the
-denominator of $c$.
+\begin{theorem}[conditional]\label{thm:B1}
+Run the argument of the manuscript on the K3 family $\mathcal Y_t=\{\varphi=\lambda\}$, $\lambda^{-6}=t$, with the class $\xi=\{x,y,z\}$ (which descends to the $t$-line via
+$(x,y,z)\mapsto(\zeta x,\zeta y,\zeta z)$, $\zeta^6=1$) in place of $\mathcal X$, and with the CM pairing replaced by the pairing with an algebraic class $Z$ on the CM fibre $\mathcal Y_{t_0}$.
+Assume:
+\begin{itemize}
+\item[(A)] the Doran--Kerr extension of $\{x,y,z\}$ to $H^3_{\mathcal M}(\tilde{\mathcal Y}_t,\Q(3))$ for the reflexive, tempered $\varphi$ (their construction for reflexive tempered Laurent polynomials, applied to this family);
+\item[(C)] the crystalline comparison at the point of maximal unipotent monodromy: the Frobenius matrix of $H^2_{\rm tr}$ of the family, in the frame $e_0=[\omega_t],e_1,e_2$, is $\Delta=\mathrm{diag}(1,p,p^2)$ at $t=0$ (the K3 analogue of the Tate-curve step in \texttt{prop:crys}).
+\end{itemize}
+Then the eleven level-one congruences, Chudnovsky's included, hold for $p>200$ not dividing the denominator of $c$, with $c$ given by Theorem~\ref{thm:closed} as a rational number.
 \end{theorem}
-\begin{proof}
-By Propositions~\ref{prop:B1dR} and~\ref{prop:uniqHodge}, $r\xi$ has de Rham realization $\frac1{120}e_0\,dt/t$ and real-analytic realization $\mathcal R(h_1)$. The syntomic identification
-(Proposition~\texttt{prop:syn} of the manuscript) uses only the de Rham realization and Lemma~\texttt{lem:nohor}, so it applies to $r\xi$ unchanged.
+\begin{proof}[Sketch]
+\emph{Frobenius matrix and weighted truncation} (manuscript Sections 3--4): they use only the series $G(v,t)$, which are the periods of $\mathcal Y_t$, together with (C).
+\emph{CM line}: at a CM point the Picard rank jumps from $19$ to $20$. The projection of a new algebraic class $Z$ to the transcendental part is a rational $(1,1)$-vector, hence spans the
+unique rational $(1,1)$-direction, which is the line of $b_0\propto(B,A,0)$ (the Hodge filtration is that of $\mathrm{Sym}^2$, since the Picard--Fuchs operator is $D_0$). Galois acts on $Z$
+through a quadratic character, so crystalline Frobenius acts on the line by $\pm p$; this replaces \texttt{lem:CMline}.
+\emph{Syntomic class}: Proposition~\texttt{prop:syn} uses only the de Rham realization, which for the $\varphi$-model is $-\frac16[\omega_t]\,dt/t$ (the proof of Proposition~\ref{prop:B1dR} with
+$m(\lambda-\varphi)=\log\lambda-\sum C_n/(6n\lambda^{6n})$ and $d\lambda/\lambda=-\frac16dt/t$), and Lemma~\texttt{lem:nohor}.
+\emph{Global comparison}: $\beta=\pi_*(\xi_{t_0}\cdot Z)\in H^1_{\mathcal M}(H,\Q(2))$, where $H$ is the field of definition of $Z$. Its complex regulators are $\pm\langle\mathrm{reg}\,\xi,Z\rangle$, a rational multiple of
+$\mathcal R(h_1)(\tau_0)\cdot\kappa$ by Proposition~\ref{prop:uniqHodge}, with the Galois bookkeeping of Proposition~\ref{prop:Sodd}. Borel's theorem then gives $\beta=m\,c_H$ with $m\in\Q$, and the
+finite endpoint is unchanged.
 \end{proof}
 
-\begin{remark}[status of (A) and (B), and the numerical check]
-For (A), $f$ is tempered (Section~\ref{sec:DK}), which is the Doran--Kerr condition for $\{x,y,z\}$ to have trivial residues along the toric boundary. Its Newton polytope is $3\Delta-(1,1,1)$ with
-$\Delta$ the tetrahedron of $xy+yz+zx+1$, which is not reflexive, so the compactification needs the resolution of the cubed facets; this has not been carried out.
-(B) is a Shioda--Inose-type statement for a one-parameter family of Picard rank $19$; it holds over $\C$ at the level of Hodge structures by the shared Picard--Fuchs operator, but its
-motivic form has not been checked. The B$_1$ Mahler measures of Section~\ref{sec:DK} are the torus pairings of the same section. That their Dirichlet parts are the simple multiples
-$\frac{15}2,10,\frac{15}2$ of $\frac{\sqrt{|d_K|}}\pi X(\tau_0)$ is the numerical check of Proposition~\ref{prop:uniqHodge} at the CM points.
+\begin{remark}[what (B) was, and why it is no longer needed]
+The earlier version required a motivic Shioda--Inose identification of the K3 family with $\mathrm{Sym}^2h^1(E_\rho)$ in order to transport $\xi$ to $E\times E$. Running the argument on the
+K3 surface itself avoids it. The algebraic class $Z$ plays the role of the graph of the CM endomorphism, and every step of the manuscript that used $E$ uses only the
+rank-three local system, its Hodge filtration and its Frobenius structure, all of which are determined by the K3 family.
 \end{remark}
 
+\begin{remark}[remaining verifications]
+(A) requires checking that the hypotheses of the Doran--Kerr extension theorem (reflexive $\Delta$, tempered $\varphi$, $\Delta$-regularity of the generic fibre) hold for
+$\varphi=x+y+z+\frac1{xyz^3}$, and that the extension is compatible with the descent by $\mu_6$. (C) is the standard statement that the Frobenius structure at a MUM point is
+$\mathrm{diag}(1,p,p^2)$ in the Frobenius frame; for rank three there is no $\zeta_p(3)$ correction. The integrality of the model at $p>200$, and the definition of $Z$ over $H$ with the
+character $\chi$, also need to be written out. The B$_1$ Mahler measures (Section~\ref{sec:DK}) check Proposition~\ref{prop:uniqHodge} numerically for the torus pairing.
+\end{remark}
 \end{document}
