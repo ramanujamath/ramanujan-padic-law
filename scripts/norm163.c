@@ -58,9 +58,22 @@ static int NV;   /* n + g */
 static int FIXED[MAXV];   /* coordinates held at their start value (env FIXIDX) */
 static int ABANDON_IT = 1000; static Q ABANDON_F = 1e-18Q;
 
-static double G0TARGET = 0; static int HAVE_G0 = 0;   /* optional constraint G(w0) = target (env G0VAL, unscaled) */
+static double G0TARGET = 0; static int HAVE_G0 = 0; static double RELCOEF = 0, RELW = 1; static int HAVE_BW3 = 0; static double BW3T = 0, BW3W = 1;   /* optional constraint G(w0) = target (env G0VAL, unscaled) */
 static int F_d(const double *v, double *r) {
     int m = resid_d(v, v + P.n, r);
+    if (HAVE_BW3) {                                  /* B(msign m sqrt(-3)) = target  (W = 3; d = 19, 43, 67) */
+        double y = (double)P.ETA0;                   /* sigma* = i msign y */
+        double complex sig = I * (double)P.msign * y, acc = 1;  /* Horner, monic */
+        for (int j = P.n - 1; j >= 0; j--) { double complex c = v[j]; if ((P.n - j) % 2) c *= I; acc = acc * sig + c; }
+        r[m++] = BW3W * (creal(acc) - BW3T); r[m++] = BW3W * cimag(acc);
+    }
+    if (RELCOEF != 0) {                              /* B(0) = 9 p G(w0)  (d = 19, 43, 67), scaled form */
+        double om = (double)P.OM, val = 1, pw = 1;
+        for (int i = 0; i < P.g; i++) pw *= om; val = pw;
+        pw = 1; for (int i = 0; i < P.g; i++) { val += v[P.n + i] * pw; pw *= om; }
+        double x0 = v[0]; if (P.n % 2) x0 /= sqrt(3.0);   /* unscaled beta_0 phase factor */
+        r[m++] = RELW * (fabs(x0) - RELCOEF * fabs(val));
+    }
     if (HAVE_G0) {                                   /* scaled: G(W = w0) = sum y_i om^i + om^g, om = -1 */
         double om = (double)P.OM, val = 1, pw = 1;
         for (int i = 0; i < P.g; i++) pw *= om; val = pw;
@@ -347,6 +360,16 @@ int main(int argc, char **argv) {
     P.rho = rho; P.OM = (Q)w0 / (rho * rho); P.ETA0 = sqrtq(3.0Q) * (Q)m / rho;
     P.R3 = sqrtq(108.0Q) / (rho * rho * rho); P.F1 = 3.0Q / (rho * rho); P.F0 = 9.0Q / (rho * rho * rho * rho);
     int RED = getenv("REDUCED") != NULL; setup_reduced();
+    if (getenv("BW3")) {    /* unscaled value of B at s = msign m sqrt(-3) */
+        HAVE_BW3 = 1; BW3T = atof(getenv("BW3")) / pow((double)rho, P.n);
+        if (getenv("BW3W")) BW3W = atof(getenv("BW3W"));
+        printf("constraint B(msign m sqrt-3) = %s (scaled %.6e)\n", getenv("BW3"), BW3T);
+    }
+    if (getenv("RELP")) {   /* B(0) = 9 p |G(w0)|: in scaled units x0 = 9 p rho^(2g-n) Gs */
+        RELCOEF = 9.0 * atof(getenv("RELP")) * pow((double)rho, 2 * P.g - P.n);
+        if (getenv("RELW")) RELW = atof(getenv("RELW"));
+        printf("relation B(0) = 9 p G(w0): scaled coefficient %.6f\n", RELCOEF);
+    }
     if (getenv("G0VAL")) { HAVE_G0 = 1; G0TARGET = atof(getenv("G0VAL")) / pow((double)rho, 2 * P.g); }
     if (getenv("FIXIDX")) { char *s0 = strdup(getenv("FIXIDX")), *tok = strtok(s0, ","); while (tok) { FIXED[atoi(tok)] = 1; tok = strtok(NULL, ","); } }
     printf("d=%d k=%d n=%d g=%d msign=%d w0=%ld m=%ld unknowns=%d reduced=%d free=%d\n", P.d, P.k, P.n, P.g, P.msign, w0, m, NV, RED, NFREE);

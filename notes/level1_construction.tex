@@ -1294,9 +1294,14 @@ Three observations at $d=19,43,67$ constrain the search:
 \begin{itemize}
 \item every root of $B$ is purely imaginary, $s=\pm iy$ with $0<y<\sqrt{|w_0|}$, and the signs alternate in order of $y$;
 \item the roots of $G$ are real, at $t\in(-|w_0|,0)$;
-\item $B(0)=21^3$ and $3^8\cdot31^3$, and $G(w_0)=-3\cdot7^2$ and $3^6\cdot31^2$, where $j-1728=-(2^33^3p)^2d$ with $p=7,31$.
+\item with $q=\sqrt{(1728-j)/(2^63^6d)}=1,21,217$ and $f=3q/m=1,7,31$ (for $d=19,43,67$; $m^2=(3-w_0)/3$):
+ $B(0)=3^af^3$ and $G(w_0)=\pm3^{a-2}f^2$ with $a=2,3,8$. In particular $B(0)=9f\,|G(w_0)|$ in all three cases;
+\item $B(\mathrm{sign}\cdot m\sqrt{-3})=(-1)^{g+1}2^{3g(g+1)/2}3^k$, the value of $B$ at the point $W=3$: $-3^2$, $2^33^5$, $-2^93^8$.
 \end{itemize}
-For $d=163$, $p=7\cdot11\cdot19\cdot127$.
+For $d=163$: $q=7\cdot11\cdot19\cdot127$, $m=231$, $f=2413=19\cdot127$.
+Imposing $B(0)=9f\,G(w_0)$ alone makes the $d=67$ search hit on the first start (otherwise about $1$ in $350$).
+At $d=163$ it gave no genuine solution in about $10^5$ starts, nor did $B(0)=3^af^3$, $G(w_0)=3^{a-2}f^2$ for $a=44,\dots,57$ ($5\cdot10^3$--$5\cdot10^4$ starts each; \texttt{scripts/norm163.c}).
+The predicted $B(\pm m\sqrt{-3})=-2^{63}3^{20}$ could not be met at all (residual $\ge4\cdot10^{-4}$), so one of these extrapolations fails at $d=163$.
 The obstacle is numerical: random starts converge to near-solutions whose residual is of the size of $e^{-\pi\sqrt d}$. At $d=67$ the residuals are $10^{-11}$--$10^{-9}$ against $7\cdot10^{-12}$, and the genuine solution appeared at start $3340$. At $d=163$ the near-solutions sit at about $10^{-20}$ (refined at $80$ digits), below double precision, and $112$ starts gave only these (\texttt{scripts/hesse\_norm\_163.py}, \texttt{scripts/hesse\_norm\_roots.py}).
 \end{remark}
 In this search every other splitting of $D$ (mixed multiplicities $D=c\,tF_eG_1G_2^2G_3^3$) gives only near-solutions with residual $10^{-11}$--$10^{-9}$, close to $e^{-\pi\sqrt{67}}\approx 7\cdot10^{-12}$; these are not genuine (at $100$ digits they stall at the same residual).
