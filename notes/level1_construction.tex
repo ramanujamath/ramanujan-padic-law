@@ -1302,6 +1302,13 @@ For $d=163$: $q=7\cdot11\cdot19\cdot127$, $m=231$, $f=2413=19\cdot127$.
 Imposing $B(0)=9f\,G(w_0)$ alone makes the $d=67$ search hit on the first start (otherwise about $1$ in $350$).
 At $d=163$ it gave no genuine solution in about $10^5$ starts, nor did $B(0)=3^af^3$, $G(w_0)=3^{a-2}f^2$ for $a=44,\dots,57$ ($5\cdot10^3$--$5\cdot10^4$ starts each; \texttt{scripts/norm163.c}).
 The predicted $B(\pm m\sqrt{-3})=-2^{63}3^{20}$ could not be met at all (residual $\ge4\cdot10^{-4}$), so one of these extrapolations fails at $d=163$.
+
+Two further findings at $d=163$.
+\begin{itemize}
+\item Quadruple precision cannot separate the genuine solution from the near-solutions here. Candidates that look like $10^{-12}$ in \texttt{\_\_float128} refine at $50$--$100$ digits to $10^{-17}$--$10^{-26}$ and stall there, because the Jacobian has condition number about $10^{27}$. Its singular values run from $3.6$ down to $5.6\cdot10^{-27}$, with about seven below $10^{-16}$, so the near-solutions lie on a nearly flat valley of dimension about $7$.
+All $6077$ pure-cube candidates were refined at high precision (\texttt{scripts/refine163\_worker.py}), and all are near-solutions (best $1.2\cdot10^{-26}$). They come from the run with the relation $B(0)=9f\,G(w_0)$ imposed (about $3.3\cdot10^5$ starts) and from the scan $B(0)=3^af^3$, $G(w_0)=3^{a-2}f^2$ for $a=42,\dots,58$ ($5\cdot10^3$--$2\cdot10^4$ starts each). Basin hopping along the valley did not improve on this.
+\item The other splittings $D=c\,tF_eG_1G_2^2G_3^3$, with $c$ and $\kappa$ free, were screened with \texttt{scripts/norm\_mixed.c}. This covered $32$ of the $105$ splittings ($e=2$, $\deg G_3\ge2$; $8$ minutes each, $4\cdot10^5$ starts in all). For six of them ($(g_1,g_2,g_3)=(3,0,5),(1,1,5),(6,0,4)$, both signs) the best $25$ candidates of each were refined at high precision; all are near-solutions (best $2.4\cdot10^{-22}$).
+\end{itemize}
 The obstacle is numerical: random starts converge to near-solutions whose residual is of the size of $e^{-\pi\sqrt d}$. At $d=67$ the residuals are $10^{-11}$--$10^{-9}$ against $7\cdot10^{-12}$, and the genuine solution appeared at start $3340$. At $d=163$ the near-solutions sit at about $10^{-20}$ (refined at $80$ digits), below double precision, and $112$ starts gave only these (\texttt{scripts/hesse\_norm\_163.py}, \texttt{scripts/hesse\_norm\_roots.py}).
 \end{remark}
 In this search every other splitting of $D$ (mixed multiplicities $D=c\,tF_eG_1G_2^2G_3^3$) gives only near-solutions with residual $10^{-11}$--$10^{-9}$, close to $e^{-\pi\sqrt{67}}\approx 7\cdot10^{-12}$; these are not genuine (at $100$ digits they stall at the same residual).
