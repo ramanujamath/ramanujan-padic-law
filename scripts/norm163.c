@@ -425,6 +425,12 @@ int main(int argc, char **argv) {
         Q fq = refine_q(vq, 40);
         char buf[64]; quadmath_snprintf(buf, sizeof buf, "%.3Qe", fq);
         printf("  cand start %lld mode %d: double %.2e -> quad %s\n", st, mode, f, buf); fflush(stdout);
+        if (getenv("DUMP") && fq < (Q)atof(getenv("DUMPTOL") ? getenv("DUMPTOL") : "1e-12")) {
+            FILE *fd = fopen(getenv("DUMP"), "a");
+            if (fd) { fprintf(fd, "%lld %s", st, buf);
+                for (int a = 0; a < NV; a++) { char b2[64]; quadmath_snprintf(b2, sizeof b2, "%.32Qe", vq[a]); fprintf(fd, " %s", b2); }
+                fprintf(fd, "\n"); fclose(fd); }
+        }
         if (fq < 1e-27Q) {
             printf("HIT start %lld\n", st);
             /* unscaled: beta_j = x_j rho^{n-j} / sqrt3^{(n-j)%2};  g_i = y_i rho^{2(g-i)} */
