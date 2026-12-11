@@ -65,6 +65,21 @@ def refine(f, J, x0, dps=int(os.environ.get('DPS', '50')), iters=60):
     return x, n1
 
 
+def structured(x, n, g, tol=2e-2):
+    """Genuine sections (d = 19, 43, 67): every root of B is i*y with |y| < 1 (scaled), and every root
+    of G (in W/rho^2) is real in (-1, 0).  Near-solutions violate this."""
+    mp.mp.dps = 30
+    co = [mp.mpc(1)] + [mp.mpc(x[j]) * (1j if (n - j) % 2 else 1) for j in reversed(range(n))]
+    try:
+        rB = mp.polyroots(co, maxsteps=300, extraprec=100)
+        rG = mp.polyroots([mp.mpf(1)] + [x[n + i] for i in reversed(range(g))], maxsteps=300, extraprec=100) if g else []
+    except Exception:
+        return True
+    okB = all(abs(r.real) < tol and abs(r.imag) < 1 + tol for r in rB)
+    okG = all(abs(mp.im(r)) < tol and -1 - tol < mp.re(r) < tol for r in rG)
+    return okB and okG
+
+
 def main():
     path = sys.argv[1]; d = int(sys.argv[2]) if len(sys.argv) > 2 else 163; msign = int(sys.argv[3]) if len(sys.argv) > 3 else -1
     t0 = time.time()
@@ -76,6 +91,8 @@ def main():
         for line in lines[done:]:
             parts = line.split(); st, fq = parts[0], parts[1]
             x0 = [mp.mpf(v) for v in parts[2:]]
+            if os.environ.get('STRUCT') and not structured(x0, n, g):
+                print(f'skip {st} (roots not genuine-shaped)', flush=True); continue
             t1 = time.time()
             x, res = refine(f, J, x0)
             print(f'cand start {st} quad {fq} -> 80-digit {mp.nstr(res, 3)} ({time.time()-t1:.0f}s)', flush=True)

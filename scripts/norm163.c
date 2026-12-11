@@ -220,6 +220,33 @@ static int F_red(const double *fr, double *r) {
     return F_d(v, r);
 }
 
+/* ---- Root parametrisation (ROOTPARAM=1): genuine sections at d = 19, 43, 67 have
+   B(sigma) = prod (sigma - i s_j y_j), 0 < y_1 < ... < y_n < 1 with alternating signs s_1 = -msign,
+   and G with real roots W in (om, 0).  Unconstrained parameters p -> (y, u):
+   y_j = sum_{i<=j} e^{p_i} / sum_{i<=n} e^{p_i}   (strictly increasing, y_n < 1 via an extra weight e^{p_extra}),
+   u_i = 1/(1+e^{-q_i}),  W_i = om*(1-u_i). */
+static int NPR;   /* n + 1 + g */
+static void roots_to_x(const double *p, double *v) {
+    int n = P.n, g = P.g;
+    double w[MAXV], tot = 0;
+    for (int j = 0; j <= n; j++) { w[j] = exp(fmin(p[j], 50)); tot += w[j]; }
+    double complex c[MAXD]; c[0] = 1; int dc = 0; double acc = 0;
+    for (int j = 0; j < n; j++) {
+        acc += w[j]; double y = acc / tot;
+        double sg = (j % 2 ? -1 : 1) * (-P.msign);
+        double complex root = I * sg * y;
+        c[dc + 1] = 0; for (int i = dc + 1; i >= 1; i--) c[i] = c[i - 1] - root * c[i]; c[0] = -root * c[0]; dc++;
+    }
+    for (int j = 0; j < n; j++) { double complex t = c[j]; if ((n - j) % 2) t /= I; v[j] = creal(t); }
+    double cg[MAXD]; cg[0] = 1; int dg = 0;
+    for (int i = 0; i < g; i++) {
+        double u = 1.0 / (1.0 + exp(-p[n + 1 + i])); double root = (double)P.OM * (1 - u);
+        cg[dg + 1] = 0; for (int a = dg + 1; a >= 1; a--) cg[a] = cg[a - 1] - root * cg[a]; cg[0] = -root * cg[0]; dg++;
+    }
+    for (int i = 0; i < g; i++) v[n + i] = cg[i];
+}
+static int F_root(const double *p, double *r) { double v[MAXV]; roots_to_x(p, v); return F_d(v, r); }
+
 /* Levenberg-Marquardt in double, forward-difference Jacobian */
 static double lm_gen(int (*FF)(const double *, double *), int NVv, double *v, int maxit) {
     double r[MAXR], r2[MAXR], J[MAXR * MAXV], A[MAXV * MAXV], gr[MAXV], v2[MAXV];
@@ -321,7 +348,7 @@ static void random_start(double *v, int mode) {
         qsort(yv, n, sizeof(double), cmpd);
         double complex c[MAXD]; c[0] = 1; int dc = 0;
         for (int j = 0; j < n; j++) {
-            double sg = (j % 2 ? 1 : -1) * (-P.msign);   /* first sign = -msign */
+            double sg = (j % 2 ? -1 : 1) * (-P.msign);   /* first sign = -msign */
             double complex root = I * sg * yv[j];
             c[dc + 1] = 0;
             for (int i = dc + 1; i >= 1; i--) c[i] = c[i - 1] - root * c[i];
@@ -399,6 +426,22 @@ int main(int argc, char **argv) {
     for (long long st = 0; st < maxst; st++) {
         int mode = getenv("ONLYMODE") ? atoi(getenv("ONLYMODE")) : (int)(st % 3);
         random_start(v, mode);
+        if (getenv("ROOTPARAM")) {
+            NPR = P.n + 1 + P.g; double pr[MAXV];
+            for (int a = 0; a < NPR; a++) pr[a] = nrand() * (getenv("RPSCALE") ? atof(getenv("RPSCALE")) : 1.0);
+            pr[P.n] -= 1.0 + 2 * urand();        /* weight of the gap y_n .. 1: small */
+            double fr = lm_gen(F_root, NPR, pr, 600);
+            roots_to_x(pr, v);
+            double rr[MAXR]; int mm = F_d(v, rr); double f = norm_d(rr, mm);
+            if (f < best) best = f;
+            time_t now = time(NULL);
+            if (now - last >= 60) { printf("  [%lds] starts %lld, best %.2e, candidates %lld\n", (long)(now - t0), st + 1, best, ncand); fflush(stdout); last = now; }
+            (void)fr;
+            if (!(f < ctol)) continue;
+            /* polish in coefficient space (structure kept approximately), then the usual candidate path */
+            f = lm_d(v, 200);
+            goto candidate;
+        }
         if (getenv("TRUEV")) {          /* testing: overwrite part of the start with true (unscaled) values */
             static double tv[MAXV]; static int init = 0;
             if (!init) { char *s0 = strdup(getenv("TRUEV")), *tok = strtok(s0, ",");
@@ -420,6 +463,7 @@ int main(int argc, char **argv) {
         time_t now = time(NULL);
         if (now - last >= 60) { printf("  [%lds] starts %lld, best %.2e, candidates %lld\n", (long)(now - t0), st + 1, best, ncand); fflush(stdout); last = now; }
         if (!(f < ctol)) continue;
+        candidate:
         ncand++;
         Q vq[MAXV]; for (int a = 0; a < NV; a++) vq[a] = v[a];
         Q fq = refine_q(vq, 40);
