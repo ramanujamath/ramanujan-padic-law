@@ -55,9 +55,20 @@ static struct {
 #include "norm_resid.h"
 
 static int NV;   /* n + g */
+static int FIXED[MAXV];   /* coordinates held at their start value (env FIXIDX) */
 static int ABANDON_IT = 1000; static Q ABANDON_F = 1e-18Q;
 
-static int F_d(const double *v, double *r) { return resid_d(v, v + P.n, r); }
+static double G0TARGET = 0; static int HAVE_G0 = 0;   /* optional constraint G(w0) = target (env G0VAL, unscaled) */
+static int F_d(const double *v, double *r) {
+    int m = resid_d(v, v + P.n, r);
+    if (HAVE_G0) {                                   /* scaled: G(W = w0) = sum y_i om^i + om^g, om = -1 */
+        double om = (double)P.OM, val = 1, pw = 1;
+        for (int i = 0; i < P.g; i++) pw *= om; val = pw;
+        pw = 1; for (int i = 0; i < P.g; i++) { val += v[P.n + i] * pw; pw *= om; }
+        r[m++] = (val - G0TARGET);
+    }
+    return m;
+}
 static int F_q(const Q *v, Q *r) { return resid_q(v, v + P.n, r); }
 
 static double norm_d(const double *r, int m) { double s = 0; for (int i = 0; i < m; i++) s += r[i] * r[i]; return sqrt(s); }
@@ -97,31 +108,132 @@ static int gauss_q(Q *A, Q *b, int n) {
     return 1;
 }
 
-/* Levenberg-Marquardt in double, forward-difference Jacobian */
-static double lm_d(double *v, int maxit) {
-    double r[MAXR], r2[MAXR], J[MAXR * MAXV], A[MAXV * MAXV], gr[MAXV], v2[MAXV];
-    int m = F_d(v, r); double f = norm_d(r, m), lam = 1e-3;
-    for (int it = 0; it < maxit; it++) {
-        for (int j = 0; j < NV; j++) {
-            double h = 1e-7 * fmax(1.0, fabs(v[j])), s = v[j];
-            v[j] = s + h; F_d(v, r2); v[j] = s;
-            for (int i = 0; i < m; i++) J[i * NV + j] = (r2[i] - r[i]) / h;
+/* ---- Reduced system (top-down elimination) ----
+   For D = 3n, 3n-1, ..., 2n+1 the coefficient equation at degree D (odd D always; even D only if D >= 2k)
+   is affine in b_{D-1-2n} once the higher b's and G are known.  Those b's are eliminated; the free
+   unknowns are the other b's and all of G.  d = 43: 1 free, d = 67: 3 free, d = 163: 11 free. */
+static int NFREE, FREEIDX[MAXV], DETIDX[MAXV], DETDEG[MAXV], NDET;
+
+static void setup_reduced(void) {
+    int n = P.n, k = P.k; NFREE = 0; NDET = 0;
+    const char *plan = getenv("PLAN");     /* "D:idx,D:idx,..." from the symbolic analysis (top-down) */
+    if (plan) {
+        int isdet2[MAXV] = {0}; char *s0 = strdup(plan), *tok = strtok(s0, ",");
+        while (tok) { int D, i; if (sscanf(tok, "%d:%d", &D, &i) == 2) { DETDEG[NDET] = D; DETIDX[NDET] = i; isdet2[i] = 1; NDET++; } tok = strtok(NULL, ","); }
+        for (int j = 0; j < NV; j++) if (!isdet2[j]) FREEIDX[NFREE++] = j;
+        return;
+    }
+    int isdet[MAXV] = {0};
+    for (int D = 3 * n; D >= 2 * n + 1; D--) {
+        int i = D - 1 - 2 * n;
+        if ((D % 2) || D >= 2 * k) { isdet[i] = 1; DETIDX[NDET] = i; DETDEG[NDET] = D; NDET++; }
+    }
+    for (int j = 0; j < n; j++) if (!isdet[j]) FREEIDX[NFREE++] = j;
+    for (int i = 0; i < P.g; i++) FREEIDX[NFREE++] = n + i;
+}
+
+/* coefficient residual at degree D for full vector v (double), given precomputed G-polys */
+typedef struct { double complex Dp[MAXD], WG[MAXD]; int dDp, dWG; } GPre;
+
+static void gpre(const double *y, GPre *gp) {
+    int g = P.g; double complex Wp[3] = {(double)P.OM, 0, -1}, G[MAXD], T[MAXD], G3[MAXD], F[MAXD];
+    int dG = 0; G[0] = 1;
+    for (int i = g - 1; i >= 0; i--) { pmul_d(G, dG, Wp, 2, T); dG += 2; for (int j = 0; j <= dG; j++) G[j] = T[j]; G[0] += y[i]; }
+    pmul_d(G, dG, G, dG, T); pmul_d(T, 2 * dG, G, dG, G3);
+    pmul_d(Wp, 2, Wp, 2, F); F[0] += (double)P.F1 * Wp[0] + (double)P.F0; F[2] += (double)P.F1 * Wp[2];
+    pmul_d(F, 4, G3, 3 * dG, T); gp->dDp = 4 + 3 * dG + 2;
+    gp->Dp[0] = 0; gp->Dp[1] = 0; for (int j = 2; j <= gp->dDp; j++) gp->Dp[j] = -T[j - 2];
+    pmul_d(Wp, 2, G, dG, gp->WG); gp->dWG = dG + 2;
+}
+
+static double complex coefD(const double complex *B, const GPre *gp, int D) {
+    int n = P.n;
+    double complex e0 = (double)P.msign * (double)P.ETA0 * I, kap = -2.0 * P.msign * I;
+    double complex b3a = 0, b3b = 0;
+    for (int a = 0; a <= n; a++) for (int b = 0; b <= n; b++) {
+        int c1 = D - 1 - a - b, c2 = D - a - b;
+        if (c1 >= 0 && c1 <= n) b3a += B[a] * B[b] * B[c1];
+        if (c2 >= 0 && c2 <= n) b3b += B[a] * B[b] * B[c2];
+    }
+    double complex psi = kap * (b3a + e0 * b3b);
+    if (D % 2 == 0) return psi - (D == 2 * P.k ? (double)P.R3 : 0.0);
+    int mm = D - 1; double complex wgl = 0;
+    for (int j = 0; j <= 2 * n; j++) {
+        int t = mm - j; if (t < 0 || t > gp->dWG) continue;
+        double complex Lj = 0;
+        for (int a = 0; a <= n; a++) { int b = j - a; if (b < 0 || b > n) continue; Lj += B[a] * B[b] * ((b % 2) ? -1.0 : 1.0); }
+        wgl += gp->WG[t] * Lj;
+    }
+    double complex dp = mm <= gp->dDp ? gp->Dp[mm] : 0;
+    return psi - I * (dp - 3.0 * wgl);
+}
+
+/* free -> full vector (x[0..n-1], y[0..g-1]); returns 0 if a pivot vanishes */
+static int complete(const double *fr, double *v) {
+    int n = P.n;
+    for (int a = 0; a < NV; a++) v[a] = 0;
+    for (int a = 0; a < NFREE; a++) v[FREEIDX[a]] = fr[a];
+    GPre gp; gpre(v + n, &gp);
+    double complex B[MAXD];
+    for (int j = 0; j < n; j++) { double complex c = v[j]; if ((n - j) % 2) c *= I; B[j] = c; }
+    B[n] = 1;
+    for (int t = 0; t < NDET; t++) {
+        int i = DETIDX[t], D = DETDEG[t];
+        double complex c0, c1;
+        if (i >= n) {                               /* a coefficient of G */
+            v[i] = 0; gpre(v + n, &gp); c0 = coefD(B, &gp, D);
+            v[i] = 1; gpre(v + n, &gp); c1 = coefD(B, &gp, D);
+            double complex sl = c1 - c0; double val;
+            if (fabs(creal(sl)) >= fabs(cimag(sl))) { if (creal(sl) == 0) return 0; val = -creal(c0) / creal(sl); }
+            else val = -cimag(c0) / cimag(sl);
+            v[i] = val; gpre(v + n, &gp); continue;
         }
-        for (int a = 0; a < NV; a++) {
-            double s = 0; for (int i = 0; i < m; i++) s += J[i * NV + a] * r[i]; gr[a] = -s;
-            for (int b = 0; b <= a; b++) { double t = 0; for (int i = 0; i < m; i++) t += J[i * NV + a] * J[i * NV + b]; A[a * NV + b] = A[b * NV + a] = t; }
+        double complex ph = ((n - i) % 2) ? I : 1.0;
+        B[i] = 0; c0 = coefD(B, &gp, D);
+        B[i] = ph; c1 = coefD(B, &gp, D);
+        double complex sl = c1 - c0;
+        if (getenv("CHECKVEC")) printf("   D=%d i=%d c0=%.4e%+.4ei sl=%.4e%+.4ei\n", D, i, creal(c0), cimag(c0), creal(sl), cimag(sl));
+        double val;
+        if (fabs(creal(sl)) >= fabs(cimag(sl))) { if (creal(sl) == 0) return 0; val = -creal(c0) / creal(sl); }
+        else val = -cimag(c0) / cimag(sl);
+        v[i] = val; B[i] = val * ph;
+    }
+    return 1;
+}
+
+static int F_red(const double *fr, double *r) {
+    double v[MAXV];
+    if (!complete(fr, v)) { for (int i = 0; i < 4; i++) r[i] = 1e10; return 4; }
+    return F_d(v, r);
+}
+
+/* Levenberg-Marquardt in double, forward-difference Jacobian */
+static double lm_gen(int (*FF)(const double *, double *), int NVv, double *v, int maxit) {
+    double r[MAXR], r2[MAXR], J[MAXR * MAXV], A[MAXV * MAXV], gr[MAXV], v2[MAXV];
+    int m = FF(v, r); double f = norm_d(r, m), lam = 1e-3;
+    for (int it = 0; it < maxit; it++) {
+        for (int j = 0; j < NVv; j++) {
+            if (NVv == NV && FIXED[j]) { for (int i = 0; i < m; i++) J[i * NVv + j] = 0; continue; }
+            double h = 1e-7 * fmax(1.0, fabs(v[j])), s = v[j];
+            v[j] = s + h; FF(v, r2); v[j] = s;
+            for (int i = 0; i < m; i++) J[i * NVv + j] = (r2[i] - r[i]) / h;
+        }
+        for (int a = 0; a < NVv; a++) {
+            double s = 0; for (int i = 0; i < m; i++) s += J[i * NVv + a] * r[i]; gr[a] = -s;
+            for (int b = 0; b <= a; b++) { double t = 0; for (int i = 0; i < m; i++) t += J[i * NVv + a] * J[i * NVv + b]; A[a * NVv + b] = A[b * NVv + a] = t; }
         }
         int improved = 0;
         for (int tries = 0; tries < 12; tries++) {
             double M[MAXV * MAXV], dx[MAXV];
-            memcpy(M, A, sizeof(double) * NV * NV); memcpy(dx, gr, sizeof(double) * NV);
-            for (int a = 0; a < NV; a++) M[a * NV + a] += lam * (A[a * NV + a] + 1e-30);
-            if (chol_solve(M, dx, NV)) {
-                for (int a = 0; a < NV; a++) v2[a] = v[a] + dx[a];
-                F_d(v2, r2); double f2 = norm_d(r2, m);
+            memcpy(M, A, sizeof(double) * NVv * NVv); memcpy(dx, gr, sizeof(double) * NVv);
+            for (int a = 0; a < NVv; a++) M[a * NVv + a] += lam * (A[a * NVv + a] + 1e-30);
+            for (int a = 0; a < NVv; a++) if (NVv == NV && FIXED[a]) { for (int b = 0; b < NVv; b++) M[a * NVv + b] = M[b * NVv + a] = 0; M[a * NVv + a] = 1; dx[a] = 0; }
+            if (chol_solve(M, dx, NVv)) {
+                for (int a = 0; a < NVv; a++) v2[a] = v[a] + dx[a];
+                FF(v2, r2); double f2 = norm_d(r2, m);
                 if (f2 < f && isfinite(f2)) {
                     double rel = (f - f2) / f;
-                    memcpy(v, v2, sizeof(double) * NV); memcpy(r, r2, sizeof(double) * m); f = f2;
+                    memcpy(v, v2, sizeof(double) * NVv); memcpy(r, r2, sizeof(double) * m); f = f2;
                     lam = fmax(lam / 5, 1e-15); improved = 1;
                     if (rel < 1e-12 && f < 1e-6) return f;
                     break;
@@ -133,6 +245,8 @@ static double lm_d(double *v, int maxit) {
     }
     return f;
 }
+
+static double lm_d(double *v, int maxit) { return lm_gen(F_d, NV, v, maxit); }
 
 /* Levenberg-Marquardt in quad (forward-difference Jacobian, h ~ 1e-16); returns final residual.
    Genuine solutions converge to ~1e-30; near-solutions stall near e^{-pi sqrt d}. */
@@ -183,6 +297,14 @@ static void random_start(double *v, int mode) {
             double u = urand();
             yv[j] = mode == 0 ? u : 1 - pow(u, 2.5);        /* mode 1: clustered near 1 */
         }
+        if (mode == 1 && getenv("SINSTART")) {            /* y_j ~ sin(pi j/(2n+2)), warped toward 1 (d=43, 67) */
+            double pw = 0.55 + 0.5 * urand();
+            for (int j = 0; j < n; j++) {
+                double tj = (j + 1 + 0.35 * (2 * urand() - 1)) / (n + 1.0);
+                if (tj < 0.01) tj = 0.01; if (tj > 0.999) tj = 0.999;
+                yv[j] = sin(M_PI / 2 * pow(tj, pw));
+            }
+        }
         qsort(yv, n, sizeof(double), cmpd);
         double complex c[MAXD]; c[0] = 1; int dc = 0;
         for (int j = 0; j < n; j++) {
@@ -197,7 +319,7 @@ static void random_start(double *v, int mode) {
     } else {
         for (int j = 0; j < n; j++) {
             double bin = 1; for (int i = 0; i < j; i++) bin = bin * (n - i) / (i + 1);
-            v[j] = nrand() * bin * 0.5;
+            v[j] = nrand() * bin * (getenv("M2SCALE") ? atof(getenv("M2SCALE")) : 0.5);
         }
     }
     /* G(W) monic with real roots W = om + u, u in (0,1) (t = -|w0| u scaled) */
@@ -224,14 +346,53 @@ int main(int argc, char **argv) {
     Q rho = sqrtq((Q)(-w0));
     P.rho = rho; P.OM = (Q)w0 / (rho * rho); P.ETA0 = sqrtq(3.0Q) * (Q)m / rho;
     P.R3 = sqrtq(108.0Q) / (rho * rho * rho); P.F1 = 3.0Q / (rho * rho); P.F0 = 9.0Q / (rho * rho * rho * rho);
-    printf("d=%d k=%d n=%d g=%d msign=%d w0=%ld m=%ld unknowns=%d\n", P.d, P.k, P.n, P.g, P.msign, w0, m, NV);
+    int RED = getenv("REDUCED") != NULL; setup_reduced();
+    if (getenv("G0VAL")) { HAVE_G0 = 1; G0TARGET = atof(getenv("G0VAL")) / pow((double)rho, 2 * P.g); }
+    if (getenv("FIXIDX")) { char *s0 = strdup(getenv("FIXIDX")), *tok = strtok(s0, ","); while (tok) { FIXED[atoi(tok)] = 1; tok = strtok(NULL, ","); } }
+    printf("d=%d k=%d n=%d g=%d msign=%d w0=%ld m=%ld unknowns=%d reduced=%d free=%d\n", P.d, P.k, P.n, P.g, P.msign, w0, m, NV, RED, NFREE);
     fflush(stdout);
+    if (getenv("CHECKVEC")) {     /* unscaled beta_0..beta_{n-1}, g_0..g_{g-1}, comma separated */
+        double v0[MAXV], v1[MAXV], fr[MAXV]; char *s0 = strdup(getenv("CHECKVEC")), *tok = strtok(s0, ",");
+        for (int a = 0; a < NV && tok; a++, tok = strtok(NULL, ",")) {
+            double val = atof(tok);
+            if (a < P.n) { int e = P.n - a; val = val / pow((double)rho, e) * (e % 2 ? sqrt(3.0) : 1.0); }
+            else { int i = a - P.n; val = val / pow((double)rho, 2 * (P.g - i)); }
+            v0[a] = val;
+        }
+        double rr[MAXR]; int mm = F_d(v0, rr); printf("full residual at known solution: %.3e\n", norm_d(rr, mm));
+        for (int a = 0; a < NFREE; a++) fr[a] = v0[FREEIDX[a]];
+        complete(fr, v1);
+        for (int a = 0; a < NV; a++) printf("  v[%d] known %.12e completed %.12e\n", a, v0[a], v1[a]);
+        mm = F_d(v1, rr); printf("residual after completion: %.3e\n", norm_d(rr, mm));
+        for (int t = 0; t < NDET; t++) printf("  det b%d at D=%d\n", DETIDX[t], DETDEG[t]);
+        { GPre gp; gpre(v0 + P.n, &gp); double complex B[MAXD];
+          for (int j = 0; j < P.n; j++) { double complex c = v0[j]; if ((P.n - j) % 2) c *= I; B[j] = c; } B[P.n] = 1;
+          for (int D = 2 * P.k; D <= 3 * P.n + 1; D++) { double complex c = coefD(B, &gp, D); printf("  coefD(%d) at known = %.3e %+.3ei\n", D, creal(c), cimag(c)); }
+          mm = F_d(v0, rr); for (int i = 0; i < mm; i++) printf("%.1e ", rr[i]); printf("\n"); }
+        return 0;
+    }
     double v[MAXV], best = 1e300; long long ncand = 0;
     time_t t0 = time(NULL), last = t0;
     for (long long st = 0; st < maxst; st++) {
-        int mode = st % 3;
+        int mode = getenv("ONLYMODE") ? atoi(getenv("ONLYMODE")) : (int)(st % 3);
         random_start(v, mode);
-        double f = lm_d(v, 400);
+        if (getenv("TRUEV")) {          /* testing: overwrite part of the start with true (unscaled) values */
+            static double tv[MAXV]; static int init = 0;
+            if (!init) { char *s0 = strdup(getenv("TRUEV")), *tok = strtok(s0, ",");
+                for (int a = 0; a < NV && tok; a++, tok = strtok(NULL, ",")) { double val = atof(tok);
+                    if (a < P.n) { int e = P.n - a; val = val / pow((double)P.rho, e) * (e % 2 ? sqrt(3.0) : 1.0); }
+                    else { int i = a - P.n; val = val / pow((double)P.rho, 2 * (P.g - i)); }
+                    tv[a] = val; } init = 1; }
+            const char *which = getenv("TRUEPART");   /* "G" or "B" */
+            for (int a = 0; a < NV; a++) if ((which[0] == 'G' && a >= P.n) || (which[0] == 'B' && a < P.n) || (which[0] == '0' && a == 0)) v[a] = tv[a];
+        }
+        double f;
+        if (RED) {
+            double fr[MAXV]; for (int a = 0; a < NFREE; a++) fr[a] = v[FREEIDX[a]];
+            f = lm_gen(F_red, NFREE, fr, 400);
+            if (!complete(fr, v)) continue;
+            double rr[MAXR]; int mm = F_d(v, rr); f = norm_d(rr, mm);
+        } else f = lm_d(v, 400);
         if (f < best) best = f;
         time_t now = time(NULL);
         if (now - last >= 60) { printf("  [%lds] starts %lld, best %.2e, candidates %lld\n", (long)(now - t0), st + 1, best, ncand); fflush(stdout); last = now; }
