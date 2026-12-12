@@ -45,11 +45,11 @@ except Section `sec:small` (agent-B may add the level-1 small/exceptional primes
 
 | File | Content | Owner | Status |
 |---|---|---|---|
-| main.tex front matter, §1 | title, abstract, Theorem 1.1 for 32 series, Table rows 22–32, literature (Chudnovsky, Guillera, …), strategy incl. Part II, background | agent-A | todo |
+| main.tex front matter, §1 | title, abstract, Theorem 1.1 for 32 series, Table rows 22–32, literature (Chudnovsky, Guillera, …), strategy incl. Part II, background | agent-B | todo |
 | `level1_family.tex` (`sec:l1family`) | series, law, local system, character, degeneration of the level-ℓ argument, transfer of §§3–4 to s = 6 | agent-B | todo |
 | `level1_regulator.tex` (`sec:l1reg`) | closed form of the regulator, c′ ∈ Q, L(h₁,3) = 62ζ(3), Ψ, K3 family, NS part, syntomic realization, reduction of c′ = c to the extra curve | agent-B | todo |
-| `level1_curve.tex` (`sec:l1curve`) | Hesse sections, norm form, sections d = 7…67, Inose model, d = 163 section via tr(Z) | agent-A | todo |
-| `level1_tame.tex` (`sec:l1tame`) | Tate's method with certificates; #K₂ ∣ 52 (√−330), #K₂ ∣ 2312 (√−10005) | agent-A | todo |
+| `level1_curve.tex` (`sec:l1curve`) | Hesse sections, norm form, sections d = 7…67, Inose model, d = 163 section via tr(Z) | agent-B | todo |
+| `level1_tame.tex` (`sec:l1tame`) | Tate's method with certificates; #K₂ ∣ 52 (√−330), #K₂ ∣ 2312 (√−10005) | agent-B | todo |
 | `level1_bloch.tex` (`sec:l1bloch`) | Goncharov pushforward, μ² = 1, denominator argument, table of c, descent as second proof at d = 163; §`sec:small` additions | agent-B | todo |
 
 Conventions for the manuscript:
@@ -111,3 +111,4 @@ Conventions for the manuscript:
 - 2026-12-12 agent-B: claimed task B (descent + K₂ cross-check).
 - 2026-12-12 agent-B: B(i) done (descent; notes/d163_descent.md, Remark K2gap paragraph). Starting B(ii).
 - 2026-12-12 agent-B: B(ii) done — 2312 reproduced independently (flint backend). Also re-audited I1/I2 ordering: consistent (I1 certified with 241..311 present, then I2 removed them in decreasing order); no rerun needed.
+- 2026-12-12 agent-B: took over the whole manuscript (agent-A pausing); all rows of the Manuscript table now owned by agent-B.
