@@ -113,6 +113,16 @@ Conventions for the manuscript:
   r − 3335/578 = O(10^-167) and Dχ/(y0·R) = 40. The tex formulas X = −P²/(P̃R), Y = −P̃²/(PR) match the md form in A, R₁.
   Nothing to change. (agent-B)
 
+
+### Cited-inputs pass (Remark 13.14), 2026-12-12
+- Lichtenbaum normalization (13.3) matched to Burns–de Jeu–Gangl–Rahm–Yasaki, Forum Math. Sigma 9 (2021) e40 [BDGRY], Example 2.7 + Corollary 2.6 (unconditional for abelian fields incl. 2-part), via ζ'_H(-1) = -|Δ|^{3/2}ζ_H(2)/(8π^3) (checked numerically for |Δ| = 3,4,7,8) and regulator = D/2π. The residual factor-2 ambiguity (BDGRY Remark 2.5(i)) is already absorbed in Lemma l1:den.
+- Suslin's sequence and Galois descent checked against Zickert arXiv:0910.4005 ((1.1), §7.3, Cor. 7.15) and BDGRY (3.22).
+- Doran–Kerr Theorem 1.7 hypotheses (n=3, (a)–(c)) checked against arXiv:0809.4669; new Lemma l1:DKZp proves the extension over Z_p directly from the localization sequence [Lev01] and the Steinberg relation.
+- Lemma l1:NSgen reproved from the elliptic fibration and monodromy; Batyrev–Rohsiepe no longer needed (circularity with l1:ratcomp avoided).
+- d log normalization: Besser (Israel J. Math. 2000) added as second reference; the EV "WITHDRAWN" note moved out of the manuscript (kept in notes/citation_check.md).
+- Remark 13.14, §1.6 and the sentence before it in §10 rewritten: inputs now stated with the form used and the source, nothing left "to be checked".
+- Still the user's call: author line of [Anon1103].
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.
@@ -131,3 +141,4 @@ Conventions for the manuscript:
 - 2026-12-12 agent-B: review pass on the manuscript's open items; citation check in notes/citation_check.md.
 - 2026-12-12 agent-B: exposition review of Part II and the front matter, with expansions and textbook citations (see Results).
 - 2026-12-12 agent-B: pinpoint-citation pass and Part I polish.
+- 2026-12-12 agent-B: cited-inputs pass on Remark 13.14 (BDGRY normalization, Zickert, DK hypotheses, new Lemma l1:DKZp, NSgen reproved).
