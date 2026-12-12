@@ -36,3 +36,23 @@ Method: Crossref bibliographic lookup for each reference (one at a time). Each m
 | Wie | matches (book) | Wielandt, Finite Permutation Groups (1964) |
 
 No other retraction, correction or expression-of-concern marks were found. This check confirms only that each citation names a real work. It does not read the papers, so it does not show that a cited theorem says what the manuscript uses it for (that is still open item (1) in COORDINATION).
+
+## Addendum: textbook references added in the exposition pass (2026-12-12)
+
+Crossref title and author matches:
+- Zagier 2008 (1-2-3), 10.1007/978-3-540-74119-0_1
+- Iwasaki–Kimura–Shimomura–Yoshida 1991, 10.1007/978-3-322-90163-7
+- Iwaniec 2002, GSM 53 (chapter DOI 10.1090/gsm/053/05)
+- Cox–Little–Schenck 2011, GSM 124
+- Huybrechts 2016, 10.1017/cbo9781316594193
+- Cox–Katz 1999, Surveys 68
+- Voisin I and II (confirmed through the reviews of the books in BLMS)
+- Artebani–Dolgachev 2009, 10.4171/lem/55-3-3
+- Schütt–Shioda 2019
+- Cohen 1993, 10.1007/978-3-662-02945-9
+- Dixon–Mortimer 1996, 10.1007/978-1-4612-0731-3
+- Zagier 2007, "The dilogarithm function", 10.1007/978-3-540-30308-4_1
+
+Unverified, with no registry match: Carlson 1980 (Angers proceedings), Miranda 1989 (ETS Pisa), Milnor 1971 (Annals of Math. Studies 72). All three are standard references, but their bibliographic details were not confirmed by a registry.
+
+Section and theorem numbers cited inside books were taken from memory and are NOT verified by this check. Those that remain are: Iwa02 Thm 3.4; Bat94 Def 3.1.1 and Thm 4.1.9; Wie Thm 13.9; DM96 Thm 3.3E; Coh93 §6.3; Zag08 §§2.2, 2.3, 5.4 and Prop 15; Cox13 Thms 7.30, 11.1; Sil94 V.3.1, IV.9; Shi90 §8; Wei13 III.6.1; Mil71 Ch 11, §13; DS05 §3.1; CK99 §5.3; CLS Chs 2, 4, 8. Where unsure, chapter-level citations were used. These numbers should be checked against the books.
