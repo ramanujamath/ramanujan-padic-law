@@ -109,7 +109,7 @@ where $R_a$ is the sum of the residues of $f$ at the poles congruent to $a$. Sin
 \end{proof}
 
 \begin{remark}
-The identities of the proof were checked numerically to $45$ digits (file \path{scripts/level1_conifold.py}): $\tau_0=-7.35743497\ldots$ and $\tau_2-4\pi^2\tau_0=O(10^{-32})$. For $\ell=2,3,4$, Proposition~\ref{prop:l1:uniform} says $L(h_\ell,3)=2\mu_s\zeta(3)$ as well, so in all four families the archimedean constant $L(F_0^2\rho,3)$ is the $\zeta(3)$-term $-[v^3]\sum_i\nu_i\log\Gamma(1+k_iv)$ of the Gamma class, as the $p$-adic constant $\mu_s\sigma_p$ is that of the $p$-adic Gamma factor $H_p$.
+The identities of the proof were checked numerically to $45$ digits (file \repofile{scripts/level1_conifold.py}): $\tau_0=-7.35743497\ldots$ and $\tau_2-4\pi^2\tau_0=O(10^{-32})$. For $\ell=2,3,4$, Proposition~\ref{prop:l1:uniform} says $L(h_\ell,3)=2\mu_s\zeta(3)$ as well, so in all four families the archimedean constant $L(F_0^2\rho,3)$ is the $\zeta(3)$-term $-[v^3]\sum_i\nu_i\log\Gamma(1+k_iv)$ of the Gamma class, as the $p$-adic constant $\mu_s\sigma_p$ is that of the $p$-adic Gamma factor $H_p$.
 \end{remark}
 
 \begin{proposition}\label{prop:l1:odd}
@@ -138,7 +138,7 @@ c=-\frac{25}3\,\frac{z\,A\,\mathcal R(h_1)(\tau_0)}{\sqrt{1-z}\;L(2,\chi)} .
 Equivalently, in all four families, $c=-120\gamma_s\,zA\,\mathcal R(F_0^2\rho)(\tau_0)/(\rho_z\,L(2,\chi))$.
 \end{theorem}
 
-At this point Theorem~\ref{thm:l1:closed} is a numerical statement, verified to $70$ digits for the eleven constants (file \path{scripts/level1_closed_form.py}; $\tfrac{25}3=120\gamma_6$). It is proved in Section~\ref{sec:l1bloch}, where the values $\mathcal R(h_1)(\tau_0)/L(2,\chi)$ are computed exactly (Table~\ref{tab:l1:values}). The proof of the congruences, Theorem~\ref{thm:l1:cprime} below, uses the right side of Theorem~\ref{thm:l1:closed} as its constant, so the numerical agreement is not used anywhere.
+At this point Theorem~\ref{thm:l1:closed} is a numerical statement, verified to $70$ digits for the eleven constants (file \repofile{scripts/level1_closed_form.py}; $\tfrac{25}3=120\gamma_6$). It is proved in Section~\ref{sec:l1bloch}, where the values $\mathcal R(h_1)(\tau_0)/L(2,\chi)$ are computed exactly (Table~\ref{tab:l1:values}). The proof of the congruences, Theorem~\ref{thm:l1:cprime} below, uses the right side of Theorem~\ref{thm:l1:closed} as its constant, so the numerical agreement is not used anywhere.
 
 \begin{remark}
 For the level-four family, Sun and Zhou \cite{SunZhou} evaluate Ramanujan-type series with harmonic numbers through Eichler integrals of $E_4$ and Epstein zeta values, which is the series form of the genus identity of Lemma~\ref{lem:genus}. For the level-one family, Zhou \cite{Zhou} observes that there is no automorphic interpretation of the relevant parameter; Proposition~\ref{prop:l1:notmodular} is the precise form of this.
@@ -270,7 +270,7 @@ $\mathcal R(h_1)(\tau_0)>0$ at all eleven CM points. Hence $\beta\ne0$.
 \end{lemma}
 
 \begin{proof}
-The coefficients of $h_1$ are bounded in absolute value by those of $(1+504\sum\sigma_5(k)x^k)(1-240\sum\sigma_3(k)x^k)^{-1/2}$, which has nonnegative coefficients and is less than $8.2$ at $x=0.0035$. So the tail of~\eqref{eq:l1:R} after $90$ terms is below $10^{-105}$ at every $\tau_0$, and the truncated sums range from $0.1186\ldots$ ($|D|=7$) to $4.4532\ldots$ ($|D|=163$) (file \path{scripts/check_level1_final.py}).
+The coefficients of $h_1$ are bounded in absolute value by those of $(1+504\sum\sigma_5(k)x^k)(1-240\sum\sigma_3(k)x^k)^{-1/2}$, which has nonnegative coefficients and is less than $8.2$ at $x=0.0035$. So the tail of~\eqref{eq:l1:R} after $90$ terms is below $10^{-105}$ at every $\tau_0$, and the truncated sums range from $0.1186\ldots$ ($|D|=7$) to $4.4532\ldots$ ($|D|=163$) (file \repofile{scripts/check_level1_final.py}).
 \end{proof}
 
 \subsection{The congruences with a closed-form constant}
