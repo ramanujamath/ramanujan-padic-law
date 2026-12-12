@@ -3,12 +3,38 @@
 
 The fourth hypergeometric family, $s=6$, behaves differently from the other three, and the difference is the subject of Part~II. Its eleven rational series come from the imaginary quadratic orders of class number one, and the largest of them is the Chudnovskys' series. The algebraic half of Part~I carries over with no essential change: the Frobenius matrix, the complex multiplication and the weighted truncation of Sections~\ref{sec:frob} and~\ref{sec:cm} depend on the family only through a column of constants. This section records that column and checks the few structural inputs that are not formal. It then explains why the analytic half of Part~I does not carry over: the weight-four function that plays the role of the Eisenstein series is not a modular form.
 
+A reader interested only in level one needs from Part~I the statements of Sections~\ref{sec:frob}--\ref{sec:cm} (the Frobenius matrix $\Phi$, Lemma~\ref{lem:CMline} and Proposition~\ref{prop:weighted}), the syntomic formalism of Section~\ref{sec:eis} (Lemma~\ref{lem:xi}, Proposition~\ref{prop:syn}, Lemma~\ref{lem:spec}), the CM pairing~\eqref{eq:bQ} and the cyclotomic element of Section~\ref{sec:global}, and the finite endpoint, Proposition~\ref{prop:endpoint}. Everything specific to modular curves (Lemma~\ref{lem:dR}, the genus identity) is replaced in Part~II.
+
+\subsection{Notation for Part~II}\label{subsec:l1notation}
+The following symbols are used throughout Part~II; each is defined precisely where it first occurs.
+\begin{center}\small
+\begin{tabular}{@{}lp{0.78\textwidth}@{}}
+\toprule
+$D$ & a discriminant of an imaginary quadratic order of class number one, $|D|\in\{7,8,11,12,16,19,27,28,43,67,163\}$ (Section~\ref{subsec:l1series})\\
+$\tau_0$, $y_0$ & the CM point of discriminant $D$ in the upper half-plane, and $y_0=\operatorname{Im}\tau_0=\sqrt{|D|}/2$\\
+$j_0$, $z$, $t$ & $j_0=j(\tau_0)\in\Z$, $z=1728/j_0$, $t=z/1728=1/j_0$\\
+$A,B$, $C\sqrt d$ & the data of the series~\eqref{eq:l1:series}; $d$ is the radicand of the right-hand side, as in Part~I\\
+$\chi$, $D_\chi$ & the odd quadratic character attached to $\sqrt d$, of discriminant $D_\chi<0$ (Table~\ref{tab:series})\\
+$K$, $D_{\rm real}$, $\chi_{\rm real}$ & $K=\Q(\sqrt D)$; $D_{\rm real}$ the discriminant of $\Q(\sqrt{1-z})$ and $\chi_{\rm real}$ its character\\
+$H$ & $\Q(\sqrt{D_\chi})$, the field over which the extra curve and the class $\beta$ are defined (Proposition~\ref{prop:l1:eps})\\
+$\rho$, $\rho_z$ & $\rho=E_6/E_4^{3/2}$, a square root of $1-z$ on the upper half-plane; $\rho_z=\rho(\tau_0)=\sqrt{1-z}>0$\\
+$h_1$, $\mathcal R(h_1)$ & $h_1=E_6/E_4^{1/2}$ and its real-analytic Eichler integral (Section~\ref{subsec:l1eichler})\\
+$c'$ & the closed-form constant of Theorem~\ref{thm:l1:cprime}\\
+$\varphi$, $\lambda$ & the Laurent polynomial $x+y+z+1/(xyz^3)$ and the parameter $\lambda$ of the K3 fibre $\varphi=\lambda$, with $\lambda^6=j$\\
+$w_0$, $s$ & $w_0=\lambda^2/4$ and $s=z-\lambda/2$ on the fibre (Section~\ref{sec:l1curve}); the letter $z$ for this coordinate should not be confused with the argument $z$ of the series, and we write $z$ for the coordinate only in Section~\ref{sec:l1curve}, where the argument of the series does not occur\\
+$\Xi$, $\Xi_1$ & the Doran--Kerr class and its normalization $\Xi_1=-\frac1{20}\Xi$ (Section~\ref{subsec:l1DK})\\
+$Z$, $\beta$ & the extra algebraic class on the CM fibre, and $\beta=\pi_*(\Xi_1'\cdot Z)\in K_3^{(2)}(H)_\Q$ (Section~\ref{subsec:l1Z})\\
+$S$, $\beta_S$ & an explicit section of an elliptic fibration representing $Z$, and the pushforward of $\{x,y,z\}$ along it (Section~\ref{sec:l1bloch})\\
+\bottomrule
+\end{tabular}
+\end{center}
+
 \subsection{The eleven series}\label{subsec:l1series}
 For $s=6$ put
 \[
 a_n^{(6)}=\frac{(\frac12)_n(\frac16)_n(\frac56)_n}{n!^3},\qquad C_n=1728^na_n^{(6)}=\frac{(6n)!}{(3n)!\,n!^3},\qquad t=\frac z{1728}.
 \]
-Let $D$ be one of the eleven discriminants $-7,-8,-11,-12,-16,-19,-27,-28,-43,-67,-163$ of the imaginary quadratic orders of class number one, and let $\tau_0=\frac{\sqrt D}2$ if $4\mid D$ and $\tau_0=\frac{1+\sqrt D}2$ otherwise. Then $j(\tau_0)$ is an integer. Put $z=1728/j(\tau_0)$, so that $t=1/j(\tau_0)$. Let $E_2^*(\tau)=E_2(\tau)-3/(\pi\operatorname{Im}\tau)$ be the nonholomorphic weight-two Eisenstein series, and $\mathsf s=E_2^*(\tau_0)E_4(\tau_0)/E_6(\tau_0)$. This number is rational, and we write $B/A=(1-\mathsf s)/6$ in lowest terms, with $A>0$. Then
+Let $D$ be one of the eleven discriminants $-7,-8,-11,-12,-16,-19,-27,-28,-43,-67,-163$ of the imaginary quadratic orders of class number one, and let $\tau_0=\frac{\sqrt D}2$ if $4\mid D$ and $\tau_0=\frac{1+\sqrt D}2$ otherwise, so that $\Z+\tau_0\Z$ is the order of discriminant $D$ and $\tau_0$ is a root of the principal form of that discriminant. These are exactly the thirteen orders of class number one except $D=-3,-4$, where $j=0,1728$ and $z$ is not defined or equal to $1$ (the Heegner--Baker--Stark theorem; see \cite[Theorem~7.30]{Cox13}). Since the class number is one, $j_0=j(\tau_0)$ is a rational integer \cite[Theorem~11.1]{Cox13}, the degree of $\Q(\sqrt D,j_0)$ over $\Q(\sqrt D)$ being the class number; it is negative for odd $|D|$ and positive for even $|D|$. Put $z=1728/j_0$, so that $t=1/j_0$. Let $E_2^*(\tau)=E_2(\tau)-3/(\pi\operatorname{Im}\tau)$ be the nonholomorphic weight-two Eisenstein series, which transforms like a modular form of weight two \cite[Section~2.3]{Zag08}. The quotient $\mathsf s=E_2^*(\tau_0)E_4(\tau_0)/E_6(\tau_0)$ is then a function of weight zero evaluated at a CM point, and it is algebraic of degree at most the class number, hence rational here (Ramanujan, Masser; see \cite[Section~6]{Zag08} and \cite[Chapter~5]{BB}). We write $B/A=(1-\mathsf s)/6$ in lowest terms, with $A>0$. Then
 \begin{equation}\label{eq:l1:series}
 \sum_{n\ge0}(An+B)\,a_n^{(6)}z^n=\frac{C\sqrt d}{\pi},\qquad C\in\Q^\times,
 \end{equation}
@@ -36,8 +62,12 @@ F_0^2\rho=h_1,\qquad h_1:=\frac{E_6}{E_4^{1/2}}=1-624q+64368q^2-12403776q^3+\cdo
 \end{lemma}
 
 \begin{proof}
-The first identity is $t=1/j$. By Clausen's formula, $F_0={}_3F_2(\frac12,\frac16,\frac56;1,1;z)={}_2F_1(\frac1{12},\frac5{12};1;z)^2$, and ${}_2F_1(\frac1{12},\frac5{12};1;1728/j)=E_4^{1/4}$ is classical (Fricke; see \cite{Coo17}). Next, $1-z=(E_4^3-1728\Delta)/E_4^3=E_6^2/E_4^3$. Finally $q\,d\log\Delta/dq=E_2$ and $q\,d\log E_4/dq=(E_2E_4-E_6)/(3E_4)$ (Ramanujan), so $q\,d\log t/dq=E_6/E_4=F_0\rho$. Integrality of $h_1$ follows from $E_4\in1+240q\Z[[q]]$.
+The first identity is the definition $j=E_4^3/\Delta$. For the second, Clausen's formula gives $F_0={}_3F_2(\frac12,\frac16,\frac56;1,1;z)={}_2F_1(\frac1{12},\frac5{12};1;z)^2$ \cite[Section~5]{Coo17}, so it suffices to show $f:=E_4^{1/4}={}_2F_1(\frac1{12},\frac5{12};1;1728/j)$ near $i\infty$. This is a classical identity of Fricke and Klein; we recall the argument of \cite[Section~5.4]{Zag08}. Since $f$ is a modular form of weight one (for a subgroup of finite index, up to a character) and $t=1/j$ is a Hauptmodul, $f$ satisfies a linear differential equation of order two in $t$ with rational coefficients. The local exponents of this equation can be read off from the behaviour of $f$ and $t$ at the cusp ($f=1+O(q)$, $t=q+O(q^2)$), at $\tau=i$ ($t=1/1728$, where $E_6$ vanishes simply and $f$ is holomorphic) and at $\tau=e^{2\pi i/3}$ ($t=\infty$, where $E_4$ vanishes simply). They are those of the hypergeometric equation with parameters $(\frac1{12},\frac5{12};1)$, and an equation of order two with three regular singular points is determined by its exponents (Riemann; \cite{IKSY}). The solution that is holomorphic at $t=0$ with value $1$ there is ${}_2F_1(\frac1{12},\frac5{12};1;1728t)$. Comparing $q$-expansions to a few terms fixes nothing further, and confirms the identity.
+
+Next, $1-z=(E_4^3-1728\Delta)/E_4^3=E_6^2/E_4^3$. Finally, Ramanujan's differential equations \cite[Proposition~15]{Zag08} give $q\,d\log\Delta/dq=E_2$ and $q\,d\log E_4/dq=(E_2E_4-E_6)/(3E_4)$, so $q\,d\log t/dq=E_2-(E_2E_4-E_6)/E_4=E_6/E_4=F_0\rho$. Integrality of $h_1$ follows from $E_4\in1+240q\Z[[q]]$ and $E_6\in1-504q\Z[[q]]$, since $(1+240u)^{-1/2}\in\Z[[u]]$ (the binomial coefficients $\binom{-1/2}k4^k$ are integers).
 \end{proof}
+
+On the imaginary axis $E_4$ and $E_6$ are real and $E_4>0$, so $\rho$ is real there. It changes sign exactly once, at $\tau=i$, where $E_6$ vanishes; $\rho>0$ for $y>1$ and $\rho<0$ for $y<1$. Every CM point $\tau_0$ of Section~\ref{subsec:l1series} lies in the standard fundamental domain with $y_0=\sqrt{|D|}/2>1$, and $\rho(\tau_0)=\rho_z=\sqrt{1-z}$ is the positive square root. (On the boundary line $\operatorname{Re}\tau=\frac12$ the same holds, since $E_4,E_6$ are real there too and $E_6\ne0$ for $y>\frac{\sqrt3}2$ on that line.)
 
 So at level one the role of $M^{(\ell)}=F_0^2\rho$ (Lemma~\ref{lem:periods}) is played by $h_1=E_6/E_4^{1/2}$, which is not a modular form. We return to this in Section~\ref{subsec:l1notmodular}.
 
@@ -49,18 +79,24 @@ The local monodromies of $\mathbb W$ are unipotent at $z=0$, a reflection at $z=
 \end{proposition}
 
 \begin{proof}
-The local exponents are $\{0,0\}$, $\{0,\frac12\}$ and $\{\frac1{12},\frac5{12}\}$ at $0,1,\infty$, so the local determinants are $1,-1,-1$, and the exponent differences $0,\frac12,\frac13$ give the triangle group of signature $(\infty,2,3)$ by Schwarz's theorem. A rank-one local system with monodromy $-1$ at $1$ and $\infty$ and trivial at $0$ is that of $\sqrt{1-z}$.
+For a hypergeometric equation with parameters $(a,b;c)$ the local exponents are $\{0,1-c\}$ at $0$, $\{0,c-a-b\}$ at $1$ and $\{a,b\}$ at $\infty$ \cite{IKSY}. Here they are $\{0,0\}$, $\{0,\frac12\}$ and $\{\frac1{12},\frac5{12}\}$. A local monodromy is conjugate to $\diag(e^{2\pi i\alpha},e^{2\pi i\alpha'})$ when the exponents $\alpha,\alpha'$ do not differ by an integer, and is unipotent when they coincide; so the local monodromy is unipotent and nontrivial at $0$ (the second solution has a logarithm), a reflection with eigenvalues $1,-1$ at $1$, and has eigenvalues $e^{\pi i/6},e^{5\pi i/6}$, of determinant $-1$, at $\infty$. The determinant of the monodromy representation is the rank-one local system with local monodromies $1,-1,-1$ at $0,1,\infty$, which is the monodromy of $\sqrt{1-z}$. The exponent differences are $0,\frac12,\frac13$, so by Schwarz's theorem \cite{IKSY} the ratio of two solutions maps the upper half-plane onto a triangle with angles $0,\frac\pi2,\frac\pi3$, and the projective monodromy group is the triangle group $(\infty,2,3)$, which is $PSL_2(\Z)$. Consistently with Lemma~\ref{lem:l1:periods}, the ratio of the two solutions near $z=0$ is $\tau$ up to a constant, so the projective monodromy is the action of $PSL_2(\Z)$ on $\tau$.
 \end{proof}
 
+The local system $\mathbb V=\Sym^2\mathbb W$ therefore has projective monodromy $PSL_2(\Z)$ acting through the symmetric square, but its actual monodromy is that of $\Sym^2$ of an $SL_2(\Z)$-valued lift twisted by the character $\det\mathbb W$, which is $-1$ on the loop around $z=1$, that is, on $\tau\mapsto-1/\tau$. This twist is the level-one analogue of the Fricke sign, and it is what makes the archimedean regulator odd (Proposition~\ref{prop:l1:arch}).
+
 For each of the eleven series let $K=\Q(\sqrt D)$, let $D_{\rm real}$ be the discriminant of $\Q(\sqrt{1-z})$, and let $\chi_{\rm real}=\chi_{D_{\rm real}}$. The character $\chi$ attached to $\sqrt d$ in Table~\ref{tab:series} is again the product of $\chi_K$ and the determinant character.
+
+Recall that every quadratic field $\Q(\sqrt m)$, $m\ne0,1$ squarefree, has a fundamental discriminant, $m$ if $m\equiv1\pmod4$ and $4m$ otherwise, and that its character $\chi_{\Q(\sqrt m)}(l)=\bigl(\frac{\rm disc}{l}\bigr)$ is the Kronecker symbol \cite{Cox13}. For a nonzero integer $n$ that is not a square, the fundamental discriminant of $\Q(\sqrt n)$ is that of $\Q(\sqrt m)$, where $m$ is the squarefree part of $n$.
 
 \begin{lemma}\label{lem:l1:genus}
 In each of rows $22$--$32$, the fundamental discriminant of $\Q(\sqrt{D\,D_{\rm real}})$ is $D_\chi$. Hence $\chi_K(l)=\chi(l)\chi_{\rm real}(l)$ for every prime $l\nmid D\,D_{\rm real}$, and $K\subset\Q(\sqrt{D_\chi},\sqrt{D_{\rm real}})$.
 \end{lemma}
 
 \begin{proof}
-The values of $D_{\rm real}$ are $105,40,88,5,33,456,40,1785,645,88440,6523260$ for $|D|=7,8,\dots,163$. In each row one reads off the squarefree part of $D\,D_{\rm real}$; for example $-163\cdot6523260=-40020\cdot163^2$. (The computation is exact; it is repeated in the accompanying repository.)
+The values of $D_{\rm real}$ are $105,40,88,5,33,456,40,1785,645,88440,6523260$ for $|D|=7,8,\dots,163$. In each row one reads off the squarefree part of $D\,D_{\rm real}$; for example $-7\cdot105=-15\cdot7^2$, $-8\cdot40=-20\cdot4^2$, and $-163\cdot6523260=-40020\cdot163^2$. (The computation is exact; it is repeated in the accompanying repository.) Since $\chi_K\chi_{\rm real}$ is the character of $\Q(\sqrt{D\,D_{\rm real}})$ at primes not dividing $D\,D_{\rm real}$, the second statement follows, and $K=\Q(\sqrt D)$ lies in the biquadratic field generated by $\sqrt{D_\chi}$ and $\sqrt{D_{\rm real}}$.
 \end{proof}
+
+Lemma~\ref{lem:l1:genus} is the level-one form of~\eqref{eq:genuschar}. Conceptually, the extra algebraic class of the CM fibre in Section~\ref{subsec:l1Z} is defined over $\Q(\sqrt{D_\chi})$, while the CM endomorphism of the elliptic model is defined over $K$ and the model itself over $\Q(\rho_z)=\Q(\sqrt{D_{\rm real}})$.
 
 \subsection{Transfer of Sections~\ref{sec:frob} and~\ref{sec:cm}}\label{subsec:l1transfer}
 The level-one column of Table~\ref{tab:constants} is as follows.
@@ -78,6 +114,22 @@ involution & $\tau\mapsto-1/\tau$, \ $\eta_\rho(x,y)=(-x,iy)$, \ $\mu=i$\\
 \end{center}
 Here $D_0=(1-1728t)\theta^3-2592t\theta^2-1104t\theta-120t$, and $\omega=F_0^{1/2}$ satisfies~\eqref{eq:period2} with $k_6=60$. The model $E_\rho$ has $c_4=1$ and $c_6=-\rho$, hence $j(E_\rho)=1728/z$. The involution $\eta_\rho\colon E_\rho\to E_{-\rho}$ is an isomorphism with $\eta_\rho^*\omega_{-\rho}=i\,\omega_\rho$ and $\eta_{-\rho}\eta_\rho=[-1]$; it plays the role of the Fricke isogeny, with $\mu^2=-1$ in place of $-\ell$.
 
+\begin{lemma}\label{lem:l1:twistdescent}
+Let $\eta_\rho\colon E_\rho\to E_{-\rho}$ be $(x,y)\mapsto(-x,iy)$. Then $\eta_\rho^*\omega_{-\rho}=i\,\omega_\rho$, $\eta_{-\rho}\circ\eta_\rho=[-1]$, and $d_\rho=-\Sym^2(\eta_\rho^*)$ is an involution of $\Sym^2H^1_\dR(E_\rho)$ which is defined over $\Q(\rho)$ and commutes with the Gauss--Manin connection. In the frame $e_0=\omega\otimes\omega$, $e_1=\nabla_\theta e_0$, $e_2=\nabla_\theta^2e_0$ it is the identity, so the frame and the connection descend to the $t$-line.
+\end{lemma}
+
+\begin{proof}
+If $y^2=x^3-\frac1{48}x+\frac\rho{864}$, then $(iy)^2=-y^2=(-x)^3-\frac1{48}(-x)-\frac{\rho}{864}$, which is the equation of $E_{-\rho}$; and $d(-x)/(iy)=i\,dx/y$. Applying the map twice gives $(x,y)\mapsto(x,-y)=[-1]$. On $\Sym^2$, $[-1]^*$ acts trivially, so $d_{-\rho}d_\rho=(-1)^2\Sym^2((\eta_{-\rho}\eta_\rho)^*)=\Sym^2([-1]^*)=1$. Complex conjugation $\sigma$ (acting on the coefficients) sends $\eta_\rho$ to $(x,y)\mapsto(-x,-iy)=[-1]\circ\eta_\rho$, and $\Sym^2([-1]^*)=1$, so $d_\rho$ is $\sigma$-invariant and defined over $\Q(\rho)$. It commutes with $\nabla$ because $\eta_\rho$ is a morphism of families over the map $\rho\mapsto-\rho$ of the base, which fixes $t$ and hence $\theta$. Finally $d_\rho(e_0)=-\eta_\rho^*\omega_{-\rho}\otimes\eta_\rho^*\omega_{-\rho}=-i^2e_0=e_0$, and $d_\rho$ commutes with $\nabla_\theta$, so it fixes $e_1$ and $e_2$.
+\end{proof}
+
+\begin{lemma}\label{lem:l1:tate}
+Let $p\ge5$. Over $\Z_p[[q]]$, the pullback of $(E_\rho,\omega)$ to the formal neighbourhood of the cusp is isomorphic to the Tate curve with the differential $F_0^{1/2}\omega_{\rm can}$, where $F_0^{1/2}=E_4^{1/4}\in1+\Z_p[[q]]q$. The mirror map is $q=t+744t^2+\cdots\in t\Z[[t]]$.
+\end{lemma}
+
+\begin{proof}
+The Tate curve with its canonical differential has $c_4=E_4$ and $c_6=-E_6$ \cite[Chapter~V, Theorem~3.1]{Sil94}. Scaling a differential by $u$ scales $c_4$ by $u^{-4}$ and $c_6$ by $u^{-6}$ \cite[Section~III.1]{Sil09}; with $u=E_4^{1/4}=F_0^{1/2}$ this gives $c_4=1$ and $c_6=-E_6/E_4^{3/2}=-\rho$, which are the invariants of $(E_\rho,dx/y)$. Two Weierstrass models with the same $c_4,c_6$ and $p\ge5$ are isomorphic by a change of variables preserving the differential. The power series $E_4^{1/4}$ has integer coefficients: $E_4\in1+16q\Z[[q]]$, and $(1+4x)^{1/2}\in\Z[[x]]$, applied twice. The mirror map is the inverse of $t=1/j(q)=q-744q^2+\cdots\in q\Z[[q]]$.
+\end{proof}
+
 \emph{Standing assumption at level one.} In Part~II, $p$ is a prime with $p>200$. Every prime factor of $6\,|D|\,j(\tau_0)\,(j(\tau_0)-1728)\,A\,D_\chi$ is smaller than $200$ for each of the eleven series, so $p$ is prime to all of these numbers. (The primes $263$, $10177$ and $1045493$ divide $B$ for $|D|=43,67,163$; they are allowed.)
 
 \begin{proposition}\label{prop:l1:transfer}
@@ -91,12 +143,12 @@ that is, the conclusion of Proposition~\ref{prop:weighted} holds with $\lambda_p
 \begin{proof}
 The proofs in Sections~\ref{sec:frob} and~\ref{sec:cm} use the family through the constants of Table~\ref{tab:constants} and through four structural facts, which we check at $s=6$.
 \begin{itemize}
-\item \emph{Mirror map.} $t=1/j$, so $q=t+744t^2+\cdots\in t\Z[[t]]$, which is Lemma~\ref{lem:mirror}.
-\item \emph{Tate curve.} With $\omega=F_0^{1/2}\omega_{\rm can}$, the pair $(E_\rho,\omega)$ has $c_4=E_4/F_0^2=1$ and $c_6=-E_6/F_0^3=-\rho$, and $F_0^{1/2}=E_4^{1/4}$ and $\rho$ lie in $\Z_p[[q]]$ for $p\ge5$. This is what the proof of Proposition~\ref{prop:crys} uses.
-\item \emph{Descent.} $d_\rho=\mu^{-2}\Sym^2(\eta_\rho^*)=-\Sym^2(\eta_\rho^*)$ is an involution, because $[-1]$ acts trivially on $\Sym^2$. The isomorphism $\eta_\rho$ is defined only over $\Q(i)$, but complex conjugation sends it to $-\eta_\rho$, and $\Sym^2((-\eta_\rho)^*)=\Sym^2(\eta_\rho^*)$; so $d_\rho$ is defined over $\Q$ and replaces~\eqref{eq:descent}.
-\item \emph{CM line.} By Lemma~\ref{lem:l1:genus}, $K$ is contained in $\Q(\sqrt{D_\chi},\sqrt{D_{\rm real}})$, and $\eta_\rho$ intertwines the CM endomorphisms of $E_\rho$ and $E_{-\rho}$ up to sign. The relation $A\delta_\CM+B=0$ at $\tau_0$ is the definition of $B/A$ in~\eqref{eq:l1:series}.
+\item \emph{Operators and unit factor.} The identities~\eqref{eq:Jrel} and the period equation~\eqref{eq:period2} are polynomial identities in $t$ that hold for the level-one constants; the unit factor of Lemma~\ref{lem:Hp} is built from the factorials in $C_n=(6n)!/((3n)!n!^3)$, with $\sum\nu_ik_i=6-3-3=0$ and $\mu_6=\frac16(6^3-3^3-3)=31$. The proofs of Lemmas~\ref{lem:Hp} and~\ref{lem:division} and of Proposition~\ref{prop:Phi} use nothing else.
+\item \emph{Mirror map and Tate curve.} These are Lemma~\ref{lem:l1:tate}, which is what the proofs of Lemma~\ref{lem:mirror} and Proposition~\ref{prop:crys} use.
+\item \emph{Descent.} Lemma~\ref{lem:l1:twistdescent} replaces~\eqref{eq:descent}.
+\item \emph{CM line.} By Lemma~\ref{lem:l1:genus}, $K$ is contained in $\Q(\sqrt{D_\chi},\sqrt{D_{\rm real}})$. The isomorphism $\eta_\rho$ intertwines the CM endomorphisms of $E_\rho$ and $E_{-\rho}$ up to sign, by the argument of Lemma~\ref{lem:CMline}. The relation $A\delta_\CM+B=0$ at $\tau_0$ holds by the definition of $B/A$ in~\eqref{eq:l1:series}, since $\delta_\CM$ is computed from $\Theta=F_0=E_4^{1/2}$ exactly as in Lemma~\ref{lem:CMline}, and $\Theta'/\Theta=\frac{2\pi i}{2}\cdot\frac{E_2E_4-E_6}{3E_4}$ by Ramanujan's equation.
 \end{itemize}
-With these, the proofs of Lemma~\ref{lem:CMline} and of Proposition~\ref{prop:weighted} go through word for word, except for the determination of the sign of $\lambda_p$. That step uses \cite[Theorem~1]{CDLNS}, whose hypotheses include the family $s=6$ and the condition that $B/A$ be a $p$-adic unit; together with Deuring's criterion and Lemma~\ref{lem:l1:genus} it gives $\lambda_p=\chi(p)p$ when $p\nmid B$.
+With these, the proofs of Lemma~\ref{lem:CMline} and of Proposition~\ref{prop:weighted} go through word for word, except for the determination of the sign of $\lambda_p$. That step uses \cite[Theorem~1]{CDLNS}. Its hypotheses, in its notation, are: the family is one of $d=2,3,4,6$ (here $d=s=6$); $\lambda_d=z$ is rational with $|z|<1$, which holds in all eleven rows; the fibre over $z$ has complex multiplication; $p$ is prime to the discriminant of the curve and unramified in $\Q(\sqrt{1-z})$; and $z$ and $B/A$ are $p$-adic units. The theorem gives $S_p\equiv\pm\bigl(\frac{1-z}p\bigr)Bp\pmod{p^2}$, with the sign $+$ exactly when the CM curve is ordinary at $p$, that is, by Deuring's criterion \cite[Chapter~13]{Lan87}, when $\chi_K(p)=1$. With Lemma~\ref{lem:l1:genus} this gives $\lambda_p=\chi(p)p$ when $p\nmid B$.
 \end{proof}
 
 \begin{remark}\label{rem:l1:transferchecks}
@@ -120,4 +172,4 @@ The function $h_1=E_6/E_4^{1/2}$ does not extend to a meromorphic function on th
 $E_4$ has a simple zero at $e^{2\pi i/3}$ and $E_6$ does not vanish there, so $h_1$ changes sign under analytic continuation around that point. The de Rham realization on the Tate curve of a class pulled back from $Y(N)$ is given by a modular form of level $N$ \cite[Proposition~4.3.3]{KLZ}, which is holomorphic on the upper half-plane.
 \end{proof}
 
-Geometrically, the series lives on the double cover $\rho^2=1-z$ of the $t$-line, which is branched over $j=0$ and $j=1728$. A finite-index subgroup of $SL_2(\Z)$ cannot produce a cover branched to order two over the elliptic point of order three, so this cover is not a modular curve. The remedy, in Section~\ref{sec:l1reg}, is a family of K3 surfaces over the $t$-line whose transcendental part is $\mathbb V$; on it a coordinate symbol of Doran and Kerr provides the class with de Rham realization~\eqref{eq:l1:adR}.
+Geometrically, the series lives on the double cover $\rho^2=1-z$ of the $t$-line, which is branched over $j=0$ and $j=1728$. For a subgroup $\Gamma$ of finite index in $PSL_2(\Z)$, the ramification index of $\Gamma\backslash\mathfrak H\to PSL_2(\Z)\backslash\mathfrak H$ at a point over $j=0$ is the index of the stabilizer in $\Gamma$ of a point of the orbit of $e^{2\pi i/3}$ in its stabilizer in $PSL_2(\Z)$, which has order three; so it is $1$ or $3$ \cite[Section~3.1]{DS05}. Near $j=0$, $E_4$ has a simple zero in the local coordinate of the upper half-plane and $1-z=1-1728/j$ has a simple pole as a function of $j$, so the $\rho$-cover has ramification index $2$ over $j=0$. Hence it is not of the form $\Gamma\backslash\mathfrak H$. The remedy, in Section~\ref{sec:l1reg}, is a family of K3 surfaces over the $t$-line whose transcendental part is $\mathbb V$; on it a coordinate symbol of Doran and Kerr provides the class with de Rham realization~\eqref{eq:l1:adR}.
