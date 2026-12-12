@@ -4,6 +4,7 @@
 \usepackage[hidelinks]{hyperref}
 
 \numberwithin{equation}{section}
+\renewcommand{\thepart}{\Roman{part}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -183,6 +184,7 @@ a_3(q)=\sum_{m,n\in\Z}q^{m^2+mn+n^2},\qquad b_3(q)=\sum_{m,n\in\Z}e^{2\pi i(m-n)
 For a discriminant $\Delta$, $\chi_\Delta=(\frac{\Delta}{\cdot})$ is the Kronecker symbol; for an odd prime $l$, $(\frac{a}{l})$ is the Legendre symbol. For a number field $F$, $K_3^{(2)}(F)_\Q$ is the weight-two Adams eigenspace of $K_3(F)\otimes\Q$, which equals $H^1_{\rm mot}(F,\Q(2))$ \cite{Wei13,Bur02}. The Bloch symbol $[u]_2$ of an element $u\in F^\times$ is its class in the Bloch group; when $u$ is a root of unity it defines an element of $K_3^{(2)}(F)_\Q$ \cite{Zag91,Blo00}. Generalized Bernoulli numbers $B_{k,\chi}$ are defined with $B_1(x)=x-\frac12$, so that $L(1-k,\chi)=-B_{k,\chi}/k$ for $k\ge1$ \cite[Theorem~4.2]{Was97}. In particular $L(3-p,\chi)$ is a $p$-integral rational number for $p$ prime to the conductor of $\chi$. We write $v_p$ for the $p$-adic valuation and $q=e^{2\pi i\tau}$.
 
 %======================================================================
+\part{Levels two, three and four}
 \section{The three families}\label{sec:families}
 
 \subsection{Binomial normalization and the operators}
@@ -878,12 +880,13 @@ Both sides were computed modulo $p^4$ in exact arithmetic. The truncated sum $S_
 Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes the proof of Theorem~\ref{thm:main}.
 
 %======================================================================
-% Part II: the level-1 family (s = 6). One file per section; owners in notes/COORDINATION.md.
-\input{level1_family}     % agent-B
-\input{level1_regulator}  % agent-B
-\input{level1_curve}      % agent-A
-\input{level1_tame}       % agent-A
-\input{level1_bloch}      % agent-B
+% Part II: the level-one family (s = 6), one file per section.
+\part{The level-one family}
+\input{level1_family}
+\input{level1_regulator}
+\input{level1_curve}
+\input{level1_tame}
+\input{level1_bloch}
 
 \begin{thebibliography}{99}
 \bibitem{Ban02} K.~Bannai, Syntomic cohomology as a $p$-adic absolute Hodge cohomology, \emph{Math. Z.} \textbf{242} (2002), 443--480.
@@ -905,6 +908,7 @@ Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes
 \bibitem{Bur02} J.~I.~Burgos Gil, \emph{The Regulators of Beilinson and Borel}, CRM Monograph Series \textbf{15}, Amer. Math. Soc., Providence, 2002.
 \bibitem{ChanCooper} H.~H.~Chan and S.~Cooper, Rational analogues of Ramanujan's series for $1/\pi$, \emph{Math. Proc. Cambridge Philos. Soc.} \textbf{153} (2012), 361--383.
 \bibitem{CDLNS} S.~Chisholm, A.~Deines, L.~Long, G.~Nebe and H.~Swisher, $p$-adic analogues of Ramanujan type formulas for $1/\pi$, \emph{Mathematics} \textbf{1} (2013), 9--30.
+\bibitem{Chud} D.~V.~Chudnovsky and G.~V.~Chudnovsky, Approximations and complex multiplication according to Ramanujan, in: \emph{Ramanujan Revisited (Urbana-Champaign, 1987)}, Academic Press, Boston, 1988, 375--472.
 \bibitem{Col} R.~F.~Coleman, Dilogarithms, regulators and $p$-adic $L$-functions, \emph{Invent. Math.} \textbf{69} (1982), 171--208.
 \bibitem{Coo17} S.~Cooper, \emph{Ramanujan's Theta Functions}, Springer, Cham, 2017.
 \bibitem{Cox13} D.~A.~Cox, \emph{Primes of the Form $x^2+ny^2$}, 2nd ed., Wiley, Hoboken, 2013.
