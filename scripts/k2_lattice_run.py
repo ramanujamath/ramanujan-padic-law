@@ -15,7 +15,8 @@ else:
     line = [l for l in open(src) if l.startswith("FINAL S:")][0]
     start = [tuple(map(int, m)) for m in re.findall(r"\[(\d+),(\d+),(\d+)\]", line)]
     Q1 = max((p * p if t == 2 else p) for (p, r, t) in start) + 1
-Bmax = max(60 * Q1, 40000)
+import os
+Bmax = min(max(60 * Q1, 40000), int(os.environ.get('K2BMAX', str(10**12))))
 F = KL.Field(d, hcl, max(Q1, 200), 4 * Bmax + 10)
 els = KL.element_list(F, Bmax)
 if start is None:

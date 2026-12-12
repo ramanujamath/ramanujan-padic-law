@@ -1,0 +1,116 @@
+inert-removed p=1129 N=1274641 (gamma = -1 + w)
+fast-removed N=1248503 (count 5000, with e>1: 610) P/N^2=0.1111 e=1 prods/N=7.1
+inert-removed p=1093 N=1194649 (gamma = -2 + w)
+inert-removed p=1087 N=1181569 (gamma = -2 + w)
+fast-removed N=1177667 (count 10000, with e>1: 1138) P/N^2=0.0625 e=1 prods/N=7.5
+inert-removed p=1069 N=1142761 (gamma = -6 + w)
+fast-removed N=1108703 (count 15000, with e>1: 1780) P/N^2=0.0625 e=1 prods/N=8.7
+inert-removed p=1051 N=1104601 (gamma = -1 + w)
+inert-removed p=1039 N=1079521 (gamma = -3 + w)
+inert-removed p=1033 N=1067089 (gamma = -3 + w)
+inert-removed p=1031 N=1062961 (gamma = -6 + w)
+inert-removed p=1019 N=1038361 (gamma = -4 + w)
+fast-removed N=1037339 (count 20000, with e>1: 2462) P/N^2=0.1111 e=1 prods/N=6.5
+inert-removed p=1013 N=1026169 (gamma = -1 + w)
+inert-removed p=1009 N=1018081 (gamma = -3 + w)
+inert-removed p=991 N=982081 (gamma = -1 + w)
+inert-removed p=983 N=966289 (gamma = -1 + w)
+fast-removed N=965443 (count 25000, with e>1: 3086) P/N^2=0.1111 e=1 prods/N=6.7
+inert-removed p=977 N=954529 (gamma = -4 + w)
+inert-removed p=967 N=935089 (gamma = -2 + w)
+inert-removed p=953 N=908209 (gamma = -5 + w)
+fast-removed N=895901 (count 30000, with e>1: 3700) P/N^2=0.1111 e=1 prods/N=6.7
+inert-removed p=929 N=863041 (gamma = -8 + w)
+fast-removed N=825883 (count 35000, with e>1: 4344) P/N^2=0.1111 e=1 prods/N=9.0
+KEEP ideal 63512: p=795001 r=794115 N=795001 type=1 (T2) maxNC/N=2510.15
+KEEP ideal 63511: p=795001 r=886 N=795001 type=1 (T2) maxNC/N=2510.15
+inert-removed p=881 N=776161 (gamma = -1 + w)
+KEEP ideal 61712: p=770641 r=674356 N=770641 type=1 (T2) maxNC/N=2512.89
+KEEP ideal 61711: p=770641 r=96285 N=770641 type=1 (T2) maxNC/N=2512.89
+inert-removed p=877 N=769129 (gamma = -1 + w)
+fast-removed N=758629 (count 40000, with e>1: 4960) P/N^2=0.1111 e=1 prods/N=7.5
+inert-removed p=863 N=744769 (gamma = -4 + w)
+fast-removed N=690073 (count 45000, with e>1: 5590) P/N^2=0.1111 e=2 prods/N=6.7
+inert-removed p=829 N=687241 (gamma = -4 + w)
+inert-removed p=827 N=683929 (gamma = -6 + w)
+inert-removed p=823 N=677329 (gamma = -1 + w)
+inert-removed p=821 N=674041 (gamma = -3 + w)
+inert-removed p=811 N=657721 (gamma = -1 + w)
+fast-removed N=621133 (count 50000, with e>1: 6206) P/N^2=0.0625 e=1 prods/N=8.9
+inert-removed p=787 N=619369 (gamma = -1 + w)
+inert-removed p=761 N=579121 (gamma = -7 + w)
+inert-removed p=757 N=573049 (gamma = -1 + w)
+inert-removed p=751 N=564001 (gamma = -1 + w)
+fast-removed N=553433 (count 55000, with e>1: 6830) P/N^2=0.0625 e=1 prods/N=10.0
+inert-removed p=743 N=552049 (gamma = -2 + w)
+inert-removed p=733 N=537289 (gamma = -3 + w)
+KEEP ideal 43340: p=525529 r=524811 N=525529 type=1 (T2) maxNC/N=2523.40
+KEEP ideal 43339: p=525529 r=718 N=525529 type=1 (T2) maxNC/N=2523.40
+inert-removed p=709 N=502681 (gamma = -2 + w)
+fast-removed N=484643 (count 60000, with e>1: 7450) P/N^2=0.1111 e=1 prods/N=8.1
+inert-removed p=691 N=477481 (gamma = -1 + w)
+inert-removed p=683 N=466489 (gamma = -1 + w)
+inert-removed p=673 N=452929 (gamma = -2 + w)
+inert-removed p=661 N=436921 (gamma = -2 + w)
+inert-removed p=653 N=426409 (gamma = -2 + w)
+inert-removed p=647 N=418609 (gamma = -3 + w)
+fast-removed N=414929 (count 65000, with e>1: 8108) P/N^2=0.0625 e=1 prods/N=8.2
+inert-removed p=643 N=413449 (gamma = -3 + w)
+inert-removed p=641 N=410881 (gamma = -4 + w)
+inert-removed p=619 N=383161 (gamma = -2 + w)
+inert-removed p=607 N=368449 (gamma = -1 + w)
+inert-removed p=601 N=361201 (gamma = -6 + w)
+inert-removed p=599 N=358801 (gamma = -4 + w)
+fast-removed N=344599 (count 70000, with e>1: 8730) P/N^2=0.1111 e=1 prods/N=7.3
+inert-removed p=587 N=344569 (gamma = -4 + w)
+KEEP ideal 29410: p=342049 r=228200 N=342049 type=1 (T2) maxNC/N=2515.23
+KEEP ideal 29409: p=342049 r=113849 N=342049 type=1 (T2) maxNC/N=2515.23
+KEEP ideal 28610: p=331921 r=265594 N=331921 type=1 (T2) maxNC/N=2504.96
+KEEP ideal 28609: p=331921 r=66327 N=331921 type=1 (T2) maxNC/N=2504.96
+KEEP ideal 28068: p=325201 r=260106 N=325201 type=1 (T2) maxNC/N=2512.90
+KEEP ideal 28067: p=325201 r=65095 N=325201 type=1 (T2) maxNC/N=2512.90
+inert-removed p=569 N=323761 (gamma = -5 + w)
+inert-removed p=563 N=316969 (gamma = -3 + w)
+inert-removed p=557 N=310249 (gamma = -1 + w)
+fast-removed N=296083 (count 73500, with e>1: 9128) P/N^2=0.1111 e=1 prods/N=6.7
+inert-removed p=541 N=292681 (gamma = -1 + w)
+fast-removed N=290057 (count 74000, with e>1: 9197) P/N^2=0.1111 e=4 prods/N=6.7
+fast-removed N=283579 (count 74500, with e>1: 9252) P/N^2=0.1111 e=1 prods/N=10.4
+KEEP ideal 24310: p=278329 r=277811 N=278329 type=1 (T2) maxNC/N=2506.67
+KEEP ideal 24309: p=278329 r=518 N=278329 type=1 (T2) maxNC/N=2506.67
+fast-removed N=276779 (count 75000, with e>1: 9306) P/N^2=0.1111 e=1 prods/N=8.3
+KEEP ideal 24002: p=274201 r=273687 N=274201 type=1 (T2) maxNC/N=2506.65
+KEEP ideal 24001: p=274201 r=514 N=274201 type=1 (T2) maxNC/N=2506.65
+inert-removed p=523 N=273529 (gamma = -1 + w)
+fast-removed N=269851 (count 75500, with e>1: 9384) P/N^2=0.1111 e=1 prods/N=10.2
+KEEP ideal 23634: p=269641 r=202148 N=269641 type=1 (T2) maxNC/N=2513.01
+KEEP ideal 23633: p=269641 r=67493 N=269641 type=1 (T2) maxNC/N=2513.01
+KEEP ideal 23240: p=264769 r=176652 N=264769 type=1 (T2) maxNC/N=2510.38
+KEEP ideal 23239: p=264769 r=88117 N=264769 type=1 (T2) maxNC/N=2510.38
+fast-removed N=262643 (count 76000, with e>1: 9478) P/N^2=0.1111 e=1 prods/N=9.6
+KEEP ideal 22928: p=260569 r=195506 N=260569 type=1 (T2) maxNC/N=2504.56
+KEEP ideal 22927: p=260569 r=65063 N=260569 type=1 (T2) maxNC/N=2504.56
+inert-removed p=509 N=259081 (gamma = -10 + w)
+fast-removed N=255121 (count 76500, with e>1: 9559) P/N^2=0.1111 e=2 prods/N=7.7
+KEEP ideal 22410: p=254041 r=253547 N=254041 type=1 (T2) maxNC/N=2507.21
+KEEP ideal 22409: p=254041 r=494 N=254041 type=1 (T2) maxNC/N=2507.21
+KEEP ideal 22400: p=253969 r=152369 N=253969 type=1 (T2) maxNC/N=2508.38
+KEEP ideal 22399: p=253969 r=101600 N=253969 type=1 (T2) maxNC/N=2508.38
+inert-removed p=503 N=253009 (gamma = -3 + w)
+KEEP ideal 22144: p=250681 r=188086 N=250681 type=1 (T2) maxNC/N=2511.25
+KEEP ideal 22143: p=250681 r=62595 N=250681 type=1 (T2) maxNC/N=2511.25
+inert-removed p=499 N=249001 (gamma = -4 + w)
+fast-removed N=247651 (count 77000, with e>1: 9652) P/N^2=0.0625 e=1 prods/N=12.1
+KEEP ideal 21650: p=244261 r=243777 N=244261 type=1 (T2) maxNC/N=2512.34
+KEEP ideal 21649: p=244261 r=484 N=244261 type=1 (T2) maxNC/N=2512.34
+KEEP ideal 21510: p=242449 r=181765 N=242449 type=1 (T2) maxNC/N=2506.85
+KEEP ideal 21509: p=242449 r=60684 N=242449 type=1 (T2) maxNC/N=2506.85
+inert-removed p=491 N=241081 (gamma = -1 + w)
+fast-removed N=239711 (count 77500, with e>1: 9780) P/N^2=0.1111 e=1 prods/N=9.4
+fast-removed N=231293 (count 78000, with e>1: 9898) P/N^2=0.1111 e=1 prods/N=8.3
+KEEP ideal 20278: p=226129 r=169661 N=226129 type=1 (T2) maxNC/N=2505.69
+KEEP ideal 20277: p=226129 r=56468 N=226129 type=1 (T2) maxNC/N=2505.69
+fast-removed N=223361 (count 78500, with e>1: 10032) P/N^2=0.1111 e=2 prods/N=6.9
+removed N=222553 p=222553 type=1 maxNC/N=415.30 g=(-1,0) exact T2=0 T1=0
+inert-removed p=467 N=218089 (gamma = -9 + w)
+fast-removed N=215531 (count 79000, with e>1: 10150) P/N^2=0.1111 e=1 prods/N=8.0

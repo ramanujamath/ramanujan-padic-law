@@ -75,7 +75,7 @@ class Field:
                 self._add(p, r, 1, p); self._add(p, p - r, 1, p)
             else:
                 self.kind[p] = 2; self._add(p, 0, 2, p * p)
-        spf = np.zeros(nsieve + 1, dtype=np.int64)
+        spf = np.zeros(nsieve + 1, dtype=np.int32)
         for p in primes_upto(int(nsieve ** 0.5) + 1).tolist():
             m = spf[p * p::p]; m[m == 0] = p; spf[p * p::p] = m
         z = np.nonzero(spf == 0)[0]; spf[z] = z

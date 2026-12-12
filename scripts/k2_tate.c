@@ -30,6 +30,8 @@
 #include <string.h>
 #include <math.h>
 #include <stdint.h>
+#include <time.h>
+static double now(void){ struct timespec ts; clock_gettime(CLOCK_MONOTONIC,&ts); return ts.tv_sec+1e-9*ts.tv_nsec; }
 
 typedef long long ll;
 typedef unsigned long long ull;
@@ -184,6 +186,13 @@ int main(int argc, char **argv){
       I[nI]=(Ideal){p,r,p,1}; idxA[p]=nI; nI++; I[nI]=(Ideal){p,p-r,p,1}; idxB[p]=nI; nI++; }
   }
   inS = malloc(nI); for(int i=0;i<nI;i++) inS[i]=1;
+  ll K2TOP = getenv("K2TOP") ? atoll(getenv("K2TOP")) : 0;
+  ll INERTMAX0 = getenv("K2INERTMAX") ? atoll(getenv("K2INERTMAX")) : 0;
+  if(K2TOP){ for(int i=0;i<nI;i++) if(I[i].norm > K2TOP && !(I[i].type==2 && INERTMAX0 && I[i].norm > INERTMAX0)) inS[i]=0;
+    fprintf(stderr,"assuming all ideals of norm > %lld already removed (separate run)\n", K2TOP);
+    if(getenv("K2KEEPFILE")){ FILE *fk=fopen(getenv("K2KEEPFILE"),"r"); ll kp,kr; int nk2=0;
+      while(fscanf(fk,"%lld %lld",&kp,&kr)==2){ for(int i=0;i<nI;i++) if(I[i].p==kp && I[i].r==kr){ inS[i]=1; nk2++; } }
+      fclose(fk); fprintf(stderr,"kept present from file: %d ideals\n", nk2); } }
   /* inert primes with p^2 > CF are not in S: mark kind so element_ok rejects */
   /* (element_ok: kd==2 with idxA=-1 -> need handling) */
   fprintf(stderr,"D=%lld CF=%lld ideals=%d\n",D,CF,nI);
@@ -228,21 +237,316 @@ int main(int argc, char **argv){
     for(ll i=0;i<n;i++){ ELn[i]=tmp[3*i]; ELa[i]=tmp[3*i+1]; ELb[i]=tmp[3*i+2]; } free(tmp);
     fprintf(stderr,"element list: %lld elements up to norm %lld\n", nEL, LMAX); }
   int nfail=0;
-  ll maxC_ratio_num=0;
   ll *repa = NULL, *repb = NULL; ll capC = 0;
   int *ord = malloc(sizeof(int)*nI); for(int i=0;i<nI;i++) ord[i]=i;
   for(int i=1;i<nI;i++){ int x=ord[i], j=i-1; while(j>=0 && I[ord[j]].norm > I[x].norm){ ord[j+1]=ord[j]; j--; } ord[j+1]=x; }
+  ll *prefSV = malloc(sizeof(ll)*(nI+1)); prefSV[0]=0;
+  for(int k=0;k<nI;k++){ ll nn = normx(SVa[ord[k]],SVb[ord[k]]); prefSV[k+1] = prefSV[k] > nn ? prefSV[k] : nn; }
+  ll maxRG = 1; for(int k=0;k<nRG;k++){ ll nn=normx(RGa[k],RGb[k]); if(nn>maxRG) maxRG=nn; }
+  ll keepMax = 0; long nfast = 0;
+  if(K2TOP) for(int i=0;i<nI;i++) if(I[i].norm > K2TOP && inS[i]){ ll nn = normx(SVa[i],SVb[i]); if(nn > keepMax) keepMax = nn; }
+  unsigned char *bits = NULL; ll capbits = 0; ll *rr = NULL; ll caprr = 0; ll *rn=NULL, *rA=NULL, *rB=NULL, *invk=NULL; unsigned char *hbits=NULL; ll *l3inv=NULL, *l3n=NULL; long nfastE=0, ndefer=0, nfastI=0; ll *minN=NULL, capminN=0, *inv2=NULL, capinv=0;
+  int FAST = getenv("K2FAST") ? atoi(getenv("K2FAST")) : 1;
+  ll INERTMAX = getenv("K2INERTMAX") ? atoll(getenv("K2INERTMAX")) : 0;
   for(int io = nI-1; io>=0; io--){
     int iv = ord[io];
     Ideal v = I[iv];
     if(v.norm < stopbelow) break;
     if(io % 500 == 0){ fprintf(stderr,"progress io=%d N=%lld fails=%d\n", io, v.norm, nfail); }
     if(v.type==3 || v.norm <= QA){ continue; } /* keep ramified and the set A */
+    if(K2TOP && v.norm > K2TOP) continue;
     Q = v.norm; Rp = v.p; Rr = v.r; Rinert = (v.type==2);
     ll ncls = Rinert ? Rp*Rp : Rp;
     if(ncls > capC){ capC = ncls; repa = realloc(repa,sizeof(ll)*capC); repb=realloc(repb,sizeof(ll)*capC); }
-    for(ll t=0;t<ncls;t++){ repa[t]=0; repb[t]=0; }
     int fail = 0; const char *why = "";
+
+    /* ---------- fast certificate (split v) ----------
+       G0 = small elements (norm < Nv, hence S'-units prime to v), H0 = <beta(G0)> of index
+       e in k^*, and (if e > 1) one more element g* with <H0, beta(g*)> = k^*.
+       C0 = { b1 b2 : N(b_i) < Nv, N(b1 b2) <= P } covering H0, rep(1) = 1.
+       By the lemma N(a-b) < Nv^2 => a/b in U_1 (all ideals of norm < Nv lie in S'):
+         T2 for G0:  N(c g - c') <= (sqrt(P)(|g|+1))^2 < Nv^2;
+         so M0 = <G0> mod U_1 is isomorphic to H0 and equals C0 mod U_1 (Tate's argument);
+         g*^e = c0 mod U_1 for the representative c0 of beta(g*)^e (one explicit check),
+         so M = M0 u M0 g* u ... u M0 g*^{e-1} is a group of order <= Nv - 1;
+         T1: every w in W has w g*^j in C0 U_1 for the j with beta(w g*^j) in H0, since
+             N(w g*^j - c) <= (sqrt(MW) |g*|^{e-1} + sqrt(P))^2 < Nv^2.
+       Hence U/U_1 = M, of order <= Nv - 1, and beta onto gives U_1 = ker beta.
+       Only the covering of H0 is checked by enumeration (bitset, classes up to sign). */
+    double tA=now(), tB=0, tC=0, tD=0;
+    /* ---------- fast certificate for inert v = (p) ----------
+       C_rat = { r : 0 < |r| <= (p-1)/2 } (classes of F_p^*), C_Q = { 1 } u { a + w : |a| <= (p-1)/2 }
+       (classes of F_{p^2}^* / F_p^*).  All these, and every rational integer m with m^2 < Nv,
+       have norm < Nv, so they are S'-units prime to v.  With pi = p:
+       (i)  small rationals g (g^2 < Nv) generating F_p^*: r g = r'' + p m, m small, so
+            C_rat is closed under them mod U_1 and M0 := <G0> mod U_1 is isomorphic to F_p^*;
+       (ii) gamma = a0 + w with image of order p+1 in F_{p^2}^* mod F_p^*: for x in C_Q,
+            x gamma = rho z + p s with rho a rational S'-unit, z in C_Q, s an S'-unit prime to
+            p (checked); so gamma^k runs through M0 C_Q and gamma^{p+1} lies in M0;
+       (iii) every w = w1 + w2 w in W satisfies w = w2 x + p s (x in C_Q) or w = r + p m,
+            with s, m small: W lies in M0 <gamma>.
+       Hence U/U_1 = M0 <gamma> has order <= (p-1)(p+1) = Nv - 1, and U_1 = ker beta. */
+    if(FAST && Rinert){
+      ll p = Rp, hf = (p-1)/2; int okI = 1;
+      ll MW = prefSV[io]; if(keepMax > MW) MW = keepMax; if(maxRG > MW) MW = maxRG;
+      if(hf*hf + D >= Q) okI = 0;                     /* C_Q has norms < Nv */
+      long double sw2 = sqrtl((long double)MW/(long double)D), sw = sqrtl((long double)MW);
+      if(okI && !(sw2 < (long double)p)) okI = 0;      /* w2^2 < Nv */
+      if(okI && !((sw + sw2*hf)/(long double)p + 1.0L < (long double)p)) okI = 0;  /* s^2 < Nv */
+      /* G0: small rationals generating F_p^* (orders in F_p^*, cyclic of order p-1) */
+      if(okI){
+        ll ordp = p-1; ull pf[64]; int pe[64]; int nk = factor(ordp,pf,pe); int reach[64]; for(int k=0;k<nk;k++) reach[k]=0;
+        int done=0; ll gmax=1;
+        for(ll g=-1; g*g < Q && !done; g = (g==-1)? 2 : g+1){
+          ll gm = ((g%p)+p)%p; if(gm==0) continue;
+          int gain=0; int ex2[64];
+          for(int kk=0;kk<nk;kk++){ ll m=ordp; for(int j=0;j<pe[kk];j++) m/=pf[kk];
+            ll y=powmod(gm,m,p); int e=0; while(y!=1){ y=powmod(y,pf[kk],p); e++; } ex2[kk]=e; if(e>reach[kk]) gain=1; }
+          if(!gain) continue;
+          if(llabs(g) > gmax) gmax = llabs(g);
+          for(int kk=0;kk<nk;kk++) if(ex2[kk]>reach[kk]) reach[kk]=ex2[kk];
+          done=1; for(int kk=0;kk<nk;kk++) if(reach[kk]<pe[kk]) done=0;
+        }
+        if(!done) okI = 0;
+        /* closure of C_rat under g: |m| <= (gmax*hf + hf)/p, need m^2 < Nv */
+        if(okI && !((gmax*hf + hf)/p + 1 < p)) okI = 0;
+      }
+      /* gamma = a0 + w generating F_{p^2}^* mod F_p^* */
+      ll a0 = 0; int foundg = 0;
+      if(okI){
+        ll ord2 = p+1; ull pf[64]; int pe[64]; int nk = factor(ord2,pf,pe);
+        for(ll t=0; t<=2*hf && !foundg; t++){
+          ll a = (t%2==0) ? t/2 : -(t+1)/2; if(llabs(a) > hf) continue;
+          ll c = cls(a,1); ll y = fpow(c, p-1); int ok=1;
+          for(int kk=0;kk<nk;kk++) if(fpow(y, ord2/pf[kk]) == ONE()){ ok=0; break; }
+          if(ok){ a0 = a; foundg = 1; }
+        }
+        if(!foundg) okI = 0;
+      }
+      /* orbit of gamma on C_Q: x = 1 -> gamma; then x = a + w -> rho z + p s */
+      if(okI){
+        ll steps = 0; int isone = 0; ll a = a0;        /* x = gamma = a0 + w after the first step */
+        while(steps < p+2){
+          steps++;
+          ll A = a*a0 - D, B = a + a0;
+          if(B == 0){ /* x gamma = A rational = -N(gamma): rho = A, z = 1; rho is an S'-unit (N(gamma) < Nv) */
+            isone = 1; break;
+          }
+          ll Bm = ((B%p)+p)%p; ll inv = powmod(Bm, p-2, p);
+          ll c = mulmod(((A%p)+p)%p, inv, p); if(c > hf) c -= p;
+          ll num = A - B*c; if(num % p != 0){ okI = 0; break; }
+          ll sv = num / p;
+          if(sv != 0){
+            if(!(sv*sv < Q && sv % p != 0)){
+              /* fallback: rho = B + p (or B - p), kappa = s - c - w; check exactly */
+              ll rho2 = (B > 0) ? B - p : B + p;         /* |rho2| < p as well */
+              ll ka = (A - rho2*c)/p, kb = a + a0 - rho2; /* x gamma - rho2 (c + w) = p (ka + (kb/p) w) */
+              if((A - rho2*c) % p != 0 || kb % p != 0){ okI = 0; break; }
+              kb /= p;
+              if(!element_ok(ka, kb, iv, 0)){ okI = 0; break; }
+            }
+          }
+          a = c;
+          if(a == a0 && steps > 1){ okI = 0; break; }   /* cycled without reaching the rational class */
+        }
+        if(okI && (!isone || steps != p)) okI = 0;   /* gamma^1..gamma^p non-rational, gamma^(p+1) rational */
+      }
+      if(getenv("K2PROF")) fprintf(stderr,"inert p=%lld ok=%d a0=%lld\n", p, okI, a0);
+      if(okI){
+        inS[iv]=0; nfast++; nfastI++;
+        printf("inert-removed p=%lld N=%lld (gamma = %lld + w)\n", p, Q, a0); fflush(stdout);
+        continue;
+      }
+    }
+
+    if(Rinert && INERTMAX && Q > INERTMAX){
+      nfail++; ndefer++; { ll nn = normx(SVa[iv],SVb[iv]); if(nn > keepMax) keepMax = nn; }
+      printf("DEFER inert ideal %d: p=%lld N=%lld\n", iv, v.p, v.norm); fflush(stdout);
+      continue;
+    }
+    if(FAST && !Rinert){
+      ll MW = prefSV[io]; if(keepMax > MW) MW = keepMax; if(maxRG > MW) MW = maxRG;
+      ll ordk = ncls-1; ull pf[64]; int pe[64]; int nk = factor(ordk,pf,pe);
+      static const ll gcaps[] = {4, 9, 16, 25, 49, 121, 169, 289, 361, 529, 841, 961, 1369, 1681};
+      long double q = (long double)Q;
+      int ncfg = 0; long double cfS[16]; ll cfP[16], cfE[16], cfGs[16], cfGa[16], cfGb[16], cfH[16];
+      for(int ic=0; ic<(int)(sizeof(gcaps)/sizeof(gcaps[0])); ic++){
+        ll gcap = gcaps[ic]; if(gcap >= Q) break;
+        int reach[64]; for(int k=0;k<nk;k++) reach[k]=0;
+        ll gmN = 1;
+        for(int k=0;k<nSmall;k++){
+          ll a=SMa[k], b=SMb[k]; ll nn = normx(a,b); if(nn > gcap) break;
+          ll c = cls(a,b); if(c==0) continue;
+          int gain=0; int ex2[64];
+          for(int kk=0;kk<nk;kk++){ ll m = ordk; for(int j=0;j<pe[kk];j++) m/=pf[kk];
+            ll y = fpow(c,m); int e=0; while(y!=ONE()){ y=fpow(y,pf[kk]); e++; } ex2[kk]=e; if(e>reach[kk]) gain=1; }
+          if(!gain) continue;
+          if(nn > gmN) gmN = nn;
+          for(int kk=0;kk<nk;kk++) if(ex2[kk]>reach[kk]) reach[kk]=ex2[kk];
+        }
+        ll H = 1; for(int kk=0;kk<nk;kk++) for(int j=0;j<reach[kk];j++) H *= (ll)pf[kk];
+        ll e = ordk / H;
+        if(e > 6) continue;
+        ll gsN = 1, gsa = 0, gsb = 0;
+        if(e > 1){
+          int found = 0;
+          for(int k=0;k<nSmall && !found;k++){
+            ll a=SMa[k], b=SMb[k]; ll nn = normx(a,b); if(nn >= Q) break;
+            ll c = cls(a,b); if(c==0) continue;
+            int ok = 1;
+            for(int kk=0;kk<nk;kk++){ if(reach[kk] == pe[kk]) continue;
+              ll m = ordk; for(int j=0;j<pe[kk];j++) m/=pf[kk];
+              ll y = fpow(c,m); int ee=0; while(y!=ONE()){ y=fpow(y,pf[kk]); ee++; }
+              if(ee != pe[kk]) { ok = 0; break; } }
+            if(ok){ found=1; gsN = nn; gsa = a; gsb = b; }
+          }
+          if(!found) continue;
+        }
+        long double gm = sqrtl((long double)gmN), gs = sqrtl((long double)gsN);
+        long double P1 = q/(gm+1.0L); P1 *= P1;
+        long double sw = sqrtl((long double)MW); for(ll j=1;j<e;j++) sw *= gs;
+        long double P2 = q - sw; P2 = (P2 > 0) ? P2*P2 : 0;
+        long double PL = (P1 < P2 ? P1 : P2) * (1.0L - 1e-12L);
+        long double score = PL / (long double)e;
+        if(PL >= 1 && ncfg < 16){ cfS[ncfg]=score; cfP[ncfg]=(ll)PL; cfE[ncfg]=e; cfGs[ncfg]=gsN; cfGa[ncfg]=gsa; cfGb[ncfg]=gsb; cfH[ncfg]=H; ncfg++; }
+      }
+      /* try configurations in decreasing order of P/e until one covers */
+      int removedfast = 0;
+      for(int tries=0; tries<ncfg && tries<3 && !removedfast; tries++){
+      int ib=-1; for(int c=0;c<ncfg;c++) if(cfS[c] > 0 && (ib<0 || cfS[c] > cfS[ib])) ib=c;
+      if(ib < 0) break;
+      cfS[ib] = -1;
+      ll P = cfP[ib], e = cfE[ib], H = cfH[ib], bestGs = cfGs[ib], bestGa = cfGa[ib], bestGb = cfGb[ib];
+      int okb = (P >= 1);
+      if(okb){ /* strict inequalities re-checked */
+        long double sp = sqrtl((long double)P) * (1.0L + 1e-15L);
+        /* recompute gm for the chosen configuration conservatively: P <= q^2/(gm+1)^2 was
+           enforced above; here re-check T1 */
+        long double sw = sqrtl((long double)MW)*(1.0L+1e-15L); for(ll j=1;j<e;j++) sw *= sqrtl((long double)bestGs);
+        if(sw + sp >= q) okb = 0;
+      }
+      tB=now();
+      if(okb){
+        ll nb = 0, nall = 0;
+        while(nall < nEL && ELn[nall] < Q && ELn[nall] <= P) nall++;
+        if(nall > caprr){ caprr = nall; rr = realloc(rr, sizeof(ll)*caprr); rn = realloc(rn, sizeof(ll)*caprr);
+                          rA = realloc(rA, sizeof(ll)*caprr); rB = realloc(rB, sizeof(ll)*caprr); }
+        for(ll k=0;k<nall;k++){
+          if(!(ELb[k] > 0 || (ELb[k]==0 && ELa[k] > 0))) continue;
+          rr[nb] = cls(ELa[k],ELb[k]); rn[nb] = ELn[k]; rA[nb]=ELa[k]; rB[nb]=ELb[k]; nb++;
+        }
+        ll half = Rp/2;
+        ll nbytes = (half+8)/8; if(nbytes > capbits){ capbits = nbytes; bits = realloc(bits, capbits); hbits = realloc(hbits, capbits); }
+        memset(bits, 0, nbytes); memset(hbits, 0, nbytes);
+        double invp = 1.0/(double)Rp;
+        #define MULP(x,y) ({ ll _x=(x), _y=(y); ll _q=(ll)((double)_x*(double)_y*invp); ll _r=_x*_y-_q*Rp; while(_r<0) _r+=Rp; while(_r>=Rp) _r-=Rp; _r; })
+        #define CANON(t) ((t) <= half ? (t) : Rp-(t))
+        #define GETB(B,t) ((B)[(t)>>3] & (1<<((t)&7)))
+        #define SETB(B,t) ((B)[(t)>>3] |= (1<<((t)&7)))
+        /* H0 membership bitset (canonical classes), by walking powers of rho^e */
+        ll target = H/2;      /* -1 lies in H0 (it is the first element of G0) */
+        if(e == 1){ memset(hbits, 0xff, nbytes); }
+        else {
+          ll rho = 2; for(;;rho++){ int prim=1; for(int kk=0;kk<nk;kk++) if(fpow(rho, ordk/pf[kk])==1){prim=0;break;} if(prim) break; }
+          ll h = fpow(rho, e), x = 1;
+          for(ll k=0;k<H;k++){ SETB(hbits, CANON(x)); x = MULP(x,h); }
+        }
+        ll covered = 0, nprod = 0, cap = 20*ncls;
+        ll stride = 7919; while(nb % stride == 0) stride += 2;
+        for(ll i2=0; i2<nb && covered<target && nprod<cap; i2++){
+          ll k2 = (i2*stride + 12345) % nb;
+          ll lim = P / rn[k2]; if(lim < rn[0]) continue;
+          ll r2 = rr[k2];
+          for(ll k1=0; k1<nb && rn[k1] <= lim; k1++){
+            ll t = MULP(rr[k1], r2); t = CANON(t); nprod++;
+            if(GETB(hbits,t) && !GETB(bits,t)){ SETB(bits,t); covered++; if(covered==target) break; }
+          }
+        }
+        tC=now();
+        int needtab = (covered < target) || (e > 1);
+        if(needtab){
+          if(ncls > capminN){ capminN = ncls; minN = realloc(minN, sizeof(ll)*capminN); }
+          for(ll t=0;t<ncls;t++) minN[t] = 0;
+          for(ll k=0;k<nb;k++){ ll t=rr[k]; if(minN[t]==0) minN[t]=k+1; ll u=Rp-t; if(minN[u]==0) minN[u]=-(k+1); }
+        }
+        ll K2 = nb < 20000 ? nb : 20000;
+        if(needtab){
+          if(K2 > capinv){ capinv = K2; inv2 = realloc(inv2, sizeof(ll)*capinv); invk = realloc(invk, sizeof(ll)*capinv); }
+          ll stride2 = 104729; while(nb % stride2 == 0) stride2 += 2;
+          for(ll k=0;k<K2;k++){ ll kk = (k*stride2 + 777) % nb; inv2[k] = fpow(rr[kk], ncls-2); invk[k] = kk; }
+        }
+        if(covered < target){
+          for(ll t=1; t<=half && covered<target; t++){
+            if(!GETB(hbits,t) || GETB(bits,t)) continue;
+            int hit = 0;
+            for(ll k2=0;k2<K2;k2++){
+              ll t2 = MULP(t, inv2[k2]); ll m1 = minN[t2]; nprod++;
+              if(m1){ ll k1 = (m1>0?m1:-m1)-1; if((i128)rn[k1]*rn[invk[k2]] <= (i128)P){ hit=1; break; } }
+            }
+            if(!hit) break;
+            SETB(bits,t); covered++;
+          }
+        }
+        if(covered < target){
+          /* phase 3: representatives b1 (b2 b3) with three small factors, N(b1 b2 b3) <= P */
+          ll L = 0, capL = 30000; if(!l3inv){ l3inv = malloc(sizeof(ll)*capL); l3n = malloc(sizeof(ll)*capL); }
+          for(ll k3=0; k3<nb && L<capL; k3++){
+            if(rn[k3]*rn[0]*rn[0] > P) break;
+            for(ll k2=0; k2<=k3 && L<capL; k2++){
+              i128 nn = (i128)rn[k2]*rn[k3]; if(nn*rn[0] > P) break;
+              l3inv[L] = fpow(MULP(rr[k2],rr[k3]), ncls-2); l3n[L] = (ll)nn; L++;
+            }
+          }
+          for(ll t=1; t<=half && covered<target; t++){
+            if(!GETB(hbits,t) || GETB(bits,t)) continue;
+            int hit = 0;
+            for(ll j=0;j<L;j++){
+              ll t2 = MULP(t, l3inv[j]); ll m1 = minN[t2]; nprod++;
+              if(m1){ ll k1 = (m1>0?m1:-m1)-1; if((i128)rn[k1]*l3n[j] <= (i128)P){ hit=1; break; } }
+            }
+            if(!hit) break;
+            SETB(bits,t); covered++;
+          }
+        }
+        int ok = (covered == target);
+        if(ok && e > 1){
+          /* g*^e = c0 (mod U_1): c0 = s b1 b2 the representative of beta(g*)^e */
+          i128 xa = 1, xb = 0;
+          for(ll j=0;j<e;j++){ i128 na = xa*bestGa - (i128)D*xb*bestGb, nb2 = xa*bestGb + xb*bestGa; xa = na; xb = nb2; }
+          ll hcls = fpow(cls(bestGa,bestGb), e);
+          int got = 0; ll ca=0, cb=0;
+          if(hcls == 1){ ca = 1; cb = 0; got = 1; }
+          for(ll k2=0;k2<K2 && !got;k2++){
+            ll t2 = MULP(hcls, inv2[k2]); ll m1 = minN[t2];
+            if(m1){ ll k1 = (m1>0?m1:-m1)-1, kk = invk[k2]; ll sg = (m1>0)?1:-1;
+              if((i128)rn[k1]*rn[kk] <= (i128)P){
+                ca = sg*(rA[k1]*rA[kk] - D*rB[k1]*rB[kk]); cb = sg*(rA[k1]*rB[kk] + rB[k1]*rA[kk]); got = 1; } }
+          }
+          if(!got) ok = 0;
+          else {
+            i128 za = xa - ca, zb = xb - cb;
+            if(!(za==0 && zb==0)){
+              i128 nz = za*za + (i128)D*zb*zb;
+              if(nz >= (i128)Q*Q){
+                if(za > (i128)4e18 || za < -(i128)4e18 || zb > (i128)4e18 || zb < -(i128)4e18) ok = 0;
+                else if(!element_ok((ll)za,(ll)zb,iv,1)) ok = 0;
+              }
+            }
+          }
+        }
+        tD=now();
+        if(getenv("K2PROF")) fprintf(stderr,"q=%lld P/q2=%.5f e=%lld g*N=%lld nb=%lld G %.3f ph1 %.3f ph2 %.3f cov=%lld/%lld prods/q=%.1f ok=%d\n",Q,(double)P/((double)Q*Q),e,bestGs,nb,tB-tA,tC-tB,tD-tC,covered,target,(double)nprod/ncls,ok);
+        if(ok){
+          inS[iv]=0; nfast++; if(e>1) nfastE++;
+          if(nfast % 5000 == 0 || (Q < 300000 && nfast % 500 == 0)){ printf("fast-removed N=%lld (count %ld, with e>1: %ld) P/N^2=%.4f e=%lld prods/N=%.1f\n", Q, nfast, nfastE, (double)P/((double)Q*Q), e, (double)nprod/ncls); fflush(stdout); }
+          removedfast = 1;
+        }
+      }
+      }
+      if(removedfast) continue;
+    }
+
+    for(ll t=0;t<ncls;t++){ repa[t]=0; repb[t]=0; }
     /* --- C: representatives --- */
     ll e1a,e1b,e2a,e2b;
     if(Rinert){ e1a=Rp; e1b=0; e2a=0; e2b=Rp; }
@@ -356,7 +660,7 @@ int main(int argc, char **argv){
       }
     }
     if(fail){
-      nfail++;
+      nfail++; { ll nn = normx(SVa[iv],SVb[iv]); if(nn > keepMax) keepMax = nn; }
       printf("KEEP ideal %d: p=%lld r=%lld N=%lld type=%d (%s) maxNC/N=%.2f\n", iv, v.p, v.r, v.norm, v.type, why, (double)maxNC/Q);
       fflush(stdout);
     } else {
@@ -364,6 +668,7 @@ int main(int argc, char **argv){
       if(v.norm < 5000 || iv%2000==0) { printf("removed N=%lld p=%lld type=%d maxNC/N=%.2f g=(%lld,%lld) exact T2=%lld T1=%lld\n", v.norm, v.p, v.type, (double)maxNC/Q, ga,gb,t2exact,t1exact); fflush(stdout); }
     }
   }
+  printf("fast removals: %ld (with e>1: %ld, inert: %ld), deferred inert: %ld\n", nfast, nfastE, nfastI, ndefer);
   printf("FINAL S:");
   int cnt=0; for(int i=0;i<nI;i++) if(inS[i]){ printf(" [%lld,%lld,%d]", I[i].p, I[i].r, I[i].type); cnt++; }
   printf("\n#S=%d\n",cnt);

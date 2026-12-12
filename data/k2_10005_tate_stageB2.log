@@ -1,0 +1,1075 @@
+fast-removed N=207797 (count 500, with e>1: 54) P/N^2=0.1111 e=1 prods/N=13.7
+KEEP ideal 18726: p=207169 r=155431 N=207169 type=1 (T2) maxNC/N=2506.13
+KEEP ideal 18725: p=207169 r=51738 N=207169 type=1 (T2) maxNC/N=2506.13
+fast-removed N=197507 (count 1000, with e>1: 106) P/N^2=0.1111 e=1 prods/N=8.6
+KEEP ideal 17884: p=196561 r=147373 N=196561 type=1 (T2) maxNC/N=2516.67
+KEEP ideal 17883: p=196561 r=49188 N=196561 type=1 (T2) maxNC/N=2516.67
+KEEP ideal 17774: p=195049 r=146240 N=195049 type=1 (T2) maxNC/N=2512.33
+KEEP ideal 17773: p=195049 r=48809 N=195049 type=1 (T2) maxNC/N=2512.33
+inert-removed p=439 N=192721 (gamma = -1 + w)
+inert-removed p=433 N=187489 (gamma = -1 + w)
+fast-removed N=186653 (count 1500, with e>1: 148) P/N^2=0.1111 e=1 prods/N=8.1
+KEEP ideal 17088: p=186649 r=139946 N=186649 type=1 (T2) maxNC/N=2509.05
+KEEP ideal 17087: p=186649 r=46703 N=186649 type=1 (T2) maxNC/N=2509.05
+inert-removed p=431 N=185761 (gamma = -1 + w)
+fast-removed N=175837 (count 2000, with e>1: 204) P/N^2=0.1111 e=1 prods/N=7.4
+inert-removed p=419 N=175561 (gamma = -11 + w)
+KEEP ideal 16108: p=174721 r=131071 N=174721 type=1 (T2) maxNC/N=2511.64
+KEEP ideal 16107: p=174721 r=43650 N=174721 type=1 (T2) maxNC/N=2511.64
+KEEP ideal 16068: p=174241 r=130651 N=174241 type=1 (T2) maxNC/N=2508.56
+KEEP ideal 16067: p=174241 r=43590 N=174241 type=1 (T2) maxNC/N=2508.56
+KEEP ideal 15832: p=171529 r=128620 N=171529 type=1 (T2) maxNC/N=2505.85
+KEEP ideal 15831: p=171529 r=42909 N=171529 type=1 (T2) maxNC/N=2505.85
+KEEP ideal 15754: p=170689 r=127991 N=170689 type=1 (T2) maxNC/N=2512.68
+KEEP ideal 15753: p=170689 r=42698 N=170689 type=1 (T2) maxNC/N=2512.68
+KEEP ideal 15486: p=167329 r=111460 N=167329 type=1 (T2) maxNC/N=2505.83
+KEEP ideal 15485: p=167329 r=55869 N=167329 type=1 (T2) maxNC/N=2505.83
+inert-removed p=409 N=167281 (gamma = -1 + w)
+fast-removed N=163819 (count 2500, with e>1: 256) P/N^2=0.1111 e=1 prods/N=12.5
+KEEP ideal 15076: p=162289 r=121705 N=162289 type=1 (T2) maxNC/N=2507.74
+KEEP ideal 15075: p=162289 r=40584 N=162289 type=1 (T2) maxNC/N=2507.74
+KEEP ideal 14934: p=160441 r=120326 N=160441 type=1 (T2) maxNC/N=2512.15
+KEEP ideal 14933: p=160441 r=40115 N=160441 type=1 (T2) maxNC/N=2512.15
+KEEP ideal 14912: p=160081 r=120061 N=160081 type=1 (T2) maxNC/N=2510.07
+KEEP ideal 14911: p=160081 r=40020 N=160081 type=1 (T2) maxNC/N=2510.07
+inert-removed p=397 N=157609 (gamma = -2 + w)
+inert-removed p=389 N=151321 (gamma = -2 + w)
+removed N=149251 p=149251 type=1 maxNC/N=340.13 g=(-1,0) exact T2=0 T1=0
+fast-removed N=146563 (count 3000, with e>1: 296) P/N^2=0.1111 e=1 prods/N=11.4
+inert-removed p=379 N=143641 (gamma = -1 + w)
+KEEP ideal 13316: p=141121 r=94156 N=141121 type=1 (T2) maxNC/N=2510.83
+KEEP ideal 13315: p=141121 r=46965 N=141121 type=1 (T2) maxNC/N=2510.83
+KEEP ideal 12130: p=127681 r=85056 N=127681 type=1 (T2) maxNC/N=2508.09
+KEEP ideal 12129: p=127681 r=42625 N=127681 type=1 (T2) maxNC/N=2508.09
+KEEP ideal 11732: p=123169 r=82052 N=123169 type=1 (T2) maxNC/N=2519.47
+KEEP ideal 11731: p=123169 r=41117 N=123169 type=1 (T2) maxNC/N=2519.47
+inert-removed p=347 N=120409 (gamma = -3 + w)
+KEEP ideal 10922: p=113761 r=75892 N=113761 type=1 (T2) maxNC/N=2505.11
+KEEP ideal 10921: p=113761 r=37869 N=113761 type=1 (T2) maxNC/N=2505.11
+inert-removed p=337 N=113569 (gamma = -4 + w)
+KEEP ideal 10262: p=106129 r=78141 N=106129 type=1 (T2) maxNC/N=449.88
+KEEP ideal 10261: p=106129 r=27988 N=106129 type=1 (T2) maxNC/N=449.88
+removed N=102607 p=102607 type=1 maxNC/N=301.77 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 9940: p=102001 r=97169 N=102001 type=1 (T2) maxNC/N=317.63
+KEEP ideal 9939: p=102001 r=4832 N=102001 type=1 (T2) maxNC/N=317.63
+inert-removed p=317 N=100489 (gamma = -3 + w)
+KEEP ideal 9616: p=98809 r=98511 N=98809 type=1 (T2) maxNC/N=2509.74
+KEEP ideal 9615: p=98809 r=298 N=98809 type=1 (T2) maxNC/N=2509.74
+KEEP ideal 9496: p=97441 r=64932 N=97441 type=1 (T2) maxNC/N=2503.54
+KEEP ideal 9495: p=97441 r=32509 N=97441 type=1 (T2) maxNC/N=2503.54
+KEEP ideal 9444: p=96769 r=64540 N=96769 type=1 (T2) maxNC/N=2511.34
+KEEP ideal 9443: p=96769 r=32229 N=96769 type=1 (T2) maxNC/N=2511.34
+inert-removed p=311 N=96721 (gamma = -2 + w)
+inert-removed p=307 N=94249 (gamma = -5 + w)
+KEEP ideal 8884: p=90529 r=60360 N=90529 type=1 (T2) maxNC/N=2504.73
+KEEP ideal 8883: p=90529 r=30169 N=90529 type=1 (T2) maxNC/N=2504.73
+KEEP ideal 8014: p=80761 r=80495 N=80761 type=1 (T2) maxNC/N=2507.48
+KEEP ideal 8013: p=80761 r=266 N=80761 type=1 (T2) maxNC/N=2507.48
+removed N=80527 p=80527 type=1 maxNC/N=320.27 g=(-1,0) exact T2=0 T1=0
+inert-removed p=283 N=80089 (gamma = -2 + w)
+KEEP ideal 7832: p=78649 r=78387 N=78649 type=1 (T2) maxNC/N=2507.53
+KEEP ideal 7831: p=78649 r=262 N=78649 type=1 (T2) maxNC/N=2507.53
+inert-removed p=277 N=76729 (gamma = -2 + w)
+KEEP ideal 7092: p=70249 r=67059 N=70249 type=1 (T2) maxNC/N=342.64
+KEEP ideal 7091: p=70249 r=3190 N=70249 type=1 (T2) maxNC/N=342.64
+inert-removed p=263 N=69169 (gamma = -6 + w)
+KEEP ideal 6828: p=66889 r=34514 N=66889 type=1 (T2) maxNC/N=354.69
+KEEP ideal 6827: p=66889 r=32375 N=66889 type=1 (T2) maxNC/N=354.69
+KEEP ideal 6772: p=66361 r=40306 N=66361 type=1 (T2) maxNC/N=366.21
+KEEP ideal 6771: p=66361 r=26055 N=66361 type=1 (T2) maxNC/N=366.21
+KEEP ideal 6702: p=65521 r=47369 N=65521 type=1 (T2) maxNC/N=378.16
+KEEP ideal 6701: p=65521 r=18152 N=65521 type=1 (T2) maxNC/N=378.16
+KEEP ideal 6234: p=59929 r=40497 N=59929 type=1 (T2) maxNC/N=329.23
+KEEP ideal 6233: p=59929 r=19432 N=59929 type=1 (T2) maxNC/N=329.23
+inert-removed p=241 N=58081 (gamma = -4 + w)
+removed N=57221 p=57221 type=1 maxNC/N=542.56 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 5946: p=56809 r=41055 N=56809 type=1 (T2) maxNC/N=340.44
+KEEP ideal 5945: p=56809 r=15754 N=56809 type=1 (T2) maxNC/N=340.44
+KEEP ideal 5662: p=54121 r=53560 N=54121 type=1 (T2) maxNC/N=531.61
+KEEP ideal 5661: p=54121 r=561 N=54121 type=1 (T2) maxNC/N=531.61
+KEEP ideal 5570: p=53089 r=28285 N=53089 type=1 (T2) maxNC/N=364.90
+KEEP ideal 5569: p=53089 r=24804 N=53089 type=1 (T2) maxNC/N=364.90
+KEEP ideal 5298: p=50221 r=25161 N=50221 type=1 (T2) maxNC/N=2510.29
+KEEP ideal 5297: p=50221 r=25060 N=50221 type=1 (T2) maxNC/N=2510.29
+KEEP ideal 5268: p=49921 r=38692 N=49921 type=1 (T2) maxNC/N=323.78
+KEEP ideal 5267: p=49921 r=11229 N=49921 type=1 (T2) maxNC/N=323.78
+KEEP ideal 5250: p=49681 r=39701 N=49681 type=1 (T2) maxNC/N=543.93
+KEEP ideal 5249: p=49681 r=9980 N=49681 type=1 (T2) maxNC/N=543.93
+KEEP ideal 5130: p=48409 r=45576 N=48409 type=1 (T2) maxNC/N=360.87
+KEEP ideal 5129: p=48409 r=2833 N=48409 type=1 (T2) maxNC/N=360.87
+KEEP ideal 5096: p=48049 r=33394 N=48049 type=1 (T2) maxNC/N=364.93
+KEEP ideal 5095: p=48049 r=14655 N=48049 type=1 (T2) maxNC/N=364.93
+KEEP ideal 4778: p=44641 r=37695 N=44641 type=1 (T2) maxNC/N=273.47
+KEEP ideal 4777: p=44641 r=6946 N=44641 type=1 (T2) maxNC/N=273.47
+KEEP ideal 4716: p=43969 r=26358 N=43969 type=1 (T2) maxNC/N=515.27
+KEEP ideal 4715: p=43969 r=17611 N=43969 type=1 (T2) maxNC/N=515.27
+KEEP ideal 4486: p=41521 r=41032 N=41521 type=1 (T2) maxNC/N=479.25
+KEEP ideal 4485: p=41521 r=489 N=41521 type=1 (T2) maxNC/N=479.25
+KEEP ideal 4464: p=41281 r=34156 N=41281 type=1 (T2) maxNC/N=372.81
+KEEP ideal 4463: p=41281 r=7125 N=41281 type=1 (T2) maxNC/N=372.81
+KEEP ideal 4308: p=39719 r=33053 N=39719 type=1 (enum C incomplete) maxNC/N=391.12
+KEEP ideal 4307: p=39719 r=6666 N=39719 type=1 (enum C incomplete) maxNC/N=391.12
+KEEP ideal 4284: p=39439 r=21545 N=39439 type=1 (enum C incomplete) maxNC/N=353.63
+KEEP ideal 4283: p=39439 r=17894 N=39439 type=1 (enum C incomplete) maxNC/N=353.63
+KEEP ideal 4282: p=39419 r=29695 N=39419 type=1 (enum C incomplete) maxNC/N=337.07
+KEEP ideal 4281: p=39419 r=9724 N=39419 type=1 (enum C incomplete) maxNC/N=337.07
+KEEP ideal 4260: p=39209 r=19802 N=39209 type=1 (enum C incomplete) maxNC/N=408.02
+KEEP ideal 4259: p=39209 r=19407 N=39209 type=1 (enum C incomplete) maxNC/N=408.02
+KEEP ideal 4258: p=39199 r=21462 N=39199 type=1 (enum C incomplete) maxNC/N=335.32
+KEEP ideal 4257: p=39199 r=17737 N=39199 type=1 (enum C incomplete) maxNC/N=335.32
+KEEP ideal 4234: p=38891 r=37292 N=38891 type=1 (enum C incomplete) maxNC/N=368.73
+KEEP ideal 4233: p=38891 r=1599 N=38891 type=1 (enum C incomplete) maxNC/N=368.73
+KEEP ideal 4228: p=38861 r=29192 N=38861 type=1 (enum C incomplete) maxNC/N=411.63
+KEEP ideal 4227: p=38861 r=9669 N=38861 type=1 (enum C incomplete) maxNC/N=411.63
+KEEP ideal 4220: p=38791 r=28838 N=38791 type=1 (enum C incomplete) maxNC/N=334.50
+KEEP ideal 4219: p=38791 r=9953 N=38791 type=1 (enum C incomplete) maxNC/N=334.50
+KEEP ideal 4196: p=38593 r=27652 N=38593 type=1 (enum C incomplete) maxNC/N=367.80
+KEEP ideal 4195: p=38593 r=10941 N=38593 type=1 (enum C incomplete) maxNC/N=367.80
+KEEP ideal 4194: p=38543 r=38284 N=38543 type=1 (enum C incomplete) maxNC/N=415.07
+KEEP ideal 4193: p=38543 r=259 N=38543 type=1 (enum C incomplete) maxNC/N=415.07
+KEEP ideal 4180: p=38327 r=38003 N=38327 type=1 (enum C incomplete) maxNC/N=417.45
+KEEP ideal 4179: p=38327 r=324 N=38327 type=1 (enum C incomplete) maxNC/N=417.45
+KEEP ideal 4162: p=38183 r=19228 N=38183 type=1 (enum C incomplete) maxNC/N=418.88
+KEEP ideal 4161: p=38183 r=18955 N=38183 type=1 (enum C incomplete) maxNC/N=418.88
+KEEP ideal 4160: p=38167 r=37417 N=38167 type=1 (enum C incomplete) maxNC/N=334.93
+KEEP ideal 4159: p=38167 r=750 N=38167 type=1 (enum C incomplete) maxNC/N=334.93
+KEEP ideal 4138: p=37951 r=29643 N=37951 type=1 (enum C incomplete) maxNC/N=410.06
+KEEP ideal 4137: p=37951 r=8308 N=37951 type=1 (enum C incomplete) maxNC/N=410.06
+KEEP ideal 4118: p=37649 r=19017 N=37649 type=1 (enum C incomplete) maxNC/N=424.91
+KEEP ideal 4117: p=37649 r=18632 N=37649 type=1 (enum C incomplete) maxNC/N=424.91
+KEEP ideal 4106: p=37561 r=37395 N=37561 type=1 (enum C incomplete) maxNC/N=425.91
+KEEP ideal 4105: p=37561 r=166 N=37561 type=1 (enum C incomplete) maxNC/N=425.91
+KEEP ideal 4102: p=37537 r=19656 N=37537 type=1 (enum C incomplete) maxNC/N=318.82
+KEEP ideal 4101: p=37537 r=17881 N=37537 type=1 (enum C incomplete) maxNC/N=318.82
+KEEP ideal 4096: p=37511 r=31221 N=37511 type=1 (enum C incomplete) maxNC/N=409.29
+KEEP ideal 4095: p=37511 r=6290 N=37511 type=1 (enum C incomplete) maxNC/N=409.29
+KEEP ideal 4090: p=37489 r=20127 N=37489 type=1 (T2) maxNC/N=391.13
+KEEP ideal 4089: p=37489 r=17362 N=37489 type=1 (T2) maxNC/N=391.13
+KEEP ideal 4071: p=37321 r=11471 N=37321 type=1 (T2) maxNC/N=290.12
+KEEP ideal 4038: p=36901 r=36737 N=36901 type=1 (enum C incomplete) maxNC/N=433.51
+KEEP ideal 4037: p=36901 r=164 N=36901 type=1 (enum C incomplete) maxNC/N=433.51
+KEEP ideal 4026: p=36821 r=27577 N=36821 type=1 (enum C incomplete) maxNC/N=434.42
+KEEP ideal 4025: p=36821 r=9244 N=36821 type=1 (enum C incomplete) maxNC/N=434.42
+KEEP ideal 4016: p=36781 r=36322 N=36781 type=1 (enum C incomplete) maxNC/N=433.24
+KEEP ideal 4015: p=36781 r=459 N=36781 type=1 (enum C incomplete) maxNC/N=433.24
+KEEP ideal 4014: p=36779 r=32822 N=36779 type=1 (enum C incomplete) maxNC/N=354.02
+KEEP ideal 4013: p=36779 r=3957 N=36779 type=1 (enum C incomplete) maxNC/N=354.02
+removed N=36629 p=36629 type=1 maxNC/N=325.65 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 3994: p=36559 r=21389 N=36559 type=1 (enum C incomplete) maxNC/N=339.22
+KEEP ideal 3993: p=36559 r=15170 N=36559 type=1 (enum C incomplete) maxNC/N=339.22
+KEEP ideal 3990: p=36523 r=20836 N=36523 type=1 (enum C incomplete) maxNC/N=385.75
+KEEP ideal 3989: p=36523 r=15687 N=36523 type=1 (enum C incomplete) maxNC/N=385.75
+KEEP ideal 3932: p=35869 r=35416 N=35869 type=1 (enum C incomplete) maxNC/N=444.94
+KEEP ideal 3931: p=35869 r=453 N=35869 type=1 (enum C incomplete) maxNC/N=444.94
+KEEP ideal 3916: p=35731 r=28079 N=35731 type=1 (enum C incomplete) maxNC/N=381.85
+KEEP ideal 3915: p=35731 r=7652 N=35731 type=1 (enum C incomplete) maxNC/N=381.85
+KEEP ideal 3900: p=35543 r=26350 N=35543 type=1 (enum C incomplete) maxNC/N=314.82
+KEEP ideal 3899: p=35543 r=9193 N=35543 type=1 (enum C incomplete) maxNC/N=314.82
+KEEP ideal 3894: p=35507 r=35260 N=35507 type=1 (enum C incomplete) maxNC/N=450.56
+KEEP ideal 3893: p=35507 r=247 N=35507 type=1 (enum C incomplete) maxNC/N=450.56
+KEEP ideal 3870: p=35281 r=23042 N=35281 type=1 (T2) maxNC/N=359.13
+KEEP ideal 3869: p=35281 r=12239 N=35281 type=1 (T2) maxNC/N=359.13
+KEEP ideal 3850: p=35141 r=26387 N=35141 type=1 (enum C incomplete) maxNC/N=455.16
+KEEP ideal 3849: p=35141 r=8754 N=35141 type=1 (enum C incomplete) maxNC/N=455.16
+KEEP ideal 3814: p=34679 r=26722 N=34679 type=1 (enum C incomplete) maxNC/N=357.10
+KEEP ideal 3813: p=34679 r=7957 N=34679 type=1 (enum C incomplete) maxNC/N=357.10
+KEEP ideal 3810: p=34649 r=17507 N=34649 type=1 (enum C incomplete) maxNC/N=461.70
+KEEP ideal 3809: p=34649 r=17142 N=34649 type=1 (enum C incomplete) maxNC/N=461.70
+KEEP ideal 3801: p=34513 r=9238 N=34513 type=1 (T2) maxNC/N=282.60
+KEEP ideal 3798: p=34499 r=22820 N=34499 type=1 (enum C incomplete) maxNC/N=377.20
+KEEP ideal 3797: p=34499 r=11679 N=34499 type=1 (enum C incomplete) maxNC/N=377.20
+KEEP ideal 3754: p=33889 r=20603 N=33889 type=1 (T2) maxNC/N=399.63
+KEEP ideal 3753: p=33889 r=13286 N=33889 type=1 (T2) maxNC/N=399.63
+KEEP ideal 3732: p=33721 r=33567 N=33721 type=1 (enum C incomplete) maxNC/N=474.39
+KEEP ideal 3731: p=33721 r=154 N=33721 type=1 (enum C incomplete) maxNC/N=474.39
+KEEP ideal 3710: p=33563 r=33324 N=33563 type=1 (enum C incomplete) maxNC/N=476.66
+KEEP ideal 3709: p=33563 r=239 N=33563 type=1 (enum C incomplete) maxNC/N=476.66
+KEEP ideal 3702: p=33461 r=25117 N=33461 type=1 (enum C incomplete) maxNC/N=478.08
+KEEP ideal 3701: p=33461 r=8344 N=33461 type=1 (enum C incomplete) maxNC/N=478.08
+KEEP ideal 3662: p=33049 r=19604 N=33049 type=1 (T2) maxNC/N=280.14
+KEEP ideal 3661: p=33049 r=13445 N=33049 type=1 (T2) maxNC/N=280.14
+KEEP ideal 3658: p=33023 r=16633 N=33023 type=1 (enum C incomplete) maxNC/N=484.40
+KEEP ideal 3657: p=33023 r=16390 N=33023 type=1 (enum C incomplete) maxNC/N=484.40
+inert-removed p=181 N=32761 (gamma = -1 + w)
+KEEP ideal 3620: p=32621 r=24452 N=32621 type=1 (enum C incomplete) maxNC/N=490.31
+KEEP ideal 3619: p=32621 r=8169 N=32621 type=1 (enum C incomplete) maxNC/N=490.31
+KEEP ideal 3590: p=32261 r=24187 N=32261 type=1 (enum C incomplete) maxNC/N=495.95
+KEEP ideal 3589: p=32261 r=8074 N=32261 type=1 (enum C incomplete) maxNC/N=495.95
+KEEP ideal 3576: p=32141 r=24112 N=32141 type=1 (enum C incomplete) maxNC/N=497.81
+KEEP ideal 3575: p=32141 r=8029 N=32141 type=1 (enum C incomplete) maxNC/N=497.81
+KEEP ideal 3570: p=32063 r=16150 N=32063 type=1 (enum C incomplete) maxNC/N=498.91
+KEEP ideal 3569: p=32063 r=15913 N=32063 type=1 (enum C incomplete) maxNC/N=498.91
+KEEP ideal 3514: p=31321 r=31175 N=31321 type=1 (enum C incomplete) maxNC/N=510.74
+KEEP ideal 3513: p=31321 r=146 N=31321 type=1 (enum C incomplete) maxNC/N=510.74
+KEEP ideal 3506: p=31223 r=30994 N=31223 type=1 (enum C incomplete) maxNC/N=512.38
+KEEP ideal 3505: p=31223 r=229 N=31223 type=1 (enum C incomplete) maxNC/N=512.38
+KEEP ideal 3476: p=30983 r=30695 N=30983 type=1 (enum C incomplete) maxNC/N=516.40
+KEEP ideal 3475: p=30983 r=288 N=30983 type=1 (enum C incomplete) maxNC/N=516.40
+KEEP ideal 3468: p=30881 r=30501 N=30881 type=1 (enum C incomplete) maxNC/N=518.04
+KEEP ideal 3467: p=30881 r=380 N=30881 type=1 (enum C incomplete) maxNC/N=518.04
+KEEP ideal 3434: p=30509 r=20256 N=30509 type=1 (enum C incomplete) maxNC/N=523.06
+KEEP ideal 3433: p=30509 r=10253 N=30509 type=1 (enum C incomplete) maxNC/N=523.06
+KEEP ideal 3426: p=30449 r=15392 N=30449 type=1 (enum C incomplete) maxNC/N=525.03
+KEEP ideal 3425: p=30449 r=15057 N=30449 type=1 (enum C incomplete) maxNC/N=525.03
+KEEP ideal 3406: p=30169 r=30027 N=30169 type=1 (enum C incomplete) maxNC/N=530.15
+KEEP ideal 3405: p=30169 r=142 N=30169 type=1 (enum C incomplete) maxNC/N=530.15
+KEEP ideal 3378: p=29867 r=29644 N=29867 type=1 (enum C incomplete) maxNC/N=535.63
+KEEP ideal 3377: p=29867 r=223 N=29867 type=1 (enum C incomplete) maxNC/N=535.63
+KEEP ideal 3356: p=29569 r=19337 N=29569 type=1 (T2) maxNC/N=243.08
+KEEP ideal 3355: p=29569 r=10232 N=29569 type=1 (T2) maxNC/N=243.08
+KEEP ideal 3348: p=29423 r=29202 N=29423 type=1 (enum C incomplete) maxNC/N=543.71
+KEEP ideal 3347: p=29423 r=221 N=29423 type=1 (enum C incomplete) maxNC/N=543.71
+KEEP ideal 3342: p=29327 r=14773 N=29327 type=1 (enum C incomplete) maxNC/N=545.40
+KEEP ideal 3341: p=29327 r=14554 N=29327 type=1 (enum C incomplete) maxNC/N=545.40
+KEEP ideal 3320: p=29129 r=14727 N=29129 type=1 (enum C incomplete) maxNC/N=548.61
+KEEP ideal 3319: p=29129 r=14402 N=29129 type=1 (enum C incomplete) maxNC/N=548.61
+KEEP ideal 3300: p=28921 r=17840 N=28921 type=1 (T2) maxNC/N=345.29
+KEEP ideal 3299: p=28921 r=11081 N=28921 type=1 (T2) maxNC/N=345.29
+KEEP ideal 3258: p=28547 r=28330 N=28547 type=1 (enum C incomplete) maxNC/N=560.45
+KEEP ideal 3257: p=28547 r=217 N=28547 type=1 (enum C incomplete) maxNC/N=560.45
+KEEP ideal 3248: p=28463 r=14338 N=28463 type=1 (enum C incomplete) maxNC/N=561.80
+KEEP ideal 3247: p=28463 r=14125 N=28463 type=1 (enum C incomplete) maxNC/N=561.80
+KEEP ideal 3206: p=27961 r=27827 N=27961 type=1 (enum C incomplete) maxNC/N=571.88
+KEEP ideal 3205: p=27961 r=134 N=27961 type=1 (enum C incomplete) maxNC/N=571.88
+inert-removed p=167 N=27889 (gamma = -1 + w)
+KEEP ideal 3156: p=27409 r=27016 N=27409 type=1 (T2) maxNC/N=512.21
+KEEP ideal 3155: p=27409 r=393 N=27409 type=1 (T2) maxNC/N=512.21
+inert-removed p=163 N=26569 (gamma = -1 + w)
+KEEP ideal 3030: p=26209 r=24431 N=26209 type=1 (T2) maxNC/N=366.13
+KEEP ideal 3029: p=26209 r=1778 N=26209 type=1 (T2) maxNC/N=366.13
+KEEP ideal 3026: p=26161 r=18223 N=26161 type=1 (T2) maxNC/N=284.82
+KEEP ideal 3025: p=26161 r=7938 N=26161 type=1 (T2) maxNC/N=284.82
+KEEP ideal 2968: p=25523 r=25265 N=25523 type=1 (enum C incomplete) maxNC/N=626.88
+KEEP ideal 2967: p=25523 r=258 N=25523 type=1 (enum C incomplete) maxNC/N=626.88
+KEEP ideal 2952: p=25247 r=12718 N=25247 type=1 (enum C incomplete) maxNC/N=633.54
+KEEP ideal 2951: p=25247 r=12529 N=25247 type=1 (enum C incomplete) maxNC/N=633.54
+KEEP ideal 2920: p=24889 r=24767 N=24889 type=1 (enum C incomplete) maxNC/N=642.47
+KEEP ideal 2919: p=24889 r=122 N=24889 type=1 (enum C incomplete) maxNC/N=642.47
+inert-removed p=157 N=24649 (gamma = -3 + w)
+KEEP ideal 2880: p=24481 r=15825 N=24481 type=1 (T2) maxNC/N=282.78
+KEEP ideal 2879: p=24481 r=8656 N=24481 type=1 (T2) maxNC/N=282.78
+KEEP ideal 2872: p=24407 r=24210 N=24407 type=1 (enum C incomplete) maxNC/N=655.45
+KEEP ideal 2871: p=24407 r=197 N=24407 type=1 (enum C incomplete) maxNC/N=655.45
+KEEP ideal 2840: p=24049 r=16766 N=24049 type=1 (T2) maxNC/N=294.62
+KEEP ideal 2839: p=24049 r=7283 N=24049 type=1 (T2) maxNC/N=294.62
+KEEP ideal 2836: p=24007 r=14733 N=24007 type=1 (T2) maxNC/N=377.48
+KEEP ideal 2835: p=24007 r=9274 N=24007 type=1 (T2) maxNC/N=377.48
+KEEP ideal 2830: p=23929 r=23811 N=23929 type=1 (enum C incomplete) maxNC/N=668.22
+KEEP ideal 2829: p=23929 r=118 N=23929 type=1 (enum C incomplete) maxNC/N=668.22
+KEEP ideal 2788: p=23627 r=23434 N=23627 type=1 (enum C incomplete) maxNC/N=677.04
+KEEP ideal 2787: p=23627 r=193 N=23627 type=1 (enum C incomplete) maxNC/N=677.04
+KEEP ideal 2752: p=23209 r=13024 N=23209 type=1 (T2) maxNC/N=279.79
+KEEP ideal 2751: p=23209 r=10185 N=23209 type=1 (T2) maxNC/N=279.79
+KEEP ideal 2732: p=23087 r=11629 N=23087 type=1 (enum C incomplete) maxNC/N=692.88
+KEEP ideal 2731: p=23087 r=11458 N=23087 type=1 (enum C incomplete) maxNC/N=692.88
+inert-removed p=151 N=22801 (gamma = -3 + w)
+KEEP ideal 2686: p=22549 r=22437 N=22549 type=1 (enum C incomplete) maxNC/N=709.12
+KEEP ideal 2685: p=22549 r=112 N=22549 type=1 (enum C incomplete) maxNC/N=709.12
+KEEP ideal 2628: p=21961 r=13925 N=21961 type=1 (T2) maxNC/N=351.35
+KEEP ideal 2627: p=21961 r=8036 N=21961 type=1 (T2) maxNC/N=351.35
+KEEP ideal 2612: p=21767 r=10963 N=21767 type=1 (enum C incomplete) maxNC/N=734.97
+KEEP ideal 2611: p=21767 r=10804 N=21767 type=1 (enum C incomplete) maxNC/N=734.97
+KEEP ideal 2594: p=21587 r=21353 N=21587 type=1 (enum C incomplete) maxNC/N=741.10
+KEEP ideal 2593: p=21587 r=234 N=21587 type=1 (enum C incomplete) maxNC/N=741.10
+KEEP ideal 2572: p=21383 r=21202 N=21383 type=1 (enum C incomplete) maxNC/N=748.14
+KEEP ideal 2571: p=21383 r=181 N=21383 type=1 (enum C incomplete) maxNC/N=748.14
+KEEP ideal 2556: p=21169 r=17199 N=21169 type=1 (T2) maxNC/N=287.55
+KEEP ideal 2555: p=21169 r=3970 N=21169 type=1 (T2) maxNC/N=287.55
+KEEP ideal 2548: p=21143 r=10648 N=21143 type=1 (enum C incomplete) maxNC/N=756.59
+KEEP ideal 2547: p=21143 r=10495 N=21143 type=1 (enum C incomplete) maxNC/N=756.59
+KEEP ideal 2540: p=21023 r=20844 N=21023 type=1 (enum C incomplete) maxNC/N=760.90
+KEEP ideal 2539: p=21023 r=179 N=21023 type=1 (enum C incomplete) maxNC/N=760.90
+KEEP ideal 2536: p=21001 r=12338 N=21001 type=1 (T2) maxNC/N=317.45
+KEEP ideal 2535: p=21001 r=8663 N=21001 type=1 (T2) maxNC/N=317.45
+KEEP ideal 2500: p=20663 r=20435 N=20663 type=1 (enum C incomplete) maxNC/N=774.24
+KEEP ideal 2499: p=20663 r=228 N=20663 type=1 (enum C incomplete) maxNC/N=774.24
+KEEP ideal 2488: p=20543 r=10345 N=20543 type=1 (enum C incomplete) maxNC/N=778.76
+KEEP ideal 2487: p=20543 r=10198 N=20543 type=1 (enum C incomplete) maxNC/N=778.76
+KEEP ideal 2484: p=20521 r=10847 N=20521 type=1 (T2) maxNC/N=287.42
+KEEP ideal 2483: p=20521 r=9674 N=20521 type=1 (T2) maxNC/N=287.42
+KEEP ideal 2444: p=20161 r=18788 N=20161 type=1 (T2) maxNC/N=262.89
+KEEP ideal 2443: p=20161 r=1373 N=20161 type=1 (T2) maxNC/N=262.89
+KEEP ideal 2396: p=19763 r=19541 N=19763 type=1 (enum C incomplete) maxNC/N=809.50
+KEEP ideal 2395: p=19763 r=222 N=19763 type=1 (enum C incomplete) maxNC/N=809.50
+KEEP ideal 2380: p=19609 r=19511 N=19609 type=1 (enum C incomplete) maxNC/N=815.69
+KEEP ideal 2379: p=19609 r=98 N=19609 type=1 (enum C incomplete) maxNC/N=815.69
+KEEP ideal 2370: p=19489 r=19162 N=19489 type=1 (T2) maxNC/N=488.95
+KEEP ideal 2369: p=19489 r=327 N=19489 type=1 (T2) maxNC/N=488.95
+inert-removed p=139 N=19321 (gamma = -5 + w)
+KEEP ideal 2324: p=19009 r=16925 N=19009 type=1 (T2) maxNC/N=258.72
+KEEP ideal 2323: p=19009 r=2084 N=19009 type=1 (T2) maxNC/N=258.72
+KEEP ideal 2320: p=18947 r=18780 N=18947 type=1 (enum C incomplete) maxNC/N=844.33
+KEEP ideal 2319: p=18947 r=167 N=18947 type=1 (enum C incomplete) maxNC/N=844.33
+KEEP ideal 2262: p=18307 r=12103 N=18307 type=1 (T2) maxNC/N=346.75
+KEEP ideal 2261: p=18307 r=6204 N=18307 type=1 (T2) maxNC/N=346.75
+KEEP ideal 2260: p=18287 r=18124 N=18287 type=1 (enum C incomplete) maxNC/N=874.76
+KEEP ideal 2259: p=18287 r=163 N=18287 type=1 (enum C incomplete) maxNC/N=874.76
+KEEP ideal 2245: p=18169 r=1048 N=18169 type=1 (T2) maxNC/N=301.19
+KEEP ideal 2222: p=17929 r=11472 N=17929 type=1 (T2) maxNC/N=254.75
+KEEP ideal 2221: p=17929 r=6457 N=17929 type=1 (T2) maxNC/N=254.75
+KEEP ideal 2204: p=17749 r=17661 N=17749 type=1 (enum C incomplete) maxNC/N=901.11
+KEEP ideal 2203: p=17749 r=88 N=17749 type=1 (enum C incomplete) maxNC/N=901.11
+KEEP ideal 2172: p=17401 r=17315 N=17401 type=1 (enum C incomplete) maxNC/N=919.20
+KEEP ideal 2171: p=17401 r=86 N=17401 type=1 (enum C incomplete) maxNC/N=919.20
+KEEP ideal 2166: p=17327 r=17170 N=17327 type=1 (enum C incomplete) maxNC/N=923.23
+KEEP ideal 2165: p=17327 r=157 N=17327 type=1 (enum C incomplete) maxNC/N=923.23
+inert-removed p=131 N=17161 (gamma = -1 + w)
+KEEP ideal 2092: p=16729 r=16647 N=16729 type=1 (enum C incomplete) maxNC/N=956.12
+KEEP ideal 2091: p=16729 r=82 N=16729 type=1 (enum C incomplete) maxNC/N=956.12
+KEEP ideal 2052: p=16369 r=16072 N=16369 type=1 (T2) maxNC/N=506.78
+KEEP ideal 2051: p=16369 r=297 N=16369 type=1 (T2) maxNC/N=506.78
+inert-removed p=127 N=16129 (gamma = -3 + w)
+KEEP ideal 2038: p=16103 r=15954 N=16103 type=1 (enum C incomplete) maxNC/N=993.39
+KEEP ideal 2037: p=16103 r=149 N=16103 type=1 (enum C incomplete) maxNC/N=993.39
+removed N=15737 p=15737 type=1 maxNC/N=280.50 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 1992: p=15679 r=13352 N=15679 type=1 (T2) maxNC/N=340.68
+KEEP ideal 1991: p=15679 r=2327 N=15679 type=1 (T2) maxNC/N=340.68
+KEEP ideal 1942: p=15227 r=15084 N=15227 type=1 (enum C incomplete) maxNC/N=1050.37
+KEEP ideal 1941: p=15227 r=143 N=15227 type=1 (enum C incomplete) maxNC/N=1050.37
+KEEP ideal 1932: p=15121 r=10564 N=15121 type=1 (T2) maxNC/N=259.94
+KEEP ideal 1931: p=15121 r=4557 N=15121 type=1 (T2) maxNC/N=259.94
+KEEP ideal 1856: p=14629 r=14561 N=14629 type=1 (enum C incomplete) maxNC/N=1093.58
+KEEP ideal 1855: p=14629 r=68 N=14629 type=1 (enum C incomplete) maxNC/N=1093.58
+KEEP ideal 1832: p=14407 r=12704 N=14407 type=1 (T2) maxNC/N=292.91
+KEEP ideal 1831: p=14407 r=1703 N=14407 type=1 (T2) maxNC/N=292.91
+KEEP ideal 1830: p=14387 r=14250 N=14387 type=1 (enum C incomplete) maxNC/N=1111.70
+KEEP ideal 1829: p=14387 r=137 N=14387 type=1 (enum C incomplete) maxNC/N=1111.70
+KEEP ideal 1774: p=13729 r=7311 N=13729 type=1 (T2) maxNC/N=355.72
+KEEP ideal 1773: p=13729 r=6418 N=13729 type=1 (T2) maxNC/N=355.72
+KEEP ideal 1694: p=12889 r=9371 N=12889 type=1 (T2) maxNC/N=255.12
+KEEP ideal 1693: p=12889 r=3518 N=12889 type=1 (T2) maxNC/N=255.12
+KEEP ideal 1670: p=12601 r=8958 N=12601 type=1 (T2) maxNC/N=263.70
+KEEP ideal 1669: p=12601 r=3643 N=12601 type=1 (T2) maxNC/N=263.70
+KEEP ideal 1630: p=12241 r=6569 N=12241 type=1 (T2) maxNC/N=387.21
+KEEP ideal 1629: p=12241 r=5672 N=12241 type=1 (T2) maxNC/N=387.21
+KEEP ideal 1612: p=12049 r=6849 N=12049 type=1 (T2) maxNC/N=380.54
+KEEP ideal 1611: p=12049 r=5200 N=12049 type=1 (T2) maxNC/N=380.54
+KEEP ideal 1606: p=12007 r=9777 N=12007 type=1 (T2) maxNC/N=247.22
+KEEP ideal 1605: p=12007 r=2230 N=12007 type=1 (T2) maxNC/N=247.22
+KEEP ideal 1596: p=11941 r=11897 N=11941 type=1 (enum C incomplete) maxNC/N=1338.82
+KEEP ideal 1595: p=11941 r=44 N=11941 type=1 (enum C incomplete) maxNC/N=1338.82
+KEEP ideal 41: p=109 r=0 N=11881 type=2 (enum C incomplete) maxNC/N=1297.28
+KEEP ideal 1530: p=11447 r=11291 N=11447 type=1 (T2) maxNC/N=855.73
+KEEP ideal 1529: p=11447 r=156 N=11447 type=1 (T2) maxNC/N=855.73
+KEEP ideal 1502: p=11161 r=11127 N=11161 type=1 (enum C incomplete) maxNC/N=1433.06
+KEEP ideal 1501: p=11161 r=34 N=11161 type=1 (enum C incomplete) maxNC/N=1433.06
+KEEP ideal 1468: p=10789 r=10761 N=10789 type=1 (enum C incomplete) maxNC/N=1482.52
+KEEP ideal 1467: p=10789 r=28 N=10789 type=1 (enum C incomplete) maxNC/N=1482.52
+KEEP ideal 38: p=103 r=0 N=10609 type=2 (enum C incomplete) maxNC/N=1444.36
+KEEP ideal 1384: p=10069 r=10061 N=10069 type=1 (enum C incomplete) maxNC/N=1588.47
+KEEP ideal 1383: p=10069 r=8 N=10069 type=1 (enum C incomplete) maxNC/N=1588.47
+KEEP ideal 1380: p=10009 r=10007 N=10009 type=1 (enum C incomplete) maxNC/N=1597.96
+KEEP ideal 1379: p=10009 r=2 N=10009 type=1 (enum C incomplete) maxNC/N=1597.96
+KEEP ideal 1334: p=9601 r=6166 N=9601 type=1 (T2) maxNC/N=369.37
+KEEP ideal 1333: p=9601 r=3435 N=9601 type=1 (T2) maxNC/N=369.37
+KEEP ideal 1313: p=9439 r=4021 N=9439 type=1 (T2) maxNC/N=294.14
+KEEP ideal 35: p=97 r=0 N=9409 type=2 (enum C incomplete) maxNC/N=1626.04
+KEEP ideal 1250: p=8929 r=4844 N=8929 type=1 (T2) maxNC/N=238.40
+KEEP ideal 1249: p=8929 r=4085 N=8929 type=1 (T2) maxNC/N=238.40
+KEEP ideal 1230: p=8779 r=8267 N=8779 type=1 (T2) maxNC/N=225.80
+KEEP ideal 1229: p=8779 r=512 N=8779 type=1 (T2) maxNC/N=225.80
+KEEP ideal 1228: p=8761 r=7087 N=8761 type=1 (T2) maxNC/N=289.12
+KEEP ideal 1227: p=8761 r=1674 N=8761 type=1 (T2) maxNC/N=289.12
+KEEP ideal 1180: p=8329 r=5872 N=8329 type=1 (T2) maxNC/N=311.45
+KEEP ideal 1179: p=8329 r=2457 N=8329 type=1 (T2) maxNC/N=311.45
+KEEP ideal 1163: p=8209 r=2306 N=8209 type=1 (T2) maxNC/N=267.59
+KEEP ideal 1158: p=8161 r=6739 N=8161 type=1 (T2) maxNC/N=273.16
+KEEP ideal 1157: p=8161 r=1422 N=8161 type=1 (T2) maxNC/N=273.16
+KEEP ideal 1138: p=8011 r=5483 N=8011 type=1 (T2) maxNC/N=414.33
+KEEP ideal 1137: p=8011 r=2528 N=8011 type=1 (T2) maxNC/N=414.33
+KEEP ideal 1135: p=8009 r=4002 N=8009 type=1 (T2) maxNC/N=575.37
+KEEP ideal 1131: p=7963 r=1884 N=7963 type=1 (T2) maxNC/N=353.48
+KEEP ideal 34: p=89 r=0 N=7921 type=2 (enum C incomplete) maxNC/N=1937.08
+KEEP ideal 1082: p=7561 r=4105 N=7561 type=1 (T2) maxNC/N=201.67
+KEEP ideal 1081: p=7561 r=3456 N=7561 type=1 (T2) maxNC/N=201.67
+KEEP ideal 1036: p=7121 r=6961 N=7121 type=1 (T2) maxNC/N=547.24
+KEEP ideal 1035: p=7121 r=160 N=7121 type=1 (T2) maxNC/N=547.24
+KEEP ideal 1008: p=6841 r=5661 N=6841 type=1 (T2) maxNC/N=339.33
+KEEP ideal 1007: p=6841 r=1180 N=6841 type=1 (T2) maxNC/N=339.33
+KEEP ideal 987: p=6673 r=1188 N=6673 type=1 (T2) maxNC/N=233.78
+KEEP ideal 984: p=6581 r=4246 N=6581 type=1 (T2) maxNC/N=322.34
+KEEP ideal 983: p=6581 r=2335 N=6581 type=1 (T2) maxNC/N=322.34
+KEEP ideal 958: p=6301 r=5772 N=6301 type=1 (T2) maxNC/N=248.13
+KEEP ideal 957: p=6301 r=529 N=6301 type=1 (T2) maxNC/N=248.13
+KEEP ideal 954: p=6271 r=4964 N=6271 type=1 (T2) maxNC/N=285.05
+KEEP ideal 953: p=6271 r=1307 N=6271 type=1 (T2) maxNC/N=285.05
+KEEP ideal 31: p=79 r=0 N=6241 type=2 (T2) maxNC/N=2462.33
+KEEP ideal 936: p=6091 r=4922 N=6091 type=1 (T2) maxNC/N=215.52
+KEEP ideal 935: p=6091 r=1169 N=6091 type=1 (T2) maxNC/N=215.52
+KEEP ideal 912: p=5881 r=5722 N=5881 type=1 (T2) maxNC/N=473.15
+KEEP ideal 911: p=5881 r=159 N=5881 type=1 (T2) maxNC/N=473.15
+KEEP ideal 891: p=5737 r=1477 N=5737 type=1 (T2) maxNC/N=208.62
+KEEP ideal 882: p=5689 r=3281 N=5689 type=1 (T2) maxNC/N=338.22
+KEEP ideal 881: p=5689 r=2408 N=5689 type=1 (T2) maxNC/N=338.22
+KEEP ideal 866: p=5569 r=5416 N=5569 type=1 (T2) maxNC/N=497.01
+KEEP ideal 865: p=5569 r=153 N=5569 type=1 (T2) maxNC/N=497.01
+KEEP ideal 852: p=5449 r=3274 N=5449 type=1 (T2) maxNC/N=316.93
+KEEP ideal 851: p=5449 r=2175 N=5449 type=1 (T2) maxNC/N=316.93
+KEEP ideal 834: p=5381 r=5251 N=5381 type=1 (T2) maxNC/N=526.99
+KEEP ideal 833: p=5381 r=130 N=5381 type=1 (T2) maxNC/N=526.99
+KEEP ideal 824: p=5281 r=3651 N=5281 type=1 (T2) maxNC/N=315.54
+KEEP ideal 823: p=5281 r=1630 N=5281 type=1 (T2) maxNC/N=315.54
+KEEP ideal 814: p=5209 r=2868 N=5209 type=1 (T2) maxNC/N=256.65
+KEEP ideal 813: p=5209 r=2341 N=5209 type=1 (T2) maxNC/N=256.65
+KEEP ideal 812: p=5197 r=4874 N=5197 type=1 (T2) maxNC/N=254.03
+KEEP ideal 811: p=5197 r=323 N=5197 type=1 (T2) maxNC/N=254.03
+KEEP ideal 806: p=5147 r=5130 N=5147 type=1 (T2) maxNC/N=1286.04
+KEEP ideal 805: p=5147 r=17 N=5147 type=1 (T2) maxNC/N=1286.04
+KEEP ideal 802: p=5113 r=3858 N=5113 type=1 (T2) maxNC/N=237.65
+KEEP ideal 801: p=5113 r=1255 N=5113 type=1 (T2) maxNC/N=237.65
+KEEP ideal 798: p=5087 r=5074 N=5087 type=1 (T2) maxNC/N=1256.56
+KEEP ideal 797: p=5087 r=13 N=5087 type=1 (T2) maxNC/N=1256.56
+KEEP ideal 782: p=5003 r=5002 N=5003 type=1 (T2) maxNC/N=1250.25
+KEEP ideal 781: p=5003 r=1 N=5003 type=1 (T2) maxNC/N=1250.25
+removed N=4999 p=4999 type=1 maxNC/N=231.17 g=(-1,0) exact T2=0 T1=0
+removed N=4999 p=4999 type=1 maxNC/N=231.17 g=(-1,0) exact T2=0 T1=0
+removed N=4973 p=4973 type=1 maxNC/N=274.30 g=(-1,0) exact T2=0 T1=0
+removed N=4973 p=4973 type=1 maxNC/N=274.30 g=(-1,0) exact T2=0 T1=0
+removed N=4957 p=4957 type=1 maxNC/N=260.04 g=(-1,0) exact T2=0 T1=0
+removed N=4957 p=4957 type=1 maxNC/N=260.04 g=(-1,0) exact T2=0 T1=0
+removed N=4951 p=4951 type=1 maxNC/N=265.59 g=(-1,0) exact T2=0 T1=0
+removed N=4951 p=4951 type=1 maxNC/N=265.59 g=(-1,0) exact T2=0 T1=0
+removed N=4943 p=4943 type=1 maxNC/N=293.03 g=(-1,0) exact T2=0 T1=0
+removed N=4943 p=4943 type=1 maxNC/N=293.03 g=(-1,0) exact T2=0 T1=0
+removed N=4931 p=4931 type=1 maxNC/N=245.54 g=(-1,0) exact T2=0 T1=0
+removed N=4931 p=4931 type=1 maxNC/N=245.54 g=(-1,0) exact T2=0 T1=0
+removed N=4919 p=4919 type=1 maxNC/N=253.68 g=(-1,0) exact T2=0 T1=0
+removed N=4919 p=4919 type=1 maxNC/N=253.68 g=(-1,0) exact T2=0 T1=0
+removed N=4909 p=4909 type=1 maxNC/N=227.38 g=(-1,0) exact T2=0 T1=0
+removed N=4909 p=4909 type=1 maxNC/N=227.38 g=(-1,0) exact T2=0 T1=0
+removed N=4889 p=4889 type=1 maxNC/N=313.62 g=(-1,0) exact T2=0 T1=0
+removed N=4889 p=4889 type=1 maxNC/N=313.62 g=(-1,0) exact T2=0 T1=0
+removed N=4877 p=4877 type=1 maxNC/N=257.27 g=(-1,0) exact T2=0 T1=0
+removed N=4877 p=4877 type=1 maxNC/N=257.27 g=(-1,0) exact T2=0 T1=0
+removed N=4871 p=4871 type=1 maxNC/N=236.34 g=(-1,0) exact T2=0 T1=0
+removed N=4871 p=4871 type=1 maxNC/N=236.34 g=(-1,0) exact T2=0 T1=0
+removed N=4831 p=4831 type=1 maxNC/N=253.42 g=(-1,0) exact T2=0 T1=0
+removed N=4831 p=4831 type=1 maxNC/N=253.42 g=(-1,0) exact T2=0 T1=0
+removed N=4817 p=4817 type=1 maxNC/N=224.29 g=(-1,0) exact T2=0 T1=0
+removed N=4817 p=4817 type=1 maxNC/N=224.29 g=(-1,0) exact T2=0 T1=0
+removed N=4799 p=4799 type=1 maxNC/N=308.30 g=(-1,0) exact T2=0 T1=0
+removed N=4799 p=4799 type=1 maxNC/N=308.30 g=(-1,0) exact T2=0 T1=0
+removed N=4787 p=4787 type=1 maxNC/N=910.38 g=(-1,0) exact T2=0 T1=0
+removed N=4787 p=4787 type=1 maxNC/N=910.38 g=(-1,0) exact T2=0 T1=0
+removed N=4783 p=4783 type=1 maxNC/N=240.65 g=(-1,0) exact T2=0 T1=0
+removed N=4783 p=4783 type=1 maxNC/N=240.65 g=(-1,0) exact T2=0 T1=0
+removed N=4751 p=4751 type=1 maxNC/N=244.59 g=(-1,0) exact T2=0 T1=0
+removed N=4751 p=4751 type=1 maxNC/N=244.59 g=(-1,0) exact T2=0 T1=0
+removed N=4733 p=4733 type=1 maxNC/N=204.17 g=(-1,0) exact T2=0 T1=0
+removed N=4733 p=4733 type=1 maxNC/N=204.17 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 744: p=4729 r=3728 N=4729 type=1 (T2) maxNC/N=279.02
+KEEP ideal 743: p=4729 r=1001 N=4729 type=1 (T2) maxNC/N=279.02
+removed N=4723 p=4723 type=1 maxNC/N=310.61 g=(-1,0) exact T2=0 T1=0
+removed N=4723 p=4723 type=1 maxNC/N=310.61 g=(-1,0) exact T2=0 T1=0
+removed N=4703 p=4703 type=1 maxNC/N=313.01 g=(-1,0) exact T2=0 T1=0
+removed N=4703 p=4703 type=1 maxNC/N=313.01 g=(-1,0) exact T2=0 T1=0
+removed N=4679 p=4679 type=1 maxNC/N=340.43 g=(-1,0) exact T2=0 T1=0
+removed N=4679 p=4679 type=1 maxNC/N=340.43 g=(-1,0) exact T2=0 T1=0
+removed N=4673 p=4673 type=1 maxNC/N=313.87 g=(-1,0) exact T2=0 T1=0
+removed N=4673 p=4673 type=1 maxNC/N=313.87 g=(-1,0) exact T2=0 T1=0
+removed N=4637 p=4637 type=1 maxNC/N=272.96 g=(-1,0) exact T2=0 T1=0
+removed N=4637 p=4637 type=1 maxNC/N=272.96 g=(-1,0) exact T2=0 T1=0
+removed N=4621 p=4621 type=1 maxNC/N=288.64 g=(-1,0) exact T2=0 T1=0
+removed N=4621 p=4621 type=1 maxNC/N=288.64 g=(-1,0) exact T2=0 T1=0
+removed N=4591 p=4591 type=1 maxNC/N=529.42 g=(-1,0) exact T2=0 T1=0
+removed N=4591 p=4591 type=1 maxNC/N=529.42 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 728: p=4561 r=4009 N=4561 type=1 (T2) maxNC/N=313.78
+KEEP ideal 727: p=4561 r=552 N=4561 type=1 (T2) maxNC/N=313.78
+removed N=4549 p=4549 type=1 maxNC/N=321.59 g=(-1,0) exact T2=0 T1=0
+removed N=4549 p=4549 type=1 maxNC/N=321.59 g=(-1,0) exact T2=0 T1=0
+removed N=4523 p=4523 type=1 maxNC/N=305.83 g=(-1,0) exact T2=0 T1=0
+removed N=4523 p=4523 type=1 maxNC/N=305.83 g=(-1,0) exact T2=0 T1=0
+removed N=4519 p=4519 type=1 maxNC/N=198.33 g=(-1,0) exact T2=0 T1=0
+removed N=4519 p=4519 type=1 maxNC/N=198.33 g=(-1,0) exact T2=0 T1=0
+removed N=4517 p=4517 type=1 maxNC/N=389.15 g=(-1,0) exact T2=0 T1=0
+removed N=4517 p=4517 type=1 maxNC/N=389.15 g=(-1,0) exact T2=0 T1=0
+removed N=4507 p=4507 type=1 maxNC/N=339.69 g=(-1,0) exact T2=0 T1=0
+removed N=4507 p=4507 type=1 maxNC/N=339.69 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 26: p=67 r=0 N=4489 type=2 (T2) maxNC/N=2451.11
+removed N=4483 p=4483 type=1 maxNC/N=452.12 g=(-1,0) exact T2=0 T1=0
+removed N=4483 p=4483 type=1 maxNC/N=452.12 g=(-1,0) exact T2=0 T1=0
+removed N=4463 p=4463 type=1 maxNC/N=270.86 g=(-1,0) exact T2=0 T1=0
+removed N=4463 p=4463 type=1 maxNC/N=270.86 g=(-1,0) exact T2=0 T1=0
+removed N=4457 p=4457 type=1 maxNC/N=325.87 g=(-1,0) exact T2=0 T1=0
+removed N=4457 p=4457 type=1 maxNC/N=325.87 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 710: p=4441 r=4312 N=4441 type=1 (T2) maxNC/N=636.27
+KEEP ideal 709: p=4441 r=129 N=4441 type=1 (T2) maxNC/N=636.27
+removed N=4423 p=4423 type=1 maxNC/N=318.27 g=(-1,0) exact T2=0 T1=0
+removed N=4423 p=4423 type=1 maxNC/N=318.27 g=(-1,0) exact T2=0 T1=0
+removed N=4421 p=4421 type=1 maxNC/N=526.54 g=(-1,0) exact T2=10 T1=0
+removed N=4421 p=4421 type=1 maxNC/N=526.54 g=(-1,0) exact T2=10 T1=0
+removed N=4391 p=4391 type=1 maxNC/N=293.44 g=(-1,0) exact T2=0 T1=0
+removed N=4391 p=4391 type=1 maxNC/N=293.44 g=(-1,0) exact T2=0 T1=0
+removed N=4373 p=4373 type=1 maxNC/N=280.18 g=(-1,0) exact T2=0 T1=0
+removed N=4373 p=4373 type=1 maxNC/N=280.18 g=(-1,0) exact T2=0 T1=0
+removed N=4363 p=4363 type=1 maxNC/N=315.51 g=(-1,0) exact T2=0 T1=0
+removed N=4363 p=4363 type=1 maxNC/N=315.51 g=(-1,0) exact T2=0 T1=0
+removed N=4357 p=4357 type=1 maxNC/N=292.54 g=(-1,0) exact T2=0 T1=0
+removed N=4357 p=4357 type=1 maxNC/N=292.54 g=(-1,0) exact T2=0 T1=0
+removed N=4337 p=4337 type=1 maxNC/N=185.65 g=(-1,0) exact T2=0 T1=0
+removed N=4337 p=4337 type=1 maxNC/N=185.65 g=(-1,0) exact T2=0 T1=0
+removed N=4327 p=4327 type=1 maxNC/N=218.42 g=(-1,0) exact T2=0 T1=0
+removed N=4327 p=4327 type=1 maxNC/N=218.42 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 692: p=4297 r=2887 N=4297 type=1 (T2) maxNC/N=314.94
+KEEP ideal 691: p=4297 r=1410 N=4297 type=1 (T2) maxNC/N=314.94
+removed N=4283 p=4283 type=1 maxNC/N=352.31 g=(-1,0) exact T2=0 T1=0
+removed N=4283 p=4283 type=1 maxNC/N=352.31 g=(-1,0) exact T2=0 T1=0
+removed N=4273 p=4273 type=1 maxNC/N=266.44 g=(-1,0) exact T2=28 T1=0
+removed N=4273 p=4273 type=1 maxNC/N=266.44 g=(-1,0) exact T2=28 T1=0
+removed N=4259 p=4259 type=1 maxNC/N=369.05 g=(-1,0) exact T2=0 T1=0
+removed N=4259 p=4259 type=1 maxNC/N=369.05 g=(-1,0) exact T2=0 T1=0
+removed N=4253 p=4253 type=1 maxNC/N=214.84 g=(-1,0) exact T2=0 T1=0
+removed N=4253 p=4253 type=1 maxNC/N=214.84 g=(-1,0) exact T2=0 T1=0
+removed N=4229 p=4229 type=1 maxNC/N=276.70 g=(-1,0) exact T2=0 T1=0
+removed N=4229 p=4229 type=1 maxNC/N=276.70 g=(-1,0) exact T2=0 T1=0
+removed N=4211 p=4211 type=1 maxNC/N=244.14 g=(-1,0) exact T2=0 T1=0
+removed N=4211 p=4211 type=1 maxNC/N=244.14 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 678: p=4177 r=2799 N=4177 type=1 (T2) maxNC/N=241.81
+KEEP ideal 677: p=4177 r=1378 N=4177 type=1 (T2) maxNC/N=241.81
+removed N=4157 p=4157 type=1 maxNC/N=210.23 g=(-1,0) exact T2=0 T1=0
+removed N=4157 p=4157 type=1 maxNC/N=210.23 g=(-1,0) exact T2=0 T1=0
+removed N=4139 p=4139 type=1 maxNC/N=360.98 g=(-1,0) exact T2=0 T1=0
+removed N=4139 p=4139 type=1 maxNC/N=360.98 g=(-1,0) exact T2=0 T1=0
+removed N=4127 p=4127 type=1 maxNC/N=209.42 g=(-1,0) exact T2=0 T1=0
+removed N=4127 p=4127 type=1 maxNC/N=209.42 g=(-1,0) exact T2=0 T1=0
+removed N=4111 p=4111 type=1 maxNC/N=260.95 g=(-1,0) exact T2=0 T1=0
+removed N=4111 p=4111 type=1 maxNC/N=260.95 g=(-1,0) exact T2=0 T1=0
+removed N=4093 p=4093 type=1 maxNC/N=239.49 g=(-1,0) exact T2=0 T1=0
+removed N=4093 p=4093 type=1 maxNC/N=239.49 g=(-1,0) exact T2=0 T1=0
+removed N=4091 p=4091 type=1 maxNC/N=247.59 g=(-1,0) exact T2=0 T1=0
+removed N=4091 p=4091 type=1 maxNC/N=247.59 g=(-1,0) exact T2=0 T1=0
+removed N=4073 p=4073 type=1 maxNC/N=199.01 g=(-1,0) exact T2=0 T1=0
+removed N=4073 p=4073 type=1 maxNC/N=199.01 g=(-1,0) exact T2=0 T1=0
+removed N=4057 p=4057 type=1 maxNC/N=208.63 g=(-1,0) exact T2=14 T1=0
+KEEP ideal 661: p=4057 r=1201 N=4057 type=1 (T2) maxNC/N=173.48
+removed N=4049 p=4049 type=1 maxNC/N=267.30 g=(-1,0) exact T2=0 T1=0
+removed N=4049 p=4049 type=1 maxNC/N=267.30 g=(-1,0) exact T2=0 T1=0
+removed N=4027 p=4027 type=1 maxNC/N=233.88 g=(-1,0) exact T2=0 T1=0
+removed N=4027 p=4027 type=1 maxNC/N=233.88 g=(-1,0) exact T2=0 T1=0
+removed N=4021 p=4021 type=1 maxNC/N=278.68 g=(-1,0) exact T2=0 T1=0
+removed N=4021 p=4021 type=1 maxNC/N=278.68 g=(-1,0) exact T2=0 T1=0
+removed N=4019 p=4019 type=1 maxNC/N=250.88 g=(-1,0) exact T2=0 T1=0
+removed N=4019 p=4019 type=1 maxNC/N=250.88 g=(-1,0) exact T2=0 T1=0
+removed N=4013 p=4013 type=1 maxNC/N=342.65 g=(-1,0) exact T2=0 T1=0
+removed N=4013 p=4013 type=1 maxNC/N=342.65 g=(-1,0) exact T2=0 T1=0
+removed N=4007 p=4007 type=1 maxNC/N=284.55 g=(-1,0) exact T2=0 T1=0
+removed N=4007 p=4007 type=1 maxNC/N=284.55 g=(-1,0) exact T2=0 T1=0
+removed N=4003 p=4003 type=1 maxNC/N=312.39 g=(-1,0) exact T2=0 T1=0
+removed N=4003 p=4003 type=1 maxNC/N=312.39 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 646: p=4001 r=3901 N=4001 type=1 (T2) maxNC/N=608.16
+KEEP ideal 645: p=4001 r=100 N=4001 type=1 (T2) maxNC/N=608.16
+removed N=3989 p=3989 type=1 maxNC/N=203.18 g=(-1,0) exact T2=0 T1=0
+removed N=3989 p=3989 type=1 maxNC/N=203.18 g=(-1,0) exact T2=0 T1=0
+removed N=3931 p=3931 type=1 maxNC/N=272.36 g=(-1,0) exact T2=0 T1=0
+removed N=3931 p=3931 type=1 maxNC/N=272.36 g=(-1,0) exact T2=0 T1=0
+removed N=3923 p=3923 type=1 maxNC/N=902.86 g=(-1,0) exact T2=2 T1=0
+KEEP ideal 639: p=3923 r=42 N=3923 type=1 (T2) maxNC/N=902.86
+removed N=3917 p=3917 type=1 maxNC/N=358.49 g=(-1,0) exact T2=0 T1=0
+removed N=3917 p=3917 type=1 maxNC/N=358.49 g=(-1,0) exact T2=0 T1=0
+removed N=3911 p=3911 type=1 maxNC/N=221.35 g=(-1,0) exact T2=0 T1=0
+removed N=3911 p=3911 type=1 maxNC/N=221.35 g=(-1,0) exact T2=0 T1=0
+removed N=3907 p=3907 type=1 maxNC/N=232.78 g=(-1,0) exact T2=0 T1=0
+removed N=3907 p=3907 type=1 maxNC/N=232.78 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 632: p=3881 r=3312 N=3881 type=1 (T2) maxNC/N=266.33
+KEEP ideal 631: p=3881 r=569 N=3881 type=1 (T2) maxNC/N=266.33
+removed N=3863 p=3863 type=1 maxNC/N=223.72 g=(-1,0) exact T2=0 T1=0
+removed N=3863 p=3863 type=1 maxNC/N=223.72 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 628: p=3793 r=3522 N=3793 type=1 (T2) maxNC/N=253.52
+KEEP ideal 627: p=3793 r=271 N=3793 type=1 (T2) maxNC/N=253.52
+removed N=3767 p=3767 type=1 maxNC/N=849.57 g=(-1,0) exact T2=2 T1=1
+KEEP ideal 625: p=3767 r=36 N=3767 type=1 (T1) maxNC/N=849.57
+removed N=3739 p=3739 type=1 maxNC/N=216.78 g=(-1,0) exact T2=0 T1=0
+removed N=3739 p=3739 type=1 maxNC/N=216.78 g=(-1,0) exact T2=0 T1=0
+removed N=3719 p=3719 type=1 maxNC/N=198.69 g=(-1,0) exact T2=0 T1=0
+removed N=3719 p=3719 type=1 maxNC/N=198.69 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 620: p=3673 r=2308 N=3673 type=1 (T2) maxNC/N=268.44
+removed N=3673 p=3673 type=1 maxNC/N=268.44 g=(-1,0) exact T2=16 T1=0
+removed N=3671 p=3671 type=1 maxNC/N=324.83 g=(-1,0) exact T2=0 T1=0
+removed N=3671 p=3671 type=1 maxNC/N=324.83 g=(-1,0) exact T2=0 T1=0
+removed N=3659 p=3659 type=1 maxNC/N=249.86 g=(-1,0) exact T2=0 T1=0
+removed N=3659 p=3659 type=1 maxNC/N=191.01 g=(-1,0) exact T2=0 T1=0
+removed N=3637 p=3637 type=1 maxNC/N=207.84 g=(-1,0) exact T2=0 T1=0
+removed N=3637 p=3637 type=1 maxNC/N=207.84 g=(-1,0) exact T2=0 T1=0
+removed N=3631 p=3631 type=1 maxNC/N=248.70 g=(-1,0) exact T2=18 T1=0
+removed N=3631 p=3631 type=1 maxNC/N=248.70 g=(-1,0) exact T2=18 T1=0
+removed N=3623 p=3623 type=1 maxNC/N=222.95 g=(-1,0) exact T2=0 T1=0
+removed N=3623 p=3623 type=1 maxNC/N=222.95 g=(-1,0) exact T2=0 T1=0
+removed N=3613 p=3613 type=1 maxNC/N=234.49 g=(-1,0) exact T2=0 T1=0
+removed N=3613 p=3613 type=1 maxNC/N=234.49 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 606: p=3607 r=3397 N=3607 type=1 (T2) maxNC/N=317.36
+KEEP ideal 605: p=3607 r=210 N=3607 type=1 (T2) maxNC/N=317.36
+removed N=3593 p=3593 type=1 maxNC/N=255.49 g=(-1,0) exact T2=0 T1=0
+removed N=3593 p=3593 type=1 maxNC/N=255.49 g=(-1,0) exact T2=0 T1=0
+removed N=3583 p=3583 type=1 maxNC/N=236.79 g=(-1,0) exact T2=0 T1=0
+removed N=3583 p=3583 type=1 maxNC/N=236.79 g=(-1,0) exact T2=0 T1=0
+removed N=3581 p=3581 type=1 maxNC/N=219.85 g=(-1,0) exact T2=0 T1=0
+removed N=3581 p=3581 type=1 maxNC/N=219.85 g=(-1,0) exact T2=0 T1=0
+removed N=3557 p=3557 type=1 maxNC/N=259.40 g=(-1,0) exact T2=0 T1=0
+removed N=3557 p=3557 type=1 maxNC/N=259.40 g=(-1,0) exact T2=0 T1=0
+removed N=3541 p=3541 type=1 maxNC/N=234.80 g=(-1,0) exact T2=0 T1=0
+removed N=3541 p=3541 type=1 maxNC/N=234.80 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 594: p=3527 r=3503 N=3527 type=1 (T2) maxNC/N=851.73
+KEEP ideal 593: p=3527 r=24 N=3527 type=1 (T2) maxNC/N=851.73
+removed N=3499 p=3499 type=1 maxNC/N=218.41 g=(-1,0) exact T2=0 T1=0
+removed N=3499 p=3499 type=1 maxNC/N=218.41 g=(-1,0) exact T2=0 T1=0
+removed N=3469 p=3469 type=1 maxNC/N=236.30 g=(-1,0) exact T2=0 T1=0
+removed N=3469 p=3469 type=1 maxNC/N=236.30 g=(-1,0) exact T2=0 T1=0
+removed N=3467 p=3467 type=1 maxNC/N=220.92 g=(-1,0) exact T2=0 T1=0
+removed N=3467 p=3467 type=1 maxNC/N=220.92 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 586: p=3457 r=3200 N=3457 type=1 (T2) maxNC/N=299.86
+KEEP ideal 585: p=3457 r=257 N=3457 type=1 (T2) maxNC/N=299.86
+KEEP ideal 584: p=3433 r=2742 N=3433 type=1 (T2) maxNC/N=271.82
+KEEP ideal 583: p=3433 r=691 N=3433 type=1 (T2) maxNC/N=352.27
+removed N=3413 p=3413 type=1 maxNC/N=232.77 g=(-1,0) exact T2=0 T1=0
+removed N=3413 p=3413 type=1 maxNC/N=208.22 g=(-1,0) exact T2=0 T1=0
+removed N=3407 p=3407 type=1 maxNC/N=267.17 g=(-1,0) exact T2=0 T1=0
+removed N=3407 p=3407 type=1 maxNC/N=267.17 g=(-1,0) exact T2=0 T1=0
+removed N=3373 p=3373 type=1 maxNC/N=239.47 g=(-1,0) exact T2=38 T1=0
+KEEP ideal 577: p=3373 r=1553 N=3373 type=1 (T2) maxNC/N=239.47
+removed N=3371 p=3371 type=1 maxNC/N=178.28 g=(-1,0) exact T2=0 T1=0
+removed N=3371 p=3371 type=1 maxNC/N=178.28 g=(-1,0) exact T2=0 T1=0
+removed N=3359 p=3359 type=1 maxNC/N=306.46 g=(-1,0) exact T2=0 T1=0
+removed N=3359 p=3359 type=1 maxNC/N=306.46 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 572: p=3347 r=3341 N=3347 type=1 (T2) maxNC/N=865.63
+KEEP ideal 571: p=3347 r=6 N=3347 type=1 (T2) maxNC/N=865.63
+removed N=3331 p=3331 type=1 maxNC/N=310.30 g=(-1,0) exact T2=0 T1=0
+removed N=3331 p=3331 type=1 maxNC/N=310.30 g=(-1,0) exact T2=0 T1=0
+removed N=3329 p=3329 type=1 maxNC/N=363.68 g=(-1,0) exact T2=2 T1=0
+removed N=3329 p=3329 type=1 maxNC/N=363.68 g=(-1,0) exact T2=2 T1=0
+removed N=3319 p=3319 type=1 maxNC/N=196.85 g=(-1,0) exact T2=0 T1=0
+removed N=3319 p=3319 type=1 maxNC/N=196.85 g=(-1,0) exact T2=0 T1=0
+removed N=3307 p=3307 type=1 maxNC/N=229.07 g=(-1,0) exact T2=0 T1=0
+removed N=3307 p=3307 type=1 maxNC/N=229.07 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 562: p=3301 r=3202 N=3301 type=1 (T2) maxNC/N=513.71
+KEEP ideal 561: p=3301 r=99 N=3301 type=1 (T2) maxNC/N=513.71
+removed N=3271 p=3271 type=1 maxNC/N=215.81 g=(-1,0) exact T2=0 T1=0
+removed N=3271 p=3271 type=1 maxNC/N=215.81 g=(-1,0) exact T2=0 T1=0
+removed N=3259 p=3259 type=1 maxNC/N=213.74 g=(-1,0) exact T2=0 T1=0
+removed N=3259 p=3259 type=1 maxNC/N=213.74 g=(-1,0) exact T2=0 T1=0
+removed N=3253 p=3253 type=1 maxNC/N=310.40 g=(-1,0) exact T2=0 T1=0
+removed N=3253 p=3253 type=1 maxNC/N=261.92 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 554: p=3221 r=2128 N=3221 type=1 (T2) maxNC/N=199.32
+KEEP ideal 553: p=3221 r=1093 N=3221 type=1 (T2) maxNC/N=199.32
+removed N=3209 p=3209 type=1 maxNC/N=217.04 g=(-1,0) exact T2=0 T1=0
+removed N=3209 p=3209 type=1 maxNC/N=217.04 g=(-1,0) exact T2=0 T1=0
+removed N=3137 p=3137 type=1 maxNC/N=243.39 g=(-1,0) exact T2=0 T1=0
+removed N=3137 p=3137 type=1 maxNC/N=243.39 g=(-1,0) exact T2=0 T1=0
+removed N=3109 p=3109 type=1 maxNC/N=563.91 g=(-1,0) exact T2=30 T1=0
+KEEP ideal 547: p=3109 r=93 N=3109 type=1 (T2) maxNC/N=563.91
+removed N=3079 p=3079 type=1 maxNC/N=207.96 g=(-1,0) exact T2=0 T1=0
+removed N=3079 p=3079 type=1 maxNC/N=207.96 g=(-1,0) exact T2=0 T1=0
+removed N=3067 p=3067 type=1 maxNC/N=204.25 g=(-1,0) exact T2=0 T1=0
+removed N=3067 p=3067 type=1 maxNC/N=204.25 g=(-1,0) exact T2=0 T1=0
+removed N=3061 p=3061 type=1 maxNC/N=209.74 g=(-1,0) exact T2=0 T1=0
+removed N=3061 p=3061 type=1 maxNC/N=277.71 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 540: p=3049 r=2401 N=3049 type=1 (T2) maxNC/N=245.08
+KEEP ideal 539: p=3049 r=648 N=3049 type=1 (T2) maxNC/N=222.53
+removed N=3041 p=3041 type=1 maxNC/N=227.88 g=(-1,0) exact T2=0 T1=0
+removed N=3041 p=3041 type=1 maxNC/N=227.88 g=(-1,0) exact T2=0 T1=0
+removed N=3037 p=3037 type=1 maxNC/N=182.93 g=(-1,0) exact T2=0 T1=0
+removed N=3037 p=3037 type=1 maxNC/N=182.93 g=(-1,0) exact T2=0 T1=0
+removed N=3023 p=3023 type=1 maxNC/N=201.54 g=(-1,0) exact T2=0 T1=0
+removed N=3023 p=3023 type=1 maxNC/N=202.00 g=(-1,0) exact T2=0 T1=0
+removed N=3019 p=3019 type=1 maxNC/N=174.15 g=(-1,0) exact T2=0 T1=0
+removed N=3019 p=3019 type=1 maxNC/N=174.15 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 530: p=3001 r=2585 N=3001 type=1 (T2) maxNC/N=334.13
+KEEP ideal 529: p=3001 r=416 N=3001 type=1 (T2) maxNC/N=334.13
+removed N=2969 p=2969 type=1 maxNC/N=196.22 g=(-1,0) exact T2=0 T1=0
+removed N=2969 p=2969 type=1 maxNC/N=196.22 g=(-1,0) exact T2=0 T1=0
+removed N=2963 p=2963 type=1 maxNC/N=213.71 g=(-1,0) exact T2=0 T1=0
+removed N=2963 p=2963 type=1 maxNC/N=140.84 g=(-1,0) exact T2=0 T1=0
+removed N=2957 p=2957 type=1 maxNC/N=233.24 g=(-1,0) exact T2=0 T1=0
+removed N=2957 p=2957 type=1 maxNC/N=233.24 g=(-1,0) exact T2=0 T1=0
+removed N=2927 p=2927 type=1 maxNC/N=233.42 g=(-1,0) exact T2=0 T1=0
+removed N=2927 p=2927 type=1 maxNC/N=233.42 g=(-1,0) exact T2=0 T1=0
+removed N=2909 p=2909 type=1 maxNC/N=278.74 g=(-1,0) exact T2=0 T1=0
+removed N=2909 p=2909 type=1 maxNC/N=278.74 g=(-1,0) exact T2=0 T1=0
+removed N=2897 p=2897 type=1 maxNC/N=222.00 g=(-1,0) exact T2=0 T1=0
+removed N=2897 p=2897 type=1 maxNC/N=222.00 g=(-1,0) exact T2=0 T1=0
+removed N=2887 p=2887 type=1 maxNC/N=264.56 g=(-1,0) exact T2=0 T1=0
+removed N=2887 p=2887 type=1 maxNC/N=264.56 g=(-1,0) exact T2=0 T1=0
+removed N=2861 p=2861 type=1 maxNC/N=205.09 g=(-1,0) exact T2=0 T1=0
+removed N=2861 p=2861 type=1 maxNC/N=247.41 g=(-1,0) exact T2=0 T1=0
+removed N=2851 p=2851 type=1 maxNC/N=172.90 g=(-1,0) exact T2=0 T1=0
+removed N=2851 p=2851 type=1 maxNC/N=172.90 g=(-1,0) exact T2=0 T1=0
+removed N=2843 p=2843 type=1 maxNC/N=228.72 g=(-1,0) exact T2=0 T1=0
+removed N=2843 p=2843 type=1 maxNC/N=228.72 g=(-1,0) exact T2=0 T1=0
+removed N=2837 p=2837 type=1 maxNC/N=242.30 g=(-1,0) exact T2=0 T1=0
+removed N=2837 p=2837 type=1 maxNC/N=225.75 g=(-1,0) exact T2=0 T1=0
+removed N=2819 p=2819 type=1 maxNC/N=272.61 g=(-1,0) exact T2=0 T1=0
+removed N=2819 p=2819 type=1 maxNC/N=272.61 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 21: p=53 r=0 N=2809 type=2 (T2) maxNC/N=2427.25
+removed N=2803 p=2803 type=1 maxNC/N=319.53 g=(-1,0) exact T2=0 T1=1
+removed N=2803 p=2803 type=1 maxNC/N=319.53 g=(-1,0) exact T2=0 T1=1
+removed N=2801 p=2801 type=1 maxNC/N=267.16 g=(-1,0) exact T2=4 T1=0
+removed N=2801 p=2801 type=1 maxNC/N=267.16 g=(-1,0) exact T2=4 T1=0
+removed N=2797 p=2797 type=1 maxNC/N=283.20 g=(-1,0) exact T2=0 T1=0
+removed N=2797 p=2797 type=1 maxNC/N=283.20 g=(-1,0) exact T2=0 T1=0
+removed N=2767 p=2767 type=1 maxNC/N=247.77 g=(-1,0) exact T2=0 T1=0
+removed N=2767 p=2767 type=1 maxNC/N=200.46 g=(-1,0) exact T2=0 T1=0
+removed N=2749 p=2749 type=1 maxNC/N=304.96 g=(-1,0) exact T2=4 T1=0
+removed N=2749 p=2749 type=1 maxNC/N=304.96 g=(-1,0) exact T2=4 T1=0
+removed N=2741 p=2741 type=1 maxNC/N=314.07 g=(-1,0) exact T2=0 T1=0
+removed N=2741 p=2741 type=1 maxNC/N=237.18 g=(-1,0) exact T2=0 T1=0
+KEEP ideal 492: p=2731 r=1803 N=2731 type=1 (T1) maxNC/N=179.86
+KEEP ideal 491: p=2731 r=928 N=2731 type=1 (T1) maxNC/N=179.86
+KEEP ideal 490: p=2719 r=1829 N=2719 type=1 (T1) maxNC/N=230.11
+KEEP ideal 489: p=2719 r=890 N=2719 type=1 (T1) maxNC/N=230.11
+KEEP ideal 488: p=2713 r=2431 N=2713 type=1 (T2) maxNC/N=339.83
+KEEP ideal 487: p=2713 r=282 N=2713 type=1 (T2) maxNC/N=339.83
+removed N=2711 p=2711 type=1 maxNC/N=270.44 g=(-1,0) exact T2=0 T1=1
+removed N=2711 p=2711 type=1 maxNC/N=270.44 g=(-1,0) exact T2=0 T1=1
+removed N=2693 p=2693 type=1 maxNC/N=234.88 g=(-1,0) exact T2=0 T1=2
+removed N=2693 p=2693 type=1 maxNC/N=234.88 g=(-1,0) exact T2=0 T1=2
+KEEP ideal 482: p=2689 r=1702 N=2689 type=1 (T2) maxNC/N=166.37
+KEEP ideal 481: p=2689 r=987 N=2689 type=1 (T2) maxNC/N=160.86
+KEEP ideal 480: p=2683 r=1349 N=2683 type=1 (T1) maxNC/N=302.28
+KEEP ideal 479: p=2683 r=1334 N=2683 type=1 (T1) maxNC/N=302.28
+KEEP ideal 478: p=2671 r=2301 N=2671 type=1 (T2) maxNC/N=249.80
+KEEP ideal 477: p=2671 r=370 N=2671 type=1 (T2) maxNC/N=249.80
+removed N=2659 p=2659 type=1 maxNC/N=237.88 g=(-1,0) exact T2=0 T1=2
+removed N=2659 p=2659 type=1 maxNC/N=237.88 g=(-1,0) exact T2=0 T1=2
+removed N=2609 p=2609 type=1 maxNC/N=192.49 g=(-1,0) exact T2=0 T1=0
+removed N=2609 p=2609 type=1 maxNC/N=195.46 g=(-1,0) exact T2=0 T1=0
+removed N=2591 p=2591 type=1 maxNC/N=310.25 g=(-1,0) exact T2=0 T1=2
+removed N=2591 p=2591 type=1 maxNC/N=310.25 g=(-1,0) exact T2=0 T1=2
+removed N=2551 p=2551 type=1 maxNC/N=290.65 g=(-1,0) exact T2=0 T1=1
+removed N=2551 p=2551 type=1 maxNC/N=290.65 g=(-1,0) exact T2=0 T1=1
+KEEP ideal 468: p=2521 r=1627 N=2521 type=1 (T2) maxNC/N=185.54
+KEEP ideal 467: p=2521 r=894 N=2521 type=1 (T2) maxNC/N=185.54
+KEEP ideal 466: p=2473 r=1819 N=2473 type=1 (T2) maxNC/N=210.06
+KEEP ideal 465: p=2473 r=654 N=2473 type=1 (T2) maxNC/N=210.06
+removed N=2447 p=2447 type=1 maxNC/N=179.09 g=(-1,0) exact T2=0 T1=3
+KEEP ideal 463: p=2447 r=763 N=2447 type=1 (T1) maxNC/N=179.09
+removed N=2437 p=2437 type=1 maxNC/N=224.38 g=(-1,0) exact T2=0 T1=2
+KEEP ideal 461: p=2437 r=1118 N=2437 type=1 (T1) maxNC/N=224.38
+removed N=2399 p=2399 type=1 maxNC/N=277.04 g=(-1,0) exact T2=0 T1=2
+removed N=2399 p=2399 type=1 maxNC/N=277.04 g=(-1,0) exact T2=0 T1=2
+removed N=2389 p=2389 type=1 maxNC/N=194.15 g=(-1,0) exact T2=0 T1=2
+KEEP ideal 457: p=2389 r=580 N=2389 type=1 (T1) maxNC/N=194.15
+removed N=2381 p=2381 type=1 maxNC/N=222.53 g=(-1,0) exact T2=0 T1=4
+removed N=2381 p=2381 type=1 maxNC/N=208.59 g=(-1,0) exact T2=2 T1=4
+removed N=2357 p=2357 type=1 maxNC/N=279.66 g=(-1,0) exact T2=0 T1=7
+removed N=2357 p=2357 type=1 maxNC/N=279.66 g=(-1,0) exact T2=0 T1=7
+removed N=2351 p=2351 type=1 maxNC/N=247.02 g=(-1,0) exact T2=2 T1=8
+KEEP ideal 451: p=2351 r=381 N=2351 type=1 (T1) maxNC/N=247.02
+removed N=2311 p=2311 type=1 maxNC/N=214.77 g=(-1,0) exact T2=0 T1=5
+KEEP ideal 449: p=2311 r=1016 N=2311 type=1 (T1) maxNC/N=214.77
+KEEP ideal 448: p=2309 r=1562 N=2309 type=1 (T1) maxNC/N=285.33
+KEEP ideal 447: p=2309 r=747 N=2309 type=1 (T1) maxNC/N=285.33
+removed N=2293 p=2293 type=1 maxNC/N=171.33 g=(-1,0) exact T2=0 T1=5
+KEEP ideal 445: p=2293 r=430 N=2293 type=1 (T1) maxNC/N=299.22
+removed N=2273 p=2273 type=1 maxNC/N=217.27 g=(-1,0) exact T2=2 T1=4
+removed N=2273 p=2273 type=1 maxNC/N=217.27 g=(-1,0) exact T2=2 T1=4
+KEEP ideal 442: p=2243 r=1454 N=2243 type=1 (T1) maxNC/N=228.20
+KEEP ideal 441: p=2243 r=789 N=2243 type=1 (T1) maxNC/N=228.20
+removed N=2237 p=2237 type=1 maxNC/N=180.94 g=(-1,0) exact T2=0 T1=7
+KEEP ideal 439: p=2237 r=614 N=2237 type=1 (T1) maxNC/N=180.94
+KEEP ideal 438: p=2203 r=1569 N=2203 type=1 (T2) maxNC/N=198.07
+KEEP ideal 437: p=2203 r=634 N=2203 type=1 (T2) maxNC/N=198.07
+KEEP ideal 436: p=2179 r=1861 N=2179 type=1 (T2) maxNC/N=233.30
+KEEP ideal 435: p=2179 r=318 N=2179 type=1 (T2) maxNC/N=233.30
+KEEP ideal 434: p=2161 r=1862 N=2161 type=1 (T2) maxNC/N=228.70
+KEEP ideal 433: p=2161 r=299 N=2161 type=1 (T2) maxNC/N=194.91
+KEEP ideal 432: p=2137 r=1891 N=2137 type=1 (T2) maxNC/N=169.81
+KEEP ideal 431: p=2137 r=246 N=2137 type=1 (T2) maxNC/N=169.81
+KEEP ideal 430: p=2129 r=1851 N=2129 type=1 (T1) maxNC/N=152.23
+KEEP ideal 429: p=2129 r=278 N=2129 type=1 (T1) maxNC/N=169.31
+KEEP ideal 428: p=2113 r=1922 N=2113 type=1 (T2) maxNC/N=311.01
+KEEP ideal 427: p=2113 r=191 N=2113 type=1 (T2) maxNC/N=311.01
+removed N=2111 p=2111 type=1 maxNC/N=208.12 g=(-1,0) exact T2=0 T1=12
+KEEP ideal 425: p=2111 r=374 N=2111 type=1 (T1) maxNC/N=139.78
+removed N=2087 p=2087 type=1 maxNC/N=235.39 g=(-1,0) exact T2=0 T1=10
+KEEP ideal 423: p=2087 r=404 N=2087 type=1 (T1) maxNC/N=235.39
+removed N=2083 p=2083 type=1 maxNC/N=235.82 g=(-1,0) exact T2=0 T1=8
+KEEP ideal 421: p=2083 r=401 N=2083 type=1 (T1) maxNC/N=235.82
+KEEP ideal 420: p=2081 r=2061 N=2081 type=1 (T2) maxNC/N=525.70
+KEEP ideal 419: p=2081 r=20 N=2081 type=1 (T2) maxNC/N=525.70
+removed N=2027 p=2027 type=1 maxNC/N=165.30 g=(-1,0) exact T2=0 T1=11
+KEEP ideal 417: p=2027 r=292 N=2027 type=1 (T1) maxNC/N=165.30
+KEEP ideal 416: p=2003 r=1314 N=2003 type=1 (T1) maxNC/N=172.61
+KEEP ideal 415: p=2003 r=689 N=2003 type=1 (T1) maxNC/N=247.95
+removed N=1979 p=1979 type=1 maxNC/N=174.88 g=(-1,0) exact T2=0 T1=15
+KEEP ideal 413: p=1979 r=831 N=1979 type=1 (T1) maxNC/N=180.75
+removed N=1973 p=1973 type=1 maxNC/N=156.65 g=(-1,0) exact T2=0 T1=13
+KEEP ideal 411: p=1973 r=455 N=1973 type=1 (T1) maxNC/N=208.21
+KEEP ideal 410: p=1949 r=1552 N=1949 type=1 (T1) maxNC/N=161.48
+KEEP ideal 409: p=1949 r=397 N=1949 type=1 (T1) maxNC/N=161.48
+removed N=1933 p=1933 type=1 maxNC/N=236.57 g=(-1,0) exact T2=60 T1=15
+KEEP ideal 407: p=1933 r=467 N=1933 type=1 (T2) maxNC/N=236.57
+KEEP ideal 406: p=1931 r=1825 N=1931 type=1 (T1) maxNC/N=274.34
+KEEP ideal 405: p=1931 r=106 N=1931 type=1 (T1) maxNC/N=319.88
+KEEP ideal 404: p=1913 r=1219 N=1913 type=1 (T1) maxNC/N=169.02
+KEEP ideal 403: p=1913 r=694 N=1913 type=1 (T1) maxNC/N=131.22
+KEEP ideal 402: p=1907 r=1723 N=1907 type=1 (T1) maxNC/N=191.78
+KEEP ideal 401: p=1907 r=184 N=1907 type=1 (T1) maxNC/N=194.42
+KEEP ideal 400: p=1901 r=1177 N=1901 type=1 (T1) maxNC/N=152.83
+KEEP ideal 399: p=1901 r=724 N=1901 type=1 (T1) maxNC/N=152.83
+KEEP ideal 398: p=1877 r=1729 N=1877 type=1 (T1) maxNC/N=201.03
+KEEP ideal 397: p=1877 r=148 N=1877 type=1 (T1) maxNC/N=204.20
+KEEP ideal 396: p=1847 r=1122 N=1847 type=1 (T1) maxNC/N=171.18
+KEEP ideal 395: p=1847 r=725 N=1847 type=1 (T1) maxNC/N=171.18
+KEEP ideal 394: p=1831 r=1031 N=1831 type=1 (T1) maxNC/N=134.96
+removed N=1831 p=1831 type=1 maxNC/N=197.87 g=(-1,0) exact T2=0 T1=17
+KEEP ideal 392: p=1801 r=1485 N=1801 type=1 (T2) maxNC/N=246.62
+KEEP ideal 391: p=1801 r=316 N=1801 type=1 (T2) maxNC/N=246.62
+KEEP ideal 390: p=1789 r=1762 N=1789 type=1 (T2) maxNC/N=447.22
+KEEP ideal 389: p=1789 r=27 N=1789 type=1 (T2) maxNC/N=447.22
+KEEP ideal 388: p=1787 r=1515 N=1787 type=1 (T1) maxNC/N=205.69
+KEEP ideal 387: p=1787 r=272 N=1787 type=1 (T1) maxNC/N=205.69
+KEEP ideal 386: p=1777 r=1431 N=1777 type=1 (T2) maxNC/N=194.84
+KEEP ideal 385: p=1777 r=346 N=1777 type=1 (T2) maxNC/N=194.84
+KEEP ideal 384: p=1753 r=1584 N=1753 type=1 (T2) maxNC/N=227.83
+KEEP ideal 383: p=1753 r=169 N=1753 type=1 (T2) maxNC/N=227.83
+KEEP ideal 382: p=1741 r=1720 N=1741 type=1 (T2) maxNC/N=423.83
+KEEP ideal 381: p=1741 r=21 N=1741 type=1 (T2) maxNC/N=423.83
+KEEP ideal 380: p=1733 r=1308 N=1733 type=1 (T1) maxNC/N=257.62
+KEEP ideal 379: p=1733 r=425 N=1733 type=1 (T1) maxNC/N=257.62
+KEEP ideal 378: p=1723 r=1638 N=1723 type=1 (T2) maxNC/N=286.88
+KEEP ideal 377: p=1723 r=85 N=1723 type=1 (T2) maxNC/N=286.88
+KEEP ideal 376: p=1669 r=1666 N=1669 type=1 (T2) maxNC/N=428.83
+KEEP ideal 375: p=1669 r=3 N=1669 type=1 (T2) maxNC/N=434.75
+removed N=1663 p=1663 type=1 maxNC/N=217.97 g=(-1,0) exact T2=0 T1=27
+KEEP ideal 373: p=1663 r=248 N=1663 type=1 (T1) maxNC/N=217.97
+KEEP ideal 372: p=1637 r=1127 N=1637 type=1 (T1) maxNC/N=168.13
+KEEP ideal 371: p=1637 r=510 N=1637 type=1 (T1) maxNC/N=158.31
+KEEP ideal 370: p=1627 r=1507 N=1627 type=1 (T2) maxNC/N=222.57
+KEEP ideal 369: p=1627 r=120 N=1627 type=1 (T2) maxNC/N=222.57
+KEEP ideal 368: p=1621 r=1112 N=1621 type=1 (T1) maxNC/N=159.81
+KEEP ideal 367: p=1621 r=509 N=1621 type=1 (T1) maxNC/N=159.81
+KEEP ideal 366: p=1619 r=1104 N=1619 type=1 (T1) maxNC/N=159.17
+KEEP ideal 365: p=1619 r=515 N=1619 type=1 (T1) maxNC/N=159.17
+KEEP ideal 364: p=1609 r=1356 N=1609 type=1 (T2) maxNC/N=223.12
+KEEP ideal 363: p=1609 r=253 N=1609 type=1 (T2) maxNC/N=192.93
+KEEP ideal 362: p=1601 r=1406 N=1601 type=1 (T1) maxNC/N=173.35
+KEEP ideal 361: p=1601 r=195 N=1601 type=1 (T1) maxNC/N=173.35
+KEEP ideal 360: p=1579 r=1370 N=1579 type=1 (T1) maxNC/N=189.90
+KEEP ideal 359: p=1579 r=209 N=1579 type=1 (T1) maxNC/N=189.90
+KEEP ideal 358: p=1567 r=1035 N=1567 type=1 (T1) maxNC/N=184.14
+KEEP ideal 357: p=1567 r=532 N=1567 type=1 (T1) maxNC/N=184.14
+KEEP ideal 356: p=1559 r=1054 N=1559 type=1 (T1) maxNC/N=162.52
+KEEP ideal 355: p=1559 r=505 N=1559 type=1 (T1) maxNC/N=162.52
+KEEP ideal 354: p=1553 r=1009 N=1553 type=1 (T1) maxNC/N=163.38
+KEEP ideal 353: p=1553 r=544 N=1553 type=1 (T1) maxNC/N=163.38
+KEEP ideal 352: p=1543 r=965 N=1543 type=1 (T1) maxNC/N=138.20
+KEEP ideal 351: p=1543 r=578 N=1543 type=1 (T1) maxNC/N=132.40
+KEEP ideal 350: p=1499 r=1042 N=1499 type=1 (T1) maxNC/N=170.80
+KEEP ideal 349: p=1499 r=457 N=1499 type=1 (T1) maxNC/N=186.37
+KEEP ideal 348: p=1493 r=1369 N=1493 type=1 (T1) maxNC/N=193.00
+KEEP ideal 347: p=1493 r=124 N=1493 type=1 (T1) maxNC/N=193.00
+KEEP ideal 346: p=1489 r=1002 N=1489 type=1 (T2) maxNC/N=179.33
+KEEP ideal 345: p=1489 r=487 N=1489 type=1 (T2) maxNC/N=179.33
+KEEP ideal 344: p=1481 r=906 N=1481 type=1 (T1) maxNC/N=191.82
+KEEP ideal 343: p=1481 r=575 N=1481 type=1 (T1) maxNC/N=125.86
+KEEP ideal 342: p=1459 r=1260 N=1459 type=1 (T1) maxNC/N=175.29
+KEEP ideal 341: p=1459 r=199 N=1459 type=1 (T1) maxNC/N=175.29
+KEEP ideal 340: p=1453 r=855 N=1453 type=1 (T1) maxNC/N=163.90
+KEEP ideal 339: p=1453 r=598 N=1453 type=1 (T1) maxNC/N=153.88
+KEEP ideal 338: p=1451 r=851 N=1451 type=1 (T1) maxNC/N=200.22
+KEEP ideal 337: p=1451 r=600 N=1451 type=1 (T1) maxNC/N=200.22
+KEEP ideal 336: p=1447 r=798 N=1447 type=1 (T1) maxNC/N=157.83
+KEEP ideal 335: p=1447 r=649 N=1447 type=1 (T1) maxNC/N=157.83
+KEEP ideal 334: p=1433 r=1064 N=1433 type=1 (T1) maxNC/N=192.47
+KEEP ideal 333: p=1433 r=369 N=1433 type=1 (T1) maxNC/N=192.47
+KEEP ideal 332: p=1423 r=1358 N=1423 type=1 (T2) maxNC/N=305.19
+KEEP ideal 331: p=1423 r=65 N=1423 type=1 (T2) maxNC/N=297.39
+KEEP ideal 330: p=1409 r=719 N=1409 type=1 (T2) maxNC/N=121.55
+KEEP ideal 329: p=1409 r=690 N=1409 type=1 (T2) maxNC/N=121.55
+KEEP ideal 328: p=1399 r=788 N=1399 type=1 (T2) maxNC/N=230.61
+KEEP ideal 327: p=1399 r=611 N=1399 type=1 (T2) maxNC/N=230.61
+KEEP ideal 14: p=37 r=0 N=1369 type=2 (T2) maxNC/N=2376.39
+KEEP ideal 326: p=1367 r=819 N=1367 type=1 (T1) maxNC/N=249.76
+KEEP ideal 325: p=1367 r=548 N=1367 type=1 (T1) maxNC/N=249.76
+KEEP ideal 324: p=1361 r=1147 N=1361 type=1 (T1) maxNC/N=160.65
+KEEP ideal 323: p=1361 r=214 N=1361 type=1 (T1) maxNC/N=160.65
+KEEP ideal 322: p=1327 r=839 N=1327 type=1 (T1) maxNC/N=129.07
+KEEP ideal 321: p=1327 r=488 N=1327 type=1 (T1) maxNC/N=129.07
+KEEP ideal 317: p=1303 r=1248 N=1303 type=1 (T1) maxNC/N=295.13
+KEEP ideal 316: p=1303 r=55 N=1303 type=1 (T1) maxNC/N=295.13
+KEEP ideal 314: p=1297 r=781 N=1297 type=1 (T2) maxNC/N=132.25
+KEEP ideal 313: p=1297 r=516 N=1297 type=1 (T1) maxNC/N=132.25
+KEEP ideal 312: p=1291 r=646 N=1291 type=1 (T1) maxNC/N=163.90
+KEEP ideal 311: p=1291 r=645 N=1291 type=1 (T1) maxNC/N=163.90
+KEEP ideal 307: p=1277 r=1014 N=1277 type=1 (T1) maxNC/N=126.94
+KEEP ideal 306: p=1277 r=263 N=1277 type=1 (T1) maxNC/N=126.94
+KEEP ideal 305: p=1259 r=1197 N=1259 type=1 (T1) maxNC/N=259.13
+KEEP ideal 304: p=1259 r=62 N=1259 type=1 (T1) maxNC/N=259.13
+KEEP ideal 303: p=1249 r=973 N=1249 type=1 (T2) maxNC/N=109.48
+KEEP ideal 302: p=1249 r=276 N=1249 type=1 (T2) maxNC/N=109.48
+KEEP ideal 301: p=1237 r=830 N=1237 type=1 (T1) maxNC/N=169.97
+KEEP ideal 300: p=1237 r=407 N=1237 type=1 (T1) maxNC/N=169.97
+KEEP ideal 295: p=1213 r=608 N=1213 type=1 (T1) maxNC/N=158.38
+KEEP ideal 294: p=1213 r=605 N=1213 type=1 (T1) maxNC/N=158.38
+KEEP ideal 293: p=1201 r=704 N=1201 type=1 (T2) maxNC/N=143.08
+KEEP ideal 292: p=1201 r=497 N=1201 type=1 (T2) maxNC/N=143.08
+KEEP ideal 289: p=1181 r=985 N=1181 type=1 (T1) maxNC/N=112.79
+KEEP ideal 288: p=1181 r=196 N=1181 type=1 (T1) maxNC/N=112.79
+KEEP ideal 286: p=1163 r=642 N=1163 type=1 (T1) maxNC/N=81.40
+KEEP ideal 285: p=1163 r=521 N=1163 type=1 (T1) maxNC/N=100.27
+KEEP ideal 283: p=1151 r=659 N=1151 type=1 (T1) maxNC/N=182.67
+KEEP ideal 282: p=1151 r=492 N=1151 type=1 (T1) maxNC/N=182.67
+KEEP ideal 280: p=1123 r=1088 N=1123 type=1 (T2) maxNC/N=263.14
+KEEP ideal 279: p=1123 r=35 N=1123 type=1 (T2) maxNC/N=263.14
+KEEP ideal 278: p=1117 r=768 N=1117 type=1 (T1) maxNC/N=155.36
+KEEP ideal 277: p=1117 r=349 N=1117 type=1 (T1) maxNC/N=155.36
+KEEP ideal 276: p=1109 r=715 N=1109 type=1 (T1) maxNC/N=115.57
+KEEP ideal 275: p=1109 r=394 N=1109 type=1 (T1) maxNC/N=97.01
+KEEP ideal 274: p=1103 r=665 N=1103 type=1 (T1) maxNC/N=145.70
+KEEP ideal 273: p=1103 r=438 N=1103 type=1 (T1) maxNC/N=171.03
+KEEP ideal 272: p=1097 r=673 N=1097 type=1 (T1) maxNC/N=137.23
+KEEP ideal 271: p=1097 r=424 N=1097 type=1 (T1) maxNC/N=189.25
+KEEP ideal 269: p=1091 r=842 N=1091 type=1 (T1) maxNC/N=121.05
+KEEP ideal 268: p=1091 r=249 N=1091 type=1 (T1) maxNC/N=121.05
+KEEP ideal 265: p=1063 r=1038 N=1063 type=1 (T2) maxNC/N=413.29
+KEEP ideal 264: p=1063 r=25 N=1063 type=1 (T2) maxNC/N=413.29
+KEEP ideal 263: p=1061 r=560 N=1061 type=1 (T1) maxNC/N=96.07
+KEEP ideal 262: p=1061 r=501 N=1061 type=1 (T1) maxNC/N=96.07
+KEEP ideal 260: p=1049 r=695 N=1049 type=1 (T1) maxNC/N=168.16
+KEEP ideal 259: p=1049 r=354 N=1049 type=1 (T1) maxNC/N=202.16
+KEEP ideal 255: p=1021 r=655 N=1021 type=1 (T1) maxNC/N=77.59
+KEEP ideal 254: p=1021 r=366 N=1021 type=1 (T1) maxNC/N=77.59
+KEEP ideal 250: p=997 r=589 N=997 type=1 (T2) maxNC/N=134.06
+KEEP ideal 249: p=997 r=408 N=997 type=1 (T2) maxNC/N=134.06
+KEEP ideal 245: p=971 r=945 N=971 type=1 (T1) maxNC/N=326.68
+KEEP ideal 244: p=971 r=26 N=971 type=1 (T1) maxNC/N=326.68
+KEEP ideal 241: p=947 r=507 N=947 type=1 (T1) maxNC/N=121.35
+KEEP ideal 240: p=947 r=440 N=947 type=1 (T1) maxNC/N=121.35
+KEEP ideal 239: p=941 r=806 N=941 type=1 (T1) maxNC/N=117.12
+KEEP ideal 238: p=941 r=135 N=941 type=1 (T1) maxNC/N=117.12
+KEEP ideal 237: p=937 r=834 N=937 type=1 (T1) maxNC/N=152.68
+KEEP ideal 236: p=937 r=103 N=937 type=1 (T1) maxNC/N=152.68
+KEEP ideal 234: p=919 r=727 N=919 type=1 (T2) maxNC/N=179.67
+KEEP ideal 233: p=919 r=192 N=919 type=1 (T2) maxNC/N=179.67
+KEEP ideal 232: p=911 r=907 N=911 type=1 (T1) maxNC/N=230.26
+KEEP ideal 231: p=911 r=4 N=911 type=1 (T1) maxNC/N=230.26
+KEEP ideal 230: p=907 r=847 N=907 type=1 (T1) maxNC/N=218.77
+KEEP ideal 229: p=907 r=60 N=907 type=1 (T1) maxNC/N=218.77
+KEEP ideal 228: p=887 r=709 N=887 type=1 (T1) maxNC/N=106.28
+KEEP ideal 227: p=887 r=178 N=887 type=1 (T1) maxNC/N=106.28
+KEEP ideal 226: p=883 r=680 N=883 type=1 (T1) maxNC/N=114.94
+KEEP ideal 225: p=883 r=203 N=883 type=1 (T1) maxNC/N=154.81
+KEEP ideal 221: p=859 r=472 N=859 type=1 (T1) maxNC/N=126.04
+KEEP ideal 220: p=859 r=387 N=859 type=1 (T1) maxNC/N=179.59
+KEEP ideal 219: p=857 r=593 N=857 type=1 (T1) maxNC/N=165.73
+KEEP ideal 218: p=857 r=264 N=857 type=1 (T1) maxNC/N=165.73
+KEEP ideal 217: p=853 r=603 N=853 type=1 (T1) maxNC/N=204.83
+KEEP ideal 216: p=853 r=250 N=853 type=1 (T1) maxNC/N=204.83
+KEEP ideal 215: p=839 r=626 N=839 type=1 (T1) maxNC/N=79.76
+KEEP ideal 214: p=839 r=213 N=839 type=1 (T1) maxNC/N=79.76
+KEEP ideal 208: p=809 r=693 N=809 type=1 (T2) maxNC/N=111.66
+KEEP ideal 207: p=809 r=116 N=809 type=1 (T2) maxNC/N=111.66
+KEEP ideal 206: p=797 r=530 N=797 type=1 (T1) maxNC/N=135.85
+KEEP ideal 205: p=797 r=267 N=797 type=1 (T1) maxNC/N=135.85
+KEEP ideal 203: p=773 r=717 N=773 type=1 (T1) maxNC/N=171.40
+KEEP ideal 202: p=773 r=56 N=773 type=1 (T1) maxNC/N=171.40
+KEEP ideal 201: p=769 r=426 N=769 type=1 (T2) maxNC/N=188.55
+KEEP ideal 200: p=769 r=343 N=769 type=1 (T2) maxNC/N=188.55
+KEEP ideal 195: p=739 r=382 N=739 type=1 (T1) maxNC/N=131.86
+KEEP ideal 194: p=739 r=357 N=739 type=1 (T1) maxNC/N=122.19
+KEEP ideal 192: p=727 r=697 N=727 type=1 (T2) maxNC/N=177.28
+KEEP ideal 191: p=727 r=30 N=727 type=1 (T2) maxNC/N=177.28
+KEEP ideal 190: p=719 r=384 N=719 type=1 (T1) maxNC/N=104.42
+KEEP ideal 189: p=719 r=335 N=719 type=1 (T1) maxNC/N=104.42
+KEEP ideal 187: p=701 r=596 N=701 type=1 (T1) maxNC/N=114.15
+KEEP ideal 186: p=701 r=105 N=701 type=1 (T1) maxNC/N=123.30
+KEEP ideal 183: p=677 r=434 N=677 type=1 (T1) maxNC/N=88.48
+KEEP ideal 182: p=677 r=243 N=677 type=1 (T1) maxNC/N=88.48
+KEEP ideal 179: p=659 r=476 N=659 type=1 (T1) maxNC/N=74.14
+KEEP ideal 178: p=659 r=183 N=659 type=1 (T1) maxNC/N=74.14
+KEEP ideal 173: p=631 r=524 N=631 type=1 (T1) maxNC/N=99.84
+KEEP ideal 172: p=631 r=107 N=631 type=1 (T1) maxNC/N=99.84
+KEEP ideal 170: p=617 r=595 N=617 type=1 (T1) maxNC/N=160.82
+KEEP ideal 169: p=617 r=22 N=617 type=1 (T1) maxNC/N=160.82
+KEEP ideal 168: p=613 r=554 N=613 type=1 (T1) maxNC/N=136.13
+KEEP ideal 167: p=613 r=59 N=613 type=1 (T1) maxNC/N=136.13
+KEEP ideal 163: p=593 r=358 N=593 type=1 (T1) maxNC/N=62.78
+KEEP ideal 162: p=593 r=235 N=593 type=1 (T1) maxNC/N=62.23
+KEEP ideal 160: p=577 r=336 N=577 type=1 (T1) maxNC/N=76.43
+KEEP ideal 159: p=577 r=241 N=577 type=1 (T1) maxNC/N=76.43
+KEEP ideal 158: p=571 r=474 N=571 type=1 (T1) maxNC/N=92.06
+KEEP ideal 157: p=571 r=97 N=571 type=1 (T1) maxNC/N=169.29
+KEEP ideal 153: p=547 r=317 N=547 type=1 (T1) maxNC/N=89.32
+KEEP ideal 152: p=547 r=230 N=547 type=1 (T1) maxNC/N=89.32
+KEEP ideal 149: p=521 r=446 N=521 type=1 (T2) maxNC/N=100.04
+KEEP ideal 148: p=521 r=75 N=521 type=1 (T2) maxNC/N=100.04
+KEEP ideal 143: p=487 r=314 N=487 type=1 (T1) maxNC/N=85.45
+KEEP ideal 142: p=487 r=173 N=487 type=1 (T1) maxNC/N=85.45
+KEEP ideal 141: p=479 r=332 N=479 type=1 (T1) maxNC/N=92.10
+KEEP ideal 140: p=479 r=147 N=479 type=1 (T1) maxNC/N=92.10
+KEEP ideal 138: p=463 r=289 N=463 type=1 (T1) maxNC/N=107.41
+KEEP ideal 137: p=463 r=174 N=463 type=1 (T1) maxNC/N=107.41
+KEEP ideal 136: p=461 r=403 N=461 type=1 (T1) maxNC/N=89.66
+KEEP ideal 135: p=461 r=58 N=461 type=1 (T2) maxNC/N=89.66
+KEEP ideal 134: p=457 r=450 N=457 type=1 (T1) maxNC/N=113.75
+KEEP ideal 133: p=457 r=7 N=457 type=1 (T1) maxNC/N=113.75
+KEEP ideal 132: p=449 r=261 N=449 type=1 (T2) maxNC/N=62.27
+KEEP ideal 131: p=449 r=188 N=449 type=1 (T2) maxNC/N=106.82
+KEEP ideal 130: p=443 r=339 N=443 type=1 (T1) maxNC/N=75.60
+KEEP ideal 129: p=443 r=104 N=443 type=1 (T1) maxNC/N=75.60
+KEEP ideal 125: p=421 r=283 N=421 type=1 (T2) maxNC/N=98.85
+KEEP ideal 124: p=421 r=138 N=421 type=1 (T2) maxNC/N=98.85
+KEEP ideal 121: p=401 r=356 N=401 type=1 (T2) maxNC/N=101.32
+KEEP ideal 120: p=401 r=45 N=401 type=1 (T2) maxNC/N=101.32
+KEEP ideal 117: p=383 r=207 N=383 type=1 (T1) maxNC/N=51.17
+KEEP ideal 116: p=383 r=176 N=383 type=1 (T1) maxNC/N=42.83
+KEEP ideal 114: p=373 r=325 N=373 type=1 (T1) maxNC/N=110.58
+KEEP ideal 113: p=373 r=48 N=373 type=1 (T1) maxNC/N=110.58
+KEEP ideal 112: p=367 r=291 N=367 type=1 (T1) maxNC/N=74.18
+KEEP ideal 111: p=367 r=76 N=367 type=1 (T1) maxNC/N=74.18
+KEEP ideal 9: p=19 r=0 N=361 type=2 (T2) maxNC/N=2252.97
+KEEP ideal 110: p=359 r=242 N=359 type=1 (T1) maxNC/N=52.48
+KEEP ideal 109: p=359 r=117 N=359 type=1 (T1) maxNC/N=70.42
+KEEP ideal 108: p=353 r=244 N=353 type=1 (T1) maxNC/N=55.52
+KEEP ideal 107: p=353 r=109 N=353 type=1 (T1) maxNC/N=114.10
+KEEP ideal 106: p=349 r=198 N=349 type=1 (T1) maxNC/N=41.26
+KEEP ideal 105: p=349 r=151 N=349 type=1 (T1) maxNC/N=41.26
+KEEP ideal 102: p=331 r=315 N=331 type=1 (T1) maxNC/N=90.29
+KEEP ideal 101: p=331 r=16 N=331 type=1 (T1) maxNC/N=90.29
+KEEP ideal 99: p=313 r=295 N=313 type=1 (T1) maxNC/N=96.73
+KEEP ideal 98: p=313 r=18 N=313 type=1 (T1) maxNC/N=96.73
+KEEP ideal 95: p=293 r=152 N=293 type=1 (T1) maxNC/N=40.17
+KEEP ideal 94: p=293 r=141 N=293 type=1 (T1) maxNC/N=41.30
+KEEP ideal 92: p=281 r=162 N=281 type=1 (T1) maxNC/N=37.17
+KEEP ideal 91: p=281 r=119 N=281 type=1 (T1) maxNC/N=37.17
+KEEP ideal 89: p=271 r=201 N=271 type=1 (T1) maxNC/N=55.00
+KEEP ideal 88: p=271 r=70 N=271 type=1 (T1) maxNC/N=55.00
+KEEP ideal 87: p=269 r=237 N=269 type=1 (T1) maxNC/N=70.80
+KEEP ideal 86: p=269 r=32 N=269 type=1 (T1) maxNC/N=70.80
+KEEP ideal 84: p=257 r=180 N=257 type=1 (T1) maxNC/N=53.89
+KEEP ideal 83: p=257 r=77 N=257 type=1 (T1) maxNC/N=55.10
+KEEP ideal 82: p=251 r=170 N=251 type=1 (T1) maxNC/N=49.98
+KEEP ideal 81: p=251 r=81 N=251 type=1 (T1) maxNC/N=51.05
+KEEP ideal 79: p=239 r=175 N=239 type=1 (T1) maxNC/N=54.52
+KEEP ideal 78: p=239 r=64 N=239 type=1 (T1) maxNC/N=54.52
+KEEP ideal 77: p=233 r=125 N=233 type=1 (T1) maxNC/N=43.21
+KEEP ideal 76: p=233 r=108 N=233 type=1 (T1) maxNC/N=43.21
+KEEP ideal 75: p=229 r=206 N=229 type=1 (T1) maxNC/N=56.75
+KEEP ideal 74: p=229 r=23 N=229 type=1 (T1) maxNC/N=56.75
+KEEP ideal 73: p=227 r=133 N=227 type=1 (T1) maxNC/N=45.67
+KEEP ideal 72: p=227 r=94 N=227 type=1 (T1) maxNC/N=45.67
+KEEP ideal 71: p=223 r=132 N=223 type=1 (T1) maxNC/N=46.66
+KEEP ideal 70: p=223 r=91 N=223 type=1 (T1) maxNC/N=46.66
+KEEP ideal 69: p=211 r=171 N=211 type=1 (T1) maxNC/N=52.25
+KEEP ideal 68: p=211 r=40 N=211 type=1 (T1) maxNC/N=52.25
+KEEP ideal 67: p=199 r=187 N=199 type=1 (T1) maxNC/N=49.25
+KEEP ideal 66: p=199 r=12 N=199 type=1 (T1) maxNC/N=49.25
+KEEP ideal 65: p=197 r=150 N=197 type=1 (T1) maxNC/N=48.75
+KEEP ideal 64: p=197 r=47 N=197 type=1 (T1) maxNC/N=48.75
+KEEP ideal 63: p=193 r=113 N=193 type=1 (T1) maxNC/N=47.75
+KEEP ideal 62: p=193 r=80 N=193 type=1 (T1) maxNC/N=47.75
+KEEP ideal 61: p=191 r=140 N=191 type=1 (T1) maxNC/N=47.25
+KEEP ideal 60: p=191 r=51 N=191 type=1 (T1) maxNC/N=47.25
+KEEP ideal 58: p=179 r=127 N=179 type=1 (T1) maxNC/N=44.25
+KEEP ideal 57: p=179 r=52 N=179 type=1 (T1) maxNC/N=44.25
+KEEP ideal 56: p=173 r=95 N=173 type=1 (T1) maxNC/N=42.75
+KEEP ideal 55: p=173 r=78 N=173 type=1 (T1) maxNC/N=42.75
+KEEP ideal 6: p=13 r=0 N=169 type=2 (T2) maxNC/N=2132.09
+KEEP ideal 50: p=149 r=96 N=149 type=1 (T1) maxNC/N=36.75
+KEEP ideal 49: p=149 r=53 N=149 type=1 (T1) maxNC/N=36.75
+KEEP ideal 47: p=137 r=74 N=137 type=1 (T1) maxNC/N=33.75
+KEEP ideal 46: p=137 r=63 N=137 type=1 (T1) maxNC/N=33.75
+KEEP ideal 43: p=113 r=74 N=113 type=1 (T1) maxNC/N=27.75
+KEEP ideal 42: p=113 r=39 N=113 type=1 (T1) maxNC/N=27.75
+fast removals: 3341 (with e>1: 360, inert: 25), deferred inert: 0
+FINAL S: [2,0,3] [3,0,3] [5,0,3] [7,0,2] [11,4,1] [11,7,1] [13,0,2] [17,5,1] [17,12,1] [19,0,2] [23,0,3] [29,0,3] [31,15,1] [31,16,1] [37,0,2] [41,9,1] [41,32,1] [43,10,1] [43,33,1] [47,10,1] [47,37,1] [53,0,2] [59,5,1] [59,54,1] [61,11,1] [61,50,1] [67,0,2] [71,19,1] [71,52,1] [73,19,1] [73,54,1] [79,0,2] [83,11,1] [83,72,1] [89,0,2] [97,0,2] [101,14,1] [101,87,1] [103,0,2] [107,38,1] [107,69,1] [109,0,2] [113,39,1] [113,74,1] [137,63,1] [137,74,1] [149,53,1] [149,96,1] [173,78,1] [173,95,1] [179,52,1] [179,127,1] [191,51,1] [191,140,1] [193,80,1] [193,113,1] [197,47,1] [197,150,1] [199,12,1] [199,187,1] [211,40,1] [211,171,1] [223,91,1] [223,132,1] [227,94,1] [227,133,1] [229,23,1] [229,206,1] [233,108,1] [233,125,1] [239,64,1] [239,175,1] [251,81,1] [251,170,1] [257,77,1] [257,180,1] [269,32,1] [269,237,1] [271,70,1] [271,201,1] [281,119,1] [281,162,1] [293,141,1] [293,152,1] [313,18,1] [313,295,1] [331,16,1] [331,315,1] [349,151,1] [349,198,1] [353,109,1] [353,244,1] [359,117,1] [359,242,1] [367,76,1] [367,291,1] [373,48,1] [373,325,1] [383,176,1] [383,207,1] [401,45,1] [401,356,1] [421,138,1] [421,283,1] [443,104,1] [443,339,1] [449,188,1] [449,261,1] [457,7,1] [457,450,1] [461,58,1] [461,403,1] [463,174,1] [463,289,1] [479,147,1] [479,332,1] [487,173,1] [487,314,1] [521,75,1] [521,446,1] [547,230,1] [547,317,1] [571,97,1] [571,474,1] [577,241,1] [577,336,1] [593,235,1] [593,358,1] [613,59,1] [613,554,1] [617,22,1] [617,595,1] [631,107,1] [631,524,1] [659,183,1] [659,476,1] [677,243,1] [677,434,1] [701,105,1] [701,596,1] [719,335,1] [719,384,1] [727,30,1] [727,697,1] [739,357,1] [739,382,1] [769,343,1] [769,426,1] [773,56,1] [773,717,1] [797,267,1] [797,530,1] [809,116,1] [809,693,1] [839,213,1] [839,626,1] [853,250,1] [853,603,1] [857,264,1] [857,593,1] [859,387,1] [859,472,1] [883,203,1] [883,680,1] [887,178,1] [887,709,1] [907,60,1] [907,847,1] [911,4,1] [911,907,1] [919,192,1] [919,727,1] [937,103,1] [937,834,1] [941,135,1] [941,806,1] [947,440,1] [947,507,1] [971,26,1] [971,945,1] [997,408,1] [997,589,1] [1021,366,1] [1021,655,1] [1049,354,1] [1049,695,1] [1061,501,1] [1061,560,1] [1063,25,1] [1063,1038,1] [1091,249,1] [1091,842,1] [1097,424,1] [1097,673,1] [1103,438,1] [1103,665,1] [1109,394,1] [1109,715,1] [1117,349,1] [1117,768,1] [1123,35,1] [1123,1088,1] [1151,492,1] [1151,659,1] [1163,521,1] [1163,642,1] [1181,196,1] [1181,985,1] [1201,497,1] [1201,704,1] [1213,605,1] [1213,608,1] [1237,407,1] [1237,830,1] [1249,276,1] [1249,973,1] [1259,62,1] [1259,1197,1] [1277,263,1] [1277,1014,1] [1291,645,1] [1291,646,1] [1297,516,1] [1297,781,1] [1303,55,1] [1303,1248,1] [1327,488,1] [1327,839,1] [1361,214,1] [1361,1147,1] [1367,548,1] [1367,819,1] [1399,611,1] [1399,788,1] [1409,690,1] [1409,719,1] [1423,65,1] [1423,1358,1] [1433,369,1] [1433,1064,1] [1447,649,1] [1447,798,1] [1451,600,1] [1451,851,1] [1453,598,1] [1453,855,1] [1459,199,1] [1459,1260,1] [1481,575,1] [1481,906,1] [1489,487,1] [1489,1002,1] [1493,124,1] [1493,1369,1] [1499,457,1] [1499,1042,1] [1543,578,1] [1543,965,1] [1553,544,1] [1553,1009,1] [1559,505,1] [1559,1054,1] [1567,532,1] [1567,1035,1] [1579,209,1] [1579,1370,1] [1601,195,1] [1601,1406,1] [1609,253,1] [1609,1356,1] [1619,515,1] [1619,1104,1] [1621,509,1] [1621,1112,1] [1627,120,1] [1627,1507,1] [1637,510,1] [1637,1127,1] [1663,248,1] [1669,3,1] [1669,1666,1] [1723,85,1] [1723,1638,1] [1733,425,1] [1733,1308,1] [1741,21,1] [1741,1720,1] [1753,169,1] [1753,1584,1] [1777,346,1] [1777,1431,1] [1787,272,1] [1787,1515,1] [1789,27,1] [1789,1762,1] [1801,316,1] [1801,1485,1] [1831,1031,1] [1847,725,1] [1847,1122,1] [1877,148,1] [1877,1729,1] [1901,724,1] [1901,1177,1] [1907,184,1] [1907,1723,1] [1913,694,1] [1913,1219,1] [1931,106,1] [1931,1825,1] [1933,467,1] [1949,397,1] [1949,1552,1] [1973,455,1] [1979,831,1] [2003,689,1] [2003,1314,1] [2027,292,1] [2081,20,1] [2081,2061,1] [2083,401,1] [2087,404,1] [2111,374,1] [2113,191,1] [2113,1922,1] [2129,278,1] [2129,1851,1] [2137,246,1] [2137,1891,1] [2161,299,1] [2161,1862,1] [2179,318,1] [2179,1861,1] [2203,634,1] [2203,1569,1] [2237,614,1] [2243,789,1] [2243,1454,1] [2293,430,1] [2309,747,1] [2309,1562,1] [2311,1016,1] [2351,381,1] [2389,580,1] [2437,1118,1] [2447,763,1] [2473,654,1] [2473,1819,1] [2521,894,1] [2521,1627,1] [2671,370,1] [2671,2301,1] [2683,1334,1] [2683,1349,1] [2689,987,1] [2689,1702,1] [2713,282,1] [2713,2431,1] [2719,890,1] [2719,1829,1] [2731,928,1] [2731,1803,1] [3001,416,1] [3001,2585,1] [3049,648,1] [3049,2401,1] [3109,93,1] [3221,1093,1] [3221,2128,1] [3301,99,1] [3301,3202,1] [3347,6,1] [3347,3341,1] [3373,1553,1] [3433,691,1] [3433,2742,1] [3457,257,1] [3457,3200,1] [3527,24,1] [3527,3503,1] [3607,210,1] [3607,3397,1] [3673,2308,1] [3767,36,1] [3793,271,1] [3793,3522,1] [3881,569,1] [3881,3312,1] [3923,42,1] [4001,100,1] [4001,3901,1] [4057,1201,1] [4177,1378,1] [4177,2799,1] [4297,1410,1] [4297,2887,1] [4441,129,1] [4441,4312,1] [4561,552,1] [4561,4009,1] [4729,1001,1] [4729,3728,1] [5003,1,1] [5003,5002,1] [5087,13,1] [5087,5074,1] [5113,1255,1] [5113,3858,1] [5147,17,1] [5147,5130,1] [5197,323,1] [5197,4874,1] [5209,2341,1] [5209,2868,1] [5281,1630,1] [5281,3651,1] [5381,130,1] [5381,5251,1] [5449,2175,1] [5449,3274,1] [5569,153,1] [5569,5416,1] [5689,2408,1] [5689,3281,1] [5737,1477,1] [5881,159,1] [5881,5722,1] [6091,1169,1] [6091,4922,1] [6271,1307,1] [6271,4964,1] [6301,529,1] [6301,5772,1] [6581,2335,1] [6581,4246,1] [6673,1188,1] [6841,1180,1] [6841,5661,1] [7121,160,1] [7121,6961,1] [7561,3456,1] [7561,4105,1] [7963,1884,1] [8009,4002,1] [8011,2528,1] [8011,5483,1] [8161,1422,1] [8161,6739,1] [8209,2306,1] [8329,2457,1] [8329,5872,1] [8761,1674,1] [8761,7087,1] [8779,512,1] [8779,8267,1] [8929,4085,1] [8929,4844,1] [9439,4021,1] [9601,3435,1] [9601,6166,1] [10009,2,1] [10009,10007,1] [10069,8,1] [10069,10061,1] [10789,28,1] [10789,10761,1] [11161,34,1] [11161,11127,1] [11447,156,1] [11447,11291,1] [11941,44,1] [11941,11897,1] [12007,2230,1] [12007,9777,1] [12049,5200,1] [12049,6849,1] [12241,5672,1] [12241,6569,1] [12601,3643,1] [12601,8958,1] [12889,3518,1] [12889,9371,1] [13729,6418,1] [13729,7311,1] [14387,137,1] [14387,14250,1] [14407,1703,1] [14407,12704,1] [14629,68,1] [14629,14561,1] [15121,4557,1] [15121,10564,1] [15227,143,1] [15227,15084,1] [15679,2327,1] [15679,13352,1] [16103,149,1] [16103,15954,1] [16369,297,1] [16369,16072,1] [16729,82,1] [16729,16647,1] [17327,157,1] [17327,17170,1] [17401,86,1] [17401,17315,1] [17749,88,1] [17749,17661,1] [17929,6457,1] [17929,11472,1] [18169,1048,1] [18287,163,1] [18287,18124,1] [18307,6204,1] [18307,12103,1] [18947,167,1] [18947,18780,1] [19009,2084,1] [19009,16925,1] [19489,327,1] [19489,19162,1] [19609,98,1] [19609,19511,1] [19763,222,1] [19763,19541,1] [20161,1373,1] [20161,18788,1] [20521,9674,1] [20521,10847,1] [20543,10198,1] [20543,10345,1] [20663,228,1] [20663,20435,1] [21001,8663,1] [21001,12338,1] [21023,179,1] [21023,20844,1] [21143,10495,1] [21143,10648,1] [21169,3970,1] [21169,17199,1] [21383,181,1] [21383,21202,1] [21587,234,1] [21587,21353,1] [21767,10804,1] [21767,10963,1] [21961,8036,1] [21961,13925,1] [22549,112,1] [22549,22437,1] [23087,11458,1] [23087,11629,1] [23209,10185,1] [23209,13024,1] [23627,193,1] [23627,23434,1] [23929,118,1] [23929,23811,1] [24007,9274,1] [24007,14733,1] [24049,7283,1] [24049,16766,1] [24407,197,1] [24407,24210,1] [24481,8656,1] [24481,15825,1] [24889,122,1] [24889,24767,1] [25247,12529,1] [25247,12718,1] [25523,258,1] [25523,25265,1] [26161,7938,1] [26161,18223,1] [26209,1778,1] [26209,24431,1] [27409,393,1] [27409,27016,1] [27961,134,1] [27961,27827,1] [28463,14125,1] [28463,14338,1] [28547,217,1] [28547,28330,1] [28921,11081,1] [28921,17840,1] [29129,14402,1] [29129,14727,1] [29327,14554,1] [29327,14773,1] [29423,221,1] [29423,29202,1] [29569,10232,1] [29569,19337,1] [29867,223,1] [29867,29644,1] [30169,142,1] [30169,30027,1] [30449,15057,1] [30449,15392,1] [30509,10253,1] [30509,20256,1] [30881,380,1] [30881,30501,1] [30983,288,1] [30983,30695,1] [31223,229,1] [31223,30994,1] [31321,146,1] [31321,31175,1] [32063,15913,1] [32063,16150,1] [32141,8029,1] [32141,24112,1] [32261,8074,1] [32261,24187,1] [32621,8169,1] [32621,24452,1] [33023,16390,1] [33023,16633,1] [33049,13445,1] [33049,19604,1] [33461,8344,1] [33461,25117,1] [33563,239,1] [33563,33324,1] [33721,154,1] [33721,33567,1] [33889,13286,1] [33889,20603,1] [34499,11679,1] [34499,22820,1] [34513,9238,1] [34649,17142,1] [34649,17507,1] [34679,7957,1] [34679,26722,1] [35141,8754,1] [35141,26387,1] [35281,12239,1] [35281,23042,1] [35507,247,1] [35507,35260,1] [35543,9193,1] [35543,26350,1] [35731,7652,1] [35731,28079,1] [35869,453,1] [35869,35416,1] [36523,15687,1] [36523,20836,1] [36559,15170,1] [36559,21389,1] [36779,3957,1] [36779,32822,1] [36781,459,1] [36781,36322,1] [36821,9244,1] [36821,27577,1] [36901,164,1] [36901,36737,1] [37321,11471,1] [37489,17362,1] [37489,20127,1] [37511,6290,1] [37511,31221,1] [37537,17881,1] [37537,19656,1] [37561,166,1] [37561,37395,1] [37649,18632,1] [37649,19017,1] [37951,8308,1] [37951,29643,1] [38167,750,1] [38167,37417,1] [38183,18955,1] [38183,19228,1] [38327,324,1] [38327,38003,1] [38543,259,1] [38543,38284,1] [38593,10941,1] [38593,27652,1] [38791,9953,1] [38791,28838,1] [38861,9669,1] [38861,29192,1] [38891,1599,1] [38891,37292,1] [39199,17737,1] [39199,21462,1] [39209,19407,1] [39209,19802,1] [39419,9724,1] [39419,29695,1] [39439,17894,1] [39439,21545,1] [39719,6666,1] [39719,33053,1] [41281,7125,1] [41281,34156,1] [41521,489,1] [41521,41032,1] [43969,17611,1] [43969,26358,1] [44641,6946,1] [44641,37695,1] [48049,14655,1] [48049,33394,1] [48409,2833,1] [48409,45576,1] [49681,9980,1] [49681,39701,1] [49921,11229,1] [49921,38692,1] [50221,25060,1] [50221,25161,1] [53089,24804,1] [53089,28285,1] [54121,561,1] [54121,53560,1] [56809,15754,1] [56809,41055,1] [59929,19432,1] [59929,40497,1] [65521,18152,1] [65521,47369,1] [66361,26055,1] [66361,40306,1] [66889,32375,1] [66889,34514,1] [70249,3190,1] [70249,67059,1] [78649,262,1] [78649,78387,1] [80761,266,1] [80761,80495,1] [90529,30169,1] [90529,60360,1] [96769,32229,1] [96769,64540,1] [97441,32509,1] [97441,64932,1] [98809,298,1] [98809,98511,1] [102001,4832,1] [102001,97169,1] [106129,27988,1] [106129,78141,1] [113761,37869,1] [113761,75892,1] [123169,41117,1] [123169,82052,1] [127681,42625,1] [127681,85056,1] [141121,46965,1] [141121,94156,1] [160081,40020,1] [160081,120061,1] [160441,40115,1] [160441,120326,1] [162289,40584,1] [162289,121705,1] [167329,55869,1] [167329,111460,1] [170689,42698,1] [170689,127991,1] [171529,42909,1] [171529,128620,1] [174241,43590,1] [174241,130651,1] [174721,43650,1] [174721,131071,1] [186649,46703,1] [186649,139946,1] [195049,48809,1] [195049,146240,1] [196561,49188,1] [196561,147373,1] [207169,51738,1] [207169,155431,1] [226129,56468,1] [226129,169661,1] [242449,60684,1] [242449,181765,1] [244261,484,1] [244261,243777,1] [250681,62595,1] [250681,188086,1] [253969,101600,1] [253969,152369,1] [254041,494,1] [254041,253547,1] [260569,65063,1] [260569,195506,1] [264769,88117,1] [264769,176652,1] [269641,67493,1] [269641,202148,1] [274201,514,1] [274201,273687,1] [278329,518,1] [278329,277811,1] [325201,65095,1] [325201,260106,1] [331921,66327,1] [331921,265594,1] [342049,113849,1] [342049,228200,1] [525529,718,1] [525529,524811,1] [770641,96285,1] [770641,674356,1] [795001,886,1] [795001,794115,1]
+#S=817
