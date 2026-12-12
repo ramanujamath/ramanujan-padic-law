@@ -18,7 +18,7 @@ with the values in rows~$22$--$32$ of Table~\ref{tab:series}. These identities a
 \]
 
 \begin{remark}\label{rem:l1:rhs}
-The right-hand sides of Table~\ref{tab:series} were checked numerically to $70$ digits in the accompanying repository (file \texttt{data/law\_table\_level1.csv}): in each row $(\pi\sum(An+B)a_n^{(6)}z^n)^2$ agrees with the tabulated rational number $C^2d$.
+The right-hand sides of Table~\ref{tab:series} were checked numerically to $70$ digits in the accompanying repository (file \path{data/law_table_level1.csv}): in each row $(\pi\sum(An+B)a_n^{(6)}z^n)^2$ agrees with the tabulated rational number $C^2d$.
 \end{remark}
 
 \subsection{Modular parametrization}
@@ -100,7 +100,7 @@ With these, the proofs of Lemma~\ref{lem:CMline} and of Proposition~\ref{prop:we
 \end{proof}
 
 \begin{remark}\label{rem:l1:transferchecks}
-The accompanying repository (file \texttt{scripts/check\_level1\_steps.py}) runs the checks of Part~I with the level-one column: the identities~\eqref{eq:Jrel} and the recurrence of $r_n(v)$ exactly; Dwork division for $k\le12$ exactly; the unit factor of Lemma~\ref{lem:Hp} with $\mu_6=31$ exactly at seven primes; the parametrization of Lemma~\ref{lem:l1:periods} exactly to $30$ terms; the relation $\delta_\CM=-B/A$ numerically to $30$ digits at all eleven CM points; and the conclusion of Proposition~\ref{prop:l1:transfer}, with $\lambda_p=\chi(p)p$, exactly for all eleven series at all primes $11\le p<100$ allowed there.
+The accompanying repository (file \path{scripts/check_level1_steps.py}) runs the checks of Part~I with the level-one column: the identities~\eqref{eq:Jrel} and the recurrence of $r_n(v)$ exactly; Dwork division for $k\le12$ exactly; the unit factor of Lemma~\ref{lem:Hp} with $\mu_6=31$ exactly at seven primes; the parametrization of Lemma~\ref{lem:l1:periods} exactly to $30$ terms; the relation $\delta_\CM=-B/A$ numerically to $30$ digits at all eleven CM points; and the conclusion of Proposition~\ref{prop:l1:transfer}, with $\lambda_p=\chi(p)p$, exactly for all eleven series at all primes $11\le p<100$ allowed there.
 \end{remark}
 
 By Proposition~\ref{prop:l1:transfer}, the level-one case of Theorem~\ref{thm:main} at $p$ is again equivalent to a congruence modulo $p$ for $\mathcal D_{3,p}$, namely~\eqref{eq:target} with its right side replaced by $-c\,L(3-p,\chi)/(\gamma_6z)$. Sections~\ref{sec:l1reg}--\ref{sec:l1bloch} prove it.

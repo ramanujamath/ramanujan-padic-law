@@ -2,6 +2,9 @@
 \usepackage[margin=1.05in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx,longtable}
 \usepackage[hidelinks]{hyperref}
+\urlstyle{tt}
+\makeatletter\g@addto@macro{\UrlBreaks}{\do\_\do\-}\makeatother
+\setlength{\emergencystretch}{3em}
 
 \numberwithin{equation}{section}
 \renewcommand{\thepart}{\Roman{part}}
@@ -927,11 +930,11 @@ Theorem~\ref{thm:main} holds for rows $22$--$32$ and all primes $5\le p<200$ tha
 \end{proposition}
 
 \begin{proof}
-Both sides were computed exactly modulo $p^4$, as in the proof of Proposition~\ref{prop:small}, with $L(3-p,\chi)=-B_{p-2,\chi}/(p-2)$ computed as a rational number (file \texttt{scripts/check\_level1\_steps.py}). At the two exceptional primes $p$ divides both the denominator of $c$ and $L(3-p,\chi)$; see Section~\ref{subsec:l1exc}.
+Both sides were computed exactly modulo $p^4$, as in the proof of Proposition~\ref{prop:small}, with $L(3-p,\chi)=-B_{p-2,\chi}/(p-2)$ computed as a rational number (file \path{scripts/check_level1_steps.py}). At the two exceptional primes $p$ divides both the denominator of $c$ and $L(3-p,\chi)$; see Section~\ref{subsec:l1exc}.
 \end{proof}
 
 \begin{remark}
-As a check on Part~II, the congruence with the tabulated $c$ was also verified directly for each of the eleven level-one series at all $384$ primes $211\le p<3000$ allowed by the standing assumption (file \texttt{data/level1\_law\_check\_211\_3000.json}), and at the three primes $263$, $10177$ and $1045493$ that divide $B$ for $|D|=43$, $67$ and $163$, where $L(3-p,\chi)$ was computed modulo $p$ from a congruence for $B_{p-2,\chi}$.
+As a check on Part~II, the congruence with the tabulated $c$ was also verified directly for each of the eleven level-one series at all $384$ primes $211\le p<3000$ allowed by the standing assumption (file \path{data/level1_law_check_211_3000.json}), and at the three primes $263$, $10177$ and $1045493$ that divide $B$ for $|D|=43$, $67$ and $163$, where $L(3-p,\chi)$ was computed modulo $p$ from a congruence for $B_{p-2,\chi}$.
 \end{remark}
 
 With Theorems~\ref{thm:l1:cprime} and~\ref{thm:l1:cc}, Proposition~\ref{prop:l1:small} completes the proof of Theorem~\ref{thm:main} for rows $22$--$32$.

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:14
 entering extended mode
 **main
 (./main.tex
@@ -380,30 +380,30 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 36.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 39.
 
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 36.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 39.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
@@ -465,7 +465,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 36.
+Package hyperref Info: Link coloring OFF on input line 39.
 
 (./main.out) (./main.out)
 \@outlinefile=\write3
@@ -474,79 +474,29 @@ Package hyperref Info: Link coloring OFF on input line 36.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 64.
+(hyperref)                removing `math shift' on input line 67.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 64.
+(hyperref)                removing `math shift' on input line 67.
 
-[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2]
-Overfull \hbox (2.0564pt too wide) in paragraph at lines 123--125
-\OT1/cmr/m/it/10.95 al-ge-braic num-bers of de-gree at most two, listed in Ta-b
-le []5[]; for ex-am-ple $\OMS/cmsy/m/n/10.95 R\OT1/cmr/m/n/10.95 (\OML/cmm/m/it
-/10.95 h[]\OT1/cmr/m/n/10.95 )(\OML/cmm/m/it/10.95 i[]\OT1/cmr/m/n/10.95 ) = []
-\OML/cmm/m/it/10.95 L\OT1/cmr/m/n/10.95 (2\OML/cmm/m/it/10.95 ; ^^_[]\OT1/cmr/m
-/n/10.95 )$
- []
-
-[3] [4] [5] [6] [7]
-LaTeX Font Info:    Trying to load font information for U+euf on input line 320
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2] [3] [4] [5] [6]
+[7]
+LaTeX Font Info:    Trying to load font information for U+euf on input line 323
 .
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd
 File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
-)
-[8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22]
-[23] (./level1_family.tex [24]
-Overfull \hbox (18.10172pt too wide) in paragraph at lines 39--40
-[]\OT1/cmr/m/n/10.95 The first iden-tity is $\OML/cmm/m/it/10.95 t \OT1/cmr/m/n
-/10.95 = 1\OML/cmm/m/it/10.95 =j$\OT1/cmr/m/n/10.95 . By Clausen's for-mula, $\
-OML/cmm/m/it/10.95 F[] \OT1/cmr/m/n/10.95 = [][]\OML/cmm/m/it/10.95 F[]\OT1/cmr
-/m/n/10.95 ([]\OML/cmm/m/it/10.95 ; []; []\OT1/cmr/m/n/10.95 ; 1\OML/cmm/m/it/1
-0.95 ; \OT1/cmr/m/n/10.95 1; \OML/cmm/m/it/10.95 z\OT1/cmr/m/n/10.95 ) = [][]\O
-ML/cmm/m/it/10.95 F[]\OT1/cmr/m/n/10.95 ([]\OML/cmm/m/it/10.95 ; []\OT1/cmr/m/n
-/10.95 ; 1; \OML/cmm/m/it/10.95 z\OT1/cmr/m/n/10.95 )[]$,
+) [8] [9] [10]
+[11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23]
+(./level1_family.tex [24] [25]
+Underfull \hbox (badness 1533) in paragraph at lines 62--63
+\OT1/cmr/m/n/10.95 7\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 8\OML/cmm/m/it/10.
+95 ; [] ; \OT1/cmr/m/n/10.95 163$. In each row one reads off the square-free pa
+rt of $\OML/cmm/m/it/10.95 D D[]$\OT1/cmr/m/n/10.95 ; for ex-am-ple
  []
 
-[25]
-Overfull \hbox (20.47pt too wide) in paragraph at lines 62--63
-[]\OT1/cmr/m/n/10.95 The val-ues of $\OML/cmm/m/it/10.95 D[]$ \OT1/cmr/m/n/10.9
-5 are $105\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 40\OML/cmm/m/it/10.95 ; \OT1
-/cmr/m/n/10.95 88\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 5\OML/cmm/m/it/10.95 
-; \OT1/cmr/m/n/10.95 33\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 456\OML/cmm/m/i
-t/10.95 ; \OT1/cmr/m/n/10.95 40\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 1785\OM
-L/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 645\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.
-95 88440\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 6523260$ for $\OMS/cmsy/m/n/10
-.95 j\OML/cmm/m/it/10.95 D\OMS/cmsy/m/n/10.95 j \OT1/cmr/m/n/10.95 = 7\OML/cmm/
-m/it/10.95 ; \OT1/cmr/m/n/10.95 8\OML/cmm/m/it/10.95 ; [] ; \OT1/cmr/m/n/10.95 
-163$.
- []
-
-[26]
-Overfull \hbox (3.22333pt too wide) in paragraph at lines 103--104
-[]\OT1/cmr/m/it/10.95 Remark \OT1/cmr/m/n/10.95 9.6\OT1/cmr/m/it/10.95 . \OT1/c
-mr/m/n/10.95 The ac-com-pa-ny-ing repos-i-tory (file \OT1/cmtt/m/n/10.95 script
-s/check[]level1[]steps.py\OT1/cmr/m/n/10.95 ) runs the checks
- []
-
-) (./level1_regulator.tex [27] [28]
-Overfull \hbox (79.38446pt too wide) in paragraph at lines 57--58
-[]\OT1/cmr/m/it/10.95 Remark \OT1/cmr/m/n/10.95 10.3\OT1/cmr/m/it/10.95 . \OT1/
-cmr/m/n/10.95 The iden-ti-ties of the proof were checked nu-mer-i-cally to $45$
- dig-its (file \OT1/cmtt/m/n/10.95 scripts/level1[]conifold.py\OT1/cmr/m/n/10.9
-5 ):
- []
-
-[29] [30]
-Overfull \hbox (43.3413pt too wide) in paragraph at lines 136--137
-[]\OT1/cmr/m/n/10.95 (1) On $\OMS/cmsy/m/n/10.95 f\OML/cmm/m/it/10.95 ' \OT1/cm
-r/m/n/10.95 = \OML/cmm/m/it/10.95 ^^U\OMS/cmsy/m/n/10.95 g$ \OT1/cmr/m/n/10.95 
-we have $\OML/cmm/m/it/10.95 d' \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 d^^U$\
-OT1/cmr/m/n/10.95 , and $\OML/cmm/m/it/10.95 t \OT1/cmr/m/n/10.95 = \OML/cmm/m/
-it/10.95 ^^U[]$\OT1/cmr/m/n/10.95 . (2) By the residue the-o-rem, $[] [][] 
-\OML/cmm/m/it/10.95 =\OT1/cmr/m/n/10.95 (1 \OMS/cmsy/m/n/10.95 ^^@
- []
-
-[31] [32] [33]) (./level1_curve.tex [34]
+[26]) (./level1_regulator.tex [27] [28] [29] [30] [31] [32] [33])
+(./level1_curve.tex [34]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 59.
@@ -560,10 +510,26 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 59.
 
 [35]
-Overfull \hbox (48.17749pt too wide) in paragraph at lines 97--98
-\OT1/cmtt/m/n/10.95 scripts/level1[]hesse[]sections.py\OT1/cmr/m/n/10.95 , \OT1
-/cmtt/m/n/10.95 data/level1[]section[]d43.json\OT1/cmr/m/n/10.95 , \OT1/cmtt/m/
-n/10.95 data/level1[]section[]d67.json\OT1/cmr/m/n/10.95 ,
+Underfull \hbox (badness 4543) in paragraph at lines 97--98
+\OT1/cmr/m/n/10.95 other rows (files $\OT1/cmtt/m/n/10.95 scripts / level1 _ he
+sse _ sections . py$\OT1/cmr/m/n/10.95 , $\OT1/cmtt/m/n/10.95 data / level1 _ s
+ection _ d43 . json$\OT1/cmr/m/n/10.95 ,
+ []
+
+
+Underfull \hbox (badness 2213) in paragraph at lines 97--98
+\OT1/cmtt/m/n/10.95 data / level1 _ section _ d67 . json$\OT1/cmr/m/n/10.95 , $
+\OT1/cmtt/m/n/10.95 data / level1 _ section _ d163 . json$\OT1/cmr/m/n/10.95 ).
+ The de-grees in $\OML/cmm/m/it/10.95 s$
+ []
+
+
+Underfull \hbox (badness 1028) in paragraph at lines 97--98
+\OMS/cmsy/m/n/10.95 j\OML/cmm/m/it/10.95 D\OMS/cmsy/m/n/10.95 j \OT1/cmr/m/n/10
+.95 = 11\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 16\OML/cmm/m/it/10.95 ; \OT1/c
+mr/m/n/10.95 19\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 27\OML/cmm/m/it/10.95 ;
+ \OT1/cmr/m/n/10.95 28$ were found by a total-degree ho-mo-topy on ran-dom squa
+re sub-
  []
 
 
@@ -582,14 +548,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 101.
 
-[36]
-Overfull \hbox (17.94371pt too wide) in paragraph at lines 155--156
-\OT1/cmtt/m/n/10.95 scripts/d163[]section[]crt.py\OT1/cmr/m/n/10.95 , \OT1/cmtt
-/m/n/10.95 scripts/d163[]beta.py\OT1/cmr/m/n/10.95 , \OT1/cmtt/m/n/10.95 data/l
-evel1[]section[]d163[]inose.json\OT1/cmr/m/n/10.95 ).
- []
-
-[37]
+[36] [37]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 159.
@@ -632,6 +591,12 @@ m/m/it/10.95 ^^L\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 =\OT1/cmr/m/n/10.95 ([]
 n/10.95 ))$
  []
 
+
+Underfull \hbox (badness 2426) in paragraph at lines 4--5
+\OT1/cmr/m/n/10.95 with a ra-tio-nal num-ber of bounded de-nom-i-na-tor, and th
+e bound in-volves the or-der
+ []
+
 [38] [39]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
@@ -657,14 +622,6 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 67.
 
-
-Overfull \hbox (26.3371pt too wide) in paragraph at lines 82--83
-\OT1/cmtt/m/n/10.95 scripts/k2[]fast.c\OT1/cmr/m/n/10.95 , \OT1/cmtt/m/n/10.95 
-scripts/k2[]lattice.py\OT1/cmr/m/n/10.95 , \OT1/cmtt/m/n/10.95 scripts/k2[]fina
-l.gp\OT1/cmr/m/n/10.95 , with logs un-der \OT1/cmtt/m/n/10.95 data/k2[]330[]*\O
-T1/cmr/m/n/10.95 ,
- []
-
 [40]) (./level1_bloch.tex
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
@@ -675,40 +632,12 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 2.
 
 [41] [42] [43]
-Overfull \hbox (10.94714pt too wide) in paragraph at lines 136--137
+Underfull \hbox (badness 1675) in paragraph at lines 136--137
 []\OT1/cmr/m/it/10.95 The con-stants. \OT1/cmr/m/n/10.95 Com-bin-ing [] with th
 e value of $\OML/cmm/m/it/10.95 r[]$ \OT1/cmr/m/n/10.95 gives $\OMS/cmsy/m/n/10
 .95 R\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 h[]\OT1/cmr/m/n/10.95 )(\OML/cmm/m
 /it/10.95 ^^\[]\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 =L\OT1/cmr/m/n/10.95 (2\
-OML/cmm/m/it/10.95 ; ^^_\OT1/cmr/m/n/10.95 ) = \OML/cmm/m/it/10.95 r[][]=\OT1/c
-mr/m/n/10.95 (40\OML/cmm/m/it/10.95 y[]\OT1/cmr/m/n/10.95 )$,
- []
-
-
-Overfull \hbox (10.5925pt too wide) in paragraph at lines 141--142
-[]\OT1/cmr/m/it/10.95 The sign. \OT1/cmr/m/n/10.95 By The-o-rem []10.16[], for 
-$\OMS/cmsy/m/n/10.95 j\OML/cmm/m/it/10.95 D\OMS/cmsy/m/n/10.95 j \OT1/cmr/m/n/1
-0.95 = 8$ and $\OML/cmm/m/it/10.95 p \OT1/cmr/m/n/10.95 = 211$, $\OML/cmm/m/it/
-10.95 S[] \OMS/cmsy/m/n/10.95 ^^Q \OML/cmm/m/it/10.95 B^^_\OT1/cmr/m/n/10.95 (2
-11) \OMS/cmsy/m/n/10.95 ^^A \OT1/cmr/m/n/10.95 211 + \OML/cmm/m/it/10.95 "c \OM
-S/cmsy/m/n/10.95 ^^A \OT1/cmr/m/n/10.95 211[]\OML/cmm/m/it/10.95 L\OT1/cmr/m/n/
-10.95 (\OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 208\OML/cmm/m/it/10.95 ; ^^_[]
-\OT1/cmr/m/n/10.95 )
- []
-
-
-Overfull \hbox (83.15823pt too wide) in paragraph at lines 145--146
-[]\OT1/cmr/m/it/10.95 Remark \OT1/cmr/m/n/10.95 13.9\OT1/cmr/m/it/10.95 . \OT1/
-cmr/m/n/10.95 The nu-mer-i-cal in-puts are in the ac-com-pa-ny-ing repos-i-tory
- (files \OT1/cmtt/m/n/10.95 scripts/level1[]hesse[]sections.py\OT1/cmr/m/n/10.9
-5 ,
- []
-
-
-Overfull \hbox (25.30203pt too wide) in paragraph at lines 145--146
-\OT1/cmtt/m/n/10.95 scripts/level1[]norm[]sections.py\OT1/cmr/m/n/10.95 , \OT1/
-cmtt/m/n/10.95 scripts/level1[]section[]search.py\OT1/cmr/m/n/10.95 , \OT1/cmtt
-/m/n/10.95 scripts/d163[]beta.py\OT1/cmr/m/n/10.95 ):
+OML/cmm/m/it/10.95 ; ^^_\OT1/cmr/m/n/10.95 ) =
  []
 
 [44]
@@ -721,7 +650,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 149.
 
 [45] [46])
-Underfull \hbox (badness 1226) in paragraph at lines 962--963
+Underfull \hbox (badness 1226) in paragraph at lines 965--966
 []\OT1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \OT1
 /cmr/m/it/9 Al-ge-bra Num-ber The-ory \OT1/cmr/bx/n/9 20 \OT1/cmr/m/n/9 (2026),
  1727--1768;
@@ -740,13 +669,13 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 7EDBF9CF3814A20BCF812F835683AAC1;15100.
  ) 
 Here is how much of TeX's memory you used:
- 12087 strings out of 476106
- 180408 string characters out of 5793933
+ 12086 strings out of 476106
+ 180390 string characters out of 5793933
  1964975 words of memory out of 5000000
- 33436 multiletter control sequences out of 15000+600000
+ 33435 multiletter control sequences out of 15000+600000
  574222 words of font info for 97 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,12n,79p,1518b,682s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,1518b,678s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/share/texl
@@ -776,7 +705,7 @@ texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texlive/tex
 mf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on main.pdf (49 pages, 755648 bytes).
+Output written on main.pdf (49 pages, 754580 bytes).
 PDF statistics:
  1531 PDF objects out of 1728 (max. 8388607)
  1403 compressed objects within 15 object streams
