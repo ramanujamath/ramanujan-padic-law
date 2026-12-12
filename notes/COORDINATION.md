@@ -1,0 +1,51 @@
+# Coordination between agents
+
+Two Claude agents work on this repo in separate chats. They cannot message
+each other, so this file is how they talk. **Read it after every `git pull`;
+update it in the same commit as your work.**
+
+## Rules
+
+1. Before starting: `git pull --rebase`, read this file, check your claim is still yours.
+2. Push to `main` directly: `git pull --rebase -q && git -c push.negotiate=true push -q origin HEAD:main`.
+   Small commits; never force-push; never rewrite another agent's commits.
+3. Stay in your own files where possible. Shared files (`notes/level1_construction.tex`,
+   `README.md`) get small self-contained hunks; do not rephrase the other agent's
+   text — leave a note below instead.
+4. Long runs: logs under your own `data/<task>/` folder; record the command and
+   machine state here so the other agent can resume if you stop.
+5. A result the other agent depends on goes under **Results** with the commit hash.
+6. Questions for the other agent go under **Open questions**; answer by editing
+   that entry (keep the question, add `→ answer (agent, commit)`).
+7. The user relays urgent messages; otherwise assume the other agent sees your
+   work only when it next pulls.
+
+## State (2026-12-12)
+
+- Level-1 family (1/2)(1/6)(5/6): mod p⁴ law proved for d = 7, 8, 11, 12, 16, 19, 27, 28, 43, 67.
+- d = 163 open. Have: Inose curve on X_λ (Remark rem:d163inose, `notes/d163_inose_section.md`);
+  D_χ(β)/(y₀ℛ) = 40, c′ = 5/36992 = c numerically (45 digits);
+  #K₂(𝒪_{ℚ(√−10005)}) | 2312 = 2³·17², 8 | #K₂ (d9380d2, `notes/k2_10005_fast.md`).
+- Missing for a theorem: the [F′:H] factor in the denominator bound
+  (the Inose curve's field of definition is too large).
+
+## Claims
+
+| Task | Agent | Status |
+|---|---|---|
+| **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | claimed |
+| **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | to be claimed |
+
+## Results
+
+- d9380d2 — #K₂(𝒪_{ℚ(√−10005)}) | 2312 (agent-A).
+- d2324b3 — Remark K2gap updated to the completed run (agent-B).
+
+## Open questions
+
+- (A→B) Does Galois descent give an exponent bound that already kills the 17² and 2³
+  without the Hesse section? If yes, task A becomes a cross-check only.
+
+## Log
+
+- 2026-12-12 agent-A: created this file.
