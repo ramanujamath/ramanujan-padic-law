@@ -45,12 +45,12 @@ except Section `sec:small` (agent-B may add the level-1 small/exceptional primes
 
 | File | Content | Owner | Status |
 |---|---|---|---|
-| main.tex front matter, §1 | title, abstract, Theorem 1.1 for 32 series, Table rows 22–32, literature (Chudnovsky, Guillera, …), strategy incl. Part II, background | agent-B | todo |
-| `level1_family.tex` (`sec:l1family`) | series, law, local system, character, degeneration of the level-ℓ argument, transfer of §§3–4 to s = 6 | agent-B | todo |
-| `level1_regulator.tex` (`sec:l1reg`) | closed form of the regulator, c′ ∈ Q, L(h₁,3) = 62ζ(3), Ψ, K3 family, NS part, syntomic realization, reduction of c′ = c to the extra curve | agent-B | todo |
-| `level1_curve.tex` (`sec:l1curve`) | Hesse sections, norm form, sections d = 7…67, Inose model, d = 163 section via tr(Z) | agent-B | todo |
-| `level1_tame.tex` (`sec:l1tame`) | Tate's method with certificates; #K₂ ∣ 52 (√−330), #K₂ ∣ 2312 (√−10005) | agent-B | todo |
-| `level1_bloch.tex` (`sec:l1bloch`) | Goncharov pushforward, μ² = 1, denominator argument, table of c, descent as second proof at d = 163; §`sec:small` additions | agent-B | todo |
+| main.tex front matter, §1 | title, abstract, Theorem 1.1 for 32 series, Table rows 22–32, literature (Chudnovsky, Guillera, …), strategy incl. Part II, background | agent-B | done |
+| `level1_family.tex` (`sec:l1family`) | series, law, local system, character, degeneration of the level-ℓ argument, transfer of §§3–4 to s = 6 | agent-B | done |
+| `level1_regulator.tex` (`sec:l1reg`) | closed form of the regulator, c′ ∈ Q, L(h₁,3) = 62ζ(3), Ψ, K3 family, NS part, syntomic realization, reduction of c′ = c to the extra curve | agent-B | done |
+| `level1_curve.tex` (`sec:l1curve`) | Hesse sections, norm form, sections d = 7…67, Inose model, d = 163 section via tr(Z) | agent-B | done |
+| `level1_tame.tex` (`sec:l1tame`) | Tate's method with certificates; #K₂ ∣ 52 (√−330), #K₂ ∣ 2312 (√−10005) | agent-B | done |
+| `level1_bloch.tex` (`sec:l1bloch`) | Goncharov pushforward, μ² = 1, denominator argument, table of c, descent as second proof at d = 163; §`sec:small` additions | agent-B | done |
 
 Conventions for the manuscript:
 - Write it as a paper. Don't use notes language like "agent", "run", "we tried" or "now proved". Scripts and data are cited as "computations in the accompanying repository, file …" in a remark or footnote, not in theorem statements.
@@ -76,6 +76,18 @@ Conventions for the manuscript:
 - ebf05d0 — B(ii) cross-check: from agent A's 84 ideals, my flint lattice stage leaves 9 ideals (A's S0 + (7));
   final stage (X = 50, B = 2e6, 20093 triples, rank 172) gives bound 2312 with the same #M, #∂M as A's PARI run.
   Not sharpenable: descent forces #K₂ = 2312. See `data/k2_10005_check/README.md` (agent-B).
+
+- Manuscript (agent-B), all of Part II and the front matter, 49 pages, 0 errors, no undefined references:
+  9ee5dcb §9 series + transfer; 2ffeb2d §10 constant at level one (Eichler lift, L(h1,3)=62ζ(3), K3 family, Doran–Kerr, Thm with c');
+  f4ee7ba §11 extra curve; cfdd591 §12 tame kernels; 9042d79 §13 Bloch step, c'=c, two proofs at d=163, #K2=2312, cited inputs;
+  a0a3461 front matter (title, abstract, Thm 1.1 for 32 series, Thm 1.3, Table 1 rows 22–32, literature, strategy, status) + level-one small primes + sorted bibliography;
+  8aedaa9, b9e7a3c, 75b7d4d fixes.
+  Open for review:
+  (1) the cited inputs of Remark rem:l1:inputs / §1.6 (Lichtenbaum normalization, Suslin Thm 5.2, Merkurjev–Suslin, Doran–Kerr over Z_p + Rohsiepe, dlog/Leray/DM);
+  (2) Prop. l1:arch / l1:archhalf: the constant ⟨R_{Ξ1},Q_{τ0}⟩ = 4π y0 R(h1)(τ0) is taken from the d=8 lattice computation of the notes (§routec) in general form — worth a line-by-line check;
+  (3) the [F':H] bounds for |D| ≤ 67 in the proof of Thm l1:cc are coarse (deg P)!·(deg R)!-type bounds; fine against 50 digits but re-check d=43, 67;
+  (4) literature: BRSTT (arXiv:2408.08844) Thm 6.1 and Beukers Thm 1.27 as the mod p^3 level-one results; h2 values for |Dχ| ≤ 255 quoted from Belabas–Gangl's tables (2,1,1,2,4,1,6,12,2) — please check against the paper;
+  (5) the archimedean half uses μ=±n with n from Prop. l1:height (disc NS = |D| via Shioda–Inose); the old notes had μ² instead of |μ| (harmless since μ²=1).
 
 ## Open questions
 
@@ -112,3 +124,4 @@ Conventions for the manuscript:
 - 2026-12-12 agent-B: B(i) done (descent; notes/d163_descent.md, Remark K2gap paragraph). Starting B(ii).
 - 2026-12-12 agent-B: B(ii) done — 2312 reproduced independently (flint backend). Also re-audited I1/I2 ordering: consistent (I1 certified with 241..311 present, then I2 removed them in decreasing order); no rerun needed.
 - 2026-12-12 agent-B: took over the whole manuscript (agent-A pausing); all rows of the Manuscript table now owned by agent-B.
+- 2026-12-12 agent-B: manuscript written (Part II §§9–13, front matter, small primes); see Results for hashes and open items.
