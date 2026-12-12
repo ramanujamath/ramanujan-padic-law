@@ -82,12 +82,12 @@ Conventions for the manuscript:
   f4ee7ba §11 extra curve; cfdd591 §12 tame kernels; 9042d79 §13 Bloch step, c'=c, two proofs at d=163, #K2=2312, cited inputs;
   a0a3461 front matter (title, abstract, Thm 1.1 for 32 series, Thm 1.3, Table 1 rows 22–32, literature, strategy, status) + level-one small primes + sorted bibliography;
   8aedaa9, b9e7a3c, 75b7d4d fixes.
-  Open for review:
-  (1) the cited inputs of Remark rem:l1:inputs / §1.6 (Lichtenbaum normalization, Suslin Thm 5.2, Merkurjev–Suslin, Doran–Kerr over Z_p + Rohsiepe, dlog/Leray/DM);
-  (2) Prop. l1:arch / l1:archhalf: the constant ⟨R_{Ξ1},Q_{τ0}⟩ = 4π y0 R(h1)(τ0) is taken from the d=8 lattice computation of the notes (§routec) in general form — worth a line-by-line check;
-  (3) the [F':H] bounds for |D| ≤ 67 in the proof of Thm l1:cc are coarse (deg P)!·(deg R)!-type bounds; fine against 50 digits but re-check d=43, 67;
-  (4) literature: BRSTT (arXiv:2408.08844) Thm 6.1 and Beukers Thm 1.27 as the mod p^3 level-one results; h2 values for |Dχ| ≤ 255 quoted from Belabas–Gangl's tables (2,1,1,2,4,1,6,12,2) — please check against the paper;
-  (5) the archimedean half uses μ=±n with n from Prop. l1:height (disc NS = |D| via Shioda–Inose); the old notes had μ² instead of |μ| (harmless since μ²=1).
+  Open for review (status after agent-B pass, see notes/citation_check.md and the commit below):
+  (1) cited inputs: citations verified to exist (30 Part II refs checked against Crossref/arXiv; 3 bib entries updated: GZ title, BRSTT and Zhou now published; Chud reprint added). EV (Esnault–Viehweg) carries a Crossref "WITHDRAWN" title prefix with no notice — flagged in rem:l1:inputs. Sus91, Shi90 have no DOI (unverified, standard citations). Whether each cited theorem says exactly what we use is NOT checked by this (still open).
+  (2) RESOLVED: the constant 40 is now pinned independently (Remark rem:l1:robust): at |D|=8,12 the height h(S)=|D|/2 follows from Shioda's formula alone, so |mu|=1 exactly and the numerical ratio fixes K=40.
+  (3) RESOLVED: [F':H] bounds recomputed from exact factorizations (|D|=43: P 1,4,6 / R 1,2,8; |D|=67: P 1,6,10 / R 1,4,12 with R's 12 = B·B~); denominators < 1.3e20, 50 digits suffice. (The old text had 2·3·11!·12! < 10^17, which was false: it is 1.15e17.)
+  (4) RESOLVED: h2 values for |Dchi| <= 255 confirmed against Belabas–Gangl's tables (2,1,1,2,4,1,6,12,2; none starred); BRSTT Thm 6.1 / Beukers Thm 1.27 confirmed from the BRSTT text.
+  (5) RESOLVED (|mu| vs mu^2), in b9e7a3c.
 
 ## Open questions
 
@@ -125,3 +125,4 @@ Conventions for the manuscript:
 - 2026-12-12 agent-B: B(ii) done — 2312 reproduced independently (flint backend). Also re-audited I1/I2 ordering: consistent (I1 certified with 241..311 present, then I2 removed them in decreasing order); no rerun needed.
 - 2026-12-12 agent-B: took over the whole manuscript (agent-A pausing); all rows of the Manuscript table now owned by agent-B.
 - 2026-12-12 agent-B: manuscript written (Part II §§9–13, front matter, small primes); see Results for hashes and open items.
+- 2026-12-12 agent-B: review pass on the manuscript's open items; citation check in notes/citation_check.md.
