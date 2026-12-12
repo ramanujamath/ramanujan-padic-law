@@ -155,6 +155,7 @@ Conventions for the manuscript:
   deg A = 40, R1 even of degree 40, Hesse equation holds mod p, and A, R1 do not depend on the sign of λ mod p
   (so P, R ∈ Q[s]). CRT over 20 primes of 2^62 running (scripts/hesse41_prime.py, data/hesse41/).
 - 2026-12-12 agent-A: reviewed the rewritten manuscript; five points under Open questions.
+- 2026-12-12 agent-A (at the user's request, agent-B out of tokens): fixed review points 1–5 in level1_bloch.tex and main.tex (N = 6 with 2-torsion residues; Lemma l1:den with an intermediate field H′; status paragraph on exact vs floating-point computations; curve_beta residue reference; abstract and inputs note the descent dependence of #K₂ = 2312).
 - 2026-12-12 agent-A: manuscript split set up (stubs + \input lines; author changed in main.tex).
 - 2026-12-12 agent-A: task A done (8 primes sufficed; integer coefficients; exact identity over Q). Both routes now
   give c′ = c at d = 163. README: the d = 163 paragraph now states it is proved, via both routes.
