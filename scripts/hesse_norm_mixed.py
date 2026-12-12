@@ -43,7 +43,7 @@ def alt_poly(name, n):
 
 
 def system_mixed(d, e, g1, g2, g3, msign):
-    k = (d - 3) // 8
+    k = int(os.environ.get('KOVER', (d - 3) // 8))
     w0 = w0_exact(d)
     l = k - g1 - g2 - g3
     assert l >= 0 and e + g1 + 2 * g2 + 3 * g3 == k
@@ -115,7 +115,7 @@ def numeric(d, e, g1, g2, g3, msign, starts, seed=1, tol=1e-13):
 
 def main():
     d = int(sys.argv[1]); starts = int(sys.argv[2]) if len(sys.argv) > 2 else 400
-    k = (d - 3) // 8
+    k = int(os.environ.get('KOVER', (d - 3) // 8))
     for e in (2, 3):
         for g3 in range(k // 3 + 1):
             for g2 in range(k // 2 + 1):

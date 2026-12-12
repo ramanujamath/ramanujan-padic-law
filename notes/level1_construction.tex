@@ -1309,6 +1309,14 @@ Two further findings at $d=163$.
 All $6077$ pure-cube candidates were refined at high precision (\texttt{scripts/refine163\_worker.py}), and all are near-solutions (best $1.2\cdot10^{-26}$). They come from the run with the relation $B(0)=9f\,G(w_0)$ imposed (about $3.3\cdot10^5$ starts) and from the scan $B(0)=3^af^3$, $G(w_0)=3^{a-2}f^2$ for $a=42,\dots,58$ ($5\cdot10^3$--$2\cdot10^4$ starts each). Basin hopping along the valley did not improve on this.
 \item The other splittings $D=c\,tF_eG_1G_2^2G_3^3$, with $c$ and $\kappa$ free, were screened with \texttt{scripts/norm\_mixed.c}. This covered $32$ of the $105$ splittings ($e=2$, $\deg G_3\ge2$; $8$ minutes each, $4\cdot10^5$ starts in all). For six of them ($(g_1,g_2,g_3)=(3,0,5),(1,1,5),(6,0,4)$, both signs) the best $25$ candidates of each were refined at high precision; all are near-solutions (best $2.4\cdot10^{-22}$).
 \end{itemize}
+The genuine sections at $d=19,43,67$ share a root shape:
+\begin{itemize}
+\item every root of $B$ is $\pm iy$ with $0<y<\sqrt{|w_0|}$, and the signs alternate strictly in order of $y$, starting with $-\mathrm{sign}$;
+\item every root of $G$ is real in $(w_0,0)$;
+\item on the $W$-axis, with the points $w_0+y^2$, they interlace as $BB\,G\,BB\,G\cdots BB$.
+\end{itemize}
+Most $d=163$ near-solutions fail this: their largest roots of $B$ leave the imaginary axis, or $G$ has complex roots. With starts of this shape (after fixing a sign error in the earlier structured starts), the $d=67$ section is found within $1$--$100$ starts, and on the first start when $B(0)=9f\,G(w_0)$ is imposed.
+A night's run at $d=163$ used these starts and a shape filter in C (\texttt{STRUCTC}, \texttt{INTERLACE}, \texttt{ROOTPARAM=2} in \texttt{scripts/norm163.c}). It made about $4\cdot10^6$ starts with the relation imposed, plus the scan $B(0)=3^af^3$, $G(w_0)=3^{a-2}f^2$ for $a=44,\dots,52$ at $2$--$5\cdot10^4$ starts each. All $1738$ correctly shaped candidates were refined at $50$ digits, and all are near-solutions (best $2.2\cdot10^{-23}$). So the valley also contains correctly shaped near-sections, and their $B(0)$ corresponds to $a\approx46$--$49$.
 The obstacle is numerical: random starts converge to near-solutions whose residual is of the size of $e^{-\pi\sqrt d}$. At $d=67$ the residuals are $10^{-11}$--$10^{-9}$ against $7\cdot10^{-12}$, and the genuine solution appeared at start $3340$. At $d=163$ the near-solutions sit at about $10^{-20}$ (refined at $80$ digits), below double precision, and $112$ starts gave only these (\texttt{scripts/hesse\_norm\_163.py}, \texttt{scripts/hesse\_norm\_roots.py}).
 \end{remark}
 In this search every other splitting of $D$ (mixed multiplicities $D=c\,tF_eG_1G_2^2G_3^3$) gives only near-solutions with residual $10^{-11}$--$10^{-9}$, close to $e^{-\pi\sqrt{67}}\approx 7\cdot10^{-12}$; these are not genuine (at $100$ digits they stall at the same residual).

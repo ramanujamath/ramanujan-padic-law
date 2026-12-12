@@ -246,6 +246,70 @@ static void roots_to_x(const double *p, double *v) {
     for (int i = 0; i < g; i++) v[n + i] = cg[i];
 }
 static int F_root(const double *p, double *r) { double v[MAXV]; roots_to_x(p, v); return F_d(v, r); }
+/* ROOTPARAM=2: y_j = |sin p_j| (index-ordered sign pattern), G roots W_i = om * sin^2 q_i */
+static void roots2_to_x(const double *p, double *v) {
+    int n = P.n, g = P.g;
+    double complex c[MAXD]; c[0] = 1; int dc = 0;
+    for (int j = 0; j < n; j++) {
+        double y = fabs(sin(p[j]));
+        double sg = (j % 2 ? -1 : 1) * (-P.msign);
+        double complex root = I * sg * y;
+        c[dc + 1] = 0; for (int i = dc + 1; i >= 1; i--) c[i] = c[i - 1] - root * c[i]; c[0] = -root * c[0]; dc++;
+    }
+    for (int j = 0; j < n; j++) { double complex t = c[j]; if ((n - j) % 2) t /= I; v[j] = creal(t); }
+    double cg[MAXD]; cg[0] = 1; int dg = 0;
+    for (int i = 0; i < g; i++) {
+        double sq = sin(p[n + i]); double root = (double)P.OM * sq * sq;
+        cg[dg + 1] = 0; for (int a = dg + 1; a >= 1; a--) cg[a] = cg[a - 1] - root * cg[a]; cg[0] = -root * cg[0]; dg++;
+    }
+    for (int i = 0; i < g; i++) v[n + i] = cg[i];
+}
+static int F_root2(const double *p, double *r) { double v[MAXV]; roots2_to_x(p, v); return F_d(v, r); }
+
+/* Durand-Kerner roots of a monic complex polynomial c[0..d-1] + x^d */
+static void dk_roots(const double complex *c, int d, double complex *z) {
+    for (int i = 0; i < d; i++) z[i] = cpow(0.4 + 0.9 * I, i) * 1.1;
+    for (int it = 0; it < 500; it++) {
+        double mx = 0;
+        for (int i = 0; i < d; i++) {
+            double complex f = 1; for (int j = d - 1; j >= 0; j--) f = f * z[i] + c[j];
+            double complex den = 1; for (int j = 0; j < d; j++) if (j != i) den *= (z[i] - z[j]);
+            double complex dz = f / den; z[i] -= dz; if (cabs(dz) > mx) mx = cabs(dz);
+        }
+        if (mx < 1e-13) break;
+    }
+}
+/* genuine-shaped: B roots imaginary with |y| < 1, G roots real in (om, 0) (scaled) */
+static int struct_ok(const double *v) {
+    const double tol = 2e-2; int n = P.n, g = P.g;
+    double complex c[MAXD], z[MAXD];
+    for (int j = 0; j < n; j++) { double complex t = v[j]; if ((n - j) % 2) t *= I; c[j] = t; }
+    dk_roots(c, n, z);
+    for (int i = 0; i < n; i++) if (fabs(creal(z[i])) > tol || fabs(cimag(z[i])) > 1 + tol) return 0;
+    /* strict alternation in order of |y|, first sign -msign (d = 19, 43, 67) */
+    for (int i = 1; i < n; i++) { double complex t = z[i]; int j = i - 1;
+        while (j >= 0 && fabs(cimag(z[j])) > fabs(cimag(t))) { z[j + 1] = z[j]; j--; } z[j + 1] = t; }
+    for (int i = 0; i < n; i++) { double want = (i % 2 ? -1.0 : 1.0) * (-P.msign); if (cimag(z[i]) * want <= 0) return 0; }
+    for (int i = 0; i < g; i++) c[i] = v[n + i];
+    dk_roots(c, g, z);
+    for (int i = 0; i < g; i++) if (fabs(cimag(z[i])) > tol || creal(z[i]) < (double)P.OM - tol || creal(z[i]) > tol) return 0;
+    if (getenv("INTERLACE")) {
+        /* interlacing (d = 43, 67): on the W-axis, W_B = om + y^2 (y = |Im| of B's roots) and the roots of G
+           occur as  B B G B B G ... B B  (each root of G between consecutive pairs of B-points) */
+        double wb[MAXD], wg[MAXD];
+        double complex zb[MAXD]; dk_roots(c, 0, zb);   /* no-op placeholder */
+        for (int j = 0; j < n; j++) { double complex t = v[j]; if ((n - j) % 2) t *= I; c[j] = t; }
+        double complex zz[MAXD]; dk_roots(c, n, zz);
+        for (int i = 0; i < n; i++) wb[i] = (double)P.OM + cimag(zz[i]) * cimag(zz[i]);
+        for (int i = 0; i < g; i++) wg[i] = creal(z[i]);
+        /* sort both ascending */
+        for (int a = 1; a < n; a++) { double t = wb[a]; int b = a - 1; while (b >= 0 && wb[b] > t) { wb[b + 1] = wb[b]; b--; } wb[b + 1] = t; }
+        for (int a = 1; a < g; a++) { double t = wg[a]; int b = a - 1; while (b >= 0 && wg[b] > t) { wg[b + 1] = wg[b]; b--; } wg[b + 1] = t; }
+        if (n != 2 * g + 2) return 1;
+        for (int i = 0; i < g; i++) if (!(wb[2 * i + 1] < wg[i] && wg[i] < wb[2 * i + 2])) return 0;
+    }
+    return 1;
+}
 
 /* Levenberg-Marquardt in double, forward-difference Jacobian */
 static double lm_gen(int (*FF)(const double *, double *), int NVv, double *v, int maxit) {
@@ -380,7 +444,8 @@ int main(int argc, char **argv) {
     double ctol = argc > 5 ? atof(argv[5]) : 1e-9;
     if (argc > 6) ABANDON_IT = atoi(argv[6]);
     if (argc > 7) ABANDON_F = (Q)atof(argv[7]);
-    P.k = (P.d - 3) / 8; P.g = (P.k - 2) / 3; P.n = P.k - P.g; NV = P.n + P.g;
+    P.k = (P.d - 3) / 8; if (getenv("KOVER")) P.k = atoi(getenv("KOVER"));   /* shape override: section of another degree at this CM point */
+    P.g = (P.k - 2) / 3; P.n = P.k - P.g; NV = P.n + P.g;
     long w0; switch (P.d) { case 19: w0 = -24; break; case 43: w0 = -240; break; case 67: w0 = -1320; break; case 163: w0 = -160080; break; default: return 2; }
     long m2 = (3 - w0) / 3; long m = (long)llround(sqrt((double)m2));
     Q rho = sqrtq((Q)(-w0));
@@ -426,7 +491,18 @@ int main(int argc, char **argv) {
     for (long long st = 0; st < maxst; st++) {
         int mode = getenv("ONLYMODE") ? atoi(getenv("ONLYMODE")) : (int)(st % 3);
         random_start(v, mode);
-        if (getenv("ROOTPARAM")) {
+        if (getenv("ROOTPARAM") && atoi(getenv("ROOTPARAM")) == 2) {
+            /* hybrid: sin-pattern start in angles, short LM in root space, then coefficient LM */
+            double pr[MAXV]; double pw = 0.55 + 0.5 * urand();
+            for (int j = 0; j < P.n; j++) {
+                double tj = (j + 1 + 0.35 * (2 * urand() - 1)) / (P.n + 1.0);
+                if (tj < 0.01) tj = 0.01; if (tj > 0.999) tj = 0.999;
+                pr[j] = M_PI / 2 * pow(tj, pw);
+            }
+            for (int i = 0; i < P.g; i++) pr[P.n + i] = asin(sqrt(urand()));
+            lm_gen(F_root2, P.n + P.g, pr, atoi(getenv("RITER") ? getenv("RITER") : "60"));
+            roots2_to_x(pr, v);
+        } else if (getenv("ROOTPARAM")) {
             NPR = P.n + 1 + P.g; double pr[MAXV];
             for (int a = 0; a < NPR; a++) pr[a] = nrand() * (getenv("RPSCALE") ? atof(getenv("RPSCALE")) : 1.0);
             pr[P.n] -= 1.0 + 2 * urand();        /* weight of the gap y_n .. 1: small */
@@ -464,6 +540,7 @@ int main(int argc, char **argv) {
         if (now - last >= 60) { printf("  [%lds] starts %lld, best %.2e, candidates %lld\n", (long)(now - t0), st + 1, best, ncand); fflush(stdout); last = now; }
         if (!(f < ctol)) continue;
         candidate:
+        if (getenv("STRUCTC") && !struct_ok(v)) continue;
         ncand++;
         Q vq[MAXV]; for (int a = 0; a < NV; a++) vq[a] = v[a];
         Q fq = refine_q(vq, 40);

@@ -18,7 +18,7 @@ import hesse_norm_mixed as hm
 
 
 def build(d, msign):
-    k = (d - 3) // 8
+    k = int(os.environ.get('KOVER', (d - 3) // 8))
     if os.environ.get('GS'):
         g1, g2, g3 = (int(a) for a in os.environ['GS'].split(',')); e = int(os.environ.get('E', '2'))
     else:
