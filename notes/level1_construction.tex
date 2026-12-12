@@ -1288,6 +1288,15 @@ R=-s^2(s^4+1782s^2+700569)(s^{12}+4881s^{10}+9271827s^8+8539592022s^6+3833028073
 \]
 and as before $h(S)=\frac{67}2$ and $\mu^2\in\frac1{603}\Z$.
 
+\begin{proposition}[lattice structure of the Hesse sections]\label{prop:hesselattice}
+After the rescaling $x=X/z$, $y=Y/z$, each fibre of $X_\lambda\to\mathbb P^1_z$ becomes the cubic $X^2Y+XY^2+Z^3=wXYZ$ with $w=z(\lambda-z)$. This is the rational elliptic surface with singular fibres $I_9+3I_1$ and Mordell--Weil group $\Z/3$ (the elliptic modular surface of $\Gamma_0(9)$, $j=w^3(w^3-24)^3/(w^3-27)$). So $X_\lambda$ is its base change branched at $w_0$ and $\infty$, with singular fibres $I_{18}+6I_1$.
+The Hesse model $P^3+\tilde P^3+wRP\tilde P=R^3$ of Subsection~\ref{subsec:hesse} is the $3$-isogenous base change $H'$ of the Hesse pencil, with singular fibres $I_6+6I_3$ and torsion $(\Z/3)^2$; the map $x=-P^2/(z\tilde PR)$ is the isogeny.
+For a CM point of discriminant $-d$, the Shioda--Tate formula gives $\operatorname{disc}NS(X_\lambda)=2h$, where $h$ is the height of a generator. With $\operatorname{disc}NS=d$ (transcendental lattice $[2,1,\frac{d+1}2]$) the generator has height $d/2$. On $H'$ one has $\operatorname{disc}NS=54h$ and $T(H')=T(X_\lambda)(3)$, so the section $S$ has height $d/6$ and generates $MW(H')\otimes\Q$; no section of smaller height exists.
+The height formula on $H'$ then forces $S\cdot O\in\{2g+1,2g+2\}$. Here $O=(1:-1:0)$, and the intersections with $O$ are the common zeros of $R$ and the even part $E$: $s=0$ (double) and the roots of $G$. This is checked at $d=43,67$: $\gcd(R,E)=s^2G(w_0-s^2)$.
+For $d=163$, $S\cdot O=14$. In any splitting $D=c\,tF_eG_1G_2^2G_3^3$ the zero-section intersections are the roots of $G_1G_2G_3$, so $g_1+g_2+g_3=6$. Together with $e+g_1+2g_2+3g_3=20$ this leaves only the pure cube $(e;g_1,g_2,g_3)=(2;0,0,6)$ and $(3;0,1,5)$.
+Since $MW=\Z S\oplus(\Z/3)^2$ and anti-invariance excludes torsion translates, the normalised system has only $\pm S$ as genuine solutions.
+\end{proposition}
+
 \begin{remark}[toward $d=163$]\label{rem:d163}
 The prediction is the pure cube again: $k=20$, $e=2$, $\deg G=6$, $\deg B=14$, $\eta=s\mp231\sqrt{-3}$. That leaves $20$ integer unknowns once $c=-1$ and $\kappa=-2i\cdot\mathrm{sign}$ are fixed; the parity pattern of $d=19,43,67$ suggests $\eta=s-231\sqrt{-3}$.
 Three observations at $d=19,43,67$ constrain the search:
