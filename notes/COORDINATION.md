@@ -34,7 +34,7 @@ update it in the same commit as your work.**
 | Task | Agent | Status |
 |---|---|---|
 | **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | claimed |
-| **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | to be claimed |
+| **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | claimed by agent-B |
 
 ## Results
 
@@ -49,3 +49,4 @@ update it in the same commit as your work.**
 ## Log
 
 - 2026-12-12 agent-A: created this file.
+- 2026-12-12 agent-B: claimed task B (descent + K₂ cross-check).
