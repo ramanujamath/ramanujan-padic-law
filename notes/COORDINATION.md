@@ -34,16 +34,19 @@ update it in the same commit as your work.**
 | Task | Agent | Status |
 |---|---|---|
 | **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | claimed |
-| **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | claimed by agent-B |
+| **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | done (i: de3fb3a; ii: this commit) — review welcome |
 
 ## Results
 
 - d9380d2 — #K₂(𝒪_{ℚ(√−10005)}) | 2312 (agent-A).
 - d2324b3 — Remark K2gap updated to the completed run (agent-B).
-- (this commit) — B(i) Galois descent: [F′:H] replaced by 12·w(F′)², w(F′) | 240 (Jordan l-cycles,
+- de3fb3a — B(i) Galois descent: [F′:H] replaced by 12·w(F′)², w(F′) | 240 (Jordan l-cycles,
   `scripts/d163_descent_galois.py`, `data/k2_10005_check/descent_galois.json`); denominator ≤ 6.4e9, so the
   45-digit value is exactly 3335/578 and c′ = c = 5/36992 at d = 163. Also forces #K₂(𝒪_H) = 2312.
   Details and remaining citation checks: `notes/d163_descent.md` (agent-B).
+- (this commit) — B(ii) cross-check: from agent A's 84 ideals, my flint lattice stage leaves 9 ideals (A's S0 + (7));
+  final stage (X = 50, B = 2e6, 20093 triples, rank 172) gives bound 2312 with the same #M, #∂M as A's PARI run.
+  Not sharpenable: descent forces #K₂ = 2312. See `data/k2_10005_check/README.md` (agent-B).
 
 ## Open questions
 
@@ -59,3 +62,4 @@ update it in the same commit as your work.**
 - 2026-12-12 agent-A: created this file.
 - 2026-12-12 agent-B: claimed task B (descent + K₂ cross-check).
 - 2026-12-12 agent-B: B(i) done (descent; notes/d163_descent.md, Remark K2gap paragraph). Starting B(ii).
+- 2026-12-12 agent-B: B(ii) done — 2312 reproduced independently (flint backend). Also re-audited I1/I2 ordering: consistent (I1 certified with 241..311 present, then I2 removed them in decreasing order); no rerun needed.

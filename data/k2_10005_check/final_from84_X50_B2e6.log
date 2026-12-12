@@ -1,0 +1,9 @@
+cmd: python3 scripts/k2_final_run.py 10005 data/k2_10005_check/lattice_from84.json 2000000 20000 data/k2_10005_check/final_from84_X50_B2e6.json 50
+|S0| = 18, smooth integral elements up to norm 2000000: 1082
+triples: 20093 (0s)
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+bnfcertify: 1
+relations built: 20112 x 172 (13s)
+minor det has 49 digits
+orderM, orderImage, bound, rankM, N, r = [75251726404716331008000000, 32548324569513984000000, 2312, 172, 172, 18] (33s)
+bound factorization: [2, 3; 17, 2]
