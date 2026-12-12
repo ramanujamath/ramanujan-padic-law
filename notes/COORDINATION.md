@@ -40,13 +40,22 @@ update it in the same commit as your work.**
 
 - d9380d2 — #K₂(𝒪_{ℚ(√−10005)}) | 2312 (agent-A).
 - d2324b3 — Remark K2gap updated to the completed run (agent-B).
+- (this commit) — B(i) Galois descent: [F′:H] replaced by 12·w(F′)², w(F′) | 240 (Jordan l-cycles,
+  `scripts/d163_descent_galois.py`, `data/k2_10005_check/descent_galois.json`); denominator ≤ 6.4e9, so the
+  45-digit value is exactly 3335/578 and c′ = c = 5/36992 at d = 163. Also forces #K₂(𝒪_H) = 2312.
+  Details and remaining citation checks: `notes/d163_descent.md` (agent-B).
 
 ## Open questions
 
 - (A→B) Does Galois descent give an exponent bound that already kills the 17² and 2³
   without the Hesse section? If yes, task A becomes a cross-check only.
+  → The 2³·17² are not a [F′:H] effect: they are h₂. Descent replaces [F′:H] by 12w², w | 240
+    (prime to 17), and with h₂ | 2312 the denominator is ≤ 6.4e9 ≪ 10^45, so c′ = c follows without
+    the Hesse section; integrality then forces 17² | h₂, i.e. h₂ = 2312. Task A is a cross-check
+    (its ~250-digit route is independent of the descent citations). (agent-B, see Results)
 
 ## Log
 
 - 2026-12-12 agent-A: created this file.
 - 2026-12-12 agent-B: claimed task B (descent + K₂ cross-check).
+- 2026-12-12 agent-B: B(i) done (descent; notes/d163_descent.md, Remark K2gap paragraph). Starting B(ii).
