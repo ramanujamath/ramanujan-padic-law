@@ -62,15 +62,15 @@ We follow the twists in Deligne cohomology. Since $F^3H^2(Y_0)=0$, the regulator
 \end{proof}
 
 \begin{proposition}\label{prop:l1:archhalf}
-For a section $S$ of infinite order with height $h(S)$,
+Let $S$ be a section of infinite order, and let $\mu Q_{\tau_0}$, with $\mu$ real, be the projection of its class to $NS_{\rm gen}^\perp\otimes\mathbb R$. Then $h(S)=2\mu^2(\operatorname{Im}\tau_0)^2$ and
 \[
-|D_\chi(\beta_S)|=20\,h(S)\,\frac{\mathcal R(h_1)(\tau_0)}{\operatorname{Im}\tau_0}.
+|D_\chi(\beta_S)|=40\,|\mu|\,\operatorname{Im}(\tau_0)\,\mathcal R(h_1)(\tau_0).
 \]
-If $S$ generates the Mordell--Weil group modulo torsion, then $h(S)=|D|/2$ and $|D_\chi(\beta_S)|=40\operatorname{Im}(\tau_0)\,\mathcal R(h_1)(\tau_0)$.
+If $S$ generates the Mordell--Weil group modulo torsion, then $h(S)=|D|/2$, $\mu=\pm1$ and $|D_\chi(\beta_S)|=40\operatorname{Im}(\tau_0)\,\mathcal R(h_1)(\tau_0)$.
 \end{proposition}
 
 \begin{proof}
-By Lemma~\ref{lem:l1:ratcomp} and Proposition~\ref{prop:l1:fibration}, $\mathrm{cl}(Z)=\mu\,Q_{\tau_0}$ with $\mu$ real and $\mu^2q(Q_{\tau_0})=-h(S)$, so $h(S)=2\mu^2y_0^2$ with $y_0=\operatorname{Im}\tau_0$. In the period normalization of Proposition~\ref{prop:l1:dR}, the de Rham class $e^K_0$ pairs with a rational form $P$ to give $-(2\pi i)^2F_0\,P(\tau)$, and integrating $a_\dR(\Xi_1)$ as in Proposition~\ref{prop:l1:arch} gives $\langle R_{\Xi_1},Q_{\tau_0}\rangle=4\pi y_0\,\mathcal R(h_1)(\tau_0)$, hence $\langle R_\Xi,\mathrm{cl}(Z)\rangle=\mp80\pi\mu\,y_0\,\mathcal R(h_1)(\tau_0)$ up to the factor $\mu$ in $\mathrm{cl}(Z)$. Lemma~\ref{lem:l1:twist} gives $|D(\beta_S)|=40\mu^2y_0\,\mathcal R(h_1)(\tau_0)=20h(S)\mathcal R(h_1)(\tau_0)/y_0$. For a generator, Proposition~\ref{prop:l1:height} gives $h(S)=|D|/2=2y_0^2$.
+By Lemma~\ref{lem:l1:ratcomp} and Proposition~\ref{prop:l1:fibration}, $\mathrm{cl}(Z)=\mu\,Q_{\tau_0}$ and $\mu^2q(Q_{\tau_0})=-h(S)$, so $h(S)=2\mu^2y_0^2$ with $y_0=\operatorname{Im}\tau_0$. In the period normalization of Proposition~\ref{prop:l1:dR}, the de Rham class $e^K_0$ pairs with a rational form $P$ to give $-(2\pi i)^2F_0\,P(\tau)$, and integrating $a_\dR(\Xi_1)$ as in Proposition~\ref{prop:l1:arch}, with the constants fixed by oddness and the cusp, gives $\langle R_{\Xi_1},Q_{\tau_0}\rangle=4\pi y_0\,\mathcal R(h_1)(\tau_0)$. Since $\Xi=-20\,\Xi_1$, $\langle R_\Xi,\mathrm{cl}(Z)\rangle=-80\pi\mu\,y_0\,\mathcal R(h_1)(\tau_0)$, and Lemma~\ref{lem:l1:twist} gives $|D(\beta_S)|=40|\mu|y_0\,\mathcal R(h_1)(\tau_0)$. This is also $|D_\chi(\beta_S)|$, because $\beta_S$ has no component along the trivial character: by Lemma~\ref{lem:l1:chi} and Proposition~\ref{prop:l1:eps} the regulators at the two embeddings of $H$ are opposite. For a generator, Proposition~\ref{prop:l1:height} gives $h(S)=|D|/2=2y_0^2$, so $\mu^2=1$.
 \end{proof}
 
 \begin{remark}\label{rem:l1:robust}
@@ -126,7 +126,7 @@ $163$ & $\frac{1+\sqrt{-163}}2$ & $\chi_{-40020}$ & $\frac{3335}{578}$ & $\frac{
 \begin{proof}
 Fix a series and the section $S$ of Table~\ref{tab:l1:sections}.
 
-\emph{The archimedean half.} By Proposition~\ref{prop:l1:height}, $S\equiv nS_0$ modulo torsion for a generator $S_0$ and an integer $n\ne0$, so $h(S)=n^2|D|/2$ and, by Proposition~\ref{prop:l1:archhalf}, $|D_\chi(\beta_S)|=40n^2\,y_0\,\mathcal R(h_1)(\tau_0)$. Numerically the ratio $|D_\chi(\beta_S)|/(y_0\mathcal R(h_1)(\tau_0))$ equals $40$ to at least $44$ digits (Remark~\ref{rem:l1:robust}), so $n^2=1$: $S$ generates, $h(S)=|D|/2$, and
+\emph{The archimedean half.} By Proposition~\ref{prop:l1:height}, $S\equiv nS_0$ modulo torsion for a generator $S_0$ and an integer $n\ne0$, so $h(S)=n^2|D|/2$, $\mu=\pm n$ and, by Proposition~\ref{prop:l1:archhalf}, $|D_\chi(\beta_S)|=40|n|\,y_0\,\mathcal R(h_1)(\tau_0)$. Numerically the ratio $|D_\chi(\beta_S)|/(y_0\mathcal R(h_1)(\tau_0))$ equals $40$ to at least $44$ digits (Remark~\ref{rem:l1:robust}), so $|n|=1$: $S$ generates, $h(S)=|D|/2$, and
 \begin{equation}\label{eq:l1:archexact}
 |D_\chi(\beta_S)|=40\,y_0\,\mathcal R(h_1)(\tau_0)\quad\text{exactly}.
 \end{equation}
@@ -194,7 +194,7 @@ $\#K_2(\mathcal O_{\Q(\sqrt{-10005})})=2312=2^3\cdot17^2$.
 \end{corollary}
 
 \begin{proof}
-By Lemma~\ref{lem:l1:descent}, $k=8\cdot12w^2\,h_2\,r_D/40020$ is an integer. With $r_D=\frac{3335}{578}$ and $40020=12\cdot3335$ this is $k=4h_2w^2/289$, so $17^2$ divides $h_2w^2$. Since $w\mid240$ is prime to $17$, $17^2\mid h_2$. Together with $8\mid h_2\mid2312$ (Proposition~\ref{prop:l1:K210005}) this gives $h_2=2312$.
+By Lemma~\ref{lem:l1:descent}, $96\,w^2h_2\,r_D$ is an integer. Since $r_D=\frac{3335}{578}=\frac{5\cdot23\cdot29}{2\cdot17^2}$ and $17\nmid96\cdot3335$, it follows that $17^2$ divides $h_2w^2$. Since $w\mid240$ is prime to $17$, $17^2\mid h_2$. Together with $8\mid h_2\mid2312$ (Proposition~\ref{prop:l1:K210005}) this gives $h_2=2312$.
 \end{proof}
 
 \subsection{The exceptional primes}\label{subsec:l1exc}

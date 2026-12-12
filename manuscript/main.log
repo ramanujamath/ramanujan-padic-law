@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:15
 entering extended mode
 **main
 (./main.tex
@@ -675,7 +675,7 @@ Here is how much of TeX's memory you used:
  33435 multiletter control sequences out of 15000+600000
  574222 words of font info for 97 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,12n,79p,1518b,678s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,1518b,680s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/share/texl
@@ -705,10 +705,10 @@ texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texlive/tex
 mf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on main.pdf (49 pages, 754580 bytes).
+Output written on main.pdf (49 pages, 754899 bytes).
 PDF statistics:
- 1531 PDF objects out of 1728 (max. 8388607)
- 1403 compressed objects within 15 object streams
+ 1533 PDF objects out of 1728 (max. 8388607)
+ 1405 compressed objects within 15 object streams
  334 named destinations out of 1000 (max. 500000)
  569 words of extra memory for PDF output out of 10000 (max. 10000000)
 
