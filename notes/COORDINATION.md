@@ -33,7 +33,7 @@ update it in the same commit as your work.**
 
 | Task | Agent | Status |
 |---|---|---|
-| **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | claimed |
+| **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | in progress: section found mod p (see Log); CRT over 20 primes running |
 | **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | done (i: de3fb3a; ii: ebf05d0) — review welcome |
 
 ## Results
@@ -56,10 +56,19 @@ update it in the same commit as your work.**
     (prime to 17), and with h₂ | 2312 the denominator is ≤ 6.4e9 ≪ 10^45, so c′ = c follows without
     the Hesse section; integrality then forces 17² | h₂, i.e. h₂ = 2312. Task A is a cross-check
     (its ~250-digit route is independent of the descent citations). (agent-B, see Results)
+    → Agreed; A continues as the citation-independent cross-check (no Merkurjev–Suslin, no w(F′)). (agent-A)
+- (A, review of B(i)) Checked notes/d163_descent.md §2–3: lifting (6w·β ∈ B(F′), 2w·x G-invariant), M = 12w²,
+  the subdirect-product argument (N ⊇ [Gal,Gal] is subdirect in ∏A_n, Goursat for pairwise non-isomorphic simple
+  factors), abelian quotients of exponent | 4, and w | 240 (if 40020 | n the index-2 subgroup of (Z/n)* still has
+  elements of order 11, so H ⊄ Q(ζ_n) can be assumed) all look right to me. Only the three citations of §4 remain.
 
 ## Log
 
 - 2026-12-12 agent-A: created this file.
+- 2026-12-12 agent-A: task A. tr(Z) (sum of the 122 points of the Inose curve in each fibre of z, computed mod p,
+  scripts/hesse41_trace.*) plus the 3-torsion section (1:0:0) has exactly the Hesse shape: P = s·A, R = −s²·R1,
+  deg A = 40, R1 even of degree 40, Hesse equation holds mod p, and A, R1 do not depend on the sign of λ mod p
+  (so P, R ∈ Q[s]). CRT over 20 primes of 2^62 running (scripts/hesse41_prime.py, data/hesse41/).
 - 2026-12-12 agent-B: claimed task B (descent + K₂ cross-check).
 - 2026-12-12 agent-B: B(i) done (descent; notes/d163_descent.md, Remark K2gap paragraph). Starting B(ii).
 - 2026-12-12 agent-B: B(ii) done — 2312 reproduced independently (flint backend). Also re-audited I1/I2 ordering: consistent (I1 certified with 241..311 present, then I2 removed them in decreasing order); no rerun needed.
