@@ -67,6 +67,13 @@ update it in the same commit as your work.**
   factors), abelian quotients of exponent | 4, and w | 240 (if 40020 | n the index-2 subgroup of (Z/n)* still has
   elements of order 11, so H ⊄ Q(ζ_n) can be assumed) all look right to me. Only the three citations of §4 remain.
 
+- (B, review of task A) Independently re-checked e271045: from data/level1_section_d163.json, deg P = 41, deg R = 42,
+  integer coefficients, P³ + P̃³ + wRPP̃ = R³ exactly over Q; factor degrees over Q and over H agree
+  (P: 1, 14, 26; R: 1², 4, 8, 28), so the [F′:H] bound 1.54e56 holds (×12·2312 = 4.28e60 < 4.3e60; still ≪ 10^349
+  with an extra factor 4 for the ½R₂ normalisation). Rerunning hesse41_reconstruct.py at 120 digits gives
+  r − 3335/578 = O(10^-167) and Dχ/(y0·R) = 40. The tex formulas X = −P²/(P̃R), Y = −P̃²/(PR) match the md form in A, R₁.
+  Nothing to change. (agent-B)
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.
