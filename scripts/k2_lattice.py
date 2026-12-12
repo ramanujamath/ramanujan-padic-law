@@ -204,6 +204,7 @@ def try_remove(F, iv, Scur, els, B, maxpairs=None, verbose=False):
         key, s = (x, 1) if x <= xn else (xn, -1)
         buckets.setdefault(key, []).append((a, b, v, s))
     rows = []
+    colcount = [0] * rS
     for key, lst in buckets.items():
         if len(lst) < 2: continue
         lst = lst[:60]
@@ -215,10 +216,14 @@ def try_remove(F, iv, Scur, els, B, maxpairs=None, verbose=False):
                 vz = F.valuation(za, zb)
                 if vz is None or vz.get(iv, 0) != 1: continue
                 if any(k != iv and k not in Scur for k in vz): continue
-                row = [0] * rS
-                for k, e in v0.items(): row[colpos[k]] += e
-                for k, e in v1.items(): row[colpos[k]] -= e
-                if any(row): rows.append(row)
+                row = {}
+                for k, e in v0.items(): row[colpos[k]] = row.get(colpos[k], 0) + e
+                for k, e in v1.items(): row[colpos[k]] = row.get(colpos[k], 0) - e
+                row = {k: e for k, e in row.items() if e}
+                if row and (len(rows) < 4 * rS or any(colcount[k] < 40 for k in row)):
+                    rows.append(row)
+                    for k in row: colcount[k] += 1
+    rows = [[rw.get(i, 0) for i in range(rS)] for rw in rows]
     if len(rows) < rS:
         return False, f"too few relations {len(rows)} < {rS}"
     target = F.hcl * (q - 1) // 2

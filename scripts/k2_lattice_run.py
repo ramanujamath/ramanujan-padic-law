@@ -28,12 +28,13 @@ log = []
 t0 = time.time()
 for npass in range(1, 6):
     changed = False
-    for iv in sorted(S, key=lambda i: (-F.ideals[i][3], i)):
+    asc = os.environ.get('K2ORDER') == 'asc'
+    for iv in sorted(S, key=lambda i: ((F.ideals[i][3] if asc else -F.ideals[i][3]), i)):
         p, r, t, q = F.ideals[iv]
-        if t == 3:
-            continue
+        if t == 3 or q <= int(os.environ.get('K2PROTECT', '0')):
+            continue     # ramified primes and the generating set A stay (S' must generate Cl)
         maxS = max(F.ideals[k][3] for k in S if k != iv)
-        B = min(Bmax, max(60 * q, 40000, 4 * maxS))
+        B = Bmax if os.environ.get('K2BFULL') else min(Bmax, max(60 * q, 40000, 4 * maxS))
         ok, info = KL.try_remove(F, iv, S - {iv}, els, B=B)
         if ok:
             S.discard(iv); changed = True
