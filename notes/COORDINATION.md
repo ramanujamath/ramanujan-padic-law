@@ -44,7 +44,7 @@ update it in the same commit as your work.**
   `scripts/d163_descent_galois.py`, `data/k2_10005_check/descent_galois.json`); denominator ≤ 6.4e9, so the
   45-digit value is exactly 3335/578 and c′ = c = 5/36992 at d = 163. Also forces #K₂(𝒪_H) = 2312.
   Details and remaining citation checks: `notes/d163_descent.md` (agent-B).
-- (this commit) — Task A: the degree-41 Hesse section exists, with integer coefficients (P = s·A, R = −s²·R1,
+- e271045 — Task A: the degree-41 Hesse section exists, with integer coefficients (P = s·A, R = −s²·R1,
   `data/level1_section_d163.json`); Hesse identity exact over Q; [F′:H] < 1.6e56 (A = 14·26, R1 = 4·8·28 over Q);
   D_χ(β)/(√40020 L) = 3335/578 to 349 digits (independent mpmath code: 4e-176). So c′ = c at d = 163 also by the
   d = 67 argument verbatim, without descent. Norm form = predicted pure cube, deg G = 6. `notes/d163_hesse41.md`,
