@@ -1297,6 +1297,15 @@ For $d=163$, $S\cdot O=14$. In any splitting $D=c\,tF_eG_1G_2^2G_3^3$ the zero-s
 Since $MW=\Z S\oplus(\Z/3)^2$ and anti-invariance excludes torsion translates, the normalised system has only $\pm S$ as genuine solutions.
 \end{proposition}
 
+\begin{remark}[Inose model]\label{rem:inose}
+$X_\lambda$ has generic N\'eron--Severi discriminant $2$, like $U\oplus E_8^2\oplus\langle-2\rangle$, the Dolgachev mirror of degree-$2$ K3 surfaces. This suggests that it is the Shioda--Inose partner of $E\times E$ with $j(E)=\lambda^6=64w_0^3$, that is, birational to Borisov's normal form (arXiv:1702.03919, Thm.~5.2)
+\[
+Z+Z^{-1}+Y^2+X^3-\tfrac{\lambda^4}{48}X-\tfrac{\lambda^6-1728}{864}=0
+\]
+with two $II^*$ fibres. A check: for every $\lambda\in\mathbb F_p^\times$ ($p=31,37$), the torus point counts of the two families differ by a constant mod $p$ (\texttt{scripts/inose\_pointcount.py}), so their transcendental Frobenius traces agree mod $p$.
+At $d=163$, $E$ is $y^2+y=x^3-2174420x+1234136692$, and the kernel polynomial of $\alpha=\frac{1+\sqrt{-163}}2$ (degree $41$) is known exactly (\texttt{data/level1\_d163\_kernel41.gp}). Utsumi's construction (arXiv:2209.02463: a Cayley--Bacharach curve of degree $21$ through the $60$ points coming from $\alpha$) then gives the corresponding section on the Inose model. What remains is an explicit birational map between $X_\lambda$ and the Inose model, or the regulator computation of this section redone there.
+\end{remark}
+
 \begin{remark}[toward $d=163$]\label{rem:d163}
 The prediction is the pure cube again: $k=20$, $e=2$, $\deg G=6$, $\deg B=14$, $\eta=s\mp231\sqrt{-3}$. That leaves $20$ integer unknowns once $c=-1$ and $\kappa=-2i\cdot\mathrm{sign}$ are fixed; the parity pattern of $d=19,43,67$ suggests $\eta=s-231\sqrt{-3}$.
 Three observations at $d=19,43,67$ constrain the search:
