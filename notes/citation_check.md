@@ -56,3 +56,13 @@ Crossref title and author matches:
 Unverified, with no registry match: Carlson 1980 (Angers proceedings), Miranda 1989 (ETS Pisa), Milnor 1971 (Annals of Math. Studies 72). All three are standard references, but their bibliographic details were not confirmed by a registry.
 
 Section and theorem numbers cited inside books were taken from memory and are NOT verified by this check. Those that remain are: Iwa02 Thm 3.4; Bat94 Def 3.1.1 and Thm 4.1.9; Wie Thm 13.9; DM96 Thm 3.3E; Coh93 §6.3; Zag08 §§2.2, 2.3, 5.4 and Prop 15; Cox13 Thms 7.30, 11.1; Sil94 V.3.1, IV.9; Shi90 §8; Wei13 III.6.1; Mil71 Ch 11, §13; DS05 §3.1; CK99 §5.3; CLS Chs 2, 4, 8. Where unsure, chapter-level citations were used. These numbers should be checked against the books.
+
+## Pinpoint citations inside books (second pass)
+
+Confirmed from secondary sources: Wielandt Thm 13.9 and Dixon–Mortimer Thm 3.3E, both cited for Jordan's theorem by G. A. Jones, arXiv:1209.5169; Iwaniec §3.4, "Fourier expansion of the Eisenstein series" (table of contents).
+
+Every other pinpoint that could not be confirmed was replaced by a chapter-level or plain citation: Cox13, Bat94, Zag08, CK99, DS05, Mil71, Wei13, Sil94 V, Coh93, Shi90, Gon95, Zic, Ked10, Coo17, Huy16 and BB.
+
+Retained, as standard and low risk: Sil94 §IV.9 (Tate's algorithm); Sil09 §III.1; SS19 ch. 6; Cox13 Thm 7.7 (Part I).
+
+Pinpoints in Part I and in research papers (BK, KLZ, BdJ, DM, BG, DK, CDLNS, …) were written by the earlier text and are not re-verified here.

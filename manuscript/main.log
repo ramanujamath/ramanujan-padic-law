@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:35
 entering extended mode
 **main
 (./main.tex
@@ -496,7 +496,7 @@ rt of $\OML/cmm/m/it/10.95 D D[]$\OT1/cmr/m/n/10.95 ; for ex-am-ple
  []
 
 [27] [28]) (./level1_regulator.tex [29] [30] [31] [32] [33] [34] [35] [36]
-[37] [38]) (./level1_curve.tex [39] [40] [41]
+[37] [38]) (./level1_curve.tex [39] [40]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 69.
@@ -509,7 +509,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 69.
 
-
+[41]
 Underfull \hbox (badness 4543) in paragraph at lines 107--108
 \OT1/cmr/m/n/10.95 other rows (files $\OT1/cmtt/m/n/10.95 scripts / level1 _ he
 sse _ sections . py$\OT1/cmr/m/n/10.95 , $\OT1/cmtt/m/n/10.95 data / level1 _ s
@@ -652,7 +652,6 @@ e value of $\OML/cmm/m/it/10.95 r[]$ \OT1/cmr/m/n/10.95 gives $\OMS/cmsy/m/n/10
 OML/cmm/m/it/10.95 ; ^^_\OT1/cmr/m/n/10.95 ) =
  []
 
-[52]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 161.
@@ -661,7 +660,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 161.
 
-[53] [54])
+[52] [53] [54])
 Underfull \hbox (badness 1226) in paragraph at lines 966--967
 []\OT1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \OT1
 /cmr/m/it/9 Al-ge-bra Num-ber The-ory \OT1/cmr/bx/n/9 20 \OT1/cmr/m/n/9 (2026),
@@ -690,7 +689,7 @@ Here is how much of TeX's memory you used:
  33465 multiletter control sequences out of 15000+600000
  574222 words of font info for 97 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,12n,79p,2803b,676s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,2801b,680s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/share/texl
@@ -720,7 +719,7 @@ texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texlive/tex
 mf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on main.pdf (58 pages, 825977 bytes).
+Output written on main.pdf (58 pages, 824169 bytes).
 PDF statistics:
  1746 PDF objects out of 2073 (max. 8388607)
  1607 compressed objects within 17 object streams
