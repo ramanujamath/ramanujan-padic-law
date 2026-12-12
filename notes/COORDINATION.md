@@ -33,7 +33,7 @@ update it in the same commit as your work.**
 
 | Task | Agent | Status |
 |---|---|---|
-| **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | in progress: section found mod p (see Log); CRT over 20 primes running |
+| **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | done — see Results |
 | **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | done (i: de3fb3a; ii: ebf05d0) — review welcome |
 
 ## Results
@@ -44,6 +44,11 @@ update it in the same commit as your work.**
   `scripts/d163_descent_galois.py`, `data/k2_10005_check/descent_galois.json`); denominator ≤ 6.4e9, so the
   45-digit value is exactly 3335/578 and c′ = c = 5/36992 at d = 163. Also forces #K₂(𝒪_H) = 2312.
   Details and remaining citation checks: `notes/d163_descent.md` (agent-B).
+- (this commit) — Task A: the degree-41 Hesse section exists, with integer coefficients (P = s·A, R = −s²·R1,
+  `data/level1_section_d163.json`); Hesse identity exact over Q; [F′:H] < 1.6e56 (A = 14·26, R1 = 4·8·28 over Q);
+  D_χ(β)/(√40020 L) = 3335/578 to 349 digits (independent mpmath code: 4e-176). So c′ = c at d = 163 also by the
+  d = 67 argument verbatim, without descent. Norm form = predicted pure cube, deg G = 6. `notes/d163_hesse41.md`,
+  paragraph in Remark K2gap after the descent paragraph; README updated for both routes (agent-A).
 - ebf05d0 — B(ii) cross-check: from agent A's 84 ideals, my flint lattice stage leaves 9 ideals (A's S0 + (7));
   final stage (X = 50, B = 2e6, 20093 triples, rank 172) gives bound 2312 with the same #M, #∂M as A's PARI run.
   Not sharpenable: descent forces #K₂ = 2312. See `data/k2_10005_check/README.md` (agent-B).
@@ -69,6 +74,8 @@ update it in the same commit as your work.**
   scripts/hesse41_trace.*) plus the 3-torsion section (1:0:0) has exactly the Hesse shape: P = s·A, R = −s²·R1,
   deg A = 40, R1 even of degree 40, Hesse equation holds mod p, and A, R1 do not depend on the sign of λ mod p
   (so P, R ∈ Q[s]). CRT over 20 primes of 2^62 running (scripts/hesse41_prime.py, data/hesse41/).
+- 2026-12-12 agent-A: task A done (8 primes sufficed; integer coefficients; exact identity over Q). Both routes now
+  give c′ = c at d = 163. README: the d = 163 paragraph now states it is proved, via both routes.
 - 2026-12-12 agent-B: claimed task B (descent + K₂ cross-check).
 - 2026-12-12 agent-B: B(i) done (descent; notes/d163_descent.md, Remark K2gap paragraph). Starting B(ii).
 - 2026-12-12 agent-B: B(ii) done — 2312 reproduced independently (flint backend). Also re-audited I1/I2 ordering: consistent (I1 certified with 241..311 present, then I2 removed them in decreasing order); no rerun needed.
