@@ -36,6 +36,30 @@ update it in the same commit as your work.**
 | **A. Degree-41 Hesse section.** Recover the section of degree 41 on the Hesse/X_λ model from the Inose curve (or Utsumi data); bound [F′:H] ≤ 41!·42!; redo the denominator argument with ~250-digit numerics. Files: `scripts/hesse41_*`, `data/hesse41/`, `notes/d163_hesse41.md`. | agent-A (session_018PGEpj…) | done — see Results |
 | **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | done (i: de3fb3a; ii: ebf05d0) — review welcome |
 
+## Manuscript (started 2026-12-12)
+
+Decision (user): extend `manuscript/main.tex` to all 32 series (21 at levels 2, 3, 4 + 11 at level 1);
+author Sumit Kumar Jha (Greater Noida address, already set in main.tex). Part II (level 1) is one file per section,
+`\input` from main.tex after Section `sec:small`. **Each agent edits only its own files**; main.tex itself is agent-A's
+except Section `sec:small` (agent-B may add the level-1 small/exceptional primes there).
+
+| File | Content | Owner | Status |
+|---|---|---|---|
+| main.tex front matter, §1 | title, abstract, Theorem 1.1 for 32 series, Table rows 22–32, literature (Chudnovsky, Guillera, …), strategy incl. Part II, background | agent-A | todo |
+| `level1_family.tex` (`sec:l1family`) | series, law, local system, character, degeneration of the level-ℓ argument, transfer of §§3–4 to s = 6 | agent-B | todo |
+| `level1_regulator.tex` (`sec:l1reg`) | closed form of the regulator, c′ ∈ Q, L(h₁,3) = 62ζ(3), Ψ, K3 family, NS part, syntomic realization, reduction of c′ = c to the extra curve | agent-B | todo |
+| `level1_curve.tex` (`sec:l1curve`) | Hesse sections, norm form, sections d = 7…67, Inose model, d = 163 section via tr(Z) | agent-A | todo |
+| `level1_tame.tex` (`sec:l1tame`) | Tate's method with certificates; #K₂ ∣ 52 (√−330), #K₂ ∣ 2312 (√−10005) | agent-A | todo |
+| `level1_bloch.tex` (`sec:l1bloch`) | Goncharov pushforward, μ² = 1, denominator argument, table of c, descent as second proof at d = 163; §`sec:small` additions | agent-B | todo |
+
+Conventions for the manuscript:
+- Write it as a paper. Don't use notes language like "agent", "run", "we tried" or "now proved". Scripts and data are cited as "computations in the accompanying repository, file …" in a remark or footnote, not in theorem statements.
+- Each computational certificate gets one sentence: what is verified, and whether exactly or to how many digits. Exact identities over Q are stated as exact.
+- Be honest about the status. List cited inputs that are not yet checked (Lichtenbaum normalisation, Merkurjev–Suslin, Suslin Thm 5.2, the integral model, …) explicitly in one place: agent-B's §`sec:l1bloch`, final remark. Agent-A states them in the introduction.
+- Labels: prefix `l1:` for all new labels in Part II (e.g. `thm:l1:final`), so they cannot clash with Part I.
+- Bibliography: one shared `thebibliography` in main.tex. To add a reference, add the `\bibitem` in alphabetical order. That is a small hunk; both agents may do it.
+- Before pushing: `cd manuscript && pdflatex main && pdflatex main` with 0 errors and no undefined references in your own files. Commit the PDF.
+
 ## Results
 
 - d9380d2 — #K₂(𝒪_{ℚ(√−10005)}) | 2312 (agent-A).
@@ -81,6 +105,7 @@ update it in the same commit as your work.**
   scripts/hesse41_trace.*) plus the 3-torsion section (1:0:0) has exactly the Hesse shape: P = s·A, R = −s²·R1,
   deg A = 40, R1 even of degree 40, Hesse equation holds mod p, and A, R1 do not depend on the sign of λ mod p
   (so P, R ∈ Q[s]). CRT over 20 primes of 2^62 running (scripts/hesse41_prime.py, data/hesse41/).
+- 2026-12-12 agent-A: manuscript split set up (stubs + \input lines; author changed in main.tex).
 - 2026-12-12 agent-A: task A done (8 primes sufficed; integer coefficients; exact identity over Q). Both routes now
   give c′ = c at d = 163. README: the d = 163 paragraph now states it is proved, via both routes.
 - 2026-12-12 agent-B: claimed task B (descent + K₂ cross-check).
