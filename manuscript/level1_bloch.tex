@@ -1,9 +1,108 @@
 % Part II, Section 5: the Bloch-group step and the proof of c' = c.
 \section{The Bloch-group step and the proof of $c'=c$}\label{sec:l1bloch}
 
+We now evaluate the class $\beta$ of Section~\ref{subsec:l1Z} exactly. The idea is to compute one number in two ways. On the archimedean side, the regulator of $\beta$ is a fixed multiple of $\mathcal R(h_1)(\tau_0)$, and the multiple is controlled by the height of the section, which is known exactly from Section~\ref{sec:l1curve}. On the algebraic side, $\beta$ is an explicit element of a Bloch group, so its regulator is a rational multiple of $\sqrt{|D_\chi|}\,L(2,\chi)$ whose denominator is bounded in terms of the tame kernel and the field of definition of the section. A numerical evaluation to sufficient precision then pins down the rational number, and with it $\mathcal R(h_1)(\tau_0)/L(2,\chi)$, $c'$ and the sign $\varepsilon$. For $|D|=163$ we give two independent denominator bounds: one from the degree-$41$ Hesse section, and one from Galois descent for $K_3^{\rm ind}$, which uses the Inose curve directly.
+
+\subsection{Goncharov's pushforward}\label{subsec:l1gon}
+For a field $F$ let $\mathcal P(F)$ be the pre-Bloch group, the free abelian group on symbols $[x]_2$, $x\in F\smallsetminus\{0,1\}$, modulo the five-term relation, and $\delta\colon\mathcal P(F)\to(F^\times\otimes F^\times)_\sigma$, $[x]_2\mapsto x\wedge(1-x)$. Suslin's Bloch group is $B(F)=\ker\delta$, and for $F$ a number field the Bloch--Wigner function $D$ gives the regulator on $B(F)$ at each complex embedding \cite{Sus91,Zag91}. Suslin's theorem \cite[Theorem~5.2]{Sus91} gives an exact sequence
+\begin{equation}\label{eq:l1:suslin}
+0\to\widetilde{\mathrm{Tor}}(\mu_F,\mu_F)\to K_3^{\rm ind}(F)\to B(F)\to0,
+\end{equation}
+where $\widetilde{\mathrm{Tor}}(\mu_F,\mu_F)$ is the nontrivial extension of $\mathrm{Tor}(\mu_F,\mu_F)$ by $\Z/2$, of exponent dividing $2w(F)$, $w(F)=\#\mu_F$.
+
+Let $Z\cong\mathbb P^1$ be a rational curve on the fibre, defined over a number field $F$, with coordinate functions $x,y,z\in F(\mathsf s)$. The restriction of $\{x,y,z\}$ to $Z$ is a class in motivic cohomology of $Z$ minus finitely many points. In Goncharov's weight-three polylogarithmic complex \cite{Gon95} such a class extending over $Z$ is a pair: the symbol $\xi=x\wedge y\wedge z\in\Lambda^3F(\mathsf s)^\times$, and for each point $a$ where $\xi$ has a nontrivial residue an element $b_a\in\mathcal P(F(a))$ with $\mathrm{res}_a\xi=\delta b_a$. Its pushforward to the base is
+\begin{equation}\label{eq:l1:gon}
+\pi_*(\xi,b)=\sum_a\mathrm{Cor}_{F(a)/F}\,b_a-h(\xi),\qquad h\bigl((\mathsf s-a)\wedge(\mathsf s-b)\wedge(\mathsf s-c)\bigr)=-\Bigl[\frac{a-b}{a-c}\Bigr]_2,
+\end{equation}
+where $h$ is extended by linearity over a splitting field and vanishes on terms with a constant factor; the identity $\delta h=\sum_a\mathrm{res}_a$ holds by direct computation. When $\xi$ has a residue that is only torsion, the corresponding $b_a$ is torsion and may be omitted.
+
+\begin{proposition}\label{prop:l1:hessebeta}
+Let $(P,R)$ solve~\eqref{eq:l1:hesse}, with $P(0)R(0)\ne0$ and $P,\tilde P,R$ pairwise coprime with simple roots. Let $p_i$, $q_j=\lambda-p_j$ and $\rho_k$ be the roots in $z$ of $P$, $\tilde P$ and $R$, let $F'$ be the field they generate over $H(\lambda)$, and put $\pi_0=(P(0)/R(0))^3$. Then the pushforward of $\{x,y,z\}$ along the section of Lemma~\ref{lem:l1:hesse} is
+\[
+\beta_S=\frac13[\pi_0]_2+3\Bigl(\sum_{i,j}\Bigl[\frac{p_i-q_j}{p_i}\Bigr]_2-\sum_{i,k}\Bigl[\frac{p_i-\rho_k}{p_i}\Bigr]_2+\sum_{j,k}\Bigl[\frac{q_j-\rho_k}{q_j}\Bigr]_2\Bigr),
+\]
+and $\delta(3\beta_S)$ is torsion, so $3\beta_S\in B(F')$ up to torsion.
+\end{proposition}
+
+\begin{proof}
+Writing the polynomials additively, the nonconstant part of $\xi$ is
+\[
+(2P-\tilde P-R-Z)\wedge(2\tilde P-P-R-Z)\wedge Z=3\,(P\wedge\tilde P-P\wedge R+\tilde P\wedge R)\wedge Z,
+\]
+where $Z$ stands for $z$; so~\eqref{eq:l1:gon} gives the three double sums. The residues, computed from leading coefficients, are as follows. At a root of $P$ it is $(-\tilde P^3/(zR)^3)\wedge z$, torsion because $\tilde P^3=R^3$ there by~\eqref{eq:l1:hesse}; similarly at the roots of $\tilde P$. At a root of $R$ it is $(P/\tilde P)^3\wedge z$, torsion because $P^3=-\tilde P^3$ there. At $z=\infty$ it is $(\pm a)\wedge(\pm a)$ for the leading coefficient $a$ of $P$, torsion. At $z=0$, where $w=0$, \eqref{eq:l1:hesse} gives $\pi_0+(\tilde P(0)/R(0))^3=1$, and with $A,B,C=P(0),\tilde P(0),R(0)$ the residue is $(2A-B-C)\wedge(2B-A-C)=3(A-C)\wedge(B-C)=\frac13\pi_0\wedge(1-\pi_0)=\frac13\delta[\pi_0]_2$.
+\end{proof}
+
+\begin{remark}\label{rem:l1:commonroots}
+If $P$, $\tilde P$ and $R$ share roots, as for $|D|=11,19,27,43,67,163$, the additive identity for $\xi$ still holds, terms $[0]_2$ vanish, and the formula remains valid provided the residues at the shared roots are torsion. In all these cases the only shared root is $s=0$, where $x/y=-P_1^3/\tilde P_1^3=-1$ with $P=sP_1$, so the residue $(x/y)\wedge z$ is torsion. For an arbitrary rational curve, such as the Inose curve $Z_{\rm I}$ of Proposition~\ref{prop:l1:Z163}, the same recipe applies: every residue is read off from the dominant monomials and is either torsion or $\delta$ of $\frac13[\pi]_2$ or of $-[\pi]_2$ (file \texttt{scripts/curve\_beta.gp}).
+\end{remark}
+
+For $|D|=8$ the formula reads $\beta_S=\frac13[\xi_8]_2+3\sum_{i,j=1}^2[1-r_j/\bar r_i]_2$, with $\xi_8=(4-\sqrt5\,i)^3/8$ and $r_j,\bar r_i$ the roots $\sqrt5+\zeta$ of $Q\bar Q$; both $\xi_8$ and $1-\xi_8=\bar\xi_8$ are $\{2,3,7\}$-units of $\Q(\sqrt{-5})$.
+
+In each case the elements of $\beta_S$ are built from data defined over $H(\lambda)$ and from all roots of polynomials over $H(\lambda)$, so $\beta_S$ is invariant under $\mathrm{Gal}(F'/H(\lambda))$ as a formal sum. Hence $D(\sigma(\beta_S))$ depends only on the restriction of the embedding $\sigma$ of $F'$ to $H(\lambda)$, and we put
+\[
+D_\chi(\beta_S)=\tfrac12\bigl(D(\beta_S)_\iota-D(\beta_S)_{\bar\iota}\bigr)
+\]
+for the two embeddings of $H=\Q(\sqrt{D_\chi})$ (after descent to the $t$-line, $\lambda$ disappears from the field of definition; see Proposition~\ref{prop:l1:eps}). The components of $D(\beta_S)$ along the other characters vanish numerically to at least $60$ digits, as Proposition~\ref{prop:l1:eps} requires.
+
+\begin{lemma}\label{lem:l1:chi}
+Let $S$ be a section of infinite order and $Z$ the projection of its class to $NS_{\rm gen}^\perp\otimes\Q$. Then $D_\chi(\beta_S)=-20\,D_\chi(\beta)$, where $\beta=\pi_*(\Xi'_1\cdot Z)$ is the class of Section~\ref{subsec:l1Z}.
+\end{lemma}
+
+\begin{proof}
+$\beta_S$ is the pushforward of the Doran--Kerr class $\Xi=-20\,\Xi_1$ along $S$. The difference between $S$ and $Z$ is a combination of boundary curves, and the difference between $\Xi$ and $\pi_T^*\Xi$, as well as the ambiguity of the Doran--Kerr completion, consists of classes supported on boundary curves. All of these are defined over $\Q$ on the descended family, so their contributions to the pushforward lie in the image of $K_3^{(2)}(\Q)_\Q=0$, or more simply are invariant under $\mathrm{Gal}(H/\Q)$ and so have no $\chi$-component.
+\end{proof}
+
+\subsection{The archimedean half}\label{subsec:l1archhalf}
+\begin{lemma}\label{lem:l1:twist}
+Let $Y_0$ be the CM fibre over $\C$, let $\beta_S=\pi_*(\Xi|_{Y_0}\cdot S)$, and let $R$ be the real regulator of $\Xi$ at $\tau_0$, viewed as a real functional on $H_2(Y_0,\Z)$. Normalize the Beilinson regulator on $B_2(\C)$ by $[x]_2\mapsto i\,D(x)\in\mathbb R(1)$. Then $D(\beta_S)=\pm\frac1{2\pi}\langle R,[Z]\rangle$.
+\end{lemma}
+
+\begin{proof}
+We follow the twists in Deligne cohomology. Since $F^3H^2(Y_0)=0$, the regulator of $\Xi$ lies in $H^2(Y_0,\mathbb R(2))$, so $R=(2\pi i)^2\rho$ with $\rho$ real. The cycle class of $Z$ in $H^2(Y_0,\Q(1))$ is $2\pi i$ times its Poincar\'e dual. The product lies in $H^4(Y_0,\mathbb R(3))$ and is the number $2\pi i\langle R,[Z]\rangle$; the trace $H^4(Y_0,\Q(2))\to\Q$ is $(2\pi i)^{-2}\int_{Y_0}$, so the pushforward has regulator $(2\pi i)^{-1}\langle R,[Z]\rangle\in\mathbb R(1)$. Pushforward commutes with the regulator.
+\end{proof}
+
+\begin{proposition}\label{prop:l1:archhalf}
+For a section $S$ of infinite order with height $h(S)$,
+\[
+|D_\chi(\beta_S)|=20\,h(S)\,\frac{\mathcal R(h_1)(\tau_0)}{\operatorname{Im}\tau_0}.
+\]
+If $S$ generates the Mordell--Weil group modulo torsion, then $h(S)=|D|/2$ and $|D_\chi(\beta_S)|=40\operatorname{Im}(\tau_0)\,\mathcal R(h_1)(\tau_0)$.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:l1:ratcomp} and Proposition~\ref{prop:l1:fibration}, $\mathrm{cl}(Z)=\mu\,Q_{\tau_0}$ with $\mu$ real and $\mu^2q(Q_{\tau_0})=-h(S)$, so $h(S)=2\mu^2y_0^2$ with $y_0=\operatorname{Im}\tau_0$. In the period normalization of Proposition~\ref{prop:l1:dR}, the de Rham class $e^K_0$ pairs with a rational form $P$ to give $-(2\pi i)^2F_0\,P(\tau)$, and integrating $a_\dR(\Xi_1)$ as in Proposition~\ref{prop:l1:arch} gives $\langle R_{\Xi_1},Q_{\tau_0}\rangle=4\pi y_0\,\mathcal R(h_1)(\tau_0)$, hence $\langle R_\Xi,\mathrm{cl}(Z)\rangle=\mp80\pi\mu\,y_0\,\mathcal R(h_1)(\tau_0)$ up to the factor $\mu$ in $\mathrm{cl}(Z)$. Lemma~\ref{lem:l1:twist} gives $|D(\beta_S)|=40\mu^2y_0\,\mathcal R(h_1)(\tau_0)=20h(S)\mathcal R(h_1)(\tau_0)/y_0$. For a generator, Proposition~\ref{prop:l1:height} gives $h(S)=|D|/2=2y_0^2$.
+\end{proof}
+
+\begin{remark}\label{rem:l1:robust}
+Normalizations of the Beilinson regulator in the literature differ from that of Lemma~\ref{lem:l1:twist} by factors $\pm1,\pm\frac12,\pm2$ times $(2\pi)^k$ with $k\in\{-1,0,1\}$. The argument below uses only that $|D_\chi(\beta_S)|/(y_0\mathcal R(h_1)(\tau_0))$ is a rational number determined by the lattice data; a factor $(2\pi)^{\pm1}$ would make it a rational multiple of $\pi^{\pm1}$, which the numerics exclude. As a check of the whole construction, the ratio $D_\chi(\beta_S)/(y_0\mathcal R(h_1)(\tau_0))$ was computed for all eleven sections, and for the Inose curve at $|D|=19$ and $|D|=163$; it equals $\pm40$ to at least $44$ digits in every case.
+\end{remark}
+
+\subsection{The Bloch-group half}\label{subsec:l1lattice}
+We use the Lichtenbaum conjecture for abelian fields, proved by Huber and Kings for the odd part \cite{HK} and by Rognes and Weibel for the $2$-part \cite{RW}, in the following form: for an imaginary quadratic field $H$ with tame kernel of order $h_2(H)$,
+\begin{equation}\label{eq:l1:lichtenbaum}
+h_2(H)\,R_2(H)=\frac{3}{\pi^2}\,|\Delta_H|^{3/2}\,\zeta_H(2),
+\end{equation}
+where $R_2(H)$ is the covolume of the lattice $D(K_3^{\rm ind}(H))\subset\mathbb R$. Since $\zeta_H(2)=\frac{\pi^2}6L(2,\chi)$, this is~\eqref{eq:l1:R2}.
+
+\begin{lemma}\label{lem:l1:den}
+Let $N\ge1$ and let $\beta'\in\mathcal P(F')$ be invariant under $\mathrm{Gal}(F'/H)$, with $N\beta'\in B(F')$. Then
+\[
+\frac{D_\chi(\beta')}{\sqrt{|D_\chi|}\,L(2,\chi)}\in\frac{1}{8N[F':H]\,h_2(H)}\,\Z .
+\]
+\end{lemma}
+
+\begin{proof}
+By~\eqref{eq:l1:suslin}, $N\beta'$ lifts to $K_3^{\rm ind}(F')$, and the corestriction to $H$ is compatible with the regulator, so $D(\mathrm{Cor}_{F'/H}N\beta')=N[F':H]\,D(\beta')_\iota$ lies in $D(K_3^{\rm ind}(H))=R_2(H)\Z$; the same holds at $\bar\iota$. Hence $2N[F':H]D_\chi(\beta')\in R_2(H)\Z$, and~\eqref{eq:l1:R2} gives the claim with $4N$ in place of $8N$. We keep a further factor $2$, which allows for $D(K_3^{\rm ind}(H))$ being $\frac12R_2(H)\Z$ in other normalizations of~\eqref{eq:l1:lichtenbaum}; it costs nothing below.
+\end{proof}
+
+\subsection{The eleven constants}
+\begin{theorem}\label{thm:l1:cc}
+For each of the eleven level-one series, $c'=c$, and $\varepsilon=+1$ in Theorem~\ref{thm:l1:cprime}. The values of $\mathcal R(h_1)(\tau_0)/L(2,\chi)$ and of $r_D=|D_\chi(\beta_S)|/(\sqrt{|D_\chi|}\,L(2,\chi))$ for the sections of Table~\ref{tab:l1:sections} are those of Table~\ref{tab:l1:values}.
+\end{theorem}
+
 \begin{table}[ht]
 \centering\small
-\caption{The level-one evaluations. For each CM discriminant $D$: the character $\chi$, the rational number $r_D=|D_\chi(\beta)|/(\sqrt{|D_\chi|}\,L(2,\chi))$ of Theorem~\ref{thm:l1:cc}, the exact value of $\mathcal R(h_1)(\tau_0)/L(2,\chi)$, and $c'=c$.}
+\caption{The level-one evaluations: for each CM discriminant $D$, the character $\chi$, the rational number $r_D$ of Theorem~\ref{thm:l1:cc}, the value of $\mathcal R(h_1)(\tau_0)/L(2,\chi)$, and $c'=c$.}
 \label{tab:l1:values}
 \begin{tabular}{@{}rlllll@{}}
 \toprule
@@ -24,10 +123,91 @@ $163$ & $\frac{1+\sqrt{-163}}2$ & $\chi_{-40020}$ & $\frac{3335}{578}$ & $\frac{
 \end{tabular}
 \end{table}
 
-\begin{theorem}\label{thm:l1:cc}
-Placeholder.
-\end{theorem}
+\begin{proof}
+Fix a series and the section $S$ of Table~\ref{tab:l1:sections}.
+
+\emph{The archimedean half.} By Proposition~\ref{prop:l1:height}, $S\equiv nS_0$ modulo torsion for a generator $S_0$ and an integer $n\ne0$, so $h(S)=n^2|D|/2$ and, by Proposition~\ref{prop:l1:archhalf}, $|D_\chi(\beta_S)|=40n^2\,y_0\,\mathcal R(h_1)(\tau_0)$. Numerically the ratio $|D_\chi(\beta_S)|/(y_0\mathcal R(h_1)(\tau_0))$ equals $40$ to at least $44$ digits (Remark~\ref{rem:l1:robust}), so $n^2=1$: $S$ generates, $h(S)=|D|/2$, and
+\begin{equation}\label{eq:l1:archexact}
+|D_\chi(\beta_S)|=40\,y_0\,\mathcal R(h_1)(\tau_0)\quad\text{exactly}.
+\end{equation}
+
+\emph{The Bloch-group half.} By Proposition~\ref{prop:l1:hessebeta}, Lemma~\ref{lem:l1:den} applies to $\beta'=\beta_S$ with $N=3$ (up to torsion, which does not affect $D$). So $r_D$ is a rational number whose denominator divides $24[F':H]h_2(H)$. For $|D|\le43$ the tame kernels are known \cite{BG}: $h_2(H)=2,1,1,2,4,1,6,12,2$ for $|D|=7,8,11,12,16,19,27,28,43$ (the fields $\Q(\sqrt{-15})$, $\Q(\sqrt{-5})$, $\Q(\sqrt{-2})$, $\Q(\sqrt{-15})$, $\Q(\sqrt{-33})$, $\Q(\sqrt{-6})$, $\Q(\sqrt{-30})$, $\Q(\sqrt{-255})$, $\Q(\sqrt{-15})$). For $|D|=67$, $h_2(H)\mid52$ (Proposition~\ref{prop:l1:K2330}). The field $F'$ is generated over $H(\lambda)$ by the roots of $P$ and of $R$ (those of $\tilde P$ are $\lambda$ minus those of $P$). For $|D|\le43$ this gives $[F':H]\le2\cdot3\cdot11!\cdot12!<10^{17}$. For $|D|=67$ the roots of $R=-s^2GB\tilde B$ are those of $G(w_0-s^2)$, of degree $4$, and those of $B$ and $\tilde B$, of degree $6$ over $\Q(\sqrt{-3})$, so $[F':H]\le17!\cdot4!\cdot2\cdot6!<1.3\cdot10^{19}$. In all cases the denominator of $r_D$ is below $1.7\cdot10^{22}$, and two distinct rationals with such denominators differ by more than $3\cdot10^{-45}$. The numerical values agree with the entries of Table~\ref{tab:l1:values} to at least $50$ digits, so they are equal. For $|D|=163$ see Proposition~\ref{prop:l1:d163} below.
+
+\emph{The constants.} Combining~\eqref{eq:l1:archexact} with the value of $r_D$ gives $\mathcal R(h_1)(\tau_0)/L(2,\chi)=r_D\sqrt{|D_\chi|}/(40y_0)$, the entries of Table~\ref{tab:l1:values}; both sides are positive by Lemma~\ref{lem:l1:nonvan}. Substituting into Theorem~\ref{thm:l1:cprime} gives $c'=c$ by direct computation; for example, for $|D|=8$, with $z=\frac{27}{125}$, $A=28$ and $\sqrt{1-z}=\frac{7\sqrt2}{5\sqrt5}$,
+\[
+c'=-\frac{25}3\cdot\frac{27}{125}\cdot28\cdot\frac{5\sqrt5}{7\sqrt2}\cdot\frac{\sqrt{10}}{24}=-\frac{15}2=c .
+\]
+
+\emph{The sign.} By Theorem~\ref{thm:l1:cprime}, for $|D|=8$ and $p=211$, $S_{211}\equiv B\chi(211)\cdot211+\varepsilon c\cdot211^3L(-208,\chi_{-20})\pmod{211^4}$. A direct computation gives the same congruence with $\varepsilon=+1$, and $L(-208,\chi_{-20})\not\equiv0\pmod{211}$. Hence $\varepsilon=+1$; it does not depend on the series.
+\end{proof}
+
+\begin{remark}
+The numerical inputs are in the accompanying repository (files \texttt{scripts/level1\_hesse\_sections.py}, \texttt{scripts/level1\_norm\_sections.py}, \texttt{scripts/level1\_section\_search.py}, \texttt{scripts/d163\_beta.py}): the values $D_\chi(\beta_S)$ were computed with $60$-digit arithmetic, and $\mathcal R(h_1)(\tau_0)$ from~\eqref{eq:l1:R} with $90$ terms (Lemma~\ref{lem:l1:nonvan}). For $|D|=8$ the identity $D(\mathrm{Cor}_{F'/H}3\beta_S)=-2R_2(H)$ was also checked to $50$ digits with $h_2(\Q(\sqrt{-5}))=1$.
+\end{remark}
+
+\subsection{The case $|D|=163$: two proofs}\label{subsec:l1d163proof}
+For $|D|=163$ the crude bound for $[F':H]$ from the Inose curve, whose coordinates involve irreducible factors of degrees $20$, $38$, $60$ and $122$, is about $10^{348}$. We give two ways around this.
+
+\begin{proposition}\label{prop:l1:d163}
+For $|D|=163$, $r_D=\frac{3335}{578}=\frac{5\cdot23\cdot29}{2\cdot17^2}$.
+\end{proposition}
+
+\begin{proof}[First proof: the Hesse section]
+Take $S$ to be the section of Theorem~\ref{thm:l1:hesse163}. Its field $F'$ is generated over $H$ by the roots of $A$, of $\tilde A$ and of $R_1$; since $A$ has irreducible factors of degrees $14$ and $26$ and $R_1$ even factors of degrees $4$, $8$ and $28$,
+\[
+[F':H]\le14!\,26!\cdot(2^2\,2!)(2^4\,4!)(2^{14}\,14!)<1.6\cdot10^{56}.
+\]
+By Lemma~\ref{lem:l1:den} and Proposition~\ref{prop:l1:K210005}, the denominator of $r_D$ is at most $24\cdot2312\cdot1.6\cdot10^{56}<9\cdot10^{60}$. The value of $D_\chi(\beta_S)$ computed by Proposition~\ref{prop:l1:hessebeta} and Remark~\ref{rem:l1:commonroots} at $360$ digits gives $r_D-\frac{3335}{578}=O(10^{-349})$, with trivial component $O(10^{-362})$; an independent evaluation with different software at $200$ digits agrees to $4\cdot10^{-176}$ (files \texttt{scripts/hesse41\_reconstruct.py}, \texttt{scripts/level1\_hesse\_sections.py}). Two distinct rationals with denominators below $9\cdot10^{60}$ differ by more than $10^{-122}$.
+\end{proof}
+
+The second proof replaces the degree $[F':H]$ by an invariant of $F'$ that is much smaller: the number of its roots of unity.
+
+\begin{lemma}\label{lem:l1:descent}
+Let $F'/H$ be a finite Galois extension of number fields with group $G$, and let $\beta'\in\mathcal P(F')$ be $G$-invariant with $\delta(3\beta')$ torsion. Put $w=w(F')$. Then there is $\gamma\in K_3^{\rm ind}(H)$ whose regulator at each embedding of $H$ is $12w^2$ times that of $\beta'$. Consequently
+\[
+\frac{D_\chi(\beta')}{\sqrt{|D_\chi|}\,L(2,\chi)}\in\frac{1}{8\cdot12w^2\,h_2(H)}\,\Z .
+\]
+\end{lemma}
+
+\begin{proof}
+The torsion part of $(F'^\times\otimes F'^\times)_\sigma$ in question is generated by elements $\zeta\wedge u$ with $\zeta\in\mu_{F'}$, so it is killed by $2w$, and $6w\beta'\in B(F')$. Lift $6w\beta'$ to $x\in K_3^{\rm ind}(F')$ by~\eqref{eq:l1:suslin}. For $g\in G$, $gx-x$ lies in $\widetilde{\mathrm{Tor}}(\mu,\mu)$, of exponent dividing $2w$, so $2wx$ is $G$-invariant. By Galois descent for $K_3^{\rm ind}$ (Merkurjev--Suslin \cite{MS}, Levine \cite{Lev89}; see \cite[Section~7]{Zic}), $K_3^{\rm ind}(F')^G=K_3^{\rm ind}(H)$, so $2wx=\mathrm{res}(\gamma)$. The regulator of $\gamma$ at an embedding $\iota$ of $H$ is that of $2wx$ at any extension of $\iota$, which is $12w^2D(\beta')$. The last statement follows from~\eqref{eq:l1:R2} as in Lemma~\ref{lem:l1:den}.
+\end{proof}
+
+\begin{lemma}\label{lem:l1:w240}
+Let $F'$ be the field generated over $H=\Q(\sqrt{-10005})$ by the roots of all irreducible factors of the numerators and denominators of $x,y,z$ on the Inose curve $Z_{\rm I}$. Then every abelian quotient of $\mathrm{Gal}(F'/H)$ has exponent dividing $4$, and $w(F')$ divides $240$.
+\end{lemma}
+
+\begin{proof}
+Over $H$ these polynomials factor into irreducible factors of degrees $1,1,1,20,38,60,122$. The factors of degrees $20$, $38$ and $60$ have rational coefficients and are palindromic, $f(\mathsf s)=\mathsf s^mg(\mathsf s+1/\mathsf s)$, with $g$ irreducible over $H$ of degree $10$, $19$ and $30$. Reduction modulo a prime of $H$ of degree one above $p$ produces, for each of $g_{10},g_{19},g_{30}$ and the factor $f_{122}$ of degree $122$, a factorization with exactly one irreducible factor of prime degree $l$ and all other degrees prime to $l$, with $n/2<l\le n-3$: namely $l=7$ at $p=1181$, $l=13$ at $p=1021$, $l=19$ at $p=1097$ and $l=103$ at $p=1049$. So each Galois group, of degree $n$, is transitive and contains an $l$-cycle with $n/2<l\le n-3$; hence it is primitive, and by Jordan's theorem \cite[Theorem~13.9]{Wie} it contains the alternating group $A_n$. Let $L$ be the splitting field of $g_{10}g_{19}g_{30}f_{122}$ over $H$. Since $A_{10},A_{19},A_{30},A_{122}$ are pairwise non-isomorphic nonabelian simple groups, $\mathrm{Gal}(L/H)$ contains their direct product (Goursat's lemma), which is perfect; so every abelian quotient of $\mathrm{Gal}(L/H)$ is a quotient of $(\Z/2)^4$. The extension $F'/L$ is generated by square roots, the roots of $\mathsf s^2-t\mathsf s+1$ for the roots $t$ of the $g$'s, so $\mathrm{Gal}(F'/L)$ is elementary abelian of exponent two. Hence every abelian quotient of $\mathrm{Gal}(F'/H)$ has exponent dividing $4$.
+
+If $\zeta_n\in F'$, then $\mathrm{Gal}(H(\zeta_n)/H)$ is an abelian quotient, so it has exponent dividing $4$. If $H\not\subset\Q(\zeta_n)$, this group is $(\Z/n)^\times$, whose exponent divides $4$ exactly when $n\mid240$. If $H\subset\Q(\zeta_n)$, then $40020\mid n$, in particular $23\mid n$, and every subgroup of index two of $(\Z/n)^\times$ contains elements of order $11$, which is impossible. The cycle types were found by factoring modulo the stated primes (file \texttt{scripts/d163\_descent\_galois.py}, output \texttt{data/k2\_10005\_check/descent\_galois.json}); this is an exact computation.
+\end{proof}
+
+\begin{proof}[Second proof of Proposition~\ref{prop:l1:d163}: Galois descent]
+Let $\beta'=\beta_{Z_{\rm I}}$ be the pushforward along the Inose curve. It is $\mathrm{Gal}(F'/H)$-invariant as a formal sum, and $\delta(3\beta')$ is torsion (Remark~\ref{rem:l1:commonroots}). By Lemmas~\ref{lem:l1:descent} and~\ref{lem:l1:w240} and Proposition~\ref{prop:l1:K210005}, the denominator of $D_\chi(\beta')/(\sqrt{40020}\,L(2,\chi))$ is at most $8\cdot12\cdot240^2\cdot2312<1.3\cdot10^{10}$. The class of $Z_{\rm I}$ in $NS_{\rm gen}^\perp\otimes\Q$ is $\pm Q_{\tau_0}$, by the archimedean argument above (the ratio to $y_0\mathcal R(h_1)(\tau_0)$ is $40$ to $44$ digits), so $D_\chi(\beta')=\pm D_\chi(\beta_S)$. Its numerical value agrees with $\frac{3335}{578}\sqrt{40020}\,L(2,\chi)$ to $45$ digits, and two distinct rationals with denominators below $1.3\cdot10^{10}$ differ by more than $5\cdot10^{-21}$.
+\end{proof}
+
+The second proof does not use the section of Theorem~\ref{thm:l1:hesse163}, and the first does not use Galois descent. They share the tame kernel bound and the Lichtenbaum normalization.
+
+\begin{corollary}\label{cor:l1:K2exact}
+$\#K_2(\mathcal O_{\Q(\sqrt{-10005})})=2312=2^3\cdot17^2$.
+\end{corollary}
+
+\begin{proof}
+By Lemma~\ref{lem:l1:descent}, $k=8\cdot12w^2\,h_2\,r_D/40020$ is an integer. With $r_D=\frac{3335}{578}$ and $40020=12\cdot3335$ this is $k=4h_2w^2/289$, so $17^2$ divides $h_2w^2$. Since $w\mid240$ is prime to $17$, $17^2\mid h_2$. Together with $8\mid h_2\mid2312$ (Proposition~\ref{prop:l1:K210005}) this gives $h_2=2312$.
+\end{proof}
+
+\subsection{The exceptional primes}\label{subsec:l1exc}
+The rational numbers $m$ with $\beta=m\,c_H$ have the primes $13$ (for $|D|=67$) and $17$ (for $|D|=163$) in their denominators, as $r_D$ does. These primes divide the denominators of $c$, and they are exactly the primes at which the level-one congruence fails modulo $p^4$: for $|D|=67$ it holds at $p=13$ only modulo $p^3$, and for $|D|=163$ at $p=17$ only modulo $p^2$. At both, $p$ divides $L(3-p,\chi)$, so the term $c\,p^3L(3-p,\chi)$ involves $L(3-p,\chi)$ beyond its residue modulo $p$, which the finite endpoint (Proposition~\ref{prop:endpoint}) does not control. At levels $2$, $3$ and $4$ no such prime occurs: every prime $p\ge5$ dividing the denominator of $c$ divides the denominator of $z$.
 
 \begin{remark}[cited inputs]\label{rem:l1:inputs}
-Placeholder.
+The proof of Theorem~\ref{thm:main} for rows $22$--$32$ uses the following published results, whose exact statements and hypotheses should be checked against the sources before the level-one part can be regarded as complete. The computations themselves are exact or certified as described in the remarks above.
+\begin{enumerate}
+\item The Lichtenbaum conjecture for abelian fields in the normalization~\eqref{eq:l1:lichtenbaum}, including the comparison of the covolume $R_2(H)$ with the Bloch--Wigner function \cite{HK,RW}.
+\item Suslin's exact sequence~\eqref{eq:l1:suslin}, including the exponent of $\widetilde{\mathrm{Tor}}(\mu_F,\mu_F)$ \cite[Theorem~5.2]{Sus91}.
+\item Merkurjev--Suslin descent $K_3^{\rm ind}(F')^G=K_3^{\rm ind}(H)$ for Galois extensions of number fields \cite{MS,Lev89,Zic}; it enters only the second proof at $|D|=163$.
+\item The integral model and the Doran--Kerr class: the completion theorem \cite[Theorem~1.7]{DK} for $\varphi$, and its validity over $\Z_p$ for $p>200$ (the obstructions lie in $K_1$ and $K_2$ of the boundary strata, which inject after tensoring with $\Q$ into those of the generic fibre); the description of the generic Picard lattice when the toric correction term vanishes \cite{Bat94,Roh}.
+\item The $d\log$ normalization of the de Rham and syntomic Chern classes of symbols \cite{EV}, the Leray spectral sequence for relative rigid cohomology of a smooth proper morphism, and the functoriality of rigid syntomic cohomology for relative correspondences \cite{DM}.
+\item Goncharov's canonical homotopy $h$ in~\eqref{eq:l1:gon} \cite{Gon95}, the tame kernels of the fields with $|D_\chi|\le255$ \cite{BG}, and the hypotheses of \cite[Theorem~1]{CDLNS} for the family $s=6$ (which have been checked).
+\end{enumerate}
 \end{remark}
