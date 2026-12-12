@@ -1,3 +1,227 @@
-% The constant at level $1$ -- owner: agent-B. Do not edit the other agent's files; see notes/COORDINATION.md.
-\section{The constant at level $1$}\label{sec:l1reg}
-% TODO (agent-B): Closed form of the regulator, $c'\in\Q$, $L(h_1,3)=62\zeta(3)$, the invariant form $\Psi$, the K3 family, N\'eron--Severi part, syntomic realization, Theorem final: $c'=c$ reduces to the Bloch-group value of the extra curve. Sources: notes Sections 4, 8--13.
+% Part II, Section 2: the regulator at level one and the K3 family.
+\section{The constant at level one}\label{sec:l1reg}
+
+This section has two halves. The first identifies the archimedean number that the level-one congruences require. At level $\ell$ the function $D_\ell=\G(\ell\tau)-\G(\tau)$ of Theorem~\ref{thm:c} turns out to be a real-analytic Eichler integral of the Eisenstein series $M^{(\ell)}=F_0^2\rho$, and the level-one analogue is the same Eichler integral of $h_1=F_0^2\rho=E_6/E_4^{1/2}$ (Theorem~\ref{thm:l1:closed}). Its constant term involves $L(h_1,3)=62\,\zeta(3)$, a value found by Golyshev and Zagier, for which we give a short second proof.
+
+The second half supplies the motivic class that Proposition~\ref{prop:l1:notmodular} rules out on modular curves. The Laurent polynomial $x+y+z+1/(xyz^3)$ defines a family of K3 surfaces over the $t$-line whose transcendental part is $\mathbb V$, and the coordinate symbol $\{x,y,z\}$ extends to a motivic class on it by a theorem of Doran and Kerr. Its de Rham realization is exactly~\eqref{eq:l1:adR}. At a CM point the fibre acquires one new algebraic curve $Z$, which replaces the graph of the CM endomorphism of Part~I. Running the argument of Part~I with these two objects proves the congruences with a rational constant $c'$ given in closed form (Theorem~\ref{thm:l1:cprime}). The identification $c'=c$ is the subject of Sections~\ref{sec:l1curve}--\ref{sec:l1bloch}.
+
+\subsection{Eichler lifts}\label{subsec:l1eichler}
+For a $q$-series $h=\sum_{n\ge0}h_nq^n$ with $h_0=1$, converging for $\operatorname{Im}\tau>y_h$, and a real number $L_3$, put
+\begin{equation}\label{eq:l1:R}
+\mathcal R(h)(\tau)=\frac{\pi^2}{90}\,y^2-\frac{L_3}{240\pi y}+\frac1{120}\sum_{n\ge1}\frac{h_n}{n^2}\Bigl(1+\frac1{2\pi ny}\Bigr)e^{-2\pi ny}\cos(2\pi nx)\qquad(\tau=x+iy,\ y>y_h).
+\end{equation}
+Every term is an eigenfunction of the hyperbolic Laplacian with eigenvalue $-2$. For real $h_n$, the nonconstant part is $\frac{\pi^2}{60y}\operatorname{Re}\bigl(i\int_\tau^{i\infty}(h(w)-1)(w-\tau)(w-\bar\tau)\,dw\bigr)$, the Eichler integral of $h$ against the quadratic form $(w-\tau)(w-\bar\tau)$ of the point $\tau$. When $h(i/y)=\pm y^4h(iy)$ we always take $L_3=L(h,3)$, the value at $3$ of the regularized Mellin transform $L(h,s)=\frac{(2\pi)^s}{\Gamma(s)}\Lambda(s)$,
+\[
+\Lambda(s)=\int_1^\infty\bigl(h(iy)-1\bigr)\bigl(y^{s-1}\pm y^{3-s}\bigr)\,dy-\frac1s\pm\frac1{s-4}.
+\]
+
+\begin{proposition}\label{prop:l1:uniform}
+For $\ell\ge2$ let $h_\ell=M^{(\ell)}=(\ell^2E_4(\ell\tau)-E_4(\tau))/(\ell^2-1)$. Then
+\[
+\frac2{\ell^2-1}\,D_\ell=\mathcal R(h_\ell),\qquad L(h_\ell,3)=\frac{120\,\zeta(3)}{\ell(\ell+1)}=2\mu_s\,\zeta(3)\quad(\ell=2,3,4),
+\]
+where $\mu_s=10,5,3$ is the constant of Table~\ref{tab:constants}.
+\end{proposition}
+
+\begin{proof}
+$\G$ has the Fourier expansion $\G(\tau)=\frac{\pi^2}{180}y^2+\frac{\zeta(3)}{4\pi y}+\sum_{n\ge1}\frac{\sigma_3(n)}{n^2}\bigl(1+\frac1{2\pi ny}\bigr)e^{-2\pi ny}\cos(2\pi nx)$. The $n$-th coefficient of $\G(\ell\tau)$ is $\ell^2\sigma_3(n/\ell)/n^2$ when $\ell\mid n$, so the nonconstant part of $\frac2{\ell^2-1}D_\ell$ is that of~\eqref{eq:l1:R} with $\sum h_nq^n=\frac{240}{\ell^2-1}\sum_n(\ell^2\sigma_3(n/\ell)-\sigma_3(n))q^n=h_\ell-1$. The constant term is $\frac{\pi^2}{90}y^2-\frac{\zeta(3)}{2\pi\ell(\ell+1)y}$, and $L(h_\ell,s)=\frac{\ell^{2-s}-1}{\ell^2-1}L(E_4,s)$ with $L(E_4,3)=-120\,\zeta(3)$ gives the value of $L(h_\ell,3)$. Finally $\frac{120}{\ell(\ell+1)}=20,10,6=2\mu_s$.
+\end{proof}
+
+So Theorem~\ref{thm:c} can be restated uniformly: $c=-120\gamma_s\,zA\,\mathcal R(F_0^2\rho)(\tau_0)/(\rho_z\,L(2,\chi))$. At level one $F_0^2\rho=h_1$ satisfies $h_1(-1/\tau)=-\tau^4h_1(\tau)$ on the imaginary axis, and $h_1$ converges for $y>\frac{\sqrt3}2$.
+
+\begin{theorem}[Golyshev--Zagier]\label{thm:l1:L3}
+$L(h_1,3)=62\,\zeta(3)=2\mu_6\,\zeta(3)$.
+\end{theorem}
+
+This is equivalent to the period relation for the Eichler integral of $E_6/\sqrt{E_4}$ proved by Golyshev and Zagier \cite[Section~2.3]{GZ}, by a hypergeometric argument. We give a second proof, in which the two ingredients are visible separately: $62$ is the coefficient of $v^3$ in the Gamma class of the family, and the rest cancels because of where the poles of $\Gamma(1+6s)$ lie.
+
+\begin{proof}
+Put $\mathsf C(x)=\Gamma(1+6x)/(\Gamma(1+3x)\Gamma(1+x)^3)$, so that $C_n=\mathsf C(n)$, let $r_n(v)=\mathsf C(n+v)/\mathsf C(v)$ and $t_1=1/1728$, the value of $t$ at $\tau=i$. Write $Y_k=[v^k]\bigl(t^v\sum_nr_n(v)t^n\bigr)$, so that $Y_0=F_0$ and $Y_1=F_0\log t+F_1$, and let $P(v)=\sum_{n\ge0}r_n(v)\,t_1^{n+v}/(n+v)$ and $A_k=[v^k]P(v)$.
+
+\emph{Reduction to the conifold.} On $\tau=iy$, $y\ge1$, the parameter $t$ decreases from $t_1$ to $0$. By Lemma~\ref{lem:l1:periods}, $h_1\,dq/q=F_0\,dt/t$, and the classical mirror map and Clausen's formula give $-2\pi y=Y_1/F_0$ and $2\pi^2y^2F_0=Y_2$. Since $[v^k]P(v,t)$, with $t$ in place of $t_1$, is a primitive of $Y_k\,dt/t$ that behaves like $(\log t)^{k+1}/(k+1)!$ at $t=0$, integrating $h_1(y^2-1)$ from $1$ to $\infty$ gives $\Lambda(3)=\frac{A_2}{4\pi^3}-\frac{A_0}{2\pi}$; the coefficients of $r_n(v)t_1^n$ are $O(n^{-3/2}\log^kn)$, so the series converge at $t_1$. Hence $L(h_1,3)=4\pi^3\Lambda(3)=A_2-2\pi^2A_0$.
+
+\emph{The Gamma class.} Write $P(v)=T(v)/\mathsf C(v)$, with $T(v)=\sum_{n\ge0}f(n+v)$ and $f(s)=\mathsf C(s)1728^{-s}/s$, and $T(v)=\sum_{k\ge-1}\tau_kv^k$. From $\log\Gamma(1+x)=-\gamma x+\sum_{k\ge2}(-1)^k\zeta(k)x^k/k$,
+\[
+\log\mathsf C(v)=\sum_{k\ge2}\frac{(-1)^k\zeta(k)}k\,(6^k-3^k-3)\,v^k=2\pi^2v^2-62\,\zeta(3)\,v^3+O(v^4).
+\]
+Hence $L(h_1,3)=62\,\zeta(3)+(\tau_2-4\pi^2\tau_0)$.
+
+\emph{The lattice sum.} The function $f$ has a simple pole at $0$ with residue $1$, simple poles at $s=-k/6$ for odd $k$, and triple zeros at the negative integers; by Stirling's formula and the reflection formula, $|f(s)|\le K|s|^{-5/2}$ for $|s|\ge1$ away from the poles (the exponential factors cancel because $1728=6^6/3^3$). So $\Pi(v)=\sum_{n\in\Z}f(n+v)$ is $1$-periodic and meromorphic, has simple poles only at $v\equiv0,\frac16,\frac12,\frac56$, and tends to $0$ as $|\operatorname{Im}v|\to\infty$. By Liouville,
+\[
+\Pi(v)=\pi\cot\pi v+\sum_{a\in\{\frac16,\frac12,\frac56\}}R_a\,\pi\cot\pi(v-a),\qquad 1+R_{1/6}+R_{1/2}+R_{5/6}=0,
+\]
+where $R_a$ is the sum of the residues of $f$ at the poles congruent to $a$. Since $T(v)-\Pi(v)=-\sum_{m\ge1}f(v-m)=O(v^3)$ by the triple zeros, $\tau_0$ and $\tau_2$ are Laurent coefficients of the cotangent sum. The terms at $0$ and $\frac12$ are odd in $v$; for $a=\frac16,\frac56$ the coefficients of $v^0$ and $v^2$ in $\pi\cot\pi(v-a)$ are $-\pi\cot\pi a$ and $-\pi^3\csc^2(\pi a)\cot(\pi a)$, and $\csc^2\frac\pi6=\csc^2\frac{5\pi}6=4$. Hence $\tau_2=4\pi^2\tau_0$.
+\end{proof}
+
+\begin{remark}
+The identities of the proof were checked numerically to $45$ digits (file \texttt{scripts/level1\_conifold.py}): $\tau_0=-7.35743497\ldots$ and $\tau_2-4\pi^2\tau_0=O(10^{-32})$. For $\ell=2,3,4$, Proposition~\ref{prop:l1:uniform} says $L(h_\ell,3)=2\mu_s\zeta(3)$ as well, so in all four families the archimedean constant $L(F_0^2\rho,3)$ is the $\zeta(3)$-term $-[v^3]\sum_i\nu_i\log\Gamma(1+k_iv)$ of the Gamma class, as the $p$-adic constant $\mu_s\sigma_p$ is that of the $p$-adic Gamma factor $H_p$.
+\end{remark}
+
+\begin{proposition}\label{prop:l1:odd}
+Let $U$ be a simply connected open subset of the upper half-plane that contains the imaginary axis, is stable under $\tau\mapsto-1/\tau$, and avoids the $SL_2(\Z)$-orbit of $e^{2\pi i/3}$. Define $\mathcal R(h_1)$ on $U$ by~\eqref{eq:l1:R}, with $L_3=L(h_1,3)$ and the nonconstant part written as an Eichler integral along paths in $U$. Then $\mathcal R(h_1)(-1/\tau)=-\mathcal R(h_1)(\tau)$. In particular $\mathcal R(h_1)(i)=0$.
+\end{proposition}
+
+\begin{proof}
+Put $Q_\tau(w)=(w-\tau)(w-\bar\tau)$, $r=|\tau|^2$ and $\Phi(\tau)=\int_\tau^{i\infty}(h_1-1)Q_\tau\,dw$. On $U$, $h_1(-1/w)=-w^4h_1(w)$ and $Q_{-1/\tau}(-1/w)=Q_\tau(w)/(w^2r)$. Substituting $u=-1/w$ and splitting at $i$ gives
+\[
+r\,\Phi(-1/\tau)+\Phi(\tau)=m_2-(\tau+\bar\tau)m_1+r\,m_0-\int_\tau^i(1+w^{-4})Q_\tau(w)\,dw,
+\]
+where $m_k=i^{k+1}\int_1^\infty(h_1(iu)-1)(u^k-u^{2-k})\,du$; thus $m_1=0$ and $m_0=m_2=-i(\Lambda(3)-\frac23)$. The contribution of $\Lambda(3)$ cancels the transformed $1/y$ terms of~\eqref{eq:l1:R} exactly, because $L_3=4\pi^3\Lambda(3)$. What is left is an identity between elementary functions of $x$ and $y$ (from a primitive of $(1+w^{-4})Q_\tau$), which holds identically.
+\end{proof}
+
+This is the level-one form of the Fricke sign $D_\ell(-1/(\ell\tau))=-D_\ell(\tau)$ used in Section~\ref{sec:global}. Numerically, $\mathcal R(h_1)(-1/\tau_0)=-\mathcal R(h_1)(\tau_0)$ to $10^{-26}$ at all eleven CM points, with the Eichler integral taken along the segment from $-1/\tau_0$ to $i$.
+
+\begin{theorem}\label{thm:l1:closed}
+For each of the eleven series, the tabulated constant satisfies
+\[
+c=-\frac{25}3\,\frac{z\,A\,\mathcal R(h_1)(\tau_0)}{\sqrt{1-z}\;L(2,\chi)} .
+\]
+Equivalently, in all four families, $c=-120\gamma_s\,zA\,\mathcal R(F_0^2\rho)(\tau_0)/(\rho_z\,L(2,\chi))$.
+\end{theorem}
+
+At this point Theorem~\ref{thm:l1:closed} is a numerical statement, verified to $70$ digits for the eleven constants (file \texttt{scripts/level1\_closed\_form.py}; $\tfrac{25}3=120\gamma_6$). It is proved in Section~\ref{sec:l1bloch}, where the values $\mathcal R(h_1)(\tau_0)/L(2,\chi)$ are computed exactly (Table~\ref{tab:l1:values}). The proof of the congruences, Theorem~\ref{thm:l1:cprime} below, uses the right side of Theorem~\ref{thm:l1:closed} as its constant, so the numerical agreement is not used anywhere.
+
+\begin{remark}
+For the level-four family, Sun and Zhou \cite{SunZhou} evaluate Ramanujan-type series with harmonic numbers through Eichler integrals of $E_4$ and Epstein zeta values, which is the series form of the genus identity of Lemma~\ref{lem:genus}. For the level-one family, Zhou \cite{Zhou} observes that there is no automorphic interpretation of the relevant parameter; Proposition~\ref{prop:l1:notmodular} is the precise form of this.
+\end{remark}
+
+\subsection{A family of K3 surfaces}\label{subsec:l1K3}
+Let $\varphi=x+y+z+\frac1{xyz^3}$. Its constant terms are $\mathrm{CT}(\varphi^{6n})=C_n$ and $\mathrm{CT}(\varphi^m)=0$ for $6\nmid m$. The Newton polytope $\Delta$ of $\varphi$, with vertices $e_1,e_2,e_3,(-1,-1,-3)$, is reflexive: its facets lie at lattice distance one from the origin, with normals $(1,1,1)$, $(1,1,-1)$, $(1,-5,1)$, $(-5,1,1)$. Its lattice points are the four vertices, the origin and $(0,0,-1)$; the dual polytope $\Delta^\circ$ has $39$ lattice points, of which $18$ lie in the relative interiors of edges and $16$ in those of facets.
+
+Let $\Sigma$ be the fan over a regular unimodular star triangulation of $\partial\Delta^\circ$; then $\mathbb P_\Sigma$ is a smooth projective toric threefold over $\Z$. Put
+\[
+\mathcal U=\operatorname{Spec}\Z[\tfrac16][\lambda^{\pm1},(\lambda^6-1728)^{-1}],\qquad \mathcal Y=\overline{\{\varphi=\lambda\}}\subset\mathbb P_\Sigma\times\mathcal U .
+\]
+
+\begin{lemma}\label{lem:l1:model}
+$\mathcal Y\to\mathcal U$ is smooth and projective, with K3 fibres. The complement $\mathcal D$ of the torus $\{xyz\ne0\}$ in $\mathcal Y$ is a relative normal crossings divisor with $22$ components, all constant in $\lambda$ and defined over $\Z[\frac16]$: three lines and the genus-one curve $C_F\colon X^2Y+XY^2+1=0$ (the facet curves of $\Delta$), and one $\mathbb P^1$ for each of the $18$ edge-interior lattice points of $\Delta^\circ$.
+\end{lemma}
+
+\begin{proof}
+By Batyrev's transversality argument \cite{Bat94}, which does not depend on the characteristic, it suffices to show that $\varphi-\lambda$ is $\Delta$-regular over every field of characteristic different from $2,3$ and every $\lambda\ne0$ with $\lambda^6\ne1728$. The face polynomials other than $\varphi-\lambda$ do not involve $\lambda$: the six edge polynomials are binomials $x^a+x^b$; three facet polynomials define lines; on the fourth, $X^2Y+XY^2+1$, the partial derivatives vanish together in the torus only if $3X=0$. For $\varphi-\lambda$, a critical point in the torus satisfies $x=y=w$, $z=3w$ with $w=1/(xyz^3)$, hence $27w^6=1$ and $\lambda=\varphi=6w$, so $\lambda^6=6^6/27=1728$. Divisors of $\mathbb P_\Sigma$ attached to facet-interior points of $\Delta^\circ$ miss $\mathcal Y$; those attached to edge-interior points meet each fibre in one rational curve, since every edge of $\Delta$ has lattice length one; those attached to vertices meet it in the facet curves.
+\end{proof}
+
+\begin{lemma}\label{lem:l1:NSgen}
+For every geometric fibre in characteristic zero, the classes of the $22$ boundary components span a sublattice $NS_{\rm gen}$ of rank $19$ of the N\'eron--Severi group, with nondegenerate intersection form. Its orthogonal complement $T$ in $R^2\pi_*$ has rank $3$ and is isomorphic to $\mathbb V$, and $NS_{\rm gen}\otimes\Q$ is the whole N\'eron--Severi group of the very general fibre.
+\end{lemma}
+
+\begin{proof}
+The rank of the span of the toric divisors is $l(\Delta^\circ)-4-\sum l^*(\Gamma^\circ)=39-4-16=19$, the sum running over facets $\Gamma^\circ$ of $\Delta^\circ$. The correction term of the Batyrev--Rohsiepe formula vanishes because every edge of $\Delta$ has no interior lattice points, so this span is the Picard lattice of the generic member \cite{Bat94,Roh}. A sublattice of signature $(1,18)$ is nondegenerate. The periods of the holomorphic $2$-form on $T$ satisfy the irreducible operator $D_0$, so $T\cong\mathbb V$.
+\end{proof}
+
+The $z$-coordinate is an elliptic fibration of each fibre, which is described in Section~\ref{sec:l1curve}; there we also find $NS_{\rm gen}\cong U\oplus A_{17}$ with its index-three overlattice, of discriminant $2$, and $T_{\rm gen}\cong U\oplus\langle2\rangle$.
+
+\subsection{The Doran--Kerr class}\label{subsec:l1DK}
+Doran and Kerr \cite[Theorem~1.7]{DK} show that for a reflexive, tempered Laurent polynomial in three variables whose resolved fibres satisfy mild regularity conditions, the coordinate symbol $\{x,y,z\}$ extends to a family of motivic classes $\Xi\in H^3_{\mathcal M}(\mathcal Y,\Q(3))$. \emph{Tempered} means that the symbols attached to the faces of $\Delta$ vanish in $K$-theory tensored with $\Q$.
+
+\begin{lemma}\label{lem:l1:tempered}
+$\varphi$ is reflexive, $\Delta$-regular and tempered, and the hypotheses of \cite[Theorem~1.7]{DK} hold with base field $\Q$. Hence the Doran--Kerr class $\Xi$ exists, and it is unique modulo classes supported on $\mathcal D$.
+\end{lemma}
+
+\begin{proof}
+Reflexivity and regularity were shown above. The edge symbols have root-of-unity coordinates, and on the three line facets the symbol dies in $K_2$ of a rational function field. On the genus-one facet curve $C_F$, the monomial map $u=X^2Y$, $v=XY^2$ is an isogeny of tori of degree three that maps $C_F$ onto the line $u+v+1=0$, and $\{u,v\}=3\{X,Y\}$; on the line $\{u,-1-u\}$ is torsion by the Steinberg relation. So $\{X,Y\}|_{C_F}$ is torsion. The fibres have no singular points after the toric resolution, the irregularity locus is empty, and the boundary components (Lemma~\ref{lem:l1:model}) are smooth and defined over $\Q$, which is the alternative~(c)(ii) of \cite[Theorem~1.7]{DK}.
+\end{proof}
+
+Let $\Omega=\frac{dx}x\wedge\frac{dy}y\wedge\frac{dz}z$ and let $\omega_\lambda=\lambda\,\Omega/d\varphi$ be the Gelfand--Leray form, the residue class that extends to the holomorphic $2$-form of the fibre.
+
+\begin{proposition}\label{prop:l1:dR}
+\begin{enumerate}
+\item On $\mathcal Y$, $\Omega=\frac{d\lambda}\lambda\wedge\omega_\lambda=-\frac16\frac{dt}t\wedge\omega_\lambda$.
+\item For the vanishing torus $T_\lambda$, suitably oriented, $\int_{T_\lambda}\omega_\lambda=(2\pi i)^2F_0(t)$ for $|\lambda|$ large.
+\item The de Rham realization of $\Xi$ is $-\frac16\,[\omega_\lambda]\otimes\frac{dt}t$, a section of $F^2T_\dR\otimes\Omega^1_{\mathcal U}$; its component along $NS_{\rm gen}$ is zero.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) On $\{\varphi=\lambda\}$ we have $d\varphi=d\lambda$, and $t=\lambda^{-6}$. (2) By the residue theorem, $\frac1{(2\pi i)^3}\int_{|x|=|y|=|z|=1}\Omega/(1-\varphi/\lambda)=\sum_m\mathrm{CT}(\varphi^m)\lambda^{-m}=F_0(t)$, and for $|\lambda|$ large the real torus is homologous to a tube over $T_\lambda$. (3) The de Rham realization of a class in $H^3_{\mathcal M}$ of a threefold lies in $H^0(\Omega^3)$, and restriction to the open torus is injective there. On the torus $\Xi=\{x,y,z\}$, whose realization is $d\log x\wedge d\log y\wedge d\log z=\Omega$ \cite{EV}. Under the Leray filtration this is $\omega_\lambda\otimes d\lambda/\lambda$, which is (1). Since $\omega_\lambda$ has type $(2,0)$, it is orthogonal to $NS$.
+\end{proof}
+
+In the frame $e^K_0=[\omega_\lambda]$, $e^K_i=\nabla_\theta^ie^K_0$ of $T_\dR$, the connection matrix is the matrix $M$ of the level-one column, because the periods of $e^K_0$ are $(2\pi i)^2$ times solutions of $D_0$. Put
+\begin{equation}\label{eq:l1:Xi1}
+\Xi_1=-\tfrac1{20}\,\Xi,\qquad\text{so that}\qquad a_\dR(\Xi_1)=\frac1{120}\,e^K_0\,\frac{dt}t ,
+\end{equation}
+which is~\eqref{eq:l1:adR}.
+
+\begin{lemma}\label{lem:l1:ratcomp}
+The horizontal isomorphism $\Theta\colon e_i\mapsto e^K_i$ from $\Sym^2$ of the model $E_\rho$ (after descent) to $T_\dR$ is, up to a rational scalar, an isomorphism of $\Q$-variations of Hodge structure. It multiplies the cup products by a rational number. At a CM point, the rational $(1,1)$-classes of $T$ form the line spanned by $Be^K_0+Ae^K_1$, and the fibre has Picard number $20$.
+\end{lemma}
+
+\begin{proof}
+The monodromy of $\mathbb V$ is Zariski dense in $SO_3$, so a horizontal isomorphism over $\C$ is unique up to scalar, and an isomorphism of the underlying $\Q$-local systems exists. At the point of maximal unipotent monodromy, both $e_0$ and $e^K_0$ have period $(2\pi i)^2F_0$ over the invariant rational class, so the scalar is rational. The Hodge filtrations are spanned by $e_0$ and by $e_0,e_1$ on both sides, and the horizontal symmetric forms on an irreducible system form a line. By Lemma~\ref{lem:CMline}, transported by $\Theta$, the line of $Be_0+Ae_1$ is a rational $(1,1)$-line; it is algebraic by the Lefschetz $(1,1)$ theorem and unique, since a K3-type Hodge structure of rank three with two rational $(1,1)$-classes would have transcendental rank at most one.
+\end{proof}
+
+\subsection{The extra curve and its character}\label{subsec:l1Z}
+Choose a point $s$ in the intersection of two boundary components, and $19$ boundary components $B_i$ spanning $NS_{\rm gen}$ with Gram matrix $(g_{ij})$ and inverse $(g^{ij})$. The relative version of the transcendental projector of Kahn, Murre and Pedrini \cite{KMP},
+\[
+\pi_T=\Delta_{\mathcal Y/\mathcal U}-[s\times_{\mathcal U}\mathcal Y]-[\mathcal Y\times_{\mathcal U}s]-\sum_{i,j}g^{ij}[B_i\times B_j]\ \in CH^2(\mathcal Y\times_{\mathcal U}\mathcal Y)_\Q,
+\]
+is defined over $\Z[\frac16]$, symmetric, and acts in every realization as the orthogonal projection onto $T$ in degree $2$ and as zero in the other degrees.
+
+The group $\mu_6$ acts on $\mathcal Y$ by $(x,y,z,\lambda)\mapsto(\zeta x,\zeta y,\zeta z,\zeta\lambda)$, freely on the base, and preserves the boundary components and $\pi_T$. Since $\{\zeta x,\zeta y,\zeta z\}-\{x,y,z\}$ is torsion and two completions differ by classes on $\mathcal D$, the class $\pi_T^*\Xi_1$ is $\mu_6$-invariant and descends to the quotient $\mathcal Y'\to\mathcal U_t=\operatorname{Spec}\Z[\frac16][t^{\pm1},(1-1728t)^{-1}]$, a smooth projective family of K3 surfaces. For each series, the fibre $Y_0=\mathcal Y'_{t_0}$ over $t_0=1/j(\tau_0)$ is a K3 surface over $\Q$ with good reduction at every $p>200$.
+
+Let $Z$ span the orthogonal complement of $NS_{\rm gen}$ in $NS(Y_{0,\bar\Q})_\Q$, a line by Lemma~\ref{lem:l1:ratcomp}. The Galois group of $\bar\Q/\Q$ preserves $NS_{\rm gen}$, whose classes are defined over $\Q$, and therefore acts on $\Q Z$ through a character $\epsilon$ of order at most two. Put
+\[
+\beta=\pi_*\bigl(\Xi'_1|_{Y_0}\cdot Z\bigr)\in H^1_{\mathcal M}(H,\Q(2))=K_3^{(2)}(H)_\Q,
+\]
+where $\Xi'_1$ is the descended class $\pi_T^*\Xi_1$ and $H$ is a field of definition of a multiple of $Z$. By the projection formula, the $NS_{\rm gen}$-part of $\Xi_1$ does not contribute to $\beta$.
+
+\begin{proposition}\label{prop:l1:eps}
+$\epsilon=\chi$. Consequently $\lambda_p=\chi(p)p$ in Proposition~\ref{prop:l1:transfer} for every $p$ satisfying the standing assumption, including the primes dividing $B$. One may take $H=\Q(\sqrt{D_\chi})$; then $g(\beta)=\chi(g)\beta$ for $g\in\mathrm{Gal}(H/\Q)$, and there is a rational number $m$ with $\beta=m\,c_H$, where $c_H$ is the cyclotomic element of Section~\ref{sec:global}.
+\end{proposition}
+
+\begin{proof}
+At a prime $p>200$ the fibre has good reduction, and the crystalline cycle class satisfies $F(\mathrm{cl}(Z))=p\,\epsilon(p)\,\mathrm{cl}(Z)$. By Lemma~\ref{lem:l1:ratcomp}, $\mathrm{cl}(Z)$ spans the line of $(B,A,0)$, and by Proposition~\ref{prop:crys} the map $b\mapsto b\Phi\Tt$ is $p^2F^{-1}$ on that line. So $\lambda_p=\epsilon(p)p$, without any condition on $B$. For $p\nmid B$, Proposition~\ref{prop:l1:transfer} gives $\lambda_p=\chi(p)p$. Two quadratic characters that agree at almost all primes are equal. Since $\Q Z$ has character $\chi$, it is fixed by the absolute Galois group of $H=\Q(\sqrt{D_\chi})$, so a multiple of $Z$ is defined over $H$ (Hochschild--Serre), and $g(\beta)=\pi_*(\Xi'_1\cdot g(Z))=\chi(g)\beta$. The $\chi$-part of $K_3^{(2)}(H)_\Q$ has rank one because $\chi$ is odd \cite{Bor}, and it contains $c_H$.
+\end{proof}
+
+This replaces the case-by-case Galois bookkeeping of the complex regulators in Section~\ref{sec:global}: at level one the regulator is needed at one embedding only.
+
+\subsection{Realizations}\label{subsec:l1real}
+\begin{proposition}\label{prop:l1:syn}
+For $p$ satisfying the standing assumption, the syntomic realization of $\Xi'_1$ in $H^1_{\rm syn}(\mathcal U_{t,\Z_p},T(3))$ is represented by the pair $(a_\rig,a_\dR)$ of Section~\ref{sec:eis}, transported by $\Theta$. Its specialization to the CM fibre is represented by $\mathcal Q(\xi_\CM)/120$, as in Lemma~\ref{lem:spec}.
+\end{proposition}
+
+\begin{proof}
+Work with the Frobenius lift $\sigma(t)=t^p$. By the motivic projector $\pi_T$, rigid and filtered de Rham cohomology of $\mathcal Y'$ cut by $\pi_T$ are $T[-2]$, so $H^3_{\rm syn}(\mathcal Y',3)^{\pi_T}=H^1_{\rm syn}(\mathcal U_t,T(3))$ by the Leray spectral sequences for the smooth proper morphism $\mathcal Y'\to\mathcal U_t$ \cite{LS07}, and Besser's rigid syntomic cohomology is functorial for relative correspondences \cite{DM}. Since $F^0(T(3))=0$, the argument of \cite[Proposition~A.16]{BK} applies: a class is a pair $(\mathsf a,\Omega)$ with $\nabla\mathsf a=\Omega-p^{-3}F_\sigma(\sigma^*\Omega)$, and there are no coboundaries. By~\eqref{eq:l1:Xi1}, $\Omega=a_\dR$. The Frobenius structure of $T$ in the frame $e^K$ has matrix $\Phi$: by the uniqueness of Frobenius structures on irreducible equations \cite{Ked10} it is $c\Phi$ for a constant $c$, compatibility with the cup product gives $c^2=1$, and at $t=0$ the entry $\Phi_{00}=1$ is the Frobenius on the class dual to the vanishing torus, a Tate class over $\Q$, so $c=1$. Hence $(a_\rig,a_\dR)$ satisfies the same equation, and Lemma~\ref{lem:nohor}, which concerns $\Phi$ alone, gives $\mathsf a=a_\rig$. The specialization is Lemma~\ref{lem:spec} verbatim.
+\end{proof}
+
+Let $b_Z(v)=\langle v,\mathrm{cl}(Z)\rangle$. By Lemma~\ref{lem:l1:ratcomp}, $\mathrm{cl}_\dR(Z)$ is a rational multiple of $Be^K_0+Ae^K_1$, so $b_Z=\mathsf q\cdot b_\alpha\circ\Theta^{-1}$ for a constant $\mathsf q$. The constant $\mathsf q$ appears on both sides of the global comparison and cancels.
+
+For $\tau$ in the upper half-plane let $v_\tau=\Theta(\omega_{\rm can}\eta_\infty)$ be the real $(1,1)$-vector of the fibre over $\tau$, with $\eta_\infty$ as in Lemma~\ref{lem:dR}.
+
+\begin{proposition}\label{prop:l1:arch}
+The $(1,1)$-component of the real regulator of $\Xi'_1$ at $\tau$ is $-\mathcal R(h_1)(\tau)\,v_\tau$. Hence $\mathrm{reg}_\iota(\beta)=-\mathcal R(h_1)(\tau_0)\,b_Z(v_{\tau_0})$.
+\end{proposition}
+
+\begin{proof}
+Since $F^3T=0$, the normal function of $\Xi'_1$ is a multivalued holomorphic section $\nu$ of $T_\C$ with $\nabla\nu=a_\dR$, and the real regulator $r$ is its projection to $T_{\mathbb R}(2)$, a single-valued real-analytic section. Two such sections with the same $a_\dR$ differ by a single-valued flat real section, which vanishes because $H^0(\mathcal U_t,T)=0$. A candidate is obtained from the Eichler integral: $\nu_c(\tau)=\frac{2\pi i}{120}\int_\tau^{i\infty}(h_1(w)-1)(w-X)^2\,dw$ plus the polynomial primitive of the constant term. It satisfies $\nabla\nu_c=a_\dR$, and the $(1,1)$-component of its real projection is $-(\mathcal R(h_1)-\frac{L_3}{240\pi y})v_\tau$; at level $\ell$ the same recipe applied to $\frac{\ell^2-1}2h_\ell$ reproduces the realization $-D_\ell$ of Lemma~\ref{lem:dR}, by Proposition~\ref{prop:l1:uniform}. So $r$ and $r_c$ differ by the projection of a flat section invariant under $\tau\mapsto\tau+1$, whose $(1,1)$-coefficient is $b/y$ for a real constant $b$. On the $t$-line the local system is $\Sym^2$ of an $SL_2(\Z)$-system twisted by $\det\mathbb W$, which is $-1$ on $\tau\mapsto-1/\tau$ (Proposition~\ref{prop:l1:W}); so the $(1,1)$-coefficient of $r$ is odd under $\tau\mapsto-1/\tau$. By Proposition~\ref{prop:l1:odd}, $\mathcal R(h_1)$ is odd, while $b/y\mapsto b|\tau|^2/y$ is odd only for $b=0$. Since $\mathrm{cl}(Z)$ has type $(1,1)$, only this component pairs with it.
+\end{proof}
+
+\begin{lemma}\label{lem:l1:nonvan}
+$\mathcal R(h_1)(\tau_0)>0$ at all eleven CM points. Hence $\beta\ne0$.
+\end{lemma}
+
+\begin{proof}
+The coefficients of $h_1$ are bounded in absolute value by those of $(1+504\sum\sigma_5(k)x^k)(1-240\sum\sigma_3(k)x^k)^{-1/2}$, which has nonnegative coefficients and is less than $8.2$ at $x=0.0035$. So the tail of~\eqref{eq:l1:R} after $90$ terms is below $10^{-105}$ at every $\tau_0$, and the truncated sums range from $0.1186\ldots$ ($|D|=7$) to $4.4532\ldots$ ($|D|=163$) (file \texttt{scripts/check\_level1\_final.py}).
+\end{proof}
+
+\subsection{The congruences with a closed-form constant}
+\begin{theorem}\label{thm:l1:cprime}
+For each of the eleven level-one series put
+\[
+c'=-\frac{25}{3}\,\frac{z\,A\,\mathcal R(h_1)(\tau_0)}{\sqrt{1-z}\;L(2,\chi)} .
+\]
+Then $c'$ is a nonzero rational number, and there is a sign $\varepsilon=\pm1$, independent of the series and of $p$, such that for every prime $p>200$ not dividing the denominator of $c'$,
+\[
+S_p\equiv B\,\chi(p)\,p+\varepsilon\,c'\,p^3L(3-p,\chi)\pmod{p^4}.
+\]
+\end{theorem}
+
+\begin{proof}
+By Proposition~\ref{prop:l1:transfer} and Proposition~\ref{prop:l1:eps}, the congruence is equivalent to the level-one form of~\eqref{eq:target}. We compute $b_Z$ of the syntomic realization of $\Xi'_1$ at the CM fibre in two ways, as in the proof of Theorem~\ref{thm:main}. By Proposition~\ref{prop:l1:syn} and~\eqref{eq:bQ}, it is $\mathsf q\cdot\frac{2\kappa\rho_z}{120A}\cdot\mathcal D_{3,p}/a(t)$ modulo $p$. By compatibility of the syntomic regulator with pushforward \cite{DM} it is $(1-p^{-2}\Fr)\mathrm{reg}_p(\beta)$, and by Proposition~\ref{prop:l1:eps} and Proposition~\ref{prop:endpoint} this is $\varepsilon\,m\cdot\frac12G(\chi)L(3-p,\chi)$ modulo $p$. On the archimedean side, Proposition~\ref{prop:l1:arch} gives $m\cdot\frac12G(\chi)L(2,\chi)=\mathrm{reg}_\iota(\beta)=-\mathcal R(h_1)(\tau_0)\,b_Z(v_{\tau_0})=\mathsf q\cdot2\kappa\,\mathcal R(h_1)(\tau_0)$, using $b_\alpha(\omega_{\rm can}\eta_\infty)=-2\kappa$ from Section~\ref{sec:global}. Eliminating $m$ and $\mathsf q$ gives
+\[
+\frac{\mathcal D_{3,p}}{a(t)}=\varepsilon\cdot120\,\frac{A\,\mathcal R(h_1)(\tau_0)}{\rho_z\,L(2,\chi)}\,L(3-p,\chi)\qquad\text{in }\F_p,
+\]
+which is~\eqref{eq:target} with $\Lambda_\ell D_\ell(\tau_0)$ replaced by $120\,\mathcal R(h_1)(\tau_0)$; by Proposition~\ref{prop:l1:transfer} it is the asserted congruence. Here $m=4\kappa\mathcal R(h_1)(\tau_0)/(G(\chi)L(2,\chi))$ is rational, and $\kappa/G(\chi)$ is a rational multiple of $\sqrt{D_{\rm real}}=\sqrt{1-z}\cdot(\text{rational})$, so $c'\in\Q$; it is nonzero by Lemma~\ref{lem:l1:nonvan}. The argument needs $m$ to be $p$-integral, which holds when $p\nmid\mathrm{den}(c')$.
+\end{proof}
+
+The proof uses several published results whose application here has not been checked line by line; they are collected in Remark~\ref{rem:l1:inputs}. Two things remain: the sign $\varepsilon$, and the identification of $c'$ with the tabulated rational number $c$. Both follow from an exact evaluation of $\beta$. Since $Z$ is a curve on a K3 surface, if it is a rational curve then $\beta=\pi_*(\Xi_1|_Z)$ is an explicit element of the Bloch group of a number field, built from cross-ratios of the points where $Z$ meets the boundary. Section~\ref{sec:l1curve} finds $Z$ explicitly for all eleven series, Section~\ref{sec:l1tame} bounds the tame kernels needed to control denominators, and Section~\ref{sec:l1bloch} carries out the evaluation.
