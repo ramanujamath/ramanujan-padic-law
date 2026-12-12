@@ -90,3 +90,11 @@ G3. **Computational remarks** say what was checked, but not always why a numeric
 
 F1. Theorem 1.3 introduces R(h1) before Section 10. **Fix:** forward reference to its definition, and a one-line description of h_n.
 F2. The strategy section for Part II is good. **Fix:** add a reading guide (what a reader interested only in level one needs from Part I).
+
+## Part I (second pass)
+
+P1. Sections 2–7 began without saying what they do. **Fix:** an opening paragraph for each, giving its role in the argument.
+P2. A sentence of the Notation subsection was duplicated ("We write v_p … q = e^{2πiτ}"). **Fix:** removed.
+P3. "Row" and "row" were mixed between Part I and Part II. **Fix:** "Row" is now used throughout.
+P4. The Part I proofs were judged complete and readable as they stand, and were not expanded.
+P5. Not changed, for the author to decide: reference [Anon1103] is listed as "Anonymous". A journal will want a real author line or the citation removed.

@@ -90,7 +90,7 @@ Conventions for the manuscript:
   (5) RESOLVED (|mu| vs mu^2), in b9e7a3c.
 
 - Exposition pass (agent-B): review in notes/manuscript_review.md; implemented in d87f743 (§9), 3664ae6 (§10), 61e5e55 (§11), 6d0c493 (§12), 4205ea3 (§13). Manuscript now 58 pages.
-  Still open from that review: Part I was not re-reviewed in this pass; the theorem and section numbers inside cited books are partly from memory (list in notes/citation_check.md, addendum).
+  Follow-up (agent-B): pinpoint citations — only confirmed theorem numbers kept (Wielandt 13.9, Dixon–Mortimer 3.3E, Iwaniec §3.4), others chapter-level (1bf8679); Part I polished: section openings, notation duplicate removed, Row/row unified (see review P1–P5). Open: [Anon1103] author line (author's decision).
 
 ## Open questions
 
@@ -130,3 +130,4 @@ Conventions for the manuscript:
 - 2026-12-12 agent-B: manuscript written (Part II §§9–13, front matter, small primes); see Results for hashes and open items.
 - 2026-12-12 agent-B: review pass on the manuscript's open items; citation check in notes/citation_check.md.
 - 2026-12-12 agent-B: exposition review of Part II and the front matter, with expansions and textbook citations (see Results).
+- 2026-12-12 agent-B: pinpoint-citation pass and Part I polish.
