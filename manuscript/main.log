@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.3)  12 DEC 2026 17:31
 entering extended mode
 **main
 (./main.tex
@@ -597,41 +597,53 @@ Underfull \hbox (badness 2426) in paragraph at lines 4--5
 e bound in-volves the or-der
  []
 
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 11.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 11.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 11.
+
 [45] [46]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 58.
+(hyperref)                removing `math shift' on input line 79.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@ifnextchar' on input line 58.
+(hyperref)                removing `\@ifnextchar' on input line 79.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 58.
+(hyperref)                removing `math shift' on input line 79.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 67.
+(hyperref)                removing `math shift' on input line 88.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\@ifnextchar' on input line 67.
+(hyperref)                removing `\@ifnextchar' on input line 88.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 67.
+(hyperref)                removing `math shift' on input line 88.
 
-) (./level1_bloch.tex
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 2.
-
+[47]) (./level1_bloch.tex
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 2.
 
-[47] [48] [49] [50]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 2.
+
+[48] [49] [50] [51]
 Underfull \hbox (badness 1675) in paragraph at lines 138--139
 []\OT1/cmr/m/it/10.95 The con-stants. \OT1/cmr/m/n/10.95 Com-bin-ing [] with th
 e value of $\OML/cmm/m/it/10.95 r[]$ \OT1/cmr/m/n/10.95 gives $\OMS/cmsy/m/n/10
@@ -648,14 +660,14 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 151.
 
-[51] [52] [53])
+[52] [53]) [54]
 Underfull \hbox (badness 1226) in paragraph at lines 966--967
 []\OT1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \OT1
 /cmr/m/it/9 Al-ge-bra Num-ber The-ory \OT1/cmr/bx/n/9 20 \OT1/cmr/m/n/9 (2026),
  1727--1768;
  []
 
-[54]
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [55]
@@ -668,16 +680,16 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 5958820A733BE99F78BD81C58E0AE2A0;15295.
+(rerunfilecheck)             Checksum: 916C701FC86A35123CAA9831F42E62DE;15474.
  ) 
 Here is how much of TeX's memory you used:
- 12142 strings out of 476106
- 181002 string characters out of 5793933
+ 12147 strings out of 476106
+ 181066 string characters out of 5793933
  1964975 words of memory out of 5000000
- 33459 multiletter control sequences out of 15000+600000
+ 33462 multiletter control sequences out of 15000+600000
  574222 words of font info for 97 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,12n,79p,1640b,680s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,1640b,676s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/share/texl
@@ -707,10 +719,10 @@ texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texlive/tex
 mf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on main.pdf (57 pages, 813435 bytes).
+Output written on main.pdf (57 pages, 818504 bytes).
 PDF statistics:
- 1715 PDF objects out of 1728 (max. 8388607)
- 1578 compressed objects within 16 object streams
- 366 named destinations out of 1000 (max. 500000)
- 577 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1728 PDF objects out of 1728 (max. 8388607)
+ 1591 compressed objects within 16 object streams
+ 368 named destinations out of 1000 (max. 500000)
+ 585 words of extra memory for PDF output out of 10000 (max. 10000000)
 
