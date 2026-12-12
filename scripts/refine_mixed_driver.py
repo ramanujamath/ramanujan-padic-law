@@ -10,7 +10,7 @@ t_end = time.time() + (float(sys.argv[1]) if len(sys.argv) > 1 else 6800)
 log = open('/root/refmix.log', 'a')
 while time.time() < t_end:
     did = False
-    for fn in sorted(glob.glob('/root/dmix_*.txt'), key=os.path.getmtime):
+    for fn in sorted(glob.glob(os.environ.get('GLOB', '/root/dmix_*.txt')), key=os.path.getmtime):
         m = re.match(r'.*dmix_e(\d)_(\d+)_(\d+)_(\d+)_m(-?1)\.txt', fn)
         if not m: continue
         e, g1, g2, g3, ms = m.groups()
