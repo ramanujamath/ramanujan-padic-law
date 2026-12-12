@@ -1,0 +1,11 @@
+D=10005 CF=1873334 ideals=139783 NS=250000000
+generators x_p done
+small elements: 188630 up to norm 6000000
+removed 10, now N=1495729 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=0  times first=0.0 table=0.0 T2=0.0 hardT1=0.0
+removed 20, now N=1104601 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=0  times first=0.0 table=0.0 T2=0.0 hardT1=0.0
+removed 30, now N=935089 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=0  times first=0.0 table=0.0 T2=0.0 hardT1=0.0
+removed 40, now N=657721 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=102  times first=0.0 table=0.0 T2=0.0 hardT1=0.0
+removed 50, now N=452929 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=360  times first=0.0 table=0.0 T2=0.0 hardT1=0.0
+removed 60, now N=344569 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=881  times first=0.0 table=0.0 T2=0.0 hardT1=0.0
+removed 70, now N=218089 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=1767  times first=0.0 table=0.0 T2=0.0 hardT1=0.0
+removed 80, now N=113569 fails=0  T1 auto/fac/fb=0/0/0 T2fac=0 T2rep=0 factor calls=3164  times first=0.0 table=0.0 T2=0.0 hardT1=0.0

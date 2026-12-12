@@ -1,0 +1,8 @@
+D=10005 CF=1873334 ideals=139783 NS=250000000
+generators x_p done
+small elements: 188630 up to norm 6000000
+removed 2000, now N=1844923 fails=0  T1 auto/fac/fb=272239907/5038703/305390 T2fac=1680817913 T2rep=45560 factor calls=4800058  times first=60.9 table=160.9 T2=67.3 hardT1=8.2
+removed 4000, now N=1815259 fails=0  T1 auto/fac/fb=540464881/10091346/611773 T2fac=3333054385 T2rep=57296 factor calls=8973508  times first=123.6 table=321.5 T2=116.7 hardT1=16.5
+removed 6000, now N=1786753 fails=0  T1 auto/fac/fb=804682161/15149597/920242 T2fac=4947786627 T2rep=67132 factor calls=13131133  times first=213.1 table=541.9 T2=181.9 hardT1=28.1
+removed 8000, now N=1758997 fails=0  T1 auto/fac/fb=1064907162/20199459/1229379 T2fac=6499022981 T2rep=78965 factor calls=17335040  times first=276.4 table=707.0 T2=231.3 hardT1=36.4
+removed 10000, now N=1729709 fails=2  T1 auto/fac/fb=1321149803/25232830/1538242 T2fac=8117920493 T2rep=121738 factor calls=22093832  times first=332.8 table=856.2 T2=291.3 hardT1=44.0

@@ -1,0 +1,1073 @@
+{
+ "d": 10005,
+ "Q1": 1802,
+ "start": [
+  [
+   2,
+   0,
+   3
+  ],
+  [
+   3,
+   0,
+   3
+  ],
+  [
+   5,
+   0,
+   3
+  ],
+  [
+   7,
+   0,
+   2
+  ],
+  [
+   11,
+   4,
+   1
+  ],
+  [
+   11,
+   7,
+   1
+  ],
+  [
+   13,
+   0,
+   2
+  ],
+  [
+   17,
+   5,
+   1
+  ],
+  [
+   17,
+   12,
+   1
+  ],
+  [
+   19,
+   0,
+   2
+  ],
+  [
+   23,
+   0,
+   3
+  ],
+  [
+   29,
+   0,
+   3
+  ],
+  [
+   31,
+   15,
+   1
+  ],
+  [
+   31,
+   16,
+   1
+  ],
+  [
+   37,
+   0,
+   2
+  ],
+  [
+   41,
+   9,
+   1
+  ],
+  [
+   41,
+   32,
+   1
+  ],
+  [
+   43,
+   10,
+   1
+  ],
+  [
+   43,
+   33,
+   1
+  ],
+  [
+   47,
+   10,
+   1
+  ],
+  [
+   47,
+   37,
+   1
+  ],
+  [
+   59,
+   5,
+   1
+  ],
+  [
+   59,
+   54,
+   1
+  ],
+  [
+   61,
+   11,
+   1
+  ],
+  [
+   61,
+   50,
+   1
+  ],
+  [
+   71,
+   19,
+   1
+  ],
+  [
+   71,
+   52,
+   1
+  ],
+  [
+   73,
+   19,
+   1
+  ],
+  [
+   73,
+   54,
+   1
+  ],
+  [
+   83,
+   11,
+   1
+  ],
+  [
+   83,
+   72,
+   1
+  ],
+  [
+   101,
+   14,
+   1
+  ],
+  [
+   101,
+   87,
+   1
+  ],
+  [
+   107,
+   38,
+   1
+  ],
+  [
+   107,
+   69,
+   1
+  ],
+  [
+   113,
+   74,
+   1
+  ],
+  [
+   137,
+   74,
+   1
+  ],
+  [
+   149,
+   96,
+   1
+  ],
+  [
+   173,
+   95,
+   1
+  ],
+  [
+   179,
+   127,
+   1
+  ],
+  [
+   191,
+   140,
+   1
+  ],
+  [
+   193,
+   113,
+   1
+  ],
+  [
+   197,
+   150,
+   1
+  ],
+  [
+   199,
+   187,
+   1
+  ],
+  [
+   211,
+   171,
+   1
+  ],
+  [
+   223,
+   132,
+   1
+  ],
+  [
+   227,
+   133,
+   1
+  ],
+  [
+   229,
+   206,
+   1
+  ],
+  [
+   233,
+   125,
+   1
+  ],
+  [
+   239,
+   175,
+   1
+  ],
+  [
+   251,
+   170,
+   1
+  ],
+  [
+   257,
+   180,
+   1
+  ],
+  [
+   271,
+   201,
+   1
+  ],
+  [
+   281,
+   162,
+   1
+  ],
+  [
+   313,
+   295,
+   1
+  ],
+  [
+   331,
+   315,
+   1
+  ],
+  [
+   353,
+   244,
+   1
+  ],
+  [
+   401,
+   356,
+   1
+  ],
+  [
+   449,
+   261,
+   1
+  ],
+  [
+   457,
+   450,
+   1
+  ],
+  [
+   521,
+   446,
+   1
+  ],
+  [
+   571,
+   474,
+   1
+  ],
+  [
+   577,
+   336,
+   1
+  ],
+  [
+   617,
+   595,
+   1
+  ],
+  [
+   631,
+   524,
+   1
+  ],
+  [
+   727,
+   697,
+   1
+  ],
+  [
+   911,
+   907,
+   1
+  ],
+  [
+   919,
+   727,
+   1
+  ],
+  [
+   1801,
+   1485,
+   1
+  ]
+ ],
+ "log": [
+  {
+   "npass": 1,
+   "p": 1801,
+   "r": 1485,
+   "type": 1,
+   "norm": 1801,
+   "removed": true,
+   "info": "index 57600 target 57600 rows 15457 rank 68",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 37,
+   "r": 0,
+   "type": 2,
+   "norm": 1369,
+   "removed": true,
+   "info": "index 43776 target 43776 rows 42256 rank 67",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 919,
+   "r": 727,
+   "type": 1,
+   "norm": 919,
+   "removed": true,
+   "info": "index 29376 target 29376 rows 23550 rank 66",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 911,
+   "r": 907,
+   "type": 1,
+   "norm": 911,
+   "removed": true,
+   "info": "index 29120 target 29120 rows 24211 rank 65",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 727,
+   "r": 697,
+   "type": 1,
+   "norm": 727,
+   "removed": true,
+   "info": "index 23232 target 23232 rows 26628 rank 64",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 631,
+   "r": 524,
+   "type": 1,
+   "norm": 631,
+   "removed": true,
+   "info": "index 20160 target 20160 rows 31366 rank 63",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 617,
+   "r": 595,
+   "type": 1,
+   "norm": 617,
+   "removed": true,
+   "info": "index 19712 target 19712 rows 32850 rank 62",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 577,
+   "r": 336,
+   "type": 1,
+   "norm": 577,
+   "removed": true,
+   "info": "index 18432 target 18432 rows 31323 rank 61",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 571,
+   "r": 474,
+   "type": 1,
+   "norm": 571,
+   "removed": true,
+   "info": "index 18240 target 18240 rows 29155 rank 60",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 521,
+   "r": 446,
+   "type": 1,
+   "norm": 521,
+   "removed": true,
+   "info": "index 16640 target 16640 rows 30233 rank 59",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 457,
+   "r": 450,
+   "type": 1,
+   "norm": 457,
+   "removed": true,
+   "info": "index 14592 target 14592 rows 33568 rank 58",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 449,
+   "r": 261,
+   "type": 1,
+   "norm": 449,
+   "removed": true,
+   "info": "index 14336 target 14336 rows 36187 rank 57",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 401,
+   "r": 356,
+   "type": 1,
+   "norm": 401,
+   "removed": true,
+   "info": "index 12800 target 12800 rows 34067 rank 56",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 19,
+   "r": 0,
+   "type": 2,
+   "norm": 361,
+   "removed": true,
+   "info": "index 11520 target 11520 rows 54411 rank 55",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 353,
+   "r": 244,
+   "type": 1,
+   "norm": 353,
+   "removed": true,
+   "info": "index 11264 target 11264 rows 39912 rank 54",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 331,
+   "r": 315,
+   "type": 1,
+   "norm": 331,
+   "removed": true,
+   "info": "index 10560 target 10560 rows 40919 rank 53",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 313,
+   "r": 295,
+   "type": 1,
+   "norm": 313,
+   "removed": true,
+   "info": "index 9984 target 9984 rows 38810 rank 52",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 281,
+   "r": 162,
+   "type": 1,
+   "norm": 281,
+   "removed": true,
+   "info": "index 8960 target 8960 rows 45966 rank 51",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 271,
+   "r": 201,
+   "type": 1,
+   "norm": 271,
+   "removed": true,
+   "info": "index 8640 target 8640 rows 42491 rank 50",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 257,
+   "r": 180,
+   "type": 1,
+   "norm": 257,
+   "removed": true,
+   "info": "index 8192 target 8192 rows 41170 rank 49",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 251,
+   "r": 170,
+   "type": 1,
+   "norm": 251,
+   "removed": true,
+   "info": "index 8000 target 8000 rows 39185 rank 48",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 239,
+   "r": 175,
+   "type": 1,
+   "norm": 239,
+   "removed": true,
+   "info": "index 7616 target 7616 rows 43631 rank 47",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 233,
+   "r": 125,
+   "type": 1,
+   "norm": 233,
+   "removed": true,
+   "info": "index 7424 target 7424 rows 39236 rank 46",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 229,
+   "r": 206,
+   "type": 1,
+   "norm": 229,
+   "removed": true,
+   "info": "index 7296 target 7296 rows 42267 rank 45",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 227,
+   "r": 133,
+   "type": 1,
+   "norm": 227,
+   "removed": true,
+   "info": "index 7232 target 7232 rows 43111 rank 44",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 223,
+   "r": 132,
+   "type": 1,
+   "norm": 223,
+   "removed": true,
+   "info": "index 7104 target 7104 rows 36963 rank 43",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 211,
+   "r": 171,
+   "type": 1,
+   "norm": 211,
+   "removed": true,
+   "info": "index 6720 target 6720 rows 34779 rank 42",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 199,
+   "r": 187,
+   "type": 1,
+   "norm": 199,
+   "removed": true,
+   "info": "index 6336 target 6336 rows 36024 rank 41",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 197,
+   "r": 150,
+   "type": 1,
+   "norm": 197,
+   "removed": true,
+   "info": "index 6272 target 6272 rows 31193 rank 40",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 193,
+   "r": 113,
+   "type": 1,
+   "norm": 193,
+   "removed": true,
+   "info": "index 6144 target 6144 rows 35547 rank 39",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 191,
+   "r": 140,
+   "type": 1,
+   "norm": 191,
+   "removed": true,
+   "info": "index 6080 target 6080 rows 28388 rank 38",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 179,
+   "r": 127,
+   "type": 1,
+   "norm": 179,
+   "removed": true,
+   "info": "index 5696 target 5696 rows 32917 rank 37",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 173,
+   "r": 95,
+   "type": 1,
+   "norm": 173,
+   "removed": true,
+   "info": "index 5504 target 5504 rows 26967 rank 36",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 13,
+   "r": 0,
+   "type": 2,
+   "norm": 169,
+   "removed": true,
+   "info": "index 5376 target 5376 rows 32903 rank 35",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 149,
+   "r": 96,
+   "type": 1,
+   "norm": 149,
+   "removed": true,
+   "info": "index 4736 target 4736 rows 29718 rank 34",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 137,
+   "r": 74,
+   "type": 1,
+   "norm": 137,
+   "removed": true,
+   "info": "index 4352 target 4352 rows 28675 rank 33",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 113,
+   "r": 74,
+   "type": 1,
+   "norm": 113,
+   "removed": true,
+   "info": "index 3584 target 3584 rows 27583 rank 32",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 107,
+   "r": 38,
+   "type": 1,
+   "norm": 107,
+   "removed": true,
+   "info": "index 3392 target 3392 rows 29594 rank 31",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 107,
+   "r": 69,
+   "type": 1,
+   "norm": 107,
+   "removed": true,
+   "info": "index 3392 target 3392 rows 23066 rank 30",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 101,
+   "r": 14,
+   "type": 1,
+   "norm": 101,
+   "removed": true,
+   "info": "index 3200 target 3200 rows 24582 rank 29",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 101,
+   "r": 87,
+   "type": 1,
+   "norm": 101,
+   "removed": true,
+   "info": "index 3200 target 3200 rows 18275 rank 28",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 83,
+   "r": 11,
+   "type": 1,
+   "norm": 83,
+   "removed": true,
+   "info": "index 2624 target 2624 rows 23186 rank 27",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 83,
+   "r": 72,
+   "type": 1,
+   "norm": 83,
+   "removed": true,
+   "info": "index 2624 target 2624 rows 17209 rank 26",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 73,
+   "r": 19,
+   "type": 1,
+   "norm": 73,
+   "removed": true,
+   "info": "index 2304 target 2304 rows 20575 rank 25",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 73,
+   "r": 54,
+   "type": 1,
+   "norm": 73,
+   "removed": true,
+   "info": "index 2304 target 2304 rows 14019 rank 24",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 71,
+   "r": 19,
+   "type": 1,
+   "norm": 71,
+   "removed": true,
+   "info": "index 2240 target 2240 rows 15440 rank 23",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 71,
+   "r": 52,
+   "type": 1,
+   "norm": 71,
+   "removed": true,
+   "info": "index 2240 target 2240 rows 9212 rank 22",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 61,
+   "r": 11,
+   "type": 1,
+   "norm": 61,
+   "removed": true,
+   "info": "index 1920 target 1920 rows 12810 rank 21",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 61,
+   "r": 50,
+   "type": 1,
+   "norm": 61,
+   "removed": true,
+   "info": "index 1920 target 1920 rows 6694 rank 20",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 59,
+   "r": 5,
+   "type": 1,
+   "norm": 59,
+   "removed": true,
+   "info": "index 1856 target 1856 rows 9678 rank 19",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 59,
+   "r": 54,
+   "type": 1,
+   "norm": 59,
+   "removed": true,
+   "info": "index 1856 target 1856 rows 4013 rank 18",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 7,
+   "r": 0,
+   "type": 2,
+   "norm": 49,
+   "removed": true,
+   "info": "index 1536 target 1536 rows 6862 rank 17",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 47,
+   "r": 10,
+   "type": 1,
+   "norm": 47,
+   "removed": true,
+   "info": "index 1472 target 1472 rows 6839 rank 16",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 47,
+   "r": 37,
+   "type": 1,
+   "norm": 47,
+   "removed": true,
+   "info": "index 1472 target 1472 rows 2979 rank 15",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 43,
+   "r": 10,
+   "type": 1,
+   "norm": 43,
+   "removed": true,
+   "info": "index 1344 target 1344 rows 3696 rank 14",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 43,
+   "r": 33,
+   "type": 1,
+   "norm": 43,
+   "removed": true,
+   "info": "index 1344 target 1344 rows 1005 rank 13",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 41,
+   "r": 9,
+   "type": 1,
+   "norm": 41,
+   "removed": true,
+   "info": "index 1280 target 1280 rows 2495 rank 12",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 41,
+   "r": 32,
+   "type": 1,
+   "norm": 41,
+   "removed": true,
+   "info": "index 1280 target 1280 rows 423 rank 11",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 31,
+   "r": 15,
+   "type": 1,
+   "norm": 31,
+   "removed": true,
+   "info": "index 960 target 960 rows 2111 rank 10",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 31,
+   "r": 16,
+   "type": 1,
+   "norm": 31,
+   "removed": true,
+   "info": "index 960 target 960 rows 146 rank 9",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 17,
+   "r": 5,
+   "type": 1,
+   "norm": 17,
+   "removed": true,
+   "info": "index 512 target 512 rows 2003 rank 8",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 17,
+   "r": 12,
+   "type": 1,
+   "norm": 17,
+   "removed": false,
+   "info": "rank 3 < 7 mod P (29 rows)",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 11,
+   "r": 4,
+   "type": 1,
+   "norm": 11,
+   "removed": false,
+   "info": "rank 6 < 7 mod P (1358 rows)",
+   "B": 3000000
+  },
+  {
+   "npass": 1,
+   "p": 11,
+   "r": 7,
+   "type": 1,
+   "norm": 11,
+   "removed": false,
+   "info": "rank 6 < 7 mod P (1364 rows)",
+   "B": 3000000
+  },
+  {
+   "npass": 2,
+   "p": 17,
+   "r": 12,
+   "type": 1,
+   "norm": 17,
+   "removed": false,
+   "info": "rank 3 < 7 mod P (29 rows)",
+   "B": 3000000
+  },
+  {
+   "npass": 2,
+   "p": 11,
+   "r": 4,
+   "type": 1,
+   "norm": 11,
+   "removed": false,
+   "info": "rank 6 < 7 mod P (1358 rows)",
+   "B": 3000000
+  },
+  {
+   "npass": 2,
+   "p": 11,
+   "r": 7,
+   "type": 1,
+   "norm": 11,
+   "removed": false,
+   "info": "rank 6 < 7 mod P (1364 rows)",
+   "B": 3000000
+  }
+ ],
+ "final": [
+  [
+   2,
+   0,
+   3,
+   2
+  ],
+  [
+   3,
+   0,
+   3,
+   3
+  ],
+  [
+   5,
+   0,
+   3,
+   5
+  ],
+  [
+   11,
+   4,
+   1,
+   11
+  ],
+  [
+   11,
+   7,
+   1,
+   11
+  ],
+  [
+   17,
+   12,
+   1,
+   17
+  ],
+  [
+   23,
+   0,
+   3,
+   23
+  ],
+  [
+   29,
+   0,
+   3,
+   29
+  ]
+ ]
+}

@@ -1,0 +1,6 @@
+KEEP ideal 97 p=311 r=0 N=96721 type=2 first=0 (T2 h)
+KEEP ideal 93 p=283 r=0 N=80089 type=2 first=0 (T2 h)
+KEEP ideal 90 p=277 r=0 N=76729 type=2 first=0 (T2 h)
+KEEP ideal 80 p=241 r=0 N=58081 type=2 first=0 (T2 h)
+DONE removed=83 kept_failures=4 remaining=5196 (all ideals of norm < 50000 remain)
+FAILED:

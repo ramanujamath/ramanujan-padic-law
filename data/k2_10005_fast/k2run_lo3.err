@@ -1,0 +1,4 @@
+D=10005 CF=1873334 ideals=139783 NS=250000000
+generators x_p done
+small elements: 188630 up to norm 6000000
+removed 2000, now N=1080941 fails=0  T1 auto/fac/fb=164675092/5030107/346941 T2fac=986758198 T2rep=61345 factor calls=5313402  times first=41.1 table=97.6 T2=51.6 hardT1=6.4
