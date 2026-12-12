@@ -35,23 +35,23 @@
 
 \begin{document}
 
-\title[Ramanujan's rational series for $1/\pi$ modulo $p^4$]{Ramanujan's rational series for $1/\pi$ modulo fourth powers of primes}
+\title[Rational Ramanujan series for $1/\pi$ modulo $p^4$]{Rational Ramanujan series for $1/\pi$ modulo fourth powers of primes}
 \author{Sumit Kumar Jha}
 \address{Plot No.~78, Jal Shakti Vihar, Phi II, Greater Noida, U.P.~201310, India}
 \email{sumitkumarjha75@gmail.com}
-\subjclass[2020]{Primary 11A07; Secondary 11F33, 11G15, 11G55, 33C20}
-\keywords{Supercongruence, Ramanujan series, complex multiplication, Frobenius structure, Eisenstein class, syntomic regulator, Epstein zeta function}
+\subjclass[2020]{Primary 11A07; Secondary 11F33, 11G15, 11G55, 14J28, 19F27, 33C20}
+\keywords{Supercongruence, Ramanujan series, complex multiplication, Frobenius structure, Eisenstein class, syntomic regulator, Epstein zeta function, K3 surface, Bloch group, tame kernel}
 
 \begin{abstract}
-Ramanujan's rational series for $1/\pi$ belong to three hypergeometric families of the form
+Ramanujan's rational series for $1/\pi$ and the series of the Chudnovskys belong to four hypergeometric families
 \[
-\sum_{n\ge0}(An+B)\,a_n^{(s)}z^n=\frac{C\sqrt d}{\pi},
+\sum_{n\ge0}(An+B)\,a_n^{(s)}z^n=\frac{C\sqrt d}{\pi},\qquad a_n^{(s)}=\frac{(\frac12)_n(\frac1s)_n(1-\frac1s)_n}{n!^3},\quad s\in\{2,3,4,6\}.
 \]
-where $a_n^{(s)}=(\frac12)_n(\frac1s)_n(1-\frac1s)_n/n!^3$ and $s\in\{2,3,4\}$. For each of the $21$ such series with rational $z$, and for every prime $p\ge5$ not dividing the denominator of $z$, we prove that the truncation $S_p$ at $n=p-1$ satisfies
+For each of the $32$ such series with rational $z$, and for every prime $p\ge5$ not dividing the denominators of $z$ and $c$, we prove that the truncation $S_p$ at $n=p-1$ satisfies
 \[
 S_p\equiv B\,\chi(p)\,p+c\,p^3L(3-p,\chi)\pmod{p^4},
 \]
-where $\chi$ is the odd quadratic character attached to $\sqrt d$ and $c$ is an explicit rational number. The constant $c$ is the value at the CM point of a difference of real-analytic Eisenstein series of weight four, divided by $L(2,\chi)$; a genus identity for Epstein zeta functions shows that it is rational. The cases include Zhao's conjecture for Ramanujan's series $26390n+1103$. The proof is uniform in the three families and treats ordinary and supersingular primes alike. It combines Dwork's Frobenius structure on the symmetric-square equation, complex multiplication, the syntomic realization of a motivic Eisenstein class, Borel's theorem on $K_3$ of number fields, and the syntomic regulator of cyclotomic elements.
+where $\chi$ is the odd quadratic character attached to $\sqrt d$ and $c$ is an explicit rational number. For $s=2,3,4$ the constant $c$ is the value at the CM point of a difference of real-analytic Eisenstein series of weight four, divided by $L(2,\chi)$, and the proof combines Dwork's Frobenius structure, complex multiplication, the syntomic realization of a motivic Eisenstein class, Borel's theorem and the syntomic regulator of cyclotomic elements. The cases include Zhao's conjecture for Ramanujan's series $26390n+1103$. For the eleven series with $s=6$, Chudnovsky's included, there is no Eisenstein class on a modular curve: the constant is the CM value of a real-analytic Eichler integral of $E_6/\sqrt{E_4}$. There we use instead a Doran--Kerr symbol on a family of K3 surfaces, paired with a rational curve on the CM fibre. We find these curves explicitly, the largest of degree $41$ for the discriminant $-163$, evaluate their classes in Bloch groups, and compute the tame kernels needed to control denominators; in particular $\#K_2(\mathcal O_{\Q(\sqrt{-10005})})=2312$. The level-one part relies on several published results that we list explicitly.
 \end{abstract}
 
 \maketitle
@@ -66,11 +66,15 @@ In 1914 Ramanujan recorded seventeen series for $1/\pi$ \cite{Ram}, among them
 \sum_{n\ge0}\frac{(\frac12)_n^3}{n!^3}\,\frac{42n+5}{64^n}=\frac{16}{\pi},\qquad
 \sum_{n\ge0}\frac{(\frac12)_n(\frac14)_n(\frac34)_n}{n!^3}\,\frac{26390n+1103}{99^{4n}}=\frac{9801}{2\sqrt2\,\pi}.
 \]
-Sixteen of the seventeen have rational argument. They belong to three hypergeometric families. For $s\in\{2,3,4\}$ put
+Sixteen of the seventeen have rational argument. In 1988 the Chudnovskys \cite{Chud} added series attached to the imaginary quadratic orders of class number one, among them
+\[
+\sum_{n\ge0}\frac{(6n)!}{(3n)!\,n!^3}\,\frac{545140134\,n+13591409}{(-640320^3)^n}=\frac{426880\sqrt{10005}}{\pi}.
+\]
+All of these belong to four hypergeometric families. For $s\in\{2,3,4,6\}$ put
 \[
 a_n^{(s)}=\frac{(\frac12)_n(\frac1s)_n(1-\frac1s)_n}{n!^3}.
 \]
-A \emph{rational Ramanujan series} is an identity $\sum_n(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ with $z,A,B\in\Q$, $C\in\Q^\times$ and $d$ a positive integer. Each such series comes from a point of complex multiplication (a CM point) of the corresponding modular curve. Table~\ref{tab:series} lists $21$ of them. To our knowledge these are all rational Ramanujan-type series in the three families with $|z|\le1$ (compare \cite{BB,BBC,ChanCooper}). Ramanujan's sixteen rational series are among them.
+A \emph{rational Ramanujan series} is an identity $\sum_n(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ with $z,A,B\in\Q$, $C\in\Q^\times$ and $d$ a positive integer. Each such series comes from a point of complex multiplication (a CM point). Table~\ref{tab:series} lists $32$ of them: $21$ in the families $s=2,3,4$, which are attached to the modular curves $X_0(\ell)$ with $\ell=4,3,2$, and the $11$ series with $s=6$, attached to the class-number-one points of the $j$-line. To our knowledge these are all rational Ramanujan-type series in the four families with $|z|\le1$ (compare \cite{BB,BBC,ChanCooper}). Ramanujan's sixteen rational series and Chudnovsky's series are among them. We call $\ell=4,3,2$ and $\ell=1$ the \emph{level} of the family.
 
 Van Hamme \cite{VH} observed that the truncations
 \[
@@ -82,13 +86,15 @@ mimic the infinite sums $p$-adically. Zudilin \cite{Zud} conjectured that, for e
 Let $\chi$ be the odd primitive quadratic character attached to $\sqrt d$: $\chi=\chi_{-4d}$ if $d\equiv1,2\pmod4$ is squarefree, and $\chi=\chi_{-d}$ if $d\equiv3\pmod4$. Write $L(s,\chi)$ for its Dirichlet $L$-function. Its values at negative integers are rational and $p$-integral for $p$ prime to the conductor.
 
 \begin{theorem}\label{thm:main}
-Let $\sum_n(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ be one of the $21$ rational Ramanujan series of Table~\ref{tab:series}, and let $c$ be the rational number in the last column. For every prime $p\ge5$ that does not divide the denominator of $z$,
+Let $\sum_n(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ be one of the $32$ rational Ramanujan series of Table~\ref{tab:series}, and let $c$ be the rational number in the last column. For every prime $p\ge5$ that divides neither the denominator of $z$ nor that of $c$,
 \[
 S_p\equiv B\,\chi(p)\,p+c\,p^3\,L(3-p,\chi)\pmod{p^4}.
 \]
 \end{theorem}
 
-The constants $c$ are not ad hoc. Each is a CM value of a weight-four Eisenstein function.
+For the $21$ series of levels $2$, $3$ and $4$, every prime $p\ge5$ dividing the denominator of $c$ divides that of $z$, so the condition on $c$ is empty. For the $11$ series of level one it excludes exactly two primes: $p=13$ for row~$31$, where the congruence holds only modulo $p^3$, and $p=17$ for row~$32$, Chudnovsky's series, where it holds only modulo $p^2$ (Section~\ref{subsec:l1exc}).
+
+The constants $c$ are not ad hoc. At levels $2$, $3$ and $4$ each is a CM value of a weight-four Eisenstein function.
 
 \begin{theorem}\label{thm:c}
 Let $\ell=4,3,2$ for $s=2,3,4$. For $\tau$ in the upper half-plane put
@@ -104,9 +110,23 @@ Moreover $D_\ell(\tau_0)=W\,L(2,\chi)L(2,\chi_{\rm real})/\pi^2$, where $\chi_{\
 
 The factor $\gamma_s\cdot240/(\ell^2-1)$ equals $\frac{15}2,\frac{10}3,2$ for $\ell=2,3,4$. It has two sources: $\gamma_s$ is the constant term of the hypergeometric differential operator, and $240/(\ell^2-1)$ comes from the normalization of the weight-four Eisenstein series $(\ell^2E_4(q^\ell)-E_4(q))/(\ell^2-1)$.
 
+At level one the Eisenstein function is replaced by a function that is not modular. Let $h_1=E_6/E_4^{1/2}=1-624q+64368q^2-\cdots$, a power series with integer coefficients that is not a modular form, and let $\mathcal R(h_1)$ be the real-analytic Eichler integral
+\[
+\mathcal R(h_1)(\tau)=\frac{\pi^2}{90}\,y^2-\frac{31\,\zeta(3)}{120\,\pi y}+\frac1{120}\sum_{n\ge1}\frac{h_n}{n^2}\Bigl(1+\frac1{2\pi ny}\Bigr)e^{-2\pi ny}\cos(2\pi nx),\qquad \tau=x+iy,
+\]
+where $h_1=\sum h_nq^n$ (Section~\ref{subsec:l1eichler}). The constant $\frac{31}{120}\zeta(3)$ comes from the value $L(h_1,3)=62\,\zeta(3)$ of Golyshev and Zagier. At level $\ell$ the same construction applied to $(\ell^2E_4(q^\ell)-E_4(q))/(\ell^2-1)$ gives $\frac2{\ell^2-1}D_\ell$.
+
+\begin{theorem}\label{thm:l1:intro}
+For each of the eleven series of level one ($s=6$, rows $22$--$32$),
+\[
+c=-\frac{25}3\,\frac{z\,A\,\mathcal R(h_1)(\tau_0)}{\sqrt{1-z}\;L(2,\chi)},
+\]
+where $\tau_0$ is the CM point of discriminant $D=-7,-8,\dots,-163$. The values $\mathcal R(h_1)(\tau_0)/L(2,\chi)$ are algebraic numbers of degree at most two, listed in Table~\ref{tab:l1:values}; for example $\mathcal R(h_1)(i\sqrt2)=\frac{\sqrt{10}}{24}L(2,\chi_{-20})$ and $\mathcal R(h_1)\bigl(\frac{1+\sqrt{-163}}2\bigr)=\frac{667\sqrt{1630815}}{188428}L(2,\chi_{-40020})$.
+\end{theorem}
+
 \begin{table}[ht]
 \centering\small
-\caption{The $21$ rational Ramanujan series $\sum(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ and the constants of Theorem~\ref{thm:main}.}
+\caption{The $32$ rational Ramanujan series $\sum(An+B)a_n^{(s)}z^n=C\sqrt d/\pi$ and the constants of Theorem~\ref{thm:main}. Rows $22$--$32$ are the level-one series, ordered by the CM discriminant $D=-7,-8,-11,-12,-16,-19,-27,-28,-43,-67,-163$.}
 \label{tab:series}
 \begin{tabular}{@{}rclllll@{}}
 \toprule
@@ -133,6 +153,18 @@ The factor $\gamma_s\cdot240/(\ell^2-1)$ equals $\frac{15}2,\frac{10}3,2$ for $\
 19 & 4 & $280n+19$ & $\frac1{9801}$ & $18\sqrt{11}/\pi$ & $\chi_{-11}$ & $-\frac5{24}$\\
 20 & 4 & $26390n+1103$ & $\frac1{99^4}$ & $9801\sqrt2/(4\pi)$ & $\chi_{-8}$ & $-\frac5{1089}$\\
 21 & 4 & $21460n+1123$ & $-\frac1{882^2}$ & $3528/\pi$ & $\chi_{-4}$ & $\frac{50}{147}$\\
+\midrule
+22 & 6 & $63n+8$ & $-\frac{64}{125}$ & $5\sqrt{15}/\pi$ & $\chi_{-15}$ & $20$\\
+23 & 6 & $28n+3$ & $\frac{27}{125}$ & $5\sqrt5/\pi$ & $\chi_{-20}$ & $-\frac{15}2$\\
+24 & 6 & $154n+15$ & $-\frac{27}{512}$ & $32\sqrt2/\pi$ & $\chi_{-8}$ & $15$\\
+25 & 6 & $11n+1$ & $\frac4{125}$ & $5\sqrt{15}/(6\pi)$ & $\chi_{-15}$ & $-\frac58$\\
+26 & 6 & $63n+5$ & $\frac8{1331}$ & $11\sqrt{33}/(4\pi)$ & $\chi_{-132}$ & $-\frac54$\\
+27 & 6 & $342n+25$ & $-\frac1{512}$ & $32\sqrt6/\pi$ & $\chi_{-24}$ & $\frac52$\\
+28 & 6 & $506n+31$ & $-\frac9{64000}$ & $160\sqrt{30}/(9\pi)$ & $\chi_{-120}$ & $\frac5{12}$\\
+29 & 6 & $133n+8$ & $\frac{64}{614125}$ & $85\sqrt{255}/(54\pi)$ & $\chi_{-255}$ & $-\frac5{81}$\\
+30 & 6 & $5418n+263$ & $-\frac1{512000}$ & $640\sqrt{15}/(3\pi)$ & $\chi_{-15}$ & $\frac5{64}$\\
+31 & 6 & $261702n+10177$ & $-\frac1{85184000}$ & $1760\sqrt{330}/\pi$ & $\chi_{-1320}$ & $\frac5{104}$\\
+32 & 6 & $545140134n+13591409$ & $-\frac{1728}{640320^3}$ & $426880\sqrt{10005}/\pi$ & $\chi_{-40020}$ & $\frac5{36992}$\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -150,7 +182,9 @@ Several cases of Theorem~\ref{thm:main} were known.
 \item Row~4: Sun \cite{SunE} conjectured $S_p\equiv5(\frac{-1}{p})p-p^3E_{p-3}\pmod{p^4}$, and Hu and Mao \cite{HuMao} proved it. The half sum is Van Hamme's congruence (K.2), proved by Osburn and Zudilin \cite{OZ}.
 \item Row~20: Zhao \cite{ZhaoMO} conjectured the case $c=-\frac5{1089}$, and a proof is given in \cite{Anon1103}. Z.-H.~Sun \cite{SunZH26} states the congruence modulo $p^3$ for the primes with $(\frac{-58}p)=1$.
 \end{itemize}
-As far as we know, the remaining cases of Theorem~\ref{thm:main}, the uniform shape of the law and the formula of Theorem~\ref{thm:c} are new.
+As far as we know, the remaining cases of Theorem~\ref{thm:main} at levels $2$, $3$ and $4$, the uniform shape of the law and the formula of Theorem~\ref{thm:c} are new.
+
+\emph{Level one.} The Chudnovskys \cite{Chud} derived the level-one series from the theory of complex multiplication, and the Borweins \cite{BB} gave a systematic treatment of Ramanujan-type series at class-number-one points; Guillera \cite{Gui20} explains a general method for proving such series, and Zudilin \cite{Zud08} surveys the subject. Zudilin's conjecture \cite{Zud} includes the level-one series. The congruence modulo $p^2$ for the level-one family follows from \cite[Theorem~1]{CDLNS}, whose hypotheses cover $s=6$ (a revised form is in \cite[Theorem~2.2]{BRSTT}). Modulo $p^3$, Beukers's modular method gives the congruence at ordinary primes for the class-number-one arguments $z=1728/j(\tau_0)$ \cite[Theorem~1.27]{Beu}; see \cite[Theorem~6.1]{BRSTT}, where it is also observed that at supersingular primes the congruence for the truncated period holds only modulo $p^2$. As far as we know, no case of Theorem~\ref{thm:main} at level one was known modulo $p^4$, nor modulo $p^3$ at supersingular primes. Golyshev and Zagier \cite{GZ} found the value $L(h_1,3)=62\,\zeta(3)$ in their proof of the gamma conjecture for Fano threefolds of Picard rank one, where $E_6/\sqrt{E_4}$ appears among the modular data \cite[Section~2.3]{GZ}; we give a second proof (Theorem~\ref{thm:l1:L3}). The evaluations of Theorem~\ref{thm:l1:intro} and the tame kernel of $\Q(\sqrt{-10005})$ (Corollary~\ref{cor:l1:K2exact}) appear to be new.
 
 \subsection{Strategy of the proof}
 The argument has six steps. Each depends on the family only through a short list of constants, collected in Table~\ref{tab:constants}.
@@ -162,10 +196,17 @@ The argument has six steps. Each depends on the family only through a short list
 \item \emph{Finite endpoint} (Section~\ref{sec:endpoint}). The syntomic regulator of the Bloch element reduces modulo $p$ to finite dilogarithms at roots of unity, whose sum is $L(3-p,\chi)$.
 \item \emph{Small primes} (Section~\ref{sec:small}). The primes excluded by the hypotheses of the previous steps are treated by direct computation.
 \end{enumerate}
-Because the whole Frobenius matrix is used, the argument never divides by the truncated period, which vanishes modulo $p$ at supersingular primes. Steps~1 and~2 use only power series, Wolstenholme's congruences, linear algebra and the comparison theorem for crystalline cohomology. Steps~3--5 use the theory of motivic Eisenstein classes and of syntomic and Beilinson regulators.
+Because the whole Frobenius matrix is used, the argument never divides by the truncated period, which vanishes modulo $p$ at supersingular primes. Steps~1 and~2 use only power series, Wolstenholme's congruences, linear algebra and the comparison theorem for crystalline cohomology. Steps~3--5 use the theory of motivic Eisenstein classes and of syntomic and Beilinson regulators. Part~I (Sections~\ref{sec:families}--\ref{sec:small}) carries out these steps for levels $2$, $3$ and $4$.
+
+\emph{Level one.} Part~II (Sections~\ref{sec:l1family}--\ref{sec:l1bloch}) treats the family $s=6$. Steps~1 and~2 carry over with a new column of constants (Section~\ref{sec:l1family}): the role of the Fricke involution is played by $\tau\mapsto-1/\tau$, which acts on the elliptic family by the twist $(x,y)\mapsto(-x,iy)$. Step~3 does not: the weight-four function that the de Rham realization must produce is $h_1=E_6/E_4^{1/2}$, which changes sign around $e^{2\pi i/3}$ and so is not a modular form, and the series lives on a double cover of the $j$-line that is not a modular curve. There is therefore no Eisenstein class to specialize. We replace the modular curve by a family of K3 surfaces over the $j$-line, the fibres of the Laurent polynomial $x+y+z+1/(xyz^3)$, whose transcendental cohomology is the symmetric square of the hypergeometric local system. The coordinate symbol $\{x,y,z\}$ extends to a motivic class on this family by a theorem of Doran and Kerr, and its de Rham realization is exactly the one required (Section~\ref{sec:l1reg}). At a CM point the K3 fibre has one extra algebraic curve, which takes the place of the graph of the CM endomorphism. This proves the congruences with a constant $c'$ given by an Eichler integral of $h_1$, rational but not yet identified (Theorem~\ref{thm:l1:cprime}).
+
+To identify $c'$ we compute the extra curve explicitly. It is a section of an elliptic fibration of the K3 fibre, which in Hesse coordinates is a polynomial solution of a single cubic identity (Section~\ref{sec:l1curve}). For small discriminants the solutions are found by solving polynomial systems; for $|D|=43,67$ a norm form makes this feasible; for $|D|=163$ the curve, of degree $41$, is obtained from the Shioda--Inose structure of the fibre as the trace of a curve built from the CM endomorphism of an elliptic curve. The pushforward of $\{x,y,z\}$ along a rational curve is an explicit element of a Bloch group, whose regulator is a rational multiple of $\sqrt{|D_\chi|}L(2,\chi)$. The denominator of that multiple is bounded through the Lichtenbaum conjecture by the order of a tame kernel, which we compute by Tate's method for $\Q(\sqrt{-330})$ and $\Q(\sqrt{-10005})$ (Section~\ref{sec:l1tame}), and by the degree of the field of definition of the curve. For $|D|=163$ we give a second bound, from Galois descent for $K_3^{\rm ind}$, in which the degree is replaced by the number of roots of unity of the field. Numerical evaluation to sufficient precision then determines the rational multiple, and with it $c'=c$ (Section~\ref{sec:l1bloch}).
 
 \subsection{Background}
-We use the following standard material. For elliptic curves, complex multiplication and the Tate curve we refer to \cite{Sil09,Sil94,Lan87}; for binary quadratic forms, orders and genus theory to \cite{Cox13,Zag}; for modular forms, theta functions and Ramanujan's series to \cite{DS05,Coo17,BB,Ber98,Wei76}; for $p$-adic differential equations and Frobenius structures to \cite{Dw69,Dw82,DGS94,Ked10,Ked22,KatzDwork}; for crystalline and rigid cohomology to \cite{BO78,LS07}; for the Tate curve and the Frobenius of modular families to \cite{Kat73,Kat76}; for algebraic $K$-theory, Beilinson's regulator and Borel's theorem to \cite{Wei13,Bur02,Blo00,Bei85,Zag91}; and for generalized Bernoulli numbers to \cite{Was97}. Specializations of Eisenstein classes to CM points were first used by Deninger \cite{Den89} and Kings \cite{Kin01} to study Beilinson's conjectures for Hecke characters.
+We use the following standard material. For elliptic curves, complex multiplication and the Tate curve we refer to \cite{Sil09,Sil94,Lan87}; for binary quadratic forms, orders and genus theory to \cite{Cox13,Zag}; for modular forms, theta functions and Ramanujan's series to \cite{DS05,Coo17,BB,Ber98,Wei76}; for $p$-adic differential equations and Frobenius structures to \cite{Dw69,Dw82,DGS94,Ked10,Ked22,KatzDwork}; for crystalline and rigid cohomology to \cite{BO78,LS07}; for the Tate curve and the Frobenius of modular families to \cite{Kat73,Kat76}; for algebraic $K$-theory, Beilinson's regulator and Borel's theorem to \cite{Wei13,Bur02,Blo00,Bei85,Zag91}; and for generalized Bernoulli numbers to \cite{Was97}. Specializations of Eisenstein classes to CM points were first used by Deninger \cite{Den89} and Kings \cite{Kin01} to study Beilinson's conjectures for Hecke characters. For Part~II we use, in addition, toric hypersurfaces and their motivic classes \cite{Bat94,DK}, elliptic K3 surfaces, Mordell--Weil lattices and Shioda--Inose structures \cite{Shi90,SI,Shi06,Uts}, Goncharov's polylogarithmic complex \cite{Gon95}, Suslin's Bloch group \cite{Sus91} and Galois descent for $K_3^{\rm ind}$ \cite{MS,Lev89,Zic}, the Lichtenbaum conjecture for abelian fields \cite{HK,RW}, and Tate's method for tame kernels \cite{Tat76,BG}.
+
+\subsection{Status of the level-one part}\label{subsec:status}
+Theorem~\ref{thm:main} for rows $1$--$21$ is proved in Part~I. For rows $22$--$32$ the proof in Part~II relies on several published results whose exact statements and hypotheses in our setting should still be checked against the sources: the Lichtenbaum conjecture for abelian fields in the normalization we use \cite{HK,RW}; Suslin's exact sequence for $K_3^{\rm ind}$ and the exponent of its torsion term \cite[Theorem~5.2]{Sus91}; Merkurjev--Suslin descent \cite{MS} (used only in the second of two proofs at $|D|=163$); the integral model of the K3 family together with the Doran--Kerr completion theorem \cite{DK} over $\Z_p$ and the description of the generic Picard lattice \cite{Bat94,Roh}; and the normalizations and functorialities of Chern classes and of rigid syntomic cohomology listed in Remark~\ref{rem:l1:inputs}. All computations in Part~II are either exact or certified, and each is described with its precision where it is used.
 
 \subsection{Notation and conventions}
 Throughout, $(a)_n=a(a+1)\cdots(a+n-1)$ is the Pochhammer symbol, $\Z_p$, $\Q_p$ and $\F_p$ are the $p$-adic integers, the $p$-adic numbers and the field with $p$ elements, $|\cdot|$ is the $p$-adic absolute value on $\bar\Q_p$, and $v_p$ is the $p$-adic valuation. For a $p$-adic number $x$ and $k\in\Z$, $O(p^k)$ denotes an element of $p^k\Z_p$, and $x\equiv y\pmod{p^k}$ means $x-y\in p^k\Z_p$. For a power series $f$ in $v$, $[v^j]f$ is the coefficient of $v^j$. Vectors and $3\times3$ matrices are indexed from $0$, so that $\Phi_{ij}$ with $0\le i,j\le2$ are the entries of $\Phi$; $\Phi_{i,*}$ is the $i$-th row; $X^{\mathsf T}$ is the transpose; and $\diag$ is a diagonal matrix. A primed sum $\sum'$ runs over $(m,n)\in\Z^2\setminus\{(0,0)\}$.
@@ -877,7 +918,23 @@ Theorem~\ref{thm:main} holds for all $21$ series and all primes $5\le p<200$ not
 Both sides were computed modulo $p^4$ in exact arithmetic. The truncated sum $S_p$ is computed from the term ratio $a_{n+1}^{(s)}z^{n+1}/(a_n^{(s)}z^n)$, whose denominator $(n+1)^3$ is prime to $p$ for $n<p-1$. For $p<200$ the value $L(3-p,\chi)=-B_{p-2,\chi}/(p-2)$ is computed as a rational number from the generalized Bernoulli number, including the primes that divide the conductor of $\chi$; in all cases it is $p$-integral, and $c$ is $p$-integral for every $p$ not dividing the denominator of $z$. For $p=1103$ and $p=1123$, $L(3-p,\chi)$ is computed modulo $p$ from Bernoulli numbers modulo $p$. The code is available at \url{https://github.com/ramanujamath/ramanujan-padic-law}.
 \end{proof}
 
-Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes the proof of Theorem~\ref{thm:main}.
+Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes the proof of Theorem~\ref{thm:main} for rows $1$--$21$.
+
+\emph{Level one.} For the eleven series of Part~II the standing assumption is simply $p>200$ (Section~\ref{subsec:l1transfer}), and the primes dividing $B$ are allowed there (Proposition~\ref{prop:l1:eps}).
+
+\begin{proposition}\label{prop:l1:small}
+Theorem~\ref{thm:main} holds for rows $22$--$32$ and all primes $5\le p<200$ that divide neither the denominator of $z$ nor that of $c$. For row~$31$ ($|D|=67$) at $p=13$ the congruence holds modulo $p^3$ but not modulo $p^4$, and for row~$32$ ($|D|=163$) at $p=17$ it holds modulo $p^2$ but not modulo $p^3$.
+\end{proposition}
+
+\begin{proof}
+Both sides were computed exactly modulo $p^4$, as in the proof of Proposition~\ref{prop:small}, with $L(3-p,\chi)=-B_{p-2,\chi}/(p-2)$ computed as a rational number (file \texttt{scripts/check\_level1\_steps.py}). At the two exceptional primes $p$ divides both the denominator of $c$ and $L(3-p,\chi)$; see Section~\ref{subsec:l1exc}.
+\end{proof}
+
+\begin{remark}
+As a check on Part~II, the congruence with the tabulated $c$ was also verified directly for each of the eleven level-one series at all $384$ primes $211\le p<3000$ allowed by the standing assumption (file \texttt{data/level1\_law\_check\_211\_3000.json}), and at the three primes $263$, $10177$ and $1045493$ that divide $B$ for $|D|=43$, $67$ and $163$, where $L(3-p,\chi)$ was computed modulo $p$ from a congruence for $B_{p-2,\chi}$.
+\end{remark}
+
+With Theorems~\ref{thm:l1:cprime} and~\ref{thm:l1:cc}, Proposition~\ref{prop:l1:small} completes the proof of Theorem~\ref{thm:main} for rows $22$--$32$.
 
 %======================================================================
 % Part II: the level-one family (s = 6), one file per section.
@@ -889,12 +946,14 @@ Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes
 \input{level1_bloch}
 
 \begin{thebibliography}{99}
+\bibitem{Anon1103} Anonymous, Ramanujan's 1103 supercongruence modulo fourth powers of primes, preprint, 2026, \url{https://github.com/ramanujamath/zhao-1103-supercongruence}.
+\bibitem{BRSTT} A.~Babei, M.~Roy, H.~Swisher, B.~Tobin and F.-T.~Tu, Supercongruences arising from Ramanujan--Sato series, preprint, arXiv:2408.08844.
 \bibitem{Ban02} K.~Bannai, Syntomic cohomology as a $p$-adic absolute Hodge cohomology, \emph{Math. Z.} \textbf{242} (2002), 443--480.
 \bibitem{BK} K.~Bannai and G.~Kings, $p$-adic elliptic polylogarithm, $p$-adic Eisenstein series and Katz measure, \emph{Amer. J. Math.} \textbf{132} (2010), 1609--1654.
 \bibitem{BBC} N.~D.~Baruah, B.~C.~Berndt and H.~H.~Chan, Ramanujan's series for $1/\pi$: a survey, \emph{Amer. Math. Monthly} \textbf{116} (2009), 567--587.
 \bibitem{Bat94} V.~V.~Batyrev, Dual polyhedra and mirror symmetry for Calabi--Yau hypersurfaces in toric varieties, \emph{J. Algebraic Geom.} \textbf{3} (1994), 493--535.
-\bibitem{BG} K.~Belabas and H.~Gangl, Generators and relations for $K_2\mathcal O_F$, \emph{K-Theory} \textbf{31} (2004), 195--231.
 \bibitem{Bei85} A.~A.~Beilinson, Higher regulators and values of $L$-functions, \emph{J. Soviet Math.} \textbf{30} (1985), 2036--2070.
+\bibitem{BG} K.~Belabas and H.~Gangl, Generators and relations for $K_2\mathcal O_F$, \emph{K-Theory} \textbf{31} (2004), 195--231.
 \bibitem{Ber98} B.~C.~Berndt, \emph{Ramanujan's Notebooks, Part V}, Springer, New York, 1998.
 \bibitem{BO78} P.~Berthelot and A.~Ogus, \emph{Notes on Crystalline Cohomology}, Princeton University Press, Princeton, 1978.
 \bibitem{Bes00} A.~Besser, Syntomic regulators and $p$-adic integration I: rigid syntomic regulators, \emph{Israel J. Math.} \textbf{120} (2000), 291--334.
@@ -914,10 +973,10 @@ Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes
 \bibitem{Col} R.~F.~Coleman, Dilogarithms, regulators and $p$-adic $L$-functions, \emph{Invent. Math.} \textbf{69} (1982), 171--208.
 \bibitem{Coo17} S.~Cooper, \emph{Ramanujan's Theta Functions}, Springer, Cham, 2017.
 \bibitem{Cox13} D.~A.~Cox, \emph{Primes of the Form $x^2+ny^2$}, 2nd ed., Wiley, Hoboken, 2013.
-\bibitem{DK} C.~F.~Doran and M.~Kerr, Algebraic $K$-theory of toric hypersurfaces, \emph{Commun. Number Theory Phys.} \textbf{5} (2011), 397--600.
 \bibitem{DM} F.~D\'eglise and N.~Mazzari, The rigid syntomic ring spectrum, \emph{J. Inst. Math. Jussieu} \textbf{14} (2015), 753--799, \url{https://doi.org/10.1017/S1474748014000152}.
 \bibitem{Den89} C.~Deninger, Higher regulators and Hecke $L$-series of imaginary quadratic fields I, \emph{Invent. Math.} \textbf{96} (1989), 1--69.
 \bibitem{DS05} F.~Diamond and J.~Shurman, \emph{A First Course in Modular Forms}, Graduate Texts in Mathematics \textbf{228}, Springer, New York, 2005.
+\bibitem{DK} C.~F.~Doran and M.~Kerr, Algebraic $K$-theory of toric hypersurfaces, \emph{Commun. Number Theory Phys.} \textbf{5} (2011), 397--600.
 \bibitem{Dw69} B.~Dwork, $p$-adic cycles, \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{37} (1969), 27--115.
 \bibitem{Dw82} B.~Dwork, \emph{Lectures on $p$-adic Differential Equations}, Grundlehren der Mathematischen Wissenschaften \textbf{253}, Springer, New York, 1982.
 \bibitem{DGS94} B.~Dwork, G.~Gerotto and F.~J.~Sullivan, \emph{An Introduction to $G$-Functions}, Annals of Mathematics Studies \textbf{133}, Princeton University Press, Princeton, 1994.
@@ -925,14 +984,14 @@ Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes
 \bibitem{GZ} V.~Golyshev and D.~Zagier, Proof of the gamma conjecture for Fano $3$-folds with a Picard lattice of rank one, \emph{Izv. Math.} \textbf{80} (2016), 24--49.
 \bibitem{Gon95} A.~B.~Goncharov, Geometry of configurations, polylogarithms, and motivic cohomology, \emph{Adv. Math.} \textbf{114} (1995), 197--318.
 \bibitem{Gros} M.~Gros, R\'egulateurs syntomiques et valeurs de fonctions $L$ $p$-adiques II, \emph{Invent. Math.} \textbf{115} (1994), 61--79.
-\bibitem{HK} A.~Huber and G.~Kings, Bloch--Kato conjecture and main conjecture of Iwasawa theory for Dirichlet characters, \emph{Duke Math. J.} \textbf{119} (2003), 393--464.
+\bibitem{Gui20} J.~Guillera, A method for proving Ramanujan series for $1/\pi$, \emph{Ramanujan J.} \textbf{52} (2020), 421--431.
 \bibitem{HuMao} D.-W.~Hu and G.-S.~Mao, On an extension of a van Hamme supercongruence, \emph{Ramanujan J.} \textbf{42} (2017), 713--723.
+\bibitem{HK} A.~Huber and G.~Kings, Bloch--Kato conjecture and main conjecture of Iwasawa theory for Dirichlet characters, \emph{Duke Math. J.} \textbf{119} (2003), 393--464.
 \bibitem{Ibu23} T.~Ibukiyama, Genus character $L$-functions of quadratic orders in an adelic way and maximal orders of matrix algebras, preprint, arXiv:2303.14983.
-\bibitem{Anon1103} Anonymous, Ramanujan's 1103 supercongruence modulo fourth powers of primes, preprint, 2026, \url{https://github.com/ramanujamath/zhao-1103-supercongruence}.
 \bibitem{KMP} B.~Kahn, J.~P.~Murre and C.~Pedrini, On the transcendental part of the motive of a surface, in: \emph{Algebraic Cycles and Motives, Vol.~2}, London Math. Soc. Lecture Note Ser. \textbf{344}, Cambridge University Press, Cambridge, 2007, 143--202.
 \bibitem{KM20} M.~Kaneko and Y.~Mizuno, Genus character $L$-functions of quadratic orders and class numbers, \emph{J. Lond. Math. Soc. (2)} \textbf{102} (2020), 69--98.
-\bibitem{Kat73} N.~M.~Katz, $p$-adic properties of modular schemes and modular forms, in: \emph{Modular Functions of One Variable III}, Lecture Notes in Math. \textbf{350}, Springer, Berlin, 1973, 69--190.
 \bibitem{KatzDwork} N.~M.~Katz, Travaux de Dwork, in: \emph{S\'eminaire Bourbaki 1971/72}, Lecture Notes in Math. \textbf{317}, Springer, Berlin, 1973, 167--200.
+\bibitem{Kat73} N.~M.~Katz, $p$-adic properties of modular schemes and modular forms, in: \emph{Modular Functions of One Variable III}, Lecture Notes in Math. \textbf{350}, Springer, Berlin, 1973, 69--190.
 \bibitem{Kat76} N.~M.~Katz, $p$-adic interpolation of real analytic Eisenstein series, \emph{Ann. of Math. (2)} \textbf{104} (1976), 459--571.
 \bibitem{KM74} N.~M.~Katz and W.~Messing, Some consequences of the Riemann hypothesis for varieties over finite fields, \emph{Invent. Math.} \textbf{23} (1974), 73--77.
 \bibitem{Ked10} K.~S.~Kedlaya, \emph{$p$-adic Differential Equations}, Cambridge Studies in Advanced Mathematics \textbf{125}, Cambridge University Press, Cambridge, 2010.
@@ -940,27 +999,27 @@ Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes
 \bibitem{Kin01} G.~Kings, The Tamagawa number conjecture for CM elliptic curves, \emph{Invent. Math.} \textbf{143} (2001), 571--627.
 \bibitem{KLZ} G.~Kings, D.~Loeffler and S.~L.~Zerbes, Rankin--Eisenstein classes for modular forms, \emph{Amer. J. Math.} \textbf{142} (2020), 79--138.
 \bibitem{Lan87} S.~Lang, \emph{Elliptic Functions}, 2nd ed., Graduate Texts in Mathematics \textbf{112}, Springer, New York, 1987.
-\bibitem{Lev89} M.~Levine, The indecomposable $K_3$ of fields, \emph{Ann. Sci. \'Ec. Norm. Sup\'er. (4)} \textbf{22} (1989), 255--344.
 \bibitem{LS07} B.~Le~Stum, \emph{Rigid Cohomology}, Cambridge Tracts in Mathematics \textbf{172}, Cambridge University Press, Cambridge, 2007.
+\bibitem{Lev89} M.~Levine, The indecomposable $K_3$ of fields, \emph{Ann. Sci. \'Ec. Norm. Sup\'er. (4)} \textbf{22} (1989), 255--344.
 \bibitem{MaoWen} G.-S.~Mao and C.-W.~Wen, On two supercongruences of truncated hypergeometric series ${}_4F_3$, \emph{Ramanujan J.} (2021), \url{https://doi.org/10.1007/s11139-021-00400-3}; arXiv:1910.00779.
 \bibitem{MS} A.~S.~Merkurjev and A.~A.~Suslin, The group $K_3$ for a field, \emph{Math. USSR-Izv.} \textbf{36} (1991), 541--565.
 \bibitem{Mort} E.~Mortenson, A $p$-adic supercongruence conjecture of van Hamme, \emph{Proc. Amer. Math. Soc.} \textbf{136} (2008), 4321--4328.
 \bibitem{OZ} R.~Osburn and W.~Zudilin, On the (K.2) supercongruence of Van Hamme, \emph{J. Math. Anal. Appl.} \textbf{433} (2016), 706--711.
-\bibitem{RW} J.~Rognes and C.~Weibel, Two-primary algebraic $K$-theory of rings of integers in number fields, \emph{J. Amer. Math. Soc.} \textbf{13} (2000), 1--54.
 \bibitem{Ram} S.~Ramanujan, Modular equations and approximations to $\pi$, \emph{Quart. J. Math.} \textbf{45} (1914), 350--372.
+\bibitem{RW} J.~Rognes and C.~Weibel, Two-primary algebraic $K$-theory of rings of integers in number fields, \emph{J. Amer. Math. Soc.} \textbf{13} (2000), 1--54.
 \bibitem{Roh} F.~Rohsiepe, Lattice polarized toric K3 surfaces, preprint, arXiv:hep-th/0409290.
-\bibitem{SI} T.~Shioda and H.~Inose, On singular K3 surfaces, in: \emph{Complex Analysis and Algebraic Geometry}, Iwanami Shoten, Tokyo, 1977, 119--136.
-\bibitem{Shi06} T.~Shioda, Kummer sandwich theorem of certain elliptic K3 surfaces, \emph{Proc. Japan Acad. Ser. A Math. Sci.} \textbf{82} (2006), 137--140.
 \bibitem{Shi90} T.~Shioda, On the Mordell--Weil lattices, \emph{Comment. Math. Univ. St. Paul.} \textbf{39} (1990), 211--240.
+\bibitem{Shi06} T.~Shioda, Kummer sandwich theorem of certain elliptic K3 surfaces, \emph{Proc. Japan Acad. Ser. A Math. Sci.} \textbf{82} (2006), 137--140.
+\bibitem{SI} T.~Shioda and H.~Inose, On singular K3 surfaces, in: \emph{Complex Analysis and Algebraic Geometry}, Iwanami Shoten, Tokyo, 1977, 119--136.
 \bibitem{Sil94} J.~H.~Silverman, \emph{Advanced Topics in the Arithmetic of Elliptic Curves}, Graduate Texts in Mathematics \textbf{151}, Springer, New York, 1994.
 \bibitem{Sil09} J.~H.~Silverman, \emph{The Arithmetic of Elliptic Curves}, 2nd ed., Graduate Texts in Mathematics \textbf{106}, Springer, Dordrecht, 2009.
 \bibitem{SunZH26} Z.-H.~Sun, Congruences involving the products of three binomial coefficients II, preprint, arXiv:2611.16834.
 \bibitem{SunE} Z.-W.~Sun, Super congruences and Euler numbers, \emph{Sci. China Math.} \textbf{54} (2011), 2509--2535.
 \bibitem{SunIll} Z.-W.~Sun, A refinement of a congruence result by van Hamme and Mortenson, \emph{Illinois J. Math.} \textbf{56} (2012), 967--979.
 \bibitem{SunZhou} Z.-W.~Sun and Y.~Zhou, Series involving central binomial coefficients and higher-order harmonic numbers, preprint, arXiv:2602.12091.
-\bibitem{Uts} K.~Utsumi, The Mordell--Weil lattice of an Inose surface arising from isogenous elliptic curves, preprint, arXiv:2209.02463.
 \bibitem{Sus91} A.~A.~Suslin, $K_3$ of a field, and the Bloch group, \emph{Proc. Steklov Inst. Math.} \textbf{183} (1991), 217--239.
 \bibitem{Tat76} J.~Tate, Relations between $K_2$ and Galois cohomology, \emph{Invent. Math.} \textbf{36} (1976), 257--274.
+\bibitem{Uts} K.~Utsumi, The Mordell--Weil lattice of an Inose surface arising from isogenous elliptic curves, preprint, arXiv:2209.02463.
 \bibitem{VH} L.~Van Hamme, Some conjectures concerning partial sums of generalized hypergeometric series, in: $p$-adic Functional Analysis (Nijmegen, 1996), Lecture Notes in Pure and Appl. Math. \textbf{192}, Dekker, New York, 1997, 223--236.
 \bibitem{Was97} L.~C.~Washington, \emph{Introduction to Cyclotomic Fields}, 2nd ed., Graduate Texts in Mathematics \textbf{83}, Springer, New York, 1997.
 \bibitem{Wei13} C.~A.~Weibel, \emph{The $K$-book: An Introduction to Algebraic $K$-Theory}, Graduate Studies in Mathematics \textbf{145}, Amer. Math. Soc., Providence, 2013.
@@ -971,6 +1030,7 @@ Together with Section~\ref{sec:endpoint}, Proposition~\ref{prop:small} completes
 \bibitem{ZhaoMO} Y.~Zhao, Strengthened supercongruences for Ramanujan-type formulas for $1/\pi^k$, MathOverflow question 303910 (2018).
 \bibitem{Zhou} Y.~Zhou, Notes on certain binomial harmonic sums of Sun's type, preprint, arXiv:2503.05599.
 \bibitem{Zic} C.~K.~Zickert, The extended Bloch group and algebraic $K$-theory, \emph{J. Reine Angew. Math.} \textbf{704} (2015), 21--54; arXiv:0910.4005.
+\bibitem{Zud08} W.~Zudilin, Ramanujan-type formulae for $1/\pi$: a second wind?, in: \emph{Modular Forms and String Duality}, Fields Inst. Commun. \textbf{54}, Amer. Math. Soc., Providence, 2008, 179--188.
 \bibitem{Zud} W.~Zudilin, Ramanujan-type supercongruences, \emph{J. Number Theory} \textbf{129} (2009), 1848--1857.
 \end{thebibliography}
 \end{document}
