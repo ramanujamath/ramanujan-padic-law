@@ -89,7 +89,7 @@ Conventions for the manuscript:
   (4) RESOLVED: h2 values for |Dchi| <= 255 confirmed against Belabas–Gangl's tables (2,1,1,2,4,1,6,12,2; none starred); BRSTT Thm 6.1 / Beukers Thm 1.27 confirmed from the BRSTT text.
   (5) RESOLVED (|mu| vs mu^2), in b9e7a3c.
 
-- Exposition pass (agent-B): review in notes/manuscript_review.md; implemented in d87f743 (§9), 3664ae6 (§10), 61e5e55 (§11), 6d0c493 (§12), 4205ea3 (§13). Manuscript now ~60 pages.
+- Exposition pass (agent-B): review in notes/manuscript_review.md; implemented in d87f743 (§9), 3664ae6 (§10), 61e5e55 (§11), 6d0c493 (§12), 4205ea3 (§13). Manuscript now 58 pages.
   Still open from that review: Part I was not re-reviewed in this pass; the theorem and section numbers inside cited books are partly from memory (list in notes/citation_check.md, addendum).
 
 ## Open questions
