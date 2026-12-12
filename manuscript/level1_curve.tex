@@ -1,3 +1,175 @@
-% The extra curve -- owner: agent-A. Do not edit the other agent's files; see notes/COORDINATION.md.
+% Part II, Section 3: the extra curve.
 \section{The extra curve}\label{sec:l1curve}
-% TODO (agent-A): Hesse sections, the norm form, the sections for $d=7,\dots,67$, the Inose model, the $d=163$ section via the trace of the Inose curve. Sources: notes Section 14 (routec), notes/d163_inose_section.md, notes/d163_hesse41.md.
+
+The class $\beta$ of Section~\ref{subsec:l1Z} is computable as soon as the extra algebraic class $Z$ on the CM fibre is represented by an explicit rational curve: the restriction of $\{x,y,z\}$ to a rational curve is a symbol in three rational functions of one variable, and its pushforward to the base is an element of the Bloch group given by an explicit formula (Section~\ref{sec:l1bloch}). This section finds such curves for all eleven series.
+
+The search is organized by an elliptic fibration. The coordinate $z$ fibres each K3 surface over $\mathbb P^1$, and the generic fibration is the base change of a rational elliptic surface with finite Mordell--Weil group. At a CM point the Mordell--Weil rank becomes one, and $Z$ may be taken to be a section of infinite order, anti-invariant under the deck involution of the base change. In Hesse coordinates such a section is a polynomial solution of a single cubic identity. For $|D|\le28$ the solutions have small degree and are found by solving polynomial systems; for $|D|=43,67$ a norm form reduces the system to a manageable size; and for $|D|=163$ the section is obtained from the Shioda--Inose structure of the fibre, as a trace of a curve that comes from the CM endomorphism of an elliptic curve.
+
+Throughout, $\lambda$ is a sixth root of $j(\tau_0)$ (the fibre over $t_0$ of the descended family $\mathcal Y'$ is the fibre $\varphi=\lambda$ of $\mathcal Y$), $w_0=\lambda^2/4$, and $s=z-\lambda/2$.
+
+\subsection{The elliptic fibration}\label{subsec:l1fibration}
+On the fibre $\varphi=\lambda$ put $X=zx$ and $Y=zy$. The equation becomes
+\begin{equation}\label{eq:l1:hessefibre}
+X+Y+\frac1{XY}=w,\qquad w=z(\lambda-z)=w_0-s^2 .
+\end{equation}
+In projective coordinates this is the cubic $X^2Y+XY^2+Z^3=wXYZ$, with origin $O=(1:-1:0)$. Over the $w$-line it is the rational elliptic surface with singular fibres $I_9+3I_1$, Mordell--Weil group $\Z/3$ and $j=w^3(w^3-24)^3/(w^3-27)$, the elliptic modular surface of $\Gamma_0(9)$; the substitution $x_W=-XY$, $2y_W+wx_W+1=XY(X-Y)$ gives the Tate normal form $y_W^2+wx_Wy_W+y_W=x_W^3$. The K3 fibre is its base change along the double cover $z\mapsto w$, branched at $w_0$ and $\infty$.
+
+\begin{proposition}\label{prop:l1:fibration}
+The fibration $z$ of the fibre $\varphi=\lambda$ has singular fibres $I_{18}$ at $z=\infty$ and six fibres $I_1$, and the smooth genus-one curve $C_F$ at $z=0$. The three horizontal boundary curves are the zero section $O$ and two sections of order three, and the vertical ones form the $I_{18}$. Hence $NS_{\rm gen}$ is the index-three overlattice of $U\oplus A_{17}$, of discriminant $2$, and $T_{\rm gen}\cong U\oplus\langle2\rangle$. For a section $S$ of infinite order, the projection of its class to $NS_{\rm gen}^\perp$ has self-intersection $-h(S)$, where $h$ is the N\'eron--Tate height of Shioda \cite{Shi90}.
+\end{proposition}
+
+\begin{proof}
+The boundary components of Lemma~\ref{lem:l1:model} attached to the edge-interior points of $\Delta^\circ$ with third coordinate $0$, namely $(1,1,0)$, $(1,-2,0)$ and $(-2,1,0)$, are horizontal; the $18$ boundary lattice points of the facet of $\Delta^\circ$ with third coordinate $1$, a triangle with sides of lattice length six, form a cycle of rational curves over $z=\infty$; the vertex $(1,1,-1)$ gives $C_F$ over $z=0$. This accounts for all $22$ components. The torsion sections and the discriminant follow from the Tate normal form, and the last statement is Shioda's theory of Mordell--Weil lattices \cite{Shi90}.
+\end{proof}
+
+We identify $T_{\rm gen}\otimes\Q$ with binary quadratic forms, so that the period of the fibre over $\tau$ is $(X-\tau)^2$, the class of the vanishing torus is the constant form $1$, and the real $(1,1)$-vector is $Q_\tau=(X-\tau)(X-\bar\tau)$, with $q(Q_\tau)=-2(\operatorname{Im}\tau)^2$ for the quadratic form $q$ of the lattice. At the CM point the rational $(1,1)$-line is spanned by $Q_{\tau_0}$ (Lemma~\ref{lem:l1:ratcomp}).
+
+The deck involution $s\mapsto-s$ acts by $+1$ on $NS_{\rm gen}$ and by $-1$ on $NS_{\rm gen}^\perp$. So $Z$ may be taken to be a section $S$ of infinite order with $S+S^\sigma$ torsion: a point of the quadratic twist of the rational elliptic surface by $w_0-w$.
+
+\subsection{Hesse sections}\label{subsec:l1hesse}
+For a polynomial $f(z)$ write $\tilde f(z)=f(\lambda-z)$; in the variable $s$ this is $f(-s)$.
+
+\begin{lemma}\label{lem:l1:hesse}
+Let $P\in\C[s]$ and $R\in\C[s^2]$ satisfy
+\begin{equation}\label{eq:l1:hesse}
+P^3+\tilde P^3+w\,R\,P\tilde P=R^3,\qquad w=w_0-s^2 .
+\end{equation}
+Then $x=-P^2/(z\tilde PR)$, $y=-\tilde P^2/(zPR)$ is a section of the fibration $z$ that is anti-invariant under the deck involution. Conversely, every anti-invariant section for which $x_W$ is a polynomial in $w$ arises in this way with $R=1$.
+\end{lemma}
+
+\begin{proof}
+With $a=P/R$, $b=\tilde P/R$ the identity reads $a^3+b^3+wab=1$, and $X=-a^2/b$, $Y=-b^2/a$ satisfy $X+Y+1/(XY)=(1-a^3-b^3)/(ab)=w$. For the converse, write the anti-invariant part of the section as $y_W+\frac12(wx_W+1)=s\,g$ and put $\mathsf A=sg-\frac12(wx_W+1)$, $\mathsf B=sg+\frac12(wx_W+1)$. Then $\mathsf A\mathsf B=x_W^3$ and $\mathsf B-\mathsf A=wx_W+1$, so $\mathsf A,\mathsf B$ are coprime polynomials with $\mathsf A(s)=-\mathsf B(-s)$; their product is a cube, so $\mathsf A=-a^3$, $\mathsf B=\tilde a^3$ for a polynomial $a$, and $x_W=-a\tilde a$.
+\end{proof}
+
+Geometrically, \eqref{eq:l1:hesse} describes the base change of the Hesse pencil, which is three-isogenous to~\eqref{eq:l1:hessefibre} and has full $3$-torsion; the map $x=-P^2/(z\tilde PR)$ is the isogeny. Writing $P=E(s^2)+sM(s^2)$ turns~\eqref{eq:l1:hesse} into
+\[
+2E^3+6tEM^2+(w_0-t)R\,(E^2-tM^2)=R^3,\qquad t=s^2,
+\]
+an overdetermined polynomial system in the coefficients of $E$, $M$ and $R$, whose solutions exist only for special $w_0$. A section has height bounded by Shioda's formula in terms of $\deg P$, $\deg R$ and the component of $I_{18}$ it meets, and the expected height is $|D|/2$ (Proposition~\ref{prop:l1:height} below). This bounds the shapes $(\deg P,\deg R)$ to be searched.
+
+\begin{proposition}\label{prop:l1:height}
+At the CM point of discriminant $D$, the Mordell--Weil group of the fibration $z$ is $\Z\oplus\Z/3$, and a generator $S$ of infinite order has height $h(S)=|D|/2$.
+\end{proposition}
+
+\begin{proof}
+The fibre is the Shioda--Inose partner of $E\times E$, where $E$ has CM by the order of discriminant $D$ (Proposition~\ref{prop:l1:inose} below). Hence its transcendental lattice is that of $E\times E$ \cite{SI}, which for class number one is the even binary lattice of the principal form, of determinant $|D|$. So $NS$ has discriminant $|D|$ up to sign. By the Shioda--Tate formula, $\operatorname{disc}NS=\operatorname{disc}(U\oplus A_{17})\,h(S)/|MW_{\rm tors}|^2=18h(S)/9=2h(S)$.
+\end{proof}
+
+\subsection{The sections for $|D|\le28$}\label{subsec:l1small}
+For small $|D|$ the system can be solved by Gr\"obner bases or by homotopy continuation, and the solutions are then verified exactly. The resulting sections are listed in Table~\ref{tab:l1:sections}. Three of them are short enough to display. For $|D|=7$, with $\lambda=\sqrt{-15}$ and $w_0=-\frac{15}4$,
+\[
+P=-\tfrac32-s,\qquad R=w+3=-\tfrac34-s^2 .
+\]
+For $|D|=8$, with $\lambda=2\sqrt5$, the section has $R=1$ and is
+\[
+x=-\frac{\bar Q(z)^2}{2z\,Q(z)},\qquad y=-\frac{Q(z)^2}{2z\,\bar Q(z)},\qquad Q(z)=z^2-(2\sqrt5+i)z+4+\sqrt5\,i,
+\]
+where $\bar Q$ is $Q$ with $i$ replaced by $-i$; the roots of $Q\bar Q$ are $\sqrt5+\zeta$ with $\zeta$ a primitive twelfth root of unity. For $|D|=11$, with $\lambda=4\sqrt{-2}$ and $w_0=-8$,
+\[
+P=s(s^2-4s+7),\qquad R=s^2(s^2+3).
+\]
+Here $P$, $\tilde P$ and $R$ share the root $s=0$; after cancelling it, the point is $[P_1:-\tilde P_1:sR_1]$ with $P_1=s^2-4s+7$ and $R_1=s^2+3$.
+
+\begin{table}[ht]
+\centering\small
+\caption{The Hesse sections. For each $|D|$: the value $w_0=\lambda^2/4$; the shape $(\deg P,\deg R)$; whether $s$ is a common root of $P$ and $R$; the field generated by the coefficients over $\Q(w_0)$; and the height $h(S)=|D|/2$. The polynomials for $|D|\ge43$ are in the accompanying repository.}
+\label{tab:l1:sections}
+\begin{tabular}{@{}rlllll@{}}
+\toprule
+$|D|$ & $w_0$ & shape & common root & coefficients & $h(S)$\\
+\midrule
+$7$ & $-\frac{15}4$ & $(1,2)$ & no & $\Q$ & $\frac72$\\
+$8$ & $5$ & $(2,0)$ & no & $\Q(i,\sqrt5)$ & $4$\\
+$11$ & $-8$ & $(3,4)$ & yes & $\Q$ & $\frac{11}2$\\
+$12$ & $15\cdot2^{-2/3}$ & $(3,0)$ & no & $\Q(i,2^{1/3})$ & $6$\\
+$16$ & $\frac{33}2$ & $(4,2)$ & no & $\Q(\sqrt{-2})$ & $8$\\
+$19$ & $-24$ & $(5,6)$ & yes & $\Q$ & $\frac{19}2$\\
+$27$ & $-40\cdot3^{1/3}$ & $(7,8)$ & yes & $\Q(3^{1/3})$ & $\frac{27}2$\\
+$28$ & $\frac{255}4$ & $(7,4)$ & no & $\Q(i)$ & $14$\\
+$43$ & $-240$ & $(11,12)$ & yes & $\Q$ & $\frac{43}2$\\
+$67$ & $-1320$ & $(17,18)$ & yes & $\Q$ & $\frac{67}2$\\
+$163$ & $-160080$ & $(41,42)$ & yes & $\Q$ & $\frac{163}2$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{remark}\label{rem:l1:sectionchecks}
+For every row of Table~\ref{tab:l1:sections} the identity~\eqref{eq:l1:hesse} holds identically in $s$; this is an exact computation, over $\Q(3^{1/3})$ for $|D|=27$ and over the stated fields in the other rows (files \texttt{scripts/level1\_hesse\_sections.py}, \texttt{data/level1\_section\_d43.json}, \texttt{data/level1\_section\_d67.json}, \texttt{data/level1\_section\_d163.json}). The degrees in $s$ are listed; in the variable $w$ the polynomial $R$ has half the degree. The sections for $|D|=11,16,19,27,28$ were found by a total-degree homotopy on random square subsystems followed by Gauss--Newton on the full system (files \texttt{scripts/hesse\_homotopy.c}, \texttt{scripts/hesse\_sweep.py}), and confirmed by Gr\"obner bases over $\Q$ (msolve and Singular), which show that each shape has exactly the two solutions $\pm S$.
+\end{remark}
+
+\subsection{A norm form for $|D|=43$ and $67$}\label{subsec:l1norm}
+For $D\equiv5\pmod8$, that is $|D|=8k+3$, the sections at $|D|=11,19$ have shape $(2k+1,2k+2)$ and share the root $s=0$, and $\deg P$ equals the norm $(|D|+1)/4$ of $\frac{1+\sqrt D}2$. Write $P=sP_1=E(t)+sM(t)$ with $E=tE_1$, and $R=-tR_1(W)$, with $t=s^2$, $W=w_0-t$, and $R_1$, $M$ monic of degree $k$. The direct system has too many unknowns for $|D|=43$, but it factors through a norm form.
+
+\begin{proposition}\label{prop:l1:normform}
+Put $\mathsf D=6E_1+WR_1$, $\mathsf X=WR_1$ and $\Phi=\mathsf XE_1^2-2E_1^3-R_1^3$. Then:
+\begin{enumerate}
+\item \eqref{eq:l1:hesse} is equivalent to $M^2\mathsf D=t\Phi$;
+\item $\Phi\equiv R_1^3(W^3-27)/27\pmod{\mathsf D}$, so $\mathsf D$ divides $tR_1^3(W^3-27)$;
+\item if $\mathsf D=c\,t\,F_eG^3$ with $F_eH_e=W^3-27$, $\deg F_e=e$, and $R_1=GR_2$, then
+\[
+108\,M^2+t\,N^2=\tfrac4c\,R_2^3H_e,\qquad N=\mathsf D-3\mathsf X .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) Divide~\eqref{eq:l1:hesse} by $t^2$. (2) Use $6E_1\equiv-\mathsf X\pmod{\mathsf D}$. (3) Substitute $E_1=(\mathsf D-\mathsf X)/6$: then $108\Phi=-\mathsf D^3+6\mathsf D^2\mathsf X-9\mathsf D\mathsf X^2+4\mathsf X^3-108R_1^3$ and $4\mathsf X^3-108R_1^3=4R_1^3(W^3-27)$; divide $t\Phi$ by $\mathsf D$.
+\end{proof}
+
+With $t=s^2$ the left side of~(3) is $\Psi(s)\Psi(-s)$ for $\Psi=\sqrt{108}\,M+i\,sN$, so $\Psi$ is a product of roots of $R_2^3H_e$. In every case $\Psi$ is $\kappa\,\eta(s)B(s)^3$ with $B(s)B(-s)=R_2$ and $\eta(s)\eta(-s)=H_e$, and the unknowns reduce to the coefficients of $B$ and $G$ and two constants. For $|D|=43$ ($w_0=-240$, $\lambda=8\sqrt{-15}$) one finds $c=-1$, $\kappa=-2i$, $G=W+93$, $\eta=s+9\sqrt{-3}$ and
+\[
+B=s^4-3\sqrt{-3}\,s^3+252s^2-539\sqrt{-3}\,s+9261,
+\]
+which give integer polynomials $P$ of degree $11$ and $R=s^2(s^2+147)(s^8+531s^6+91728s^4+5539107s^2+85766121)$. For $|D|=67$ ($w_0=-1320$, $\lambda=4\sqrt{-330}$) one finds $G=W^2+858W+90729$, $\eta=s-21\sqrt{-3}$, $\kappa=2i$ and
+\[
+B=s^6+7\sqrt{-3}\,s^5+2367s^4+13824\sqrt{-3}\,s^3+1544265s^2+6305121\sqrt{-3}\,s+195458751,
+\]
+which give integer polynomials $P$ of degree $17$ and $R$ of degree $18$. In both cases~\eqref{eq:l1:hesse} holds identically over $\Q$ (Remark~\ref{rem:l1:sectionchecks}).
+
+\subsection{The Inose model}\label{subsec:l1inose}
+The generic N\'eron--Severi lattice of the family has discriminant $2$, like the Shioda--Inose partners of products $E\times E$. This is made explicit by a second elliptic fibration.
+
+\begin{proposition}\label{prop:l1:inose}
+On the fibre $\varphi=\lambda$ put
+\[
+u=-x^2yz^3,\qquad \xi=u(1-u)\,xz+\tfrac{\lambda^2}{12}u^2,\qquad \eta=-u(1-u)\,x^3yz^5-\tfrac\lambda2u^2(1-u)\,xz .
+\]
+Then
+\[
+\eta^2=\xi^3-\frac{\lambda^4}{48}u^4\,\xi+u^5\Bigl(u^2-2\bigl(1-\tfrac{j}{1728}\bigr)u+1\Bigr),\qquad j=\lambda^6,
+\]
+which is the Inose surface attached to $E\times E$ with $j(E)=j$. The map is birational, with inverse $z=Y/(uT)$, $x=T/z$, $y=-u/(x^2z^3)$, where $T=xz$ and $Y=-x^3yz^5$. The fibration $u$ has singular fibres $2II^*+I_2+2I_1$.
+\end{proposition}
+
+\begin{proof}
+The displayed identity holds modulo the equation $x^2yz^3+xy^2z^3+xyz^4+1=\lambda xyz^3$ of the fibre; this is an exact polynomial computation, by division with remainder in $y$ (the fibration $u$ was found with the repository file \texttt{scripts/toric\_fibrations.gp}). The right side is the Weierstrass form of the Inose surface of $E\times E$ in the normalization of Shioda and Utsumi \cite{Shi06,Uts}. The inverse is read off from the definitions.
+\end{proof}
+
+On the Inose surface, Utsumi \cite{Uts} constructs the section corresponding to an isogeny $E\to E$ of degree $N$: on the Kummer cubic model it is cut out by a plane curve of degree $(N+1)/2$ through $3(N-1)/2$ points coming from the kernel of the isogeny. For $D=-163$ the CM endomorphism $\alpha=\frac{1+\sqrt{-163}}2$ has degree $N=41$, and the kernel polynomial of $\alpha$ on $E\colon y^2+y=x^3-2174420x+1234136692$ is computed exactly.
+
+\begin{proposition}\label{prop:l1:Z163}
+For $D=-163$, Utsumi's section, pulled back to the fibre $\varphi=\lambda$ with $\lambda^2=-640320$, is a rational curve $Z_{\rm I}$ defined over $H=\Q(\sqrt{-10005})$. In a parameter $\mathsf s$ of $Z_{\rm I}$ the coordinates $x,y,z$ are rational functions of degrees $162/161$, $199/203$ and $122/121$, and $x+y+z+1/(xyz^3)=\lambda$ holds identically.
+\end{proposition}
+
+\begin{proof}
+The section was evaluated modulo $60$ primes that split in $\Q(\sqrt{-163})$, using the exact kernel polynomial, and reconstructed over $\Q$ by the Chinese remainder theorem and rational reconstruction; it was already stable at $28$ primes. In the coordinate $\mathsf s=u$, $X=N(\mathsf s)/(\mathsf s^2(\mathsf s+1)^2g(\mathsf s)^2)$ with $N$ palindromic of degree $82$ and $\deg g=38$, with coefficients of up to $261$ digits. The reconstruction is certified a posteriori by exact identities: the Inose equation holds identically, and so does the equation of the fibre after the map of Proposition~\ref{prop:l1:inose} (files \texttt{scripts/utsumi\_modp.gp}, \texttt{scripts/d163\_section\_crt.py}, \texttt{scripts/d163\_beta.py}, \texttt{data/level1\_section\_d163\_inose.json}).
+\end{proof}
+
+\subsection{The section for $|D|=163$}\label{subsec:l1d163}
+The curve $Z_{\rm I}$ meets each fibre of the fibration $z$ in $122$ points. Adding these points in the group law of the fibre defines a section $\mathrm{tr}(Z_{\rm I})$ of the fibration $z$, whose class in $NS_{\rm gen}^\perp\otimes\Q$ is that of $Z_{\rm I}$ up to a rational factor.
+
+\begin{theorem}\label{thm:l1:hesse163}
+For $D=-163$ ($w_0=-160080$) there are integer polynomials $A(s)$, monic of degree $40$, and $R_1(s)$, even of degree $40$, such that $P=sA$ and $R=-s^2R_1$ satisfy~\eqref{eq:l1:hesse} identically. The section $S$ they define is $\mathrm{tr}(Z_{\rm I})$ plus a section of order three, and it has height $\frac{163}2$. Over $\Q$, $A$ factors into irreducible factors of degrees $14$ and $26$, and $R_1$ into irreducible factors of degrees $4$, $8$ and $28$, each even in $s$.
+\end{theorem}
+
+\begin{proof}
+For a prime $p$ in which $\lambda$ lies in $\F_p$ and a value $z_0\in\F_p$, the $122$ points of $Z_{\rm I}$ on the fibre $z=z_0$, the cubic $X^2Y+XY^2+Z^3=wXYZ$ with $w=z_0(\lambda-z_0)$, are the roots of a polynomial of degree $122$; summing each Galois orbit in $\F_{p^k}$ and descending gives $\mathrm{tr}(Z_{\rm I})(z_0)$. Interpolating $180$ such values recovers $\mathrm{tr}(Z_{\rm I})$ modulo $p$; adding the $3$-torsion section $(1:0:0)$ gives a section of exactly the Hesse shape of Lemma~\ref{lem:l1:hesse}, with $P=sA$ and $R=-s^2R_1$, independent of the sign of $\lambda$ modulo $p$. Chinese remaindering over eight primes near $2^{62}$ gives integer coefficients, of up to $106$ digits, which are stable when one prime is left out. The reconstruction is then certified by the exact identity~\eqref{eq:l1:hesse} over $\Q$ (files \texttt{scripts/hesse41\_prime.py}, \texttt{scripts/hesse41\_reconstruct.py}, \texttt{data/level1\_section\_d163.json}). The factorizations are exact computations over $\Q$, and also over $H$, with the same degrees. The height is computed in Section~\ref{sec:l1bloch}.
+\end{proof}
+
+\begin{remark}\label{rem:l1:normform163}
+The section of Theorem~\ref{thm:l1:hesse163} confirms the pattern of Section~\ref{subsec:l1norm}: in the norm form of Proposition~\ref{prop:l1:normform}, $\mathsf D=c\,t\,(W^2+3W+9)\,G^3$ is a pure cube times the factor of degree $e=2$, with $\deg G=6$,
+\[
+G=W^6+220905W^5+14098319670W^4+282309170249309W^3+1509418556822605158W^2+\cdots,
+\]
+and $\gcd(R,E)=s^2G(w_0-s^2)$ has degree $14$, which is the intersection number $S\cdot O$ required by Shioda's height formula. The norm form of degree $20$ itself, with $20$ unknowns, could not be solved by Newton-type methods: random starts converge to near-solutions with residuals of the order of $e^{-\pi\sqrt{163}}$, on a valley along which the Jacobian has condition number about $10^{27}$. The trace construction avoids this.
+\end{remark}
