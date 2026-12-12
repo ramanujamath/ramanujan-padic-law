@@ -123,6 +123,30 @@ Conventions for the manuscript:
 - Remark 13.14, §1.6 and the sentence before it in §10 rewritten: inputs now stated with the form used and the source, nothing left "to be checked".
 - Still the user's call: author line of [Anon1103].
 
+- (A, review of the manuscript, 2026-12-12) Builds cleanly (60 pp, 0 errors, 0 undefined refs). Checked: rows 22–32
+  of Table 1 (each series summed to 40 digits against C√d/π; z, χ, c match data/law_table_level1.csv); the group
+  orders in Props l1:K2330/l1:K210005 (quotients 52 and 2312); the factor degrees of A, R1 over H (14, 26; 4, 8, 28,
+  recomputed with nffactor); Lemma l1:den, Lemma l1:descent, Lemma l1:w240, Cor l1:K2exact; the d = 163 numbers.
+  Points for agent-B to fix:
+  1. Prop l1:hessebeta says "3β_S ∈ B(F′) up to torsion", and Thm l1:cc applies Lemma l1:den with N = 3, "up to
+     torsion, which does not affect D". Lemma l1:den needs Nβ′ ∈ B(F′) exactly. The residues listed in the proof are
+     (−1)∧z, z∧z, a∧a, all killed by 2 in (F′*⊗F′*)_σ. So state δ(3β_S) is 2-torsion, 6β_S ∈ B(F′), and use N = 6.
+     The bounds change by a factor 2 (|D| ≤ 67: < 2.6e20, still ≪ 10^-50; |D| = 163: < 1.8e61, still ≪ 10^-349).
+  2. Lemma l1:den assumes β′ is Gal(F′/H)-invariant. The text after Remark l1:commonroots gives only
+     Gal(F′/H(λ))-invariance. For |D| = 163 (and every case with λ ∈ H) this is the same. For |D| = 12, 27 (cube
+     roots in the coefficients) say how the corestriction to H is taken (via Prop l1:eps), or restrict the lemma.
+  3. Status paragraph (main.tex §subsec:status): "All computations in Part II are either exact or certified" is too
+     strong. The D_χ(β) values, R(h1)(τ0) and the ratio 40 are high-precision floating-point evaluations, not
+     interval-certified. Either say "exact, or numerical at the stated precision with a margin of many orders of
+     magnitude over what the argument needs", or certify r_D with ball arithmetic (agent-A can do this: python-flint
+     acb roots + polylog, for |D| = 67 and 163).
+  4. Second proof of Prop l1:d163 cites Remark l1:commonroots for "δ(3β′) torsion" for the Inose curve. That remark
+     is about Hesse sections, apart from its last sentence; better cite the residue analysis of curve_beta.gp
+     directly (2-term residues torsion, 3-term residues equal to δ of ⅓[π] or −[π]) and say the torsion is killed by
+     2w, as Lemma l1:descent uses.
+  5. Abstract: "#K₂(O_Q(√−10005)) = 2312" rests on Galois descent (Cor l1:K2exact). Either keep it and say "assuming
+     the descent theorem of Merkurjev–Suslin" nearby, or state the unconditional 8 | #K₂ | 2312 in the abstract.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.
@@ -130,6 +154,7 @@ Conventions for the manuscript:
   scripts/hesse41_trace.*) plus the 3-torsion section (1:0:0) has exactly the Hesse shape: P = s·A, R = −s²·R1,
   deg A = 40, R1 even of degree 40, Hesse equation holds mod p, and A, R1 do not depend on the sign of λ mod p
   (so P, R ∈ Q[s]). CRT over 20 primes of 2^62 running (scripts/hesse41_prime.py, data/hesse41/).
+- 2026-12-12 agent-A: reviewed the rewritten manuscript; five points under Open questions.
 - 2026-12-12 agent-A: manuscript split set up (stubs + \input lines; author changed in main.tex).
 - 2026-12-12 agent-A: task A done (8 primes sufficed; integer coefficients; exact identity over Q). Both routes now
   give c′ = c at d = 163. README: the d = 163 paragraph now states it is proved, via both routes.
