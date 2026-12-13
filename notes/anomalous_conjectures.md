@@ -11,7 +11,7 @@ residues by lattice reduction on 150–220 primes, checked on all (≈500) prime
    combination of Fermat quotients). For class number ≥ 4 the field ℚ(t₀, √D) is multiquadratic and W lies in a
    *real* quadratic subfield (e.g. ℚ(√6), ℚ(√33), ℚ(√177)). Every fit is checked on 190–370 held-out primes.
 2. **Complete mod p⁴ law** S_p ≡ Aχp + χp²X^ + p³[cL(3−p,χ) + quadratic in logs + finite dilogarithms] (section 4):
-   for the 30 rational-W series (held-out checked) and now also for most quadratic-W series (section 4b), where
+   for the 30 rational-W series (held-out checked) and now also for 40 of the 44 quadratic-W series (section 4b) — 70 of 74 in all, where
    the p² lift has to be **Frobenius-twisted** (an extra (1 − (m/p))X_p appears at p³, exactly) and the
    √m-component of the finite dilogarithm is twisted by (m/p). Status file: `data/anomalous/p3_status.json`.
 3. Negative results: level 11 (Cooper): S_p/(pA) mod p is not a character, not a_p(11a)/c, not a combination with
@@ -182,11 +182,15 @@ Observations.
   L8 1/160: −5/2; L8 1/800: −1; (10,3,9) 1/900: −2/3; Leg(32,12,256) −1/4032: 63/64.
 * The prime of A sometimes has to be in the dilogarithm set (6A at 1/39200, A = 53: fails with S ≤ 50, validated on
   152/152 primes once 53 is allowed).
-* Series still without a validated p³ law include 6A at 1/10400 (D = −39), −1/2704, −1/1123600, (10,3,9) at 1/10404,
-  −1/1123596, L5 at −1/828 (D = −23, h = 3), −1/15228 (D = −47, h = 5): even with general denominators and all
-  primes of 6zAB in S no small fit was found. Our guess: here the dilogarithms of the whole ring class field (not just
-  of its genus subfield) are needed; for D = −31 (h = 3, 6A at −1/24304) the quadratic dilogarithms suffice, so this
-  is not simply a matter of the class number.
+* **Implementation that made the difference** ("lean" mode of `fit_p3q2.py`): build the Frobenius twist into the
+  lift and use only the Galois-compatible twists (Re Li₂ untwisted, Im Li₂ twisted by (m/p)); this cuts the number
+  of unknowns by a factor ≈4, so much larger S-unit sets (denominators up to 400, all primes of 6zAB, including the
+  prime of A) and data up to p < 6000–8000 become affordable.
+* Status at the end of the night: **70 of 74** series have a held-out-validated mod p⁴ law (see
+  `data/anomalous/p3_status.json`). Open: 6A at −1/2704 and −1/1123600 (D = −4, z with large square denominators
+  52², 1060²), and (10,3,9) at −1/1123596 (D = −59), Leg(54,21,729) at 1/27000108 (D = −267) (not yet found with the large sets; runs interrupted by an environment restart). For the two 6A
+  cases even 200+ dilogarithm features give no small fit, so something structurally new may enter (the CM order
+  has large conductor there).
 
 Simplest example (6A, Σ(5n+1)u_n/96ⁿ, D = −8, k = ℚ(√−2), validated on 354 held-out primes):
 X_p = −Im log_p(1+√−2), c = 0, and with q = q_p, I = I_p(1+√−2), (α) = Li₂,p(α), χ = χ₋₈:
