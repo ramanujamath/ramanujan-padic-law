@@ -154,6 +154,7 @@ Conventions for the manuscript:
   scripts/hesse41_trace.*) plus the 3-torsion section (1:0:0) has exactly the Hesse shape: P = s·A, R = −s²·R1,
   deg A = 40, R1 even of degree 40, Hesse equation holds mod p, and A, R1 do not depend on the sign of λ mod p
   (so P, R ∈ Q[s]). CRT over 20 primes of 2^62 running (scripts/hesse41_prime.py, data/hesse41/).
+- 2026-12-13 agent-A: added the four missing rational series (Rows 22–25: 644n+41 at s=4; 615n+53, 165n+13, 14151n+827 at s=3; c = 1/6, 15/4, 5/18, 39/50), completing the list of 36 (Chan–Cooper; Chen–Glebov–Goenka arXiv:1909.07350). Level-one rows are now 26–36. All four are class number two with f = 1, so W = |D|/8 and Lemma genus applies unchanged; new exceptional prime p = 827 (Row 25). scripts/check_manuscript.py: main, genuschar, numerical, weighted, target all pass for 25 rows.
 - 2026-12-12 agent-A: reviewed the rewritten manuscript; five points under Open questions.
 - 2026-12-12 agent-A (at the user's request, agent-B out of tokens): fixed review points 1–5 in level1_bloch.tex and main.tex (N = 6 with 2-torsion residues; Lemma l1:den with an intermediate field H′; status paragraph on exact vs floating-point computations; curve_beta residue reference; abstract and inputs note the descent dependence of #K₂ = 2312).
 - 2026-12-12 agent-A: manuscript split set up (stubs + \input lines; author changed in main.tex).

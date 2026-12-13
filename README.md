@@ -2,7 +2,7 @@
 
 Anonymous
 
-This repository contains a mod p⁴ law for all 21 rational Ramanujan-type series for 1/π in the three hypergeometric families (½)³, (½)(⅓)(⅔) and (½)(¼)(¾). It also contains the transfer of the proof of Ramanujan's 1103 supercongruence ([zhao-1103-supercongruence](https://github.com/ramanujamath/zhao-1103-supercongruence)) to all of these series.
+This repository contains a mod p⁴ law for all 25 rational Ramanujan-type series for 1/π in the three hypergeometric families (½)³, (½)(⅓)(⅔) and (½)(¼)(¾). It also contains the transfer of the proof of Ramanujan's 1103 supercongruence ([zhao-1103-supercongruence](https://github.com/ramanujamath/zhao-1103-supercongruence)) to all of these series.
 
 ## The law
 
@@ -25,7 +25,7 @@ For the 1103 series this gives c = −5/1089 (Zhao's constant). For (42n+5)/64�
 
 ## Status
 
-- **The law.** It is verified exactly for all 21 series and all good primes p < 140 (`data/law_table.csv`, `scripts/check_law.py`). The closed formula for c agrees with the fitted constants to 30 digits.
+- **The law.** It is verified exactly for all 25 series and all good primes p < 140 (`data/law_table.csv`, `scripts/check_law.py`). The closed formula for c agrees with the fitted constants to 30 digits.
 - **The proof.** Every series-dependent input of the 1103 proof is either proved, reduced to a classical identity, or verified, for all 21 series (`paper/all21.pdf`). These inputs are:
   - the Frobenius matrix and the weighted truncation;
   - the model with Γ₀(ℓ)-structure;
@@ -82,12 +82,12 @@ d = 163 gives Chudnovsky's 545140134n + 13591409.
 
 | Path | Contents |
 |---|---|
-| `manuscript/main.tex`, `manuscript/main.pdf` | **Manuscript** (22 pp.): full proof for all 21 series, in journal form |
+| `manuscript/main.tex`, `manuscript/main.pdf` | **Manuscript** (22 pp.): full proof for all 36 rational series (25 at levels 2, 3, 4 and 11 at level 1), in journal form |
 | `notes/numerical_companion.tex`, `.pdf` | Worked example at p = 13 and the list of numerical checks (not needed for the proofs) |
 | `scripts/check_manuscript.py` | One check per numbered statement of the manuscript, in its notation (about a minute); only the check `main` is part of a proof |
 | `paper/all21.tex`, `paper/all21.pdf` | Working summary: the law, the input table for levels 2, 3 and 4, and the status |
 | `notes/` | Working notes: `step1_level4` (Frobenius matrix), `step2_level4` (model, Fricke, CM line), `step3_level4` (Eisenstein normalization), `levels34` (levels 3 and 4 combined) |
-| `data/law_table.csv` | The 21 series with χ and the constant c |
+| `data/law_table.csv` | The 25 series of levels 2, 3, 4 with χ and the constant c (rows 3g, 3h, 3i, 4l are the series 615n+53, 165n+13, 14151n+827, 644n+41, added in December 2026: they complete the list of 36 rational series of Chan–Cooper and Chen–Glebov–Goenka) |
 | `data/c_formula_check.csv` | The closed formula for c against the fitted constants, with D_real and W |
 | `scripts/check_law.py` | Exact check of the mod p⁴ law |
 | `scripts/verify_inputs.py` | Checks of the weighted formula (exact), CM eigenline, genus identity, formula for c (numerical) and finite endpoints (exact) |
@@ -123,7 +123,7 @@ Python 3 with `sympy` and `mpmath`:
 ```sh
 cd scripts
 python3 check_manuscript.py       # every check listed in notes/numerical_companion.pdf (about a minute)
-python3 check_law.py 140        # the law, all 21 series, p < 140
+python3 check_law.py 140        # the law, all 25 series, p < 140
 python3 verify_inputs.py all    # all inputs (a few minutes)
 ```
 

@@ -3,7 +3,7 @@
 Notation is the manuscript's: a series is  sum_n (A n + B) a_n^{(s)} z^n = C sqrt(d)/pi,
 so A is the SLOPE and B the CONSTANT TERM.  (The older scripts in this folder use the opposite letters.)
 
-Only the check `main` (Proposition 8.1, the primes below 200 and p = 1103, 1123) is part of the proof.
+Only the check `main` (Proposition 8.1, the primes below 200 and p = 1103, 1123, 827) is part of the proof.
 The other checks test intermediate statements independently of their proofs; see notes/numerical_companion.pdf.
 
   ops        (2.1), (2.2), (3.1)    theta J + M^T J + J M = 0, det J = a^3, beta_0 = N gamma_s, recurrence of r_n(v),
@@ -14,8 +14,8 @@ The other checks test intermediate statements independently of their proofs; see
   genuschar  (2.4)                  chi_K = chi * chi_real on primes < 800                          [exact]
   weighted   Proposition 4.2        V g_0(t) = 0, D_{2,p} = 0, S_p = B chi(p) p - (beta_0 t/a) p^3 D_{3,p}  [exact]
   target     (4.1)                  D_{3,p}/a(t) = -c L(3-p,chi)/(beta_0 t) in F_p                    [exact]
-  main       Theorem 1.1, Prop. 8.1 all 21 series, all primes 5 <= p < 200 with p not dividing den(z),
-                                    and Row 20 at p = 1103, Row 21 at p = 1123                       [exact]
+  main       Theorem 1.1, Prop. 8.1 all 25 series, all primes 5 <= p < 200 with p not dividing den(z),
+                                    and Row 20 at p = 1103, Row 21 at p = 1123, Row 25 at p = 827                       [exact]
   numerical  Lemma 4.1, Lemma 6.1,  delta_CM = -B/A and z(tau_0) = z; W of Table 3; c from the formula
              Theorem 1.2            of Theorem 1.2                                                   [30 digits]
   endpoint   Proposition 7.1        sum_a chi(a) Lambda_p(zeta^a) = G(chi) L(3-p,chi) mod p          [exact]
@@ -52,7 +52,12 @@ ROWS = [
  (19, 4, 280, 19, Fr(1, 9801), -11, 8, Fr(-5, 24), '0', '11/2', Fr(11)),
  (20, 4, 26390, 1103, Fr(1, 99**4), -8, 29, Fr(-5, 1089), '0', '29/2', Fr(29)),
  (21, 4, 21460, 1123, Fr(-1, 882**2), -4, 37, Fr(50, 147), '1/2', '37/4', Fr(37, 2)),
+ (22, 4, 644, 41, Fr(-1, 25920), -20, 5, Fr(1, 6), '1/2', '25/4', Fr(25, 2)),
+ (23, 3, 615, 53, Fr(-1, 1024), -3, 41, Fr(15, 4), '1/2', '41/12', Fr(123, 8)),
+ (24, 3, 165, 13, Fr(-1, 3024), -7, 21, Fr(5, 18), '1/2', '49/12', Fr(147, 8)),
+ (25, 3, 14151, 827, Fr(-1, 250000), -3, 89, Fr(39, 50), '1/2', '89/12', Fr(267, 8)),
 ]
+EXTRA_P = {20: 1103, 21: 1123, 25: 827}   # rows with a prime factor > 200 in their data
 # Table 2: family s -> constants
 FAM = {
  4: dict(ell=2, N=256, beta=(24, 176, 384), mu=10, eps=12, parts=lambda n: [(4, 4*n, 1), (1, n, -4)]),
@@ -275,7 +280,7 @@ def check_genuschar():
         for p in sp.primerange(5, 800):
             if p in bad: continue
             if kron(D, p) != kron(Dc, p)*(kron(Dr, p) if Dr != 1 else 1): ok = False
-    return report('genuschar', ok, 'chi_K(p) = chi(p) chi_real(p) for all 21 rows, good p < 800')
+    return report('genuschar', ok, f'chi_K(p) = chi(p) chi_real(p) for all {len(ROWS)} rows, good p < 800')
 
 # ---------------------------------------------------------------- weighted: Proposition 4.2
 def Lneg_exact(D, p):
@@ -369,8 +374,8 @@ def check_main(pmax=200):
             rhs = B*kron(Dc, p)*p + c*p**3*L
             ok &= vp(rhs, p) >= 0 and (Sp_modp4(row, p) - modp(rhs, p**4)) % p**4 == 0; n += 1
         extra = ''
-        if rn in (20, 21):
-            p = 1103 if rn == 20 else 1123
+        if rn in EXTRA_P:
+            p = EXTRA_P[rn]
             rhs = (B*kron(Dc, p)*p + modp(c, p**4)*p**3*Lneg_modp(Dc, p)) % p**4
             okx = (Sp_modp4(row, p) - rhs) % p**4 == 0; ok &= okx; extra = f" and p={p}: {okx}"
         allok &= report('main', ok, f"Row {rn:2d}: all {n} primes 5<=p<{pmax}, p not dividing den(z){extra}")
@@ -416,9 +421,9 @@ def check_numerical():
         e2 = abs(cf - mp.mpf(c.numerator)/c.denominator)
         ok_cm &= e0 < 1e-10; ok_W &= e1 < 1e-25; ok_c &= e2 < 1e-25
         worst = [max(worst[0], e0), max(worst[1], e1), max(worst[2], e2)]
-    report('cm', ok_cm, f"delta_CM = -B/A and z(tau_0) = z at all 21 points (max error {mp.nstr(worst[0], 3)})")
-    report('genus', ok_W, f"W as in Table 3 for all 21 rows (max error {mp.nstr(worst[1], 3)})")
-    report('cformula', ok_c, f"c as in Table 1 for all 21 rows (max error {mp.nstr(worst[2], 3)})")
+    report('cm', ok_cm, f"delta_CM = -B/A and z(tau_0) = z at all {len(ROWS)} points (max error {mp.nstr(worst[0], 3)})")
+    report('genus', ok_W, f"W as in Table 3 for all {len(ROWS)} rows (max error {mp.nstr(worst[1], 3)})")
+    report('cformula', ok_c, f"c as in Table 1 for all {len(ROWS)} rows (max error {mp.nstr(worst[2], 3)})")
     return ok_cm and ok_W and ok_c
 
 # ---------------------------------------------------------------- endpoint: Proposition 7.1
