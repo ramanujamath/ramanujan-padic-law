@@ -54,3 +54,33 @@ p-adic logarithm, so a statement of the law needs a new p^2 term (and a correcte
   (10,3,9): -1/12→16, 1/54→3/4, 1/100→16/25, -1/108→81/16, 1/324→9/16, 1/39204→176/243;
   (17,6,72): -1/64→64, 1/432→4/81, -1/864→16/3, -1/10368→6561/256, 1/81→3^-16.
   For every series with |D|>4 no rational W in the primes 2,3,5,7 and those dividing z, D, A, B was found.
+
+## Remaining levels (2026-12-13, second pass)
+**Systematic family search.** Integer solutions of
+ (n+1)^3 u_{n+1} = (2n+1)(a n^2+a n+b) u_n - n(c n^2+d) u_{n-1}, |a|<=40, |b|<=20, |c|<=600, |d|<=60 (checked to n=80),
+and of Zagier's (n+1)^2 u_{n+1} = (a n^2+a n+b) u_n - c n^2 u_{n-1}, |a|<=60, |b|<=30, |c|<=1000 (then C(2n,n)·u).
+After removing degenerate/rescaled ones and those with non-integral mirror map, the new families are
+AZ-type (9,3,-27,0), (12,4,16,0), (16,8,256,0), (11,5,125,0), (14,6,192,-12), (4,2,16,-4), (20,8,432,-48), and the
+Hadamard products C(2n,n)×(32,12,256), C(2n,n)×(54,21,729). (The six Zagier sporadic cases were already covered.)
+
+**Law holds (d = 0 families):**
+ (9,3,-27,0): z=-1/3 (2n+1... B/A=2, χ_-3, c=1), z=1/27 (B/A=4, χ_-3, c=-9/4);
+ (12,4,16,0): z=-1/4 (B/A=2, χ_-4, c=2);  (16,8,256,0): z=-1/16 (B/A=2, χ_-4, c=6).
+ With the earlier Apéry/Domb/AZ results: every CM series of a family with d = 0 satisfies the law (17 series).
+**Only mod p^2:** (14,6,192,-12) at 1/36, 1/144, 1/2916; C(2n,n)×(32,12,256) at -1/192, 1/576, -1/4032;
+ C(2n,n)×(54,21,729) at 9 points including χ_-123 (z=1/110700) and χ_-267 (z=1/27000108). The last two are the
+ class-number-two CM points of the hypergeometric level-3 rows 22-25 (where the law holds): the same CM point, expanded
+ in a different coordinate, only satisfies the congruence mod p^2. So the p^2 term is a property of the coordinate
+ (an algebraic change of variable), not of the CM point.
+**No CM points found** for (11,5,125,0), (4,2,16,-4), (20,8,432,-48) in the scanned range.
+
+**Corrected law in the simplest case.** For C(2n,n)×(12,4,32) (level 8), z=1/64, (6n+1):
+ S_p ≡ χ_-4(p) p 2^{1-p} - 6 p^3 L(3-p, χ_-4)  (mod p^4) at all 37 primes 11<=p<190.
+ For A>1 or non-square W neither A·W^{(p-1)/2} nor (A-1)+W^{(p-1)/2} gives a rational c: the p^3 term is not identified.
+
+**Level 11** (x = η(τ)^2η(11τ)^2/(5Z), Z = (11E_2(11τ)-E_2(τ))/10; s_n = 1,12,444,20028,..., 4-term recurrence):
+ rational CM values z=-1/68 (55n+21) and z=-1/228 (1105n+307), confirmed as 1/π series numerically
+ ((πV)^2 = 1336336/2041875 and 168896016/335781875). Here even the mod p^2 congruence fails: S_p ≡ 0 (mod p) but
+ S_p/(pA) mod p is not ±1 (not a_p of 11a either). The level-11 operator is not a symmetric square, so the
+ method does not apply as it stands.
+**Levels 12 and 18** not yet treated (need their Hauptmoduln/weight-2 forms).
