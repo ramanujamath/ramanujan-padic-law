@@ -64,7 +64,7 @@ AZ-type (9,3,-27,0), (12,4,16,0), (16,8,256,0), (11,5,125,0), (14,6,192,-12), (4
 Hadamard products C(2n,n)×(32,12,256), C(2n,n)×(54,21,729). (The six Zagier sporadic cases were already covered.)
 
 **Law holds (d = 0 families):**
- (9,3,-27,0): z=-1/3 (2n+1... B/A=2, χ_-3, c=1), z=1/27 (B/A=4, χ_-3, c=-9/4);
+ (9,3,-27,0): z=-1/3 (B/A=2, χ_-3, c=1), z=1/27 (B/A=4, χ_-3, c=-9/4);
  (12,4,16,0): z=-1/4 (B/A=2, χ_-4, c=2);  (16,8,256,0): z=-1/16 (B/A=2, χ_-4, c=6).
  With the earlier Apéry/Domb/AZ results: every CM series of a family with d = 0 satisfies the law (17 series).
 **Only mod p^2:** (14,6,192,-12) at 1/36, 1/144, 1/2916; C(2n,n)×(32,12,256) at -1/192, 1/576, -1/4032;
