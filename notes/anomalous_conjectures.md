@@ -60,10 +60,43 @@ Structural observations.
   (7,2,−8), (10,3,9), (12,4,32)). A truncated sum does not commute with an algebraic change of variable; the defect
   at p² is the p-adic logarithm of the algebraic factor at the CM point, which lies in the genus/ring class field.
 
-Not yet identified (16 series, mostly CM discriminants with class number ≥ 4): (10,3,9) at 1/900, 1/10404, −1/396,
-−1/1123596; L8 at 1/800, 1/156832, −1/1568; (17,6,72) at 1/2736, 1/24336, −1/39168; Leg(32,12,256) at −1/4032;
-Leg(54,21,729) at 1/1836, −1/3267, 1/110700, 1/27000108; Franel⁴ at 1/5776. Presumably W needs elements of the ring
-class field beyond its quadratic subfields.
+### 2a. The last 16 series (resolved in the second half of the night) — now 74/74
+These were the series with CM class number ≥ 4. For the C(2n,n)×(a,b,c) and Legendrian families, x(t₀) = z has a
+root t₀ of degree 4 and **F = ℚ(t₀, √D) is always multiquadratic** (triquadratic of degree 8, or biquadratic of degree 4
+for the Legendrian ones; `nfsubfields`) — i.e. F is the genus field. Fitting X_p against the Im-logs of the
+(S-)unit groups of **all** quadratic subfields of F (S = primes | 6zAB) gives, for every one of the 16 series, a
+small-height fit that uses **a single quadratic subfield** k = ℚ(√m), and that was validated on all held-out primes
+(fit on the first 150 admissible primes ≥ 100, checked on the next 191–370, no exception):
+
+  **X_p ≡ (1/N) · Im_k log_p(W)  (mod p)**,  where W^{p²−1} ≡ 1 + p(a + b√m) (mod p²), Im_k log_p(W) := b.
+
+| # | family | z | A+Bn | D | k | X_p |
+|---|---|---|---|---|---|---|
+| 14 | (10,3,9) | 1/900 | 1+7n | −8 | ℚ(√6) | ⅛ Im log(−16+√6), N(W) = 2·5³ |
+| 15 | (10,3,9) | 1/10404 | 7+65n | −24 | ℚ(√2) | 1/24 Im log(71−8√2), N(W) = 17³ |
+| 19 | (10,3,9) | −1/396 | 7+40n | −11 | ℚ(√33) | Im log(561+161√33) |
+| 22 | (10,3,9) | −1/1123596 | 2587+36040n | −59 | ℚ(√177) | ⅓ Im log(W), W of norm −2¹⁴·3·23²⁴·59 (7 terms, height 4) |
+| 31 | L8 | 1/800 | 1+7n | −24 | ℚ(√6) | ⅓ Im log(−2+3√6), N(W) = −2·5² |
+| 33 | L8 | 1/156832 | 193+2310n | −116 | ℚ(√29) | ⅓ Im log(35215−12461√29), N(W) = −2²·13⁸ |
+| 36 | L8 | −1/1568 | 23+165n | −8 | ℚ(√2) | Im log(31+41√2), N(W) = −7⁴ |
+| 42 | (17,6,72) | 1/2736 | 8+65n | −19 | ℚ(√57) | Im log(285−41√57) |
+| 43 | (17,6,72) | 1/24336 | 107+1085n | −4 | ℚ(√3) | Im log(194−55√3), N(W) = 13⁴ |
+| 49 | (17,6,72) | −1/39168 | 73+770n | −51 | ℚ(√17) | −14/3 Im log(4−√17) + 5 Im log((√17−3)/(√17+3)) = ⅓ Im log(171633+38473√17), N(W) = 2³² |
+| 55 | Leg(32,12,256) | −1/4032 | 1+8n | −7 | ℚ(√7) | ¼ Im log(5+√7), N(W) = 2·3² |
+| 59 | Leg(54,21,729) | 1/1836 | 11+96n | −51 | ℚ(√17) | 24 Im log(4−√17) + 18 Im log((√17+3)/(√17−3)), N(W) = 2³⁸ |
+| 60 | Leg(54,21,729) | −1/3267 | 2+15n | −15 | ℚ(√5) | −48/25 Im log((1−√5)/2) + 18/25 Im log((1−3√5)/(−1−3√5)), N(W) = 11³⁶ |
+| 62 | Leg(54,21,729) | 1/110700 | 527+6144n | −123 | ℚ(√41) | 5 terms, height 36 |
+| 64 | Leg(54,21,729) | 1/27000108 | 87659+1500000n | −267 | ℚ(√89) | 5 terms, height 54 |
+| 69 | Franel⁴ | 1/5776 | 47+408n | −95 | ℚ(√−95) | Im log(7787−261√−95), N(W) = 2²⁶ |
+
+Exact term lists: `data/anomalous/fit_quadsub.json`; the combined W: `data/anomalous/p2_quadsub_summary.json`
+(scripts `fit_quadsub.py`, and `fit_quartic.py` for the equivalent fit in the octic field itself, also validated).
+
+So **every one of the 74 anomalous series has a p² term of the form (1/N)·Im log_p(W), W an S-unit of one quadratic
+subfield of the genus field (or a rational S-unit, where "Im" is replaced by q_p)**. For the real-quadratic cases the
+p² term is not a CM-type quantity at all: it is a p-adic regulator-type quantity of a real quadratic field.
+Observation: k is never ℚ(√D) itself for the C(2n,n)-type families once h(D) ≥ 4; it is a real quadratic subfield of
+the genus field (ℚ(√6) for D = −24, ℚ(√33) for D = −11·3, …).
 
 ## 3. The p³ term (partial)
 With the p-adic-log lift X^_p := Σ c·log_p(W^{p²−1})/(p(p+1)) mod p², the residue
