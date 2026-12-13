@@ -33,7 +33,7 @@ def imlog_lift(g, m, p):
 def fund_disc(n):
     n = int(pari.coredisc(n)); return n
 
-def fit(rec, TW=True, PMIN=200, PMAX=4000, NFIT=None, LALL=False, GENUS=False):
+def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=None, LALL=False, GENUS=False):
     i = rec['i']; fam, z, A, B, D = SERIES[i]
     terms = {k: Fr(v) for k, v in rec['terms'].items()}
     m = rec['ms'][0] if False else None
@@ -43,7 +43,8 @@ def fit(rec, TW=True, PMIN=200, PMAX=4000, NFIT=None, LALL=False, GENUS=False):
         else:
             mm = int(k.split('[')[1].split(']')[0]); m = mm
             gt.append((pari(k.split('=')[1]), c))
-    S = sorted(l for l in set(sp.primefactors(abs(z.numerator * z.denominator * A * B) * 6)) if l <= 50)
+    S = sorted(l for l in set(sp.primefactors(abs(z.numerator * z.denominator * A * B) * 6)) if l <= int(os.environ.get('SCAP', 50)))
+    Sd = [l for l in S if l <= 50]
     # odd characters for L
     Ls = {D}
     if m is not None and GENUS:
@@ -51,9 +52,10 @@ def fit(rec, TW=True, PMIN=200, PMAX=4000, NFIT=None, LALL=False, GENUS=False):
         if Dp < 0: Ls.add(Dp)
     if LALL: Ls |= set(LVO)
     Ls = [d for d in Ls if d in LVO or d == D]
-    rat = sunits(S, 100)[:12]
+    cm_same = m is not None and fund_disc(m) == fund_disc(D)
+    rat = sunits(Sd, int(os.environ.get('RATB', 100)))[:int(os.environ.get('RATN', 12))]
     rt = li2_table(0, [(x.numerator, 0, x.denominator) for x in rat], PMIN, PMAX)
-    quads = quad_sunits(m, S, U=40, cap=16) if m is not None else []
+    quads = quad_sunits(m, Sd, U=int(os.environ.get('QU', 40)), cap=int(os.environ.get('QCAP', 16))) if m is not None else []
     qtab = li2_table(m, quads, PMIN, PMAX) if quads else {}
     base_q = S
     rows = []; F = {}
@@ -88,7 +90,8 @@ def fit(rec, TW=True, PMIN=200, PMAX=4000, NFIT=None, LALL=False, GENUS=False):
         for k, v in list(feats.items()):
             add(k, v)
             if TW and m:
-                add('tw*' + k, tw * v); add('ch*' + k, ch * v); add('chtw*' + k, ch * tw * v)
+                if cm_same: add('ch*' + k, ch * v)          # (m/p) = chi(p): only two twists are distinct
+                else: add('tw*' + k, tw * v); add('ch*' + k, ch * v); add('chtw*' + k, ch * tw * v)
     names = list(F)
     nf = len(names)
     fitn = NFIT or min(len(rows) - 60, max(nf + 40, 150))
@@ -108,7 +111,7 @@ def fit(rec, TW=True, PMIN=200, PMAX=4000, NFIT=None, LALL=False, GENUS=False):
 if __name__ == '__main__':
     src = sys.argv[1]; ids = [int(x) for x in sys.argv[2:]]
     recs = {r['i']: r for r in json.load(open(src)) if 'terms' in r}
-    out_path = os.path.join(ROOT, 'data', 'anomalous', 'fit_p3q2.json')
+    out_path = os.environ.get('P3OUT') or os.path.join(ROOT, 'data', 'anomalous', 'fit_p3q2.json')
     try: out = json.load(open(out_path))
     except Exception: out = []
     for i in ids:

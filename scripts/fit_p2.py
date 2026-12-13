@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def load(i):
     rows = []
-    for l in open(os.path.join(ROOT, 'data', 'anomalous', f'{i:02d}.txt')):
+    for l in open(os.path.join(ROOT, 'data', os.environ.get('LAWDIR', 'anomalous'), f'{i:02d}.txt')):
         p, ch, S, L = l.split()
         if ch == 'ERR': continue
         rows.append((int(p), int(ch), int(S), int(L)))
