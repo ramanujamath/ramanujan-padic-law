@@ -1,0 +1,119 @@
+"""p^3 term for the series whose p^2 term is (1/N) Im_k log_p(W) in a quadratic field k = Q(sqrt m) (fit_quadsub.json).
+Lift:  X^_p := sum_t c_t * Im_k[(p-1)/p * log_p g_t]  +  sum_l a_l lambda_p(l)   (mod p^2).
+Residue Y_p := chi(p)(S_p - A chi(p) p - chi(p) p^2 X^_p)/p^3 mod p, fitted against
+  chi(p) L(3-p, chi_D), chi(p) L(3-p, chi_{D'}) for the odd genus characters D' (|D'| <= 60 data),
+  products of the first-order logs (q_l, Im g_t, and the real parts are combinations of q_l),
+  Li2_p of rational S-units and both components of Li2_p of S-units of k,
+and every feature also twisted by the Kronecker symbol (m/p) [option TW]."""
+import sys, os, json, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fit_p2 import *
+from fit_p3dilog import sunits, li2
+from fit_p3quad import quad_sunits, li2_table, LVO
+from sympy import jacobi_symbol
+import cypari2
+pari = cypari2.Pari(); pari.allocatemem(10 ** 9)
+
+def kron(m, p): return int(pari.kronecker(m, p))
+
+def lam(l, p):
+    u = ((pow(l, p - 1, p ** 3) - 1) // p) % (p * p)
+    return (u - p * (u * u % p) * pow(2, -1, p)) % (p * p)
+
+def imlog_lift(g, m, p):
+    """b-part of (p-1)/p * log_p g, mod p^2  (g a pari poly in x, field x^2 - m)"""
+    f = pari(f'x^2-({m})')
+    h = pari.lift(pari.Mod(pari.Mod(1, p ** 3) * g, pari.Mod(1, p ** 3) * f) ** (p * p - 1))
+    c0 = int(pari.lift(pari.polcoef(h, 0))) - 1; c1 = int(pari.lift(pari.polcoef(h, 1)))
+    assert c0 % p == 0 and c1 % p == 0
+    u0, u1 = (c0 // p) % (p * p), (c1 // p) % (p * p)
+    b = (u1 - p * (u0 * u1 % p)) % (p * p)          # Im of U - p U^2/2
+    return b * pow(p + 1, -1, p * p) % (p * p), u1 % p
+
+def fund_disc(n):
+    n = int(pari.coredisc(n)); return n
+
+def fit(rec, TW=True, PMIN=200, PMAX=4000, NFIT=None, LALL=False, GENUS=False):
+    i = rec['i']; fam, z, A, B, D = SERIES[i]
+    terms = {k: Fr(v) for k, v in rec['terms'].items()}
+    m = rec['ms'][0] if False else None
+    qt_ = {}; gt = []
+    for k, c in terms.items():
+        if k.startswith('q'): qt_[int(k[1:])] = c
+        else:
+            mm = int(k.split('[')[1].split(']')[0]); m = mm
+            gt.append((pari(k.split('=')[1]), c))
+    S = sorted(l for l in set(sp.primefactors(abs(z.numerator * z.denominator * A * B) * 6)) if l <= 50)
+    # odd characters for L
+    Ls = {D}
+    if m is not None and GENUS:
+        Dp = fund_disc(D * m)
+        if Dp < 0: Ls.add(Dp)
+    if LALL: Ls |= set(LVO)
+    Ls = [d for d in Ls if d in LVO or d == D]
+    rat = sunits(S, 100)[:12]
+    rt = li2_table(0, [(x.numerator, 0, x.denominator) for x in rat], PMIN, PMAX)
+    quads = quad_sunits(m, S, U=40, cap=16) if m is not None else []
+    qtab = li2_table(m, quads, PMIN, PMAX) if quads else {}
+    base_q = S
+    rows = []; F = {}
+    def add(name, val): F.setdefault(name, []).append(val % p)
+    for p, ch, Sp, L in load(i):
+        if p < PMIN or p > PMAX: continue
+        if any(c.denominator % p == 0 for c in terms.values()) or (m and m % p == 0): continue
+        if any(d != D and p not in LVO[d] for d in Ls): continue
+        X = 0; first = {}
+        for l in base_q:
+            lv = lam(l, p); first[f'q{l}'] = lv % p
+            if l in qt_: X += qt_[l].numerator * pow(qt_[l].denominator, -1, p * p) * lv
+        for j, (g, c) in enumerate(gt):
+            bl, b1 = imlog_lift(g, m, p); first[f'I{j}'] = bl % p
+            X += c.numerator * pow(c.denominator, -1, p * p) * bl
+        X %= p * p
+        w_ = (Sp - A * ch * p - ch * p * p * X) % p ** 4
+        if w_ % p ** 3: return dict(i=i, status=f'lift fails at {p}')
+        rows.append((p, ch * (w_ // p ** 3) % p))
+        tw = kron(m, p) if m else 1
+        feats = {}
+        for d in Ls: feats[f'L{d}'] = ch * (L if d == D else LVO[d][p])
+        names = list(first)
+        for n_ in names: feats['lin_' + n_] = first[n_]
+        for a in range(len(names)):
+            for b in range(a, len(names)): feats[f'{names[a]}*{names[b]}'] = first[names[a]] * first[names[b]]
+        for j, x in enumerate(rat):
+            v = rt[p][j]; feats[f'Li2({x})'] = v[0] if v else 0
+        for j, e in enumerate(quads):
+            v = qtab[p][j]; aa, bb = v if v else (0, 0)
+            feats[f'Li2a{e}'] = aa; feats[f'Li2b{e}'] = bb
+        for k, v in list(feats.items()):
+            add(k, v)
+            if TW and m:
+                add('tw*' + k, tw * v); add('ch*' + k, ch * v); add('chtw*' + k, ch * tw * v)
+    names = list(F)
+    nf = len(names)
+    fitn = NFIT or min(len(rows) - 60, max(nf + 40, 150))
+    if fitn < 40: return dict(i=i, status='too few rows', nf=nf, nrows=len(rows))
+    sol = lll_fit(rows[:fitn], [F[n][:fitn] for n in names])
+    if not sol: return dict(i=i, status='no sol', nf=nf, nrows=len(rows))
+    b = min(sol, key=lambda v: max(abs(x) for x in v))
+    ok = bad = 0
+    for j in range(fitn, len(rows)):
+        p = rows[j][0]
+        if b[-1] % p == 0: continue
+        val = sum(b[k] * F[names[k]][j] for k in range(nf)) * pow(b[-1], -1, p) % p
+        ok += val == rows[j][1]; bad += val != rows[j][1]
+    return dict(i=i, fam=fam, z=str(z), A=A, B=B, D=D, m=m, nf=nf, nrows=len(rows), fitn=fitn, heldout=f'{ok}/{ok + bad}',
+                height=max(map(abs, b)), fit={n: str(Fr(c, b[-1])) for n, c in zip(names, b[:-1]) if c})
+
+if __name__ == '__main__':
+    src = sys.argv[1]; ids = [int(x) for x in sys.argv[2:]]
+    recs = {r['i']: r for r in json.load(open(src)) if 'terms' in r}
+    out_path = os.path.join(ROOT, 'data', 'anomalous', 'fit_p3q2.json')
+    try: out = json.load(open(out_path))
+    except Exception: out = []
+    for i in ids:
+        try: r = fit(recs[i])
+        except Exception as e: r = dict(i=i, status='error ' + repr(e)[:300])
+        out = [o for o in out if o['i'] != i] + [r]
+        print(json.dumps({k: r.get(k) for k in ('i', 'fam', 'z', 'm', 'nf', 'nrows', 'fitn', 'heldout', 'height', 'status')}), flush=True)
+        json.dump(out, open(out_path, 'w'), indent=1)

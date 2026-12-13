@@ -134,6 +134,25 @@ Simplest cases (λ = λ_p, q = q_p, L = L(3−p,χ)):
 Since Li₂,p(−1) ≡ 0, Li₂,p(2) and Li₂,p(1/2) reduce to q_p(2)² (classical), the series whose W involves only the prime 2
 need no dilogarithm at all.
 
+## 4b. The p³ term when W lies in a quadratic field: the Frobenius twist
+For W in k = ℚ(√m) the right lift of the p² term is the **Frobenius-twisted logarithm**: with
+I_p(g) := Im_k[(p−1)/p · log_p g] (mod p²), the residue
+
+  Y_p := χ(p)(S_p − Aχ(p)p − χ(p)p² X^_p)/p³,   X^_p = Σ c_t I_p(g_t) + Σ a_ℓ λ_p(ℓ),
+
+contains the extra first-order term **(1 − (m/p))·X_p**: it vanishes when p splits in k and equals 2X_p when p is
+inert. This is exactly what one gets by replacing (p−1)/p·log g with −log_p(g^{σ_p}/g^p)/p, σ_p the Frobenius
+(σ_p g = ḡ for inert p). After that correction the p³ term has the same shape as in the rational case:
+c L(3−p,χ) + quadratic expressions in the first-order logs + finite dilogarithms Li₂,p(α) of S-units α of k, where
+**the "real" component of Li₂,p(α) enters untwisted and the √m-component enters twisted by (m/p)** (as Galois
+equivariance requires).
+
+First case (fit on 328 primes 200 < p < 4000, **validated on all 176 remaining primes**, height 64):
+Leg(32,12,256), Σ(8n+1)s_n(−1/4032)ⁿ, D = −7, k = ℚ(√7):
+X_p = ¼[I(3−√7) + I(−2−√7) − I(2−√7)] (equivalently ¼ Im log(5+√7)), and the p³ coefficient is
+63/64·χ(p)L(3−p,χ₋₇) + ¼(1−(7/p))·X_p·4 + (products of q₂,q₃,q₇,I's) + (Li₂,p of S-units of ℚ and ℚ(√7));
+full list in `data/anomalous/fit_p3q2.json` (script `fit_p3q2.py`).
+
 ## 5. Next steps
 * p³ term for the series whose W involves real units or CM-field elements: needs finite dilogarithms of S-units of the
   quadratic fields (Li₂,p evaluated in F_p[√m]).

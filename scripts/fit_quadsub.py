@@ -68,7 +68,7 @@ def fit(i, extra_m=(), NF=520, NFIT=None):
 
 if __name__ == '__main__':
     out = []
-    path = os.path.join(ROOT, 'data', 'anomalous', 'fit_quadsub.json')
+    path = os.environ.get('QS_OUT') or os.path.join(ROOT, 'data', 'anomalous', 'fit_quadsub.json')
     for i in map(int, sys.argv[1:]):
         try: r = fit(i)
         except Exception as e: r = dict(i=i, status='error ' + repr(e)[:300])
