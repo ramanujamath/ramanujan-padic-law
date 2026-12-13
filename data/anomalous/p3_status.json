@@ -27,6 +27,15 @@
   "src": "fit_p3q2.json"
  },
  {
+  "i": 3,
+  "kind": "quadratic m=-39",
+  "heldout": "551/551",
+  "height": 47,
+  "fam": "6A (7,2,-8)",
+  "z": "1/10400",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
   "i": 4,
   "kind": "quadratic m=-6",
   "heldout": "152/152",
@@ -173,6 +182,24 @@
   "src": "fit_p3q2.json"
  },
  {
+  "i": 26,
+  "kind": "quadratic m=-23",
+  "heldout": "570/570",
+  "height": 19,
+  "fam": "L5 (11,3,-1)",
+  "z": "-1/828",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 27,
+  "kind": "quadratic m=-47",
+  "heldout": "540/540",
+  "height": 106,
+  "fam": "L5 (11,3,-1)",
+  "z": "-1/15228",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
   "i": 28,
   "kind": "quadratic m=-2",
   "heldout": "354/354",
@@ -228,11 +255,29 @@
   "src": "fit_p3dilog.json"
  },
  {
+  "i": 36,
+  "kind": "quadratic m=2",
+  "heldout": "561/561",
+  "height": 14,
+  "fam": "L8 (12,4,32)",
+  "z": "-1/1568",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
   "i": 37,
   "kind": "rational",
   "heldout": "181/181",
   "height": 198,
   "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 38,
+  "kind": "quadratic m=2",
+  "heldout": "587/587",
+  "height": 2,
+  "fam": "L8 (12,4,32)",
+  "z": "-1/32",
+  "src": "fit_p3q2_lean.json"
  },
  {
   "i": 39,
@@ -242,11 +287,38 @@
   "src": "fit_p3dilog.json"
  },
  {
+  "i": 40,
+  "kind": "quadratic m=3",
+  "heldout": "587/587",
+  "height": 20,
+  "fam": "(17,6,72)",
+  "z": "1/144",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
   "i": 41,
   "kind": "rational",
   "heldout": "182/182",
   "height": 105,
   "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 42,
+  "kind": "quadratic m=57",
+  "heldout": "551/551",
+  "height": 95,
+  "fam": "(17,6,72)",
+  "z": "1/2736",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 43,
+  "kind": "quadratic m=3",
+  "heldout": "551/551",
+  "height": 120,
+  "fam": "(17,6,72)",
+  "z": "1/24336",
+  "src": "fit_p3q2_lean.json"
  },
  {
   "i": 44,
@@ -263,6 +335,15 @@
   "src": "fit_p3dilog.json"
  },
  {
+  "i": 46,
+  "kind": "quadratic m=2",
+  "heldout": "587/587",
+  "height": 2,
+  "fam": "(17,6,72)",
+  "z": "-1/288",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
   "i": 47,
   "kind": "rational",
   "heldout": "182/182",
@@ -275,6 +356,15 @@
   "heldout": "182/182",
   "height": 375,
   "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 49,
+  "kind": "quadratic m=17",
+  "heldout": "551/551",
+  "height": 255,
+  "fam": "(17,6,72)",
+  "z": "-1/39168",
+  "src": "fit_p3q2_lean.json"
  },
  {
   "i": 50,
@@ -346,6 +436,24 @@
   "src": "fit_p3dilog.json"
  },
  {
+  "i": 59,
+  "kind": "quadratic m=17",
+  "heldout": "584/584",
+  "height": 119,
+  "fam": "Leg (54,21,729)",
+  "z": "1/1836",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 60,
+  "kind": "quadratic m=5",
+  "heldout": "578/578",
+  "height": 175,
+  "fam": "Leg (54,21,729)",
+  "z": "-1/3267",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
   "i": 61,
   "kind": "rational",
   "heldout": "182/182",
@@ -353,11 +461,74 @@
   "src": "fit_p3dilog.json"
  },
  {
+  "i": 62,
+  "kind": "quadratic m=41",
+  "heldout": "540/540",
+  "height": 287,
+  "fam": "Leg (54,21,729)",
+  "z": "1/110700",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
   "i": 63,
   "kind": "rational",
   "heldout": "181/181",
   "height": 1155,
   "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 65,
+  "kind": "quadratic m=-1",
+  "heldout": "587/587",
+  "height": 1,
+  "fam": "franel4",
+  "z": "-1/20",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 66,
+  "kind": "quadratic m=-15",
+  "heldout": "587/587",
+  "height": 2,
+  "fam": "franel4",
+  "z": "1/36",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 67,
+  "kind": "quadratic m=-7",
+  "heldout": "578/578",
+  "height": 6,
+  "fam": "franel4",
+  "z": "1/196",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 68,
+  "kind": "quadratic m=-2",
+  "heldout": "585/585",
+  "height": 2,
+  "fam": "franel4",
+  "z": "1/1296",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 69,
+  "kind": "quadratic m=-95",
+  "heldout": "573/573",
+  "height": 30,
+  "fam": "franel4",
+  "z": "1/5776",
+  "src": "fit_p3q2_lean.json"
+ },
+ {
+  "i": 70,
+  "kind": "quadratic m=-1",
+  "heldout": "585/585",
+  "height": 3,
+  "fam": "cooper7",
+  "z": "1/125",
+  "src": "fit_p3q2_lean.json"
  },
  {
   "i": 71,

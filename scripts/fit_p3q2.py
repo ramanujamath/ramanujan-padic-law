@@ -73,6 +73,14 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
     rt = li2_table(0, [(x.numerator, 0, x.denominator) for x in rat], PMIN, PMAX)
     quads = quad_sunits2(m, Sd, U=int(os.environ.get('QU', 40)), WMAX=int(os.environ.get('QW', 200)), cap=int(os.environ.get('QCAP', 16))) if os.environ.get('QW') else quad_sunits(m, Sd, U=int(os.environ.get('QU', 40)), cap=int(os.environ.get('QCAP', 16))) if m is not None else []
     qtab = li2_table(m, quads, PMIN, PMAX) if quads else {}
+    LEAN = bool(os.environ.get('LEAN'))
+    extra = []
+    ems = [int(x) for x in os.environ.get('EXTRA_M', '').split(',') if x]
+    if os.environ.get('EXTRA_ALL'): ems += [int(x) for x in rec.get('ms', [])]
+    for m2 in sorted(set(ems)):
+        if m2 == m: continue
+        q2 = quad_sunits2(m2, Sd, U=int(os.environ.get('QU', 40)), WMAX=int(os.environ.get('QW', 200)), cap=int(os.environ.get('QCAP', 16)))
+        extra.append((m2, q2, li2_table(m2, q2, PMIN, PMAX)))
     base_q = S
     rows = []; F = {}
     def add(name, val): F.setdefault(name, []).append(val % p)
@@ -95,7 +103,14 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
         feats = {}
         for d in Ls: feats[f'L{d}'] = ch * (L if d == D else LVO[d][p])
         names = list(first)
-        for n_ in names: feats['lin_' + n_] = first[n_]
+        if LEAN:
+            Xp = 0
+            for l in base_q:
+                if l in qt_: Xp += qt_[l].numerator * pow(qt_[l].denominator, -1, p) * first[f'q{l}']
+            for j, (g, c) in enumerate(gt): Xp += c.numerator * pow(c.denominator, -1, p) * first[f'I{j}']
+            rows[-1] = (p, (rows[-1][1] - (1 - tw) * Xp) % p)      # Frobenius-twisted lift
+        else:
+            for n_ in names: feats['lin_' + n_] = first[n_]
         for a in range(len(names)):
             for b in range(a, len(names)): feats[f'{names[a]}*{names[b]}'] = first[names[a]] * first[names[b]]
         for j, x in enumerate(rat):
@@ -103,6 +118,16 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
         for j, e in enumerate(quads):
             v = qtab[p][j]; aa, bb = v if v else (0, 0)
             feats[f'Li2a{e}'] = aa; feats[f'Li2b{e}'] = bb
+        if LEAN:
+            for k, v in feats.items():
+                if k.startswith('Li2b'): add('tw*' + k, tw * v)
+                else: add(k, v)
+            for m2, q2, tab2 in extra:
+                t2 = kron(m2, p)
+                for j, e in enumerate(q2):
+                    v = tab2[p][j]; aa, bb = v if v else (0, 0)
+                    add(f'[{m2}]Li2a{e}', aa); add(f'[{m2}]tw*Li2b{e}', t2 * bb)
+            continue
         for k, v in list(feats.items()):
             add(k, v)
             if TW and m:

@@ -5,6 +5,19 @@ S_p = Σ_{n<p} (A+Bn) u_n z^n mod p^4 for every prime 7 ≤ p ≤ 4000 not divid
 (`scripts/c/lawdata.c`, data in `data/anomalous/NN.txt`, catalogue `scripts/anomalous_catalogue.py`), and fits of the
 residues by lattice reduction on 150–220 primes, checked on all (≈500) primes. Fits with large coefficients are rejected.
 
+## 0. Morning summary
+1. **p² term: identified for all 74 anomalous series** (section 2, 2a). Always X_p = (1/N)·Im log_p(W) with W an
+   S-unit of ONE quadratic subfield of the genus field of the CM order (or a rational S-unit, where it becomes a
+   combination of Fermat quotients). For class number ≥ 4 the field ℚ(t₀, √D) is multiquadratic and W lies in a
+   *real* quadratic subfield (e.g. ℚ(√6), ℚ(√33), ℚ(√177)). Every fit is checked on 190–370 held-out primes.
+2. **Complete mod p⁴ law** S_p ≡ Aχp + χp²X^ + p³[cL(3−p,χ) + quadratic in logs + finite dilogarithms] (section 4):
+   for the 30 rational-W series (held-out checked) and now also for most quadratic-W series (section 4b), where
+   the p² lift has to be **Frobenius-twisted** (an extra (1 − (m/p))X_p appears at p³, exactly) and the
+   √m-component of the finite dilogarithm is twisted by (m/p). Status file: `data/anomalous/p3_status.json`.
+3. Negative results: level 11 (Cooper): S_p/(pA) mod p is not a character, not a_p(11a)/c, not a combination with
+   Fermat quotients (all fundamental discriminants |d| < 2000 tried), and not of small multiplicative order: the
+   leading term there is of a different nature.
+
 ## 1. The 74 anomalous series
 C(2n,n)×(Zagier sporadic sequence) families 6A (7,2,−8), (10,3,9), level 5 (11,3,−1), level 8 (12,4,32), (17,6,72),
 level 9 (9,3,27), the Legendrian products C(2n,n)×(32,12,256), ×(54,21,729), Franel⁴ (level 10), Cooper's level 7 and
