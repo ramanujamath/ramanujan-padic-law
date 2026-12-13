@@ -198,6 +198,15 @@
   "src": "fit_p3q2.json"
  },
  {
+  "i": 31,
+  "kind": "quadratic m=6",
+  "heldout": "144/144",
+  "height": 6,
+  "fam": "L8 (12,4,32)",
+  "z": "1/800",
+  "src": "fit_p3q2.json"
+ },
+ {
   "i": 32,
   "kind": "rational",
   "heldout": "182/182",
@@ -289,6 +298,15 @@
   "src": "fit_p3dilog.json"
  },
  {
+  "i": 53,
+  "kind": "quadratic m=3",
+  "heldout": "280/280",
+  "height": 45,
+  "fam": "Leg (32,12,256)",
+  "z": "-1/192",
+  "src": "fit_p3q2_wB.json"
+ },
+ {
   "i": 54,
   "kind": "rational",
   "heldout": "182/182",
@@ -303,6 +321,15 @@
   "fam": "Leg (32,12,256)",
   "z": "-1/4032",
   "src": "fit_p3q2.json"
+ },
+ {
+  "i": 56,
+  "kind": "quadratic m=2",
+  "heldout": "280/280",
+  "height": 14,
+  "fam": "Leg (54,21,729)",
+  "z": "-1/108",
+  "src": "fit_p3q2_wB.json"
  },
  {
   "i": 57,

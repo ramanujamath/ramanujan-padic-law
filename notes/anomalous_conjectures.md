@@ -147,15 +147,41 @@ c L(3−p,χ) + quadratic expressions in the first-order logs + finite dilogarit
 **the "real" component of Li₂,p(α) enters untwisted and the √m-component enters twisted by (m/p)** (as Galois
 equivariance requires).
 
-First case (fit on 328 primes 200 < p < 4000, **validated on all 176 remaining primes**, height 64):
-Leg(32,12,256), Σ(8n+1)s_n(−1/4032)ⁿ, D = −7, k = ℚ(√7):
-X_p = ¼[I(3−√7) + I(−2−√7) − I(2−√7)] (equivalently ¼ Im log(5+√7)), and the p³ coefficient is
-63/64·χ(p)L(3−p,χ₋₇) + ¼(1−(7/p))·X_p·4 + (products of q₂,q₃,q₇,I's) + (Li₂,p of S-units of ℚ and ℚ(√7));
-full list in `data/anomalous/fit_p3q2.json` (script `fit_p3q2.py`).
+**Conjecture (quadratic W).** Let X_p = Σ_t c_t Im_k log_p(g_t) + Σ_ℓ a_ℓ q_p(ℓ) be the p² term of section 2, with
+the g_t S-units of the quadratic field k = ℚ(√m) and S = primes | 6zAB. Define the Frobenius-twisted lift
+X^F_p := X^_p + p(1 − (m/p))X_p (mod p²). Then for all primes p ∤ 6zABDm
+
+  S_p ≡ Aχ(p)p + χ(p)p² X^F_p + p³[ c L(3−p,χ) + χ(p)( Q(q_p(ℓ), I_p(g_t)) + Σ_α (d_α Re Li₂,p(α) + d'_α (m/p) Im Li₂,p(α))
+        + Σ_x e_x Li₂,p(x) ) ]   (mod p⁴),
+
+with c, d, d', e rational, Q a quadratic form with rational coefficients, α over S-units of k with 1−α an S-unit
+(Li₂,p(α) computed in 𝔽_p[√m] = 𝔽_p or 𝔽_{p²}, Re/Im its two coordinates) and x over rational S-units with 1−x an
+S-unit. (When k = ℚ(√D) is the CM field, (m/p) = χ(p).)
+
+Evidence: the fit is made on the first 150–440 admissible primes 200 < p < 4000 and checked on all remaining primes
+< 4000 with no exception. In every validated case the first-order part of the fit is **exactly (1 − (m/p))X_p**
+(modulo the identically vanishing combinations), confirming the Frobenius twist. Status: `data/anomalous/p3_status.json`
+(`scripts/p3_status.py`); individual fits in `data/anomalous/fit_p3q2*.json`.
+
+Observations.
+* For many CM-field cases the L-term is absent (c = 0): 6A at 1/96, 1/320, −1/112, −1/400, 1/50, L5 at 1/72.
+  Otherwise c is small: 6A 1/896: −7; 6A −1/49: −1/3; L5 1/147: −2/5; (10,3,9) −1/45: 5/2; (10,3,9) −1/396: 22/3;
+  L8 1/160: −5/2; L8 1/800: −1; (10,3,9) 1/900: −2/3; Leg(32,12,256) −1/4032: 63/64.
+* The prime of A sometimes has to be in the dilogarithm set (6A at 1/39200, A = 53: fails with S ≤ 50, validated on
+  152/152 primes once 53 is allowed).
+* Series still without a validated p³ law include 6A at 1/10400 (D = −39), −1/2704, −1/1123600, (10,3,9) at 1/10404,
+  −1/1123596, L5 at −1/828 (D = −23, h = 3), −1/15228 (D = −47, h = 5): even with general denominators and all
+  primes of 6zAB in S no small fit was found. Our guess: here the dilogarithms of the whole ring class field (not just
+  of its genus subfield) are needed; for D = −31 (h = 3, 6A at −1/24304) the quadratic dilogarithms suffice, so this
+  is not simply a matter of the class number.
+
+Simplest example (6A, Σ(5n+1)u_n/96ⁿ, D = −8, k = ℚ(√−2), validated on 354 held-out primes):
+X_p = −Im log_p(1+√−2), c = 0, and with q = q_p, I = I_p(1+√−2), (α) = Li₂,p(α), χ = χ₋₈:
+the p³ coefficient is χ(p)[2q(2)² + 2q(2)q(3) − 2q(3)² − 2(q(2)+q(3))I − 2Re(√−2) + χ Im(√−2) + 2Re(−1+√−2)
+− χ Im(1+√−2) + 2Re(2√−2) − Re(2+√−2) + χ Im(2+√−2) − 2Re(−1+2√−2) − 2Re(1+2√−2) − χ Im(1+2√−2) + 2Re(2+2√−2)]
+(this representation is not unique: the Li₂,p satisfy the finite five-term and inversion relations).
 
 ## 5. Next steps
-* p³ term for the series whose W involves real units or CM-field elements: needs finite dilogarithms of S-units of the
-  quadratic fields (Li₂,p evaluated in F_p[√m]).
-* The 16 series of section 2 still unidentified.
+* p³ term for the remaining quadratic-W series (see 4b): try dilogarithms over the ring class field.
 * A proof strategy: the change of variable x = t(1−at+ct²)/(1−ct²)² plus Dwork's congruences for truncations of
   algebraic pull-backs; the finite polylogarithms Li₁,p, Li₂,p are exactly what such truncation defects produce.
