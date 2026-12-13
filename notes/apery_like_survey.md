@@ -84,3 +84,23 @@ Hadamard products C(2n,n)×(32,12,256), C(2n,n)×(54,21,729). (The six Zagier sp
  S_p/(pA) mod p is not ±1 (not a_p of 11a either). The level-11 operator is not a symmetric square, so the
  method does not apply as it stands.
 **Levels 12 and 18** not yet treated (need their Hauptmoduln/weight-2 forms).
+
+## Third pass: levels 11, 12, 18 (2026-12-13)
+Tools are now in `scripts/apery_like_tools.py` (series, mirror maps, CM scan, p-adic tests) and
+`scripts/eta_families.py` (eta-quotient Hauptmoduln and weight-2 forms on Γ0(N) via Ligozat's criterion).
+
+**Calibration (N = 6).** Families Z(x) with x an eta Hauptmodul invariant under a subgroup H of the Atkin–Lehner group
+and Z a weight-2 eta quotient reproduce Apéry (H = <W6>), Domb (H = <W3>, up to sign) and Almkvist–Zudilin (H = <W2>),
+and the CM scan (direct eta-product evaluation) recovers the law at z = -1, 1/2, 1/8, 1/32, -1/64, ±1/9, -1/27, 1/81.
+Families with Z an Eisenstein combination (dE2(dτ) - eE2(eτ))/(d-e) give CM values but no series (B/A not rational).
+
+**Level 11 (Cooper's four-term sequence** (n+1)^3T(n+1) = 2(2n+1)(5n^2+5n+2)T(n) - 8n(7n^2+1)T(n-1) + 22n(2n-1)(n-1)T(n-2),
+T = 1, 4, 28, 268, 3004, ...; Cooper, arXiv:2302.00757). Integral mirror map; rational CM points z = 1/22 and z = -1/44
+give the 1/π series with 14n+3 and 221n+67 ((πV)^2 = 1331/196 and 21296/48841, computed from the q-expansions).
+As with the independent construction of the second pass: S_p ≡ 0 (mod p) but S_p/(pA) mod p is not ±1, not a fixed
+rational, and not a combination of a character and a_p(11a). So Zudilin's mod p^2 shape fails at level 11.
+
+**Levels 12 and 18 (eta-quotient families).** 271 (N=12) and 384 (N=18) integral families Z(x); 22 and 23 of them satisfy
+a recurrence with at most 11 terms. Their CM scans give few rational points and none of them yields a series satisfying
+even the mod p^2 congruence. Cooper's own level-12 and level-18 sequences are not among these (or have longer
+recurrences); this part is inconclusive and needs the families from the literature.
