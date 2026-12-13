@@ -11,7 +11,7 @@ residues by lattice reduction on 150–220 primes, checked on all (≈500) prime
    combination of Fermat quotients). For class number ≥ 4 the field ℚ(t₀, √D) is multiquadratic and W lies in a
    *real* quadratic subfield (e.g. ℚ(√6), ℚ(√33), ℚ(√177)). Every fit is checked on 190–370 held-out primes.
 2. **Complete mod p⁴ law** S_p ≡ Aχp + χp²X^ + p³[cL(3−p,χ) + quadratic in logs + finite dilogarithms] (section 4):
-   for the 30 rational-W series (held-out checked) and now also for 40 of the 44 quadratic-W series (section 4b) — 70 of 74 in all, where
+   for the 30 rational-W series (held-out checked) and now also for 40 of the 44 quadratic-W series (section 4b), 70 of 74 in all. There
    the p² lift has to be **Frobenius-twisted** (an extra (1 − (m/p))X_p appears at p³, exactly) and the
    √m-component of the finite dilogarithm is twisted by (m/p). Status file: `data/anomalous/p3_status.json`.
 3. Negative results: level 11 (Cooper): S_p/(pA) mod p is not a character, not a_p(11a)/c, not a combination with
