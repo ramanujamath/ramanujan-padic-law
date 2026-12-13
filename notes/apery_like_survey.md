@@ -40,3 +40,17 @@ Values checked numerically: (π S)^2 = 64 (level 8, 1/64), 243/16 and 19683/4 (l
 The proof in Part I transfers directly only to the first group (Apéry/Domb/AZ type and 6A at -1/16):
 same leading term, rational c. For the C(2n,n)-type and Franel4/level 7 series the leading term itself carries a
 p-adic logarithm, so a statement of the law needs a new p^2 term (and a corrected p^3 term) before any proof.
+
+## Cross-check with agent-A's scan (data/levels/, commit cc081fa)
+- All 46 of agent-A's series re-tested with this pipeline: same z, same A+Bn, same χ; mod p^3 fails for all of them.
+  Agent-A's extra series (family (17,6,72), level 5 z=-1/828, -1/15228, level 9 z=1/640332) also only mod p^2.
+- Agent-A's scan evaluates power series inside the disc of convergence and covers only the C(2n,n)·(Zagier sequence)
+  families, so it misses (a) divergent CM points (6A z=-1/16, Domb z=-1/2, Franel4 z=-1/9, where the law HOLDS) and
+  (b) the Apéry ζ(3)/Domb/Almkvist–Zudilin families, where the law holds for all 12 series found. Its conclusion
+  "the mod p^4 law does not hold" applies to the C(2n,n)-type families only.
+- Agent-A's identification S_p ≡ Bχ(p)p·2^{1-p} (mod p^3) at (12,4,32), x0=1/64 is the case W=1/4 below.
+- Rational W (S_p ≡ χ(p)p(A + (p/2)q_p(W)) mod p^3) found for 22 series, all with D=-3 or -4, e.g.
+  (12,4,32): 1/64→1/4, -1/128→16, -1/768→9/4, 1/1600→64/625;  (9,3,27): -1/54→4, -1/243→81;
+  (10,3,9): -1/12→16, 1/54→3/4, 1/100→16/25, -1/108→81/16, 1/324→9/16, 1/39204→176/243;
+  (17,6,72): -1/64→64, 1/432→4/81, -1/864→16/3, -1/10368→6561/256, 1/81→3^-16.
+  For every series with |D|>4 no rational W in the primes 2,3,5,7 and those dividing z, D, A, B was found.
