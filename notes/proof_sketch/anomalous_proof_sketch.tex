@@ -27,13 +27,13 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026. Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 2). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-For $74$ rational Ramanujan-type series $\sum_n (A+Bn)u_nz^n=\frac{C}{\pi}$ with Apéry-like coefficients, the truncated sums $S_p=\sum_{n<p}(A+Bn)u_nz^n$ satisfy Zudilin's congruence $S_p\equiv A\chi(p)p\pmod{p^2}$ but not the congruence modulo $p^3$ that holds for hypergeometric series. We state conjectural laws modulo $p^3$ and $p^4$ for $70$ of them. The $p^2$ term is a Frobenius-twisted $p$-adic logarithm of an $S$-unit of a quadratic subfield of the genus field. The $p^3$ term is $c\,L(3-p,\chi)$ plus a quadratic form in these logarithms plus finite dilogarithms of $S$-units. We then sketch a proof strategy that explains every term, built on the method of the main paper of this repository. \textbf{None of the statements below is proved.} The conjectures rest on exact computations for all primes up to $4000$--$10000$, each fit checked on primes not used to make it. Section~\ref{sec:gaps} lists the steps that still need proofs.
+For $74$ rational Ramanujan-type series $\sum_n (A+Bn)u_nz^n=\frac{C}{\pi}$ with Apéry-like coefficients, the truncated sums $S_p=\sum_{n<p}(A+Bn)u_nz^n$ satisfy Zudilin's congruence $S_p\equiv A\chi(p)p\pmod{p^2}$ but not the congruence modulo $p^3$ that holds for hypergeometric series. We state conjectural laws modulo $p^3$ and $p^4$ for $70$ of them. The $p^2$ term is a Frobenius-twisted $p$-adic logarithm of an $S$-unit of a quadratic subfield of the genus field. The $p^3$ term is $c\,L(3-p,\chi)$ plus a quadratic form in these logarithms plus finite dilogarithms of $S$-units. We then sketch a proof strategy that explains every term, built on the method of the main paper of this repository. \textbf{The conjectures themselves are not proved.} Section~\ref{sec:proved} contains the parts that are now proved in full: the pull-back identity for all $(a,b,c)$, the algebraic Frobenius-twist lemma, and the reduction of $p$-adic dilogarithms to finite ones. Section~\ref{sec:gaps} states the rest as four precise hypotheses (H1--H4), which together imply the conjectures for the 61 series of the $\binom{2n}nu_n$ families. The conjectures rest on exact computations for all primes up to $4000$--$10000$, each fit checked on primes not used to make it. Section~\ref{sec:gaps} lists the steps that still need proofs.
 \end{abstract}
 
 \section{The series}\label{sec:series}
@@ -114,9 +114,104 @@ L8, $\sum(6n+1)u_n/64^n$, $D=-4$: $S_p\equiv\chi(p)\,p\,2^{1-p}-6p^3L(3-p,\chi_{
 Leg$(32,12,256)$, $\sum(8n+1)s_n(-1/4032)^n$, $D=-7$, $k=\Q(\sqrt7)$ is real: $X_p=\frac14\Imk\log_p(5+\sqrt7)$ and $c=\frac{63}{64}$.
 \end{example}
 
+\section{Results proved in full}\label{sec:proved}
+
+This section contains the parts of the argument that are now proved. Each proof is complete as written. The computer-algebra steps are finite identity checks, given as scripts in the repository.
+
+\subsection{The pull-back identity}
+For a triple $(a,b,c)$ put $\theta=t\frac d{dt}$ and
+\[
+L_2=\theta^2-t(a\theta^2+a\theta+b)+ct^2(\theta+1)^2 .
+\]
+For $v_n=\binom{2n}nu_n$ put $\theta_x=x\frac d{dx}$ and
+\[
+L_3=\theta_x^3-2x(2\theta_x+1)(a\theta_x^2+a\theta_x+b)+4cx^2(\theta_x+1)(2\theta_x+1)(2\theta_x+3).
+\]
+The recurrence for $u_n$ is equivalent to $L_2f=0$. Since $\binom{2n+2}{n+1}/\binom{2n}n=2(2n+1)/(n+1)$, the sequence $v_n$ satisfies
+\[
+(n+1)^3v_{n+1}=2(2n+1)(an^2+an+b)v_n-4cn(4n^2-1)v_{n-1},
+\]
+which is equivalent to $L_3F=0$.
+
+\begin{theorem}\label{thm:clausen}
+For every $(a,b,c)$, with $x(t)=t(1-at+ct^2)/(1-ct^2)^2$,
+\[
+F\bigl(x(t)\bigr)=(1-ct^2)\,f(t)^2\qquad\text{in }\Q[[t]].
+\]
+\end{theorem}
+
+\begin{proof}
+Let $L_3^*$ be $L_3$ written in the variable $t$, so that $\theta_x=\frac{x}{x'(t)}\frac d{dt}$. Write $L_2$ as $g''=Pg'+Qg$ with $P,Q\in\Q(t)$, and work in the differential field $\mathcal K=\Q(t)(G_0,G_1)$ with $G_0'=G_1$ and $G_1'=PG_1+QG_0$.
+
+\emph{Step (i).} We check that $L_3^*\bigl((1-ct^2)G_0^2\bigr)=0$ in $\mathcal K$. Each $\theta_x$ is applied using the derivation of $\mathcal K$. The result is a quadratic form in $G_0,G_1$ with coefficients in $\Q(a,b,c)(t)$, and each of its three coefficients vanishes identically. This is a finite symbolic computation (\texttt{scripts/prove\_clausen.py}), done with $a,b,c$ as indeterminates. As a control, replacing $1-ct^2$ by $1+ct^2$ gives a nonzero result (\texttt{scripts/verify\_lemmas.py}).
+
+\emph{Step (ii).} For every solution $g$ of $L_2$ near a point, specializing $\mathcal K$ by $G_0\mapsto g$ and $G_1\mapsto g'$ is a homomorphism of differential rings. So $(1-ct^2)g^2\in\ker L_3^*$ for all $g\in\ker L_2$. Polarizing ($g_1g_2=\frac12((g_1+g_2)^2-g_1^2-g_2^2)$) gives $(1-ct^2)\,\mathrm{Sym}^2\ker L_2\subset\ker L_3^*$.
+
+\emph{Step (iii).} Since $x(t)=t+O(t^2)$, the map $t\mapsto x$ is an analytic isomorphism near $0$. The operator $L_3$ has indicial polynomial $\theta_x^3$ at $x=0$, so its holomorphic solutions at $0$ form a line. Both $F(x(t))$ and $(1-ct^2)f(t)^2$ are holomorphic at $t=0$ and lie in $\ker L_3^*$. They have constant term $1$, so they are equal.
+\end{proof}
+
+\begin{remark}
+Theorem~\ref{thm:clausen} holds for \emph{all} $(a,b,c)$, not only Zagier's sporadic ones. It is an identity of the type proved by Chan, Tanigawa, Yang and Zudilin \cite{CTYZ}; the proof above is self-contained.
+\end{remark}
+
+\subsection{The Frobenius-twist lemma}
+Let $k=\Q(\sqrt m)$ and let $p$ be an odd prime not dividing $m$. Let $\sigma_p\in\mathrm{Gal}(k/\Q)$ be the Frobenius at $p$, so $\sigma_p$ is the identity if $(\frac mp)=1$ and conjugation if $(\frac mp)=-1$. For $g\in k^\times$ a unit at every prime above $p$ put
+\[
+\ell_p(g):=-\frac1p\log_p\frac{\sigma_p(g)}{g^p}\ \in\ \mathcal O_k\otimes\Z_p .
+\]
+This is well defined: $\sigma_p(g)\equiv g^p$ modulo $p$, so the quotient lies in $1+p(\mathcal O_k\otimes\Z_p)$. Write $\operatorname{Im}(\cdot)$ for the $\sqrt m$-coordinate.
+
+\begin{lemma}\label{lem:twist}
+With $I_p(g)$ and $\Imk\log_p(g)$ as in \S\ref{sec:series},
+\[
+\leg mp\operatorname{Im}\ell_p(g)\equiv I_p(g)+p\Bigl(1-\leg mp\Bigr)\Imk\log_p(g)\pmod{p^2}.
+\]
+Consequently $X^{\Fr}_p\equiv\leg mp\operatorname{Im}\ell_p(W)/N+\sum_\ell a_\ell\lambda_p(\ell)\pmod{p^2}$.
+\end{lemma}
+
+\begin{proof}
+Put $\log_pg:=\log_p(g^{p^2-1})/(p^2-1)$ and write $\log_pg=u+v\sqrt m$ with $u,v\in p\Z_p$. Write $g^{p^2-1}=1+p(\alpha+\beta\sqrt m)$. Then $\log_p(g^{p^2-1})\equiv p(\alpha+\beta\sqrt m)\pmod{p^2}$, so $v\equiv-p\beta\pmod{p^2}$, i.e.\ $v/p\equiv-\beta=-\Imk\log_p(g)\pmod p$. Also $\log_p\sigma_p(g)=u+(\frac mp)v\sqrt m$.
+If $(\frac mp)=1$, then $\sigma_p(g)=g$ and $\operatorname{Im}\ell_p(g)=-\frac1p\operatorname{Im}\bigl((1-p)\log_pg\bigr)=\frac{p-1}pv=I_p(g)$, which is the claim. If $(\frac mp)=-1$, then $\log_p\sigma_p(g)=u-v\sqrt m$, so
+\[
+\operatorname{Im}\ell_p(g)=-\tfrac1p\bigl(-v-pv\bigr)=\tfrac{p+1}p\,v .
+\]
+Hence $-\operatorname{Im}\ell_p(g)-I_p(g)=-\frac{p+1}pv-\frac{p-1}pv=-2v\equiv2p\beta\pmod{p^2}$, that is, $(\frac mp)\operatorname{Im}\ell_p(g)\equiv I_p(g)+2p\,\Imk\log_p(g)$, which is the claim. For rational $\ell$, $\sigma_p$ is trivial and $\ell_p(\ell)=\frac{p-1}p\log_p\ell=\lambda_p(\ell)$. The consequence follows by linearity.
+\end{proof}
+
+The lemma was also checked on $299$ random triples $(m,g,p)$ (\texttt{scripts/verify\_lemmas.py}). Its consequence is a cleaner form of the conjectures. Put $\psi=\chi_D\chi_{d_k}$, a quadratic character, where $d_k$ is the discriminant of $k$; note $(\frac mp)=\chi_{d_k}(p)$ for odd $p$. Then the $p^2$ term of Conjecture~\ref{conj:B} reads
+\[
+\chi(p)p^2X^{\Fr}_p\equiv p^2\Bigl(\tfrac1N\,\psi(p)\operatorname{Im}\ell_p(W)+\chi(p)\textstyle\sum_\ell a_\ell\lambda_p(\ell)\Bigr)\pmod{p^4}.
+\]
+\emph{The Frobenius-twisted logarithm $\ell_p(W)$ enters with the character $\psi=\chi_D\chi_{d_k}$.} When $k=\Q(\sqrt D)$ is the CM field, $\psi$ is trivial.
+
+\subsection{Finite dilogarithms as reductions of $p$-adic dilogarithms}
+Put $\Li_2^{(p)}(z)=\sum_{p\nmid j}z^j/j^2$. By Coleman \cite{Col}, $\Li_2^{(p)}(z)=\Li_2(z)-p^{-2}\Li_2(z^p)$ for his $p$-adic dilogarithm $\Li_2$. Besser and de Jeu \cite[Thm.~1.12, Prop.~7.14]{BdJ} identify it with $(1-p^{-2}\Fr)$ applied to the syntomic regulator of $[z]_2$. Let $R$ be the $p$-adic completion of $\Z_p[z,(1-z^p)^{-1}]$. Since $1-z^p$ has constant term $1$, $R/p^n$ embeds in $(\Z/p^n)[[z]]$, so $R$ embeds in $\Z_p[[z]]$.
+
+\begin{lemma}\label{lem:dilog}
+$\Li_2^{(p)}\in R$, and
+\[
+\Li_2^{(p)}(z)\equiv\frac{\Li_{2,p}(z)}{1-z^p}\pmod{pR},\qquad\Li_{2,p}(z)=\sum_{r=1}^{p-1}\frac{z^r}{r^2}.
+\]
+Consequently, for $u$ in the ring of integers of an unramified extension of $\Q_p$ with $u\not\equiv1\pmod p$ (so $1-u^p$ is a unit), $\Li_2^{(p)}(u)$ is defined by evaluation in $R$, and $\Li_2^{(p)}(u)\equiv\Li_{2,p}(\bar u)/(1-\bar u^{p})\pmod p$.
+\end{lemma}
+
+\begin{proof}
+Write $j=r+np$ with $1\le r\le p-1$ and $n\ge0$. Then
+\[
+\frac1{j^2}=\frac1{r^2}\Bigl(1+\frac{np}r\Bigr)^{-2}=\sum_{i\ge0}(i+1)\Bigl(-\frac pr\Bigr)^i\frac{n^i}{r^2}.
+\]
+For $|z|<1$ this gives
+\[
+\Li_2^{(p)}(z)=\sum_{i\ge0}(-p)^i(i+1)\sum_{r=1}^{p-1}\frac{z^r}{r^{i+2}}\sum_{n\ge0}n^iz^{pn}.
+\]
+Now $\sum_{n\ge0}n^iw^n=A_i(w)/(1-w)^{i+1}$, where $A_i\in\Z[w]$ is the $i$-th Eulerian polynomial ($A_0=1$). So the $i$-th term is $p^i$ times an element of $\Z_p[z,(1-z^p)^{-1}]$, since $r^{-i-2}\in\Z_p$. The series therefore converges in $R$. Its image in $\Z_p[[z]]$ is the power series $\Li_2^{(p)}$, because the rearrangement is one of absolutely convergent series of power series with coefficients tending to $0$. Modulo $pR$ only $i=0$ survives, which gives the congruence. The statement at $u$ follows by evaluating the convergent series term by term.
+\end{proof}
+
+A check: coefficientwise to order $6p$ for $p=7,11,13$ (\texttt{scripts/verify\_lemmas.py}).
+
 \section{A proof sketch}\label{sec:sketch}
 
-The sketch has five steps. Step~1 is a known identity. Steps~2--5 adapt the method of the main paper; the places where that needs new arguments are flagged and collected in Section~\ref{sec:gaps}.
+The sketch has five steps. Step~1 is Theorem~\ref{thm:clausen}, and the algebraic form of the twist in Step~3 and the reduction in Step~4 are Lemmas~\ref{lem:twist} and~\ref{lem:dilog}. What remains unproved is collected in Section~\ref{sec:gaps}, now as precise hypotheses.
 
 \subsection*{Step 1. The C-families are pull-backs of symmetric squares}
 For the eight C-families put
@@ -127,7 +222,7 @@ Then
 \begin{equation}\label{eq:clausen}
 F\bigl(x(t)\bigr)=(1-ct^2)\,f(t)^2
 \end{equation}
-as power series in $t$. This is a Clausen-type identity of the kind proved by Chan, Tanigawa, Yang and Zudilin \cite{CTYZ}. We re-checked it for all eight parameter triples to $24$ terms (\texttt{scripts/}; cell recorded in the run log). Now $f^2$ is a period of the symmetric square $\mathrm{Sym}^2H^1$ of the universal elliptic curve over the modular curve with Hauptmodul $t$ (a Beauville family). So the third-order equation for $F$ is the push-forward, along the degree-four map $x$, of the twist by $1-ct^2$ of the symmetric-square equation on the $t$-line. This is exactly the situation of the main paper, with two changes:
+as power series in $t$; this is Theorem~\ref{thm:clausen}. Now $f^2$ is a period of the symmetric square $\mathrm{Sym}^2H^1$ of the universal elliptic curve over the modular curve with Hauptmodul $t$ (a Beauville family). So the third-order equation for $F$ is the push-forward, along the degree-four map $x$, of the twist by $1-ct^2$ of the symmetric-square equation on the $t$-line. This is exactly the situation of the main paper, with two changes:
 \begin{enumerate}
 \item the coordinate on which the truncation is taken ($x$) is not the modular coordinate ($t$);
 \item the CM point is a root $t_0$ of $x(t)=z$, which is algebraic of degree up to four, not rational.
@@ -164,7 +259,7 @@ Expanding $\exp(p\cdot\text{log})$ to second order gives the quadratic form $Q$ 
 \[
 \sum_{p\nmid j}\frac{u^j}{j^2}\equiv\frac{\Li_{2,p}(u)}{1-u^{p}}\pmod p,
 \]
-which is how the finite dilogarithms $\Li_{2,p}$ arise. Galois equivariance again forces the real component to enter untwisted and the $\sqrt m$-component to enter with $(\frac mp)$, as observed.
+which is how the finite dilogarithms $\Li_{2,p}$ arise. Lemma~\ref{lem:dilog} makes this rigorous for each unit $u\not\equiv1\pmod p$. So the natural reductions are $\Li_{2,p}(\bar u)/(1-\bar u)$ rather than $\Li_{2,p}(\bar u)$. On the data the two normalizations are interchangeable: refitting five rational-$W$ series (\#12, 13, 23, 24, 29) with features $\Li_{2,p}(x)/(1-x)$ in place of $\Li_{2,p}(x)$ gives fits of the same height. Explaining this exactly, through the functional equations of $\Li_{2,p}$ on the $S$-unit equation, is part of H4. Galois equivariance (as in Lemma~\ref{lem:twist}) again forces the real component to enter untwisted and the $\sqrt m$-component to enter with $(\frac mp)$, as observed.
 
 \subsection*{Step 5. The $L$-value}
 The term $c\,L(3-p,\chi)$ is the contribution of the residue $R_p$ in Step~2. In the main paper it is identified with the syntomic realization of a motivic Eisenstein class specialized to the CM fibre (Kings--Loeffler--Zerbes), whose regulator is a cyclotomic element; Proposition~\texttt{prop:endpoint} there turns this into $L(3-p,\chi)$. On the $t$-line the same argument should apply at level $N$, the level of the Beauville family.
@@ -173,31 +268,43 @@ The term $c\,L(3-p,\chi)$ is the contribution of the residue $R_p$ in Step~2. In
 When $k=\Q(\sqrt D)$ is the CM field itself, the fits show that $L(3-p,\chi)$ can be traded for finite dilogarithms of $S$-units of $k$. For 6A at $z=1/896$, one valid representation has $c=-7$ and another has $c=0$, both checked on all held-out primes. This is what Step~4 predicts. The Bloch group $B(k)\otimes\Q$ of an imaginary quadratic field has rank one, and its regulator is a multiple of $L(2,\chi)$ (Borel, Zagier). Its syntomic counterpart therefore involves the same $L$-value modulo $p$ that $R_p$ produces. When $k$ is real, $B(k)\otimes\Q=0$, and $c$ is canonical. So the zeros in the $c$ column of Table~\ref{tab:main} for CM-field cases only show that the $L$-term \emph{can} be absorbed. They are not a property of the series.
 \end{remark}
 
-\section{What is missing}\label{sec:gaps}
+\section{What is missing: precise hypotheses}\label{sec:gaps}
 
-\begin{gap}[Beauville families]
-Propositions~\texttt{prop:Phi}, \texttt{prop:crys} and the Eisenstein-class identification of the main paper are proved there for the hypergeometric families. They have to be redone for the symmetric squares of the six Beauville families at levels $5,6,8,9,10,12$ and their twists. Dwork division and the Tate-curve comparison should go through (cf.\ \cite{BV-III,BV-zeta}).
-\end{gap}
+With Theorem~\ref{thm:clausen} and Lemmas~\ref{lem:twist} and~\ref{lem:dilog} in hand, the following four statements are what a complete proof of Conjecture~\ref{conj:B} for the $61$ series of the C-families requires. Each is stated in the form in which it would be used.
 
-\begin{gap}[algebraic CM points]
-Proposition~\texttt{prop:crys} must be stated at points $t_0$ of an unramified extension $W(\F_q)$, with $\sigma_p$ permuting the roots of $x(t)=z$. This is standard in rigid cohomology but has to be written out together with the transport matrices.
-\end{gap}
+\begin{hypothesis}[H1: Dwork matrix for $L_3$]\label{H1}
+Let $\Phi^{(x)}$ be the matrix of Dwork's operator for $L_3$ with Frobenius lift $x\mapsto x^p$. Then the analogue of Proposition~\texttt{prop:Phi} of the main paper holds: the first row of $\Phi^{(x)}$ is $(P_p,pG_1,p^2G_2)+p^3R_p\cdot(\ast)$ modulo $p^4$, where $P_p,G_1,G_2$ are the truncated sums and their $v$-derivatives. The main paper's proof uses the product formula $r_n(v)$ of hypergeometric coefficients. For $L_3$ it has to be replaced by the Beukers--Vlasenko theory of Dwork crystals \cite{BV-III}, which applies to $v_n=\binom{2n}nu_n$ since these are constant terms of powers of a Laurent polynomial.
+\end{hypothesis}
 
-\begin{gap}[the algebraic number $W$]
-Step~3 has to be made precise: give the exact frame factor $\kappa$ and the exact period ratio, and prove that their product, projected to the right isotypic component, is the $W$ found numerically. This is the least understood step. The numerical identifications in Table~\ref{tab:main} give the target value in every case.
-\end{gap}
+\begin{hypothesis}[H2: comparison at unramified CM points]\label{H2}
+The analogue of Proposition~\texttt{prop:crys} holds on the $t$-line for $\mathrm{Sym}^2H^1$ of the Beauville family of level $N$, at points $t_0$ of $W(\F_q)$ with $t_0(1-at_0+ct_0^2)(1-ct_0^2)$ a unit. The Frobenius is $\sigma$ on $W(\F_q)$ composed with $t\mapsto t^p$.
+\end{hypothesis}
 
-\begin{gap}[second order]
-Identify the second-order term with the syntomic regulator of an explicit Bloch-group element, and justify the mod $p$ reduction $\sum_{p\nmid j}u^j/j^2\equiv\Li_{2,p}(u)/(1-u^p)$ for the units involved: this needs Coleman's analytic continuation, not just a formal manipulation.
-\end{gap}
+\begin{hypothesis}[H3: the algebraic number]\label{H3}
+Combine Theorem~\ref{thm:clausen}, H1, H2 and the change-of-lift formula
+\[
+F_{\sigma'}=F_\sigma\circ\sum_{k\ge0}\frac{(\sigma'(t)-\sigma(t))^k}{k!}\,\nabla_{d/dt}^k
+\]
+\cite{KatzDwork}. This expresses $S_p$ modulo $p^3$ as $A\chi(p)p$ times the ratio $\Theta_p$ of the first coordinate of the $(1,1)$-eigenvector at $\sigma_p(t_0)$ to that at $t_0$, in the frame pulled back from the $x$-line. H3 asserts that $\Theta_p=\exp\bigl(p\,\psi(p)\,\ell_p(W)/N\bigr)$ for the $W$ of Table~\ref{tab:main}. Here $W$ is the image of the frame factor and the CM period ratio of Step~3 under the projection to the $\psi$-isotypic part of $H^\times\otimes\Q$. By Lemma~\ref{lem:twist}, H3 implies Conjecture~\ref{conj:A} and the twisted $p^2$ term of Conjecture~\ref{conj:B}. The evidence: H3 matches every fit, and for L8 at $1/160$ the frame factor alone produces $W$ (Step~3).
+\end{hypothesis}
 
-\begin{gap}[the $L$-term at level $N$]
-Extend the Eisenstein-class computation to $\Gamma_1(N)$ and compute the constants $c$. For CM-field $k$, also make precise the relation between $L(3-p,\chi)$ and the finite dilogarithms of $k$ (Remark~\ref{rem:c}).
-\end{gap}
+\begin{hypothesis}[H4: second order and $L$-term]\label{H4}
+The $p^3$ coefficient is $c\,L(3-p,\chi)$ plus $\frac12(\text{first order})^2$ plus $\mathrm{reg}_p$ of an element $\xi\in K_3^{\rm ind}(k)_\Q$ supported on $S$-units, plus $\mathrm{reg}_p$ of a rational element. By Lemma~\ref{lem:dilog} the last two reduce to the finite dilogarithms of Conjecture~\ref{conj:B}. The $L$-term comes from the level-$N$ Eisenstein class, as in Step~5.
+\end{hypothesis}
 
-\begin{gap}[non-C families]
-Franel$^4$ (five series), Cooper's level $7$ (one series) and AZ$(14,6,192,-12)$ (three series) are not of the form $\binom{2n}nu_n$. No identity like~\eqref{eq:clausen} is known to us for them. That their $p^2$ terms are proportional to those of 6A and L5 series with the same $D$ suggests they are algebraic transforms of those families. Finding these transformations is needed before Steps~2--5 apply.
-\end{gap}
+\begin{proposition}\label{prop:conditional}
+H1--H3 imply Conjecture~\ref{conj:A} for the $61$ C-family series of Table~\ref{tab:main}. H1--H4 imply Conjecture~\ref{conj:B} for them.
+\end{proposition}
+
+\begin{proof}[Proof outline]
+H1 and H2 identify $S_p$ modulo $p^4$ with $b\,\Phi^{(x)}(z)\mathcal T(z^p,z)$, the main paper's expression. By Theorem~\ref{thm:clausen}, the $x$-system is the twist by $1-ct^2$ of the push-forward of $\mathrm{Sym}^2$ of the $t$-system. The change-of-lift formula then compares $\Phi^{(x)}$ with the $t$-Frobenius at $t_0$ and at $\sigma_p(t_0)$. On the $(1,1)$-line the $t$-Frobenius acts by $\chi(p)p$, as in the main paper, which gives the leading term. The comparison factor is $\Theta_p$, and H3 gives its first two orders. Lemma~\ref{lem:twist} rewrites the result in the form of Conjecture~\ref{conj:B}. For the $p^3$ term, H4 and Lemma~\ref{lem:dilog} give the stated shape.
+\end{proof}
+
+The remaining nine series (Franel$^4$, Cooper~7, AZ$(14,6,192,-12)$) need, in addition:
+
+\begin{hypothesis}[H5: transformations for the non-C families]\label{H5}
+Each of these families is related to a C-family, or to a symmetric square of a weight-one family, by an algebraic transformation $F(x(t))=\rho(t)\,g(t)^2$. Their $p^2$ terms are proportional to those of 6A and L5 series with the same $D$, which supports this.
+\end{hypothesis}
 
 \begin{remark}[the four excluded series]
 For 6A at $z=-1/2704$ and $z=-1/1123600$, for $(10,3,9)$ at $-1/1123596$ ($D=-59$) and for Leg$(54,21,729)$ at $1/27000108$ ($D=-267$), Conjecture~\ref{conj:A} holds (validated), but no small fit of the form of Conjecture~\ref{conj:B} was found, even with more than $200$ dilogarithm features. In the sketch this would mean that the Bloch-group element of Step~4 needs $S$-units of the whole ring class field, not only of its quadratic subfields.
@@ -217,6 +324,7 @@ Data: \texttt{scripts/c/lawdata.c} (exact $S_p$ modulo $p^4$ and $L(3-p,\chi)$),
 \bibitem{BV-III} F.~Beukers and M.~Vlasenko, Dwork crystals III: from excellent Frobenius lifts towards supercongruences, \emph{Int. Math. Res. Not. IMRN} 2023, 20433--20483.
 \bibitem{BV-zeta} F.~Beukers and M.~Vlasenko, Frobenius structure and $p$-adic zeta values, \emph{Adv. Math.} \textbf{480} (2025), 110512.
 \bibitem{CTYZ} H.~H.~Chan, Y.~Tanigawa, Y.~Yang and W.~Zudilin, New analogues of Clausen's identities arising from the theory of modular forms, \emph{Adv. Math.} \textbf{228} (2011), 1294--1314.
+\bibitem{Col} R.~F.~Coleman, Dilogarithms, regulators and $p$-adic $L$-functions, \emph{Invent. Math.} \textbf{69} (1982), 171--208.
 \bibitem{Cox13} D.~A.~Cox, \emph{Primes of the Form $x^2+ny^2$}, 2nd ed., Wiley, Hoboken, 2013.
 \bibitem{Dw69} B.~Dwork, $p$-adic cycles, \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{37} (1969), 27--115.
 \bibitem{EVG} P.~Elbaz-Vincent and H.~Gangl, On poly(ana)logs I, \emph{Compositio Math.} \textbf{130} (2002), 161--210.
