@@ -14,6 +14,22 @@ from sympy import jacobi_symbol
 import cypari2
 pari = cypari2.Pari(); pari.allocatemem(10 ** 9)
 
+def quad_sunits2(m, S, U=40, WMAX=200, cap=30):
+    from fit_p3quad import smooth
+    Ws = [w for w in range(1, WMAX + 1) if smooth(w, S)]
+    out = []
+    for w in Ws:
+        for v in range(1, U):
+            for u in range(-U, U + 1):
+                if math.gcd(math.gcd(u, v), w) != 1: continue
+                Nn = u * u - m * v * v
+                if Nn == 0 or not smooth(Nn, S): continue
+                u1 = w - u; N1 = u1 * u1 - m * v * v
+                if N1 == 0 or not smooth(N1, S): continue
+                out.append((u, v, w))
+    out.sort(key=lambda t: (max(abs(t[0]), abs(t[1]), t[2]), t))
+    return out[:cap]
+
 def kron(m, p): return int(pari.kronecker(m, p))
 
 def lam(l, p):
@@ -33,7 +49,7 @@ def imlog_lift(g, m, p):
 def fund_disc(n):
     n = int(pari.coredisc(n)); return n
 
-def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=None, LALL=False, GENUS=False):
+def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=None, LALL=bool(os.environ.get('LALL')), GENUS=False):
     i = rec['i']; fam, z, A, B, D = SERIES[i]
     terms = {k: Fr(v) for k, v in rec['terms'].items()}
     m = rec['ms'][0] if False else None
@@ -44,7 +60,7 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
             mm = int(k.split('[')[1].split(']')[0]); m = mm
             gt.append((pari(k.split('=')[1]), c))
     S = sorted(l for l in set(sp.primefactors(abs(z.numerator * z.denominator * A * B) * 6)) if l <= int(os.environ.get('SCAP', 50)))
-    Sd = [l for l in S if l <= 50]
+    Sd = [l for l in S if l <= int(os.environ.get('DCAP', 50))]
     # odd characters for L
     Ls = {D}
     if m is not None and GENUS:
@@ -55,7 +71,7 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
     cm_same = m is not None and fund_disc(m) == fund_disc(D)
     rat = sunits(Sd, int(os.environ.get('RATB', 100)))[:int(os.environ.get('RATN', 12))]
     rt = li2_table(0, [(x.numerator, 0, x.denominator) for x in rat], PMIN, PMAX)
-    quads = quad_sunits(m, Sd, U=int(os.environ.get('QU', 40)), cap=int(os.environ.get('QCAP', 16))) if m is not None else []
+    quads = quad_sunits2(m, Sd, U=int(os.environ.get('QU', 40)), WMAX=int(os.environ.get('QW', 200)), cap=int(os.environ.get('QCAP', 16))) if os.environ.get('QW') else quad_sunits(m, Sd, U=int(os.environ.get('QU', 40)), cap=int(os.environ.get('QCAP', 16))) if m is not None else []
     qtab = li2_table(m, quads, PMIN, PMAX) if quads else {}
     base_q = S
     rows = []; F = {}

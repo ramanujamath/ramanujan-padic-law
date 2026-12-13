@@ -1,0 +1,356 @@
+[
+ {
+  "i": 0,
+  "kind": "quadratic m=-2",
+  "heldout": "354/354",
+  "height": 2,
+  "fam": "6A (7,2,-8)",
+  "z": "1/96",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 1,
+  "kind": "quadratic m=-15",
+  "heldout": "346/346",
+  "height": 4,
+  "fam": "6A (7,2,-8)",
+  "z": "1/320",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 2,
+  "kind": "quadratic m=-7",
+  "heldout": "304/304",
+  "height": 7,
+  "fam": "6A (7,2,-8)",
+  "z": "1/896",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 4,
+  "kind": "quadratic m=-6",
+  "heldout": "152/152",
+  "height": 48,
+  "fam": "6A (7,2,-8)",
+  "z": "1/39200",
+  "src": "fit_p3q2_dcap.json"
+ },
+ {
+  "i": 5,
+  "kind": "quadratic m=-3",
+  "heldout": "320/320",
+  "height": 9,
+  "fam": "6A (7,2,-8)",
+  "z": "-1/49",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 6,
+  "kind": "quadratic m=-7",
+  "heldout": "334/334",
+  "height": 6,
+  "fam": "6A (7,2,-8)",
+  "z": "-1/112",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 7,
+  "kind": "quadratic m=-1",
+  "heldout": "304/304",
+  "height": 3,
+  "fam": "6A (7,2,-8)",
+  "z": "-1/400",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 9,
+  "kind": "quadratic m=-31",
+  "heldout": "196/196",
+  "height": 224,
+  "fam": "6A (7,2,-8)",
+  "z": "-1/24304",
+  "src": "fit_p3q2_retry.json"
+ },
+ {
+  "i": 11,
+  "kind": "quadratic m=-1",
+  "heldout": "334/334",
+  "height": 2,
+  "fam": "6A (7,2,-8)",
+  "z": "1/50",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 12,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 17,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 13,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 21,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 14,
+  "kind": "quadratic m=6",
+  "heldout": "144/144",
+  "height": 24,
+  "fam": "(10,3,9)",
+  "z": "1/900",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 16,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 759,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 17,
+  "kind": "quadratic m=5",
+  "heldout": "204/204",
+  "height": 15,
+  "fam": "(10,3,9)",
+  "z": "-1/45",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 18,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 24,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 19,
+  "kind": "quadratic m=33",
+  "heldout": "60/60",
+  "height": 30,
+  "fam": "(10,3,9)",
+  "z": "-1/396",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 20,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 114,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 21,
+  "kind": "rational",
+  "heldout": "181/181",
+  "height": 240,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 23,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 16,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 24,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 33,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 25,
+  "kind": "quadratic m=-3",
+  "heldout": "320/320",
+  "height": 8,
+  "fam": "L5 (11,3,-1)",
+  "z": "1/147",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 28,
+  "kind": "quadratic m=-2",
+  "heldout": "354/354",
+  "height": 2,
+  "fam": "L5 (11,3,-1)",
+  "z": "1/72",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 29,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 12,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 30,
+  "kind": "quadratic m=5",
+  "heldout": "228/228",
+  "height": 5,
+  "fam": "L8 (12,4,32)",
+  "z": "1/160",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 32,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 92,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 34,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 14,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 35,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 68,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 37,
+  "kind": "rational",
+  "heldout": "181/181",
+  "height": 198,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 39,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 66,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 41,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 105,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 44,
+  "kind": "rational",
+  "heldout": "181/181",
+  "height": 1275,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 45,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 45,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 47,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 75,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 48,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 375,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 50,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 561,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 51,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 33,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 52,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 39,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 54,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 9,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 55,
+  "kind": "quadratic m=7",
+  "heldout": "176/176",
+  "height": 64,
+  "fam": "Leg (32,12,256)",
+  "z": "-1/4032",
+  "src": "fit_p3q2.json"
+ },
+ {
+  "i": 57,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 119,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 58,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 483,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 61,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 147,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 63,
+  "kind": "rational",
+  "heldout": "181/181",
+  "height": 1155,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 71,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 51,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 72,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 42,
+  "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 73,
+  "kind": "rational",
+  "heldout": "182/182",
+  "height": 717,
+  "src": "fit_p3dilog.json"
+ }
+]
