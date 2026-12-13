@@ -73,5 +73,37 @@ L8 1/64: −6 L(3−p,χ_{−4}) + ½ q_p(2)²; L8 −1/128: 14 L + ½·(...)…
 **Finite dilogarithms are needed**: with Li₂,p(x) := Σ_{k=1}^{p−1} x^k/k² mod p over S-units x (x and 1−x S-units,
 S = primes | 6zAB), small-height fits appear (section 4).
 
-## 4. Finite-dilogarithm form of the p³ term
-(being filled in; see `data/anomalous/fit_p3dilog.json`)
+## 4. Finite-dilogarithm form of the p³ term — a complete mod p⁴ law for the 30 rational-W series
+Notation: λ_p(ℓ) := log_p(ℓ^{p−1})/p (mod p²) (so λ_p(ℓ) ≡ q_p(ℓ) mod p), X^_p := Σ a_ℓ λ_p(ℓ) with the a_ℓ of
+section 2, and the finite dilogarithm  Li₂,p(x) := Σ_{k=1}^{p−1} x^k/k² (mod p).
+
+**Conjecture (rational W).** For each of the 30 series of section 2 whose p² term is a combination of Fermat quotients,
+with S = {primes ℓ ≤ 50 dividing 6zAB}, there are rational numbers c, d_x, e_{ℓm} such that for all primes p ∤ 6zABD
+
+  S_p ≡ A χ(p) p + χ(p) p² X^_p + p³ [ c L(3−p, χ) + χ(p) ( Σ_x d_x Li₂,p(x) + Σ_{ℓ≤m} e_{ℓm} q_p(ℓ) q_p(m) ) ]   (mod p⁴),
+
+x running over the S-units with 1 − x an S-unit (up to the six-fold symmetry). The fits were made on 200 < p < 1200 and
+then **checked on all 181–182 primes 1200 < p < 2600 with no exception, for all 30 series**
+(`data/anomalous/fit_p3dilog.json`, field `heldout`; scripts `fit_p3dilog.py`, `validate_p3dilog.py`).
+The representation is not unique (the Li₂,p(x) satisfy the finite analogues of the dilogarithm functional equations),
+so only the existence of a small-height representation is significant (heights 9–1275 against ≈10⁶–10⁸ for a random fit).
+
+Simplest cases (λ = λ_p, q = q_p, L = L(3−p,χ)):
+
+* L8, Σ(6n+1)u_n/64ⁿ, χ = χ₋₄:  S_p ≡ χ(p) p − χ(p) p² λ(2) + p³(−6L + ½χ(p) q(2)²), i.e. S_p ≡ χ(p) p 2^{1−p} − 6p³L (mod p⁴).
+* L8, Σ(30n+7)u_n(−1/128)ⁿ, χ₋₄:  S_p ≡ 7χ(p)p + 2χ(p)p² λ(2) + p³(14L − 2χ(p) q(2)²).
+* L9, Σ(7n+2)u_n(−1/54)ⁿ, χ₋₃:  S_p ≡ 2χ(p)p + χ(p)p²λ(2) + p³(33/8 L − ½χ(p) q(2)²).
+* L9, Σ(133n+26)u_n(−1/243)ⁿ, χ₋₃:  S_p ≡ 26χ(p)p + 2χ(p)p²λ(3) + p³(39L − 2χ(p) q(3)²).
+* (17,6,72), Σ(10n+3)s_n(−1/64)ⁿ, χ₋₃:  S_p ≡ 3χ(p)p + 3χ(p)p²λ(2) + p³(45/4 L + χ(p)(−2Li₂,p(−2) − 5/2 q(2)²)).
+* (10,3,9), Σ(80n+13)s_n/324ⁿ, χ₋₃:  S_p ≡ 13χ(p)p + χ(p)p²(λ(3) − 2λ(2)) + p³(−21L + χ(p)(−2Li₂,p(−2) + 4q(2)² − 2q(2)q(3) − q(3)²)).
+* Leg(32,12,256), Σ(8n+1)s_n/576ⁿ, χ₋₄:  p² term −½λ(3); p³: −6L + χ(p)(−3Li₂,p(−2) − Li₂,p(−3) + 3q(2)² − 9q(2)q(3) + 2q(3)²).
+
+Since Li₂,p(−1) ≡ 0, Li₂,p(2) and Li₂,p(1/2) reduce to q_p(2)² (classical), the series whose W involves only the prime 2
+need no dilogarithm at all.
+
+## 5. Next steps
+* p³ term for the series whose W involves real units or CM-field elements: needs finite dilogarithms of S-units of the
+  quadratic fields (Li₂,p evaluated in F_p[√m]).
+* The 16 series of section 2 still unidentified.
+* A proof strategy: the change of variable x = t(1−at+ct²)/(1−ct²)² plus Dwork's congruences for truncations of
+  algebraic pull-backs; the finite polylogarithms Li₁,p, Li₂,p are exactly what such truncation defects produce.

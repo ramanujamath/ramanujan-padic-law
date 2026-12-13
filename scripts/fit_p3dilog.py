@@ -9,7 +9,7 @@ def smooth(n, S):
     for l in S:
         while n % l == 0: n //= l
     return n == 1
-def sunits(S, bound=2000):
+def sunits(S, bound=400):
     nums = [n for n in range(1, bound + 1) if smooth(n, S)]
     xs = set()
     for a in nums:
@@ -26,16 +26,23 @@ def sunits(S, bound=2000):
         orb = {x, 1 / x, 1 - x, 1 / (1 - x), (x - 1) / x, x / (x - 1)}
         reps.add(min(orb, key=lambda t: (abs(t.numerator) + t.denominator, t)))
     return sorted(reps, key=lambda t: (abs(t.numerator) + t.denominator, t))
+_inv2 = {}
 def li2(x, p):
+    if p not in _inv2:
+        inv = [0, 1] + [0] * (p - 2)
+        for k in range(2, p): inv[k] = (p - (p // k) * inv[p % k] % p) % p
+        _inv2[p] = [v * v % p for v in inv]
+    iv = _inv2[p]
     xv = x.numerator * pow(x.denominator, -1, p) % p
     s = 0; t = 1
     for k in range(1, p):
-        t = t * xv % p; s = (s + t * pow(k * k, -1, p)) % p
-    return s
+        t = t * xv % p; s += t * iv[k]
+    return s % p
 def fit(i, coef):
     fam, z, A, B, D = SERIES[i]
     S = sorted(set(sp.primefactors(abs(z.numerator * z.denominator * A * B) * 6)))
-    X_s = sunits(S)
+    S = [l for l in S if l <= 50]
+    X_s = sunits(S)[:40]
     rows = []; F = {'L': []}
     for x in X_s: F[f'Li2({x})'] = []
     for a in range(len(S)):
