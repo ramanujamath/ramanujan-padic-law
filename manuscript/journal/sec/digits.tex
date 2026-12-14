@@ -630,17 +630,44 @@ Let a series of 6A or $(10,3,9)$ (from Ap\'ery, $N=6$), L5 ($N=5$), L8 ($N=8$) o
 \[
 T_p\equiv p\,A'(w_0)\quad(\text{resp.}\ -p\,A'(w_0))\pmod{p^3}.
 \]
+For L5 only Theorem~1.22 applies, and the conclusion carries a character: with $c,d$ as in that theorem and $d'=d+c(\alpha+\bar\alpha)$,
+\[
+T_p\equiv\Bigl(\frac{d'}5\Bigr)p\,A'(w_0)\pmod{p^3}.
+\]
 At a prime $p$ that splits in $k=\Q(w_0)$, this is (G2) with $\psi(p)=\pm1$.
 \end{proposition}
 \begin{proof}
-By Lemma~\ref{lem:Bdelta}, $T_p=A'(w_0)\sum_{k<p}(1-k/\delta(\alpha))g_kw_0^k$. Beukers' $t$ is $\pm w$, and the sign does not change this sum. Apply \cite[Theorems~1.22, 1.24]{Beu}. At a split prime $\sigma_p$ is trivial on $k$, so the right side of Observation~\ref{obs:twisted} is $\psi(p)pA'(w_0)$.
+By Lemma~\ref{lem:Bdelta}, $T_p=A'(w_0)\sum_{k<p}(1-k/\delta(\alpha))g_kw_0^k$. Beukers' $t$ is $\pm w$, and the sign does not change this sum. Apply \cite[Theorems~1.22, 1.24]{Beu}, and for L5 Lemma~\ref{lem:L5char}. At a split prime $\sigma_p$ is trivial on $k$, so the right side of Observation~\ref{obs:twisted} is $\psi(p)pA'(w_0)$.
 \end{proof}
+
+For L5 the good family is Beukers' family $(\eta)$, $(11,5,125,0)$, with
+\[
+\Theta(\tau)=\frac{\eta(\tau)^5}{\eta(5\tau)},\qquad t(\tau)=-\Bigl(\frac{\eta(5\tau)}{\eta(\tau)}\Bigr)^6
+\]
+\cite[Appendix~C]{Beu}; with $q_{\rm mod}=-q$ these are $F_{\rm good}(w(q))$ and our $w$. This family does not satisfy hypothesis~(2) of \cite[Theorem~1.13]{Beu} as stated, which asks for a form of weight $2$ on $\Gamma_0(N)^+$. The function $t$ is a Hauptmodul for $\Gamma_0(5)$ but not for $\Gamma_0(5)^+$: $t(-1/5\tau)\,t(\tau)=1/125$. And $\Theta$ is the Eisenstein series of weight $2$ on $\Gamma_0(5)$ with the character $\chi=(\frac{\cdot}5)$:
+\begin{equation}\label{eq:L5char}
+\Theta\Bigl(\frac{a\tau+b}{c\tau+d}\Bigr)=\Bigl(\frac d5\Bigr)(c\tau+d)^2\,\Theta(\tau)\qquad\Bigl(\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\Gamma_0(5)\Bigr).
+\end{equation}
+This is the classical transformation law of the eta quotient $\eta(\tau)^5/\eta(5\tau)$, whose nebentypus is the character of $\Q(\sqrt5)$; numerically it holds at a sample point for all such matrices with $c\le60$, and $\Theta(-1/5\tau)$ is not a multiple of $\tau^2\Theta(\tau)$ (\repofile{scripts/g2_l5_character.gp}). Beukers' proof of Theorem~1.13 for $(\eta)$ goes through the $\eta$-product branch of his argument, and the check of Observation~\ref{obs:beukers} confirms it.
+
+\begin{lemma}\label{lem:L5char}
+For the family $(\eta)$, under the other hypotheses of \cite[Theorem~1.22]{Beu}, with $d'=d+c(\alpha+\bar\alpha)$,
+\[
+F_p(t(\alpha))-\frac1{\delta(\alpha)}(\theta F_p)(t(\alpha))\equiv\Bigl(\frac{d'}5\Bigr)p\pmod{p^3}.
+\]
+There is no analogue of \cite[Theorem~1.24]{Beu}, since $\Gamma_0(5)$ has no Fricke symmetry for this $\Theta$.
+\end{lemma}
+\begin{proof}
+Beukers' proof of Theorem~1.22 uses the modularity of $\Theta$ at two places, both for the matrix $\gamma=\bigl(\begin{smallmatrix}a&b\\c'&d'\end{smallmatrix}\bigr)\in\Gamma_0(N)$ with $c'=-c$ \cite[proofs of Theorems~1.15 and 1.22]{Beu}. The first is the law for $\Theta'/\Theta$ obtained by differentiating the logarithm of the transformation law; a constant factor $\chi(d')$ drops out of it. The second is the unit value $p^2\Theta(\alpha)/\Theta((\alpha+k)/p)=(c\alpha+d)^2$, read off from $\Theta(\gamma\tau)=(c'\tau+d')^2\Theta(\tau)$; by \eqref{eq:L5char} it becomes $\chi(d')(c\alpha+d)^2$. Neither the Atkin--Lehner involution nor the transformation of $t$ under $\gamma$ is used. Carrying the factor $\chi(d')=\pm1$ through the rest of the proof multiplies its conclusion by $\chi(d')$.
+\end{proof}
+
+In all four L5 series $\alpha+\bar\alpha\in\Z$ and $5\mid c$, so $(\frac{d'}5)=(\frac d5)$, and since $5\mid c\cdot c|\alpha|^2$ we have $p\equiv d^2\pmod5$. So the sign is $+1$ for $p\equiv1\pmod 5$ and $-1$ for $p\equiv4\pmod5$; the primes $p\equiv2,3\pmod5$ do not occur, as $p$ is a square modulo $5$.
 
 \emph{Numerical checks} (\repofile{scripts/g2_beukers_split.gp}, \repofile{data/anomalous/g2/beukers_split.txt}). The families above are the ones that Beukers' Theorem~1.13 covers \cite[Remark~1.14]{Beu}. They carry $37$ series: ten each of 6A, $(10,3,9)$ and L8, four of L5 and three of L9.
 \begin{itemize}
 \item For all $37$ series, $\alpha$ was computed from the mirror map and recognized as a quadratic irrationality, and $\delta(\alpha)$ agrees with $-A'(w_0)/B'(w_0)$ to between $80$ and $166$ digits. This confirms Lemma~\ref{lem:Bdelta} independently.
 \item At the $577$ primes $7\le p<400$ that split in $\Q(\alpha)$ and in $k$, with $A'B'(w_0)$ a unit, the congruence $T_p\equiv\pm pA'(w_0)\pmod{p^3}$ holds in both embeddings of $w_0$ ($1154$ of $1154$ cases). Every one of these primes satisfies the hypotheses of Theorem~1.22 or of Theorem~1.24 at $\alpha$.
-\item For 6A, $(10,3,9)$, L8 and L9 the observed sign is $+1$ exactly at the primes of Theorem~1.22 and $-1$ exactly at those of Theorem~1.24. For L5 all the primes satisfy Theorem~1.22, but the observed sign is $+1$ for $p\equiv1\pmod5$ and $-1$ for $p\equiv4\pmod5$. Since $p\equiv d^2\pmod5$, this sign is the Legendre symbol $(\frac d5)$. This suggests that for the family $(\eta)$ the theorem holds with a character, as for a form on $\Gamma_0(5)$ with character $(\frac{\cdot}5)$. We have not checked this against Beukers' proof, so for L5 (G2) remains numerical.
+\item For 6A, $(10,3,9)$, L8 and L9 the observed sign is $+1$ exactly at the primes of Theorem~1.22 and $-1$ exactly at those of Theorem~1.24. For L5 all the primes satisfy Theorem~1.22 and none Theorem~1.24, and the observed sign is $(\frac d5)$ in all $118$ cases ($59$ primes, two embeddings each), as Lemma~\ref{lem:L5char} predicts: $+1$ for $p\equiv1\pmod5$ and $-1$ for $p\equiv4\pmod5$ (\repofile{scripts/g2_l5_character.gp}, \repofile{data/anomalous/g2/l5_character.txt}). This is no conflict with \cite[Theorem~1.22]{Beu}: $(\eta)$ has a character and lies outside the hypotheses of that theorem as stated.
 \end{itemize}
 
 \emph{Leg32 and Leg54.} By Proposition~\ref{prop:legpull}(1), the good families are the hypergeometric families of \cite{Jha} at levels $2$ and $3$, and $w_0$ is rational: $-108w_0/(1-108w_0)$ (resp.\ $-64w_0/(1-64w_0)$) is the parameter $z$ of \cite{Jha}. The eight Leg54 series become Rows $5$--$10$, $23$, $24$, and the three Leg32 series become Rows $2$--$4$. So $T_p$ is the truncated sum $S_p$ of \cite{Jha}, and \cite[Theorem~1.1]{Jha} gives $T_p\equiv\chi(p)pA'(w_0)\pmod{p^3}$ (indeed modulo $p^4$ with its correction term). This holds at every prime $p\ge5$ not dividing the denominator of $z$, split or inert. This is (G2) for these $11$ series.
@@ -663,5 +690,5 @@ The proof of Proposition~\ref{prop:G2split} applies once Lemma~\ref{lem:Bdelta} 
 \end{itemize}
 \end{observation}
 
-So (G2) at split primes holds for the $33$ series of 6A, $(10,3,9)$ and $(17,6,72)$ from Beukers' theorems for Ap\'ery's family (for $-1/12$ under the condition of Corollary~\ref{cor:G2apery}), and for the series of L8 and L9; for L5 the sign is still to be matched. At inert primes (G2) is still open for all of them.
+So (G2) at split primes holds for the $33$ series of 6A, $(10,3,9)$ and $(17,6,72)$ from Beukers' theorems for Ap\'ery's family (for $-1/12$ under the condition of Corollary~\ref{cor:G2apery}), and for the series of L8, L9 and L5, for L5 with the sign $(\frac d5)$ of Lemma~\ref{lem:L5char}. At inert primes (G2) is still open for all of them.
 
