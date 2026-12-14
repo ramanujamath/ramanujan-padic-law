@@ -250,3 +250,13 @@ constant c for the weight-0 component (Tate residue, eigenvalue p) and (UR)(1) =
 - Leading-digit prediction log_p R/p^3 == (2cBz/sqrtP)(theta U h)(z) mod p: 3=3, 2=2, 0=0, 44=44 (all four known cases).
 - Open: proof of (A_chi) (ASD for meromorphic forms, ALS25/Bordignon scope); p == 2 mod 3 (supersingular pole): data force
   L(z) == chi_{-3}(p) log_p W mod p^2. scripts/r3_asd_congruence.py.
+
+### (agent B) Review of agent A's R1 work + (A_chi) identified as an Allen-Long-Saad congruence
+- Agent A's R1 (scripts/r1_level6_gz.py, data/r1/weight2_*.json): weight-2 products reproduce ours at p=7,13 and extend
+  to eight primes; 1/x is the Hauptmodul of X_0(6)^+; no published factorization covers the case. Reviewed: consistent
+  with our diagnosis; no change to proved results. The eight-prime weight-2 table is a good test set for any future R1.
+- g satisfies g(m p^s) == chi_{-3}(p) p g(m p^{s-1}) mod p^{3s} (p not | m), sharp (min valuation exactly 3s) for
+  5 <= p <= 43, s = 1,2,3. This is the Tate-line (pole order 2) case of Allen-Long-Saad arXiv:2511.05718 Cor. 1.2
+  (exact analogue: their Gamma_0(2) weight-4 example c(mp^s) == (-1/p) p c(mp^{s-1}) mod p^{3s}).
+- Gap: ALS assume dim S_k(X) = 0; S_4(Gamma_0(6)) = <6.4.a.a> with AL signs (+,+,+) vs g's (-,+,-), so the
+  epsilon-isotypic part of their Thm 1.1 has no cuspidal factor -> need the AL-equivariant version (+ elliptic pole).

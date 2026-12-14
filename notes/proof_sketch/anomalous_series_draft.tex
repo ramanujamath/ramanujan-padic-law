@@ -1061,7 +1061,15 @@ Formally $\theta^{-2}V=p^{-2}V\theta^{-2}$, so $\mathcal R:=\mathcal L-\frac1pV\
 \]
 and this holds at all four known cases: $(1/54,7)$ gives $3=3$, $(1/54,13)$ gives $2=2$, $(-1/12,13)$ gives $0=0$, and $(1/54,61)$ gives $44=44$ (\texttt{scripts/r3\_asd\_congruence.py}). Modulo $p$, $(\theta Uh)/\sqrt P\cdot H$ is a polynomial of degree $\frac{p-3}2$.
 
-\emph{What remains.} (i) A proof of $(\mathrm A_\chi)$. This is an Atkin--Swinnerton-Dyer congruence for a meromorphic weight-four form with CM poles, with eigenvalue the Frobenius of the Tate line, in the scope of \cite{ALS25,Bor26}. (ii) For $p\equiv2\pmod3$ the pole is supersingular, and Lemma~\ref{lem:frobcrit} with $c=-1/p$ gives $\sum_\zeta\mathcal L(\zeta)\equiv-2\mathcal L(z)\pmod{p^2}$. The data ($C\equiv T_0$ at all $160$ pairs with $p<200$) then force $\mathcal L(z)\equiv\chi_{-3}(p)\log_pW\pmod{p^2}$, a sign that the chain (H1)--(H5) has to produce at a supersingular pole. (R1) is being pursued separately. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
+\emph{$(\mathrm A_\chi)$ is an Allen--Long--Saad congruence.} In fact $g$ satisfies the sharper form
+\[
+g(mp^s)\equiv\chi_{-3}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}}\qquad(p\nmid m,\ s\ge1).
+\]
+The minimum valuation is exactly $3s$ for $5\le p\le43$ and $s=1,2,3$ (all $m$ with $mp^s<14000$). This is the shape of \cite[Cor.~1.2]{ALS25}: for a form with CM poles and $\dim S_k(X)=0$, the pole part splits into lines with two-term relations modulo $p^{(k-1)s}$. On the line of pole order $i+1$ the eigenvalue has valuation $k-2-i$; for $k=4$, $i=1$ (the Tate line) it is $p$ times a character. Their $\Gamma_0(2)$ example, taken from Bönisch--Duhr--Maggio, is the exact analogue: a weight-four form with CM poles satisfying $c(mp^s)\equiv(\frac{-1}p)\,p\,c(mp^{s-1})\pmod{p^{3s}}$. Here the pole has discriminant $-3$ and the character is $\chi_{-3}$.
+
+The one gap: \cite{ALS25} assume $\dim S_k(X)=0$, whereas $S_4(\Gamma_0(6))=\langle6.4.a.a\rangle$. The Atkin--Lehner involutions are defined over $\Q$ and commute with Frobenius on $H^1_{\rm dR}$. The newform $6.4.a.a$ has signs $(+,+,+)$, while $g$ has $(-,+,-)$ (Lemma~\ref{lem:AJ}). So on the $\varepsilon$-isotypic part the polynomial $P(T)$ of \cite[Thm.~1.1]{ALS25} has no cuspidal factor. Their proof should then give the two-term relation there, provided the elliptic pole (the image of $\frac12+\frac i{2\sqrt3}$) satisfies their good-prime conditions. Checking this extension is the remaining step.
+
+\emph{What remains.} (i) The $\varepsilon$-isotypic version of \cite[Thm.~1.1, Cor.~1.2]{ALS25} for $\Gamma_0(6)$, with an elliptic CM pole, as just described. (ii) For $p\equiv2\pmod3$ the pole is supersingular, and Lemma~\ref{lem:frobcrit} with $c=-1/p$ gives $\sum_\zeta\mathcal L(\zeta)\equiv-2\mathcal L(z)\pmod{p^2}$. The data ($C\equiv T_0$ at all $160$ pairs with $p<200$) then force $\mathcal L(z)\equiv\chi_{-3}(p)\log_pW\pmod{p^2}$, a sign that the chain (H1)--(H5) has to produce at a supersingular pole. (R1) is being pursued separately. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
 
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
@@ -1119,7 +1127,7 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{CC17} L.~Candelori and F.~Castella, A geometric perspective on $p$-adic properties of mock modular forms, \emph{Res. Math. Sci.} \textbf{4} (2017), Paper 5; arXiv:1605.05765.
 \bibitem{MalS16} A.~Malik and A.~Straub, Divisibility properties of sporadic Ap\'ery-like numbers, \emph{Res. Number Theory} \textbf{2} (2016), Art.~5, doi:10.1007/s40993-016-0036-8.
 \bibitem{Bor26} P.~Bordignon, A $p$-adic cohomological approach to congruences of meromorphic modular forms, arXiv:2601.12157.
-\bibitem{ALS25} Allen, Long, Saad, Atkin and Swinnerton-Dyer congruences for meromorphic modular forms, 2025 (as cited in \cite{Bor26}).
+\bibitem{ALS25} M.~Allen, L.~Long and H.~Saad, Atkin and Swinnerton-Dyer congruences for meromorphic modular forms, arXiv:2511.05718 (2025).
 \bibitem{Nek95} J.~Nekov\'a\v{r}, On the $p$-adic height of Heegner cycles, \emph{Math. Ann.} \textbf{302} (1995), 609--686.
 \bibitem{Shn16} A.~Shnidman, $p$-adic heights of generalized Heegner cycles, arXiv:1407.0785.
 \bibitem{Bes04} A.~Besser, The $p$-adic height pairings of Coleman--Gross and of Nekov\'a\v{r}, arXiv:math/0209006.
