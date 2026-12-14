@@ -220,6 +220,9 @@ Conventions for the manuscript:
   V·sqrt|D_z D_pole| = (rational)·Im_k log W, with W the p-adic datum of Conjecture A, for all 34 series of (10,3,9),
   L8, (17,6,72) (≈83 digits; an extra sqrt2 for L8, (17,6,72)). E.g. (10,3,9) at 1/100: V·√6 = (2/3) log(4/5), W = 4/5.
   For 6A and L5 (imaginary k) no relation with logs of primes, real quadratic units or arguments was found; open.
+  → (B) Exact normalization found: X_∞(z) := 2cBz·V/√(1−4az+16cz²) = Im_k log W with NO rational factor, for all 34 series
+  (Im_k log α = (log|α| − log|α'|)/(2√m)). This is the archimedean twin of the p-adic formula χX_p ≈ 4cεBz/√P·(θ^{-2}xh)^♭.
+  Imaginary-k families (6A, L5): arg(α)/√|m| does not match; logs, π, L(2,χ), Bloch–Wigner values also tested negative.
 
 ## Log
 

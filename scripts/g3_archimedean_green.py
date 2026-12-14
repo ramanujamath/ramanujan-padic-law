@@ -1,4 +1,9 @@
-"""Archimedean form of G3: the regularized higher-Green-type value at the CM point tau_z equals a rational multiple of
+"""Archimedean form of G3.
+EXACT FORM (2026-12-14): X_inf(z) := 2 c B z V / sqrt(1-4az+16cz^2) equals Im_k log W, no rational factor, for all 34
+series of (10,3,9), L8, (17,6,72), with Im_k log alpha = (log|alpha| - log|alpha'|)/(2 sqrt m) for k = Q(sqrt m) real.
+Imaginary k (6A, L5): X_inf is not sum c arg(alpha)/sqrt|m|, nor a small combination of logs, pi, L(2,chi) or Bloch-Wigner values.
+
+Original description: the regularized higher-Green-type value at the CM point tau_z equals a rational multiple of
 log|W|, with W the p-adic datum of Conjecture A.
 
 g = 2 x h = 2 F theta_q x (weight 4, meromorphic, poles at the CM points where F = 0), E3 = theta^{-3} g, E2 = theta^{-2} g
