@@ -1195,7 +1195,7 @@ $\mathcal L(\zeta)=c\,\mathcal L(\zeta^p)+\mathcal R(\zeta)=c\,\mathcal L(1)+\ma
 In weight two, $\mathcal L=\log x$, $c=1/p$ and $\mathcal R=\frac1p\log(x^p/\varphi^*x)$, Dwork's Fermat-quotient function. Generically $(U\mathcal R)(1)\not\equiv0$, which gives the observed $v_p=1$. In weight four one needs (a) the constant $c$ for the weight-zero component of the Coleman primitive of $g$, whose residue lies in the Tate line with eigenvalue $p$ (Lemma~\ref{lem:green}); and (b) the vanishing of $(U\mathcal R)(1)$ modulo $p$. Both points can now be settled for $p\equiv1\pmod3$, modulo one congruence.
 
 \begin{theorem}[(R3): the extra factor of $p$]\label{thm:R3}
-Let $p\equiv1\pmod3$, $p\ge7$, and let $z$ be a Frobenius-fixed ordinary CM point of $(10,3,9)$ (class number one, $p$ split in $K_z$). Normalize $\mathcal L=\theta^{-2}g$ by its $q$-expansion $\sum_ng_nn^{-2}q^n$ at $\infty$. Recall the sharp Atkin--Swinnerton-Dyer-type congruence of Proposition~\ref{prop:asd}:
+Let $p\equiv1\pmod3$, $p\ge7$, and let $z$ be a Frobenius-fixed ordinary CM point of $(10,3,9)$ (class number one, $p$ split in $K_z$). Let $\mathcal L=\theta^{-2}g$; by Proposition~\ref{prop:Lnorm} its $q$-expansion at $\infty$ is $\sum_ng_nn^{-2}q^n$. Assume the sharp Atkin--Swinnerton-Dyer-type congruence, which holds under Hypothesis~\ref{hyp:ALSeps} by Proposition~\ref{prop:asd}:
 \[
 (\mathrm A^{\rm sh}_\chi)\qquad g(m'p^s)\equiv\chi_{-3}(p)\,p\,g(m'p^{s-1})\pmod{p^{3s}}\qquad(p\nmid m',\ s\ge1).
 \]
@@ -1222,21 +1222,51 @@ and this holds at all four known cases: $(1/54,7)$ gives $3=3$, $(1/54,13)$ give
 \[
 g(mp^s)\equiv\chi_{-3}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}}\qquad(p\nmid m,\ s\ge1).
 \]
-The minimum valuation is exactly $3s$ for $5\le p\le43$ and $s=1,2,3$ (all $m$ with $mp^s<14000$). This is the shape of \cite[Cor.~1.2]{ALS25}: for a form with CM poles and $\dim S_k(X)=0$, the pole part splits into lines with two-term relations modulo $p^{(k-1)s}$. On the line of pole order $i+1$ the eigenvalue has valuation $k-2-i$; for $k=4$, $i=1$ (the Tate line) it is $p$ times a character. Their $\Gamma_0(2)$ example, taken from Bönisch--Duhr--Maggio, is the exact analogue: a weight-four form with CM poles satisfying $c(mp^s)\equiv(\frac{-1}p)\,p\,c(mp^{s-1})\pmod{p^{3s}}$. Here the pole has discriminant $-3$ and the character is $\chi_{-3}$.
+The minimum valuation is exactly $3s$ for $5\le p\le43$ and $s=1,2,3$ (all $m$ with $mp^s<14000$). This is the shape of \cite[Cor.~1.2]{ALS25}: for a form with CM poles and $\dim S_k(X)=0$, the pole part splits into lines with two-term relations modulo $p^{(k-1)s}$. On the line of pole order $i+1$ the eigenvalue has valuation $k-2-i$; for $k=4$, $i=1$ (the Tate line) it is $p$ times a character. (This is the ratio of consecutive coefficients. The crystalline eigenvalue in the normalization $F=p^3V$ is $p^2$ times the character; see Lemma~\ref{lem:ALSbook} and Remark~\ref{rem:asdcorr}.) Their $\Gamma_0(2)$ example, taken from Bönisch--Duhr--Maggio, is the exact analogue: a weight-four form with CM poles satisfying $c(mp^s)\equiv(\frac{-1}p)\,p\,c(mp^{s-1})\pmod{p^{3s}}$. Here the pole has discriminant $-3$ and the character is $\chi_{-3}$.
+
+\begin{lemma}[bookkeeping for \cite{ALS25}]\label{lem:ALSbook}
+Let $p\ge5$, $X=X_0(6)$, $u=\{u_+,u_-\}$ the poles of $g$, $k=4$, and $\varepsilon=(-,+,-)$ the Atkin--Lehner signs of $g$.
+\begin{itemize}
+\item[(a)] \emph{Fine level.} $\Gamma_0(6)$ is not a fine moduli problem. Put $N'=5$ if $p\ge7$ and $N'=7$ if $p=5$, and let $X'$ be the curve of $\Gamma_0(6)\cap\Gamma(N')$ over $\Z[1/6N',\zeta_{N'}]$. Then $X=X'/G'$ with $G'$ a quotient of $\mathrm{SL}_2(\Z/N')$, whose order $120$ or $336$ is prime to $p$. The projector $e_{G'}=|G'|^{-1}\sum_{\sigma\in G'}\sigma$ is integral, so the $G'$-invariants of the integral complex of \cite[\S3]{ALS25} on $X'$ form an $F$-stable direct summand. This is the form in which \cite[Prop.~2.5, Lemma~3.3]{ALS25} are stated.
+\item[(b)] \emph{Atkin--Lehner operators.} For $Q\in\{2,3,6\}$ the map $(E,C_6)\mapsto(E/C_Q,(C_6+E[Q])/C_Q)$, with the level-$N'$ structure pushed forward along the isogeny $\pi_Q$ of degree prime to $N'$, is an involution of the moduli problem over $\Z[1/6N',\zeta_{N'}]$. Put $W_Q=Q^{-1}\pi_Q^*$ on $\mathrm{Sym}^2H^1$. Then $W_Q^2=1$, since the composite of $\pi_Q$ with the second isogeny is $[Q]$, which acts on $\mathrm{Sym}^2H^1$ by $Q^2$. The factor $Q^{-1}$ is a $p$-adic unit, $W_Q$ permutes $\{u_\pm\}$, and it maps functions regular off $u$ to functions regular off $u$. So $W_Q$ preserves the integral lattice of \cite[\S3]{ALS25}, together with its $p$-modified version $\Omega_{u,p}$ of \cite[\S4]{ALS25}. It commutes with $G'$ and with the crystalline Frobenius $F$, because $\pi_Q$ is defined over $\Z_p$. On forms it is the usual involution $g\mapsto g|_4W_Q$, and $g|_4W_Q=\varepsilon_Qg$ (checked on $q$-expansions, \texttt{g3\_al\_symmetry.py}).
+\item[(c)] \emph{Sign part.} $e_\varepsilon=\prod_Q\frac12(1+\varepsilon_QW_Q)$ is integral for $p$ odd and commutes with $F$. So $e_\varepsilon e_{G'}$ cuts out an $F$-stable direct summand of the integral cohomology, containing $[g]$.
+\item[(d)] \emph{Normalization.} The cusp $\infty$ has parameter $q$, with Frobenius lift $q\mapsto q^p$, so $\gamma_p=1$ in \cite[Thm.~1.1]{ALS25}. On $q$-expansions $F\bigl(\sum a_nq^n\bigr)=p^{k-1}\sum a_nq^{pn}$, i.e.\ $F=p^3V$ on classes of weight-four forms. If $F[g]=\mu[g]$, then \cite[Prop.~3.5]{ALS25} applied to $T-\mu$ reads
+\[
+p^3g(mp^{s-1})\equiv\mu\,g(mp^s)\pmod{p^{3s+j}}\qquad(p\nmid m,\ s\ge1),
+\]
+with $j$ as in \cite[Cor.~4.2, Prop.~4.3]{ALS25}.
+\item[(e)] \emph{The eigenvalue.} $\mu=\chi_{-3}(p)\,p^2$, for every $p\ge5$.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+Only (e) needs proof. The sign part $V_\varepsilon$ is one-dimensional and is the Tate line $T\subset\mathrm{Sym}^2H^1(E_{u_+})$, embedded through the residue at $u_+$ (proof of Proposition~\ref{prop:asd} below). By \cite[Lemma~3.3]{ALS25}, $F$ acts on the residue part as $p$ times the crystalline Frobenius of $\mathrm{Sym}^2H^1(E_{u_+})$. Let $K=\Q(\sqrt{-3})$, so that $E_{u_+}$ has CM by $\mathcal O_K$, and let $\omega,\eta$ span the two $K$-eigenlines of $H^1_{\rm crys}(E_{u_+})$. The Tate line is $T=K\cdot\omega\eta$: it is the line on which $W_3$ acts by $+1$ (eigenvalues $\pm i$ on $\omega,\eta$, hence $-1,+1,-1$ on $\omega^2,\omega\eta,\eta^2$). If $p$ splits in $K$, $F$ is $K$-linear, $F\omega=\pi\omega$, $F\eta=\bar\pi\eta$ with $\pi\bar\pi=p$, so $F(\omega\eta)=p\,\omega\eta$. If $p$ is inert, $F$ is $K$-semilinear and swaps the eigenlines: $F\omega=a\eta$, $F\eta=b\omega$ with $-ab=\det F=p$, so $F(\omega\eta)=ab\,\omega\eta=-p\,\omega\eta$. In both cases $F=\chi_{-3}(p)\,p$ on $T$, and $\mu=p\cdot\chi_{-3}(p)\,p$. This argument does not use \cite[Remark~9]{ALS25} and works equally at supersingular primes.
+\end{proof}
 
 \begin{proposition}[the two-term congruence for $(10,3,9)$]\label{prop:asd}
-For every prime $p\ge5$ there is $\mu_p\in\Z_p$ with $g(mp^s)\equiv\mu_p\,g(mp^{s-1})\pmod{p^{3s}}$ for all $s\ge1$ and $p\nmid m$. Moreover $\mu_p=\chi_{-3}(p)\,p$ (numerically for $5\le p\le500$; theoretically by the CM Frobenius on the Tate line, \cite[Lemma~5.4, Remark~9]{ALS25}). In particular $(\mathrm A_\chi)$ holds.
+For every prime $p\ge5$, $s\ge1$ and $p\nmid m$,
+\[
+g(mp^s)\equiv\chi_{-3}(p)\,p\,g(mp^{s-1})\pmod{p^{3s-2}} .
+\]
+Under Hypothesis~\ref{hyp:ALSeps} the modulus is $p^{3s}$; in particular $(\mathrm A^{\rm sh}_\chi)$ and $(\mathrm A_\chi)$ hold.
 \end{proposition}
 \begin{proof}
 Work on $X=X_0(6)$ over $\Q$ with Hauptmodul $t$. The poles of $g$ are $u_\pm:t=\pm\frac13$. These are rational non-elliptic CM points ($\Gamma_0(6)$ has no elliptic points), of pole order $2$, with distinct reductions away from the cusps for $p\ge5$. $g$ vanishes at every cusp (Lemma~\ref{lem:green}). So $g\in S_4(X,\star u)$ and $p\ge5$ is good in the sense of \cite[Def.~1]{ALS25}.
 
-The Atkin--Lehner involutions act on $t$ by $W_3:t\mapsto1/(9t)$, $W_2:t\mapsto(1-t)/(1-9t)$ and $W_6:t\mapsto(1-9t)/(9(1-t))$, checked numerically on the $\eta$-quotient. So $W_3$ fixes $u_+$ and $u_-$, and $W_2,W_6$ swap them. The group $\{1,W_2,W_3,W_6\}$ preserves $\{u_\pm\}$. It is defined over $\Z[1/6]$, so it acts on the de Rham complex $\Omega^\bullet_u$ of \cite[\S3]{ALS25} and commutes with Frobenius $F$. Let $V_\varepsilon\subset H^1(X,\Omega^\bullet_u)\otimes\Q_p$ be the isotypic part for the signs $\varepsilon=(W_2,W_3,W_6)=(-,+,-)$ of $g$. It is $F$-stable and contains $[g]$.
+The Atkin--Lehner involutions act on $t$ by $W_3:t\mapsto1/(9t)$, $W_2:t\mapsto(1-t)/(1-9t)$ and $W_6:t\mapsto(1-9t)/(9(1-t))$. So $W_3$ fixes $u_+$ and $u_-$, and $W_2,W_6$ swap them. By Lemma~\ref{lem:ALSbook}(b,c) the sign part $V_\varepsilon=e_\varepsilon H^1(X,\Omega^\bullet_u)\otimes\Q_p$ is $F$-stable and contains $[g]$.
 
-$\dim V_\varepsilon=1$: the cuspidal part $2\dim S_4(\Gamma_0(6))=2$ comes from $6.4.a.a$, whose signs are $(+,+,+)$, so it contributes nothing. The pole part is $S(u_+)\oplus S(u_-)$ with $S(u)=\mathrm{Sym}^2H^1(E_u)$, permuted by $W_2$, so its $\varepsilon$-part is isomorphic to $S(u_+)^{W_3=+1}$. At its fixed point $W_3$ acts on $H^1(E_{u_+})$ through $\alpha/\sqrt3$ with $\alpha^2=-3$, i.e.\ with eigenvalues $\pm i$. On $\mathrm{Sym}^2$ the eigenvalues are therefore $-1,+1,-1$. The $+1$-eigenspace is the Tate line, consistent with Lemma~\ref{lem:green}.
+$\dim V_\varepsilon=1$: the cuspidal part $2\dim S_4(\Gamma_0(6))=2$ comes from $6.4.a.a$, whose signs are $(+,+,+)$, so it contributes nothing. The pole part is $S(u_+)\oplus S(u_-)$ with $S(u)=\mathrm{Sym}^2H^1(E_u)$, permuted by $W_2$, so its $\varepsilon$-part is isomorphic to $S(u_+)^{W_3=+1}$, the Tate line. Hence $F[g]=\mu[g]$ with $\mu=\chi_{-3}(p)p^2$ by Lemma~\ref{lem:ALSbook}(e).
 
-So $F[g]=\mu[g]$ in $V_\varepsilon$. The proof of \cite[Prop.~3.5]{ALS25} uses only that a polynomial in $F$ annihilates the class (Cayley--Hamilton). Applied to $T-\mu$, it gives the two-term relation modulo $p^{(k-1)s+j}$ with $k=4$ and $j=\mathrm{ord}_p((2-1)!)=0$.
+By Lemma~\ref{lem:ALSbook}(d), $p^3g(mp^{s-1})\equiv\chi_{-3}(p)p^2g(mp^s)\pmod{p^{3s+j}}$. Dividing by $p^2$ gives the relation modulo $p^{3s+j-2}$. \cite[Cor.~4.2]{ALS25} gives $j\ge-\mathrm{ord}_p((-\mathrm{ord}_uf-1)!)=0$ unconditionally, which is the first claim. Hypothesis~\ref{hyp:ALSeps} gives $j=2$, which is the second.
 \end{proof}
-The modulus $p^{3s}$ is attained exactly in the data, which matches $j=0$. Two pieces of bookkeeping remain to be written out. One must check that the Atkin--Lehner action preserves the integral lattice $\mathfrak o[1/6,u,1/u]$ used in \cite[\S3]{ALS25}, and that $\mu$ is normalized as in their Theorem~1.1 (the factor $p^{k-1}$ and $\gamma_p$; here $\gamma_p=1$, since the cusp parameter is $q$). With Proposition~\ref{prop:asd}, Theorem~\ref{thm:R3} holds with $(\mathrm A_\chi)$ removed from its hypotheses.
+
+\begin{remark}[correction]\label{rem:asdcorr}
+An earlier version of this proposition took $j=0$ to give the modulus $p^{3s}$. That conflated the ratio $\chi_{-3}(p)p$ of consecutive coefficients with the Frobenius eigenvalue $\chi_{-3}(p)p^2$, which carries an extra $p^2$. The $\Gamma_0(2)$ example of \cite{ALS25} (after Bönisch--Duhr--Maggio) shows the same shape: there $\dim S_4=0$, \cite[Prop.~4.3]{ALS25} gives $j=2$, the stated congruence is modulo $p^{3s+2}$ for $T-(\frac{-1}p)p^2$, and dividing by $p^2$ gives $p^{3s}$. For $\Gamma_0(6)$ one has $\dim S_4=1$, so \cite[Prop.~4.3]{ALS25} does not apply as stated, and the sharp modulus needs the following hypothesis.
+\end{remark}
+
+\begin{definition}[Hypothesis (ALS$_\varepsilon$)]\label{hyp:ALSeps}
+In the setting of Lemma~\ref{lem:ALSbook}, \cite[Prop.~4.3]{ALS25} holds for the sign part $e_\varepsilon e_{G'}$ of the complex $\Omega_{u,p}$: $j=k+\mathrm{ord}_ug=2$ for classes in $V_\varepsilon$.
+\end{definition}
+\emph{Why it is expected, and why it is not proved here.} \cite[Prop.~4.3]{ALS25} assumes $\dim S_k(X)=0$ so that the cohomology of $\Omega_{u,p}$ consists of residue classes; its rank is $2\dim S_k+(k-1)\#u$ in general. Our sign part has no cuspidal piece, and $e_\varepsilon e_{G'}$ is an integral idempotent commuting with $F$, so the hypothesis of \cite[Prop.~4.3]{ALS25} holds on the summand. But their proof (via their Lemma~4.4, which they say ``goes through almost verbatim'' from the case without poles) does not display the step at which $\dim S_k=0$ is used, and we have not checked that each step survives the projection. \emph{Evidence.} The modulus $p^{3s}$ is attained exactly for $5\le p\le43$ and $s=1,2,3$ (all $m$ with $mp^s<14000$), and the weak form $(\mathrm A_\chi)$ holds at all $17638$ pairs with $5\le p\le500$ (\texttt{scripts/r3\_asd\_congruence.py}). The unconditional modulus $p^{3s-2}$ of Proposition~\ref{prop:asd} is not enough for Theorem~\ref{thm:R3} or for Theorem~\ref{thm:G3all} below: both need $v_p(g_{mp^s}-\chi_{-3}(p)pg_{mp^{s-1}})\ge2s$ at $s=1$.
 
 \begin{observation}[two-term congruences in all six families]\label{obs:asdall}
 For each C-family, let $g=2F\theta_qx$, computed through the mirror map; it has integral coefficients. Then
@@ -1262,7 +1292,122 @@ This is the eigenvalue that \cite[Cor.~1.2]{ALS25} attaches to the pole part whe
 
 Two points stand out. First, the character is not that of the pole's CM field alone: L8 has a pole of discriminant $-32$ but character $\chi_{-4}$, because of the factor $\chi_c$. Second, there is no cuspidal factor even for $6$A and L5. So the cusp-form obstruction seen at the real place for those families does not enter the class of $g$ in $H^1_{\rm dR}$. The mechanism of Theorem~\ref{thm:R3} therefore applies to all six families. At primes with $\lambda_p=+p$, the same proof gives $\sum_\zeta\mathcal L(\zeta)=p^2(\theta Uh)(z)$ at Frobenius-fixed ordinary points.
 
-\emph{What remains.} (i) For the other five families, the analogue of Proposition~\ref{prop:asd}: the same dimension count on $X_0(N)$, with the two poles $t=\pm1/\sqrt c$ conjugate over $\Q(\sqrt c)$. (ii) For $(10,3,9)$, the bookkeeping noted after Proposition~\ref{prop:asd}. (ii) For $p\equiv2\pmod3$ the pole is supersingular, and Lemma~\ref{lem:frobcrit} with $c=-1/p$ gives $\sum_\zeta\mathcal L(\zeta)\equiv-2\mathcal L(z)\pmod{p^2}$. The data ($C\equiv T_0$ at all $160$ pairs with $p<200$) then force $\mathcal L(z)\equiv\chi_{-3}(p)\log_pW\pmod{p^2}$, a sign that the chain (H1)--(H5) has to produce at a supersingular pole. (R1) is being pursued separately. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
+\subsection*{(G3) for $(10,3,9)$ at every ordinary prime}
+This subsection removes the Frobenius-fixed hypothesis, the condition $p\equiv1\pmod3$, the restriction to class number one, the normalization assumption on $\mathcal L$, and the open step $v_p(\log_pY)\ge2$. What is left is (G1) at the single point $z$, and Hypothesis~\ref{hyp:ALSeps}.
+
+\emph{Setting.} $(a,b,c)=(10,3,9)$, $g=2F\theta_qx$, $\chi=\chi_{-3}(p)$. Let $z\in\Q$ be the parameter of a series, $\tau_z$ the corresponding CM point of $X_0(6)$, and $\kappa=2cBz/\sqrt{P(z)}$, the factor in the definition of $C$. Let $p\ge5$ be prime to the numerators and denominators of $z$, $P(z)$ and $B$, and \emph{ordinary} for $\tau_z$, i.e.\ split in $K_z$. Then $\tau_z$ has a canonical lift and lies in a residue disc of the ordinary locus that contains no pole of $g$ (the poles are the points where $x=\infty$). Write $\mathcal W$ for the wide open obtained from the ordinary locus of $X_0(6)$ by removing the residue discs of the poles that are ordinary (none if $p\equiv2\pmod3$).
+
+\begin{proposition}[normalization of $\mathcal L$]\label{prop:Lnorm}
+Let $p\ge5$ (either residue modulo $3$).
+\begin{itemize}
+\item[(a)] $h:=\theta^{-3}(g-\chi pVg)$ exists as an overconvergent $p$-adic modular form of weight $-2$ on $\mathcal W$, with $q$-expansion $\sum_n(g_n-\chi pg_{n/p})n^{-3}q^n$.
+\item[(b)] $g$ has a unique Coleman primitive $\mathcal F$ on $\mathcal W$ (a Coleman section of weight $-2$ with $\theta^3\mathcal F=g$). It satisfies $\mathcal F-\frac{\chi}{p^2}V\mathcal F=h$, and its $q$-expansion at $\infty$ is $\sum_{n\ge1}g_nn^{-3}q^n$.
+\item[(c)] Consequently $\mathcal L:=\theta\mathcal F$ has $q$-expansion $\sum_{n\ge1}g_nn^{-2}q^n$, with no constant term, and $\mathcal L\circ W_Q=\varepsilon_Q\mathcal L$ for $Q=2,3,6$.
+\end{itemize}
+\end{proposition}
+\begin{proof}
+(a) By Lemma~\ref{lem:ALSbook}, $F[g]=\chi p^2[g]$ in $H^1(X,\Omega^\bullet_u)$, and $F=p^3V$ on classes, so $V[g]=\frac{\chi}{p}[g]$ and $[g-\chi pVg]=0$. Restriction to $\mathcal W$ is compatible with $F$, so the class of $g-\chi pVg$ in $H^1_{\rm rig}(\mathcal W,\mathrm{Sym}^2)$ vanishes. Coleman's criterion \cite{Col96} for the image of $\theta^{k-1}$, extended to meromorphic forms as in (P1), gives $h$. Its $q$-expansion is forced by $\theta^3$.
+
+(b) Coleman primitives of $g$ exist and are unique up to global horizontal sections of $\mathrm{Sym}^2$ over $\mathcal W$ \cite{Bes04}; there are none, since the monodromy of $\mathrm{Sym}^2$ is irreducible. So $\mathcal F$ is unique. Since $\theta^3V=p^3V\theta^3$,
+\[
+\theta^3\Bigl(\mathcal F-\frac{\chi}{p^2}V\mathcal F\Bigr)=g-\chi pVg=\theta^3h ,
+\]
+so $\mathcal F-\frac\chi{p^2}V\mathcal F-h$ is a global horizontal Coleman section, hence $0$. On the residue disc of $\infty$ (which contains the cusp; we use the canonical extension, so no $\log q$ occurs) put $\mathcal F_q=\sum_{n\ge1}g_nn^{-3}q^n$. Coefficientwise $\mathcal F_q-\frac\chi{p^2}V\mathcal F_q=\sum_n(g_n-\chi pg_{n/p})n^{-3}q^n=h$. So $D=\mathcal F-\mathcal F_q$ satisfies $\theta^3D=0$ on the disc and $D=\frac\chi{p^2}VD$. A weight $-2$ section on the disc killed by $\theta^3$ is a constant $d_0$ (each $q^n$, $n\ge1$, is multiplied by $n^3\ne0$), and $Vd_0=d_0$. So $d_0=\frac{\chi}{p^2}d_0$, i.e.\ $d_0=0$.
+
+(c) The first claim is (b) with $\theta$ applied. For the second, $W_Q^*\mathcal F$ is a Coleman primitive of $W_Q^*g=\varepsilon_Qg$, so equals $\varepsilon_Q\mathcal F$ by uniqueness.
+\end{proof}
+So the normalization of $\mathcal L$ by its $q$-expansion, previously assumed, is a theorem, and it holds at primes of both residues modulo $3$. The four exact leading-digit matches after Theorem~\ref{thm:R3} are now consequences rather than evidence for it.
+
+\begin{lemma}[Frobenius acts through an Atkin--Lehner involution]\label{lem:ALfrob}
+Let $s=2(\theta_qx)^2/(xg)$. Then $s^2=P(x)$, $s$ is a rational function on $X_0(6)$, and $s\circ W_Q=\varepsilon_Qs$. Let $\varphi$ be the canonical-lift Frobenius on the ordinary locus. Then $\varphi(\tau_z)=W\tau_z$ for a unique $W\in\{1,W_2,W_3,W_6\}$, and
+\[
+\varepsilon_p:=\varepsilon_W=\Bigl(\frac{P(z)}{p}\Bigr),\qquad \eta_p:=\chi_{-3}(p)\,\varepsilon_p .
+\]
+\end{lemma}
+\begin{proof}
+Since $\theta_qx=xF\sqrt{P(x)}$ and $g=2F\theta_qx$, $s=\sqrt{P(x)}$ as $q$-series. It is a quotient of two weight-four forms on $\Gamma_0(6)$ with rational $q$-expansions, hence in $\Q(X_0(6))$. As $x\circ W_Q=x$, $(\theta_qx)|_2W_Q=\theta_qx$, so $s|W_Q=\varepsilon_Q^{-1}s=\varepsilon_Qs$. The map $t\mapsto x$ has degree $4$ and its fibres are the orbits of the Atkin--Lehner group, which acts simply transitively on a generic fibre. On a CM point with $p$ split in $K_z$, $\varphi(\tau_z)=E_z/E_z[\mathfrak p]$ for the prime $\mathfrak p\mid p$ that is the kernel of the reduction of Frobenius, and by CM theory this is $\sigma(\tau_z)$ with $\sigma$ the Artin symbol of $\mathfrak p^{\pm1}$ in the ring class field. As $x(\tau_z)=z\in\Q$, $\sigma(\tau_z)$ is in the same fibre, so equals $W\tau_z$ for a unique $W$. (The sign of the exponent does not matter, since the group has exponent $2$.) Finally $s(W\tau_z)=\varepsilon_Ws(\tau_z)$, and $s(\sigma\tau_z)=\sigma(s(\tau_z))=\sigma(\sqrt{P(z)})=(\frac{P(z)}p)\sqrt{P(z)}$, since $\mathfrak p$ has residue degree one and $\sigma$ restricts to $\mathrm{Frob}_p$ on $\Q(\sqrt{P(z)})$.
+\end{proof}
+When $-3P(z)$ and $D_z$ agree modulo squares, $\eta_p=\chi_{D_z}(p)=1$ at every ordinary $p$. This holds for $8$ of the $13$ series of $(10,3,9)$, among them both class-number-four points:
+\[
+\begin{array}{lcccccccc}
+z&1/54&1/100&-1/12&1/324&-1/108&-1/2700&-1/24300&1/39204\\\hline
+D_z&-3&-8&-4&-120&-84&-228&-372&-408
+\end{array}
+\]
+It fails for $-1/45$ ($D_z=-15$, $P(z)$ a square, so $\eta_p=\chi_{-3}(p)$) and $-1/396$ ($D_z=-132$, $\eta_p=\chi_{-4}(p)$). For $1/900$, $1/10404$ and $-1/1123596$ the supersingular primes below $400$ match no fundamental discriminant of absolute value below $3000$, so we have not identified their CM field.
+
+\begin{proposition}[an exact identity]\label{prop:fident}
+With $h$ as in Proposition~\ref{prop:Lnorm} and $f=\theta\Psi^\flat=\sum_{p\nmid n}g_nn^{-2}q^n$,
+\[
+f=\theta h-p\,V(\theta Uh),\qquad \theta h=\mathcal L-\frac{\chi}{p}V\mathcal L .
+\]
+Under Hypothesis~\ref{hyp:ALSeps}, $\theta h$ and $\theta Uh$ have $p$-integral $q$-expansions, and
+\[
+C\equiv\kappa\,(\theta h)(\tau_z)=\Bigl(1-\frac{\eta_p}{p}\Bigr)\kappa\mathcal L(\tau_z)\pmod p .
+\]
+\end{proposition}
+\begin{proof}
+$\theta h=\sum(g_n-\chi pg_{n/p})n^{-2}q^n$ and $pV\theta Uh=\sum_m(g_{pm}-\chi pg_m)(pm)^{-2}q^{pm}$; their difference has coefficient $g_n/n^2$ at $p\nmid n$ and $0$ at $p\mid n$. The second identity is $\theta^{-2}V=p^{-2}V\theta^{-2}$ applied to $\theta h=\theta^{-2}(g-\chi pVg)$, with Proposition~\ref{prop:Lnorm}. Integrality: by Proposition~\ref{prop:asd} under the hypothesis, $v_p(g_{m'p^s}-\chi pg_{m'p^{s-1}})\ge3s$, which is at least $2s$ (for $\theta h$) and at least $2s+1$ (for $\theta Uh$, whose coefficient is $(g_{pm}-\chi pg_m)/(p^3m^2)$). Both are then $p$-adic modular functions of weight zero on $\mathcal W$ with integral $q$-expansions, and by the $q$-expansion principle \cite{Katz76} their values at the ordinary points $\tau_z$ and $\varphi(\tau_z)$, which lie outside the pole discs, are in $\Z_p$. Evaluating $f=\theta h-pV(\theta Uh)$ at $\tau_z$ gives $C=\kappa(\theta h)(\tau_z)-p\kappa(\theta Uh)(\varphi\tau_z)\equiv\kappa(\theta h)(\tau_z)$, as $\kappa\in\Z_p$. Finally $(V\mathcal L)(\tau_z)=\mathcal L(\varphi\tau_z)=\mathcal L(W\tau_z)=\varepsilon_p\mathcal L(\tau_z)$ by Lemma~\ref{lem:ALfrob} and Proposition~\ref{prop:Lnorm}(c).
+\end{proof}
+
+\begin{definition}[Hypothesis (G1$_z$)]\label{hyp:G1z}
+$\kappa\,\mathcal L(\tau_z)\equiv\log_pW_z\pmod{p^2}$, with $\mathcal L$ normalized as in Proposition~\ref{prop:Lnorm} and $W_z$ the rational number of Conjecture~A at $z$.
+\end{definition}
+This is what (G1), Lemma~\ref{lem:AJ} and Lemma~\ref{lem:awayp} give at the single point $z$ when the additive constant in (G1) is zero: $\kappa\mathcal L(\tau_z)=h_p(\Delta^\varepsilon_z,\Delta_w)=\log_pW_z$. Proposition~\ref{prop:Lnorm} removes the ambiguity on the side of $\mathcal L$. What remains is the identification of Nekov\'a\v{r}'s local height with the Coleman primitive. We know no reference that proves it in weight four for these cycles: Besser \cite{Bes04,Bes05} treats $k=0$, and \cite[\S8]{Shn16} concerns the vanishing of local heights at $p$ for other cycles, not a Coleman-integral formula. So (G1$_z$) stays a hypothesis.
+
+\begin{theorem}[(G3) for $(10,3,9)$ at every ordinary prime]\label{thm:G3all}
+In the setting above, assume Hypothesis~\ref{hyp:ALSeps}. Then $\kappa\mathcal L(\tau_z)\in p\Z_p$ and
+\[
+C\equiv T_0\pmod p\iff\kappa\mathcal L(\tau_z)\equiv\eta_p\log_pW_z\pmod{p^2}.
+\]
+In particular, under (G1$_z$), $C\equiv\eta_pT_0\pmod p$, and (G3) holds at $(z,p)$ whenever $\eta_p=1$. By Lemma~\ref{lem:ALfrob} this covers every ordinary $p\ge5$, of either residue modulo $3$, for the eight series in the table above, including the class-number-four points $1/324$ and $-1/108$.
+\end{theorem}
+\begin{proof}
+Put $\ell=\log_pW_z$; as $W_z$ is a $p$-adic unit times a power of $p$ and $\log_pp=0$, $\ell\in p\Z_p$, so $T_0=-\ell/p\in\Z_p$. By Proposition~\ref{prop:fident}, $\kappa\mathcal L(\tau_z)=\frac{p}{p-\eta_p}\kappa(\theta h)(\tau_z)\in p\Z_p$, and $C\equiv-\eta_p\kappa\mathcal L(\tau_z)/p\pmod p$ because $\kappa\mathcal L(\tau_z)\equiv0\pmod p$. So $C\equiv T_0$ iff $\eta_p\kappa\mathcal L(\tau_z)\equiv\ell\pmod{p^2}$.
+\end{proof}
+This route does not use conductor-$p$ points, Lemma~\ref{lem:frobcrit}, the Frobenius-fixed hypothesis, or $v_p(\log_pY)\ge2$. Comparing with Theorem~\ref{thm:P3cond}, it also gives $v_p(\log_pY)\ge2$ at Frobenius-fixed points under the same hypotheses. Conversely, at every pair with $\eta_p=1$ where $C\equiv T_0$ has been verified, Theorem~\ref{thm:G3all} shows that (G1$_z$) holds modulo $p^2$; so the data below are a direct test of (G1) at $z$.
+
+\emph{The sign at $p\equiv2\pmod3$.} The ``sign question'' of the earlier draft is answered by $\eta_p=\chi_{-3}(p)\varepsilon_p$. The factor $\chi_{-3}(p)$ is the Frobenius of the supersingular pole (Lemma~\ref{lem:ALSbook}(e)); the factor $\varepsilon_p$ comes from Frobenius moving $\tau_z$ by an Atkin--Lehner involution. For the eight series above they cancel at ordinary $p$. For $-1/45$ and $-1/396$ they do not always cancel, and Theorem~\ref{thm:G3all} predicts $C\equiv-T_0\pmod p$ at the ordinary primes with $\eta_p=-1$. We cannot test this, because $W_z$ is not known for those two series.
+
+\emph{Numerical checks} (\texttt{scripts/g3\_al\_frobenius.py}, output in \texttt{data/anomalous/g3\_al\_frobenius.json}).
+\begin{itemize}
+\item Lemma~\ref{lem:ALfrob}: for all $13$ series of $(10,3,9)$ and all $7\le p<1000$ not dividing $z$ or $P(z)$ ($161$ to $165$ primes per series), the element $W$ with $r^p=W(r)$ on a root $r$ of $x(t)=z$ over $\overline{\F}_p$ has $\varepsilon_W=(\frac{P(z)}p)$. No exceptions.
+\item The reduction type: for $p<1000$, $H(z)\equiv0\pmod p$ exactly when $\chi_{D}(p)=-1$ with $D$ the discriminant of $\Q(\sqrt{-3P(z)})$, for the eight series in the table, with no exceptions.
+\item (G3): $C/T_0\equiv+1$ at every ordinary $p<300$ for all eight exact series of $(10,3,9)$ ($224$ pairs, $111$ of them with $\varepsilon_p=-1$, i.e.\ with Frobenius acting by $W_2$ or $W_6$).
+\end{itemize}
+
+\subsection*{The other five families}
+The argument transfers line by line once two inputs are available: the eigenvalue $F[g]=\chi_{\rm fam}(p)p^2[g]$, with $\chi_{\rm fam}$ the character of Observation~\ref{obs:asdall}, and the analogue of Hypothesis~\ref{hyp:ALSeps}. Then Propositions~\ref{prop:Lnorm} and~\ref{prop:fident}, Lemma~\ref{lem:ALfrob} (with the family's Atkin--Lehner group) and Theorem~\ref{thm:G3all} hold verbatim with $\eta_p=\chi_{\rm fam}(p)(\frac{P(z)}p)$.
+
+\begin{observation}[the residue lies in the Tate line in all six families]\label{obs:tateall}
+In each family, $1/x$ is even in the disc coordinate $\zeta=(\tau-w)/(\tau-\bar w)$ at a pole $w$ of $x$: numerically $|c_3/c_2|<2\cdot10^{-72}$ for the Taylor coefficients of $1/x$ in $\zeta$, at $w=\frac13+0.2357i$ (6A), $\frac12+0.2887i$ $(10,3,9)$, $\frac25+\frac i5$ (L5), $\frac12+0.3536i$ (L8), $\frac12+0.4082i$ $(17,6,72)$, $\frac i6$ (L9). Since $g\propto x'^2/(x\sqrt{P(x)})$, this kills the coefficients $a_{-1},a_{-3}$ of $g$ at $w$, so the residue lies in the Tate line.
+\end{observation}
+For $(10,3,9)$ this is proved: $1/x$ is a Hauptmodul of $X_0(6)^+$, and $w$ is a fixed point of $W_3$, hence an elliptic point of order two of $\Gamma_0(6)^+$, where a Hauptmodul is even. In the other families the same argument applies once $1/x$ is known to be a Hauptmodul of a genus-zero group containing $\Gamma_0(N)$ in which $w$ is elliptic of order two. A consequence: a double pole of $g$ fixed by an Atkin--Lehner element forces that element's sign to be $+$. For L8 the sign of $W_8$ is $-$, so $W_8$ swaps the two poles rather than fixing them; this settles the sign check left open for L8 in \texttt{notes/COORDINATION.md}.
+
+\emph{Status by family.}
+\[
+\begin{array}{lcccl}
+&\chi_{\rm fam}&\dim(\text{cusp sign part})&\text{poles}&\text{open input}\\\hline
+(10,3,9)&\chi_{-3}&0&\text{rational, }W_3\text{-fixed}&\text{Hyp.~\ref{hyp:ALSeps} only}\\
+6\text{A}&1&0&\text{conjugate over }\Q(\sqrt{-8})&\text{sign }\chi_c(p)\\
+\text{L5}&1&0&\text{elliptic point of }\Gamma_0(5)&\text{fine-level count at an elliptic pole}\\
+\text{L8}&\chi_{-4}&0&\text{conjugate over }\Q(\sqrt{8})&\text{sign }\chi_c(p)\\
+(17,6,72)&\chi_{-3}&0&\text{conjugate over }\Q(\sqrt{8})&\text{sign }\chi_c(p)\\
+\text{L9}&\chi_{-3}&3&\text{conjugate over }\Q(\sqrt{12})&\text{cusp part of the class of }g
+\end{array}
+\]
+The cuspidal dimensions are from \texttt{scripts/asd\_cusp\_dims.py}. When the poles are conjugate over $\Q(\sqrt c)$, the sign part of the pole cohomology is still one Tate line, and the computation of Lemma~\ref{lem:ALSbook}(e) gives $\chi_{D_{\rm pole}}(p)p^2$ times the sign by which Frobenius acts on the residue itself. That sign is $\chi_c(p)$ exactly when the residue of $g$ is $\sqrt c$ times a rational Tate vector. The congruences of Observation~\ref{obs:asdall} say that it is, but we have not proved it. For L9 the sign part contains a three-dimensional cuspidal piece, so the dimension count fails and the eigenvalue argument does not apply as it stands.
+
+\emph{Checks in the other families.} $C/T_0\equiv+1$ at all ordinary $p<300$ for the five exact series of L8, the six of $(17,6,72)$ and the three of L9 in \texttt{data/anomalous/g3\_al\_frobenius.json}, with $\varepsilon_p=\pm1$ in roughly equal numbers. This is consistent with $\eta_p=1$ there; for those series $D_z$ and $D_{\rm fam}P(z)$ agree modulo squares, where $D_{\rm fam}=-4,-3,-3$. For 6A and L5 no series has a known $W_z$, so (G3) is untested there.
+
+\emph{What remains.}
+\begin{itemize}
+\item[(i)] (G1$_z$): the identification of the $p$-adic height at $z$ with the normalized Coleman primitive. Not in the literature, as explained after Definition~\ref{hyp:G1z}; verified modulo $p^2$ by the data at every tested pair.
+\item[(ii)] Hypothesis~\ref{hyp:ALSeps}: the sign-part version of \cite[Prop.~4.3]{ALS25}. It is also needed by Theorem~\ref{thm:R3}.
+\item[(iii)] The series with $\eta_p=-1$ at some ordinary $p$ ($-1/45$, $-1/396$, and possibly $1/900$, $1/10404$, $-1/1123596$): Theorem~\ref{thm:G3all} predicts $C\equiv-T_0$ there, untested for lack of $W_z$.
+\item[(iv)] The other families: the sign $\chi_c(p)$ of the residue (6A, L8, $(17,6,72)$), the elliptic pole of L5, and the cuspidal piece of L9.
+\item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument.
+\end{itemize}
 
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
@@ -1281,7 +1426,7 @@ where $i_\ell(\cdot)$ are the local intersection numbers of Lemma~\ref{lem:awayp
 By (G1), Lemma~\ref{lem:green} and step (b), $\theta\Psi^\flat=(1-VU)\theta\mathcal F$; additive constants drop out by Lemma~\ref{lem:unfold}, since $(1-\frac1p)-\frac{p-1}p=0$. Lemma~\ref{lem:unfold} gives $C=(1-\frac1p)\,h_p(z)-\frac1p\sum_\zeta h_p(\zeta)$, where $h_p(\cdot)=h_p(\Delta^\varepsilon_\cdot,\Delta_w)$; Lemma~\ref{lem:split} justifies evaluating $\theta$ with the CM splitting at all these points. By Lemmas~\ref{lem:AJ} and~\ref{lem:awayp}, $0=h_p(\cdot)+\sum_{\ell\ne p}i_\ell\log_p\ell$, so $h_p(z)=\log_pW$ and $\sum_\zeta h_p(\zeta)=\log_pY$. The term $\ell=p$ drops out because $\log_pp=0$. Divide by $T_0=-\log_pW/p$. At the real place, the same decomposition with Zhang's archimedean height gives $G=-\sum_\ell i_\ell\log\ell$, with the term $\ell=p$ included. The mod-$p$ statement follows because $\log_pY/\log_pW\in p\Z_p$, which is the observed $v_p(p\log_pY)=3$; it needs only $v_p(\log_pY)\ge2$.
 \end{proof}
 
-\emph{Status.} Lemmas~\ref{lem:unfold}, \ref{lem:split}, \ref{lem:AJ} and \ref{lem:green} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. The only remaining input is (G1), the higher-weight Coleman--Gross description of local heights at $p$. The numerics test Theorem~\ref{thm:P3cond} itself, (G1) included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
+\emph{Status.} Lemmas~\ref{lem:unfold}, \ref{lem:split}, \ref{lem:AJ} and \ref{lem:green} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. The only remaining input is (G1), the higher-weight Coleman--Gross description of local heights at $p$. Theorem~\ref{thm:G3all} reduces (G3) for $(10,3,9)$ to (G1) at the single point $z$ (Definition~\ref{hyp:G1z}) and Hypothesis~\ref{hyp:ALSeps}, at every ordinary prime and without the Frobenius-fixed condition. The numerics test Theorem~\ref{thm:P3cond} itself, (G1) included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
 
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
