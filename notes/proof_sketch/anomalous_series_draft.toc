@@ -25,9 +25,9 @@
 \contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{31}{section*.10}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{37}{section*.11}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{43}{section*.12}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{62}{section*.15}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{74}{section*.16}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{81}{section*.17}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{63}{section*.15}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{75}{section*.16}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{82}{section*.17}%
 \contentsline {section}{\tocsection {}{7}{The seventy series}}{82}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{83}{section*.18}%
-\contentsline {section}{\tocsection {}{}{References}}{83}{section*.19}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{84}{section*.18}%
+\contentsline {section}{\tocsection {}{}{References}}{84}{section*.19}%
