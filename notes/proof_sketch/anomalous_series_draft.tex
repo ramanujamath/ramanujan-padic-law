@@ -325,7 +325,7 @@ First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $
 Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
 \end{proof}
 
-The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$, and in all degrees modulo the Lucas-type hypotheses of Theorem~\ref{thm:alldigits}. Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8 (all $p\ge5$) and for the other families at $p<3000$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
 
 \begin{theorem}[all digits]\label{thm:alldigits}
 Let $p\ge5$ with $p\nmid c$. Assume:
@@ -381,8 +381,97 @@ So $m\mapsto u_{mp}$ satisfies the recurrence of $u$ to that precision. (L1) is 
 \[
 (p+v)^2\rho_p(v)\big|_{v=mp}\equiv p^2\,(am^2+am+b)+p^4\,\beta_p\,\bigl((m+1)^4+m^4\bigr)\pmod{p^5},\qquad\beta_p=\frac{u_p-u_1}{p^2}
 \]
-(\texttt{scripts/lucas\_transfer.py}). The corresponding expansions of $\tau_p$, $\rho_{p-1}$ and $\tau_{p-1}$ have no such simple closed form at order $p^3$--$p^4$. A uniform proof of (L1) along these lines therefore needs Wolstenholme-type congruences for each recurrence; we leave it open.
+(\texttt{scripts/lucas\_transfer.py}). The corresponding expansions of $\tau_p$, $\rho_{p-1}$ and $\tau_{p-1}$ have no such simple closed form at order $p^3$--$p^4$. A uniform proof along these lines would need Wolstenholme-type congruences for each recurrence. Binomial-sum formulas for $u_n$ give a better route, carried out next.
 \end{remark}
+
+\subsection*{\texorpdfstring{Proof of (L1) from binomial sums}{Proof of (L1) from binomial sums}}
+
+Throughout $p\ge5$ and $H_r=\sum_{i\le r}1/i$. Three digit facts are used.
+\begin{enumerate}
+\item[(D1)] (Jacobsthal) $\binom{ap}{bp}\equiv\binom ab\pmod{p^3}$.
+\item[(D2)] $\dfrac{(ap+b)!}{p^a\,a!}\equiv\bigl((p-1)!\bigr)^a\,b!\,(1+apH_b)\pmod{p^2}$ for $0\le b<p$, using $H_{p-1}\equiv0\pmod p$. Hence, without carry ($d\le b$),
+$\binom{ap+b}{cp+d}\equiv\binom ac\binom bd\bigl(1+p(aH_b-cH_d-(a-c)H_{b-d})\bigr)\pmod{p^2}$.
+\item[(D3)] $\dfrac{(ap+b)!}{p^a\,a!}\equiv(-1)^ab!\pmod p$. Hence, for one carry, e.g.\ $M=Jp+s$ with $2s\ge p$: $\binom{2M}{M}\equiv-p\,(2J+1)\binom{2J}{J}\frac{(2s-p)!}{s!^2}\pmod{p^2}$.
+\end{enumerate}
+Writing $\binom{mp}{k}=\frac{mp}k\binom{mp-1}{k-1}$ and applying (D2), with $H_{p-r}\equiv H_{r-1}$, gives for $k=jp+r$, $0<r<p$:
+\begin{equation}\label{eq:Cmpk}
+\binom{mp}{jp+r}\equiv\frac{mp}{r}\binom{m-1}{j}\binom{p-1}{r-1}\Bigl(1-\frac{jp}{r}-p(m-1)H_{r-1}\Bigr)\pmod{p^3}.
+\end{equation}
+The bracket does not depend on $j$ except through $jp/r$.
+
+\begin{proposition}\label{prop:L1sym}
+\textup{(L0)} and \textup{(L1)} hold for all $p\ge5$ and all $m\ge1$ for 6A, $(10,3,9)$, L5 and L8.
+\end{proposition}
+\begin{proof}
+The four sequences are $\sum\binom nk^3$, $\sum\binom nk^2\binom{2k}k$, $\sum\binom nk^2\binom{n+k}k$ and $\sum\binom nk\binom{2k}k\binom{2n-2k}{n-k}$. Split $u_{mp}$ by $k=jp+r$. By (D1) the terms with $r=0$ sum to $u_m$ modulo $p^3$.
+
+\emph{$(10,3,9)$.} By \eqref{eq:Cmpk}, $\binom{mp}{k}^2\equiv p^2m^2r^{-2}\binom{m-1}j^2\pmod{p^3}$. By Lucas, $\binom{2k}k\equiv\binom{2j}j\binom{2r}r\pmod p$. So the terms with $r\neq0$ sum to $p^2m^2u_{m-1}\sum_{r=1}^{p-1}\binom{2r}r/r^2$. The case $m=1$ identifies the constant: $p^2\sum_r\binom{2r}r/r^2\equiv u_p-u_1$.
+
+\emph{6A and L5.} For 6A the cube of \eqref{eq:Cmpk} vanishes modulo $p^3$. For L5, $\binom{mp+k}{k}\equiv\binom{m+j}j\pmod p$, so the same computation gives $p^2m^2\,(\cdots)\sum_{r=1}^{p-1}r^{-2}\equiv0$. Thus $u_{mp}\equiv u_m$, which is (L1) with $u_p\equiv u_1\pmod{p^3}$.
+
+\emph{L8.} The summand is symmetric under $k\mapsto mp-k$, which exchanges $r$ and $p-r$. So the terms with $r\ne0$ are twice those with $0<r<p/2$. For these, put $j'=m-1-j$. Then $\binom{2k}k\equiv\binom{2j}j\binom{2r}r\pmod p$. By (D3), $\binom{2mp-2k}{mp-k}\equiv-p(2j'+1)\binom{2j'}{j'}c_r\pmod{p^2}$ with $c_r=(p-2r)!/(p-r)!^2$. With \eqref{eq:Cmpk} modulo $p^2$, the terms with $r\ne0$ sum to
+\[
+-2p^2m\,L\sum_j\binom{m-1}j\binom{2j}j\binom{2j'}{j'}(2j'+1),\qquad L=\sum_{0<r<p/2}\frac{(-1)^{r-1}}{r}\binom{2r}rc_r .
+\]
+Averaging over $j\leftrightarrow j'$ replaces $2j'+1$ by $j+j'+1=m$. So the sum is $-2p^2m^2Lu_{m-1}$, and $m=1$ gives $-2p^2L\equiv u_p-u_1$.
+
+In each case the case $m=1$ exhibits $u_p-u_1$ as $p^2$ times a $p$-integral sum, which is (L0).
+\end{proof}
+
+The other four families have only formulas with a geometric weight:
+\[
+\begin{array}{lll}
+(17,6,72): & u_n=\sum_k\binom nk8^{n-k}(-1)^kf_k, & f_k=\sum_i\binom ki^3\ \text{(Franel)};\\
+\text{Leg32}: & u_n=\sum_k\binom nk16^{n-k}(-1)^k\binom{2k}k^2;&\\
+\text{Leg54}: & u_n=\sum_k\binom nk27^{n-k}(-1)^k\frac{(3k)!}{k!^3};&\\
+\text{L9}: & u_n=\sum_k\binom nk3^{n-k}g_k, & g_{3i}=(-1)^i\frac{(3i)!}{i!^3},\ g_k=0\text{ if }3\nmid k.
+\end{array}
+\]
+A search over sums of products of binomials without geometric weights found nothing for these four. The weight $\lambda^{n-k}$ brings in the Fermat quotient $q=(\lambda^{p-1}-1)/p$, and the proof reduces (L1) to two congruences for each prime.
+
+\begin{proposition}[reduction]\label{prop:L1red}
+Let $u_n=\sum_k\binom nk\lambda^{n-k}g_k$ with $\lambda\in\Z$, $p\nmid\lambda$. Assume:
+\begin{enumerate}
+\item[\textup{(G0)}] $g_{jp}\equiv g_j\pmod{p^3}$;
+\item[\textup{(G1)}] $g_{jp+r}\equiv g_j\,(g_r+pj\varphi_r)+pj\,g_{j-1}\psi_r\pmod{p^2}$ for $0<r<p$, with $\varphi_r,\psi_r\in\Z_p$.
+\end{enumerate}
+Then there are $A_p,B_p\in\Z_p$, depending only on $p$, with
+\[
+u_{mp}\equiv u_m+m\,(u_p-u_1)\,u_{m-1}+p^2m(m-1)\bigl(A_pu_{m-1}+B_pu_{m-2}\bigr)\pmod{p^3}\qquad(m\ge1).
+\]
+Consequently, if $u_p\equiv u_1\pmod{p^2}$ and the vectors $(u_{m-1},u_{m-2})$, $m=2,3,4$, span $\F_p^2$, then \textup{(L1)} holds for all $m$ if and only if it holds for $m=2,3,4$.
+\end{proposition}
+\begin{proof}
+Write $\lambda^{mp-k}=\lambda^{p-r}\lambda^{m-1-j}(1+pq)^{m-1-j}$ for $k=jp+r$.
+
+\emph{Terms with $r=0$.} By (D1) and (G0) these give $\sum_j\binom mj\lambda^{m-j}(1+pq)^{m-j}g_j$. Since $\binom mj(m-j)=m\binom{m-1}j$, this is $u_m+pq\lambda mu_{m-1}+p^2q^2\lambda^2\binom m2u_{m-2}$ modulo $p^3$.
+
+\emph{Terms with $r\ne0$.} Insert \eqref{eq:Cmpk} and (G1), and put $K_r=\binom{p-1}{r-1}\lambda^{p-r}/r$. The leading part is $pm\,S_0\,u_{m-1}$ with $S_0=\sum_rK_rg_r$. The $p^2$-part is linear in three sums over $j$, each weighted by $\binom{m-1}j\lambda^{m-1-j}$: namely $\sum g_j=u_{m-1}$, $\sum jg_j$ and $\sum jg_{j-1}$. Pascal's rule gives $\sum_jj\binom{m-1}j\lambda^{m-1-j}g_j=(m-1)(u_{m-1}-\lambda u_{m-2})$ and $\sum_jj\binom{m-1}j\lambda^{m-1-j}g_{j-1}=(m-1)u_{m-2}$.
+
+All $m$-dependence is therefore $m$ or $m(m-1)$ times $u_{m-1}$ or $u_{m-2}$. The coefficient of $mu_{m-1}$ at order $p$ is $p(\lambda q+S_0)$; the case $m=1$ shows it equals $u_p-u_1$ modulo $p^3$. The rest is $p^2m(m-1)(A_pu_{m-1}+B_pu_{m-2})$, with $A_p,B_p$ finite sums over $r$ of $K_r$ times $\varphi_r,\psi_r,g_r,H_{r-1},q$.
+
+For the consequence: under $u_p\equiv u_1\pmod{p^2}$ the error in (L1) is $p^2m(m-1)\bigl((A_p-\beta_p)u_{m-1}+B_pu_{m-2}\bigr)$ with $\beta_p=(u_p-u_1)/p^2$. Here $m(m-1)\in\{2,6,12\}$ are units, so by the rank condition vanishing at $m=2,3,4$ forces $A_p\equiv\beta_p$ and $B_p\equiv0$.
+\end{proof}
+
+\emph{The hypotheses (G0)--(G1) for the four families.} (G0) follows from (D1) in each case; for the Franel numbers, the terms with $p\nmid i$ are cubes of multiples of $p$. For (G1):
+\begin{itemize}
+\item For $\binom{2k}k^2$ and $(3k)!/k!^3$ use (D2) without carry and (D3) with one carry. The carry produces a factor $(2j+1)$ or $(3j+1)$, of the form $g_j(g_r+pj\varphi_r)$. Two carries vanish on both sides modulo $p^2$.
+\item For the Franel numbers, expand $f_{jp+r}=\sum_{a,b}\binom{jp+r}{ap+b}^3$ by (D2). The term linear in $a$ is turned into $\tfrac j2f_j$ by the symmetry $a\leftrightarrow j-a$.
+\item For L9, $3\mid jp+r$ with $j\equiv1\pmod3$ forces exactly one carry. By (D3) it contributes $pj\,g_{j-1}\psi_r$; this is why $\psi$ appears.
+\end{itemize}
+In all four cases $\psi\equiv0$ except for L9, and $\psi_r=-(-1)^{(p+r)/3}r!/((p+r)/3)!^3$ when $r\equiv-p\pmod3$.
+
+The expansion of Proposition~\ref{prop:L1red} was checked exactly for $p=7,11,13$ and $m\le5$ (\texttt{scripts/lucas\_reduction.py}). For L9 the error was checked to lie in the span of $(u_{m-1},u_{m-2})$, $m\le7$, $p\le31$.
+
+\begin{corollary}\label{cor:L1}
+\textup{(L1)} holds for all $m$:
+\begin{itemize}
+\item for 6A, $(10,3,9)$, L5 and L8, for every $p\ge5$;
+\item for $(17,6,72)$, L9, Leg32 and Leg54, for every prime $5\le p<3000$.
+\end{itemize}
+For the latter, (L0), (L1) at $m=2,3,4$ and the rank condition were verified prime by prime: $4\times428$ certificates. Hence Theorem~\ref{thm:alldigits} holds unconditionally in these ranges (with $p\nmid c$).
+\end{corollary}
+For a proof for all $p$ in the last four families, the two congruences $A_p\equiv\beta_p$ and $B_p\equiv0$ remain. They are finite Glaisher-type congruences mixing $q^2$ with weighted harmonic sums of $g_r$. For $(17,6,72)$, for example, $B_p\equiv0$ reads $S_1\equiv4q^2$, with $S_1=\sum_rK_r\bigl(\varphi_r-g_r/r-qg_r\bigr)$. It is checked for $p\le31$, but we have no proof.
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
 Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$ $(m=n-1)$ for $n\ge2$, with $w_0=0$ and $w_1=1$. Then $s_k=\frac12\binom{2k}kw_k$ for $0\le k<p$.
@@ -603,7 +692,7 @@ We describe the route to a proof of (G3), for the C-families with real $k$ first
 \item[(P0)] \emph{The anomaly as a truncated companion.} We have $\chi(p)X_p\equiv2c\,\varepsilon_pz\,((A+B\theta)(2s_p))(z)\pmod p$, with $2s_k=\binom{2k}kw_k$.
 \begin{itemize}
 \item The Frobenius-matrix form in degrees $<2p$ is proved here (Proposition~\ref{prop:defect}, Lemma~\ref{lem:companion}).
-\item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) modulo the Lucas-type supercongruence (L1) for the Zagier sequence $u$ ($945$ of $945$ checks).
+\item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) given the Lucas-type supercongruence (L1). (L1) is proved for 6A, $(10,3,9)$, L5 and L8 for every $p\ge5$, and for the other four families for every $p<3000$ (Proposition~\ref{prop:L1sym}, Corollary~\ref{cor:L1}).
 \item The passage from $\rho_p$ to $S_p$ (Observation~\ref{obs:rho}) is numerical.
 \item The latter reduces to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with (G1) and (G2). The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ ought to give it, and this is the cleanest way to organize (P0). Open.
 \end{itemize}

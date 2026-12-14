@@ -240,6 +240,15 @@ Conventions for the manuscript:
   Tate part of Sym^2 of the CM motive [open p-adic analogue of Li / Bruinier–Ehlen–Yang]. The archimedean identity is the
   numerical confirmation of (P3)–(P4).
 
+### B-agent (2026-12-14): (L1) proved for 4 families, reduced to 2 congruences/prime for the rest
+- Prop prop:L1sym (draft): (L0)+(L1) proved for all p>=5 for 6A, (10,3,9), L5, L8 from binomial sums
+  (digit expansion of C(mp, jp+r) + Lucas; L8 uses a one-carry formula and the k <-> n-k symmetry).
+- Prop prop:L1red: for u_n = sum C(n,k) lam^(n-k) g_k with (G0),(G1) [covers (17,6,72) via Franel, Leg32 via C(2k,k)^2,
+  Leg54 via (3k)!/k!^3, L9 via Zagier B], the (L1) error is p^2 m(m-1)[A_p u_{m-1} + B_p u_{m-2}];
+  so (L1) for all m <=> (L1) at m=2,3,4. Certificates complete for all 5<=p<3000 (scripts/lucas_reduction.py).
+- Consequence: thm:alldigits (defect rho_p has no terms in degrees >= 2p) is unconditional for those families/ranges.
+- Open: the two Glaisher-type congruences A_p = beta_p, B_p = 0 for all p in the four geometric-weight families.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.
