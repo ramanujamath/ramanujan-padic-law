@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 6). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 7). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -490,6 +490,35 @@ At split primes this is the clean law $T_p\equiv\psi(p)pA'(w_0)$, with no $p^2$ 
 \item[(G3)] The change of lift from $w\mapsto w^p$ to $x\mapsto x^p$ to second order, giving $\rho_p$ and hence $X_p$ explicitly. This is a finite computation with the connection matrix once (G1) and (G2) are available.
 \end{enumerate}
 
+\subsection{Relation to Beukers' supercongruences via modular forms (fifth pass)}
+
+Beukers \cite{Beu} (arXiv:2403.03301v3) gives a modular-form proof of supercongruences of exactly the kind needed here. We read the following statements through a summary of v3, not by working through every proof. They need to be re-checked against the published text before they are relied on.
+\begin{itemize}
+\item \emph{Theorem 1.13.} Suppose $t$ is a Hauptmodul for an Atkin--Lehner extension $\Gamma$ of $\Gamma_0(N)$, $\Theta=F(t(q))$ is a weight-two form with trivial character on $\Gamma_0(N)$, and a condition on the order of its zero holds. Then, with the excellent lift $t^\sigma(q)=t(q^p)$,
+\[
+F(t)\equiv F_p(t)\,F(t^\sigma)\pmod{p^3}.
+\]
+\item \emph{Remark 1.14.} These hypotheses hold for the families of his Appendix~C except $\,{}_3F_2(\frac16,\frac12,\frac56;1,1\mid1728t)$, Cooper's $s_7,s_{10},s_{18}$, and the \emph{Hadamard products} $\sum\binom{2n}nu_nt^n$. For those, experiments suggest only modulo $p^2$.
+\item \emph{Theorem 1.22.} Let $\alpha$ be imaginary quadratic with the stated Atkin--Lehner data $w_e$ and integers $c,d$ with $ep=|c\alpha+d|^2$. Let $p\nmid N$ split in $\Q(\alpha)$, with $t(\alpha)$ a $p$-adic integer, which allows algebraic $t(\alpha)$. Then
+\[
+\sum_{k<p}\Bigl(1-\frac k{\delta(\alpha)}\Bigr)g_k\,t(\alpha)^k\equiv\chi(w_e)\,p\pmod{p^3}.
+\]
+\end{itemize}
+
+\paragraph{Consequences for the proof.}
+\begin{enumerate}
+\item The dichotomy of Section~\ref{sec:H1} (H1 modulo $p^3$ for the good families, only modulo $p^2$ for the C-families) is the dichotomy of Theorem~1.13 versus Remark~1.14, seen at the level of the Frobenius matrix. The anomalous families of this note are precisely Beukers' exceptions: the Hadamard products, and Cooper's $s_7$ and $s_{10}$, which are our Cooper~7 and Franel$^4$ (level $10$).
+\item (G1) and the split-prime part of (G2) are covered by Theorems~1.13 and~1.22 for the good families, provided Apéry, Domb and the AZ families of Theorem~\ref{thm:pullbacks} satisfy his assumption~(II). By Remark~1.14 they should, but this has to be checked case by case. The twisted law above is the inert-prime extension, which still needs a proof.
+\item The pull-back of Theorem~\ref{thm:pullbacks} turns Theorem~1.13 for the good family into an exact statement for the C-family:
+\[
+F_{\rm C}(x)\equiv\sqrt{\frac{Q(w)}{Q(w^\sigma)}}\;F_{{\rm good},p}(w)\;F_{\rm C}(x^\sigma)\pmod{p^3},\qquad x=\frac{sw}{Q(w)},\ x^\sigma=x(w^\sigma).
+\]
+The anomaly is the difference, modulo $p^3$, between the $x$-truncation $F_{{\rm C},p}(x)$ and the factor $\sqrt{Q(w)/Q(w^\sigma)}\,F_{{\rm good},p}(w)$. The two agree modulo $p^2$ (Beukers' Remark~1.14; our H1$'$).
+\item \emph{Where the CM field enters.} In Theorem~1.22 the number $\lambda=c\alpha+d\in\mathcal O_K$ has norm $ep$, with $e$ the degree of an Atkin--Lehner involution. Write $\lambda=\pi\mu$ with $N(\pi)=p$, so $N(\mu)=e$. The terms of the C-series involving $B$ (the $\theta$-derivatives) bring in $\theta w^\sigma=p\,(\theta w)(p\alpha)$, a ratio of derivatives of the Hauptmodul at isogenous CM points. This ratio is controlled by $\lambda$. Its Frobenius-twisted logarithm is $\Imk\log_p\mu$ plus terms in $\pi$ that cancel. For 6A at $1/96$ ($D=-8$, level $6$), $e=3$ and $\mu=1+\sqrt{-2}$, which is exactly the $W$ found numerically ($X_p=-\Imk\log_p(1+\sqrt{-2})$). This also explains the earlier observation that $W$ lies above a prime $\ell$ dividing the denominator of $z$. In the higher class number cases, other primes of $\mathrm{den}(z)$ appear as well, e.g.\ $N(W)=2^6\cdot3\cdot5^2$ for 6A at $1/10400$. There $\mu$ has to be replaced by an element of the ring class field.
+\end{enumerate}
+
+\paragraph{Updated status of the plan.} (G1) and (G2, split) reduce to Beukers' theorems plus verification of assumption~(II) for the good families. (G2, inert) is the twisted law, observed on all $107$ primes tested and to be proved by the involution. (G3) is the remaining genuinely new step. It is a mod $p^3$ refinement of Beukers' Remark~1.14 for Hadamard products: compute the $p^2$ defect of $F_{{\rm C},p}(x)$ against $\sqrt{Q(w)/Q(w^\sigma)}F_{{\rm good},p}(w)$, and evaluate it at the CM point through the Atkin--Lehner number $\mu$.
+
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
 
@@ -501,6 +530,7 @@ Data: \texttt{scripts/c/lawdata.c} (exact $S_p$ modulo $p^4$ and $L(3-p,\chi)$),
 \begin{thebibliography}{99}
 \bibitem{BdJ} A.~Besser and R.~de~Jeu, The syntomic regulator for the $K$-theory of fields, \emph{Ann. Sci. \'Ec. Norm. Sup\'er. (4)} \textbf{36} (2003), 867--924.
 \bibitem{Bes02} A.~Besser, Finite and $p$-adic polylogarithms, \emph{Compositio Math.} \textbf{130} (2002), 215--223.
+\bibitem{Beu} F.~Beukers, Supercongruences using modular forms, \emph{Algebra Number Theory} \textbf{20} (2026), 1727--1768; arXiv:2403.03301.
 \bibitem{BV-III} F.~Beukers and M.~Vlasenko, Dwork crystals III: from excellent Frobenius lifts towards supercongruences, \emph{Int. Math. Res. Not. IMRN} 2023, 20433--20483.
 \bibitem{BV-zeta} F.~Beukers and M.~Vlasenko, Frobenius structure and $p$-adic zeta values, \emph{Adv. Math.} \textbf{480} (2025), 110512.
 \bibitem{CTYZ} H.~H.~Chan, Y.~Tanigawa, Y.~Yang and W.~Zudilin, New analogues of Clausen's identities arising from the theory of modular forms, \emph{Adv. Math.} \textbf{228} (2011), 1294--1314.
