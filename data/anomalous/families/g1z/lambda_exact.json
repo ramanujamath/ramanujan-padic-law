@@ -1,0 +1,185 @@
+{
+ "(10,3,9)": {
+  "lambda_u formula": "-9*t/2",
+  "lambda_u lindep": "-9*t/2",
+  "poles match": true,
+  "factors": [
+   {
+    "z": "1/100",
+    "factor": "t^2 - 10*t + 1",
+    "match": true
+   },
+   {
+    "z": "1/100",
+    "factor": "81*t^2 - 90*t + 1",
+    "match": true
+   },
+   {
+    "z": "1/39204",
+    "factor": "81*t^4 - 352836*t^3 + 392022*t^2 - 39204*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/2700",
+    "factor": "81*t^4 + 24300*t^3 - 27018*t^2 + 2700*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/24300",
+    "factor": "81*t^4 + 218700*t^3 - 243018*t^2 + 24300*t + 1",
+    "match": true
+   }
+  ],
+  "all match": true
+ },
+ "(17,6,72)": {
+  "lambda_u formula": "-36*t",
+  "lambda_u lindep": "-36*t",
+  "poles match": true,
+  "factors": [
+   {
+    "z": "1/1123632",
+    "factor": "5184*t^4 - 80901504*t^3 + 19101600*t^2 - 1123632*t + 1",
+    "match": true
+   }
+  ],
+  "all match": true
+ },
+ "6A": {
+  "lambda_u formula": "4*t",
+  "lambda_u lindep": "4*t",
+  "poles match": true,
+  "factors": [
+   {
+    "z": "1/320",
+    "factor": "64*t^4 + 2560*t^3 + 2256*t^2 - 320*t + 1",
+    "match": true
+   },
+   {
+    "z": "1/896",
+    "factor": "64*t^4 + 7168*t^3 + 6288*t^2 - 896*t + 1",
+    "match": true
+   },
+   {
+    "z": "1/10400",
+    "factor": "64*t^4 + 83200*t^3 + 72816*t^2 - 10400*t + 1",
+    "match": true
+   },
+   {
+    "z": "1/39200",
+    "factor": "64*t^4 + 313600*t^3 + 274416*t^2 - 39200*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/49",
+    "factor": "t^2 - 7*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/49",
+    "factor": "64*t^2 + 56*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/112",
+    "factor": "64*t^4 - 896*t^3 - 768*t^2 + 112*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/400",
+    "factor": "64*t^4 - 3200*t^3 - 2784*t^2 + 400*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/2704",
+    "factor": "64*t^4 - 21632*t^3 - 18912*t^2 + 2704*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/24304",
+    "factor": "64*t^4 - 194432*t^3 - 170112*t^2 + 24304*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/1123600",
+    "factor": "64*t^4 - 8988800*t^3 - 7865184*t^2 + 1123600*t + 1",
+    "match": true
+   },
+   {
+    "z": "1/50",
+    "factor": "2*t^2 + 10*t - 1",
+    "match": true
+   },
+   {
+    "z": "1/50",
+    "factor": "32*t^2 + 40*t - 1",
+    "match": true
+   }
+  ],
+  "all match": true
+ },
+ "L5": {
+  "lambda_u formula": "t/2",
+  "lambda_u lindep": "t/2",
+  "poles match": true,
+  "factors": [
+   {
+    "z": "1/147",
+    "factor": "t^4 + 147*t^3 + 1619*t^2 - 147*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/828",
+    "factor": "t^4 - 828*t^3 - 9106*t^2 + 828*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/15228",
+    "factor": "t^4 - 15228*t^3 - 167506*t^2 + 15228*t + 1",
+    "match": true
+   },
+   {
+    "z": "1/72",
+    "factor": "t^4 + 72*t^3 + 794*t^2 - 72*t + 1",
+    "match": true
+   }
+  ],
+  "all match": true
+ },
+ "L8": {
+  "lambda_u formula": "-16*t",
+  "lambda_u lindep": "-16*t",
+  "poles match": true,
+  "factors": [
+   {
+    "z": "1/1600",
+    "factor": "1024*t^4 - 51200*t^3 + 19136*t^2 - 1600*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/768",
+    "factor": "1024*t^4 + 24576*t^3 - 9280*t^2 + 768*t + 1",
+    "match": true
+   },
+   {
+    "z": "-1/156800",
+    "factor": "1024*t^4 + 5017600*t^3 - 1881664*t^2 + 156800*t + 1",
+    "match": true
+   }
+  ],
+  "all match": true
+ },
+ "L9": {
+  "lambda_u formula": "-27*t/2",
+  "lambda_u lindep": "-27*t/2",
+  "poles match": true,
+  "factors": [
+   {
+    "z": "1/640332",
+    "factor": "729*t^4 - 17288964*t^3 + 5762934*t^2 - 640332*t + 1",
+    "match": true
+   }
+  ],
+  "all match": true
+ }
+}
