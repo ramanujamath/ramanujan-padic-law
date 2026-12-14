@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.14)  14 DEC 2026 17:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.14)  14 DEC 2026 18:03
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -570,97 +570,108 @@ m/n/10.95 ^^Q \OML/cmm/m/it/10.95 q[][][] \OT1/cmr/m/n/10.95 + [] \OMS/cmsy/m/n
 /10.95 ^^@ \OT1/cmr/m/n/10.95 9[] = 0\OML/cmm/m/it/10.95 :
  []
 
-[19] [20] [21] [22] [23] [24] [25] [26] [27] [28]
-Underfull \hbox (badness 2980) in paragraph at lines 1164--1165
+[19] [20] [21] [22] [23] [24] [25] [26] [27] [28] [29]
+Underfull \hbox (badness 2980) in paragraph at lines 1191--1192
 []\T1/cmr/m/it/10.95 Symmetry. \T1/cmr/m/n/10.95 The func-tion $\OML/cmm/m/it/1
 0.95 x$ \T1/cmr/m/n/10.95 is in-vari-ant un-der ev-ery $\OML/cmm/m/it/10.95 W[]
 $\T1/cmr/m/n/10.95 . This was checked as
  []
 
-[29] [30]
-Underfull \hbox (badness 1354) in paragraph at lines 1202--1203
+[30]
+Underfull \hbox (badness 1354) in paragraph at lines 1229--1230
 []\T1/cmr/m/n/10.95 The Frobenius-matrix form in de-grees $\OML/cmm/m/it/10.95 
 < \OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 p$ \T1/cmr/m/n/10.95 is proved here (
 Propo-si-tion [][]5.4[][],
  []
 
-[31] [32]
-Overfull \hbox (77.79697pt too wide) detected at line 1272
+[31] [32] [33]
+Overfull \hbox (77.79697pt too wide) detected at line 1299
 [][]
  []
 
-[33] [34] [35]
-Underfull \vbox (badness 1092) has occurred while \output is active []
+[34] [35] [36] [37] [38] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+Underfull \vbox (badness 1490) has occurred while \output is active []
 
- [36]
-[37] [38] [39] [40] [41] [42] [43] [44] [45] [46] [47]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 1695.
-
+ [48]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 1695.
+(hyperref)                removing `math shift' on input line 1722.
 
-[48] [49] [50] [51] [52] [53] [54] [55] [56] [57] [58] [59] [60] [61]
-Overfull \hbox (50.76811pt too wide) detected at line 2065
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1722.
+
+[49] [50] [51] [52] [53] [54] [55] [56] [57] [58] [59] [60]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [61]
+[62]
+Overfull \hbox (50.76811pt too wide) detected at line 2092
 \OML/cmm/m/it/10.95 j \OT1/cmr/m/n/10.95 = []\OML/cmm/m/it/10.95 ;  j \OMS/cmsy
 /m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 1728 = []
  []
 
-[62] [63]
-Underfull \hbox (badness 10000) in paragraph at lines 2127--2128
+
+Underfull \vbox (badness 1527) has occurred while \output is active []
+
+ [63]
+[64]
+Underfull \hbox (badness 10000) in paragraph at lines 2154--2155
 []\T1/cmr/m/it/10.95 Method and con-sis-tency checks \T1/cmr/m/n/10.95 (\T1/cmt
 t/m/n/10.95 scripts/b_local_twisted.py\T1/cmr/m/n/10.95 , out-put in
  []
 
 
-Underfull \hbox (badness 1248) in paragraph at lines 2127--2128
+Underfull \hbox (badness 1248) in paragraph at lines 2154--2155
 \T1/cmtt/m/n/10.95 data/anomalous/b_local/b_local_twisted.json\T1/cmr/m/n/10.95
  ; it reuses \T1/cmtt/m/n/10.95 b_local_2_3.py\T1/cmr/m/n/10.95 ). Be-sides the
 
  []
 
-[64] [65] [66] [67] [68] [69]
+[65]
+Underfull \vbox (badness 1616) has occurred while \output is active []
+
+ [66]
+[67] [68] [69] [70]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 2268.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 2268.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 2268.
+(hyperref)                removing `math shift' on input line 2295.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 2268.
+(hyperref)                removing `math shift' on input line 2295.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 2268.
+(hyperref)                removing `math shift' on input line 2295.
 
-[70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
-Underfull \hbox (badness 10000) in paragraph at lines 2612--2613
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 2295.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 2295.
+
+[71] [72] [73] [74] [75] [76] [77] [78] [79] [80] [81]
+Underfull \hbox (badness 10000) in paragraph at lines 2639--2640
 []\T1/cmr/m/it/10.95 Numerical checks \T1/cmr/m/n/10.95 (\T1/cmtt/m/n/10.95 scr
 ipts/g3_al_frobenius.py\T1/cmr/m/n/10.95 , out-put in
  []
 
-[81]
-Underfull \hbox (badness 4872) in paragraph at lines 2635--2637
+[82]
+Underfull \hbox (badness 4872) in paragraph at lines 2662--2664
 \T1/cmr/m/it/10.95 with $\OML/cmm/m/it/10.95 W[] \OT1/cmr/m/n/10.95 = \OMS/cmsy
 /m/n/10.95 ^^@\OT1/cmr/m/n/10.95 (25828210572268910247 + 3411353848357787681[])
 $\T1/cmr/m/it/10.95 , taken from
  []
 
-[82]
+[83]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [83]
-[84] [85] [86]
-Underfull \hbox (badness 1694) in paragraph at lines 2792--2793
+ [84]
+[85] [86] [87]
+Underfull \hbox (badness 1694) in paragraph at lines 2819--2820
 []\T1/cmr/m/it/10.95 Checks of The-o-rem [][]6.80[][]. \T1/cmr/m/n/10.95 For L8
 , $\OT1/cmr/m/n/10.95 (17\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 6\OML/cmm/m/i
 t/10.95 ; \OT1/cmr/m/n/10.95 72)$ \T1/cmr/m/n/10.95 and L9, $\OML/cmm/m/it/10.9
@@ -669,7 +680,7 @@ t/10.95 ; \OT1/cmr/m/n/10.95 72)$ \T1/cmr/m/n/10.95 and L9, $\OML/cmm/m/it/10.9
  []
 
 
-Underfull \hbox (badness 1087) in paragraph at lines 2792--2793
+Underfull \hbox (badness 1087) in paragraph at lines 2819--2820
 \OML/cmm/m/it/10.95 p < \OT1/cmr/m/n/10.95 300$ \T1/cmr/m/n/10.95 for the five 
 ex-act se-ries of L8, the six of $\OT1/cmr/m/n/10.95 (17\OML/cmm/m/it/10.95 ; \
 OT1/cmr/m/n/10.95 6\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 72)$ \T1/cmr/m/n/10
@@ -677,43 +688,43 @@ OT1/cmr/m/n/10.95 6\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 72)$ \T1/cmr/m/n/10
  []
 
 
-Overfull \hbox (29.5886pt too wide) detected at line 2809
+Overfull \hbox (29.5886pt too wide) detected at line 2836
 []
  []
 
 
 Underfull \vbox (badness 1997) has occurred while \output is active []
 
- [87]
-[88] [89]
+ [88]
+[89] [90]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 2843.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `subscript' on input line 2843.
+(hyperref)                removing `math shift' on input line 2870.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 2843.
+(hyperref)                removing `subscript' on input line 2870.
 
 
-Underfull \hbox (badness 1888) in paragraph at lines 2843--2844
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 2870.
+
+
+Underfull \hbox (badness 1888) in paragraph at lines 2870--2871
  []\T1/cmr/bx/n/10.95 (G$\OT1/cmr/m/n/10.95 1[]$\T1/cmr/bx/n/10.95 ) in the fiv
 e fam-i-lies.[][] \T1/cmr/m/n/10.95 This sub-sec-tion car-ries Propo-si-tions [
 ][]6.35[][], [][]6.36[][], [][]6.38[][] and
  []
 
-[90] [91] [92]
-Underfull \hbox (badness 10000) in paragraph at lines 2919--2920
+[91] [92] [93]
+Underfull \hbox (badness 10000) in paragraph at lines 2946--2947
 [][]\T1/cmr/bx/n/10.95 Corollary 6.88 \T1/cmr/m/n/10.95 ((G1$[]$) for eight se-
 ries of 6A and L5)\T1/cmr/bx/n/10.95 . []\T1/cmr/m/it/10.95 Let $\OML/cmm/m/it/
 10.95 z$ \T1/cmr/m/it/10.95 be one of
  []
 
-[93] (./anomalous_table.tex [94])
-Underfull \hbox (badness 1571) in paragraph at lines 2946--2947
+[94] (./anomalous_table.tex [95] [96])
+Underfull \hbox (badness 1571) in paragraph at lines 2973--2974
 \T1/cmtt/m/n/10.95 fit_p3q2.py \T1/cmr/m/n/10.95 (\T1/cmtt/m/n/10.95 LEAN=1\T1/
 cmr/m/n/10.95 ), \T1/cmtt/m/n/10.95 p3_status.py\T1/cmr/m/n/10.95 . Proofs: \T1
 /cmtt/m/n/10.95 prove_clausen.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 prove_pu
@@ -721,27 +732,24 @@ llbacks.py\T1/cmr/m/n/10.95 ,
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 2946--2947
+Underfull \hbox (badness 1024) in paragraph at lines 2973--2974
 \T1/cmtt/m/n/10.95 verify_lemmas.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 ballo
 t_identity_check.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 l1_geometric_proof.py
 \T1/cmr/m/n/10.95 . Nu-mer-ics of Ÿ[][]5[][]:
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [95]
-Underfull \hbox (badness 2012) in paragraph at lines 2950--2951
+Underfull \hbox (badness 2012) in paragraph at lines 2977--2978
 []\T1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \T1/c
 mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
 7--1768;
  []
 
-[96]
+[97]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [97]
-[98] (./anomalous_series_draft.aux)
+ [98]
+[99] (./anomalous_series_draft.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -751,10 +759,10 @@ Package rerunfilecheck Info: File `anomalous_series_draft.out' has not changed.
 (rerunfilecheck)             Checksum: E6BE1315075477C22563391F29D566B1;6995.
  ) 
 Here is how much of TeX's memory you used:
- 12335 strings out of 476106
- 183323 string characters out of 5793932
+ 12342 strings out of 476106
+ 183435 string characters out of 5793932
  2013975 words of memory out of 5000000
- 33654 multiletter control sequences out of 15000+600000
+ 33658 multiletter control sequences out of 15000+600000
  585443 words of font info for 113 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
  75i,13n,79p,3194b,685s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -796,10 +804,10 @@ nts/euler/eufm7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
 symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/s
 ymbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
 mbols/msbm7.pfb>
-Output written on anomalous_series_draft.pdf (98 pages, 1171020 bytes).
+Output written on anomalous_series_draft.pdf (99 pages, 1176872 bytes).
 PDF statistics:
- 2693 PDF objects out of 2984 (max. 8388607)
- 1940 compressed objects within 20 object streams
- 350 named destinations out of 1000 (max. 500000)
+ 2711 PDF objects out of 2984 (max. 8388607)
+ 1957 compressed objects within 20 object streams
+ 353 named destinations out of 1000 (max. 500000)
  249 words of extra memory for PDF output out of 10000 (max. 10000000)
 
