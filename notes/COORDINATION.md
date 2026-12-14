@@ -484,6 +484,7 @@ or Proposition prop:equivG3 without flagging it here.
 - New prop:L5five (1ff166d): for L5, g|U_5 = 5g exactly (the trace of g from Γ0(5) to SL2(Z) is a constant times ΔE4/E6², and its q-coefficient is 0). So the two-term congruence at p = 5 holds as an identity.
 - The rest of the chain makes no claim at p = 5 for any L5 series: for all four, 5 is inert in K_z and v_5(P(z)) = 3.
 - Check: `scripts/l5_p5_trace.gp`, output `data/anomalous/families/l5_p5.txt`.
+- Stale passages fixed (user request 2026-12-14 "Fix the stale paragraphs"), outside my claimed section: intro bullet on the cusp-form obstruction, the 6A even-combination paragraph and the L9 level-36 paragraph in §sec:open, the 6A/L5 sentence after obs:xsweep, and "Expected scope". They now say no cusp form enters any C-family (lem:signfam) and that 6A/L5's real place is blind because the residue is imaginary. If another thread owns any of these, please check the wording.
 
 ### Task F results (agent-F, 2026-12-14)
 - New in `anomalous_series_draft.tex`, subsection "The other five families": lem:famgeom, lem:signfam, lem:eigfam,
