@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 5). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 6). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -437,6 +437,58 @@ When $Q$ is not a square the multiplier is $\sqrt Q$: L5 from $(11,5,125,0)$ wit
 \item Compare truncations under the rational map $x=w/Q(w)$. The defect is $\rho_p$.
 \end{enumerate}
 A first test of step~3 alone: for $(10,3,9)$ at $1/100$ (the same $w_0$), $X_p=2q_p(2)-q_p(5)$ is rational and is reproduced trivially. For 6A at $1/96$, $X_p=-\operatorname{Im}\log_p(1+\sqrt{-2})$ is \emph{not} a twisted logarithm of $\Q(\sqrt6)$-data built from $w_0$ and $1-w_0$ (the fit fails). So step~2, the involution, contributes, as expected.
+
+\subsection{Pull-backs proved; the good families have no anomaly at algebraic points (fourth pass)}
+
+\begin{theorem}\label{thm:pullbacks}
+For the following nine pairs (C-family, good family $(A,B,C,D)$), with $F_{\rm good}=\sum u^{\rm good}_nw^n$ and $(n+1)^3u^{\rm good}_{n+1}=(2n+1)(An^2+An+B)u^{\rm good}_n-n(Cn^2+D)u^{\rm good}_{n-1}$,
+\[
+F_{\rm C}\Bigl(\frac{s\,w}{Q(w)}\Bigr)=\sqrt{Q(w)}\,F_{\rm good}(w):
+\]
+\begin{center}
+\begin{tabular}{lllc}
+\toprule
+C-family & good family & $Q(w)$ & $s$\\
+\midrule
+6A & Apéry $(17,5,1,0)$ & $(1-w)^2$ & $1$\\
+$(10,3,9)$ & Apéry & $(1+w)^2$ & $1$\\
+$(10,3,9)$ & $(7,3,81,0)$ & $(1-9w)^2$ & $-1$\\
+L5 & $(11,5,125,0)$ & $1-22w+125w^2$ & $-1$\\
+L8 & $(12,4,16,0)$ & $(1+4w)^2$ & $1$\\
+$(17,6,72)$ & Domb $(10,4,64,0)$ & $(1+8w)^2$ & $1$\\
+$(17,6,72)$ & $(7,3,81,0)$ & $(1+9w)^2$ & $1$\\
+L9 & $(9,3,-27,0)$ & $1-18w-27w^2$ & $-1$\\
+Leg$(32,12,256)$ & $(16,8,256,0)$ & $(1+16w)^2$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+
+\begin{proof}
+This is the method of Theorem~\ref{thm:clausen}. In the differential field $\Q(w)(S,y_0,y_1,y_2)$, with $S^2=Q$, $S'=Q'/2S$, and $y_2'$ given by the good operator, one checks that $L_3$ for the C-family, written in $w$ through $x=sw/Q$, annihilates $Sy_0$ identically (\texttt{scripts/prove\_pullbacks.py}). The control with a wrong $Q$ fails. Uniqueness of the holomorphic solution with constant term $1$ ($x=sw+O(w^2)$, indicial polynomial $\theta^3$) finishes the proof.
+\end{proof}
+
+So every C-family series at a rational $z$ \emph{is} a series of a good family at an algebraic point $w_0$, a root of $sw/Q(w)=z$. For 6A at $1/96$, $w_0=49-20\sqrt6$, and the conjugate root is $1/w_0$.
+
+\paragraph{The good family at $w_0$ has no anomaly.} Rewrite the operator $A+B\theta_x$ in the $w$-frame: $A+B\theta_x=\sqrt Q\,(A'+B'\theta_w)\,\sqrt Q^{-1}$ with explicit rational functions $A'(w),B'(w)$. For 6A at $1/96$ these are $A'=(1-4w)/(1+w)$ and $B'=5(1-w)/(1+w)$. Put $T_p=\sum_{n<p}(A'+B'n)(w_0)\,u^{\rm good}_nw_0^n$, computed in $\mathcal O_k/p^3$ with $k=\Q(w_0)$. Then
+\[
+T_p\equiv\psi(p)\,p\,\frac{\sigma_p\bigl(A'(w_0)\,\eta\bigr)}{\eta}\pmod{p^3},
+\]
+with $\eta^2=w_0\cdot(\text{normalizing constant of the involution }w\mapsto1/(cw))$, $\sigma_p$ the Frobenius of $k$, and $\psi$ a quadratic character ($\chi_D$ or $\chi_D(\frac mp)$). Checks:
+\begin{itemize}
+\item 6A at $1/96$ via Apéry: $\eta=5-2\sqrt6=\sqrt{w_0}$, $\psi=\chi_D(\frac6p)=\chi_{-3}$; all $58$ primes $11\le p<300$ ($26$ split, $32$ inert).
+\item L8 at $1/64$ via $(12,4,16,0)$: $w_0=(7-4\sqrt3)/4$, $\eta=\sqrt{16w_0}=2(2-\sqrt3)$; all $49$ primes $11\le p<250$.
+\end{itemize}
+At split primes this is the clean law $T_p\equiv\psi(p)pA'(w_0)$, with no $p^2$ term. At inert primes it is a pure Frobenius twist: the fibre over $w_0$ is carried to the fibre over $\sigma_p(w_0)=1/(cw_0)$ by the involution, whose multiplier is $\eta$.
+
+\paragraph{Where the anomaly comes from.} Both sums are truncations of the \emph{same} convergent series, $\sum(A+Bn)v_nz^n=\sqrt{Q(w_0)}\sum(A'+B'n)u^{\rm good}_nw_0^n$. The $w$-truncation obeys the twisted law with no anomaly, and the $x$-truncation $S_p$ has the anomaly $X_p$. So $X_p$ is \emph{exactly} the defect of truncating in $x$ instead of $w$. In Dwork's language this is the change of Frobenius lift from $w\mapsto w^p$ to $x\mapsto x^p$, i.e.\ to $w\mapsto w'$ with $x(w')=x(w)^p$. Its first-order term is the Frobenius quotient $\epsilon(w)=(w'-w^p)/p$, a rational-function expression, times the connection. At the CM point the connection term pairs $\epsilon(w_0)$, which is $k$-data, with the coordinates of the Frobenius eigenvectors of the good family. By Katz's theory of $p$-adic periods at CM points these coordinates involve the CM field. This explains why $X_p$ for 6A at $1/96$ lives in $\Q(\sqrt{-2})$ while $w_0\in\Q(\sqrt6)$. Fermat quotients of $w_0$, $1\pm w_0$, $1-4w_0$, $2$ and $3$ alone do not reproduce $X_p$ (the fit fails), as this predicts.
+
+\paragraph{Revised architecture.} A complete proof for the $61$ series of the eight C-families (with Leg$(54,21,729)$ still to be added to Theorem~\ref{thm:pullbacks}) now needs:
+\begin{enumerate}
+\item[(G1)] H1 modulo $p^3$ for the good families (observed, with no defect). This needs the factorization lemma for their three-term recurrences.
+\item[(G2)] The CM argument of the main paper at the algebraic points $w_0$, including the involution; the twisted law above is the predicted output.
+\item[(G3)] The change of lift from $w\mapsto w^p$ to $x\mapsto x^p$ to second order, giving $\rho_p$ and hence $X_p$ explicitly. This is a finite computation with the connection matrix once (G1) and (G2) are available.
+\end{enumerate}
 
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
