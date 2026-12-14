@@ -1334,7 +1334,7 @@ z&1/54&1/100&-1/12&1/324&-1/108&-1/2700&-1/24300&1/39204\\\hline
 D_z&-3&-8&-4&-120&-84&-228&-372&-408
 \end{array}
 \]
-It fails for $-1/45$ ($D_z=-15$, $P(z)$ a square, so $\eta_p=\chi_{-3}(p)$) and $-1/396$ ($D_z=-132$, $\eta_p=\chi_{-4}(p)$). For $1/900$, $1/10404$ and $-1/1123596$ the supersingular primes below $400$ match no fundamental discriminant of absolute value below $3000$, so we have not identified their CM field.
+It fails for $-1/45$ ($D_z=-15$, $P(z)$ a square, so $\eta_p=\chi_{-3}(p)$) and $-1/396$ ($D_z=-132$, $\eta_p=\chi_{-4}(p)$). For $1/900$, $1/10404$ and $-1/1123596$, Observation~\ref{obs:G1zhigh}(c) gives $D_z=-168,-312,-708$; there $\eta_p=(\frac6p),(\frac2p),(\frac{177}p)$ at ordinary $p$, which is $-1$ at about half of them.
 
 \begin{proposition}[an exact identity]\label{prop:fident}
 With $h$ as in Proposition~\ref{prop:Lnorm} and $f=\theta\Psi^\flat=\sum_{p\nmid n}g_nn^{-2}q^n$,
@@ -1355,6 +1355,30 @@ $\kappa\,\mathcal L(\tau_z)\equiv\log_pW_z\pmod{p^2}$, with $\mathcal L$ normali
 \end{definition}
 This is what (G1), Lemma~\ref{lem:AJ} and Lemma~\ref{lem:awayp} give at the single point $z$ when the additive constant in (G1) is zero: $\kappa\mathcal L(\tau_z)=h_p(\Delta^\varepsilon_z,\Delta_w)=\log_pW_z$. Proposition~\ref{prop:Lnorm} removes the ambiguity on the side of $\mathcal L$. What remains is the identification of Nekov\'a\v{r}'s local height with the Coleman primitive. We know no reference that proves it in weight four for these cycles: Besser \cite{Bes04,Bes05} treats $k=0$, and \cite[\S8]{Shn16} concerns the vanishing of local heights at $p$ for other cycles, not a Coleman-integral formula. So (G1$_z$) stays a hypothesis.
 
+\emph{A route that avoids heights.} In the chain above, Nekov\'a\v{r}'s heights serve one purpose: to turn the vanishing of Lemma~\ref{lem:AJ} into $h_p=-\sum_{\ell\ne p}h_\ell$. Over $\Q$ this step can be done with Kummer theory alone. Done that way, it also forces the additive constant in (G1) to be $0$.
+
+\begin{lemma}[Kummer classes over $\Q$ are determined away from $p$]\label{lem:kummerQ}
+Let $S$ be a finite set of primes containing $p$, and let $0\to\Q_p(1)\to E\to\Q_p\to0$ be an extension of continuous $\Q_p$-representations of $G_{\Q,S}$ that is crystalline at $p$. For $\ell\in S\smallsetminus\{p\}$ let $e_\ell\in\Q_p$ be the image of the class of $E|_{G_{\Q_\ell}}$ under $H^1(\Q_\ell,\Q_p(1))=\Q_\ell^\times\hat\otimes\Q_p\xrightarrow{\mathrm{ord}_\ell}\Q_p$. Then $[E]$ is the Kummer class of $\beta=\prod_{\ell\ne p}\ell^{e_\ell}\in\Z[1/S]^\times\otimes\Q_p$, and the crystalline period of $E|_{G_{\Q_p}}$, i.e.\ its image under the Bloch--Kato logarithm $H^1_f(\Q_p,\Q_p(1))=\Z_p^\times\hat\otimes\Q_p\to\Q_p$, is $\sum_{\ell\ne p}e_\ell\log_p\ell$. If every $e_\ell$ is rational, this is $\log_p\beta$ with $\beta\in\Q^\times$.
+\end{lemma}
+\begin{proof}
+Kummer theory gives $\Z[1/S]^\times/p^n\hookrightarrow H^1(G_{\Q,S},\mu_{p^n})$ with cokernel $\mathrm{Pic}(\Z[1/S])[p^n]=0$. Passing to the limit and inverting $p$, $H^1(G_{\Q,S},\Q_p(1))=\Z[1/S]^\times\otimes\Q_p=\bigoplus_{\ell\in S}\Q_p\,\delta(\ell)$, because $\Z^\times=\{\pm1\}$ is torsion. Write $[E]=\sum_{\ell\in S}b_\ell\,\delta(\ell)$. Restricted to $G_{\Q_\ell}$ with $\ell\ne p$, $\delta(\ell')$ has valuation $\mathrm{ord}_\ell\ell'$, so $b_\ell=e_\ell$. At $p$, $H^1_f(\Q_p,\Q_p(1))$ is the image of $\Z_p^\times\hat\otimes\Q_p$ \cite[Ex.~3.9]{BK90}. It contains $\delta(\ell)$ for $\ell\ne p$ but not $\delta(p)$, so crystallinity forces $b_p=0$. Finally the Bloch--Kato logarithm of $\delta(u)$, $u\in\Z_p^\times$, is $\log_pu$.
+\end{proof}
+
+\begin{proposition}[(G1$_z$) without heights]\label{prop:G1zkummer}
+Let $z$ be one of the eight series with rational $W_z$, and $p$ an ordinary prime as in the setting. Assume:
+\begin{itemize}
+\item[(A)] the specialization at $\tau_z$ of the extension $\mathcal E$ of Proposition~\ref{prop:G1}, projected to the Tate component and summed over the Atkin--Lehner orbit of $\tau_z$ with the signs $\varepsilon$, is $D_{\rm cris}$ of the restriction to $G_{\Q_p}$ of an extension $E_z$ of $\Q_p$ by the untwisted $\Q_p(1)$ of $G_{\Q,S}$-representations, crystalline at $p$, whose crystalline period is $\kappa\mathcal L(\tau_z)$;
+\item[(B)] for $\ell\ne p$ the valuation $e_\ell$ of $E_z|_{G_{\Q_\ell}}$ is $-i_\ell(z)$, the rational local intersection number of Lemma~\ref{lem:awayp}.
+\end{itemize}
+Then $\kappa\mathcal L(\tau_z)=\log_pW_z$ exactly, with $W_z=\prod_\ell\ell^{-i_\ell(z)}$. In particular (G1$_z$) holds, and the additive constant is $0$.
+\end{proposition}
+\begin{proof}
+Apply Lemma~\ref{lem:kummerQ} to $E_z$.
+\end{proof}
+Assumption (A) consists of Steps 1, 3 and 4 of Proposition~\ref{prop:G1}; Lemma~\ref{lem:AJ}, applied to $\Delta_z^\varepsilon$ and $\Delta_w$, which makes the mixed extension cut out a global class in $H^1(G_{\Q,S},\Q_p(1))$ and not only a local one; and the statement that $G_\Q$ acts on the $\varepsilon$-summed Tate component through the cyclotomic character alone. Assumption (B) is Lemma~\ref{lem:awayp} in Galois-cohomological form. Step 5 of Proposition~\ref{prop:G1}, Nekov\'a\v{r}'s local height at $p$, and a weight-four version of \cite{Bes04} are not used. So the open part of (G1$_z$) is the crystalline comparison in (A): the Frobenius-equivariant horizontal section of the geometric $F$-isocrystal is the Coleman primitive, and it specializes to $D_{\rm cris}$ of the fibre. We have not written out this comparison for the Scholl-projected open Kuga--Sato threefold, so (G1$_z$) remains a hypothesis. The numerics of Observation~\ref{obs:G1zhigh} test the conclusion of Proposition~\ref{prop:G1zkummer}, the exact identity, and not only (G1$_z$).
+
+\emph{Twisted version.} Suppose instead that $G_\Q$ acts on the Tate component through $\chi_m$ times the cyclotomic character, with $F=\Q(\sqrt m)$ real quadratic. Then the same argument puts $[E_z]$ in the $\chi_m$-part of $\mathcal O_{F,S}^\times\otimes\Q_p$. That part contains the fundamental unit of $F$, so the valuations away from $p$ fix $W_z$ only up to a power of that unit, and a priori a $p$-adic power. The period is then $b_p(W_z)$, where $\log_pW_z=a_p+b_p\sqrt m$ in $\Q_p[X]/(X^2-m)$; $b_p$ does not depend on a choice of $\sqrt m$. This is the shape found numerically for the five series with quadratic $W_z$ (Observation~\ref{obs:G1zhigh}(b)), with $m\equiv-3P(z)D_z$ modulo squares and $\eta_p=\chi_m(p)$ at every ordinary $p$. For $-1/45$, $W_z$ is itself a unit, so there the exponent of the unit is the whole answer, and no local datum at $\ell\ne p$ sees it.
+
 \begin{theorem}[(G3) for $(10,3,9)$ at every ordinary prime]\label{thm:G3all}
 In the setting above, assume Hypothesis~\ref{hyp:ALSeps}. Then $\kappa\mathcal L(\tau_z)\in p\Z_p$ and
 \[
@@ -1367,7 +1391,7 @@ Put $\ell=\log_pW_z$; as $W_z$ is a $p$-adic unit times a power of $p$ and $\log
 \end{proof}
 This route does not use conductor-$p$ points, Lemma~\ref{lem:frobcrit}, the Frobenius-fixed hypothesis, or $v_p(\log_pY)\ge2$. Comparing with Theorem~\ref{thm:P3cond}, it also gives $v_p(\log_pY)\ge2$ at Frobenius-fixed points under the same hypotheses. Conversely, at every pair with $\eta_p=1$ where $C\equiv T_0$ has been verified, Theorem~\ref{thm:G3all} shows that (G1$_z$) holds modulo $p^2$; so the data below are a direct test of (G1) at $z$.
 
-\emph{The sign at $p\equiv2\pmod3$.} The ``sign question'' of the earlier draft is answered by $\eta_p=\chi_{-3}(p)\varepsilon_p$. The factor $\chi_{-3}(p)$ is the Frobenius of the supersingular pole (Lemma~\ref{lem:ALSbook}(e)); the factor $\varepsilon_p$ comes from Frobenius moving $\tau_z$ by an Atkin--Lehner involution. For the eight series above they cancel at ordinary $p$. For $-1/45$ and $-1/396$ they do not always cancel, and Theorem~\ref{thm:G3all} predicts $C\equiv-T_0\pmod p$ at the ordinary primes with $\eta_p=-1$. We cannot test this, because $W_z$ is not known for those two series.
+\emph{The sign at $p\equiv2\pmod3$.} The ``sign question'' of the earlier draft is answered by $\eta_p=\chi_{-3}(p)\varepsilon_p$. The factor $\chi_{-3}(p)$ is the Frobenius of the supersingular pole (Lemma~\ref{lem:ALSbook}(e)); the factor $\varepsilon_p$ comes from Frobenius moving $\tau_z$ by an Atkin--Lehner involution. For the eight series above they cancel at ordinary $p$. For $-1/45$ and $-1/396$ they do not always cancel, and Theorem~\ref{thm:G3all} predicts $C\equiv-T_0\pmod p$ at the ordinary primes with $\eta_p=-1$. With the quadratic $W_z$ of Observation~\ref{obs:G1zhigh}(b) this is now tested, at precision $p^4$ and beyond, and it holds.
 
 \emph{Numerical checks} (\texttt{scripts/g3\_al\_frobenius.py}, output in \texttt{data/anomalous/g3\_al\_frobenius.json}).
 \begin{itemize}
@@ -1375,6 +1399,29 @@ This route does not use conductor-$p$ points, Lemma~\ref{lem:frobcrit}, the Frob
 \item The reduction type: for $p<1000$, $H(z)\equiv0\pmod p$ exactly when $\chi_{D}(p)=-1$ with $D$ the discriminant of $\Q(\sqrt{-3P(z)})$, for the eight series in the table, with no exceptions.
 \item (G3): $C/T_0\equiv+1$ at every ordinary $p<300$ for all eight exact series of $(10,3,9)$ ($224$ pairs, $111$ of them with $\varepsilon_p=-1$, i.e.\ with Frobenius acting by $W_2$ or $W_6$).
 \end{itemize}
+
+\begin{observation}[$\kappa\mathcal L(\tau_z)=\log_pW_z$ to high precision]\label{obs:G1zhigh}
+\emph{Method} (\texttt{scripts/g1z\_padic\_check.py}, output in \texttt{data/anomalous/g1z/}). The function $\theta h/s$, with $s=\sqrt{P(x)}$, is a $p$-adic modular function of weight $0$ that is invariant under the Atkin--Lehner group (Proposition~\ref{prop:Lnorm}(c), Lemma~\ref{lem:ALfrob}), so it is a function of $x$ on the ordinary locus. We compute its Katz expansion modulo $p^K$ in the coordinate $x$,
+\[
+\frac{\theta h}{s}\cdot H(x)^M\equiv Q_K(x)\pmod{p^K},\qquad H(x)=\sum_{n<p}F_nx^n\bmod p,
+\]
+from the $q$-expansion of $g$ and the mirror map. Here $H$ has degree $(p-1)/2$ modulo $p$, and $M=1$ for $K=1$, $M=\frac{p+3}2p^{K-2}$ for $K\ge2$, suffice: in every run the $60$ coefficients computed past $\deg Q_K$ vanish. Evaluating at the rational point $x=z$ gives $\kappa(\theta h)(\tau_z)\equiv2cBz\,Q_K(z)/H(z)^M\pmod{p^K}$, and then, by Proposition~\ref{prop:fident}, $\kappa\mathcal L(\tau_z)=\frac p{p-\eta_p}\,\kappa(\theta h)(\tau_z)$ modulo $p^{K+1}$, with $\eta_p=\chi_{-3}(p)(\frac{P(z)}p)$ computed, not assumed. No CM roots, conductor-$p$ points or $\log_pY$ enter. $K=1$ is (G3) itself, i.e.\ (G1$_z$) modulo $p^2$.
+\begin{itemize}
+\item[(a)] For the eight series with rational $W_z$, $\kappa\mathcal L(\tau_z)\equiv\log_pW_z\pmod{p^{K+1}}$ at every ordinary pair tested: modulo $p^2$ for all $5\le p<1500$ ($943$ pairs), modulo $p^3$ for $p<130$ ($111$ pairs), modulo $p^4$ for $p\le41$ ($40$ pairs), and modulo $p^5$ for $p\le17$ ($15$ pairs). There are no exceptions. So, numerically, the congruence of (G1$_z$) holds well beyond the modulus $p^2$ it asserts, with additive constant $0$, as Proposition~\ref{prop:G1zkummer} predicts.
+\item[(b)] For the five series whose $W_z$ lies in a real quadratic field $\Q(\sqrt m)$, $\kappa\mathcal L(\tau_z)\equiv r_z\,b_p(W_z)$ to the same precision at every ordinary pair ($563$, $66$, $22$ and $5$ pairs at the four precisions), with
+\[
+\begin{array}{lccccc}
+z&-1/45&1/900&1/10404&-1/396&-1/1123596\\\hline
+m&5&6&2&33&177\\
+W_z&\frac{\sqrt5-1}2&\sqrt6-16&71-8\sqrt2&561+161\sqrt{33}&-(25828210572268910247+3411353848357787681\sqrt{177})\\
+r_z&-4/3&1/8&1/24&1&1/3
+\end{array}
+\]
+taken from \texttt{data/anomalous/fit\_quadsub\_all.json} and \texttt{p2\_quadsub\_summary.json}, which were fitted to $T_0$ modulo $p$ only. Of these, $296$, $39$, $13$ and $4$ pairs have $\eta_p=-1$. So the sign prediction of Theorem~\ref{thm:G3all}, $C\equiv\eta_pT_0$, holds at those pairs, and for these series the analogue of (G1$_z$) holds numerically in the form $\kappa\mathcal L(\tau_z)=r_zb_p(W_z)$, the shape of the twisted version of Proposition~\ref{prop:G1zkummer}.
+\item[(c)] The supersingular primes $p<1500$ of these five series are exactly those with $\chi_{D}(p)=-1$ for $D=-15,-168,-312,-132,-708$ respectively, the discriminant of $\Q(\sqrt{-3P(z)m})$. In particular $D_z=-168$, $-312$ and $-708$ for $1/900$, $1/10404$ and $-1/1123596$.
+\item[(d)] $v_p(g_{m'p^s}-\chi pg_{m'p^{s-1}})\ge3s$, the integrality used in Proposition~\ref{prop:fident}, holds for all $n=m'p^s$ in range at every $p$ run with $K\ge2$, with equality attained.
+\end{itemize}
+\end{observation}
 
 \subsection*{The other five families}
 The argument transfers line by line once two inputs are available: the eigenvalue $F[g]=\chi_{\rm fam}(p)p^2[g]$, with $\chi_{\rm fam}$ the character of Observation~\ref{obs:asdall}, and the analogue of Hypothesis~\ref{hyp:ALSeps}. Then Propositions~\ref{prop:Lnorm} and~\ref{prop:fident}, Lemma~\ref{lem:ALfrob} (with the family's Atkin--Lehner group) and Theorem~\ref{thm:G3all} hold verbatim with $\eta_p=\chi_{\rm fam}(p)(\frac{P(z)}p)$.
@@ -1402,9 +1449,9 @@ The cuspidal dimensions are from \texttt{scripts/asd\_cusp\_dims.py}. When the p
 
 \emph{What remains.}
 \begin{itemize}
-\item[(i)] (G1$_z$): the identification of the $p$-adic height at $z$ with the normalized Coleman primitive. Not in the literature, as explained after Definition~\ref{hyp:G1z}; verified modulo $p^2$ by the data at every tested pair.
+\item[(i)] (G1$_z$). By Proposition~\ref{prop:G1zkummer} it follows from the crystalline comparison (A) and the local statement (B); Nekov\'a\v{r}'s heights are no longer needed, and the additive constant is forced to be $0$. (A) is not written out, so (G1$_z$) is still a hypothesis. Numerically the exact identity $\kappa\mathcal L(\tau_z)=\log_pW_z$ holds to $p^5$ (Observation~\ref{obs:G1zhigh}).
 \item[(ii)] Hypothesis~\ref{hyp:ALSeps}: the sign-part version of \cite[Prop.~4.3]{ALS25}. It is also needed by Theorem~\ref{thm:R3}.
-\item[(iii)] The series with $\eta_p=-1$ at some ordinary $p$ ($-1/45$, $-1/396$, and possibly $1/900$, $1/10404$, $-1/1123596$): Theorem~\ref{thm:G3all} predicts $C\equiv-T_0$ there, untested for lack of $W_z$.
+\item[(iii)] The series with $\eta_p=-1$ at some ordinary $p$ ($-1/45$, $-1/396$, $1/900$, $1/10404$, $-1/1123596$). The prediction $C\equiv\eta_pT_0$ of Theorem~\ref{thm:G3all} now holds numerically, with the quadratic $W_z$ of Observation~\ref{obs:G1zhigh}(b). What is open there is the twisted form of (A), and an explanation of the exponent of the fundamental unit, which no local datum away from $p$ determines.
 \item[(iv)] The other families: the sign $\chi_c(p)$ of the residue (6A, L8, $(17,6,72)$), the elliptic pole of L5, and the cuspidal piece of L9.
 \item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument.
 \end{itemize}
@@ -1473,6 +1520,7 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Bes04} A.~Besser, The $p$-adic height pairings of Coleman--Gross and of Nekov\'a\v{r}, arXiv:math/0209006.
 \bibitem{Bes05} A.~Besser, $p$-adic Arakelov theory, arXiv:math/0301029.
 \bibitem{Zha97} S.-W.~Zhang, Heights of Heegner cycles and derivatives of $L$-series, \emph{Invent. Math.} \textbf{130} (1997), 99--152.
+\bibitem{BK90} S.~Bloch and K.~Kato, $L$-functions and Tamagawa numbers of motives, in: \emph{The Grothendieck Festschrift, Vol.~I}, Progr. Math. \textbf{86}, Birkh\"auser, Boston, 1990, 333--400.
 \bibitem{BD18} F.~Brown and C.~Dupont, Single-valued integration and double copy, arXiv:1810.07682.
 \bibitem{BMV19} (Manin--Mumford and Tate--Voloch for products of Siegel moduli spaces), arXiv:1903.02089, \S5.
 \bibitem{HMR17} ($p$-adic dynamics of Hecke operators on modular curves), arXiv:1711.00269, \S4.2.
