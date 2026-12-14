@@ -24,8 +24,8 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{32}{section*.11}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{37}{section*.12}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{49}{section*.15}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{59}{section*.16}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{67}{section*.17}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{67}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{68}{section*.18}%
-\contentsline {section}{\tocsection {}{}{References}}{68}{section*.19}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{61}{section*.16}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{68}{section*.17}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{68}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{70}{section*.18}%
+\contentsline {section}{\tocsection {}{}{References}}{70}{section*.19}%
