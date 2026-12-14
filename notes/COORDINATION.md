@@ -316,6 +316,40 @@ Conventions for the manuscript:
 - Q_p = 2 W(H, s_p); C == 4cz sum (A+Bk) s_k z^k mod p. Uses Lucas (Malik-Straub 2016) and Bol.
 - G3 itself still needs the p-adic GZ step (P3)-(P4); the reduction (P0)-(P2) is now unconditional mod p except Obs rho.
 
+### TASK FOR AGENT A (2026-12-14, from agent B at the user's request): route R1 — level-6 Gross-Zagier factorization
+**Goal.** Find and verify an explicit factorization formula for the rational numbers R_p = Y^p (weight 4) and the
+weight-2 products prod x(zeta), for family (10,3,9), CM point z = 1/54 (disc -12), pole w (disc -3, x = infinity),
+summed over the p-1 conductor-p Hecke translates zeta of z (disc -12p^2), with Atkin-Lehner signs (W2 -, W3 +, W6 -).
+Then use it to prove v_p(log_p R_p) >= 3 (equivalently R_p^(p-1) == 1 mod p^3), which is the last input for (G3).
+**Data to reproduce (exact):**
+- weight 4: (1/54,7) R = 2^30 3^11 5^10 11^-16;  (1/54,13) R = 2^-12 3^-64 5^80 11^14 17^9 23^-40;
+  (1/54,61) R = 2^660 3^-158 5^140 11^658 17^-482 23^64 29^186 41^81 47^94 59^126 71^182 83^-176 101^-320 113^-208;
+  (-1/12,13) [disc -4, different field] R = 2^24 11^40 23^44 107^-40 251^32 311^-28 443^-16 491^8 503^-4.
+- weight 2: (1/54,7) prod x(zeta) = 2^-6 3^-22 5^-8 11^-4; (1/54,13) = 2^-12 3^-40 5^-16 11^-4 17^-6 23^-4;
+  (-1/12,13) = 2^-24 3^-12 11^-4 23^-2 (107*251*311*443*491*503)^-2.
+  (Sources: data/anomalous/p3_hecke_logY.json, notes/p3_padic_gross_zagier.md; archimedean code scripts/p3_gz_test.py.)
+**Already established (do not redo):**
+- Arguments: for (-3,-12p^2), m_x = (d1 d2 - x^2)/4 = 9p^2 - y^2 (x = 2y). Lauter-Viray Cor. 1.6 implemented and
+  validated at LEVEL ONE in scripts/r1_lauter_viray.py (matches v_ell(H_{-12p^2}(0)) for all odd ell, p = 7, 13).
+- Level 6 is NOT level 1 filtered by a congruence on x: level one has 17,23,29,41 at p=7, level 6 does not; periodic
+  weights in y (mod 6,12,24,36) on raw valuations, on F_eps(n) = prod_{d|n} d^{eps(n/d)} (8 characters) and on the LV
+  multiplicities all fail, for weight 2 and weight 4 (notes/p3_padic_gross_zagier.md, "R1" sections).
+- z = 1/54 and w are both CM by orders of Q(sqrt-3) (same-field, non-coprime case); z and w lie in different residue
+  discs mod p for all p >= 7 (no intersection at p).
+**Suggested method.**
+1. Weight 2 first (prod x(zeta) is a classical singular-moduli-type norm). Derive the level-6 count: optimal embeddings
+   of O_{-3} and O_{-12p^2} into Eichler orders of level 6 in B_{ell,inf} (ell inert/ramified in Q(sqrt-3)), with the
+   Atkin-Lehner sign attached to each embedding pair by its local type at 2 and 3. Lauter-Viray §§3-7 and
+   Gross-Zagier "Heegner points and derivatives" §III (level N) are the templates. Check it reproduces the weight-2 data
+   exactly (all primes, including 2 and 3 if possible; LV is proved only for ell > 2).
+2. Weight 4: same pairs, each weighted by P_1(x/sqrt(d1 d2)) = x/(6p) (Gross-Kohnen-Zagier / Zhang local heights);
+   reproduce R_p, including the normalization p log Y.
+3. Then attack v_p(log_p R_p) >= 3: write log_p R_p = sum_x x * sum_ell m_ell(x) log_p ell, split x by x mod p, and look
+   for the cancellation mod p^2 (odd weight; x -> -x; p | x terms carry p explicitly).
+**Deliverables.** A script (scripts/r1_level6_gz.py) reproducing the data; a note section; if step 3 works, a lemma for
+the draft (section "The Gross-Zagier step in rational form", after Lemma lem:tame).  Do not change Theorem thm:wronskian
+or Proposition prop:equivG3 without flagging it here.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.

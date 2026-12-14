@@ -190,3 +190,11 @@ Data: R_p for (1/54,7), (1/54,13), (-1/12,13), (1/54,61); arguments n_y = p^2|D_
 - No periodic weights (mod 6, 12, 24, 36) on the LV per-x multiplicities reproduce either the weight-2 products or R_p
   (mod 72: only overfitted case-by-case solutions).  => the level-6 multiplicities need the Eichler-order (level 6)
   version of the LV count, with embedding data at 2 and 3 — a genuine derivation, not a filter on x.
+
+### R3 (agent B): void as a length computation; Frobenius criterion instead
+z and the pole w lie in different residue discs for all p >= 7 (v_p(z) >= 0, w = {x = infinity}), so no intersection
+at p. Lemma lem:frobcrit: if L - c phi*L = R on the canonical disc (phi: W -> W^p), then
+sum_{cond p} L(zeta) = ((p-1)c/(1-c) - 1) R(1) + p (U R)(1); for c = 1/p: = p (U R)(1), so v_p(log_p Y) >= 2 iff
+(U R)(1) == 0 mod p. Weight 2: c = 1/p, R = Dwork Fermat-quotient function, (UR)(1) generic => v = 1. Weight 4 needs the
+constant c for the weight-0 component (Tate residue, eigenvalue p) and (UR)(1) == 0 — open.  R1 handed to agent A
+(COORDINATION.md task).
