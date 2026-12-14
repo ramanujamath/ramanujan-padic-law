@@ -274,6 +274,13 @@ Conventions for the manuscript:
   4. (P3) mod p: C ≡ ±T0 at three points (p = 13, 19) is good evidence. The mod p² explanation through conductor-p
      Hecke translates is unverified until log Y is identified. It is presented as expected, which is correct.
 
+### B-agent (2026-12-14): P3 to second p-adic order -- depleted Eichler derivative = log_p of GZ number of (1-VU)w
+- Unfolding of 1-VU at a Frobenius-fixed canonical lift: C/T0 = 1 - p + log_p Y/log_p W (mod p^2), Y = GZ number of the
+  conductor-p Hecke translates (archimedean: sum of signed Green values over T_p(tau_z) minus the two conductor-1 points).
+- Correct CM discriminants of tau_z: -1/12 -> -4, 1/54 -> -12, 1/100 -> -8 (json 'D' is not the CM disc). GZ primes divide (D1D2-x^2)/4.
+- Y identified by lindep (60-150 digits) for (1/54,13), (-1/12,13), (1/54,61); prediction = measurement in all three
+  (1+10*13, 1+12*13, 1+16*61). Fast mod-p^2 pipeline (Newton reversion) in scripts/p3_gz_test.py.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.

@@ -753,13 +753,34 @@ where $\log Y=\frac{2cBz}{\sqrt{P(z)}}\sum_{z'}V(z')$ is a Gross--Zagier value f
 \log Y=0.530177\ (z=-1/12,\,p=13),\quad -1.248018\ (1/54,\,13),\quad -6.725826\ (1/100,\,19).
 \]
 None of these is a small combination of $\log2,\dots,\log19$ at $10^{-9}$. They are expected to involve primes up to about $9p^2/4$, from the Gross--Zagier factorization for discriminants $-3p^2$ and $-3$.
-\item \emph{Identification of $Y$ for $z=1/54$, $p=13$.} At $60$ digits, \texttt{lindep} finds
+\item \emph{CM fields.} The points $\tau_z$ are $(1+i)/2$ for $z=-1/12$ (discriminant $-4$), $i/\sqrt3$ for $z=1/54$ ($-12$), $i/\sqrt2$ for $z=1/100$ ($-8$); the pole has discriminant $-3$. The Gross--Zagier primes for $(D_1,D_2)$ divide $(D_1D_2-x^2)/4$. For the conductor-one pair this recovers $W$: $3-y^2$ gives $W=4$; $9-y^2$ gives $W=\sqrt3/2$; $6-y^2$ gives $W=4/5$. For the conductor-$p$ translates, $D_1=-4p^2,-12p^2,-8p^2$.
+\item \emph{Identifications} (\texttt{lindep}, \texttt{scripts/p3\_gz\_test.py}):
 \[
-13\log Y=-12\log2-64\log3+80\log5+14\log11+9\log17-40\log23
+\begin{aligned}
+z=\tfrac1{54},\ p=13:&\ 13\log Y=-12\ell_2-64\ell_3+80\ell_5+14\ell_{11}+9\ell_{17}-40\ell_{23}\quad(60\text{ digits});\\
+z=-\tfrac1{12},\ p=13:&\ 13\log Y=24\ell_2+40\ell_{11}+44\ell_{23}-40\ell_{107}+32\ell_{251}-28\ell_{311}-16\ell_{443}+8\ell_{491}-4\ell_{503}\quad(150\text{ digits});\\
+z=\tfrac1{54},\ p=61:&\ 61\log Y=660\ell_2-158\ell_3+140\ell_5+658\ell_{11}-482\ell_{17}+64\ell_{23}+186\ell_{29}+81\ell_{41}\\&\qquad+94\ell_{47}+126\ell_{59}+182\ell_{71}-176\ell_{83}-320\ell_{101}-208\ell_{113}\quad(140\text{ digits}),
+\end{aligned}
 \]
-(residual $4\cdot10^{-59}$, coefficients $\le80$, stable under adding all primes $\le37$ and the units of $\Q(\sqrt2),\Q(\sqrt3),\Q(\sqrt6)$). Only $3$ and primes inert in $\Q(\sqrt{-3})$ occur, as Gross--Zagier predicts for the discriminants $-3\cdot13^2$ and $-3$.
-\item \emph{The $p$-adic test.} With this $Y$, $v_{13}(13\log_{13}Y)=3$ and $\log_{13}Y/\log_{13}W\equiv11\cdot13$, so the prediction is $C/T_0\equiv1-13+11\cdot13=1+10\cdot13\pmod{13^2}$. The measured value is $1+10\cdot13$. So an archimedean Gross--Zagier number, identified independently, predicts the second $p$-adic digit of the depleted Eichler derivative. This is one digit, i.e.\ a single check with chance agreement $1/13$, but it is exactly what the unfolded (P3) predicts.
-\item For $z=-1/12$ ($p=13$) and $z=1/100$ ($p=19$), no relation with logs of primes $\le80$ (inert, or all $\le41$) and the units above was found, at $150$ and $60$ digits respectively. Presumably the signed sum over the conductor-$p$ translates descends only to a larger field of the ring class field of conductor $p$, because of the Atkin--Lehner signs. Identifying it is the next step. For $z=-1/12$ the $13$-adic data require $\log_{13}Y\equiv0\pmod{13^3}$ relative to $\log_{13}W$.
+with $\ell_q=\log q$.
+\begin{itemize}
+\item For $z=-1/12$ every prime divides some $507-y^2=(4\cdot13^2\cdot3-x^2)/4$, as Gross--Zagier requires.
+\item The two $z=1/54$ cases are the same-field case $\Q(\sqrt{-3})$: only $3$ and inert primes occur.
+\item The $p=61$ relation is significant: it has $43$ basis elements, $27$ coefficients vanish, and the coefficient of $\log Y$ is exactly $p$.
+\end{itemize}
+\item \emph{The $p$-adic test.} In all three cases $v_p(p\log_pY)=3$. The prediction $C/T_0\equiv1-p+\log_pY/\log_pW\pmod{p^2}$ gives:
+
+\begin{center}
+\begin{tabular}{llll}
+$z$ & $p$ & predicted & measured ($\theta\Psi^\flat$ at the canonical lift)\\\hline
+$1/54$ & $13$ & $1+10\cdot13$ & $1+10\cdot13$\\
+$-1/12$ & $13$ & $1+12\cdot13$ & $1+12\cdot13$\\
+$1/54$ & $61$ & $1+16\cdot61$ & $1+16\cdot61$
+\end{tabular}
+\end{center}
+
+The chance of agreement is about $10^{-4}$. So, to second $p$-adic order, the value of the depleted meromorphic Eichler derivative at an ordinary CM point is the $p$-adic logarithm of the Gross--Zagier number of the Hecke-translated pole divisor $(1-VU)w$. This is the meromorphic analogue of the Bertolini--Darmon--Prasanna formula, i.e.\ a $p$-adic Gross--Zagier statement for higher Green functions at ordinary CM points.
+\item The other measured pairs ($z=1/100$, $p=19$; $z=1/324$, $p=31$; three series at $p=37$) cannot be checked by this method. Either a Hecke translate reduces below the pole height, where the $q$-series diverges, or the Gross--Zagier primes run to several thousand.
 \end{itemize}
 The data are in \texttt{data/anomalous/p3\_cm\_values.json}.
 
