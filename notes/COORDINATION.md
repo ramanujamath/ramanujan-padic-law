@@ -227,6 +227,11 @@ Conventions for the manuscript:
   AL-signed G^ε(τ_z, τ_pole) = Σ ε_Q G_2^{Γ0(N)}(τ_z, W_Q τ_pole) equals −3V ((10,3,9)), −2√2 V (L8), −3√2 V ((17,6,72)).
   For 6A and L5 (imaginary k) G^ε vanishes identically (|G^ε| < 1e-6 at five points) while V ≠ 0: the real twin of
   Im_k log W is 0 for imaginary k, consistent; the p-adic anomaly there comes from a piece invisible at the real place.
+  → (B) Why G^ε vanishes for 6A: W2 p1 ≡ p1, W3 p1 ≡ W6 p1 ≡ p2 = 1 − p̄1 (mod Γ0(6)), so with signs (+,−,−)
+  G^ε(τ,p1) = 2(G_2(τ,p1) − G_2(τ,1−p̄1)), anti-invariant under τ → −τ̄; all series points have Re τ_z ∈ {0, 1/2}. This is
+  the real-place shadow of Im_k with k imaginary. The even combination has signature (+,+,+) = that of 6.4.a.a and is not
+  log|W| (ratios −0.325, −0.209). V for 6A/L5 is neither combination; open. Also: V − (−G/κ) is not a multiple of the
+  AL-signed Eisenstein series E(τ,2) for 6A (ratios vary).
 
 ## Log
 
