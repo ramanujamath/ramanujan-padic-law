@@ -156,3 +156,15 @@ Data: v = 3,3,4,3 at (1/54,7),(1/54,13),(-1/12,13),(1/54,61); conductor-one W ha
 Lemma lem:tame: norms from the conductor-p ring class field (tame, totally ramified at p) only give v >= 1 —
 explains weight 2; the weight-4 extra p must come from the shape of the GZ numbers. Routes: (R1) GKZ sum over x split
 mod p (odd weight); (R2) Shnidman conductor-tower limit + Hecke recursion; (R3) Gross-Keating lengths at quasi-canonical lifts.
+
+### R1, first attempt: recovering the level-6 GZ factorization of R_p (negative result)
+Data: R_p for (1/54,7), (1/54,13), (-1/12,13), (1/54,61); arguments n_y = p^2|D_z D_w|/4 - y^2 (= 441-y^2, 1521-y^2, 507-y^2, 33489-y^2).
+(a) Free integer weights c_y with prod n_y^{c_y} = R_p: solution space has dimension 8 (p=7) and 18 (p=13); not identifiable.
+(b) GZ ansatz log R = lambda * sum_{|y|<M} y chi(y mod m) log F_eps(n_y), F_eps(n) = prod_{d|n} d^{eps(n/d)}, chi periodic
+    (m = 6, 12, 24), eps in {raw n, 1, chi_-3, chi_-4, chi_12, chi_-8, chi_8, chi_-24}, fitted jointly over the 4 cases:
+    only the trivial solutions (even chi, which cancel under y -> -y, with lambda = 0).
+=> The level-6, Atkin-Lehner-signed factorization is not a single symmetric y-sum with periodic weights. Next: derive it
+   from Li (arXiv:1812.08523, Thm 4.3) / Bruinier-Ehlen-Yang (Invent. 225 (2021)) for the lattice of Gamma_0(6)^+ with the
+   non-fundamental discriminant -3p^2 (sum over the AL classes Q | 6 with their own D-pairs and congruence classes of x),
+   or compute the per-prime local multiplicities at each l directly (quaternion embedding counts) and fit only the
+   l-independent weights.
