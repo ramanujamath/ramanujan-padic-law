@@ -191,6 +191,18 @@ Conventions for the manuscript:
   rational W. Leg(32,12,256): no cusp forms (level ≤ 4). Leg(54,21,729): I assumed level 3 (S_4(Γ0(3)) = 0); if its
   group is level 6 or 12, its series with D_z = −3, −51, −123, −267 would be exceptions too. So the obstruction is not an
   obstruction for the generic case; what remains is the AL-fixed-point cases (10,3,9) at −1/12 and 1/54.
+  → (B, 2026-12-14, refinement; scripts/g3_levels.py) Levels and Atkin–Lehner signs of F (exact: F ∈ M_2(Γ0(N))):
+  6A 6 (W2 +, W3 −, W6 −), (10,3,9) 6 (W2 −, W3 +, W6 −), L5 5 (−), L8 8 (−), (17,6,72) 12 (W3 −, W4 +, W12 −),
+  L9 36 (all +), Leg32 2 (−). F|W_Q = ±F for every Q, so x is invariant under all of Γ0(N)+, and the relevant cusp
+  forms are the AL-invariant vectors of S_4(Γ0(N)), oldforms included. Leg(54,21,729): F is NOT in M_2(Γ0(N)) for
+  N < 600 (several characters); its q-coefficients grow like 6^n, so the Leg54 entries of my earlier note are unreliable.
+  Corrections to the earlier note: (i) the criterion is the root number of f⊗χ_D, not "Heegner": e.g. f6⊗χ_−163 has
+  root number −1 though −163 is not a square mod 24; (ii) at level 12 the relevant form is the AL-invariant oldform from
+  6.4.a.a (12.4.a.a has W3 = W4 = −1), at level 36 the AL-invariant forms come from 9.4.a.a and 6.4.a.a (36.4.a.a has
+  W4 = W9 = −1). With f6-oldforms counted for L9 (pole fundamental disc −4, f6⊗χ_−4 root +1), L9 at −1/54 (D_z −4)
+  and −1/243 (D_z −7) join the exceptions. Exception list now: (10,3,9) −1/12, 1/54; L9 −1/54, −1/243. All four have
+  RATIONAL W (4, 2^−1·3^{1/2}, 2, 3^2); base rate of rational W among C-family series ≈ 30/65. (iii) Non-fundamental
+  discriminants (e.g. L9 at 1/640332: D_z = −163·144) carry Hecke multipliers on c(|D|) which I have not included.
 
 ## Log
 
