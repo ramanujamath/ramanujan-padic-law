@@ -249,6 +249,16 @@ Conventions for the manuscript:
 - Consequence: thm:alldigits (defect rho_p has no terms in degrees >= 2p) is unconditional for those families/ranges.
 - Open: the two Glaisher-type congruences A_p = beta_p, B_p = 0 for all p in the four geometric-weight families.
 
+### B-agent (2026-12-14, branch l1-geometric-families): (L1) proved for all p for Leg32
+- New draft subsection "Explicit A_p, B_p, and a proof for Leg32" after Cor cor:L1 (anomalous_series_draft.tex).
+- Lemma lem:L1AB: closed forms A_p = sum K_r(phi_r - g_r/r - H_{r-1} g_r), B_p = lam^2 q^2/2 + sum K_r(psi_r - lam phi_r
+  + lam g_r/r + lam q g_r) mod p; then A_p = beta_p, B_p = 0 give (L1) for all m with no rank condition.
+- Lemma lem:cheb (Chebyshev / constant-term proof): sum_r (-n)_r(n)_r/(2r)! C(e+2r,r) = (-1)^n C(e,n)/2.
+  Derivative at e=0 gives Lemma lem:legharm(ii): sum_r t(n,r)(H_{2r}-H_r)/r = -H_n^(2), t = (-1)^r C(n,r)C(n+r,r).
+- Theorem thm:L1leg32: (L0)+(L1) for Leg32 for every p>=5 (n = (p-1)/2, Lehmer's H_N congruence, C(2r,r)^2/16^r = t mod p^2).
+- Still open for all p: Leg54 (one-carry terms, asymmetric +-p/3 shifts), L9 (also psi != 0), (17,6,72) (Franel, no product
+  formula). Checks: scripts/l1_geometric_proof.py. Not claimed by anyone; agent-A's prop:asd work untouched.
+
 ### B-agent (2026-12-14): P3 literature + first p-adic CM evaluation of the depleted Eichler integral
 - Framework: Brown-Fonseca arXiv:2508.04844 (motive M_{z,w}, Gross-Zagier extension Q(-m) -> GZ -> Q(-m-1), single-valued
   period = G_{m+1}(z,w)); our case m=1 with w = pole of x. (P3) = crystalline realization; BDP avatar theta Psi^flat at canonical lift.
@@ -401,3 +411,4 @@ or Proposition prop:equivG3 without flagging it here.
 - 2026-12-12 agent-B: exposition review of Part II and the front matter, with expansions and textbook citations (see Results).
 - 2026-12-12 agent-B: pinpoint-citation pass and Part I polish.
 - 2026-12-12 agent-B: cited-inputs pass on Remark 13.14 (BDGRY normalization, Zickert, DK hypotheses, new Lemma l1:DKZp, NSgen reproved).
+- 2026-12-14 agent-B: (L1) for Leg32 proved for all p (thm:L1leg32); explicit A_p, B_p (lem:L1AB). Branch l1-geometric-families, draft PR (push to main was not available from this session).
