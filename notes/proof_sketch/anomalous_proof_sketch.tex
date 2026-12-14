@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 7). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 8). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -518,6 +518,17 @@ The anomaly is the difference, modulo $p^3$, between the $x$-truncation $F_{{\rm
 \end{enumerate}
 
 \paragraph{Updated status of the plan.} (G1) and (G2, split) reduce to Beukers' theorems plus verification of assumption~(II) for the good families. (G2, inert) is the twisted law, observed on all $107$ primes tested and to be proved by the involution. (G3) is the remaining genuinely new step. It is a mod $p^3$ refinement of Beukers' Remark~1.14 for Hadamard products: compute the $p^2$ defect of $F_{{\rm C},p}(x)$ against $\sqrt{Q(w)/Q(w^\sigma)}F_{{\rm good},p}(w)$, and evaluate it at the CM point through the Atkin--Lehner number $\mu$.
+
+\subsection{Which primes $W$ sees, and the CM point of 6A at $1/96$ (sixth pass)}
+
+\paragraph{A sharper form of Conjecture~\ref{conj:A}.} For $W$ in a quadratic field $k$, call a prime $\ell$ \emph{unbalanced} if $\ell$ splits in $k$ as $\mathfrak p\bar{\mathfrak p}$ and $v_{\mathfrak p}(W)\ne v_{\bar{\mathfrak p}}(W)$. Only unbalanced primes and units contribute to $\Imk\log_pW$, since a rational factor or a balanced pair contributes nothing. For all $46$ quadratic-$W$ series, the unbalanced primes are among the primes dividing the \emph{denominator of $z$}, with no exception. When there are none, $W$ is a unit; this happens for $8$ series, all with real $k$. Examples: 6A at $1/96$ has $\{3\}$; 6A at $-1/1123600$ has $\{5,53\}$; $(10,3,9)$ at $-1/1123596$ has $\{2,23\}$; Leg$(54,21,729)$ at $1/27000108$ has $\{2,53\}$. So in Conjecture~\ref{conj:A} one may take $S=\{\ell\mid\mathrm{den}(z)\}$ for the non-unit part. Ideal factorizations supported on such primes, and unbalanced, are typical of CM values of modular units, as for Gauss and Jacobi sums. This supports the Atkin--Lehner and modular-unit picture of the previous subsection.
+
+\paragraph{The CM point of 6A at $1/96$.} From the mirror map of the $x$-family, $q_0=q(1/96)=0.011761980\ldots$ and $\tau_0=\log q_0/2\pi i=i/\sqrt2$, so $D=-8$. The eta quotients there are
+\[
+2^{12}\Bigl(\frac{\eta(2\tau_0)}{\eta(\tau_0)}\Bigr)^{24}=64,\qquad
+3^{12}\Bigl(\frac{\eta(3\tau_0)}{\eta(\tau_0)}\Bigr)^{24}=49+20\sqrt6=w_0^{-1},
+\]
+identified to $60$ digits. So the Apéry point $w_0$ of Theorem~\ref{thm:pullbacks} is itself a CM value of an eta quotient. These values are real and lie in $\Q(\sqrt6)$, and twisted fits with $\Q(\sqrt6)$ or $\Q(\sqrt{-3})$ data do not reproduce $X_p=-\operatorname{Im}\log_p(1+\sqrt{-2})$. So the CM-field number $1+\sqrt{-2}$, a generator of a prime above $3\mid96$, enters through the Galois action on these CM values (Shimura reciprocity: the Frobenius at $p$ acts through the class of $\mathfrak p$ and its position relative to $\mathfrak p_3$). This is the mechanism to be made precise in (G3).
 
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
