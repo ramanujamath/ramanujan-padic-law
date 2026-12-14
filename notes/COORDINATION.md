@@ -223,6 +223,10 @@ Conventions for the manuscript:
   → (B) Exact normalization found: X_∞(z) := 2cBz·V/√(1−4az+16cz²) = Im_k log W with NO rational factor, for all 34 series
   (Im_k log α = (log|α| − log|α'|)/(2√m)). This is the archimedean twin of the p-adic formula χX_p ≈ 4cεBz/√P·(θ^{-2}xh)^♭.
   Imaginary-k families (6A, L5): arg(α)/√|m| does not match; logs, π, L(2,χ), Bloch–Wigner values also tested negative.
+  → (B) Identification with the genuine higher Green function (scripts/g3_green_lattice.py, lattice sum, ~1e-6): the
+  AL-signed G^ε(τ_z, τ_pole) = Σ ε_Q G_2^{Γ0(N)}(τ_z, W_Q τ_pole) equals −3V ((10,3,9)), −2√2 V (L8), −3√2 V ((17,6,72)).
+  For 6A and L5 (imaginary k) G^ε vanishes identically (|G^ε| < 1e-6 at five points) while V ≠ 0: the real twin of
+  Im_k log W is 0 for imaginary k, consistent; the p-adic anomaly there comes from a piece invisible at the real place.
 
 ## Log
 

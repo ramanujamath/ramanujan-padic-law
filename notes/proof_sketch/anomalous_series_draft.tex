@@ -470,7 +470,15 @@ No rational factor remains. Examples (\texttt{scripts/g3\_archimedean\_green.py}
 
 So the $p$-adic Conjecture~\ref{conj:A} has an exact real twin. The same expression, a regularized higher-Green-type value at the CM point scaled by $2cBz/\sqrt{P(z)}$, equals $\operatorname{Im}_k\log W$ with the same $W$, the $p$-adic logarithm on one side and the real one on the other. This is the shape of a Gross--Zagier formula with a $p$-adic counterpart. The real identity is itself a precise conjecture, accessible to the methods of Gross--Zagier and Mellit/Li, and it would explain the $p$-adic one through (G3).
 
-For 6A and L5 the field $k$ is imaginary. The real analogue of $\operatorname{Im}_k\log$, namely $\arg(\alpha)/\sqrt{|m|}$, does \emph{not} match $X_\infty$, so for these families the archimedean counterpart is still open.
+\emph{Identification with the higher Green function.} Let $G_2^{\Gamma_0(N)}(\tau,\tau')=\sum_{\gamma}Q_1(\cosh d(\tau,\gamma\tau'))$, with $Q_1(t)=\frac t2\log\frac{t+1}{t-1}-1$, and let $G^\varepsilon(\tau,\tau')=\sum_{Q}\varepsilon_QG_2(\tau,W_Q\tau')$ be the sum with the Atkin--Lehner signs of $g$. A direct lattice summation, Richardson-extrapolated to about $10^{-6}$ (\texttt{scripts/g3\_green\_lattice.py}), gives:
+\begin{itemize}
+\item $G^\varepsilon(\tau_z,\tau_{\rm pole})=-3V$ for $(10,3,9)$ (at $1/100$, $1/324$, $-1/108$);
+\item $G^\varepsilon(\tau_z,\tau_{\rm pole})=-2\sqrt2\,V$ for L8 (at $1/64$);
+\item $G^\varepsilon(\tau_z,\tau_{\rm pole})=-3\sqrt2\,V$ for $(17,6,72)$ (at $1/81$).
+\end{itemize}
+So $V$ is the signed higher Green function of Gross--Zagier, up to a constant depending only on the family, and Observation~\ref{obs:arch} becomes the Gross--Zagier-type formula $G^\varepsilon(\tau_z,\tau_{\rm pole})=-\kappa_N\,\frac{\sqrt{P(z)}}{2cBz}\operatorname{Im}_k\log W$ with $\kappa_6=3$, $\kappa_8=2\sqrt2$, $\kappa_{12}=3\sqrt2$.
+
+\emph{Imaginary $k$.} For 6A (at $1/96$, $1/320$, $1/896$, $-1/49$) and L5 (at $1/72$) the signed Green function \emph{vanishes}: $|G^\varepsilon|<10^{-6}$. This is what the real place predicts. For $W$ in an imaginary quadratic field, $\log|\alpha|-\log|\alpha'|=0$, so the real twin of $\operatorname{Im}_k\log W$ is $0$. For these families $V$ itself is non-zero, so $V$ is not the Green function there, and the $p$-adic anomaly must come from a piece that is invisible at the real place. Plausibly this is an odd (derivative) Green function, since $G^\varepsilon$ vanishes by the symmetry of the pole under an involution with sign $-1$. These families show the $p$-adic/real dichotomy one expects: at a prime $p$ split in $k$, $\operatorname{Im}_k\log_p$ is non-zero, while at the real place it is zero.
 
 \subsubsection*{The cusp-form obstruction}
 \emph{Levels.} The weight-two form $F(q)$ lies in $M_2(\Gamma_0(N))$, found by exact linear algebra on $180$ coefficients, for the following $N$:
