@@ -64,3 +64,13 @@ Same mechanism as archimedean GZ/GKZ, with Nekovář's p-adic height in place of
 * (H5) Local heights at ℓ ≠ p: i_ℓ log_p ℓ with the same intersection numbers i_ℓ as at the real place.
 ⇒ L_p(ζ) = −Σ i_ℓ log_p ℓ = log_p Y: the archimedean lindep relation, with log → log_p, predicts the p-adic value —
 exactly what the numerics show. log_p p = 0 (cyclotomic choice) — no log p ever appears in the data.
+
+### H3 refined (2026-12-14)
+* (H3a) ζ ↦ h_p(Δ_ζ, Δ_w) = θF_w(ζ), F_w Coleman primitive (weight −2) of the Green form g_w (residue = class of Δ_w,
+  holomorphic part in the unit-root subspace); θ = Katz operator (unit-root splitting). (1−VU)F_w has the q-expansion of Ψ^♭.
+* (H3b) Unfolding only evaluates at the canonical lift z and at the p−1 conductor-p points, which are quasi-canonical lifts:
+  Serre–Tate coordinates are p-power roots of unity (ordinary CM ⇔ torsion Serre–Tate coordinate), so the unit-root and
+  CM splittings agree there (difference ∝ log of the Serre–Tate coordinate = 0). Explains why only GZ numbers appear.
+* (H3c) Splitting / Eisenstein-part ambiguities change h_p by a multiple of the AJ class, which vanishes by (H4).
+* Shnidman (arXiv:1407.0785) §8: local heights at p vanish only in the limit along the ring class tower (Thm 41);
+  Prop. 34: Σ_{v|p}⟨x, T_m x⟩_v for p|m are Fourier coefficients of a p-adic modular form; corrects Nekovář II.5.
