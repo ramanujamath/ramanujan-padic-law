@@ -325,7 +325,52 @@ First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $
 Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
 \end{proof}
 
-The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$; that $\rho_p$ vanishes in degrees $\ge2p$ remains numerical. Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$, and in all degrees modulo the Lucas-type hypotheses of Theorem~\ref{thm:alldigits}. Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
+
+\begin{theorem}[all digits]\label{thm:alldigits}
+Let $p\ge5$ with $p\nmid c$. Assume:
+\begin{enumerate}
+\item[\textup{(L0)}] $u_p\equiv u_1\pmod{p^2}$;
+\item[\textup{(L1)}] $u_{mp}\equiv u_m+m^2(u_p-u_1)\,u_{m-1}\pmod{p^3}$ for all $m\ge1$.
+\end{enumerate}
+Put $\alpha_p=2(u_p-u_1)/p^2$ and $R_k=\alpha_pv_k-4c\,\varepsilon_ps_k$. Then for all $m\ge1$ and $0\le k<p$,
+\[
+v_{mp+k}\equiv v_m\,r_k(mp)+p^2\,m(2m-1)\,R_k\,v_{m-1}\pmod{p^3}.
+\]
+Equivalently,
+\[
+F_0(x)\equiv\sum_{j=0}^2\bigl(G_j(x)+c_jp^2x^pR(x)\bigr)\,(\theta^jF_0)(x^p)\pmod{p^3},\qquad (c_0,c_1,c_2)=(1,3,2).
+\]
+So the defect $\rho_p=x^pR$ of Observation~\ref{obs:dichotomy} has no terms in degrees $\ge2p$.
+\end{theorem}
+\begin{proof}
+Shifting the third-order recurrence by $mp$ gives exactly
+\[
+v_{mp+k}=v_{mp}\,r_k(mp)+v_{mp-1}\,\sigma_k(mp),
+\]
+where $\sigma(mp)$ is the solution with $\sigma_{-1}=1$, $\sigma_0=0$.
+
+\emph{The $\sigma$-term.} We have $(mp+1)^3\sigma_1=-4c\,mp(4m^2p^2-1)$, so $\sigma_1\equiv4cmp\pmod{p^2}$. Reducing the recurrence modulo $p$ then gives $\sigma_k\equiv4cmp\,s_k\pmod{p^2}$.
+
+\emph{The $v_{mp}$-term.} By Jacobsthal--Kazandzidis, $\binom{2mp}{mp}\equiv\binom{2m}m\pmod{p^3}$. Together with (L1) and $\binom{2m}m=\frac{2(2m-1)}m\binom{2m-2}{m-1}$ this gives
+\[
+v_{mp}\equiv v_m+p^2\alpha_p\,m(2m-1)\,v_{m-1}\pmod{p^3}.
+\]
+Since $r_k(mp)\equiv v_k\pmod p$, the term $v_{mp}r_k(mp)$ contributes $v_mr_k(mp)+p^2\alpha_pm(2m-1)v_{m-1}v_k$.
+
+\emph{The claim $v_{mp-1}\equiv-\varepsilon_p\,p\,(2m-1)\,v_{m-1}\pmod{p^2}$} is proved by induction on $m$.
+\begin{itemize}
+\item For $m=1$ it is the computation in Proposition~\ref{prop:defect}.
+\item For $m\ge2$, the statement for $m-1$ at $k=p-1$ gives $v_{mp-1}\equiv v_{m-1}r_{p-1}((m-1)p)\pmod{p^2}$. In $r_{p-1}(v)$ exactly one factor is not a $p$-adic unit, namely $2(2(j+v)-1)$ with $2j-1=p$. So $r_{p-1}(v)=(p+2v)Q(v)$ with $Q$ having $p$-integral coefficients, and $pQ(0)=v_{p-1}\equiv-\varepsilon_pp$. Hence $r_{p-1}((m-1)p)=(2m-1)p\,Q((m-1)p)\equiv-\varepsilon_p(2m-1)p\pmod{p^2}$.
+\end{itemize}
+Multiplying, $v_{mp-1}\sigma_k\equiv-4c\varepsilon_p\,p^2m(2m-1)v_{m-1}s_k\pmod{p^3}$.
+
+Adding the two contributions gives the congruence. The power-series form is the same congruence read coefficient by coefficient: the coefficient of $x^{mp+k}$ on the right is $\sum_jp^jm^jF_j[k]\,v_m+p^2R_k\sum_jc_j(m-1)^jv_{m-1}$, and $\sum_jc_j(m-1)^j=m(2m-1)$.
+\end{proof}
+
+\begin{remark}[the hypotheses]
+The theorem rests entirely on (L0) and (L1), which concern only the second-order Zagier sequence $u$. Both hold for all nine triples, all primes $5\le p<60$ with $p\nmid c$, and $m\le7$: $945$ of $945$ checks (\texttt{scripts/lucas\_dwork\_cfamily.py}). The same script checks the conclusion directly, $2205$ of $2205$. When $u_p\equiv u_1\pmod{p^3}$, which happens for the Franel numbers (6A) and the Ap\'ery numbers of $\zeta(2)$ (L5), (L1) becomes the Coster-type supercongruence $u_{mp}\equiv u_m\pmod{p^3}$. In general (L1) is a new Lucas-type supercongruence with an explicit correction term $m^2(u_p-u_1)u_{m-1}$.
+\end{remark}
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
 Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$ $(m=n-1)$ for $n\ge2$, with $w_0=0$ and $w_1=1$. Then $s_k=\frac12\binom{2k}kw_k$ for $0\le k<p$.
@@ -546,8 +591,9 @@ We describe the route to a proof of (G3), for the C-families with real $k$ first
 \item[(P0)] \emph{The anomaly as a truncated companion.} We have $\chi(p)X_p\equiv2c\,\varepsilon_pz\,((A+B\theta)(2s_p))(z)\pmod p$, with $2s_k=\binom{2k}kw_k$.
 \begin{itemize}
 \item The Frobenius-matrix form in degrees $<2p$ is proved here (Proposition~\ref{prop:defect}, Lemma~\ref{lem:companion}).
-\item The passage from $\rho_p$ to $S_p$ (Observation~\ref{obs:rho}) and the vanishing of $\rho_p$ in degrees $\ge2p$ are numerical.
-\item Both reduce to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with (G1) and (G2). The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ ought to give both at once, and this is the cleanest way to organize (P0). Open.
+\item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) modulo the Lucas-type supercongruence (L1) for the Zagier sequence $u$ ($945$ of $945$ checks).
+\item The passage from $\rho_p$ to $S_p$ (Observation~\ref{obs:rho}) is numerical.
+\item The latter reduces to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with (G1) and (G2). The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ ought to give it, and this is the cleanest way to organize (P0). Open.
 \end{itemize}
 
 \item[(P1)] \emph{Overconvergence.} The form $g=2x\,h$ has weight four and is meromorphic, with poles only at CM points (Observation~\ref{obs:poles}). Coleman's theorem on $\theta^{k-1}$ and $p$-depletion \cite{Col96} then gives the following. The $p$-depleted form $g^\flat$, and its Eichler integral $\Psi^\flat=\theta^{-3}g^\flat$ of weight $-2$, are rigid analytic on the ordinary locus of $X_0(N)$ minus the residue discs of the poles. For $p$ inert in the field of a pole, that pole lies in a supersingular disc and is not removed. Standard, modulo the routine extension from holomorphic to meromorphic forms.
