@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 4). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 5). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -398,6 +398,45 @@ So H1$'$ is the statement that the truncation $P_p$ agrees with this explicit ex
 \item \emph{Transfer matrices.} Write the three-term recurrence as $r_n=T(n+v)\,r_{n-1}$ with $2\times2$ matrices. The Lucas property modulo $p^2$, and its failure modulo $p^3$, come from the block products $\prod_{j=1}^pT(mp+j+pv)$. Computing these modulo $p^3$ should replace Lemma~\texttt{lem:Hp} and prove H1$'$ with an explicit $\rho_p$.
 \item \emph{Comparison with a good coordinate.} The Apéry-like families with $d=0$ (Apéry, Domb, Almkvist--Zudilin, \dots) satisfy the $p^4$ law with no anomaly. Each C-family shares its local system with one of them, related by an algebraic change of coordinate $w=w(x)$; for example 6A and Apéry both have level $6$. Then $\rho_p$ should be the truncation defect of this change of coordinate. At a CM point this produces the algebraic number $W$, which would explain why series with the same $D$ have proportional $p^2$ terms.
 \end{enumerate}
+
+\subsection{H1$'$ and the good families: the anomaly is a pull-back effect (14 December, third pass)}
+
+\paragraph{H1 holds modulo $p^3$ for the families without anomaly.} The same construction for the Almkvist--Zudilin type recurrence $(n+1)^3u_{n+1}=(2n+1)(an^2+an+b)u_n-n(cn^2+d)u_{n-1}$ (\texttt{scripts/h1\_frobenius\_az.py}) gives the following, for $p=7,11,13$.
+\begin{itemize}
+\item Apéry $(17,5,1,0)$, Domb $(10,4,64,0)$ and $(12,4,16,0)$: the first row of $\Phi$ agrees with the truncations modulo $p^3$, as in the hypergeometric case. These are among the families for which the $p^4$ law holds without anomaly, and they have three-term recurrences.
+\item AZ$(14,6,192,-12)$, which is anomalous: the agreement is only modulo $p^2$.
+\end{itemize}
+So, on every family tested, \emph{H1 modulo $p^3$ holds exactly when the series of the family have no anomaly}. Together with Proposition~\ref{prop:rho}, the anomaly is a property of the coordinate in which the truncation is taken, not of the local system.
+
+\paragraph{Each C-family is a pull-back of a good family.} Comparing mirror maps (\texttt{scripts/h1\_pullback\_search.py}, data in \texttt{data/anomalous/pullbacks.json}) gives identities of the form
+\[
+F_{\rm C}\Bigl(\frac{w}{Q(w)}\Bigr)=\sqrt{Q(w)}\;F_{\rm good}(w),\qquad Q\in\Z[w]\text{ quadratic, }Q(0)=1,
+\]
+checked to $26$ terms. When $Q$ is a square the map is rational:
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+C-family & good family & $x(w)$, multiplier\\
+\midrule
+6A & Apéry $(17,5,1,0)$ & $w/(1-w)^2$, \ $1-w$ (checked to $30$ terms)\\
+$(10,3,9)$ & Apéry & $w/(1+w)^2$, \ $1+w$\\
+$(10,3,9)$ & $(7,3,81,0)$ & $-w/(1-9w)^2$, \ $1-9w$\\
+L8 & $(12,4,16,0)$ & $w/(1+4w)^2$, \ $1+4w$\\
+$(17,6,72)$ & Domb $(10,4,64,0)$ & $w/(1+8w)^2$, \ $1+8w$\\
+$(17,6,72)$ & $(7,3,81,0)$ & $w/(1+9w)^2$, \ $1+9w$\\
+Leg$(32,12,256)$ & $(16,8,256,0)$ & $w/(1+16w)^2$, \ $1+16w$\\
+\bottomrule
+\end{tabular}
+\end{center}
+When $Q$ is not a square the multiplier is $\sqrt Q$: L5 from $(11,5,125,0)$ with $Q=1-22w+125w^2$, and L9 from $(9,3,-27,0)$. These identities can be proved by the method of Theorem~\ref{thm:clausen}, comparing the pulled-back operators; that has not been done yet.
+
+\paragraph{Consequence for the proof.} A rational value $z$ of $x$ corresponds to a \emph{quadratic irrational} point $w_0$ of the good family. Its two values are exchanged by the Frobenius at inert primes. For 6A at $z=1/96$, $w_0=49\pm20\sqrt6$, a unit of $\Q(\sqrt6)$ with conjugate $1/w_0$. This suggests the following proof architecture.
+\begin{enumerate}
+\item Prove H1 modulo $p^3$ for the good families. This is plausible because no defect is observed, but it still needs the factorization lemma.
+\item Transport the main paper's CM argument to the \emph{algebraic} point $w_0$ of the good family. Because Frobenius moves $w_0$ to its conjugate, this involves the involution $w\mapsto1/w$ of Apéry's equation and its multiplier.
+\item Compare truncations under the rational map $x=w/Q(w)$. The defect is $\rho_p$.
+\end{enumerate}
+A first test of step~3 alone: for $(10,3,9)$ at $1/100$ (the same $w_0$), $X_p=2q_p(2)-q_p(5)$ is rational and is reproduced trivially. For 6A at $1/96$, $X_p=-\operatorname{Im}\log_p(1+\sqrt{-2})$ is \emph{not} a twisted logarithm of $\Q(\sqrt6)$-data built from $w_0$ and $1-w_0$ (the fit fails). So step~2, the involution, contributes, as expected.
 
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
