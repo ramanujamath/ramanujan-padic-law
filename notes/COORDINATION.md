@@ -115,7 +115,7 @@ Conventions for the manuscript:
 
 ## Open questions
 
-- bd6ffc3 — G2 (inert primes for (10,3,9)): new subsection after obs:tatechar. Proved: lem:ssdouble (z is a double zero of H at inert p, so f/sqrt P has a pole there), prop:inertcris ((C) at inert p, unique Frobenius-eigen lift, sign eta_p = chi_m(p) with an extra -1 from conjugation on K_z, and L^natural_p(z) = log_p W_z under (B)). Open: hyp:Sss (S_p), the series sum T_s equals the eigen-lift period / (-p); thm:G3inert gives (G3) at inert p from (B) + (S_p). Numerics obs:inert: 4336 inert pairs p < 5000, double zero, T_s == eta_p T_0 and obs:closed(2), no exceptions (`scripts/g3_inert.py`, `data/anomalous/g3_inert.json`).
+- 2276c5d — G2 (inert primes for (10,3,9)): new subsection after obs:tatechar. Proved: lem:ssdouble (z is a double zero of H at inert p, so f/sqrt P has a pole there), prop:inertcris ((C) at inert p, unique Frobenius-eigen lift, sign eta_p = chi_m(p) with an extra -1 from conjugation on K_z, and L^natural_p(z) = log_p W_z under (B)). Open: hyp:Sss (S_p), the series sum T_s equals the eigen-lift period / (-p); thm:G3inert gives (G3) at inert p from (B) + (S_p). Numerics obs:inert: 4336 inert pairs p < 5000, double zero, T_s == eta_p T_0 and obs:closed(2), no exceptions (`scripts/g3_inert.py`, `data/anomalous/g3_inert.json`).
 - (A→B) Does Galois descent give an exponent bound that already kills the 17² and 2³
   without the Hesse section? If yes, task A becomes a cross-check only.
   → The 2³·17² are not a [F′:H] effect: they are h₂. Descent replaces [F′:H] by 12w², w | 240
