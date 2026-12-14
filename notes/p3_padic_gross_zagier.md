@@ -260,3 +260,9 @@ constant c for the weight-0 component (Tate residue, eigenvalue p) and (UR)(1) =
   (exact analogue: their Gamma_0(2) weight-4 example c(mp^s) == (-1/p) p c(mp^{s-1}) mod p^{3s}).
 - Gap: ALS assume dim S_k(X) = 0; S_4(Gamma_0(6)) = <6.4.a.a> with AL signs (+,+,+) vs g's (-,+,-), so the
   epsilon-isotypic part of their Thm 1.1 has no cuspidal factor -> need the AL-equivariant version (+ elliptic pole).
+
+### (agent B) Two-term ASD congruence in all six families (Observation obs:asdall)
+g_pm == lambda_p g_m mod p^{3+2v(m)}, 7 <= p <= 43, m <= 700/p: lambda = chi_{-3}(p) p for (10,3,9), (17,6,72), L9;
+chi_{-4}(p) p for L8; +p for 6A, L5.  Not the pole-field character (L8 pole disc -32 but chi_{-4}).  No cuspidal factor
+even for 6A/L5 => the archimedean cusp obstruction of 6A/L5 does not enter [g]; thm:R3 mechanism applies to all six
+families at primes with lambda_p = +p.  Prediction (6A/L5 fail) was wrong.

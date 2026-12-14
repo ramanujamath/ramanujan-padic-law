@@ -1069,7 +1069,17 @@ The minimum valuation is exactly $3s$ for $5\le p\le43$ and $s=1,2,3$ (all $m$ w
 
 The one gap: \cite{ALS25} assume $\dim S_k(X)=0$, whereas $S_4(\Gamma_0(6))=\langle6.4.a.a\rangle$. The Atkin--Lehner involutions are defined over $\Q$ and commute with Frobenius on $H^1_{\rm dR}$. The newform $6.4.a.a$ has signs $(+,+,+)$, while $g$ has $(-,+,-)$ (Lemma~\ref{lem:AJ}). So on the $\varepsilon$-isotypic part the polynomial $P(T)$ of \cite[Thm.~1.1]{ALS25} has no cuspidal factor. Their proof should then give the two-term relation there, provided the elliptic pole (the image of $\frac12+\frac i{2\sqrt3}$) satisfies their good-prime conditions. Checking this extension is the remaining step.
 
-\emph{What remains.} (i) The $\varepsilon$-isotypic version of \cite[Thm.~1.1, Cor.~1.2]{ALS25} for $\Gamma_0(6)$, with an elliptic CM pole, as just described. (ii) For $p\equiv2\pmod3$ the pole is supersingular, and Lemma~\ref{lem:frobcrit} with $c=-1/p$ gives $\sum_\zeta\mathcal L(\zeta)\equiv-2\mathcal L(z)\pmod{p^2}$. The data ($C\equiv T_0$ at all $160$ pairs with $p<200$) then force $\mathcal L(z)\equiv\chi_{-3}(p)\log_pW\pmod{p^2}$, a sign that the chain (H1)--(H5) has to produce at a supersingular pole. (R1) is being pursued separately. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
+\begin{observation}[two-term congruences in all six families]\label{obs:asdall}
+For each C-family, let $g=2F\theta_qx$, computed through the mirror map; it has integral coefficients. Then
+\[
+g_{pm}\equiv\lambda_p\,g_m\pmod{p^{3+2v_p(m)}},\qquad
+\lambda_p=\begin{cases}\chi_{-3}(p)\,p&(10,3,9),\ (17,6,72),\ \text{L9},\\ \chi_{-4}(p)\,p&\text{L8},\\ p&6\text{A},\ \text{L5},\end{cases}
+\]
+for every prime $7\le p\le43$ with $p\nmid c$, and for $m\le700/p$. With any other sign the congruence fails at some such $p$.
+\end{observation}
+Two points stand out. First, the character is not that of the pole's CM field: L8 has a pole of discriminant $-32$ but character $\chi_{-4}$. Second, there is no cuspidal factor even for $6$A and L5. So the cusp-form obstruction seen at the real place for those families does not enter the class of $g$ in $H^1_{\rm dR}$. The mechanism of Theorem~\ref{thm:R3} therefore applies to all six families. At primes with $\lambda_p=+p$, the same proof gives $\sum_\zeta\mathcal L(\zeta)=p^2(\theta Uh)(z)$ at Frobenius-fixed ordinary points.
+
+\emph{What remains.} (i) A proof of the two-term congruences of Observation~\ref{obs:asdall}. This is the isotypic version of \cite[Thm.~1.1, Cor.~1.2]{ALS25} with an identified eigenvalue; for $(10,3,9)$ it also needs the elliptic pole, as described above. (ii) For $p\equiv2\pmod3$ the pole is supersingular, and Lemma~\ref{lem:frobcrit} with $c=-1/p$ gives $\sum_\zeta\mathcal L(\zeta)\equiv-2\mathcal L(z)\pmod{p^2}$. The data ($C\equiv T_0$ at all $160$ pairs with $p<200$) then force $\mathcal L(z)\equiv\chi_{-3}(p)\log_pW\pmod{p^2}$, a sign that the chain (H1)--(H5) has to produce at a supersingular pole. (R1) is being pursued separately. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
 
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[

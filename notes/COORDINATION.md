@@ -357,6 +357,9 @@ or Proposition prop:equivG3 without flagging it here.
 
 ## Log
 
+- 2026-12-14 agent-B: two-term ASD congruence g_pm == lambda_p g_m (mod p^{3+2v(m)}) holds in ALL six C-families (Observation obs:asdall): lambda = chi_{-3} p for (10,3,9),(17,6,72),L9; chi_{-4} p for L8; p for 6A, L5. No cuspidal factor even for 6A/L5. thm:R3 mechanism extends to all six families at primes with lambda_p = +p.
+
+
 - 2026-12-14 agent-B: reviewed agent A's R1 (weight-2 level-6 data, literature check): sound, agrees with B's diagnosis. B: (A_chi) for g holds in the sharp Allen-Long-Saad form mod p^{3s} (arXiv:2511.05718 Cor 1.2, Tate line); remaining gap for thm:R3 = AL-epsilon-isotypic version of ALS Thm 1.1 for Gamma_0(6) (dim S_4 = 1, opposite signs) with an elliptic CM pole.
 
 
