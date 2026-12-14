@@ -438,6 +438,25 @@ This places (G3) in a known framework. A weight-$2k$ meromorphic form with poles
 \end{itemize}
 So Conjecture~\ref{conj:A} for the C-families is plausibly a $p$-adic Gross--Zagier statement for the higher Green function $G_2$. The Eisenstein part of $x\,h$ is covered by Katz's formula; the polar part is the $p$-adic higher Green function. This identification is heuristic. Its precise normalization (which $G_2$, and which level structure) has not been worked out.
 
+\subsubsection*{The archimedean identity}
+The real analogue of (G3) holds, with the \emph{same} $W$.
+
+\emph{Construction.} Let $E_3=\theta_q^{-3}g$ and $E_2=\theta_q^{-2}g$ be the termwise Eichler integrals of $g=2x\,h$. Put $\Phi=E_3-p_0$, where $p_0$ is the Ap\'ery limit $\lim w_n/u_n$ of the family. Then $\Phi$ is a weight $-2$ modular function with the Fricke sign of $g$. For 6A, $(10,3,9)$ and L5 the Fricke relation $N\tau^2\Phi(-1/N\tau)=\varepsilon_N\Phi(\tau)$, imposed near the fixed point $i/\sqrt N$, determines $p_0$, and the value agrees with the Ap\'ery limit to $80$ digits. Let
+\[
+V=\operatorname{Re}\Bigl(E_2(\tau_z)+\frac{\Phi(\tau_z)}{2\pi\,\operatorname{Im}\tau_z}\Bigr)=-(4\pi)^{-1}\bigl(R_{-2}\Phi\bigr)(\tau_z),
+\]
+the value at the CM point of the image of $\Phi$ under the raising operator. By Bol's identity this is the higher-Green-type function whose third derivative is $g$.
+
+\begin{observation}[archimedean G3]\label{obs:arch}
+For every series of $(10,3,9)$ ($13$), L8 ($10$) and $(17,6,72)$ ($11$),
+\[
+V\,\sqrt{|D_zD_{\rm pole}|}\in\Q^\times\cdot\operatorname{Im}_k\log W\quad(\text{times }\sqrt2\text{ for L8 and }(17,6,72)),
+\]
+to about $83$ digits. Here $W$ is the datum of Conjecture~\ref{conj:A}, taken from the $p$-adic fits; $\operatorname{Im}_k\log W=\log W$ when $W\in\Q$, and $\operatorname{Im}_k\log W=\sum c_j(\log|\alpha_j|-\log|\alpha_j'|)/2$ for $k$ real quadratic. For example, $(10,3,9)$ at $1/100$ gives $V\sqrt6=\frac23\log\frac45$, while $W=2^2\cdot5^{-1}$ (\texttt{scripts/g3\_archimedean\_green.py}).
+\end{observation}
+
+So the $p$-adic number of Conjecture~\ref{conj:A} and the archimedean value of the regularized Green function are logarithms of one and the same algebraic number. This is the pattern of a Gross--Zagier formula with a $p$-adic counterpart, and it supports the reduction of (G3) above. The rational factors (e.g.\ $\frac43,4,64,192,8,-\frac32,\dots$ for $(10,3,9)$) have not been normalized yet. For 6A and L5 the field $k$ is imaginary, $\operatorname{Im}_k\log W$ has no direct real analogue, and the corresponding test is still open.
+
 \subsubsection*{The cusp-form obstruction}
 \emph{Levels.} The weight-two form $F(q)$ lies in $M_2(\Gamma_0(N))$, found by exact linear algebra on $180$ coefficients, for the following $N$:
 \[

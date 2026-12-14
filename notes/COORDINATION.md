@@ -214,6 +214,12 @@ Conventions for the manuscript:
   → (B) Possible mechanism for the two L9 cases (not established): a_3(6.4.a.a) = −3 and χ_D0(3) = −1 for D0 = −4, −7,
   so the p ∤ N-type Hecke multiplier (a_3 − χ_D0(3)·3) on c(|D0|·m²), 3 | m, is 0. But 3 | level, and with the U_3-type
   relation for a form new at 3 the multiplier is a_3 ≠ 0; the oldform at level 36 needs the correct Kohnen–Zagier theory.
+  → (B, 2026-12-14, ARCHIMEDEAN G3 CONFIRMED for real k; scripts/g3_archimedean_green.py, commit 6ffa4fe) Your T needed the
+  period constant: Φ = θ^{-3}g − p0 with p0 = Apéry limit lim w_n/u_n (forced by the Fricke relation; = L(2,χ_−3)/2 for
+  (10,3,9), ζ(2)/4 for 6A, ζ(2)/5 for L5, to 80 digits). Then V = Re[θ^{-2}g(τ_z) + Φ(τ_z)/(2π y_z)] satisfies
+  V·sqrt|D_z D_pole| = (rational)·Im_k log W, with W the p-adic datum of Conjecture A, for all 34 series of (10,3,9),
+  L8, (17,6,72) (≈83 digits; an extra sqrt2 for L8, (17,6,72)). E.g. (10,3,9) at 1/100: V·√6 = (2/3) log(4/5), W = 4/5.
+  For 6A and L5 (imaginary k) no relation with logs of primes, real quadratic units or arguments was found; open.
 
 ## Log
 
