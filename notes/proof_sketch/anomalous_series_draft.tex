@@ -327,6 +327,16 @@ Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$
 \begin{proof}
 Put $\tilde s_n=\frac12\binom{2n}nw_n$. Since $\binom{2n}n=\frac{2(2n-1)}n\binom{2n-2}{n-1}$ and $4c\,m(4m^2-1)\binom{2n-4}{n-2}=2c(2n-1)m^2\binom{2n-2}{n-1}$, dividing the third-order recurrence at $n$ by $2(2n-1)\binom{2n-2}{n-1}$ gives Zagier's recurrence at $n$. So $\tilde s$ satisfies the third-order recurrence for $n\ge2$, and $\tilde s_0=0$, $\tilde s_1=1$. For $k<p$ the leading coefficient $k^3$ is a unit, so $s_k\equiv\tilde s_k$.
 \end{proof}
+
+\begin{example}[the toy triple]\label{ex:toy}
+For $(a,b,c)=(2,1,1)$ we have $u_n=1$, $v_n=\binom{2n}n$, $w_k=H^{(2)}_k$, and $x=t/(1+t)^2$. For every prime $7\le p<140$ and every $t\in\F_p\setminus\{0,\pm1\}$, $2024$ cases in all,
+\[
+\sum_{k<p}\binom{2k}kH^{(2)}_k\,x^k\equiv2\,\frac{1+t}{1-t}\Bigl(\pounds_2\Bigl(\frac t{1+t}\Bigr)-\pounds_2\Bigl(\frac1{1+t}\Bigr)\Bigr)\pmod p,
+\qquad\pounds_2(y)=\sum_{k=1}^{p-1}\frac{y^k}{k^2}
+\]
+(\texttt{scripts/toy\_companion\_dilog.py}). The prefactor $(1+t)/(1-t)=(1-4x)^{-1/2}$ is the period $F(x)$ itself, not its truncation. For the genuine C-families $F$ is not algebraic. A search with coefficients given by truncations $\sum_{n<p}[v^j]r_n\,x^n$ and finite dilogarithms and log-products of $mt$, $m\in\{1,\pm\sqrt c,\lambda_1,\lambda_2\}$, failed for 6A at four primes. So for the genuine families the companion sum is not a finite polylogarithm of $t$ alone. It must be evaluated at the CM point, which is the content of (G3).
+\end{example}
+
 Hence
 \[
 \chi(p)X_p\equiv2c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)\binom{2k}kw_kz^k\pmod p .
