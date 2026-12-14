@@ -1195,7 +1195,7 @@ $\mathcal L(\zeta)=c\,\mathcal L(\zeta^p)+\mathcal R(\zeta)=c\,\mathcal L(1)+\ma
 In weight two, $\mathcal L=\log x$, $c=1/p$ and $\mathcal R=\frac1p\log(x^p/\varphi^*x)$, Dwork's Fermat-quotient function. Generically $(U\mathcal R)(1)\not\equiv0$, which gives the observed $v_p=1$. In weight four one needs (a) the constant $c$ for the weight-zero component of the Coleman primitive of $g$, whose residue lies in the Tate line with eigenvalue $p$ (Lemma~\ref{lem:green}); and (b) the vanishing of $(U\mathcal R)(1)$ modulo $p$. Both points can now be settled for $p\equiv1\pmod3$, modulo one congruence.
 
 \begin{theorem}[(R3): the extra factor of $p$]\label{thm:R3}
-Let $p\equiv1\pmod3$, $p\ge7$, and let $z$ be a Frobenius-fixed ordinary CM point of $(10,3,9)$ (class number one, $p$ split in $K_z$). Let $\mathcal L=\theta^{-2}g$; by Proposition~\ref{prop:Lnorm} its $q$-expansion at $\infty$ is $\sum_ng_nn^{-2}q^n$. Assume the sharp Atkin--Swinnerton-Dyer-type congruence, which holds under Hypothesis~\ref{hyp:ALSeps} by Proposition~\ref{prop:asd}:
+Let $p\equiv1\pmod3$, $p\ge7$, and let $z$ be a Frobenius-fixed ordinary CM point of $(10,3,9)$ (class number one, $p$ split in $K_z$). Let $\mathcal L=\theta^{-2}g$; by Proposition~\ref{prop:Lnorm} its $q$-expansion at $\infty$ is $\sum_ng_nn^{-2}q^n$. The sharp Atkin--Swinnerton-Dyer-type congruence holds by Proposition~\ref{prop:asd}:
 \[
 (\mathrm A^{\rm sh}_\chi)\qquad g(m'p^s)\equiv\chi_{-3}(p)\,p\,g(m'p^{s-1})\pmod{p^{3s}}\qquad(p\nmid m',\ s\ge1).
 \]
@@ -1245,9 +1245,9 @@ Only (e) needs proof. The sign part $V_\varepsilon$ is one-dimensional and is th
 \begin{proposition}[the two-term congruence for $(10,3,9)$]\label{prop:asd}
 For every prime $p\ge5$, $s\ge1$ and $p\nmid m$,
 \[
-g(mp^s)\equiv\chi_{-3}(p)\,p\,g(mp^{s-1})\pmod{p^{3s-2}} .
+g(mp^s)\equiv\chi_{-3}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}} .
 \]
-Under Hypothesis~\ref{hyp:ALSeps} the modulus is $p^{3s}$; in particular $(\mathrm A^{\rm sh}_\chi)$ and $(\mathrm A_\chi)$ hold.
+In particular $(\mathrm A^{\rm sh}_\chi)$ and $(\mathrm A_\chi)$ hold. \cite[Cor.~4.2]{ALS25} alone gives the modulus $p^{3s-2}$.
 \end{proposition}
 \begin{proof}
 Work on $X=X_0(6)$ over $\Q$ with Hauptmodul $t$. The poles of $g$ are $u_\pm:t=\pm\frac13$. These are rational non-elliptic CM points ($\Gamma_0(6)$ has no elliptic points), of pole order $2$, with distinct reductions away from the cusps for $p\ge5$. $g$ vanishes at every cusp (Lemma~\ref{lem:green}). So $g\in S_4(X,\star u)$ and $p\ge5$ is good in the sense of \cite[Def.~1]{ALS25}.
@@ -1256,17 +1256,64 @@ The Atkin--Lehner involutions act on $t$ by $W_3:t\mapsto1/(9t)$, $W_2:t\mapsto(
 
 $\dim V_\varepsilon=1$: the cuspidal part $2\dim S_4(\Gamma_0(6))=2$ comes from $6.4.a.a$, whose signs are $(+,+,+)$, so it contributes nothing. The pole part is $S(u_+)\oplus S(u_-)$ with $S(u)=\mathrm{Sym}^2H^1(E_u)$, permuted by $W_2$, so its $\varepsilon$-part is isomorphic to $S(u_+)^{W_3=+1}$, the Tate line. Hence $F[g]=\mu[g]$ with $\mu=\chi_{-3}(p)p^2$ by Lemma~\ref{lem:ALSbook}(e).
 
-By Lemma~\ref{lem:ALSbook}(d), $p^3g(mp^{s-1})\equiv\chi_{-3}(p)p^2g(mp^s)\pmod{p^{3s+j}}$. Dividing by $p^2$ gives the relation modulo $p^{3s+j-2}$. \cite[Cor.~4.2]{ALS25} gives $j\ge-\mathrm{ord}_p((-\mathrm{ord}_uf-1)!)=0$ unconditionally, which is the first claim. Hypothesis~\ref{hyp:ALSeps} gives $j=2$, which is the second.
+By Lemma~\ref{lem:ALSbook}(d), $p^3g(mp^{s-1})\equiv\chi_{-3}(p)p^2g(mp^s)\pmod{p^{3s+j}}$. Dividing by $p^2$ gives the relation modulo $p^{3s+j-2}$. \cite[Cor.~4.2]{ALS25} gives $j\ge-\mathrm{ord}_p((-\mathrm{ord}_uf-1)!)=0$, hence the modulus $p^{3s-2}$. Proposition~\ref{prop:ALSeps} below gives $j=2$, hence $p^{3s}$.
 \end{proof}
 
 \begin{remark}[correction]\label{rem:asdcorr}
-An earlier version of this proposition took $j=0$ to give the modulus $p^{3s}$. That conflated the ratio $\chi_{-3}(p)p$ of consecutive coefficients with the Frobenius eigenvalue $\chi_{-3}(p)p^2$, which carries an extra $p^2$. The $\Gamma_0(2)$ example of \cite{ALS25} (after Bönisch--Duhr--Maggio) shows the same shape: there $\dim S_4=0$, \cite[Prop.~4.3]{ALS25} gives $j=2$, the stated congruence is modulo $p^{3s+2}$ for $T-(\frac{-1}p)p^2$, and dividing by $p^2$ gives $p^{3s}$. For $\Gamma_0(6)$ one has $\dim S_4=1$, so \cite[Prop.~4.3]{ALS25} does not apply as stated, and the sharp modulus needs the following hypothesis.
+An earlier version of this proposition took $j=0$ to give the modulus $p^{3s}$. That conflated the ratio $\chi_{-3}(p)p$ of consecutive coefficients with the Frobenius eigenvalue $\chi_{-3}(p)p^2$, which carries an extra $p^2$. The $\Gamma_0(2)$ example of \cite{ALS25} (after Bönisch--Duhr--Maggio) shows the same shape: there $\dim S_4=0$, \cite[Prop.~4.3]{ALS25} gives $j=2$, the stated congruence is modulo $p^{3s+2}$ for $T-(\frac{-1}p)p^2$, and dividing by $p^2$ gives $p^{3s}$. For $\Gamma_0(6)$ one has $\dim S_4=1$, so \cite[Prop.~4.3]{ALS25} does not apply as stated. The sharp modulus is proved directly in Proposition~\ref{prop:ALSeps}.
 \end{remark}
 
-\begin{definition}[Hypothesis (ALS$_\varepsilon$)]\label{hyp:ALSeps}
-In the setting of Lemma~\ref{lem:ALSbook}, \cite[Prop.~4.3]{ALS25} holds for the sign part $e_\varepsilon e_{G'}$ of the complex $\Omega_{u,p}$: $j=k+\mathrm{ord}_ug=2$ for classes in $V_\varepsilon$.
-\end{definition}
-\emph{Why it is expected, and why it is not proved here.} \cite[Prop.~4.3]{ALS25} assumes $\dim S_k(X)=0$ so that the cohomology of $\Omega_{u,p}$ consists of residue classes; its rank is $2\dim S_k+(k-1)\#u$ in general. Our sign part has no cuspidal piece, and $e_\varepsilon e_{G'}$ is an integral idempotent commuting with $F$, so the hypothesis of \cite[Prop.~4.3]{ALS25} holds on the summand. But their proof (via their Lemma~4.4, which they say ``goes through almost verbatim'' from the case without poles) does not display the step at which $\dim S_k=0$ is used, and we have not checked that each step survives the projection. \emph{Evidence.} The modulus $p^{3s}$ is attained exactly for $5\le p\le43$ and $s=1,2,3$ (all $m$ with $mp^s<14000$), and the weak form $(\mathrm A_\chi)$ holds at all $17638$ pairs with $5\le p\le500$ (\texttt{scripts/r3\_asd\_congruence.py}). The unconditional modulus $p^{3s-2}$ of Proposition~\ref{prop:asd} is not enough for Theorem~\ref{thm:R3} or for Theorem~\ref{thm:G3all} below: both need $v_p(g_{mp^s}-\chi_{-3}(p)pg_{mp^{s-1}})\ge2s$ at $s=1$.
+\begin{proposition}[the bound $j=2$ for $g$]\label{prop:ALSeps}
+Let $p\ge5$. In the setting of Lemma~\ref{lem:ALSbook}, the class $[g]$ satisfies the conclusion of \cite[Prop.~4.3(3)]{ALS25} with $j=k+\mathrm{ord}_ug=2$:
+\[
+p^3g(mp^{s-1})\equiv\chi_{-3}(p)\,p^2g(mp^s)\pmod{p^{3s+2}}\qquad(p\nmid m,\ s\ge1).
+\]
+Equivalently, $h=\theta^{-3}(g-\chi_{-3}(p)pVg)$ has a $p$-integral $q$-expansion. The proof uses neither $\dim S_4(X)=0$ nor the modified complex $\Omega_{u,p}$; the sign part enters only through the eigenvalue $F[g]=\mu[g]$.
+\end{proposition}
+\begin{proof}
+Work on the fine-level curve $X'$ of Lemma~\ref{lem:ALSbook}(a) over $W=\Z_p[\zeta_{N'}]$, with all objects $G'$-invariant. Let $H$ be the relative de Rham cohomology of the universal generalized elliptic curve (canonical extension at the cusps), with Gauss--Manin connection $\nabla$ and Hodge line $\omega\subset H$. Put $E=\mathrm{Sym}^2H$, with $\mathrm{Fil}^2E=\omega^2$, $\mathrm{Fil}^1E=\omega H$, $\mathrm{Fil}^0E=E$. Let $\Omega^\bullet_u$ be the integral complex of \cite[\S3]{ALS25} with log poles along $\bar u$, the closure of the preimage of $u$; $\bar u$ is \'etale over $W$, because $u_\pm$ are $\Q$-rational and reduce to distinct points away from the cusps for $p\ge5$. Its degree-zero term is $E$, its degree-one term contains $E\otimes\Omega^1_{X'}(\log\bar u)$, and $\nabla(\mathrm{Fil}^i)\subset\mathrm{Fil}^{i-1}\otimes\Omega^1$. We use three standard facts.
+\begin{itemize}
+\item[(F1)] $H^1(X',\Omega^\bullet_u)$ is the log-crystalline cohomology of the reduction. It is computed by the \v{C}ech--de~Rham complex $\check C^\bullet$ of the $p$-adic completions of an affine covering $\{U_i\}$, and the Frobenius $F$ acts on $\check C^\bullet$ by $\Phi\circ\varphi_i^*$ on $U_i$, for Frobenius lifts $\varphi_i$ respecting the log structure, together with homotopy terms $\sum_{n\ge1}\Phi\,\varphi^*\bigl(\frac{\Delta^n}{n!}\nabla_\partial^{\,n-1}(\cdot)\bigr)$, $\Delta\in p\hat{\mathcal O}$, on overlaps and for a change of lift (Faltings \cite{Fal89}; see also \cite{KS16}).
+\item[(F2)] $\Phi(\varphi^*\mathrm{Fil}^iE)\subset p^iE$, because $\Phi(\varphi^*\omega)\subset pH$ for $H^1$ of an elliptic curve; and $\varphi^*\Omega^1(\log)\subset p\,\Omega^1(\log)$ for any Frobenius lift respecting the log structure.
+\item[(F3)] On the Tate curve at a cusp above $\infty$, with the lift $q\mapsto q^p$: $\nabla\omega_{\rm can}=\eta_{\rm can}\,dq/q$, $\nabla\eta_{\rm can}=0$, $\Phi\omega_{\rm can}=p\,\omega_{\rm can}$ and $\Phi\eta_{\rm can}=\eta_{\rm can}$ \cite{Katz76}. This gives $F=p^3V$ on $q$-expansions, as in Lemma~\ref{lem:ALSbook}(d).
+\end{itemize}
+
+\emph{Step 1: $H^1(X',\Omega^\bullet_u)$ is torsion-free.} Its $p$-torsion is a quotient of $H^0(X'_{\F_p},\Omega^\bullet_u\otimes\F_p)$, the horizontal global sections of $E\bmod p$. Let $s$ be one. Its image in $\mathrm{Gr}^0E=\omega^{-2}$ is a global section of a line bundle of negative degree on each component, so it is $0$ and $s\in\mathrm{Fil}^1$. The maps $\mathrm{Gr}^i\to\mathrm{Gr}^{i-1}\otimes\Omega^1(\log\text{cusps})$ induced by $\nabla$ are $i$ times the Kodaira--Spencer isomorphism, hence injective for $i=1,2$ and $p\ge5$. So $\nabla s=0$ forces $s\in\mathrm{Fil}^2$ and then $s=0$. Hence $H^1$ is torsion-free, and $H^0=0$.
+
+\emph{Step 2: an explicit cocycle for $[g]$.} Let $\omega_t=f_0\,\omega_{\rm can}$, an integral section of $\omega$ that is invariant under $\Gamma_0(6)$. Then $g\,\omega_{\rm can}^2\,dq/q=G(t)\,\omega_t^2\,dt$ with
+\[
+G(t)=2(1-9t^2)x'(t)=\frac{2(9t^2-18t+1)(9t^2-2t+1)}{(3t-1)^2(3t+1)^2}.
+\]
+At $u_+$, with $w=t-\frac13$, $G=a/w^2+b/w+c(w)$, where $a=-\frac8{27}$, $b=-\frac89$ and $c$ is regular; at $u_-$ the same holds with $a=\frac{32}{27}$, $b=-\frac{32}9$. All are $p$-integral. Take $U_0=X'\smallsetminus\bar u$ and affine neighbourhoods $U_\pm$ of $\bar u_\pm$ not meeting $\bar u_\mp$ or the cusps. Since
+\[
+\nabla\Bigl(\frac{\omega_t^2}{w}\Bigr)=-\omega_t^2\frac{dw}{w^2}+\frac{2\,\omega_t\nabla\omega_t}{w},
+\]
+the class of $g$ is represented by the cocycle $e$ with components
+\[
+\sigma_0=g\,\omega_{\rm can}^2\frac{dq}{q}\ \text{on }U_0,\qquad
+\sigma_\pm=\Bigl(\frac bw+c\Bigr)\omega_t^2\,dw+\frac{2a\,\omega_t\nabla\omega_t}{w}\ \text{on }U_\pm,\qquad
+\tau_{0\pm}=\frac{a\,\omega_t^2}{w}\ \text{on }U_0\cap U_\pm .
+\]
+All components are integral, by the $q$-expansion principle for $\sigma_0$ ($g$ has integral coefficients and vanishes at the cusps). Moreover $\sigma_0\in\mathrm{Fil}^2\otimes\Omega^1$, $\sigma_\pm\in\mathrm{Fil}^1\otimes\Omega^1(\log\bar u)$ and $\tau_{0\pm}\in\mathrm{Fil}^2$.
+
+\emph{Step 3: $F(e)\in p^2\check C^1$.} Choose the lift on $U_\pm$ with $\varphi^*w=w^p$; it extends to the $p$-adic completion because $U_\pm$ is \'etale over the $w$-line, and it respects $\bar u_\pm$. By (F2), $\Phi\varphi^*$ maps $\mathrm{Fil}^2\otimes\Omega^1$ into $p^3$, $\mathrm{Fil}^1\otimes\Omega^1(\log)$ into $p^2$ and $\mathrm{Fil}^2$ into $p^2$. In a homotopy term applied to $\sigma\in\mathrm{Fil}^i\otimes\Omega^1$ with $i\ge1$, the summand $n$ has valuation at least $v_p(\Delta^n/n!)+\max(0,i+1-n)$, using $\nabla^{n-1}\mathrm{Fil}^i\subset\mathrm{Fil}^{i-n+1}$. This is at least $2$ for $n=1,2$, and for $n\ge3$ because $n-v_p(n!)\ge2$ when $p\ge5$. So every component of $F(e)$ is divisible by $p^2$. Since $\mu=\chi_{-3}(p)p^2$, we get $(F-\mu)e=p^2z$ with $z$ an integral cocycle.
+
+\emph{Step 4: an integral primitive.} $F[g]=\mu[g]$ in $H^1\otimes\Q_p$ (the dimension count in the proof of Proposition~\ref{prop:asd} and Lemma~\ref{lem:ALSbook}(e); this part does not use the present proposition), so $[z]$ is torsion, hence $0$ by Step 1. So $z=d\xi$ with $\xi$ an integral $0$-cochain, and on $U_0$
+\[
+(F_{\varphi_0}-\mu)\sigma_0=\nabla(p^2\xi_0).
+\]
+
+\emph{Step 5: the cusp.} Restrict to the formal disc at a cusp above $\infty$ and pass from $\varphi_0$ to the lift $q\mapsto q^p$. By (F1) this adds $\nabla$ of a homotopy term applied to $\sigma_0\in\mathrm{Fil}^2\otimes\Omega^1$, which is divisible by $p^2$ by the estimate of Step 3. So, by (F3),
+\[
+(p^3Vg-\mu g)\,\omega_{\rm can}^2\frac{dq}q=\nabla\bigl(B\omega_{\rm can}^2+C\omega_{\rm can}\eta_{\rm can}+D\eta_{\rm can}^2\bigr),\qquad B,C,D\in p^2W[[q^{1/N'}]].
+\]
+By (F3) the right side is $\bigl(\theta B\,\omega^2+(2B+\theta C)\,\omega\eta+(C+\theta D)\,\eta^2\bigr)dq/q$. Comparing components gives $C=-\theta D$, $B=\frac12\theta^2D$ and $p^3Vg-\mu g=\frac12\theta^3D$. At $n=mp^s$ this reads $p^3g(mp^{s-1})-\mu\,g(mp^s)=\frac12n^3D_n\in p^{3s+2}\Z_p$.
+\end{proof}
+
+\begin{remark}[relation to {\cite[Prop.~4.3]{ALS25}}]\label{rem:ALSeps}
+The proof shows where the bound $j=k+\mathrm{ord}_uf$ comes from. For a pole of order $m<p$ the correcting terms are $\nabla$ of $\omega^{k-2-r}(\nabla\omega)^r/w^{m-1-r}$, so the log-pole representative lies in $\mathrm{Fil}^{k-1-m}\otimes\Omega^1(\log)$. Frobenius gains $p^{k-1-m}$ from the coefficients and one more $p$ from $\Omega^1$, which gives $j=k-m=k+\mathrm{ord}_uf$. The hypothesis $\dim S_k(X)=0$ is not used. Its role is played by the eigenvalue relation $F[g]=\mu[g]$, i.e.\ by the fact that $[g]$ lies in the sign part $V_\varepsilon$, which has no cuspidal component. This replaces the earlier Hypothesis~(ALS$_\varepsilon$), which asserted the conclusion of \cite[Prop.~4.3]{ALS25} on $V_\varepsilon$ without proof.
+\end{remark}
+\emph{Numerical check.} The modulus $p^{3s}$ in Proposition~\ref{prop:asd} is attained exactly, i.e.\ the minimum of $v_p\bigl(g(mp^s)-\chi_{-3}(p)pg(mp^{s-1})\bigr)$ over $m$ equals $3s$, for every prime $5\le p\le1000$ and every $s$ in range: $s\le4$ for $p\le19$, $s\le3$ for $p\le53$, $s\le2$ for $p\le293$ and $s=1$ beyond, $200241$ pairs $(m,s)$ in all (coefficients modulo $p^K$ up to $q^{2\cdot10^5}$, \texttt{scripts/als\_eps\_check.py}, output in \texttt{data/anomalous/als\_eps/}). The weak form $(\mathrm A_\chi)$ holds at all $17638$ pairs with $5\le p\le500$, $m\le14000/p$ (\texttt{scripts/r3\_asd\_congruence.py}).
 
 \begin{observation}[two-term congruences in all six families]\label{obs:asdall}
 For each C-family, let $g=2F\theta_qx$, computed through the mirror map; it has integral coefficients. Then
@@ -1293,7 +1340,7 @@ This is the eigenvalue that \cite[Cor.~1.2]{ALS25} attaches to the pole part whe
 Two points stand out. First, the character is not that of the pole's CM field alone: L8 has a pole of discriminant $-32$ but character $\chi_{-4}$, because of the factor $\chi_c$. Second, there is no cuspidal factor even for $6$A and L5. So the cusp-form obstruction seen at the real place for those families does not enter the class of $g$ in $H^1_{\rm dR}$. The mechanism of Theorem~\ref{thm:R3} therefore applies to all six families. At primes with $\lambda_p=+p$, the same proof gives $\sum_\zeta\mathcal L(\zeta)=p^2(\theta Uh)(z)$ at Frobenius-fixed ordinary points.
 
 \subsection*{(G3) for $(10,3,9)$ at every ordinary prime}
-This subsection removes the Frobenius-fixed hypothesis, the condition $p\equiv1\pmod3$, the restriction to class number one, the normalization assumption on $\mathcal L$, and the open step $v_p(\log_pY)\ge2$. What is left is (G1) at the single point $z$, and Hypothesis~\ref{hyp:ALSeps}.
+This subsection removes the Frobenius-fixed hypothesis, the condition $p\equiv1\pmod3$, the restriction to class number one, the normalization assumption on $\mathcal L$, and the open step $v_p(\log_pY)\ge2$. What is left is (G1) at the single point $z$.
 
 \emph{Setting.} $(a,b,c)=(10,3,9)$, $g=2F\theta_qx$, $\chi=\chi_{-3}(p)$. Let $z\in\Q$ be the parameter of a series, $\tau_z$ the corresponding CM point of $X_0(6)$, and $\kappa=2cBz/\sqrt{P(z)}$, the factor in the definition of $C$. Let $p\ge5$ be prime to the numerators and denominators of $z$, $P(z)$ and $B$, and \emph{ordinary} for $\tau_z$, i.e.\ split in $K_z$. Then $\tau_z$ has a canonical lift and lies in a residue disc of the ordinary locus that contains no pole of $g$ (the poles are the points where $x=\infty$). Write $\mathcal W$ for the wide open obtained from the ordinary locus of $X_0(6)$ by removing the residue discs of the poles that are ordinary (none if $p\equiv2\pmod3$).
 
@@ -1341,13 +1388,13 @@ With $h$ as in Proposition~\ref{prop:Lnorm} and $f=\theta\Psi^\flat=\sum_{p\nmid
 \[
 f=\theta h-p\,V(\theta Uh),\qquad \theta h=\mathcal L-\frac{\chi}{p}V\mathcal L .
 \]
-Under Hypothesis~\ref{hyp:ALSeps}, $\theta h$ and $\theta Uh$ have $p$-integral $q$-expansions, and
+$\theta h$ and $\theta Uh$ have $p$-integral $q$-expansions, and
 \[
 C\equiv\kappa\,(\theta h)(\tau_z)=\Bigl(1-\frac{\eta_p}{p}\Bigr)\kappa\mathcal L(\tau_z)\pmod p .
 \]
 \end{proposition}
 \begin{proof}
-$\theta h=\sum(g_n-\chi pg_{n/p})n^{-2}q^n$ and $pV\theta Uh=\sum_m(g_{pm}-\chi pg_m)(pm)^{-2}q^{pm}$; their difference has coefficient $g_n/n^2$ at $p\nmid n$ and $0$ at $p\mid n$. The second identity is $\theta^{-2}V=p^{-2}V\theta^{-2}$ applied to $\theta h=\theta^{-2}(g-\chi pVg)$, with Proposition~\ref{prop:Lnorm}. Integrality: by Proposition~\ref{prop:asd} under the hypothesis, $v_p(g_{m'p^s}-\chi pg_{m'p^{s-1}})\ge3s$, which is at least $2s$ (for $\theta h$) and at least $2s+1$ (for $\theta Uh$, whose coefficient is $(g_{pm}-\chi pg_m)/(p^3m^2)$). Both are then $p$-adic modular functions of weight zero on $\mathcal W$ with integral $q$-expansions, and by the $q$-expansion principle \cite{Katz76} their values at the ordinary points $\tau_z$ and $\varphi(\tau_z)$, which lie outside the pole discs, are in $\Z_p$. Evaluating $f=\theta h-pV(\theta Uh)$ at $\tau_z$ gives $C=\kappa(\theta h)(\tau_z)-p\kappa(\theta Uh)(\varphi\tau_z)\equiv\kappa(\theta h)(\tau_z)$, as $\kappa\in\Z_p$. Finally $(V\mathcal L)(\tau_z)=\mathcal L(\varphi\tau_z)=\mathcal L(W\tau_z)=\varepsilon_p\mathcal L(\tau_z)$ by Lemma~\ref{lem:ALfrob} and Proposition~\ref{prop:Lnorm}(c).
+$\theta h=\sum(g_n-\chi pg_{n/p})n^{-2}q^n$ and $pV\theta Uh=\sum_m(g_{pm}-\chi pg_m)(pm)^{-2}q^{pm}$; their difference has coefficient $g_n/n^2$ at $p\nmid n$ and $0$ at $p\mid n$. The second identity is $\theta^{-2}V=p^{-2}V\theta^{-2}$ applied to $\theta h=\theta^{-2}(g-\chi pVg)$, with Proposition~\ref{prop:Lnorm}. Integrality: by Proposition~\ref{prop:asd}, $v_p(g_{m'p^s}-\chi pg_{m'p^{s-1}})\ge3s$, which is at least $2s$ (for $\theta h$) and at least $2s+1$ (for $\theta Uh$, whose coefficient is $(g_{pm}-\chi pg_m)/(p^3m^2)$). Both are then $p$-adic modular functions of weight zero on $\mathcal W$ with integral $q$-expansions, and by the $q$-expansion principle \cite{Katz76} their values at the ordinary points $\tau_z$ and $\varphi(\tau_z)$, which lie outside the pole discs, are in $\Z_p$. Evaluating $f=\theta h-pV(\theta Uh)$ at $\tau_z$ gives $C=\kappa(\theta h)(\tau_z)-p\kappa(\theta Uh)(\varphi\tau_z)\equiv\kappa(\theta h)(\tau_z)$, as $\kappa\in\Z_p$. Finally $(V\mathcal L)(\tau_z)=\mathcal L(\varphi\tau_z)=\mathcal L(W\tau_z)=\varepsilon_p\mathcal L(\tau_z)$ by Lemma~\ref{lem:ALfrob} and Proposition~\ref{prop:Lnorm}(c).
 \end{proof}
 
 \begin{definition}[Hypothesis (G1$_z$)]\label{hyp:G1z}
@@ -1380,7 +1427,7 @@ Assumption (A) consists of Steps 1, 3 and 4 of Proposition~\ref{prop:G1}; Lemma~
 \emph{Twisted version.} Suppose instead that $G_\Q$ acts on the Tate component through $\chi_m$ times the cyclotomic character, with $F=\Q(\sqrt m)$ real quadratic. Then the same argument puts $[E_z]$ in the $\chi_m$-part of $\mathcal O_{F,S}^\times\otimes\Q_p$. That part contains the fundamental unit of $F$, so the valuations away from $p$ fix $W_z$ only up to a power of that unit, and a priori a $p$-adic power. The period is then $b_p(W_z)$, where $\log_pW_z=a_p+b_p\sqrt m$ in $\Q_p[X]/(X^2-m)$; $b_p$ does not depend on a choice of $\sqrt m$. This is the shape found numerically for the five series with quadratic $W_z$ (Observation~\ref{obs:G1zhigh}(b)), with $m\equiv-3P(z)D_z$ modulo squares and $\eta_p=\chi_m(p)$ at every ordinary $p$. For $-1/45$, $W_z$ is itself a unit, so there the exponent of the unit is the whole answer, and no local datum at $\ell\ne p$ sees it.
 
 \begin{theorem}[(G3) for $(10,3,9)$ at every ordinary prime]\label{thm:G3all}
-In the setting above, assume Hypothesis~\ref{hyp:ALSeps}. Then $\kappa\mathcal L(\tau_z)\in p\Z_p$ and
+In the setting above, $\kappa\mathcal L(\tau_z)\in p\Z_p$ and
 \[
 C\equiv T_0\pmod p\iff\kappa\mathcal L(\tau_z)\equiv\eta_p\log_pW_z\pmod{p^2}.
 \]
@@ -1424,7 +1471,7 @@ with $W^\ast=-(25828210572268910247+3411353848357787681\sqrt{177})$, taken from 
 \end{observation}
 
 \subsection*{The other five families}
-The argument transfers line by line once two inputs are available: the eigenvalue $F[g]=\chi_{\rm fam}(p)p^2[g]$, with $\chi_{\rm fam}$ the character of Observation~\ref{obs:asdall}, and the analogue of Hypothesis~\ref{hyp:ALSeps}. Then Propositions~\ref{prop:Lnorm} and~\ref{prop:fident}, Lemma~\ref{lem:ALfrob} (with the family's Atkin--Lehner group) and Theorem~\ref{thm:G3all} hold verbatim with $\eta_p=\chi_{\rm fam}(p)(\frac{P(z)}p)$.
+The argument transfers line by line once two inputs are available: the eigenvalue $F[g]=\chi_{\rm fam}(p)p^2[g]$, with $\chi_{\rm fam}$ the character of Observation~\ref{obs:asdall}, and the analogue of Proposition~\ref{prop:ALSeps}, whose proof needs double poles at points \'etale over $\Z_p$ and a class with no cuspidal component. Then Propositions~\ref{prop:Lnorm} and~\ref{prop:fident}, Lemma~\ref{lem:ALfrob} (with the family's Atkin--Lehner group) and Theorem~\ref{thm:G3all} hold verbatim with $\eta_p=\chi_{\rm fam}(p)(\frac{P(z)}p)$.
 
 \begin{observation}[the residue lies in the Tate line in all six families]\label{obs:tateall}
 In each family, $1/x$ is even in the disc coordinate $\zeta=(\tau-w)/(\tau-\bar w)$ at a pole $w$ of $x$: numerically $|c_3/c_2|<2\cdot10^{-72}$ for the Taylor coefficients of $1/x$ in $\zeta$, at $w=\frac13+0.2357i$ (6A), $\frac12+0.2887i$ $(10,3,9)$, $\frac25+\frac i5$ (L5), $\frac12+0.3536i$ (L8), $\frac12+0.4082i$ $(17,6,72)$, $\frac i6$ (L9). Since $g\propto x'^2/(x\sqrt{P(x)})$, this kills the coefficients $a_{-1},a_{-3}$ of $g$ at $w$, so the residue lies in the Tate line.
@@ -1435,7 +1482,7 @@ For $(10,3,9)$ this is proved: $1/x$ is a Hauptmodul of $X_0(6)^+$, and $w$ is a
 \[
 \begin{array}{lcccl}
 &\chi_{\rm fam}&\dim(\text{cusp sign part})&\text{poles}&\text{open input}\\\hline
-(10,3,9)&\chi_{-3}&0&\text{rational, }W_3\text{-fixed}&\text{Hyp.~\ref{hyp:ALSeps} only}\\
+(10,3,9)&\chi_{-3}&0&\text{rational, }W_3\text{-fixed}&\text{none}\\
 6\text{A}&1&0&\text{conjugate over }\Q(\sqrt{-8})&\text{sign }\chi_c(p)\\
 \text{L5}&1&0&\text{elliptic point of }\Gamma_0(5)&\text{fine-level count at an elliptic pole}\\
 \text{L8}&\chi_{-4}&0&\text{conjugate over }\Q(\sqrt{8})&\text{sign }\chi_c(p)\\
@@ -1450,7 +1497,7 @@ The cuspidal dimensions are from \texttt{scripts/asd\_cusp\_dims.py}. When the p
 \emph{What remains.}
 \begin{itemize}
 \item[(i)] (G1$_z$). By Proposition~\ref{prop:G1zkummer} it follows from the crystalline comparison (A) and the local statement (B); Nekov\'a\v{r}'s heights are no longer needed, and the additive constant is forced to be $0$. (A) is not written out, so (G1$_z$) is still a hypothesis. Numerically the exact identity $\kappa\mathcal L(\tau_z)=\log_pW_z$ holds to $p^5$ (Observation~\ref{obs:G1zhigh}).
-\item[(ii)] Hypothesis~\ref{hyp:ALSeps}: the sign-part version of \cite[Prop.~4.3]{ALS25}. It is also needed by Theorem~\ref{thm:R3}.
+\item[(ii)] (Closed.) The former Hypothesis~(ALS$_\varepsilon$), the sign-part version of \cite[Prop.~4.3]{ALS25}, is now Proposition~\ref{prop:ALSeps}.
 \item[(iii)] The series with $\eta_p=-1$ at some ordinary $p$ ($-1/45$, $-1/396$, $1/900$, $1/10404$, $-1/1123596$). The prediction $C\equiv\eta_pT_0$ of Theorem~\ref{thm:G3all} now holds numerically, with the quadratic $W_z$ of Observation~\ref{obs:G1zhigh}(b). What is open there is the twisted form of (A), and an explanation of the exponent of the fundamental unit, which no local datum away from $p$ determines.
 \item[(iv)] The other families: the sign $\chi_c(p)$ of the residue (6A, L8, $(17,6,72)$), the elliptic pole of L5, and the cuspidal piece of L9.
 \item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument.
@@ -1473,7 +1520,7 @@ where $i_\ell(\cdot)$ are the local intersection numbers of Lemma~\ref{lem:awayp
 By (G1), Lemma~\ref{lem:green} and step (b), $\theta\Psi^\flat=(1-VU)\theta\mathcal F$; additive constants drop out by Lemma~\ref{lem:unfold}, since $(1-\frac1p)-\frac{p-1}p=0$. Lemma~\ref{lem:unfold} gives $C=(1-\frac1p)\,h_p(z)-\frac1p\sum_\zeta h_p(\zeta)$, where $h_p(\cdot)=h_p(\Delta^\varepsilon_\cdot,\Delta_w)$; Lemma~\ref{lem:split} justifies evaluating $\theta$ with the CM splitting at all these points. By Lemmas~\ref{lem:AJ} and~\ref{lem:awayp}, $0=h_p(\cdot)+\sum_{\ell\ne p}i_\ell\log_p\ell$, so $h_p(z)=\log_pW$ and $\sum_\zeta h_p(\zeta)=\log_pY$. The term $\ell=p$ drops out because $\log_pp=0$. Divide by $T_0=-\log_pW/p$. At the real place, the same decomposition with Zhang's archimedean height gives $G=-\sum_\ell i_\ell\log\ell$, with the term $\ell=p$ included. The mod-$p$ statement follows because $\log_pY/\log_pW\in p\Z_p$, which is the observed $v_p(p\log_pY)=3$; it needs only $v_p(\log_pY)\ge2$.
 \end{proof}
 
-\emph{Status.} Lemmas~\ref{lem:unfold}, \ref{lem:split}, \ref{lem:AJ} and \ref{lem:green} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. The only remaining input is (G1), the higher-weight Coleman--Gross description of local heights at $p$. Theorem~\ref{thm:G3all} reduces (G3) for $(10,3,9)$ to (G1) at the single point $z$ (Definition~\ref{hyp:G1z}) and Hypothesis~\ref{hyp:ALSeps}, at every ordinary prime and without the Frobenius-fixed condition. The numerics test Theorem~\ref{thm:P3cond} itself, (G1) included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
+\emph{Status.} Lemmas~\ref{lem:unfold}, \ref{lem:split}, \ref{lem:AJ} and \ref{lem:green} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. The only remaining input is (G1), the higher-weight Coleman--Gross description of local heights at $p$. Theorem~\ref{thm:G3all} reduces (G3) for $(10,3,9)$ to (G1) at the single point $z$ (Definition~\ref{hyp:G1z}), at every ordinary prime and without the Frobenius-fixed condition. The numerics test Theorem~\ref{thm:P3cond} itself, (G1) included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
 
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
@@ -1514,6 +1561,8 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{CC17} L.~Candelori and F.~Castella, A geometric perspective on $p$-adic properties of mock modular forms, \emph{Res. Math. Sci.} \textbf{4} (2017), Paper 5; arXiv:1605.05765.
 \bibitem{MalS16} A.~Malik and A.~Straub, Divisibility properties of sporadic Ap\'ery-like numbers, \emph{Res. Number Theory} \textbf{2} (2016), Art.~5, doi:10.1007/s40993-016-0036-8.
 \bibitem{Bor26} P.~Bordignon, A $p$-adic cohomological approach to congruences of meromorphic modular forms, arXiv:2601.12157.
+\bibitem{Fal89} G.~Faltings, Crystalline cohomology and $p$-adic Galois-representations, in: \emph{Algebraic Analysis, Geometry, and Number Theory} (Baltimore, 1988), Johns Hopkins Univ. Press, Baltimore, 1989, 25--80.
+\bibitem{KS16} M.~Kazalicki and A.~J.~Scholl, Modular forms, de Rham cohomology and congruences, \emph{Trans. Amer. Math. Soc.} \textbf{368} (2016), 7097--7117; arXiv:1301.5876.
 \bibitem{ALS25} M.~Allen, L.~Long and H.~Saad, Atkin and Swinnerton-Dyer congruences for meromorphic modular forms, arXiv:2511.05718 (2025).
 \bibitem{Nek95} J.~Nekov\'a\v{r}, On the $p$-adic height of Heegner cycles, \emph{Math. Ann.} \textbf{302} (1995), 609--686.
 \bibitem{Shn16} A.~Shnidman, $p$-adic heights of generalized Heegner cycles, arXiv:1407.0785.
