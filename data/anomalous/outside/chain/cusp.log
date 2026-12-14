@@ -1,0 +1,8 @@
+   realprecision = 77 significant digits (60 digits displayed)
+Gamma_0(10): dim S_4 = 3, newforms 1;  W2,W5,W10 eigenvalues: [-1, -1, 1]~ [-1, 1, 1]~ [-1, 1, 1]~
+  eps-projector (1+W2-W5-W10)/4: |P|^2 = 3.531780631741824238 E-151
+Gamma_0(7): dim S_4 = 1;  W7 = Mat(1);  (1-W7)/2: |P|^2 = 0
+Gamma_0(18): dim S_4 = 5, newforms 1;  |(ab)^2-W9|^2 = 2.0705678283831840446 E-151, |(ab)^4-1|^2 = 6.510931305396314927 E-151
+  eps-projector over <W2,A> = D4: |P|^2 = 3.739376516933762354 E-153
+Gamma_1(10) S_4 dim 5 = Gamma_0(10) part 3 + chi_5 part 2 (chi(3) = -1 or of order 4)
+Gamma_1(7) S_4 dim 3 = Gamma_0(7) part 1 + nontrivial even characters (order 3)

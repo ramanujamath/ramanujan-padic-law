@@ -1,0 +1,7 @@
+Fr4 N(t) = [4*t0^2 - 2*t0 - 1, 1; 4*t0^2 + 8*t0 - 1, 1]
+franel4 g: [2, -12, -48, 232, 10, -1440, 2072, 4560]
+cooper7 g: [2, -28, 60, 200, -1240, 2616, 14, -18032]
+AZ g: [2, -20, 108, -472, 1740, -6264, 21280, -70736]
+tests: 192  failures (min val < 3s): []
+min val exactly 3s in 180 cases; larger: [["franel4", 5, 1, 480, +oo, 1], ["franel4", 5, 2, 96, +oo, 2], ["franel4", 5, 3, 20, +oo, 3], ["franel4", 5, 4, 4, +oo, 4], ["cooper7", 5, 1, 480, 4, 1], ["cooper7", 5, 2, 96, 7, 2], ["cooper7", 5, 3, 20, 10, 3], ["cooper7", 5, 4, 4, 13, 4], ["cooper7", 7, 1, 367, +oo, 1], ["cooper7", 7, 2, 53, +oo, 2], ["cooper7", 7, 3, 7, +oo, 3], ["cooper7", 7, 4, 1, +oo, 4]]
+opposite sign min val: [0]

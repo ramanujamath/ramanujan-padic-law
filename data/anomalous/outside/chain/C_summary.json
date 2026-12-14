@@ -1,0 +1,80 @@
+{
+ "rows": 238,
+ "deg_violations": [],
+ "series": {
+  "franel4 z=-1/20": {
+   "pairs": 25,
+   "lambda": -6,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 0,
+   "pairs_with_r_p": 25,
+   "fail_X_eq_r": []
+  },
+  "franel4 z=1/36": {
+   "pairs": 30,
+   "lambda": -6,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 15,
+   "pairs_with_r_p": 30,
+   "fail_X_eq_r": []
+  },
+  "franel4 z=1/196": {
+   "pairs": 30,
+   "lambda": -6,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 18,
+   "pairs_with_r_p": 30,
+   "fail_X_eq_r": []
+  },
+  "franel4 z=1/1296": {
+   "pairs": 28,
+   "lambda": -6,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 15,
+   "pairs_with_r_p": 28,
+   "fail_X_eq_r": []
+  },
+  "franel4 z=1/5776": {
+   "pairs": 24,
+   "lambda": -6,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 12,
+   "pairs_with_r_p": 0,
+   "fail_X_eq_r": []
+  },
+  "cooper7 z=1/125": {
+   "pairs": 25,
+   "lambda": -3,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 15,
+   "pairs_with_r_p": 25,
+   "fail_X_eq_r": []
+  },
+  "AZ(14,6,192,-12) z=1/36": {
+   "pairs": 24,
+   "lambda": 18,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 0,
+   "pairs_with_r_p": 24,
+   "fail_X_eq_r": []
+  },
+  "AZ(14,6,192,-12) z=1/144": {
+   "pairs": 29,
+   "lambda": 18,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 0,
+   "pairs_with_r_p": 29,
+   "fail_X_eq_r": []
+  },
+  "AZ(14,6,192,-12) z=1/2916": {
+   "pairs": 23,
+   "lambda": 18,
+   "fail_lambdaC_eq_etaX": [],
+   "eta_minus_one": 0,
+   "pairs_with_r_p": 23,
+   "fail_X_eq_r": []
+  }
+ },
+ "total_pairs": 238,
+ "total_failures": 0
+}
