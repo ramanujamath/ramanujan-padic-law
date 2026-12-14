@@ -58,3 +58,27 @@ if __name__ == '__main__':
     for fam, z, N, sg, tp in tests:
         v, tz = V(fam, z); g = G_signed(tz, tp, N, sg)
         print(fam, z, 'V =', v, ' G_signed =', g, ' G/V =', g/v, flush=True)
+
+def l9_test():
+    """L9 (level 36, AL signs all +, poles i/6 and 1/2 + i/3, both CM of fundamental discriminant -4).
+    Fit X_inf-type target sqrt(P)/(2cBz) * log W = alpha G^eps(.,p_a) + beta G^eps(.,p_b) on 1/640332 and -1/54, predict -1/243.
+    Result (2026-12-14): alpha = 0.2234, beta = -0.3738, predicted -0.07994 vs -0.07991 (rel. 4e-4, lattice error ~1e-5)."""
+    from fractions import Fraction as Fr
+    def Gx(t1, t2, N):
+        v = [green(t1, t2, N, C) for C in (360, 720, 1440)]; return v[-1] + (v[-1] - v[-2])/3
+    def Gs(t1, tp):
+        tot = Gx(t1, tp, 36)
+        for Q in (4, 9, 36):
+            A, B, C_, D = wmat(36, Q); tot += Gx(t1, (A*tp + B)/(C_*tp + D), 36)
+        return tot
+    pa, pb = 1j/6, 0.5 + 1j/3
+    pts = {50: (1j*math.sqrt(163)/6, '1/640332', 786638, {2: -2, 7: -20, 11: 16}), 51: (0.5 + 2j/3, '-1/54', 7, {2: 1}),
+           52: (0.5 + 1j*math.sqrt(4032)/72, '-1/243', 133, {3: 2})}
+    rows = []
+    for i, (t, z, B, W) in pts.items():
+        zf = Fr(z); P = 1 - 36*zf + 432*zf*zf
+        target = math.sqrt(float(P))/(2*27*B*float(zf))*sum(float(e)*math.log(p) for p, e in W.items())
+        rows.append((Gs(t, pa), Gs(t, pb), target))
+    M = np.array([[r[0], r[1]] for r in rows[:2]]); y = np.array([r[2] for r in rows[:2]])
+    al, be = np.linalg.solve(M, y)
+    return al, be, al*rows[2][0] + be*rows[2][1], rows[2][2]
