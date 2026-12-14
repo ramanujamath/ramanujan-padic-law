@@ -24,12 +24,12 @@ the Brown–Fonseca extension Q(−1) → GZ_{z,w} → Q(−2)).
 
 | z | disc τ_z | p | archimedean identification (ℓ_q = log q) | prediction | measured |
 |---|---|---|---|---|---|
-| 1/54 | −12 | 7 | 7 log Y = 30ℓ2 + 11ℓ3 + 10ℓ5 − 16ℓ11 | 1+3·7+3·7²+1·7³+4·7⁴ | 1+3·7+3·7²+1·7³ (mod 7⁴) |
+| 1/54 | −12 | 7 | 7 log Y = 30ℓ2 + 11ℓ3 + 10ℓ5 − 16ℓ11 | 1+3·7+3·7²+1·7³+4·7⁴ | same (mod 7⁵) |
 | 1/54 | −12 | 13 | 13 log Y = −12ℓ2 − 64ℓ3 + 80ℓ5 + 14ℓ11 + 9ℓ17 − 40ℓ23 | 1+10·13+3·13² | same (mod 13³) |
 | −1/12 | −4 | 13 | 13 log Y = 24ℓ2+40ℓ11+44ℓ23−40ℓ107+32ℓ251−28ℓ311−16ℓ443+8ℓ491−4ℓ503 | 1+12·13+1·13² | same (mod 13³) |
 | 1/54 | −12 | 61 | 61 log Y = 660ℓ2−158ℓ3+140ℓ5+658ℓ11−482ℓ17+64ℓ23+186ℓ29+81ℓ41+94ℓ47+126ℓ59+182ℓ71−176ℓ83−320ℓ101−208ℓ113 | 1+16·61 | same (mod 61²) |
 
-* Eight independent p-adic digits beyond the mod-p level; mod p the statement holds at all 7 measured pairs.
+* Nine independent p-adic digits beyond the mod-p level; mod p the statement holds at all 7 measured pairs.
 * In every case v_p(p · log_p Y) = 3, i.e. the conductor-p correction enters at order p only.
 * Gross–Zagier primes divide (D1·D2 − x²)/4 (D1 = disc of the translate, D2 = −3); this also recovers W from the
   conductor-1 pair (W = 4, √3/2, 4/5 for z = −1/12, 1/54, 1/100).
