@@ -94,3 +94,11 @@ exactly what the numerics show. log_p p = 0 (cyclotomic choice) — no log p eve
   (a_{−1}A² − 2a_{−2}AB + a_{−3}B²)/(w − w̄) is a multiple of AB = the Tate (Heegner) class.
 * Remaining (G1): Nekovář's local height at p of fibred cycles = ⟨cl(Δ_ζ), Coleman primitive (with coefficients) of the
   Green form of Δ_w⟩ — the higher-weight Besser/Coleman–Gross theorem (k = 0: Besser, math/0209006, math/0301029).
+
+### (G1) reduction and weight-2 control (2026-12-14)
+* (G1a) AJ(Δ^ε_ζ)=0 ⇒ Nekovář local height = log_p of Kummer class of the biextension (= p-adic realization of the
+  Brown–Fonseca GZ extension of M_{ζ,w}); (G1b) crystalline period of the Kummer class = Coleman (Frobenius-equivariant)
+  primitive of the Green form g paired with cl(Δ_ζ) — the real content; (G1c) formal by Lemma split.
+* Weight-2 control (G1 trivially true: Coleman primitive of dlog x is log_p x): depleted Σ_{p∤n} c_n n^{-1} q^n
+  (θx/x = Σ c_n q^n) at the 4 CM points equals (1−1/p) log_p x(z) − (1/p) log_p Π_ζ x(ζ) mod 13^2 for z = 1/54 and −1/12;
+  Π_ζ x(ζ) rational (eta quotients, 1e-125): same GZ primes as in weight 4. Denominator mod p^K: H^{p^K}(1−9t²)^{K(p−1)}.

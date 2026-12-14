@@ -895,6 +895,20 @@ h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\langle\mathrm{cl}(\Delta_\zeta),\mathcal
 \]
 For $k=0$ this is Besser's theorem identifying Nekov\'a\v{r}'s local height with the Coleman--Gross pairing $\int_E\omega_D$ \cite{Bes04,Bes05}. The higher-weight version reduces heights of fibred cycles to local systems on the curve, as in Shnidman's ``Tate vector'' computation \cite{Shn16} and Nekov\'a\v{r} \cite{Nek95}. By Lemma~\ref{lem:split}, pairing with $\mathrm{cl}(\Delta_\zeta)=AB$ is evaluation of $\theta$ of the weight-$(-2)$ primitive. So (G1) and Lemma~\ref{lem:green} together give the former Hypothesis (G): $h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\frac{2cBz}{\sqrt{P(z)}}\,\theta\mathcal F(\zeta)+\mathrm{const}$ with $\mathcal F$ a Coleman primitive of $g$. \emph{(G1) is a general statement about $p$-adic heights of fibred cycles. It no longer involves our particular forms, and it is the only hypothesis left.}
 
+\emph{Reduction of (G1).} Write $\mathcal V=\mathcal V_2$ for the coefficient system.
+\begin{enumerate}
+\item[(G1a)] By Lemma~\ref{lem:AJ}, the Abel--Jacobi class of $\Delta^\varepsilon_\zeta$ vanishes globally, hence also in $H^1_f(\Q_p,V)$. For such pairs, Nekov\'a\v{r}'s local height at $p$ is the $p$-adic logarithm, via the cyclotomic $\ell$, of the Kummer class of the biextension of $(\Delta^\varepsilon_\zeta,\Delta_w)$ in $\mathrm{Ext}^1(\Q_p(0),\Q_p(1))$; see Nekov\'a\v{r}'s construction from mixed extensions \cite{Nek95} and Besser's comparison \cite{Bes04}. This biextension is the $p$-adic realization of the Brown--Fonseca Gross--Zagier extension of $M_{\zeta,w}=H^1(Y\smallsetminus\{w\},\{\zeta\};\mathcal V)$ \cite{BF25}.
+\item[(G1b)] The crystalline period of a Kummer class is obtained by comparing the Frobenius-invariant lift of the generator with the Hodge filtration. In the de Rham realization of $M_{\zeta,w}$, the generator is the Green form, i.e.\ $g$ by Lemma~\ref{lem:green}. Its Frobenius-equivariant primitive is the Coleman primitive with coefficients, which exists by the overconvergence results of Coleman and Bordignon (H1). So the period is $\langle\mathrm{cl}(\Delta_\zeta),\mathcal F(\zeta)\rangle$. This is the higher-weight form of ``Coleman integration computes the Frobenius structure on relative cohomology''; for $k=0$ it is Besser's theorem \cite{Bes04,Bes05}.
+\item[(G1c)] By Lemma~\ref{lem:split}, pairing with $\mathrm{cl}(\Delta_\zeta)=AB$ is $\theta$ of the weight-$(-2)$ primitive.
+\end{enumerate}
+(G1a) and (G1c) are formal. The content is (G1b) with coefficients in $\mathrm{Sym}^2$ of the Gauss--Manin system on a curve with a pole at an ordinary CM point.
+
+\emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
+\[
+\Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .
+\]
+Here $\prod_\zeta x(\zeta)$ is rational, computed at the real place from eta quotients to $10^{-125}$. For $p=13$ it is $2^{-12}3^{-40}5^{-16}11^{-4}17^{-6}23^{-4}$ for $z=1/54$, and $2^{-24}3^{-12}11^{-4}23^{-2}(107\cdot251\cdot311\cdot443\cdot491\cdot503)^{-2}$ for $z=-1/12$. These are the same Gross--Zagier primes as in weight four. The depleted primitive is $p$-adic modular, with denominator $H^{p^K}(1-ct^2)^{K(p-1)}$ modulo $p^K$, and it agrees with the prediction modulo $13^2$ at all four CM points: $1+0\cdot13$ for $z=1/54$ and $11+4\cdot13$ for $z=-1/12$. This validates every convention used in the weight-four argument in the case where (G1) is known.
+
 \begin{theorem}\label{thm:P3cond}
 Assume (G1). In the setting above, with $C$ and $T_0$ as defined earlier,
 \[
