@@ -203,6 +203,14 @@ Conventions for the manuscript:
   and −1/243 (D_z −7) join the exceptions. Exception list now: (10,3,9) −1/12, 1/54; L9 −1/54, −1/243. All four have
   RATIONAL W (4, 2^−1·3^{1/2}, 2, 3^2); base rate of rational W among C-family series ≈ 30/65. (iii) Non-fundamental
   discriminants (e.g. L9 at 1/640332: D_z = −163·144) carry Hecke multipliers on c(|D|) which I have not included.
+  → (B, 2026-12-14, symmetry; scripts/g3_al_symmetry.py) Stronger: x(W_Q τ) = x(τ) for every Hall divisor Q (checked as
+  exp(2πi∫ h/F) = 1 along a path avoiding the zeros of F), so g = 2x·h has the AL signs of F: 6A (W2,W3,W6) = (+,−,−),
+  (10,3,9) (−,+,−), L5 −, L8 −, (17,6,72) (W3,W4,W12) = (−,+,−), L9 (+,+,+). The relevant Green function is the signed
+  sum Σ ε_Q G_2(τ, W_Q τ'), and its cusp obstruction is the cusp space with the SAME AL signature. At levels 5, 6, 8, 12
+  no weight-4 cusp form has these signatures (5/6/8.4.a.a are all +; 12.4.a.a has W3 = W4 = −; f6-oldforms have W3 = +).
+  So the obstruction vanishes identically for every family except L9, at every series point. The (10,3,9) exceptions of
+  my previous note disappear. Remaining: L9 at −1/54 and −1/243 (f6-oldform component; non-fundamental D = −4·24², −7·24²,
+  Hecke multipliers not computed). Leg54 still unresolved (F not modular in this q).
 
 ## Log
 
