@@ -377,7 +377,11 @@ with $\rho,\tau$ the solutions of the shifted recurrence with initial values $(\
 \[
 \rho_p(mp)\equiv\frac{am^2+am+b}{(m+1)^2},\qquad \tau_p(mp)\,u_{mp-1}\equiv-\frac{cm^2}{(m+1)^2}\,u_{(m-1)p}.
 \]
-So $m\mapsto u_{mp}$ satisfies the recurrence of $u$ to that precision. (L1) is the statement that the $p^2$-corrections to these two congruences combine to $m^2(u_p-u_1)u_{m-1}$. Proving it requires the $p$-adic expansion of the rational functions $\rho_p(v)$ and $\tau_p(v)$ at $v\in p\Z$ to order $p^3$; we have not carried this out.
+So $m\mapsto u_{mp}$ satisfies the recurrence of $u$ to that precision. (L1) is the statement that the $p^2$-corrections to these two congruences combine to $m^2(u_p-u_1)u_{m-1}$. Proving it requires the $p$-adic expansion of the rational functions $\rho_p(v)$ and $\tau_p(v)$ at $v\in p\Z$ to order $p^3$. For the first function the expansion has a closed form. For all seven triples with $u_p\not\equiv u_1\pmod{p^3}$, at $p=13,17,19$,
+\[
+(p+v)^2\rho_p(v)\big|_{v=mp}\equiv p^2\,(am^2+am+b)+p^4\,\beta_p\,\bigl((m+1)^4+m^4\bigr)\pmod{p^5},\qquad\beta_p=\frac{u_p-u_1}{p^2}
+\]
+(\texttt{scripts/lucas\_transfer.py}). The corresponding expansions of $\tau_p$, $\rho_{p-1}$ and $\tau_{p-1}$ have no such simple closed form at order $p^3$--$p^4$. A uniform proof of (L1) along these lines therefore needs Wolstenholme-type congruences for each recurrence; we leave it open.
 \end{remark}
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
