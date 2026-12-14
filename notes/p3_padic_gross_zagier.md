@@ -266,3 +266,6 @@ g_pm == lambda_p g_m mod p^{3+2v(m)}, 7 <= p <= 43, m <= 700/p: lambda = chi_{-3
 chi_{-4}(p) p for L8; +p for 6A, L5.  Not the pole-field character (L8 pole disc -32 but chi_{-4}).  No cuspidal factor
 even for 6A/L5 => the archimedean cusp obstruction of 6A/L5 does not enter [g]; thm:R3 mechanism applies to all six
 families at primes with lambda_p = +p.  Prediction (6A/L5 fail) was wrong.
+- Eigenvalue explained: lambda_p = chi_{D_pole}(p) chi_c(p) p, chi_c = character of Q(sqrt c) (Frobenius permutes the two
+  poles t = +-1/sqrt c; CM Frobenius on the Tate line gives chi_{D_pole} p). Matches all six: (10,3,9) chi_-3*1; 6A
+  chi_-8*chi_-8=1; L5 chi_-4*chi_-4=1; L8 chi_-8*chi_8=chi_-4; (17,6,72) chi_-24*chi_8=chi_-3; L9 chi_-4*chi_12=chi_-3.

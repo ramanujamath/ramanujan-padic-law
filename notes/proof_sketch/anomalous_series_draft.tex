@@ -1077,7 +1077,21 @@ g_{pm}\equiv\lambda_p\,g_m\pmod{p^{3+2v_p(m)}},\qquad
 \]
 for every prime $7\le p\le43$ with $p\nmid c$, and for $m\le700/p$. With any other sign the congruence fails at some such $p$.
 \end{observation}
-Two points stand out. First, the character is not that of the pole's CM field: L8 has a pole of discriminant $-32$ but character $\chi_{-4}$. Second, there is no cuspidal factor even for $6$A and L5. So the cusp-form obstruction seen at the real place for those families does not enter the class of $g$ in $H^1_{\rm dR}$. The mechanism of Theorem~\ref{thm:R3} therefore applies to all six families. At primes with $\lambda_p=+p$, the same proof gives $\sum_\zeta\mathcal L(\zeta)=p^2(\theta Uh)(z)$ at Frobenius-fixed ordinary points.
+\emph{The eigenvalue is explained.} The poles of $x$ are the two points $t=\pm1/\sqrt c$, i.e.\ $ct^2=1$, which are conjugate over $\Q(\sqrt c)$. Frobenius acts on the Tate line of $\mathrm{Sym}^2H^1(E_{\rm pole})$ by $\chi_{D_{\rm pole}}(p)\,p$, and it permutes the two poles through $\chi_c:=\big(\frac{c}{\cdot}\big)$, the character of $\Q(\sqrt c)$. So one expects $\lambda_p=\chi_{D_{\rm pole}}(p)\,\chi_c(p)\,p$, and this matches all six families:
+\[
+\begin{array}{lccccc}
+&c&\chi_c&D_{\rm pole}&\chi_{D_{\rm pole}}\chi_c&\text{observed}\\\hline
+(10,3,9)&9&1&-3&\chi_{-3}&\chi_{-3}\\
+6\text{A}&-8&\chi_{-8}&-8&1&1\\
+\text{L5}&-1&\chi_{-4}&-4&1&1\\
+\text{L8}&32&\chi_8&-32&\chi_{-4}&\chi_{-4}\\
+(17,6,72)&72&\chi_8&-96&\chi_{-3}&\chi_{-3}\\
+\text{L9}&27&\chi_{12}&-144&\chi_{-3}&\chi_{-3}
+\end{array}
+\]
+This is the eigenvalue that \cite[Cor.~1.2]{ALS25} attaches to the pole part when the two poles are taken together with their Galois action. So the congruences of Observation~\ref{obs:asdall} are what that framework predicts, once the cuspidal part is absent from the class of $g$.
+
+Two points stand out. First, the character is not that of the pole's CM field alone: L8 has a pole of discriminant $-32$ but character $\chi_{-4}$, because of the factor $\chi_c$. Second, there is no cuspidal factor even for $6$A and L5. So the cusp-form obstruction seen at the real place for those families does not enter the class of $g$ in $H^1_{\rm dR}$. The mechanism of Theorem~\ref{thm:R3} therefore applies to all six families. At primes with $\lambda_p=+p$, the same proof gives $\sum_\zeta\mathcal L(\zeta)=p^2(\theta Uh)(z)$ at Frobenius-fixed ordinary points.
 
 \emph{What remains.} (i) A proof of the two-term congruences of Observation~\ref{obs:asdall}. This is the isotypic version of \cite[Thm.~1.1, Cor.~1.2]{ALS25} with an identified eigenvalue; for $(10,3,9)$ it also needs the elliptic pole, as described above. (ii) For $p\equiv2\pmod3$ the pole is supersingular, and Lemma~\ref{lem:frobcrit} with $c=-1/p$ gives $\sum_\zeta\mathcal L(\zeta)\equiv-2\mathcal L(z)\pmod{p^2}$. The data ($C\equiv T_0$ at all $160$ pairs with $p<200$) then force $\mathcal L(z)\equiv\chi_{-3}(p)\log_pW\pmod{p^2}$, a sign that the chain (H1)--(H5) has to produce at a supersingular pole. (R1) is being pursued separately. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
 
