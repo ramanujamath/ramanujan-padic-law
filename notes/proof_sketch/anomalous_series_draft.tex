@@ -924,6 +924,23 @@ where $\mathcal F$ is the Coleman primitive of $g$ with coefficients in $\mathca
 
 \emph{Status of Proposition~\ref{prop:G1}.} Steps 2 and 3 are elementary given Coleman's theory. Steps 1, 4 and 5 invoke standard comparison results: rigid functoriality, crystalline comparison for pairs with good reduction, and Nekov\'a\v{r}'s definition of local heights. They must be checked to apply to the Scholl-projected relative motive of the Kuga--Sato threefold, but no new idea is required. Together with Lemmas~\ref{lem:unfold}--\ref{lem:green}, this gives a complete proof outline of Theorem~\ref{thm:P3cond}. The only outstanding items are writing out the comparisons in Steps 1, 4 and 5, and the bound $v_p(\log_pY)\ge2$ for the mod-$p$ corollary.
 
+\begin{proposition}[the last step is equivalent to (G3)]\label{prop:equivG3}
+Assume Theorem~\ref{thm:P3cond}, and that $\chi(p)X_p\equiv\pm C\pmod p$ (steps (P0)--(P2)). Then, for the series at $z$ and such $p$,
+\[
+\text{Conjecture A at }p\iff v_p(\log_pY)\ge2\iff \frac{\mathcal L(z)}{p}\equiv\sum_{n\ge1}a_ns_n\pmod p,
+\]
+where $\mathcal L=\sum_na_nT^n$ is the Coleman function $\frac{2cBz}{\sqrt{P(z)}}\theta\mathcal F$ expanded in the Serre--Tate coordinate $T$ at the canonical lift $z$, and $s_n=\sum_{p\mid k}\binom nk(-1)^{n-k}$.
+\end{proposition}
+\begin{proof}
+The conductor-$p$ points of $T_p(z)$ lie in the residue disc of $z$, at Serre--Tate coordinates $T=\zeta_p^i-1$ for $1\le i\le p-1$. Using $\sum_{i=1}^{p-1}\zeta_p^{ik}=p\cdot\mathbf 1_{p\mid k}-1$,
+\[
+\sum_\zeta\mathcal L(\zeta)=(p-1)a_0+p\sum_{n\ge1}a_ns_n ,
+\]
+and Lemma~\ref{lem:unfold} gives $C=-\sum_{n\ge1}a_ns_n$. Since $a_0=\log_pW\in p\Z_p$, $v_p(\sum_\zeta\mathcal L(\zeta))\ge2$ holds iff $a_0/p\equiv\sum a_ns_n$, iff $C\equiv-a_0/p=T_0\pmod p$. That last congruence is Conjecture A in the normalization of (P2).
+\end{proof}
+
+So, given the proved chain, (G3) for these series is equivalent to a congruence for the Gross--Zagier numbers of the conductor-$p$ translates. Numerically $v_p(\log_pY)=2,2,3$ for $(z,p)=(1/54,7),(1/54,13),(-1/12,13)$; the $p=61$ case also has $v_p(p\log_pY)=3$. The bound is \emph{not} formal. In the weight-two analogue, $v_p(\log_p\prod_\zeta x(\zeta))=1$ in all three cases. In weight four one factor of $p$ comes from the Gross--Zagier normalization $G_2(\zeta,w)\sim(D_\zeta D_w)^{-1/2}\log\alpha$ with $D_\zeta=p^2D_z$, which is why $p\log Y$ is the logarithm of a rational number. The remaining factor should come from the Legendre weight $P_1(x/\sqrt{D_\zeta D_w})$ in the explicit Gross--Kohnen--Zagier factorization of higher Green values, which is odd in $x$. Proving $v_p(\log_pY)\ge2$ from that factorization is the last open step for (G3) in this family.
+
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
 \Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .

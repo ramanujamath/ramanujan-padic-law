@@ -114,3 +114,10 @@ exactly what the numerics show. log_p p = 0 (cyclotomic choice) — no log p eve
 5. AJ(Δ^ε_ζ) = 0 locally ⇒ Nekovář's local height = ℓ(Kummer class) = log_p-period (Bloch–Kato exponential).
 Status: steps 2–3 elementary; 1, 4, 5 standard comparisons to be written out for the Scholl-projected relative motive.
 Open beyond this: v_p(log_p Y) ≥ 2 (only for the mod-p corollary; observed in all cases).
+
+### The last step is equivalent to G3 (Proposition prop:equivG3)
+Serre–Tate expansion at the canonical lift: conductor-p points at T = ζ_p^i − 1; Σ_ζ L(ζ) = (p−1)a_0 + p Σ a_n s_n,
+C = −Σ a_n s_n. Hence (given the proved chain) Conjecture A at p ⇔ v_p(log_p Y) ≥ 2 ⇔ a_0/p ≡ Σ a_n s_n (mod p).
+Numerics: v_p(log_p Y) = 2, 2, 3 for (1/54,7), (1/54,13), (−1/12,13). NOT formal: the weight-2 analogue has
+v_p(log_p Π x(ζ)) = 1. One p from the GZ normalization (D_ζ D_w)^{-1/2}, D_ζ = p² D_z; the other presumably from the
+odd Legendre weight P_1(x/√(D_ζ D_w)) in the explicit GKZ factorization. ⇒ last open step for G3 in this family.
