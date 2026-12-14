@@ -941,6 +941,26 @@ and Lemma~\ref{lem:unfold} gives $C=-\sum_{n\ge1}a_ns_n$. Since $a_0=\log_pW\in 
 
 So, given the proved chain, (G3) for these series is equivalent to a congruence for the Gross--Zagier numbers of the conductor-$p$ translates. Numerically $v_p(\log_pY)=2,2,3$ for $(z,p)=(1/54,7),(1/54,13),(-1/12,13)$; the $p=61$ case also has $v_p(p\log_pY)=3$. The bound is \emph{not} formal. In the weight-two analogue, $v_p(\log_p\prod_\zeta x(\zeta))=1$ in all three cases. In weight four one factor of $p$ comes from the Gross--Zagier normalization $G_2(\zeta,w)\sim(D_\zeta D_w)^{-1/2}\log\alpha$ with $D_\zeta=p^2D_z$, which is why $p\log Y$ is the logarithm of a rational number. The remaining factor should come from the Legendre weight $P_1(x/\sqrt{D_\zeta D_w})$ in the explicit Gross--Kohnen--Zagier factorization of higher Green values, which is odd in $x$. Proving $v_p(\log_pY)\ge2$ from that factorization is the last open step for (G3) in this family.
 
+\emph{The open step modulo $p$, and a large-scale check.} By Kummer's congruence $n^{-2}\equiv n^{p-3}\pmod p$ for $p\nmid n$, the weight-zero function $\theta\Psi^\flat$ is congruent modulo $p$ to $\theta^{p-3}g^\flat$, a mod-$p$ modular form of weight $2p-2\equiv0\pmod{p-1}$ with poles only at the pole of $x$. Since $-\log_pW/p\equiv q_p(W):=(W^{p-1}-1)/p\pmod p$, the congruence $C\equiv T_0$ (Proposition~\ref{prop:equivG3}) reads
+\[
+\frac{2cBz}{\sqrt{P(z)}}\,(\theta^{p-3}g^\flat)(z)\equiv q_p(W)\pmod p:
+\]
+a mod-$p$ form evaluated at the ordinary CM point equals the Fermat quotient of $W$. In weight two the analogue is Dwork's identity $\theta^{-1}(\mathrm{dlog}\,x)^\flat\equiv(x^p/\varphi^*x-1)/p\pmod p$, which holds identically in $t$. In weight four there is no global function whose Fermat quotient could take its place, because higher Green values are logarithms of algebraic numbers only at pairs of CM points. This is why the congruence is a CM-point statement and why its Gross--Zagier form ($v_p(\log_pY)\ge2$) is not formal.
+
+This form of the statement needs only arithmetic modulo $p$: $f\,H(t)^2(1-9t^2)^{p-1}$ is a polynomial modulo $p$, and $t_z$ is taken in $\mathbb F_{p^d}$ for each irreducible factor of $x(t)=z$ modulo $p$. We checked $C^2\equiv T_0^2\pmod p$ at every root, for all five CM series of $(10,3,9)$ and all primes $7\le p<700$ (\texttt{scripts/p3\_modp\_sweep.py}, \texttt{data/anomalous/p3\_modp\_sweep*.json}). Counting ordinary primes $p$ (those with $(D/p)=1$ for the CM discriminant $D$):
+
+\smallskip
+\begin{center}
+\begin{tabular}{lccccc}
+$z$ & $-1/12$ & $1/54$ & $1/100$ & $1/324$ & $-1/108$\\
+$D$ & $-4$ & $-12$ & $-8$ & $-120$ & $-84$\\
+ordinary $p<700$ checked & $58$ & $59$ & $61$ & $55$ & $56$
+\end{tabular}
+\end{center}
+\smallskip
+
+There are $289$ pairs $(z,p)$ and no failure. This includes the two series of class number four, where the canonical lift is not Frobenius-fixed and the unfolding argument above does not apply as stated. At every supersingular prime ($(D/p)=-1$), $H(t_z)\equiv0$, as it must be, since $H$ is the Hasse invariant. Two pairs are excluded because $v_p(T_0)>0$: $(1/100,67)$ and $(-1/108,23)$. Compared with the seven pairs at which (P3) was checked above, this tests the whole chain (P0)--(P2), (H1)--(H5) at the level of the leading digit across a full range of primes. By Proposition~\ref{prop:equivG3} it is equivalent to $v_p(\log_pY)\ge2$ at the Frobenius-fixed points among them.
+
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
 \Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .

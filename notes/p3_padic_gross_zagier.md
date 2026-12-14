@@ -121,3 +121,12 @@ C = −Σ a_n s_n. Hence (given the proved chain) Conjecture A at p ⇔ v_p(log_
 Numerics: v_p(log_p Y) = 2, 2, 3 for (1/54,7), (1/54,13), (−1/12,13). NOT formal: the weight-2 analogue has
 v_p(log_p Π x(ζ)) = 1. One p from the GZ normalization (D_ζ D_w)^{-1/2}, D_ζ = p² D_z; the other presumably from the
 odd Legendre weight P_1(x/√(D_ζ D_w)) in the explicit GKZ factorization. ⇒ last open step for G3 in this family.
+
+### Mod-p form of the open step; sweep to p < 700 (scripts/p3_modp_sweep.py)
+Kummer: theta Psi^flat == theta^{p-3} g^flat (mod p), a mod-p form of weight 2p-2; T0 == q_p(W) = (W^{p-1}-1)/p. So the open
+step says (2cBz/sqrt P) (theta^{p-3} g^flat)(z) == q_p(W) mod p: a mod-p form at the CM point = Fermat quotient of W.
+Weight-2 analogue = Dwork's identity theta^{-1}(dlog x)^flat == (x^p/phi*x - 1)/p, which holds identically; no weight-4
+global function exists (higher Green values are logs only at CM pairs) => explains why v_p(log_p Y) >= 2 is not formal.
+Sweep: C^2 == T0^2 mod p at every root (t_z in F_{p^d}), all five CM series, 7 <= p < 700: ordinary p counts
+58/59/61/55/56 for z = -1/12, 1/54, 1/100, 1/324, -1/108 (289 pairs, 0 failures; includes the class-number-4 series);
+H(t_z) == 0 at every supersingular p. Excluded: (1/100,67), (-1/108,23) with v_p(T0) > 0.

@@ -301,6 +301,11 @@ Conventions for the manuscript:
 - Remaining: write out the comparisons (rigid functoriality, Faltings/Tsuji for pairs, Nekovar mixed extensions) for the
   Scholl-projected relative motive; v_p(log_p Y) >= 2 for the mod-p corollary.
 
+### B-agent (2026-12-14): G3 <=> v_p(log_p Y) >= 2; mod-p sweep of the chain to p < 700
+- Prop prop:equivG3 (Serre-Tate expansion): given the proved chain, Conjecture A at p <=> v_p(log_p Y) >= 2. Not formal
+  (weight-2 analogue has v = 1). Mod-p form: (theta^{p-3} g^flat)(z) == Fermat quotient of W.
+- scripts/p3_modp_sweep.py: C^2 == T0^2 mod p for all five (10,3,9) CM series, 289 ordinary pairs p < 700, 0 failures.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.
