@@ -325,7 +325,7 @@ First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $
 Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
 \end{proof}
 
-The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8 (all $p\ge5$) and for the other families at $p<3000$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32 (all $p\ge5$) and for the other families at $p<3000$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
 
 \begin{theorem}[all digits]\label{thm:alldigits}
 Let $p\ge5$ with $p\nmid c$. Assume:
@@ -467,11 +467,100 @@ The expansion of Proposition~\ref{prop:L1red} was checked exactly for $p=7,11,13
 \textup{(L1)} holds for all $m$:
 \begin{itemize}
 \item for 6A, $(10,3,9)$, L5 and L8, for every $p\ge5$;
-\item for $(17,6,72)$, L9, Leg32 and Leg54, for every prime $5\le p<3000$.
+\item for Leg32, for every $p\ge5$ (Theorem~\ref{thm:L1leg32} below);
+\item for $(17,6,72)$, L9 and Leg54, for every prime $5\le p<3000$.
 \end{itemize}
-For the latter, (L0), (L1) at $m=2,3,4$ and the rank condition were verified prime by prime: $4\times428$ certificates. Hence Theorem~\ref{thm:alldigits} holds unconditionally in these ranges (with $p\nmid c$).
+For the last three, (L0), (L1) at $m=2,3,4$ and the rank condition were verified prime by prime: $4\times428$ certificates, Leg32 included. Hence Theorem~\ref{thm:alldigits} holds unconditionally in these ranges (with $p\nmid c$).
 \end{corollary}
-For a proof for all $p$ in the last four families, the two congruences $A_p\equiv\beta_p$ and $B_p\equiv0$ remain. They are finite Glaisher-type congruences mixing $q^2$ with weighted harmonic sums of $g_r$. For $(17,6,72)$, for example, $B_p\equiv0$ reads $S_1\equiv4q^2$, with $S_1=\sum_rK_r\bigl(\varphi_r-g_r/r-qg_r\bigr)$. It is checked for $p\le31$, but we have no proof.
+
+\subsection*{\texorpdfstring{Explicit $A_p$, $B_p$, and a proof for Leg32}{Explicit A\_p, B\_p, and a proof for Leg32}}
+
+Collecting the $p^2$-terms in the proof of Proposition~\ref{prop:L1red} gives $A_p$ and $B_p$ in closed form.
+
+\begin{lemma}\label{lem:L1AB}
+In Proposition~\ref{prop:L1red}, with $K_r=\binom{p-1}{r-1}\lambda^{p-r}/r$ and $S_0=\sum_{r=1}^{p-1}K_rg_r$,
+\[
+u_p-u_1\equiv p\,(\lambda q+S_0)\pmod{p^3},
+\]
+and modulo $p$
+\[
+A_p\equiv\sum_{r=1}^{p-1}K_r\Bigl(\varphi_r-\frac{g_r}r-H_{r-1}g_r\Bigr),\qquad
+B_p\equiv\frac{\lambda^2q^2}2+\sum_{r=1}^{p-1}K_r\Bigl(\psi_r-\lambda\varphi_r+\frac{\lambda g_r}r+\lambda qg_r\Bigr),
+\]
+where $K_r\equiv(-1)^{r-1}\lambda^{1-r}/r\pmod p$. In particular, if $u_p\equiv u_1\pmod{p^2}$, $A_p\equiv\beta_p$ and $B_p\equiv0$, then \textup{(L1)} holds for every $m\ge1$, with no rank condition.
+\end{lemma}
+\begin{proof}
+For $k=jp+r$, $r\ne0$, put $w_j=\binom{m-1}j\lambda^{m-1-j}$. By \eqref{eq:Cmpk} and (G1) the term is $pmK_rw_j$ times
+\[
+\Bigl(1-\frac{jp}r-p(m-1)H_{r-1}+pq(m-1-j)\Bigr)\bigl(g_jg_r+pjg_j\varphi_r+pjg_{j-1}\psi_r\bigr)\pmod{p^2}.
+\]
+Sum over $j$ with $\sum_jw_jg_j=u_{m-1}$, $\sum_jjw_jg_j=(m-1)(u_{m-1}-\lambda u_{m-2})$ and $\sum_jjw_jg_{j-1}=(m-1)u_{m-2}$. The order-$p$ part is $pmS_0u_{m-1}$. The order-$p^2$ part is $p^2m(m-1)$ times the displayed sums: the terms $pq(m-1)u_{m-1}$ and $-pq\sum_jjw_jg_j$ leave only $\lambda qg_r$ in $B_p$. The terms with $r=0$ add $p\lambda qmu_{m-1}$ and $p^2m(m-1)\frac{\lambda^2q^2}2u_{m-2}$. The case $m=1$ gives $u_p-u_1$.
+\end{proof}
+
+Let $t(n,r)=(-1)^r\binom nr\binom{n+r}r$, so that $\sum_rt(n,r)x^r$ is the shifted Legendre polynomial $P_n(1-2x)$.
+
+\begin{lemma}\label{lem:cheb}
+For $n\ge1$, as polynomials in $\varepsilon$,
+\[
+\sum_{r=0}^n\frac{(-n)_r(n)_r}{(2r)!}\binom{\varepsilon+2r}r=\frac{(-1)^n}2\binom\varepsilon n .
+\]
+\end{lemma}
+\begin{proof}
+Put $a_r=(-n)_r(n)_r/(2r)!$. Since $T_n(z)={}_2F_1(-n,n;\tfrac12;\tfrac{1-z}2)$, we have $\sum_ra_ry^r=T_n(1-y/2)$. Substitute $y=(1+x)^2/x$, so that $1-y/2=-(x+x^{-1})/2$ and $T_n(1-y/2)=(-1)^n(x^n+x^{-n})/2$. Multiply by $(1+x)^\varepsilon\in\Q[\varepsilon][[x]]$ and take the coefficient of $x^0$. On the left this is $\sum_ra_r[x^r](1+x)^{\varepsilon+2r}$; on the right it is $\frac{(-1)^n}2[x^n](1+x)^\varepsilon$.
+\end{proof}
+
+\begin{lemma}\label{lem:legharm}
+For $n\ge1$ and $t_r=t(n,r)$:
+\begin{enumerate}
+\item[(i)] $\sum_{r=1}^nt_r/r=-2H_n$ and $\sum_{r=1}^nt_r/r^2=-2H_n^2$;
+\item[(ii)] $\sum_{r=1}^nt_r\,(H_{2r}-H_r)/r=-H_n^{(2)}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Comparing poles, $\sum_{r=0}^nt_r/(x+r)=x^{-1}\prod_{j=1}^n(j-x)/(j+x)$. Expand both sides minus $1/x$ at $x=0$; the right side is $-2H_n+2H_n^2x+O(x^2)$.
+
+(ii) Differentiate Lemma~\ref{lem:cheb} at $\varepsilon=0$. Since $\frac{d}{d\varepsilon}\binom{\varepsilon+2r}r\big|_0=\binom{2r}r(H_{2r}-H_r)$ and $a_r\binom{2r}r=nt_r/(n+r)$, this gives
+\[
+\sum_{r=1}^n\frac{t(n,r)\,(H_{2r}-H_r)}{n+r}=-\frac1{2n^2}.
+\]
+Now $t(n,r)-t(n-1,r)=\frac{2r}{n+r}t(n,r)$. So the left side $f(n)$ of (ii) satisfies $f(n)-f(n-1)=-1/n^2$, and $f(0)=0$.
+\end{proof}
+
+\begin{theorem}\label{thm:L1leg32}
+\textup{(L0)} and \textup{(L1)} hold for Leg32, $u_n=\sum_k\binom nk16^{n-k}(-1)^k\binom{2k}k^2$, for every prime $p\ge5$ and every $m\ge1$.
+\end{theorem}
+\begin{proof}
+Let $N=(p-1)/2$, $t_r=t(N,r)$, $D_r=H_{2r}-H_r$, and let $q_2=(2^{p-1}-1)/p$. Three inputs:
+\begin{enumerate}
+\item[(a)] $\binom{2r}r^2/16^r=\binom{-1/2}r^2\equiv t_r\pmod{p^2}$ for $r\le N$, because $t_r=\binom{-1/2+p/2}r\binom{-1/2-p/2}r$ and the terms linear in $p$ cancel. For $N<r<p$, $\binom{2r}r^2\equiv0\pmod{p^2}$.
+\item[(b)] Lehmer: $H_N\equiv-2q_2+pq_2^2\pmod{p^2}$. Also $q=q_{16}\equiv4q_2+6pq_2^2\pmod{p^2}$, and $H^{(2)}_N\equiv0\pmod p$.
+\item[(c)] (G1) holds with $\psi_r=0$, $\varphi_r=4g_rD_r$ for $r\le N$ (by (D2)) and $\varphi_r=0$ for $r>N$ (both sides vanish modulo $p^2$).
+\end{enumerate}
+\emph{(L0) and $\beta_p$.} Modulo $p^2$, $K_r\equiv(-1)^{r-1}(1+pq)(1-pH_{r-1})16^{1-r}/r$. By (a), $S_0\equiv-16(1+pq)\sum_{r\le N}t_r(1-pH_{r-1})/r$. Lemma~\ref{lem:legharm}(i) and (b) give
+\[
+\lambda q+S_0\equiv p\Bigl(-128q_2^2+16\sum_{r\le N}\frac{t_rH_{r-1}}r\Bigr)\pmod{p^2}.
+\]
+By Lemma~\ref{lem:L1AB} this is (L0), and $\beta_p$ is the bracket.
+
+\emph{$A_p\equiv\beta_p$.} Modulo $p$, $K_rg_r\equiv-16t_r/r$ for $r\le N$ and $g_r\equiv0$ for $r>N$. By Lemma~\ref{lem:L1AB} and (c), $A_p\equiv-16\sum_rt_r(4D_r-H_r)/r$. Hence, using $H_r-H_{r-1}=1/r$,
+\[
+A_p-\beta_p\equiv-64\sum_r\frac{t_rD_r}r+16\sum_r\frac{t_r}{r^2}+128q_2^2=64H_N^{(2)}-32H_N^2+128q_2^2\equiv0
+\]
+by Lemma~\ref{lem:legharm} and (b).
+
+\emph{$B_p\equiv0$.} Likewise $B_p\equiv128q^2-256\sum_rt_r(q+1/r-4D_r)/r=128q^2-256\bigl(-2qH_N-2H_N^2+4H_N^{(2)}\bigr)$. With $q\equiv4q_2$ and $H_N\equiv-2q_2$ this is $2048q_2^2-2048q_2^2=0$.
+
+Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
+\end{proof}
+
+The identity in Lemma~\ref{lem:legharm}(ii) was found numerically. Lemma~\ref{lem:L1AB} was checked against the expansion of $u_{mp}$, $m\le5$, for all four families at $7\le p<40$; the inputs (a), (b) and the formula for $\beta_p$ at $5\le p<150$ (\texttt{scripts/l1\_geometric\_proof.py}).
+
+\emph{The other three families.} Lemma~\ref{lem:L1AB} makes $A_p\equiv\beta_p$ and $B_p\equiv0$ explicit, but we have no proof for all $p$.
+\begin{itemize}
+\item For Leg54, $g_r/27^r\equiv(-1)^r\binom{-1/3}r\binom{-2/3}r$ is again a Legendre sum modulo $p$, now with $n\equiv-1/3$. But $g_r$ is not a square: the terms with one carry ($p<3r<2p$) are $\equiv0\pmod p$ only, and they enter $S_0$ at order $p$ and $A_p,B_p$ through $\varphi_r=3g_r/p$. The shifts $\pm p/3$ are not symmetric, so the cancellation in (a) fails.
+\item L9 has the same $g$ at multiples of $3$, and also $\psi_r\ne0$.
+\item For $(17,6,72)$ the Franel numbers have no product formula, so there is no partial-fraction identity of the kind used above. Here $B_p\equiv0$ reads $S_1\equiv4q^2$, with $S_1=\sum_rK_r\bigl(\varphi_r-g_r/r-qg_r\bigr)$.
+\end{itemize}
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
 Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$ $(m=n-1)$ for $n\ge2$, with $w_0=0$ and $w_1=1$. Then $s_k=\frac12\binom{2k}kw_k$ for $0\le k<p$.
@@ -692,7 +781,7 @@ We describe the route to a proof of (G3), for the C-families with real $k$ first
 \item[(P0)] \emph{The anomaly as a truncated companion.} We have $\chi(p)X_p\equiv2c\,\varepsilon_pz\,((A+B\theta)(2s_p))(z)\pmod p$, with $2s_k=\binom{2k}kw_k$.
 \begin{itemize}
 \item The Frobenius-matrix form in degrees $<2p$ is proved here (Proposition~\ref{prop:defect}, Lemma~\ref{lem:companion}).
-\item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) given the Lucas-type supercongruence (L1). (L1) is proved for 6A, $(10,3,9)$, L5 and L8 for every $p\ge5$, and for the other four families for every $p<3000$ (Proposition~\ref{prop:L1sym}, Corollary~\ref{cor:L1}).
+\item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) given the Lucas-type supercongruence (L1). (L1) is proved for 6A, $(10,3,9)$, L5, L8 and Leg32 for every $p\ge5$, and for the other three families for every $p<3000$ (Proposition~\ref{prop:L1sym}, Theorem~\ref{thm:L1leg32}, Corollary~\ref{cor:L1}).
 \item The passage from $\rho_p$ to $S_p$ (Observation~\ref{obs:rho}) is numerical.
 \item The latter reduces to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with (G1) and (G2). The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ ought to give it, and this is the cleanest way to organize (P0). Open.
 \end{itemize}
@@ -1142,7 +1231,7 @@ Columns: the series $\sum(A+Bn)u_nz^n$; $D$; the field $k$ and $X_p$ (Conjecture
 \input{anomalous_table.tex}
 
 \section*{Reproducibility}
-All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Exact $S_p$ modulo $p^4$: \texttt{c/lawdata.c}, \texttt{run\_anomalous.py}. $p^2$ fits: \texttt{fit\_p2.py}, \texttt{fit\_cm.py}, \texttt{fit\_quadsub.py}. $p^4$ fits: \texttt{fit\_p3dilog.py}, \texttt{fit\_p3q2.py} (\texttt{LEAN=1}), \texttt{p3\_status.py}. Proofs: \texttt{prove\_clausen.py}, \texttt{prove\_pullbacks.py}, \texttt{verify\_lemmas.py}, \texttt{ballot\_identity\_check.py}. Numerics of \S\ref{sec:numerics}: \texttt{h1\_frobenius*.py}, \texttt{h1\_sym2\_formula.py}, \texttt{g1\_beukers\_check.py}, \texttt{g1\_corrected\_congruence.py}, \texttt{twisted\_law\_algebraic\_point.py}, \texttt{cm\_values\_6A\_96.py}. The history of the working notes is in \texttt{notes/proof\_sketch/history/}.
+All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Exact $S_p$ modulo $p^4$: \texttt{c/lawdata.c}, \texttt{run\_anomalous.py}. $p^2$ fits: \texttt{fit\_p2.py}, \texttt{fit\_cm.py}, \texttt{fit\_quadsub.py}. $p^4$ fits: \texttt{fit\_p3dilog.py}, \texttt{fit\_p3q2.py} (\texttt{LEAN=1}), \texttt{p3\_status.py}. Proofs: \texttt{prove\_clausen.py}, \texttt{prove\_pullbacks.py}, \texttt{verify\_lemmas.py}, \texttt{ballot\_identity\_check.py}, \texttt{l1\_geometric\_proof.py}. Numerics of \S\ref{sec:numerics}: \texttt{h1\_frobenius*.py}, \texttt{h1\_sym2\_formula.py}, \texttt{g1\_beukers\_check.py}, \texttt{g1\_corrected\_congruence.py}, \texttt{twisted\_law\_algebraic\_point.py}, \texttt{cm\_values\_6A\_96.py}. The history of the working notes is in \texttt{notes/proof\_sketch/history/}.
 
 \begin{thebibliography}{99}
 \bibitem{BdJ} A.~Besser and R.~de~Jeu, The syntomic regulator for the $K$-theory of fields, \emph{Ann. Sci. \'Ec. Norm. Sup\'er. (4)} \textbf{36} (2003), 867--924.
