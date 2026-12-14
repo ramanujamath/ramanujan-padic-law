@@ -1,0 +1,11 @@
+{
+ "p": 7,
+ "n_translates": 6,
+ "prod_x": {
+  "2": -6,
+  "3": -22,
+  "5": -8,
+  "11": -4
+ },
+ "note": "reproduces the task data exactly"
+}

@@ -198,3 +198,31 @@ sum_{cond p} L(zeta) = ((p-1)c/(1-c) - 1) R(1) + p (U R)(1); for c = 1/p: = p (U
 (U R)(1) == 0 mod p. Weight 2: c = 1/p, R = Dwork Fermat-quotient function, (UR)(1) generic => v = 1. Weight 4 needs the
 constant c for the weight-0 component (Tate residue, eigenvalue p) and (UR)(1) == 0 — open.  R1 handed to agent A
 (COORDINATION.md task).
+
+### R1, agent A (2026-12-14): weight-2 data for eight primes; x is the inverse Hauptmodul of X_0(6)^+
+- **Structure.** x = t(1-t)(1-9t)/(1-9t^2)^2 (t = eta1^4 eta6^8/(eta2^8 eta3^4)) is invariant under the Klein group
+  {t, 1/(9t), (1-t)/(1-9t), (1-9t)/(9(1-t))}, the action of W_6, W_2, W_3 on t (checked symbolically). deg_t x = 4 = the
+  group order, so x is a degree-one function on X_0(6)^+ (all three Atkin-Lehner involutions), with its zero at the cusp
+  and its pole at the image of w. Hence J := 1/x is a Hauptmodul of X_0(6)^+ with J(w) = infinity, and for the Hauptmodul
+  J' = 1/x - (const) normalised at the cusp, prod x(zeta) = prod 1/J(zeta). So the weight-2 numbers are
+  CM-value differences of the Hauptmodul of Gamma_0(6)^+: the setting of Yang-Yin, "Difference of modular functions and
+  their CM value factorization" (Trans. AMS 371 (2019)), which treats J_N^* for genus-zero X_0(N)^*, via Borcherds
+  products and big CM values.  Our pair (disc -12p^2, disc -3) is the same-field (non-coprime) case.
+- **Data** (scripts/r1_level6_gz.py: t from its q-series at the p+1 Hecke translates of tau_z = i/sqrt3, the one(s) with
+  p | 3k^2+1 removed; the product is identified as a rational to relative error < 1e-100; data/r1/weight2_p.json).
+  Reproduces the task data for p = 7, 13 exactly. New:
+      p=5  (inert):  2^-6  3^-20  11^-2 17^-2
+      p=11 (inert):  2^-12 3^-40  5^-16 17^-2 23^-4 41^-2
+      p=17 (inert):  2^-18 3^-64  5^-16 11^-8 29^-4 41^-2 47^-4 59^-2
+      p=19 (split):  2^-18 3^-66  5^-16 11^-8 17^-10 23^-4 29^-4
+      p=23 (inert):  2^-24 3^-84  5^-24 11^-10 17^-2 29^-4 53^-4 71^-4 83^-2 89^-2
+      p=29 (inert):  2^-30 3^-104 5^-32 11^-12 17^-8 23^-4 41^-2 53^-4 59^-4 89^-2 107^-2 113^-2
+- **Observed.** v_2 = -(number of conductor-p translates) (= -(p+1) inert, -(p-1) split); all l >= 5 are == 2 mod 3;
+  l = p never occurs.  Against Lauter-Viray level one (per y, m_y = 9p^2 - y^2): some y are dropped entirely (p=5: y=8, 14;
+  p=11: y = 4, 14, 20, 26) and some are kept with a changed count (p=11, l=17: y=16, m = 7^2*17, LV term 3, level-6
+  weight 1 per sign; l=23: y=10, m = 23*43, LV 2, level 6 weight 2). So the change is in the local factors at the primes
+  of the cofactor as well as at 2, 3, consistent with the non-Heegner level structure of w (disc -3 is not a square
+  mod 24, so w is not a Heegner point of X_0(6); its 6-isogenous curve has CM by a non-maximal order).
+- **Next.** Derive the count from Yang-Yin's formula for X_0(6)^* (their local factors W_l and the big-CM lattice), or
+  from optimal embeddings into level-6 Eichler orders with w's actual level structure; fit only after that, using the
+  eight primes above as test data (cheap to extend: p = 31, 37 take a few minutes each).

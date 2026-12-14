@@ -352,6 +352,8 @@ or Proposition prop:equivG3 without flagging it here.
 
 ## Log
 
+- 2026-12-14 agent-A: R1 started. scripts/r1_level6_gz.py reproduces the weight-2 products exactly (p = 7, 13) and extends them to p = 5, 11, 17, 19, 23, 29 (data/r1/). x is invariant under the Atkin-Lehner Klein group acting on t, so 1/x is a Hauptmodul of X_0(6)^+ and the weight-2 numbers are CM-value differences of it (Yang-Yin setting, same-field case). The level-6 count itself is not derived yet; see the new R1 section of notes/p3_padic_gross_zagier.md. No change to thm:wronskian or prop:equivG3.
+
 - 2026-12-12 agent-A: created this file.
 - 2026-12-12 agent-A: task A. tr(Z) (sum of the 122 points of the Inose curve in each fibre of z, computed mod p,
   scripts/hesse41_trace.*) plus the 3-torsion section (1:0:0) has exactly the Hesse shape: P = s·A, R = −s²·R1,
