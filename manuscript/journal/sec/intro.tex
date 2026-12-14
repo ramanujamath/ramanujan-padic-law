@@ -60,11 +60,11 @@ So the anomaly is the defect of truncating in the pulled-back coordinate $x$ ins
 Let $s_k\in\F_p$ ($0\le k<p$) solve the recurrence of $v_k$ for $k\ge2$, with $s_0=0$ and $s_1=1$, and put $\varepsilon_p\equiv u_{p-1}\pmod p$. By Lemma~\ref{lem:companion}, $s_k=\frac12\binom{2k}kw_k$, where $w_k$ is the Ap\'ery companion sequence of $u_k$.
 
 \begin{mainthm}[\S\ref{sec:digits}]\label{mthm:digits}
-Let $(a,b,c)$ be one of 6A, $(10,3,9)$, L5, L8, L9, Leg32, Leg54, and $p\ge5$ with $p\nmid c$. Then for all $m\ge1$ and $0\le k<p$
+Let $(a,b,c)$ be one of the eight C-families and $p\ge5$ with $p\nmid c$. Then for all $m\ge1$ and $0\le k<p$
 \[
 v_{mp+k}\equiv v_m\,r_k(mp)+p^2m(2m-1)\Bigl(\frac{2(u_p-u_1)}{p^2}v_k-4c\,\varepsilon_ps_k\Bigr)v_{m-1}\pmod{p^3},
 \]
-where $r_k(v)$ is the deformation of the recurrence used to build Dwork's Frobenius matrix. The same holds for $(17,6,72)$ at every $p<3000$, and at every $p$ for which three explicit congruences for Franel numbers hold (Proposition~\ref{prop:L1franel}).
+where $r_k(v)$ is the deformation of the recurrence used to build Dwork's Frobenius matrix.
 \end{mainthm}
 
 This is Theorem~\ref{thm:alldigits}, made unconditional by the Lucas-type congruence (L1) of Corollary~\ref{cor:L1}. In terms of Dwork's Frobenius matrix $\Phi$ it says that the defect $\Phi_{00}-G_0$ is $p^2x^p(\alpha_pP_p+\beta_ps_p)$ modulo $p^3$ in all degrees, with $\beta_p=-4c\varepsilon_p$.

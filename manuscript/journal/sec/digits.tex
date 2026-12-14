@@ -74,7 +74,7 @@ First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $
 Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
 \end{proof}
 
-The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation holds in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54, L9 (all $p\ge5$) and for $(17,6,72)$ at $p<3000$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is Hypothesis~\ref{hyp:T}.
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation holds in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54, L9 and $(17,6,72)$, for all $p\ge5$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is Hypothesis~\ref{hyp:T}.
 
 \begin{theorem}[all digits]\label{thm:alldigits}
 Let $p\ge5$ with $p\nmid c$. Assume:
@@ -218,7 +218,7 @@ The expansion of Proposition~\ref{prop:L1red} was checked exactly for $p=7,11,13
 \item for 6A, $(10,3,9)$, L5 and L8, for every $p\ge5$;
 \item for Leg32 and Leg54, for every $p\ge5$ (Theorems~\ref{thm:L1leg32} and~\ref{thm:L1leg54} below);
 \item for L9, for every $p\ge5$ (Theorem~\ref{thm:L1L9} below);
-\item for $(17,6,72)$, for every prime $5\le p<3000$, and at every prime where the three Franel congruences of Proposition~\ref{prop:L1franel} hold.
+\item for $(17,6,72)$, for every $p\ge5$ (Theorem~\ref{thm:L1franel} below).
 \end{itemize}
 For $(17,6,72)$ and L9, (L0), (L1) at $m=2,3,4$ and the rank condition were verified prime by prime: $4\times428$ certificates, Leg32 and Leg54 included. Hence Theorem~\ref{thm:alldigits} holds unconditionally in these ranges (with $p\nmid c$).
 \end{corollary}
@@ -415,7 +415,7 @@ B_p\equiv\frac92q^2+\sum_s\Bigl(-\frac{t_s}s\Bigr)\Bigl(-3D_s+\frac1s+3q\Bigr)+3
 Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
 \end{proof}
 
-\emph{$(17,6,72)$.} Here $\lambda=8$ and $g_k=(-1)^kf_k$. The Franel numbers have no product formula, and the proof stops at three explicit congruences.
+\emph{$(17,6,72)$.} Here $\lambda=8$ and $g_k=(-1)^kf_k$. The Franel numbers have no product formula. Proposition~\ref{prop:L1franel} reduces (L1) to two congruences, and Theorem~\ref{thm:L1franel} proves them, using a reflection of the Franel numbers modulo $p^2$ and a supercongruence for the Ap\'ery numbers.
 
 \begin{proposition}\label{prop:L1franel}
 Let $p\ge5$, $q=q_8=(8^{p-1}-1)/p$, and $F'_r=\sum_b\binom rb^3(H_r-H_b)$. For $(17,6,72)$, \textup{(G0)} and \textup{(G1)} hold with $\psi=0$ and $\varphi_r=3(-1)^rF'_r$, and modulo $p$
@@ -426,9 +426,9 @@ B_p\equiv32q^2+64\sum_{r=1}^{p-1}\frac{3F'_r-f_r/r-qf_r}{r\,8^r}.
 Consequently \textup{(L0)} and \textup{(L1)} for all $m$ hold at every prime $p$ for which
 \begin{align*}
 &\text{(I)}\quad\sum_{r=1}^{p-1}\frac{f_r}{r\,8^r}\equiv q-\frac p2q^2\ \Bigl(\equiv\frac1p\log_p8^{p-1}\Bigr)\pmod{p^2},\\
-&\text{(II)}\quad\sum_{r=1}^{p-1}\frac{F'_r}{r\,8^r}\equiv0\pmod p,\qquad
-\text{(III)}\quad\sum_{r=1}^{p-1}\frac{f_r}{r^2\,8^r}\equiv-\frac{q^2}2\pmod p .
+&\text{(II$'$)}\quad3\sum_{r=1}^{p-1}\frac{F'_r}{r\,8^r}-\sum_{r=1}^{p-1}\frac{f_r}{r^2\,8^r}\equiv\frac{q^2}2\pmod p .
 \end{align*}
+Both hold for every $p\ge5$ (Theorem~\ref{thm:L1franel}).
 \end{proposition}
 \begin{proof}
 (G0) holds since the terms with $p\nmid i$ in $f_{jp}$ are cubes of multiples of $p$. For (G1), expand $f_{jp+r}=\sum_{a,b}\binom{jp+r}{ap+b}^3$. Terms with $b>r$ are $\equiv0\pmod{p^3}$. For $b\le r$, (D2) gives $\binom{jp+r}{ap+b}\equiv\binom ja\binom rb\bigl(1+p(jH_r-aH_b-(j-a)H_{r-b})\bigr)\pmod{p^2}$. Cube, sum over $a$ using $\sum_aa\binom ja^3=\sum_a(j-a)\binom ja^3=\frac j2f_j$, and then use the symmetry $b\leftrightarrow r-b$: $f_{jp+r}\equiv f_j(f_r+3pjF'_r)$. The signs give $\varphi_r=3(-1)^rF'_r$.
@@ -437,10 +437,111 @@ With $K_r\equiv(-1)^{r-1}8^{1-r}/r$, we get $K_rg_r\equiv-8f_r/(r8^r)$ and $K_r\
 \[
 \lambda q+S_0\equiv8q-8(1+pq)\Sigma_1+8p\sum_r\frac{H_{r-1}f_r}{r8^r}\equiv p\Bigl(-8\gamma-8q^2+8\sum_r\frac{H_rf_r}{r8^r}-8\sum_r\frac{f_r}{r^28^r}\Bigr)\pmod{p^2}.
 \]
-This is (L0), and $\beta_p$ is the bracket. By (I), $\gamma\equiv-q^2/2$; with (III), $\beta_p\equiv8\sum_rH_rf_r/(r8^r)$, which is $A_p$ by (II). Finally (I)--(III) give $B_p\equiv32q^2+64\bigl(\frac{q^2}2-q^2\bigr)=0$. Lemma~\ref{lem:L1AB} finishes the proof.
+This is (L0), and $\beta_p$ is the bracket. Put $\Sigma_2=\sum_rf_r/(r^28^r)$ and $\Sigma_F=\sum_rF'_r/(r8^r)$. By (I), $\gamma\equiv-q^2/2$, so $\beta_p\equiv-4q^2+8\sum_rH_rf_r/(r8^r)-8\Sigma_2$, and $A_p-\beta_p\equiv4q^2+8\Sigma_2-24\Sigma_F$. Since $\Sigma_1\equiv q\pmod p$, $B_p\equiv64(3\Sigma_F-\Sigma_2)-32q^2$. Both vanish by (II$'$). Lemma~\ref{lem:L1AB} finishes the proof.
 \end{proof}
 
-The congruences (I) and (III) hold for $5\le p<3000$, and (II) for $5\le p<1000$. The formulas for $A_p$, $B_p$ of Theorem~\ref{thm:L1L9} and Proposition~\ref{prop:L1franel} were checked against the expansion of $u_{mp}$, $m\le5$, at $7\le p<45$, and the congruences used in the proof of Theorem~\ref{thm:L1L9} for $5\le p<200$ (\repofile{scripts/l1_l9_franel.py}). Congruence (I) is the Franel analogue of the identity $\sum_{r<p}v_r/r\equiv\frac1p\log_p27^{p-1}\pmod{p^2}$ used for Leg54. A proof would need the analogue of Lemma~\ref{lem:xi} for the Franel numbers.
+\emph{Proof of (I) and (II$'$).} Write $q_2=(2^{p-1}-1)/p$, so that $q\equiv3q_2+3pq_2^2\pmod{p^2}$. Let $\varphi_n(\varepsilon)=\sum_{b=0}^n\binom{n+\varepsilon}b^3\in\Q[\varepsilon]$. Since $\frac{d}{d\varepsilon}\binom{n+\varepsilon}b\big|_0=\binom nb(H_n-H_{n-b})$ for $b\le n$, the symmetry $b\leftrightarrow n-b$ gives
+\[
+\varphi_n(\varepsilon)\equiv f_n+3\varepsilon F'_n\pmod{\varepsilon^2}.
+\]
+For $n<p$ the coefficients of $\varphi_n$ lie in $\Z_{(p)}$.
+
+\begin{lemma}\label{lem:franeleps}
+For $n\ge1$, modulo $\varepsilon^2$ (indeed modulo $\varepsilon^3$),
+\[
+(n+1+\varepsilon)^2\varphi_{n+1}(\varepsilon)-\bigl(7(n+\varepsilon)^2+7(n+\varepsilon)+2\bigr)\varphi_n(\varepsilon)-8(n+\varepsilon)^2\varphi_{n-1}(\varepsilon)\equiv0 .
+\]
+\end{lemma}
+\begin{proof}
+Let $s(x,b)=\binom xb^3$ and
+\[
+G(x,b)=\frac{b^3P(x,b)}{x(x+1)^3}\binom{x+1}b^3,\qquad P=4b^3-18b^2x-12b^2+27bx^2+39bx+12b-14x^3-32x^2-22x-4 .
+\]
+For every integer $b\ge0$, as rational functions of $x$,
+\[
+(x+1)^2s(x+1,b)-(7x^2+7x+2)s(x,b)-8x^2s(x-1,b)=G(x,b+1)-G(x,b).
+\]
+Dividing by $s(x-1,b)$, this is an identity of rational functions in $x$ and $b$, which one checks directly; it is Zeilberger's certificate for Franel's recurrence. Sum over $0\le b\le N$ with $N\ge n+2$. Since $G(x,0)=0$, the right side is $G(x,N+1)$, which at $x=n+\varepsilon$ is $O(\varepsilon^3)$: $\binom{n+1+\varepsilon}{N+1}$ is $O(\varepsilon)$ and the prefactor is regular at $x=n$. On the left, the terms with $b>m$ in $\sum_{b\le N}s(m+\varepsilon,b)$ are $O(\varepsilon^3)$ for $m=n-1,n,n+1$, so the left side is the displayed expression modulo $\varepsilon^3$.
+\end{proof}
+
+\begin{lemma}\label{lem:franelrefl}
+Let $p\ge5$ and $0\le k\le p-1$. Then
+\[
+\text{(a)}\ \ (-8)^kf_{p-1-k}\equiv(1+3pq_2)f_k-3pF'_k\pmod{p^2},\qquad
+\text{(b)}\ \ (-8)^kF'_{p-1-k}\equiv q_2f_k-F'_k\pmod p .
+\]
+\end{lemma}
+Modulo $p$, (a) is the reflection $f_k\equiv(-8)^kf_{p-1-k}$ of Jarvis and Verrill (see \cite[Remark~1.1]{SunFr}).
+\begin{proof}
+Put $\psi_k(\varepsilon)=(-8)^k\varphi_{p-1-k}(\varepsilon)$. Multiplying Lemma~\ref{lem:franeleps} at $n=p-1-k$ by $(-8)^{k+1}/8$ shows that, for $1\le k\le p-2$ and modulo $\varepsilon^2$,
+\[
+(N+1)^2\psi_{k+1}=(7N^2+7N+2)\psi_k+8N^2\psi_{k-1},\qquad N=k-p-\varepsilon ,\tag{R}
+\]
+i.e.\ $\psi$ satisfies Franel's recurrence at the index $k-p-\varepsilon$. Two inputs: $\binom{p-1}b\equiv(-1)^b(1-pH_b)\pmod{p^2}$ and
+\[
+\sum_{b=1}^{p-1}(-1)^bH_b=\sum_{i\le p-1,\ i\text{ even}}\frac1i=\tfrac12H_{(p-1)/2}\equiv-q_2\pmod p .
+\]
+They give $f_{p-1}\equiv1+3pq_2\pmod{p^2}$ and $F'_{p-1}\equiv-\sum_b(-1)^bH_b\equiv q_2\pmod p$ (using $H_{p-1}\equiv0$).
+
+(a) Set $\varepsilon=0$, so $\psi_k=(-8)^kf_{p-1-k}$ satisfies (R) at $N=k-p$ exactly. The polynomial of Lemma~\ref{lem:franeleps} at $n=k$, $1\le k\le p-2$, has coefficients in $\Z_{(p)}$ and is divisible by $\varepsilon^2$; at $\varepsilon=-p$ it is therefore $\equiv0\pmod{p^2}$. So $\chi_k=\varphi_k(-p)\equiv f_k-3pF'_k$ satisfies (R) at $N=k-p$ modulo $p^2$ as well. The leading coefficient $(k+1-p)^2$ is a unit for $k\le p-2$, so it suffices to compare $\psi_0,\psi_1$ with $(1+3pq_2)\chi_0,(1+3pq_2)\chi_1$. First, $\psi_0=f_{p-1}\equiv1+3pq_2$ and $\chi_0=1$. Second, Franel's recurrence at $n=p-1$ reads $p^2f_p=(7p^2-7p+2)f_{p-1}+8(p-1)^2f_{p-2}$, so $\psi_1=-8f_{p-2}\equiv(2-7p)(1+2p)f_{p-1}\equiv(2-3p)(1+3pq_2)\pmod{p^2}$, while $\chi_1=1+(1-p)^3\equiv2-3p$.
+
+(b) Work in $\F_p[\varepsilon]/(\varepsilon^2)$, where (R) is the recurrence at the index $k-\varepsilon$, as is Lemma~\ref{lem:franeleps} for $\varphi_k(-\varepsilon)$. Again compare initial values. $\psi_0=\varphi_{p-1}(\varepsilon)\equiv1+3\varepsilon q_2$. For $\psi_1$, take Lemma~\ref{lem:franeleps} at $n=p-1$. Its first term is $(p+\varepsilon)^2(f_p+3\varepsilon F'_p)\equiv p^2f_p+\varepsilon(2pf_p+3p^2F'_p)\pmod{\varepsilon^2}$, and both coefficients are $\equiv0\pmod p$: $F'_p=H_p+\sum_{0<b<p}\binom pb^3(H_p-H_b)$ with $p^2H_p\equiv p\pmod{p^2}$. Hence $(2-7\varepsilon)\varphi_{p-1}\equiv-8(1-2\varepsilon)\varphi_{p-2}$, and $\psi_1\equiv(2-3\varepsilon)(1+3\varepsilon q_2)=(1+3\varepsilon q_2)\varphi_1(-\varepsilon)$. So $\psi_k\equiv(1+3\varepsilon q_2)\varphi_k(-\varepsilon)$ for $0\le k\le p-1$. The coefficient of $\varepsilon$ is (b).
+\end{proof}
+
+\begin{lemma}\label{lem:franelblock}
+For $p\ge5$, with $S_a=\sum_{n=1}^{p-1}(-1)^nf_{n-1}/n$ and $B=\sum_{n=p+1}^{2p-1}(-1)^nf_{n-1}/n$,
+\[
+pS_a\equiv f_{p-1}-1\pmod{p^3},\qquad pB\equiv1-\tfrac12f_{2p-1}\pmod{p^3},
+\]
+and $f_{p-1}\equiv8^{p-1}$, $f_{2p-1}\equiv2\cdot64^{p-1}\pmod{p^3}$. Hence $S_a\equiv3q_2+3pq_2^2$ and $B\equiv-6q_2-15pq_2^2\pmod{p^2}$.
+\end{lemma}
+\begin{proof}
+Let $A_n=\sum_j\binom nj^2\binom{n+j}j^2$. Strehl's identity $A_n=\sum_k\binom nk\binom{n+k}kf_k$ \cite{Strehl}, $\binom nk\binom{n+k}k=\binom{2k}k\binom{n+k}{2k}$ and $\sum_{n=k}^{N-1}(2n+1)\binom{n+k}{2k}=\frac{N(2k+1)}{k+1}\binom{N+k}{2k+1}$ (induction on $N$) give
+\[
+\sum_{n=0}^{N-1}(2n+1)A_n=N^2\sum_{k=0}^{N-1}f_kV_k(N),\qquad V_k(N)=\frac{\prod_{i=1}^k(N^2-i^2)}{k!^2(k+1)} .
+\]
+By Y.~Zhang's Dwork-type congruence \cite[Theorem~1.1, (1.3)]{ZhangY} with $n=1,2$, the left side is $\equiv p$ for $N=p$ and $\equiv16p$ for $N=2p$, modulo $p^4$.
+
+$N=p$: for $k\le p-2$, $V_k(p)\equiv(-1)^k/(k+1)\pmod{p^2}$, and $pV_{p-1}(p)=\prod_{i<p}(1-p^2/i^2)\equiv1\pmod{p^3}$ since $H^{(2)}_{p-1}\equiv0\pmod p$. So $p\sum_{k\le p-2}(-1)^kf_k/(k+1)+f_{p-1}\equiv1\pmod{p^3}$, which is the first claim.
+
+$N=2p$: for $k\le p-2$, $pV_k\equiv p(-1)^k/(k+1)$, and $pV_{p-1}\equiv1\pmod{p^3}$. For $p\le k\le2p-1$, the factor $i=p$ of the product is $3p^2$, and $k!^2=p^2(k!/p)^2$ with $k!/p$ a unit. The other factors give $(-1)^{k-1}(k!/p)^2\prod_{i\ne p}(1-4p^2/i^2)$, and $\sum_{i<2p,\,i\ne p}i^{-2}\equiv2H^{(2)}_{p-1}\equiv0\pmod p$. So $pV_k\equiv-3p(-1)^k/(k+1)\pmod{p^3}$ for $k\le2p-2$, and $pV_{2p-1}\equiv\frac32$. Hence $1+3pB+\frac32f_{2p-1}\equiv4\pmod{p^3}$, using the case $N=p$.
+
+For $f_{2p-1}$, the symmetry $b\leftrightarrow2p-1-b$ gives $f_{2p-1}=2\sum_{b<p}\binom{2p-1}b^3$, and $\binom{2p-1}b\equiv(-1)^b\bigl(1-2pH_b+2p^2(H_b^2-H_b^{(2)})\bigr)\pmod{p^3}$. So
+\[
+f_{2p-1}\equiv2\sum_{b=0}^{p-1}(-1)^b\bigl(1-6pH_b+18p^2H_b^2-6p^2H_b^{(2)}\bigr)\pmod{p^3}.
+\]
+Now $\sum_b(-1)^bH_b=\frac12H_{(p-1)/2}\equiv-q_2+\frac p2q_2^2\pmod{p^2}$ (Lehmer \cite{Leh}), $\sum_b(-1)^bH_b^{(2)}=\frac14H^{(2)}_{(p-1)/2}\equiv0$ and $\sum_b(-1)^bH_b^2\equiv q_2^2\pmod p$ \cite[proof of Lemma~2.5]{SunFr}. This gives $f_{2p-1}\equiv2(1+6pq_2+15p^2q_2^2)\equiv2(1+pq_2)^6$. In the same way $\binom{p-1}b^3\equiv(-1)^b\bigl(1-3pH_b+\frac{p^2}2(9H_b^2-3H_b^{(2)})\bigr)$ gives $f_{p-1}\equiv1+3pq_2+3p^2q_2^2\equiv(1+pq_2)^3$; this is \cite[Lemma~2.5]{SunFr}, and the first claim is \cite[(1.11)]{SunFr}.
+\end{proof}
+
+\begin{theorem}\label{thm:L1franel}
+For every prime $p\ge5$ the congruences \textup{(I)} and \textup{(II$'$)} of Proposition~\ref{prop:L1franel} hold. Hence \textup{(L0)} and \textup{(L1)} hold for $(17,6,72)$ for every $p\ge5$ and every $m\ge1$.
+\end{theorem}
+\begin{proof}
+Put $U_1=\sum_{j=1}^{p-1}(-1)^jf_{j-1}/j^2$, $U_2=\sum_{j=1}^{p-1}(-1)^jF'_{j-1}/j$ and $S_b=U_1-3U_2$.
+
+\emph{Step 1: $S_b\equiv-\frac92q_2^2\pmod p$.} The proof of Proposition~\ref{prop:L1franel} with $j=1$ gives $f_{p+r}\equiv2f_r+6pF'_r\pmod{p^2}$. In $B$ put $n=p+j$, so $(-1)^n=-(-1)^j$ and $1/(p+j)\equiv(1-p/j)/j\pmod{p^2}$. Then
+\[
+B\equiv-\sum_{j=1}^{p-1}(-1)^j\Bigl(\frac{2f_{j-1}}j-\frac{2pf_{j-1}}{j^2}+\frac{6pF'_{j-1}}j\Bigr)=-2S_a+2pS_b\pmod{p^2}.
+\]
+By Lemma~\ref{lem:franelblock}, $2pS_b\equiv-6q_2-15pq_2^2+6q_2+6pq_2^2=-9pq_2^2$.
+
+\emph{Step 2: (I).} In $\Sigma_1=\sum_{r=1}^{p-1}f_r/(r8^r)$ put $r=p-1-k$, $0\le k\le p-2$. Modulo $p^2$, $8^{-r}=8^k/(1+pq)$, $1/r\equiv-(1+\frac p{k+1})/(k+1)$, $pq\equiv3pq_2$, and Lemma~\ref{lem:franelrefl}(a) gives
+\[
+\frac{f_r}{r8^r}\equiv(-1)^{k+1}\Bigl(\frac{f_k}{k+1}+\frac{pf_k}{(k+1)^2}-\frac{3pF'_k}{k+1}\Bigr).
+\]
+With $j=k+1$, $\Sigma_1\equiv S_a+pS_b\equiv3q_2+3pq_2^2-\frac92pq_2^2\pmod{p^2}$. This is $q-\frac p2q^2$, since $q\equiv3q_2+3pq_2^2$.
+
+\emph{Step 3: (II$'$).} The same substitution modulo $p$, with Lemma~\ref{lem:franelrefl}, gives
+\[
+\sum_r\frac{f_r}{r^28^r}\equiv\sum_{k=0}^{p-2}\frac{(-1)^kf_k}{(k+1)^2}=-U_1,\qquad
+\sum_r\frac{F'_r}{r8^r}\equiv\sum_{k=0}^{p-2}\frac{(-1)^{k+1}(q_2f_k-F'_k)}{k+1}=q_2S_a-U_2\equiv3q_2^2-U_2 .
+\]
+So $3\sum_rF'_r/(r8^r)-\sum_rf_r/(r^28^r)\equiv9q_2^2+S_b\equiv\frac92q_2^2=\frac{q^2}2$.
+
+Proposition~\ref{prop:L1franel} then gives (L0) and (L1).
+\end{proof}
+
+Congruence (I) is the Franel analogue of the identity $\sum_{r<p}v_r/r\equiv\frac1p\log_p27^{p-1}\pmod{p^2}$ used for Leg54. The proof above does not need the two parts of (II$'$) separately. Numerically, $\sum_rF'_r/(r8^r)\equiv0$ and $\sum_rf_r/(r^28^r)\equiv-q^2/2\pmod p$ each hold ($5\le p<1000$, resp.\ $p<3000$); by Step~3 they are equivalent to $U_1\equiv\frac92q_2^2$, which is not proved here. The certificate of Lemma~\ref{lem:franeleps}, Strehl's identity, the closed form of the inner sum, Lemma~\ref{lem:franelrefl}, the two Ap\'ery sums, Lemma~\ref{lem:franelblock}, $S_b$ and the conclusions (I), (II$'$) were checked for $5\le p<120$ (\repofile{scripts/l1_franel_proof.py}). The formulas for $A_p$, $B_p$ of Theorem~\ref{thm:L1L9} and Proposition~\ref{prop:L1franel} were checked against the expansion of $u_{mp}$, $m\le5$, at $7\le p<45$, and the congruences used in the proof of Theorem~\ref{thm:L1L9} for $5\le p<200$ (\repofile{scripts/l1_l9_franel.py}). A curiosity: Lemma~\ref{lem:franelblock} says $p\sum_{n<p}(-1)^nf_{n-1}/n\equiv8^{p-1}-1$ and $p\sum_{n<2p}(-1)^nf_{n-1}/n\equiv-64^{p-1}\pmod{p^3}$.
 
 \subsection{The companion sequence}
 The sums $s_k$ have a description through Ap\'ery's companion sequence. the identity $\sum_{r<p}f_rx^r\equiv\sum_{k\le M}\frac{(3k)!}{k!^3}x^{2k}(1+x)^k(1-2x)^{p-1-3k}\pmod p$, which follows from Franel's cubic generating function; at $x=1/8$ the inner argument is $x^2(1+x)/(1-2x)^3=1/24$.
