@@ -281,6 +281,13 @@ Conventions for the manuscript:
 - Y identified by lindep (60-150 digits) for (1/54,13), (-1/12,13), (1/54,61); prediction = measurement in all three
   (1+10*13, 1+12*13, 1+16*61). Fast mod-p^2 pipeline (Newton reversion) in scripts/p3_gz_test.py.
 
+### B-agent (2026-12-14): proof plan for P3 step (d) via p-adic heights (Nekovář) + new evidence
+- New digits: z=1/54 p=7 matches to 7^4; p=13 third digits match for 1/54 and -1/12 (total 8 p-adic digits beyond mod p).
+- Plan (draft subsection): (H1) Bordignon arXiv:2601.12157 Gysin/U_p framework for meromorphic forms; (H2) unfolding;
+  (H3) GAP local p-adic height at p of Heegner cycles = depleted meromorphic Eichler integral (Nekovář 1995, Shnidman,
+  Besser); (H4) global height 0 by AL-signature (no newform); (H5) local heights at l != p have the same intersection
+  numbers as at infinity. Explains why the archimedean lindep relation predicts p-adic digits.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.

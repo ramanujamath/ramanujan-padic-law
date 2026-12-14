@@ -49,3 +49,18 @@ the Brown–Fonseca extension Q(−1) → GZ_{z,w} → Q(−2)).
 1. Prove step (d) (p-adic Gross–Zagier for higher Green functions at ordinary CM points); steps (a)–(c) are standard/elementary.
 2. Explain v_p(p log_p Y) = 3 (norm compatibility of conductor-p GZ numbers?).
 3. Other families (L8, (17,6,72), L9): need expansions at all cusps of X0(N).
+
+## Proof plan for step (d) via p-adic heights (draft, subsection "A proof plan ...")
+
+Same mechanism as archimedean GZ/GKZ, with Nekovář's p-adic height in place of the Néron–Tate height:
+* (H1) Coleman primitive / overconvergence for meromorphic forms with poles at ordinary CM points:
+  Bordignon arXiv:2601.12157 (rigid Gysin sequence, Frobenius vs U_p; Frob∘U_p = p^{k+1}); ASD congruences for
+  meromorphic forms by Allen–Long–Saad (2025). Residue part Sym^2 H^1(E_w): eigenvalues u_w^2, p, p^2/u_w^2 (p = Tate part).
+* (H2) Unfolding at a Frobenius-fixed canonical lift — elementary.
+* (H3) GAP: local p-adic height at p of Heegner cycles (Nekovář 1995, Math. Ann. 302; Shnidman arXiv:1407.0785;
+  Besser arXiv:math/0209006, math/0301029 for Coleman–Gross = Nekovář and p-adic Green functions) equals the depleted
+  meromorphic Eichler integral at the canonical lift (p-adic analogue of G_2 = Re δ_{-2} Φ).
+* (H4) Global p-adic height vanishes: AJ image has no newform component (Atkin–Lehner signature argument).
+* (H5) Local heights at ℓ ≠ p: i_ℓ log_p ℓ with the same intersection numbers i_ℓ as at the real place.
+⇒ L_p(ζ) = −Σ i_ℓ log_p ℓ = log_p Y: the archimedean lindep relation, with log → log_p, predicts the p-adic value —
+exactly what the numerics show. log_p p = 0 (cyclotomic choice) — no log p ever appears in the data.

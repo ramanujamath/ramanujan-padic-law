@@ -809,6 +809,24 @@ where $\theta\Psi^\flat=\sum_{p\nmid n}a_nn^{-2}q^n$ is evaluated at the canonic
 \item Technically, modulo $p^K$ the denominator needed is $H(t)^{2p^{K-1}}(1-ct^2)^{K(p-1)}$, the Katz-type growth.
 \end{itemize}
 
+\subsection*{\texorpdfstring{A proof plan for Conjecture~\ref{conj:P3} via $p$-adic heights}{A proof plan for the p-adic Gross-Zagier conjecture via p-adic heights}}
+
+The archimedean Gross--Zagier/Gross--Kohnen--Zagier mechanism is as follows. $G_2(z,w)$ is the archimedean local height of a pair of Heegner cycles $\Delta_z,\Delta_w$ on the Kuga--Sato threefold over $X_0(N)$ \cite{GZ,Zha97}. For a principal combination the global height vanishes, so $G_2=-\sum_\ell i_\ell(\Delta_z,\Delta_w)\log\ell$ with rational local intersection numbers $i_\ell$. The plan is to run the same argument with Nekov\'a\v{r}'s $p$-adic height \cite{Nek95}. Then $\log\ell$ becomes $\log_p\ell$ while the $i_\ell$ stay the same. This is exactly the pattern observed numerically: the archimedean \texttt{lindep} relation, with $\log$ replaced by $\log_p$, predicts the $p$-adic digits.
+\begin{enumerate}
+\item[(H1)] \emph{Overconvergence and the Coleman primitive of a meromorphic form.} We need a Frobenius-compatible Coleman primitive of $g$, which has poles at ordinary CM points. Bordignon \cite{Bor26} sets up the rigid Gysin sequence
+\[
+0\to H^1_{\rm dR}(X^{\rm rig},\mathcal H_k)\to H^1_{\rm dR}(V_\lambda,\mathcal H_k)\to\bigoplus_\alpha\mathrm{Sym}^k(\alpha^*\mathcal H)[1]\to0
+\]
+for meromorphic forms with poles at $\Z_p$-points $\alpha$. With Coleman's $\mathrm{Frob}\circ U_p=p^{k+1}$, he shows that a Frobenius polynomial in $U_p$ applied to such a form lands in $\theta^{k+1}$ of overconvergent forms of weight $-k$. For us $k=2$. The residue part is $\mathrm{Sym}^2H^1(E_w)$, with Frobenius eigenvalues $u_w^2,\ p,\ p^2u_w^{-2}$; the eigenvalue $p$ is the Tate part of (P4). Allen--Long--Saad prove the corresponding Atkin--Swinnerton-Dyer congruences for meromorphic forms, with a stronger result in the CM case \cite{ALS25}. \emph{Available, modulo writing out our case}: this gives steps (a)--(b).
+\item[(H2)] \emph{Unfolding.} This is step (c). \emph{Elementary.}
+\item[(H3)] \emph{Local height at $p$.} Identify $\frac{2cBz}{\sqrt{P(z)}}\mathcal L(\zeta)$ with Nekov\'a\v{r}'s local $p$-adic height $h_p(\Delta_\zeta,\Delta_w)$ for $p$ ordinary and split, where $\mathcal L$ is the Coleman primitive of (a). Nekov\'a\v{r} computes $h_p$ of Heegner cycles by Coleman integration in the ordinary split case \cite{Nek95}. Shnidman does the same for generalized Heegner cycles in the Bertolini--Darmon--Prasanna framework \cite{Shn16}. Besser shows that Coleman--Gross local heights, i.e.\ $p$-adic Green functions built from Coleman integrals with logarithmic singularities, agree with Nekov\'a\v{r}'s \cite{Bes04,Bes05}. What remains is a local computation: the $p$-adic Green function of the weight-four local system on $X_0(N)$, evaluated at the canonical lift, is the depleted meromorphic Eichler integral. This is the $p$-adic counterpart of the formula $G_2=\mathrm{Re}\,\delta_{-2}\Phi$ verified in Observation~\ref{obs:arch}. \emph{Gap; the main new input needed.}
+\item[(H4)] \emph{Global vanishing.} Nekov\'a\v{r}'s global height factors through the Abel--Jacobi images in the Bloch--Kato Selmer group of the weight-four Scholl motive. The relevant combination has no component on the newforms of level $N$, by the Atkin--Lehner signature argument of ``The cusp-form obstruction'' (only $6.4.a.a$ occurs at level $6$, with the wrong signs). So its Abel--Jacobi image, and hence its global $p$-adic height, vanishes: $\sum_vh_v=0$. \emph{Standard given the motivic set-up; must be checked for the meromorphic/Eisenstein normalization.}
+\item[(H5)] \emph{Local heights away from $p$.} For $\ell\ne p$, $h_\ell=i_\ell\cdot\log_p\ell$, with the same arithmetic intersection numbers $i_\ell$ as in the archimedean theory \cite{GZ,Zha97}. \emph{Standard}: the local terms at finite $\ell\ne p$ do not see the choice of logarithm.
+\end{enumerate}
+Combining (H3)--(H5): $\frac{2cBz}{\sqrt{P(z)}}\mathcal L(\zeta)=-\sum_\ell i_\ell\log_p\ell=\log_pY(\zeta,w)$. This is (d), with the same $Y$ as at the real place, which (H5) and the archimedean identity $-\sum_\ell i_\ell\log\ell=\log Y$ fix. Together with (H1)--(H2) this proves Conjecture~\ref{conj:P3}, and hence (P3)--(P4) and the $p$-adic part of (G3). The convention $\log_pp=0$ is forced by the cyclotomic choice in Nekov\'a\v{r}'s height. This is consistent with the data: no $\log p$ term is ever needed.
+
+\emph{Open points.} (i) (H3) is the main gap. (ii) The observed $v_p(p\log_pY)=3$ should follow from the norm relation of Heegner cycles, $\sum_{\zeta\ {\rm cond}\ p}\Delta_\zeta=T_p\Delta_z-\Delta_{z^{\sigma_{\mathfrak p}}}-\Delta_{z^{\sigma_{\bar{\mathfrak p}}}}$, combined with the action of $T_p$ on the Tate component; we have not checked this. (iii) The construction of Hassan \cite{Has25} (and Darmon--Vonk \cite{DV25}) treats the analogous $p$-adic higher Green pairing in the real-quadratic setting; our case is its ordinary-CM counterpart. (iv) Brown--Dupont's interpretation of single-valued integration as ``a $p$-adic period at the infinite prime'' \cite{BD18}, together with Brown--Fonseca \cite{BF25}, suggests an alternative purely motivic route: compare the crystalline Frobenius on $M_{z,w}$ with the single-valued (complex conjugation) structure.
+
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
 \subsection*{Other open points}
@@ -844,6 +862,14 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Daas} M.~A.~Daas, CM-values of $p$-adic $\Theta$-functions, arXiv:2309.17251.
 \bibitem{BF25} F.~Brown and T.~J.~Fonseca, Single-valued periods of meromorphic modular forms and a motivic interpretation of the Gross--Zagier conjecture, arXiv:2508.04844.
 \bibitem{CC17} L.~Candelori and F.~Castella, A geometric perspective on $p$-adic properties of mock modular forms, \emph{Res. Math. Sci.} \textbf{4} (2017), Paper 5; arXiv:1605.05765.
+\bibitem{Bor26} P.~Bordignon, A $p$-adic cohomological approach to congruences of meromorphic modular forms, arXiv:2601.12157.
+\bibitem{ALS25} Allen, Long, Saad, Atkin and Swinnerton-Dyer congruences for meromorphic modular forms, 2025 (as cited in \cite{Bor26}).
+\bibitem{Nek95} J.~Nekov\'a\v{r}, On the $p$-adic height of Heegner cycles, \emph{Math. Ann.} \textbf{302} (1995), 609--686.
+\bibitem{Shn16} A.~Shnidman, $p$-adic heights of generalized Heegner cycles, arXiv:1407.0785.
+\bibitem{Bes04} A.~Besser, The $p$-adic height pairings of Coleman--Gross and of Nekov\'a\v{r}, arXiv:math/0209006.
+\bibitem{Bes05} A.~Besser, $p$-adic Arakelov theory, arXiv:math/0301029.
+\bibitem{Zha97} S.-W.~Zhang, Heights of Heegner cycles and derivatives of $L$-series, \emph{Invent. Math.} \textbf{130} (1997), 99--152.
+\bibitem{BD18} F.~Brown and C.~Dupont, Single-valued integration and double copy, arXiv:1810.07682.
 \bibitem{DV25} H.~Darmon and J.~Vonk, $p$-adic Green's functions for real quadratic geodesics, \emph{Res. Number Theory} \textbf{11} (2025), Paper 40.
 \bibitem{Has25} H.~Hassan, $p$-adic higher Green's functions for Stark--Heegner cycles, arXiv:2509.09446.
 \bibitem{Li21} Y.~Li, Algebraicity of higher Green functions at a CM point, arXiv:2106.13653.
