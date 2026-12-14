@@ -12,17 +12,17 @@
 \contentsline {subsection}{\tocsubsection {}{4.6}{The corrected Dwork congruence for Hadamard products}}{6}{subsection.4.6}%
 \contentsline {section}{\tocsection {}{5}{Numerical structure}}{6}{section.5}%
 \contentsline {subsection}{\tocsubsection {}{}{Proof of (L1) from binomial sums}}{9}{section*.2}%
-\contentsline {subsection}{\tocsubsection {}{}{Explicit $A_p$, $B_p$, and a proof for Leg32}}{11}{section*.3}%
-\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{14}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{14}{section*.4}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{15}{section*.5}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{17}{section*.6}%
-\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{18}{section*.7}%
-\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{19}{section*.8}%
-\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{22}{section*.9}%
-\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{24}{section*.10}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{30}{section*.11}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{34}{section*.12}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{34}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{36}{section*.13}%
-\contentsline {section}{\tocsection {}{}{References}}{36}{section*.14}%
+\contentsline {subsection}{\tocsubsection {}{}{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}}{11}{section*.3}%
+\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{15}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{16}{section*.4}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{17}{section*.5}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{18}{section*.6}%
+\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{19}{section*.7}%
+\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{21}{section*.8}%
+\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{24}{section*.9}%
+\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{25}{section*.10}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{31}{section*.11}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{36}{section*.12}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{36}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{37}{section*.13}%
+\contentsline {section}{\tocsection {}{}{References}}{37}{section*.14}%
