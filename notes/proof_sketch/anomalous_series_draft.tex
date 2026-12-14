@@ -274,6 +274,28 @@ These were checked at $p=7,11,13$ (\texttt{h1\_frobenius.py}, \texttt{h1\_froben
 $S_p\equiv A\chi(p)p-p^2\,((A+B\theta)\rho_p)(z)\pmod{p^3}$. This holds at all $116$ admissible primes $7\le p\le41$ tested, for $12$ series from five C-families, with rational, CM-field and real-quadratic $W$.
 \end{observation}
 
+The defect $\rho_p$ has an explicit form. The coefficients $v_n=\binom{2n}n u_n$ satisfy
+\[
+n^3v_n=2(2n-1)(am^2+am+b)\,v_{n-1}-4c\,m(4m^2-1)\,v_{n-2},\qquad m=n-1 .
+\]
+Let $s_k\in\F_p$ $(0\le k<p)$ solve the same recurrence for $k\ge2$ with $s_0=0$, $s_1=1$. Since the recurrence at $k=1$ would force $s_1=0$, the series $s_p(x)=\sum_{k<p}s_kx^k$ is a truncated solution of the inhomogeneous equation $\mathcal Dy=x$, not of $\mathcal Dy=0$. Put $\varepsilon_p\equiv u_{p-1}\pmod p$; numerically $\varepsilon_p=\pm1$.
+
+\begin{observation}[closed form of the defect and of the anomaly]\label{obs:closed}
+For all eight C-families and the toy triple $(2,1,1)$, at the six primes $13\le p\le31$ with $p\nmid c$:
+\begin{enumerate}
+\item $\rho_p(x)\equiv x^p\bigl(\alpha_pP_p(x)+\beta_p\,s_p(x)\bigr)\pmod p$, where $\alpha_p\in\F_p$, $\beta_p=-4c\,\varepsilon_p$ and $c$ is the third entry of the triple. In particular $\rho_p$ is a polynomial supported in degrees $p,\dots,p+\frac{p-1}2$. For the toy triple, $s_k\equiv\frac12\binom{2k}kH^{(2)}_k$ and $\alpha_p=0$; also $\alpha_p=0$ for 6A and L5.
+\item Since $((A+B\theta)P_p)(z)\equiv0\pmod p$, the term $\alpha_p$ does not reach $S_p$. Hence
+\[
+S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\Bigl(\sum_{k<p}(A+Bk)\,s_kz^k\Bigr)p^2\pmod{p^3},
+\qquad\text{i.e.}\qquad
+\chi(p)X_p\equiv4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)s_kz^k\pmod p .
+\]
+This was checked directly from the series, without the Frobenius matrix: $65$ series, $1147$ of $1147$ prime checks with $11\le p<80$ (\texttt{scripts/anomaly\_second\_solution.py}).
+\end{enumerate}
+\end{observation}
+
+Part (2) gives an exact finite-sum formula for the anomaly. It suggests an elementary origin. Run the recurrence for $v_{p+k}$ across $n=p$: the term $v_{p-1}=\binom{2p-2}{p-1}u_{p-1}$ is divisible by $p$, and its coefficient $4c(p)(4p^2-1)$ supplies another factor $p$. Together they inject $p^2\cdot4c\,\varepsilon_p$ times the second solution $s$. The modulo $p^2$ factorization of Observation~\ref{obs:dichotomy} loses exactly this term.
+
 \begin{observation}[Beukers' congruence on these families]\label{obs:beukers}
 $F(t)\equiv F_p(t)F(t^\sigma)$ holds modulo $p^3$ for all seven good families of Theorem~\ref{thm:pullbacks}, and only modulo $p^2$ for all eight C-families ($p=7,11$; \texttt{g1\_beukers\_check.py}). This agrees with \cite[Theorem~1.13, Remark~1.14]{Beu}.
 \end{observation}
@@ -306,7 +328,11 @@ For the $61$ series of the C-families covered by Theorem~\ref{thm:pullbacks}, a 
 \begin{enumerate}
 \item[(G1)] Beukers' congruence modulo $p^3$ for the good families. This is \cite[Theorem~1.13]{Beu} once his assumption~(II) is verified for each of the seven families; it holds numerically (Observation~\ref{obs:beukers}).
 \item[(G2)] The twisted law at the algebraic point $w_0$ (Observation~\ref{obs:twisted}). At split primes it should follow from \cite[Theorem~1.22]{Beu}, which allows algebraic values $t(\alpha)$; this needs checking. At inert primes it is open and should follow from the involution of the good family.
-\item[(G3)] \emph{The open step.} Compute, modulo $p^3$, the difference between the $x$-truncation and the factor $\Lambda_p$ of Proposition~\ref{prop:corrected}, with the operator $(A+B\theta_x)$ applied, at $x=z$. By Observation~\ref{obs:rho} this is $-p^2((A+B\theta)\rho_p)(z)$, and Conjecture~\ref{conj:A} asserts it equals $\chi(p)p^2X_p$.
+\item[(G3)] \emph{The open step.} Compute, modulo $p^3$, the difference between the $x$-truncation and the factor $\Lambda_p$ of Proposition~\ref{prop:corrected}, with the operator $(A+B\theta_x)$ applied, at $x=z$. By Observation~\ref{obs:rho} this is $-p^2((A+B\theta)\rho_p)(z)$, and Conjecture~\ref{conj:A} asserts it equals $\chi(p)p^2X_p$. By Observation~\ref{obs:closed} the step is equivalent to a statement about one finite sum. For the series of a C-family with triple $(a,b,c)$,
+\[
+4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)\,s_kz^k\equiv\tfrac1N\,\Imk\log_p(W)\pmod p .
+\]
+This is a congruence for a truncated solution of $\mathcal Dy=x$, the finite analogue of an Eichler-type integral of the period.
 \end{enumerate}
 
 \subsection*{What is known about (G3)}
