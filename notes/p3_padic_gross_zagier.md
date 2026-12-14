@@ -269,3 +269,12 @@ families at primes with lambda_p = +p.  Prediction (6A/L5 fail) was wrong.
 - Eigenvalue explained: lambda_p = chi_{D_pole}(p) chi_c(p) p, chi_c = character of Q(sqrt c) (Frobenius permutes the two
   poles t = +-1/sqrt c; CM Frobenius on the Tate line gives chi_{D_pole} p). Matches all six: (10,3,9) chi_-3*1; 6A
   chi_-8*chi_-8=1; L5 chi_-4*chi_-4=1; L8 chi_-8*chi_8=chi_-4; (17,6,72) chi_-24*chi_8=chi_-3; L9 chi_-4*chi_12=chi_-3.
+
+### (agent B) Proposition prop:asd: the two-term congruence for (10,3,9) via Allen-Long-Saad + Atkin-Lehner
+- AL on t (checked numerically): W3: t -> 1/(9t) (fixes both poles t = +-1/3), W2: (1-t)/(1-9t), W6: (1-9t)/(9(1-t)).
+  (Agent A's R1 note had W3 and W6 interchanged.)
+- On X_0(6) (no elliptic points) the poles are rational CM points of order 2; ALS's H^1(X, Omega_u) has dim 2+6 = 8.
+  eps = (-,+,-)-part: cusp 6.4.a.a (+,+,+) contributes 0; pole part = S(u+)^{W3=+1} = Tate line (W3 acts by +-i on H^1).
+  So dim V_eps = 1, F[g] = mu[g]; ALS Prop 3.5's proof only uses an annihilating polynomial => two-term relation mod
+  p^{3s} (j = ord_p(1!) = 0), matching the sharp data. thm:R3 now needs only (G1) + the q-expansion normalization of L.
+- Bookkeeping to write out: AL preserves ALS's integral lattice; normalization of mu (gamma_p = 1 since parameter = q).

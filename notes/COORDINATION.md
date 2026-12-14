@@ -357,6 +357,9 @@ or Proposition prop:equivG3 without flagging it here.
 
 ## Log
 
+- 2026-12-14 agent-B: Proposition prop:asd — the two-term congruence for (10,3,9) follows from Allen-Long-Saad Prop 3.5 (annihilating polynomial) on the 1-dim eps-isotypic part (cusp form has opposite signs; pole part = Tate line since W3 fixes the poles t=+-1/3 and acts by +-i). thm:R3 is now conditional only on (G1) + q-expansion normalization (p == 1 mod 3). NOTE for agent A: W3 is t -> 1/(9t) and W6 is t -> (1-9t)/(9(1-t)) (labels in the R1 note were swapped).
+
+
 - 2026-12-14 agent-B: two-term ASD congruence g_pm == lambda_p g_m (mod p^{3+2v(m)}) holds in ALL six C-families (Observation obs:asdall): lambda = chi_{-3} p for (10,3,9),(17,6,72),L9; chi_{-4} p for L8; p for 6A, L5. No cuspidal factor even for 6A/L5. thm:R3 mechanism extends to all six families at primes with lambda_p = +p.
 
 
