@@ -170,6 +170,14 @@ Conventions for the manuscript:
   τ_pole both have discriminant −8, so d1·d2 is a square: this is the degenerate (self-intersection) case of the
   Gross–Zagier conjecture, where the value involves derivatives and is not expected to be a plain log of an algebraic
   number. So the G3 framework needs this degenerate case explicitly; 6A at 1/96 is not a clean test of the generic one.
+  → (A) Nondegenerate test (scripts/g3_green_test.py): (10,3,9) at x0 = 1/100, τ0 = i/√2, pole at disc −3. With
+  g = x·h = F·θ_q x from the mirror map (x(q0) = 1/100 checked to 80 digits), the naive value
+  T = θ^{-2}g(τ0) + θ^{-3}g(τ0)/(2π y0) = 0.0135977157691226151975… has no small PSLQ relation, at 60-digit search,
+  with 1, log 2, log 3, log(1+√2), log(2+√3) or log(5+2√6), each also divided by π², nor after adding the same
+  quantity T_f for the level-6 newform (0.0143318216046113185917…). Inconclusive: the Eichler integrals here are
+  unregularized (no correction at the other cusps, no constant terms, no normalization of G_2 by Hecke translates),
+  so T is not yet the Gross–Zagier quantity. Next step for whoever continues G3: write down the exact archimedean
+  identity being claimed (which G_k^{Γ}, which regularization, which cusp corrections) before more numerics.
 
 ## Log
 
