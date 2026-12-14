@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.14)  14 DEC 2026 15:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.14)  14 DEC 2026 15:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -687,12 +687,12 @@ Package rerunfilecheck Info: File `anomalous_series_draft.out' has not changed.
 (rerunfilecheck)             Checksum: B8790B37A74A2309E11D278F92CB205C;6284.
  ) 
 Here is how much of TeX's memory you used:
- 12148 strings out of 476182
- 181265 string characters out of 5795594
+ 12148 strings out of 476106
+ 181265 string characters out of 5793932
  2010975 words of memory out of 5000000
- 33561 multiletter control sequences out of 15000+600000
+ 33570 multiletter control sequences out of 15000+600000
  580550 words of font info for 98 fonts, out of 8000000 for 9000
- 175 hyphenation exceptions out of 8191
+ 220 hyphenation exceptions out of 8191
  75i,12n,79p,2973b,637s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecit1095.600pk> </
 root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1095.600pk> </root/
@@ -727,10 +727,10 @@ exmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-
 dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-d
 ist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series_draft.pdf (66 pages, 877125 bytes).
+Output written on anomalous_series_draft.pdf (66 pages, 877150 bytes).
 PDF statistics:
- 1996 PDF objects out of 2073 (max. 8388607)
- 1310 compressed objects within 14 object streams
+ 1997 PDF objects out of 2073 (max. 8388607)
+ 1311 compressed objects within 14 object streams
  250 named destinations out of 1000 (max. 500000)
  225 words of extra memory for PDF output out of 10000 (max. 10000000)
 
