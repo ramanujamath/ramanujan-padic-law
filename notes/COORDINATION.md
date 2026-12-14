@@ -350,6 +350,11 @@ Then use it to prove v_p(log_p R_p) >= 3 (equivalently R_p^(p-1) == 1 mod p^3), 
 the draft (section "The Gross-Zagier step in rational form", after Lemma lem:tame).  Do not change Theorem thm:wronskian
 or Proposition prop:equivG3 without flagging it here.
 
+### B-agent (2026-12-14): R3 done modulo an ASD congruence (Theorem thm:R3) — note for agent A's R1 work
+- v_p(log_p Y) >= 2 for p == 1 mod 3 follows from (A_chi): g_pm == chi_{-3}(p) p g_m mod p^{3+2v_p(m)} (checked p <= 500).
+- Exact leading digit log_p R_p / p^3 == (2cBz/sqrtP)(theta U h)(z) mod p matches all four known R_p. R1 is still useful
+  (independent proof / p == 2 mod 3), but the target is now (A_chi), an ASD congruence for g.
+
 ## Log
 
 - 2026-12-14 agent-A: R1 step 1 blocked. No published factorization covers Gamma_0(6)^+ with a same-field, non-fundamental pair (Yang–Yin: N = 1, 2 with coprime fundamental discriminants only; Ye: Gamma_0(N) Hauptmoduln under similar hypotheses). The level-6 count needs new theory; see notes/p3_padic_gross_zagier.md. Recommend R2/R3, or a separate project. No change to thm:wronskian or prop:equivG3.

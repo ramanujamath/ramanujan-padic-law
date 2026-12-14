@@ -241,3 +241,12 @@ constant c for the weight-0 component (Tate residue, eigenvalue p) and (UR)(1) =
   test set for any candidate. Suggestion: pursue G3 via R2 or R3, or treat the degenerate same-field GZ count as a
   separate project. One possible lead: the archimedean counterpart of a same-field pair is a Hecke/Epstein value
   (Observation obs:arch, "imaginary k"), which may give the formula more directly than embedding counts.
+
+### R3 result (agent B): Theorem thm:R3 — the extra p is U theta = p theta U, given an ASD congruence
+- Pole class has Frobenius eigenvalue chi_{-3}(p) p^2 (Tate line, after Gysin twist) => c = chi/p in lem:frobcrit.
+- p == 1 mod 3: R = L - (1/p)VL = theta h, h = theta^{-3}(g - pVg); sum_{cond p} L(zeta) = p (U theta h)(z) = p^2 (theta U h)(z).
+  theta U h = sum_m (g_pm - p g_m)/(p^3 m^2) q^m integral  <=  (A_chi): g_pm == chi_{-3}(p) p g_m mod p^{3+2v(m)}.
+- (A_chi) checked: 17638 pairs, 5 <= p <= 500, 0 failures (fails for every p == 2 mod 3 if chi is dropped).
+- Leading-digit prediction log_p R/p^3 == (2cBz/sqrtP)(theta U h)(z) mod p: 3=3, 2=2, 0=0, 44=44 (all four known cases).
+- Open: proof of (A_chi) (ASD for meromorphic forms, ALS25/Bordignon scope); p == 2 mod 3 (supersingular pole): data force
+  L(z) == chi_{-3}(p) log_p W mod p^2. scripts/r3_asd_congruence.py.

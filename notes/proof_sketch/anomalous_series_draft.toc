@@ -21,7 +21,7 @@
 \contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{21}{section*.8}%
 \contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{22}{section*.9}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{28}{section*.10}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{30}{section*.11}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{30}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{32}{section*.12}%
-\contentsline {section}{\tocsection {}{}{References}}{32}{section*.13}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{31}{section*.11}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{31}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{33}{section*.12}%
+\contentsline {section}{\tocsection {}{}{References}}{33}{section*.13}%

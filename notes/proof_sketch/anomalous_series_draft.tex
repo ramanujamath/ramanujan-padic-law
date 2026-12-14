@@ -1036,7 +1036,32 @@ For $c=1/p$ the first coefficient vanishes, so $\sum_\zeta\mathcal L(\zeta)=p\,(
 \begin{proof}
 $\mathcal L(\zeta)=c\,\mathcal L(\zeta^p)+\mathcal R(\zeta)=c\,\mathcal L(1)+\mathcal R(\zeta)$, and $\mathcal L(1)=\mathcal R(1)/(1-c)$. Sum over the $p-1$ primitive $\zeta$. Finally $\sum_{\zeta^p=1}\mathcal R(\zeta)=p\,(U\mathcal R)(1)$.
 \end{proof}
-In weight two, $\mathcal L=\log x$, $c=1/p$ and $\mathcal R=\frac1p\log(x^p/\varphi^*x)$, Dwork's Fermat-quotient function. Generically $(U\mathcal R)(1)\not\equiv0$, which gives the observed $v_p=1$. In weight four one needs (a) the constant $c$ for the weight-zero component of the Coleman primitive of $g$, whose residue lies in the Tate line with eigenvalue $p$ (Lemma~\ref{lem:green}); and (b) the vanishing of $(U\mathcal R)(1)$ modulo $p$. Neither is established. (R1) is being pursued separately. None of (R1)--(R3) is carried out here. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
+In weight two, $\mathcal L=\log x$, $c=1/p$ and $\mathcal R=\frac1p\log(x^p/\varphi^*x)$, Dwork's Fermat-quotient function. Generically $(U\mathcal R)(1)\not\equiv0$, which gives the observed $v_p=1$. In weight four one needs (a) the constant $c$ for the weight-zero component of the Coleman primitive of $g$, whose residue lies in the Tate line with eigenvalue $p$ (Lemma~\ref{lem:green}); and (b) the vanishing of $(U\mathcal R)(1)$ modulo $p$. Both points can now be settled for $p\equiv1\pmod3$, modulo one congruence.
+
+\begin{theorem}[(R3): the extra factor of $p$]\label{thm:R3}
+Let $p\equiv1\pmod3$, $p\ge7$, and let $z$ be a Frobenius-fixed ordinary CM point of $(10,3,9)$ (class number one, $p$ split in $K_z$). Normalize $\mathcal L=\theta^{-2}g$ by its $q$-expansion $\sum_ng_nn^{-2}q^n$ at $\infty$. Assume the Atkin--Swinnerton-Dyer-type congruence
+\[
+(\mathrm A_\chi)\qquad g_{pm}\equiv\chi_{-3}(p)\,p\,g_m\pmod{p^{3+2v_p(m)}}\qquad(m\ge1).
+\]
+Then $h:=\theta^{-3}(g-pVg)$ is a $p$-adic modular function of weight $-2$, $\theta Uh=\sum_m\frac{g_{pm}-pg_m}{p^3m^2}q^m$ has $p$-integral expansion, and
+\[
+\sum_{\zeta\ \mathrm{cond}\ p}\mathcal L(\zeta)=p^2\,(\theta Uh)(z),\qquad\text{so}\qquad v_p(\log_pY)\ge2 .
+\]
+With Proposition~\ref{prop:equivG3} and Theorem~\ref{thm:P3cond}, this gives (G3) at $p$ for the series at $z$, assuming (G1).
+\end{theorem}
+\begin{proof}
+Formally $\theta^{-2}V=p^{-2}V\theta^{-2}$, so $\mathcal R:=\mathcal L-\frac1pV\mathcal L=\theta^{-2}(g-pVg)=\theta h$. By $(\mathrm A_\chi)$ with $\chi_{-3}(p)=1$, the coefficients $h_n=(g_n-pg_{n/p})/n^3$ are $p$-integral at all $p$-power levels, so $h$ and $Uh$ are $p$-adic modular functions with integral $q$-expansions (Katz). Lemma~\ref{lem:frobcrit} with $c=1/p$ gives $\sum_\zeta\mathcal L(\zeta)=p\,(U\mathcal R)(z)=p\,(U\theta h)(z)=p^2(\theta Uh)(z)$, using $U\theta=p\,\theta U$. The point $z$ lies in a residue disc not containing the reductions of the poles, as checked above. So the $q$-expansion principle on the ordinary locus gives $(\theta Uh)(z)\in\Z_p$.
+\end{proof}
+
+\emph{Why weight two differs.} In weight two $\mathcal L=\log x$ carries no extra $\theta$, and the same computation gives $\sum_\zeta\mathcal L(\zeta)=p\,(Uh_2)(z)$ with $h_2=\frac1p\log(x^p/\varphi^*x)$. The second factor $p$ in weight four is exactly $U\theta=p\,\theta U$.
+
+\emph{Evidence.} $(\mathrm A_\chi)$ holds at all $17638$ pairs $(p,m)$ with $5\le p\le500$ and $m\le14000/p$. With $+p$ in place of $\chi_{-3}(p)p$ it fails at every $p\equiv2\pmod3$: the eigenvalue is the Frobenius of the Tate line at the pole, of discriminant $-3$. Theorem~\ref{thm:R3} predicts more than the bound. It predicts the leading digit,
+\[
+\frac{\log_pR_p}{p^3}\equiv\frac{2cBz}{\sqrt{P(z)}}\,(\theta Uh)(z)\pmod p ,
+\]
+and this holds at all four known cases: $(1/54,7)$ gives $3=3$, $(1/54,13)$ gives $2=2$, $(-1/12,13)$ gives $0=0$, and $(1/54,61)$ gives $44=44$ (\texttt{scripts/r3\_asd\_congruence.py}). Modulo $p$, $(\theta Uh)/\sqrt P\cdot H$ is a polynomial of degree $\frac{p-3}2$.
+
+\emph{What remains.} (i) A proof of $(\mathrm A_\chi)$. This is an Atkin--Swinnerton-Dyer congruence for a meromorphic weight-four form with CM poles, with eigenvalue the Frobenius of the Tate line, in the scope of \cite{ALS25,Bor26}. (ii) For $p\equiv2\pmod3$ the pole is supersingular, and Lemma~\ref{lem:frobcrit} with $c=-1/p$ gives $\sum_\zeta\mathcal L(\zeta)\equiv-2\mathcal L(z)\pmod{p^2}$. The data ($C\equiv T_0$ at all $160$ pairs with $p<200$) then force $\mathcal L(z)\equiv\chi_{-3}(p)\log_pW\pmod{p^2}$, a sign that the chain (H1)--(H5) has to produce at a supersingular pole. (R1) is being pursued separately. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
 
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
