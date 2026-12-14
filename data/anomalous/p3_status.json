@@ -72,6 +72,15 @@
   "src": "fit_p3q2.json"
  },
  {
+  "i": 8,
+  "kind": "quadratic m=-1, S={2,13}",
+  "heldout": "587/587",
+  "height": 8,
+  "fam": "6A (7,2,-8)",
+  "z": "-1/2704",
+  "src": "outside/fit_p3_gauss_8.json"
+ },
+ {
   "i": 9,
   "kind": "quadratic m=-31",
   "heldout": "196/196",
@@ -79,6 +88,15 @@
   "fam": "6A (7,2,-8)",
   "z": "-1/24304",
   "src": "fit_p3q2_retry.json"
+ },
+ {
+  "i": 10,
+  "kind": "quadratic m=-1, S={2,5,53}",
+  "heldout": "558/558",
+  "height": 65,
+  "fam": "6A (7,2,-8)",
+  "z": "-1/1123600",
+  "src": "outside/fit_p3_gauss_10.json"
  },
  {
   "i": 11,

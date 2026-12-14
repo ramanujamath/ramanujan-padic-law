@@ -28,6 +28,12 @@ def quad_sunits2(m, S, U=40, WMAX=200, cap=30):
                 if N1 == 0 or not smooth(N1, S): continue
                 out.append((u, v, w))
     out.sort(key=lambda t: (max(abs(t[0]), abs(t[1]), t[2]), t))
+    req = [int(x) for x in os.environ.get('QREQ', '').split(',') if x]   # force elements touching these primes
+    if req:
+        def touches(t):
+            u, v, w = t; return any((u * u - m * v * v) % l == 0 or ((w - u) ** 2 - m * v * v) % l == 0 or w % l == 0 for l in req)
+        hit = [t for t in out if touches(t)][:int(os.environ.get('QREQCAP', 16))]
+        return [t for t in out if not touches(t)][:cap] + hit
     return out[:cap]
 
 def kron(m, p): return int(pari.kronecker(m, p))
@@ -61,6 +67,7 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
             gt.append((pari(k.split('=')[1]), c))
     S = sorted(l for l in set(sp.primefactors(abs(z.numerator * z.denominator * A * B) * 6)) if l <= int(os.environ.get('SCAP', 50)))
     Sd = [l for l in S if l <= int(os.environ.get('DCAP', 50))]
+    if os.environ.get('SDSET'): Sd = [int(x) for x in os.environ['SDSET'].split(',')]   # explicit dilog S-set
     # odd characters for L
     Ls = {D}
     if m is not None and GENUS:
@@ -93,7 +100,7 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
     for tok in [t for t in os.environ.get('EXTRA_LOGS', '').split(';') if t]:
         mm_, e_ = tok.split(':'); u_, v_ = (int(c) for c in e_.split(','))
         xlogs.append((int(mm_), pari(f'{u_}+{v_}*x')))
-    base_q = S
+    base_q = [int(x) for x in os.environ['QBASE'].split(',')] if os.environ.get('QBASE') else S   # first-order rational logs
     rows = []; F = {}
     def add(name, val): F.setdefault(name, []).append(val % p)
     for p, ch, Sp, L in load(i):
