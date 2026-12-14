@@ -1,0 +1,267 @@
+{
+"11": {
+"info": {
+"M": 847,
+"N": 4326,
+"als_excess": 0,
+"deg": 4191,
+"prec_exp": 10,
+"sec": 19.7
+},
+"series": {
+"-1/108": {
+"C": 13971,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 14574,
+"kind": "rational",
+"pred_over_p": 14574
+},
+"-1/1123596": "supersingular",
+"-1/12": "supersingular",
+"-1/24300": "supersingular",
+"-1/2700": {
+"C": 11205,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 8441,
+"kind": "rational",
+"pred_over_p": 8441
+},
+"-1/396": "excluded",
+"-1/45": "supersingular",
+"1/100": {
+"C": 6042,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 12317,
+"kind": "rational",
+"pred_over_p": 12317
+},
+"1/10404": "supersingular",
+"1/324": {
+"C": 4610,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 461,
+"kind": "rational",
+"pred_over_p": 461
+},
+"1/39204": "excluded",
+"1/54": "supersingular",
+"1/900": "supersingular"
+}
+},
+"13": {
+"info": {
+"M": 1352,
+"N": 8205,
+"als_excess": 0,
+"deg": 8135,
+"prec_exp": 10,
+"sec": 78.1
+},
+"series": {
+"-1/108": "supersingular",
+"-1/1123596": "supersingular",
+"-1/12": {
+"C": 16568,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 10901,
+"kind": "rational",
+"pred_over_p": 10901
+},
+"-1/24300": "excluded",
+"-1/2700": "excluded",
+"-1/396": "supersingular",
+"-1/45": "supersingular",
+"1/100": "supersingular",
+"1/10404": "excluded",
+"1/324": {
+"C": 16629,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 8526,
+"kind": "rational",
+"pred_over_p": 8526
+},
+"1/39204": "supersingular",
+"1/54": {
+"C": 22595,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 4263,
+"kind": "rational",
+"pred_over_p": 4263
+},
+"1/900": {
+"C": 91,
+"agree_mod_p_pow": 5,
+"eta": -1,
+"kappaL_over_p": 14287,
+"kind": "quadratic",
+"pred_over_p": 14287
+}
+}
+},
+"17": {
+"info": {
+"M": 2890,
+"N": 23217,
+"als_excess": 0,
+"deg": 23001,
+"prec_exp": 10,
+"sec": 514.0
+},
+"series": {
+"-1/108": {
+"C": 53459,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 71202,
+"kind": "rational",
+"pred_over_p": 71202
+},
+"-1/1123596": "excluded",
+"-1/12": {
+"C": 45008,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 2813,
+"kind": "rational",
+"pred_over_p": 2813
+},
+"-1/24300": {
+"C": 49972,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 65764,
+"kind": "rational",
+"pred_over_p": 65764
+},
+"-1/2700": "supersingular",
+"-1/396": {
+"C": 2637,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 15825,
+"kind": "quadratic",
+"pred_over_p": 15825
+},
+"-1/45": {
+"C": 78603,
+"agree_mod_p_pow": 5,
+"eta": -1,
+"kappaL_over_p": 18287,
+"kind": "quadratic",
+"pred_over_p": 18287
+},
+"1/100": {
+"C": 38400,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 2400,
+"kind": "rational",
+"pred_over_p": 2400
+},
+"1/10404": "excluded",
+"1/324": {
+"C": 45986,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 75955,
+"kind": "rational",
+"pred_over_p": 75955
+},
+"1/39204": "excluded",
+"1/54": "supersingular",
+"1/900": {
+"C": 13090,
+"agree_mod_p_pow": 5,
+"eta": -1,
+"kappaL_over_p": 65688,
+"kind": "quadratic",
+"pred_over_p": 65688
+}
+}
+},
+"5": {
+"info": {
+"M": 100,
+"N": 285,
+"als_excess": 0,
+"deg": 195,
+"prec_exp": 10,
+"sec": 0.0
+},
+"series": {
+"-1/108": {
+"C": 66,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 329,
+"kind": "rational",
+"pred_over_p": 329
+},
+"-1/1123596": "excluded",
+"-1/12": {
+"C": 161,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 509,
+"kind": "rational",
+"pred_over_p": 509
+},
+"-1/24300": "excluded",
+"-1/2700": "excluded",
+"-1/396": "excluded",
+"-1/45": "excluded",
+"1/100": "excluded",
+"1/10404": "excluded",
+"1/324": "excluded",
+"1/39204": "excluded",
+"1/54": "excluded",
+"1/900": "excluded"
+}
+},
+"7": {
+"info": {
+"M": 245,
+"N": 822,
+"als_excess": 0,
+"deg": 746,
+"prec_exp": 10,
+"sec": 0.3
+},
+"series": {
+"-1/108": "excluded",
+"-1/1123596": "supersingular",
+"-1/12": "supersingular",
+"-1/24300": "excluded",
+"-1/2700": "supersingular",
+"-1/396": {
+"C": 2151,
+"agree_mod_p_pow": 5,
+"eta": -1,
+"kappaL_over_p": 569,
+"kind": "quadratic",
+"pred_over_p": 569
+},
+"-1/45": "excluded",
+"1/100": "supersingular",
+"1/10404": "supersingular",
+"1/324": "supersingular",
+"1/39204": "excluded",
+"1/54": {
+"C": 2297,
+"agree_mod_p_pow": 5,
+"eta": 1,
+"kappaL_over_p": 783,
+"kind": "rational",
+"pred_over_p": 783
+},
+"1/900": "excluded"
+}
+}
+}
