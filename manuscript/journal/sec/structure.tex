@@ -24,7 +24,7 @@ For a good family $(A,B,C,D)$, with $(n+1)^3g_{n+1}=(2n+1)(An^2+An+B)g_n-n(Cn^2+
 \[
 F_{\rm C}\Bigl(\frac{s\,w}{Q(w)}\Bigr)=\sqrt{Q(w)}\;F_{\rm good}(w)
 \]
-for the following nine pairs:
+for the following ten pairs:
 \begin{center}
 \begin{tabular}{lllc}
 \toprule
@@ -37,6 +37,7 @@ L5 & $(11,5,125,0)$ & $1-22w+125w^2$ & $-1$\\
 L8 & $(12,4,16,0)$ & $(1+4w)^2$ & $1$\\
 $(17,6,72)$ & Domb $(10,4,64,0)$ & $(1+8w)^2$ & $1$\\
 $(17,6,72)$ & $(7,3,81,0)$ & $(1+9w)^2$ & $1$\\
+$(17,6,72)$ & Ap\'ery & $1-34w+w^2$ & $-1$\\
 L9 & $(9,3,-27,0)$ & $1-18w-27w^2$ & $-1$\\
 Leg$(32,12,256)$ & $(16,8,256,0)$ & $(1+16w)^2$ & $1$\\
 \bottomrule
@@ -48,7 +49,7 @@ Leg$(32,12,256)$ & $(16,8,256,0)$ & $(1+16w)^2$ & $1$\\
 As for Theorem~\ref{thm:clausen}. Work in $\Q(w)(S,y_0,y_1,y_2)$ with $S^2=Q$, $S'=Q'/2S$, and $y_2'$ given by the good operator. The operator $L_3$ of the C-family, written in $w$ through $x=sw/Q$, annihilates $Sy_0$ identically (\repofile{scripts/prove_pullbacks.py}; a control with a wrong $Q$ fails). Uniqueness of the holomorphic solution, as before, finishes the proof.
 \end{proof}
 
-The pairs were found by comparing mirror maps; the two families in each pair have the same mirror map. Leg$(54,21,729)$ is not of this shape over Domb, but it is related to Domb by a cubic map and, like Leg32, to a hypergeometric family by a M\"obius map.
+The pairs were found by comparing mirror maps; the two families in each pair have the same mirror map, except that for $(17,6,72)$ over Ap\'ery the mirror coordinates satisfy $q_x=-q_w$. Indeed, pulling back the Frobenius basis at $0$, the identity carries $F_{\rm C}\log x+G_{\rm C}$ to $\sqrt Q\,(F_{\rm good}\log(sw)+G)$ with $G=O(w)$, because $\log x=\log(sw)-\log Q$. So $q_x=s\,q_w$ exactly in every pair. For $s=-1$ and $p$ odd, $(-q)^p=-q^p$, so $x^\sigma=x(w^\sigma)$ still holds for the excellent lifts, and Proposition~\ref{prop:corrected} applies to every pair. In particular, for $(17,6,72)$ step (G1) of \S\ref{sec:form} can rest on Ap\'ery's family, which Beukers' Theorem~1.13 covers, instead of Domb or $(7,3,81,0)$, which it excludes. Leg$(54,21,729)$ is not of this shape over Domb, but it is related to Domb by a cubic map and, like Leg32, to a hypergeometric family by a M\"obius map.
 
 \begin{proposition}[further pull-backs of Leg54 and Leg32]\label{prop:legpull}
 Let $G_3(w)=\sum_n\binom{2n}n\frac{(3n)!}{n!^3}w^n$ and $G_2(w)=\sum_n\binom{2n}n^3w^n$; these are the good families $(54,12,0,0)$ and $(32,8,0,0)$. Let $F_{\rm Domb}(w)=\sum_nd_nw^n$ with $d_n=\sum_k\binom nk^2\binom{2k}k\binom{2n-2k}{n-k}$.

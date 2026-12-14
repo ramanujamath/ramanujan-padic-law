@@ -544,5 +544,23 @@ By Lemma~\ref{lem:Bdelta}, $T_p=A'(w_0)\sum_{k<p}(1-k/\delta(\alpha))g_kw_0^k$. 
 
 \emph{Leg32 and Leg54.} By Proposition~\ref{prop:legpull}(1), the good families are the hypergeometric families of \cite{Jha} at levels $2$ and $3$, and $w_0$ is rational: $-108w_0/(1-108w_0)$ (resp.\ $-64w_0/(1-64w_0)$) is the parameter $z$ of \cite{Jha}. The eight Leg54 series become Rows $5$--$10$, $23$, $24$, and the three Leg32 series become Rows $2$--$4$. So $T_p$ is the truncated sum $S_p$ of \cite{Jha}, and \cite[Theorem~1.1]{Jha} gives $T_p\equiv\chi(p)pA'(w_0)\pmod{p^3}$ (indeed modulo $p^4$ with its correction term). This holds at every prime $p\ge5$ not dividing the denominator of $z$, split or inert. This is (G2) for these $11$ series.
 
-\emph{Not covered.} The $11$ series of $(17,6,72)$ and the two series $-1/12$, $1/54$ of $(10,3,9)$ come from Domb or from $(7,3,81,0)$. For these two series $w_0$ lies outside the disc of convergence of Ap\'ery's series. Beukers' Theorem~1.13 excludes both good families \cite[Remark~1.14]{Beu}, so (G2) is open for these $13$ series, at split and at inert primes. For the other series (G2) at inert primes is also still open.
+\emph{$(17,6,72)$ and the two remaining $(10,3,9)$ series.} Their pull-backs from Domb or $(7,3,81,0)$ are of no use here, since Beukers excludes these good families \cite[Remark~1.14]{Beu}. Through the pair $(17,6,72)$ over Ap\'ery in Theorem~\ref{thm:pullbacks}, and the pair $(10,3,9)$ over Ap\'ery, all of them come from Ap\'ery's family.
+
+\begin{corollary}\label{cor:G2apery}
+Proposition~\ref{prop:G2split} holds, with $N=6$ and Beukers' $t=w$, for the eleven series of $(17,6,72)$, with $Q=1-34w+w^2$, and for the series of $(10,3,9)$ at $1/54$. For the series of $(10,3,9)$ at $-1/12$ it holds provided $((A'+B'\theta_w)F_{\rm Ap})(w_0)\in\bar\Q\,\pi^{-1}$, with $F_{\rm Ap}$ continued along its modular parametrization.
+\end{corollary}
+\begin{proof}
+The proof of Proposition~\ref{prop:G2split} applies once Lemma~\ref{lem:Bdelta} does, and that needs the series at $z$ to equal $((A'+B'\theta_w)F_{\rm Ap})(w_0)$ up to an algebraic factor. For the eleven series of $(17,6,72)$, $|z|\le1/64$, inside the radius $1/36$ of $F_{\rm C}$. The point $w_0$ is the root of $zw^2+(1-34z)w+z=0$ nearest $0$, and $|w_0|<17-12\sqrt2$, the radius of $F_{\rm Ap}$. On the segment from $0$ to $w_0$ the map $w\mapsto-w/Q(w)$ is monotone, since $\frac d{dw}\frac wQ=\frac{1-w^2}{Q^2}>0$, so its image is the segment from $0$ to $z$. Hence the identity of Theorem~\ref{thm:pullbacks} holds at $w_0$, and so does the hypothesis of Lemma~\ref{lem:Bdelta}. The same argument works for $(10,3,9)$ at $1/54$: there $w_0=26-15\sqrt3\approx0.0192$ is inside Ap\'ery's disc, $1/54<1/36$, and $w/(1+w)^2$ is monotone on $[0,w_0]$. At $-1/12$ the series of $(10,3,9)$ diverges, since $1/12>1/36$, and $w_0=-7+4\sqrt3$ lies outside Ap\'ery's disc, with $\tau_z=(1+i)/2$. There the Ramanujan-type value is that of the modular expression at $\tau_z$, and the hypothesis of Lemma~\ref{lem:Bdelta} has to be read for that value.
+\end{proof}
+
+\begin{observation}\label{obs:G2apery}
+(\repofile{scripts/g2_apery_extra.gp}, output in \repofile{data/anomalous/g2/apery_extra.txt}.) Here $\alpha$ is found by Newton's method on the eta quotient $t=(\eta(\tau)\eta(6\tau)/(\eta(2\tau)\eta(3\tau)))^{12}$, with $\Theta=(\eta(2\tau)\eta(3\tau))^7/(\eta(\tau)\eta(6\tau))^5$, so it does not need $w_0$ to lie in Ap\'ery's disc.
+\begin{itemize}
+\item For all $13$ series, $\delta(\alpha)$ agrees with $-A'(w_0)/B'(w_0)$ to about $60$ digits, the precision of the numerical derivative of $t$. This includes $-1/12$, so the condition in Corollary~\ref{cor:G2apery} holds numerically.
+\item At the $212$ primes $7\le p<400$ that split in $\Q(\alpha)$ and in $k$, with $A'B'(w_0)$ a unit, $T_p\equiv\pm pA'(w_0)\pmod{p^3}$ holds in both embeddings of $w_0$: $424$ of $424$ cases.
+\item Each of these primes satisfies the hypotheses of Theorem~1.22 or of Theorem~1.24 at $\alpha$. The sign is $+1$ at every prime of Theorem~1.22 and $-1$ at every prime of Theorem~1.24, with no exception. Unlike L5, no extra character appears.
+\end{itemize}
+\end{observation}
+
+So (G2) at split primes holds for the $33$ series of 6A, $(10,3,9)$ and $(17,6,72)$ from Beukers' theorems for Ap\'ery's family (for $-1/12$ under the condition of Corollary~\ref{cor:G2apery}), and for the series of L8 and L9; for L5 the sign is still to be matched. At inert primes (G2) is still open for all of them.
 
