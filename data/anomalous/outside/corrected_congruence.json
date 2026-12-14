@@ -1,0 +1,46 @@
+{
+ "Franel4 <- hypergeometric s=1/4 p=7": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "Franel4 <- L5 <- (11,5,125,0) p=7": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "AZ(14,6,192,-12) <- L9 <- (9,3,-27,0) p=7": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "Cooper7 <- hypergeometric s=1/6 p=7": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "Franel4 <- hypergeometric s=1/4 p=11": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "Franel4 <- L5 <- (11,5,125,0) p=11": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "AZ(14,6,192,-12) <- L9 <- (9,3,-27,0) p=11": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "Cooper7 <- hypergeometric s=1/6 p=11": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "Franel4 <- hypergeometric s=1/4 p=13": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "Franel4 <- L5 <- (11,5,125,0) p=13": {
+  "truncation": 2,
+  "corrected": 3
+ },
+ "AZ(14,6,192,-12) <- L9 <- (9,3,-27,0) p=13": {
+  "truncation": 2,
+  "corrected": 3
+ }
+}

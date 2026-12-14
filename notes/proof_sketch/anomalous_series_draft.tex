@@ -137,6 +137,15 @@ Each fit was made on the first $150$--$440$ admissible primes above $200$ and ch
 Four series of the $74$ have Conjecture~\ref{conj:A} but no small fit of the form of Conjecture~\ref{conj:B}: 6A at $-1/2704$ and $-1/1123600$, $(10,3,9)$ at $-1/1123596$, and Leg$(54,21,729)$ at $1/27000108$. Fits and status: \texttt{data/anomalous/fit\_p3dilog.json}, \texttt{fit\_p3q2\_lean*.json}, \texttt{p3\_status.json}.
 \end{remark}
 
+\begin{observation}[the four series sit at Apéry points shared with other series]\label{obs:fourpoints}
+By Theorem~\ref{thm:pullbacks}, a series of 6A at $z$ lies over the Apéry point $w$ with $w/(1-w)^2=z$, and a series of $(10,3,9)$ over the point with $w/(1+w)^2=z$. Three of the four series share their Apéry point with another series:
+\begin{itemize}
+\item 6A at $-1/1123600$ and $(10,3,9)$ at $-1/1123596$ both lie over the roots of $w^2+1123598w+1=0$. Its discriminant is $1123596\cdot1123600=4\cdot1060^2\cdot69^2\cdot59$, so $w\in\Q(\sqrt{59})$.
+\item 6A at $-1/2704$ lies over $w=-(2\pm\sqrt3)^6$, the roots of $w^2+2702w+1=0$, and so does $(10,3,9)$ at $-1/2700$, which has a validated $p^4$ fit with rational $W$, two finite dilogarithms and $c=114$.
+\end{itemize}
+So two of the four failures are paired, and a third is paired with a success. In the pair $-1/2704$, $-1/2700$ the Apéry point is the same while the CM field changes from $\Q(\sqrt{-3})$ to $\Q(i)$ and $k$ from $\Q$ to $\Q(i)$. This suggests that the missing fits need $S$-units of the field of $w$, or of the compositum with $k$, rather than a different mechanism. Allowing in addition the $S$-units of $\Q(\sqrt3)$ for 6A at $-1/2704$, of $\Q(\sqrt{59})$, $\Q(\sqrt{177})$, $\Q(\sqrt{-59})$ for 6A at $-1/1123600$, of $\Q(\sqrt{59})$, $\Q(i)$, $\Q(\sqrt{-59})$ for $(10,3,9)$ at $-1/1123596$, and of $\Q(\sqrt{-3})$, $\Q(\sqrt{-267})$ for Leg$(54,21,729)$ at $1/27000108$ does not produce a fit: $0$ of $354$, $266$ and $256$, and $1$ of $148$ held-out primes (\texttt{data/anomalous/outside/fit\_p3\_four\_*.json}). So the extra fields alone do not supply the missing terms; a relation between the $p^3$ terms of the paired series has not been tested.
+\end{observation}
+
 \begin{example}
 \begin{itemize}
 \item 6A, $\sum(5n+1)u_n/96^n$, $D=-8$: $X_p=-\operatorname{Im}_{\Q(\sqrt{-2})}\log_p(1+\sqrt{-2})$; here $3\mid96$.
@@ -279,6 +288,49 @@ The mirror maps coincide, so $x^\sigma=sw^\sigma/Q(w^\sigma)$. Apply Theorem~\re
 \end{proof}
 
 Beukers observes that for Hadamard products the truncation $F_{{\rm C},p}$ gives the congruence only modulo $p^2$ \cite[Remark~1.14]{Beu}. Proposition~\ref{prop:corrected} supplies the correct factor modulo $p^3$, and $F_{{\rm C},p}\equiv\Lambda_p\pmod{p^2}$. Numerically, for the seven pairs with $Q$ a square or a quadratic, at $p=7,11$, the factor $\Lambda_p$ gives the congruence modulo $p^3$ and the truncation only modulo $p^2$ (\texttt{scripts/g1\_corrected\_congruence.py}).
+
+\subsection{The three families outside the C-families}\label{sec:outside}
+The remaining three families are not Hadamard products $\binom{2n}nu_n$. In the form $(n+1)^3u_{n+1}=(2n+1)(an^2+an+b)u_n-n(cn^2+d)u_{n-1}$ they are
+\[
+\text{Franel}^4=\textstyle\sum_k\binom nk^4:\ (6,2,-64,4),\qquad\text{Cooper 7}:\ (13,4,-27,3),\qquad(14,6,192,-12).
+\]
+Each is an algebraic pull-back, along a double cover of genus $0$, either of a good family or of one of the C-families L5 and L9. Write $F_X=\sum_nu_nx^n$ for each family, $F_{\rm L5}$ and $F_{\rm L9}$ for the generating functions of $\binom{2n}nu_n$ with $u_n$ Zagier's $(11,3,-1)$ and $(9,3,27)$, and
+\[
+F_{1/4}(w)=\sum_n\frac{(4n)!}{n!^4}w^n,\qquad F_{1/6}(w)=\sum_n\frac{(6n)!}{(3n)!\,n!^3}w^n
+\]
+for the good hypergeometric families $(128,24,0,0)$ and $(864,120,0,0)$.
+
+\begin{theorem}\label{thm:outside}
+As power series in $t$,
+\begin{align*}
+F_{\rm Fr^4}\Bigl(\frac{t(1-t)}4\Bigr)&=\frac1{1+t}\,F_{\rm L5}\Bigl(\frac{t(1-t)^2}{4(1+t)^2}\Bigr),\\
+F_{(14,6,192,-12)}\Bigl(\frac{t(1-t)}4\Bigr)&=\frac1{1-3t}\,F_{\rm L9}\Bigl(-\frac{t(1-t)^2}{4(1-3t)^2}\Bigr),\\
+F_{\rm Fr^4}\Bigl(\frac{2t(1-6t)}{1+64t^2}\Bigr)&=\frac{\sqrt{1+64t^2}}{1+44t}\,F_{1/4}\Bigl(\frac{2t(1-6t)^5}{(1+44t)^4(1+64t^2)}\Bigr),\\
+F_{\rm C7}\Bigl(\frac{2t(1-13t)}{1+27t^2}\Bigr)&=\sqrt{\frac{1+27t^2}{1+464t+3403t^2}}\;F_{1/6}\Bigl(\frac{2t(1-13t)^7}{(1+27t^2)(1+464t+3403t^2)^3}\Bigr).
+\end{align*}
+\end{theorem}
+
+\begin{proof}
+As for Theorem~\ref{thm:pullbacks}. Write each identity as $F_X(X(t))=m(t)F_G(W(t))$, with $m(t)^2\in\Q(t)$. In the differential field $\Q(t)(m,y_0,y_1,y_2)$, with $m'$ determined by $m^2$ and $y_2'$ by the operator of the family $G$, the operator of the family $X$, written in $t$ through $x=X(t)$, annihilates $m\,y_0$ identically. This is checked in exact arithmetic by computations in the accompanying repository (\texttt{scripts/prove\_outside.py}); the same computation with a wrong multiplier fails. Since $X(t)=t/4+O(t^2)$ or $2t+O(t^2)$ and the operator of $X$ has indicial polynomial $\theta^3$ at $0$, the holomorphic solutions at $t=0$ form a line, and both sides lie on it with constant term $1$.
+\end{proof}
+
+The identities were found by searching for polynomial relations between the mirror maps. For Franel$^4$ and $(14,6,192,-12)$ against L5 and L9 the relation has bidegree $(3,2)$, for Franel$^4$ against $F_{1/4}$ bidegree $(6,2)$, and for Cooper~7 against $F_{1/6}$ bidegree $(8,2)$. In each case the curve is a double cover of the $x$-line branched at singular points of the family $X$: at $x=1/16$ for the first two, at the roots of $(1-16x)(1+4x)$ for Franel$^4$ over $F_{1/4}$, and at the roots of $(1-27x)(1+x)$ for Cooper~7. No relation of bidegree up to $(12,2)$ was found between $(14,6,192,-12)$ and the hypergeometric families, nor between Cooper~7 and Apéry or $(9,3,-27,0)$. Composing the first two identities with Theorem~\ref{thm:pullbacks} also expresses Franel$^4$ and $(14,6,192,-12)$ through the good families $(11,5,125,0)$ and $(9,3,-27,0)$.
+
+\begin{corollary}\label{cor:outsidecong}
+Let $X$ be one of the three families and $G$ the good family reached through Theorem~\ref{thm:outside}, composed with Theorem~\ref{thm:pullbacks} for the routes through L5 and L9. Suppose $G$ satisfies Beukers' congruence $F_G(w)\equiv F_{G,p}(w)F_G(w^\sigma)\pmod{p^3}$ \cite[Theorem~1.13]{Beu}. Then, with the excellent lift $t^\sigma$ and $m$ the product of the multipliers along the route,
+\[
+F_X(x)\equiv\Lambda_p\,F_X(x^\sigma)\pmod{p^3},\qquad\Lambda_p=\frac{m(t)}{m(t^\sigma)}\,F_{G,p}(w),
+\]
+where $x=X(t)$ and $w$ is the corresponding point of $G$.
+\end{corollary}
+
+\begin{proof}
+The identity of Theorem~\ref{thm:outside} identifies the solution spaces, so the ratio of the logarithmic and holomorphic solutions of $X$ at $X(t)$ equals that of $G$ at $W(t)$. Both maps have a simple zero at $t=0$, with $X'(0)=\pm W'(0)$, so the canonical coordinates agree up to sign: $q_X(X(t))=\pm q_G(W(t))$. For odd $p$ the excellent lift $q\mapsto q^p$ respects the sign, so $x^\sigma=X(t^\sigma)$ and $w^\sigma=W(t^\sigma)$. Apply the identity at $t$ and at $t^\sigma$, and divide.
+\end{proof}
+
+At $p=7,11,13$ (for Cooper~7 at $p=7,11$), on power series modulo $p^4$ with $3p$ coefficients, the factor $\Lambda_p$ gives the congruence modulo $p^3$ and not modulo $p^4$, while the truncation $F_{X,p}$ gives it only modulo $p^2$, for all four routes (\texttt{scripts/outside\_corrected\_congruence.py}, \texttt{data/anomalous/outside/corrected\_congruence.json}). So the three families behave exactly like the C-families, which is why their series are anomalous; Franel$^4$ and Cooper~7 are among the exceptions in \cite[Remark~1.14]{Beu}. The dependence on assumption~(II) of \cite{Beu} is the same as in Proposition~\ref{prop:corrected}.
+
+\emph{The series.} The CM points of the nine series sit at quadratic points of the cover. Through L5 and L9 the parameter is $t=\frac12\bigl(1\pm\sqrt{1-16z}\bigr)$, which lies in $\Q(\sqrt5)$ for Franel$^4$ at $-1/20$, $1/36$, $1/196$, $1/1296$ and for $(14,6,192,-12)$ at $1/36$; in $\Q(\sqrt{10})$ for Franel$^4$ at $1/5776$; and in $\Q(\sqrt2)$ and $\Q(\sqrt{29})$ for $(14,6,192,-12)$ at $1/144$ and $1/2916$. Over $F_{1/4}$, the Franel$^4$ series at $-1/20$ lies over the rational point $t=1/4$, $w=-1/6635520$; the other four lie over points of $\Q(\sqrt2)$, $\Q(\sqrt{10})$, $\Q(\sqrt{65})$, $\Q(\sqrt2)$. The Cooper~7 series at $1/125$ lies over a point of $\Q(\sqrt7)$. So the chain of \S\ref{sec:open} for L5 and L9 applies to these series only in a twisted form, at points that are not rational on the C-family's line, as for the five quadratic-$W_z$ series of $(10,3,9)$. It is consistent with the observed proportionality of the $p^2$ terms of Franel$^4$ and L5 series with the same $D$. The twisted chain at these points is not carried out here.
 
 \section{Numerical structure}\label{sec:numerics}
 
@@ -2540,15 +2592,15 @@ By (G1), Lemma~\ref{lem:green} and step (b), $\theta\Psi^\flat=(1-VU)\theta\math
 
 \emph{Status.} Lemmas~\ref{lem:unfold}, \ref{lem:split}, \ref{lem:AJ} and \ref{lem:green} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. The only remaining input is (G1), the higher-weight Coleman--Gross description of local heights at $p$. Theorem~\ref{thm:G3all} reduces (G3) for $(10,3,9)$ to (G1) at the single point $z$ (Definition~\ref{hyp:G1z}), at every ordinary prime and without the Frobenius-fixed condition. The numerics test Theorem~\ref{thm:P3cond} itself, (G1) included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
 
-\emph{Expected scope.} The route covers the six C-families 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, and for all six the chain is now proved up to (G1$_z$) (Theorems~\ref{thm:G3all} and~\ref{thm:G3fam}). No cusp form contributes in any of them (Lemma~\ref{lem:signfam}); for L9 this holds on $X_0(9)$, where the involutions $A$, $B$ act, and it replaces the Atkin--Lehner-invariant forms from $9.4.a.a$ and $6.4.a.a$ found at level $36$ in the variable $\tau$. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
+\emph{Expected scope.} The route covers the six C-families 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, and for all six the chain is now proved up to (G1$_z$) (Theorems~\ref{thm:G3all} and~\ref{thm:G3fam}). No cusp form contributes in any of them (Lemma~\ref{lem:signfam}); for L9 this holds on $X_0(9)$, where the involutions $A$, $B$ act, and it replaces the Atkin--Lehner-invariant forms from $9.4.a.a$ and $6.4.a.a$ found at level $36$ in the variable $\tau$. The Legendre-type families need separate treatment. The non-C families Franel$^4$, Cooper~7 and AZ$(14,6,192,-12)$ are pull-backs of L5, L9 and of hypergeometric families (Theorem~\ref{thm:outside}); their series sit at quadratic points of the covers (\S\ref{sec:outside}), so for them the route needs the twisted form of the chain.
 
 \subsection*{Other open points}
 \begin{itemize}
 \item (L1) for $(17,6,72)$ at all $p$: the three Franel congruences (I)--(III) of Proposition~\ref{prop:L1franel}, verified for $p<3000$ (resp.\ $p<1000$).
 \item (G2) for $(17,6,72)$ and for $(10,3,9)$ at $-1/12$, $1/54$: Beukers' Theorem~1.13 does not cover Domb or $(7,3,81,0)$. For L5, the sign $(\frac d5)$ observed at split primes (Section~\ref{subsec:G2split}) has to be matched with \cite[Theorem~1.22]{Beu}.
-\item Franel$^4$ (five series), Cooper~7 (one) and AZ$(14,6,192,-12)$ (three) need their own transformations. Their $p^2$ terms are proportional to those of 6A and L5 series with the same $D$, and Franel$^4$ and Cooper~7 are among Beukers' exceptions in \cite[Remark~1.14]{Beu}.
-\item The $p^3$ term (Conjecture~\ref{conj:B}): the finite dilogarithms should come from syntomic regulators of Bloch-group elements (Lemma~\ref{lem:dilog}), and the $L$-term from the level-$N$ Eisenstein class as in the main paper. Neither is worked out.
-\item The four series without a validated $p^4$ fit.
+\item Franel$^4$ (five series), Cooper~7 (one) and AZ$(14,6,192,-12)$ (three). The transformations are Theorem~\ref{thm:outside}, and the corrected Dwork congruence modulo $p^3$ is Corollary~\ref{cor:outsidecong}. Open: the chain of \S\ref{sec:open} at the corresponding quadratic points of L5 and L9 (or of the hypergeometric families), in twisted form.
+\item The $p^3$ term (Conjecture~\ref{conj:B}). What is proved here stops at $p^3$. The corrected congruences (Proposition~\ref{prop:corrected}, Corollary~\ref{cor:outsidecong}) inherit the precision of Beukers' congruence for the good family, which is modulo $p^3$; for the four routes of Corollary~\ref{cor:outsidecong} they fail modulo $p^4$ at every prime tested. A proof along these lines needs two inputs that are not worked out: the Frobenius structure of the good family modulo $p^4$ at $w$, which for hypergeometric families is where the term $c\,p^3L(3-p,\chi)$ of the main paper comes from, and the defect $\rho_p$ of Observation~\ref{obs:rho} to the next order in $p$. The finite dilogarithms should then come from syntomic regulators of Bloch-group elements (Lemma~\ref{lem:dilog}).
+\item The four series without a validated $p^4$ fit. Three of them share their Apéry point with another series (Observation~\ref{obs:fourpoints}); fits with the $S$-units of these extra quadratic fields also fail.
 \end{itemize}
 
 \section{The seventy series}\label{sec:table}
