@@ -256,6 +256,23 @@ Conventions for the manuscript:
   polynomial mod p^K (p=7,13,19; K=1,2). Values at the 4 CM points (AL orbit): 2cBz f/sqrt(P) = +-(-log_p W/p) mod p
   (z=1/100 p=19; z=-1/12, 1/54 p=13). Mod p^2 there is a series-dependent correction (g is not T_p-eigen; depletion moves
   the pole divisor to conductor-p CM points). Script scripts/p3_depleted_cm.py; data -> data/anomalous/p3_cm_values.json.
+- (A, review of commits d9d8c4a..9dc7551, 2026-12-14) Reran scripts/g3_archimedean_green.py. All 34 real-k series
+  reproduce, with the rational/√2 ratio at errors 1e-82 to 1e-85 ((10,3,9) 13/13, L8 10/10, (17,6,72) 11/11). The
+  imaginary-k V values are printed as stated. The run then crashes on the next family (L9 presumably): `abs(RS-BA)` with
+  an empty vector, i.e. logW() returns an empty string. Guard `if not L` for that case. My earlier negative test
+  (g3_green_test.py) omitted the Apéry constant p0 and used xh instead of 2xh, which explains why it found nothing; the
+  regularization with Φ = E3 − p0 is the right one. Points to tighten in the draft:
+  1. Cusp obstruction "vanishes by symmetry". This needs x to be AL-invariant exactly, which is checked only to 1e-6
+     (g3_al_symmetry.py). It follows exactly if x is a rational function of a Hauptmodul of X0(N)+; state that, or
+     prove F|W_Q = ±F with the signs from the exact M_2 linear algebra.
+  2. "Gross–Zagier's algebraicity statement then applies with no condition on cusp forms": Li (2021) and
+     Bruinier–Ehlen–Yang have hypotheses (fundamental and coprime discriminants, level and sign conditions). Several
+     pairs here have non-fundamental D_z (e.g. −120, −312, −708) or share primes with D_pole. Write "would apply", or
+     check the hypotheses pair by pair.
+  3. The G^ε = −3V, −2√2V, −3√2V identifications rest on lattice sums accurate to ~1e-6. Label them numerical (the
+     text does, but the summary in the introduction should too).
+  4. (P3) mod p: C ≡ ±T0 at three points (p = 13, 19) is good evidence. The mod p² explanation through conductor-p
+     Hecke translates is unverified until log Y is identified. It is presented as expected, which is correct.
 
 ## Log
 
