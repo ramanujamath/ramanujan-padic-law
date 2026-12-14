@@ -1,0 +1,349 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb,amsmath,mathtools,booktabs,longtable,hyperref}
+\usepackage[T1]{fontenc}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{observation}[theorem]{Observation}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Li}{\operatorname{Li}}
+\newcommand{\Imk}{\operatorname{Im}_k}
+\newcommand{\Rek}{\operatorname{Re}_k}
+\newcommand{\leg}[2]{\left(\frac{#1}{#2}\right)}
+
+\title[Anomalous Apéry-like series for $1/\pi$ modulo $p^4$]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures, structure and partial proofs}
+\author{Sumit Kumar Jha}
+\date{Draft, 14 December 2026. Supersedes \texttt{history/anomalous\_proof\_sketch\_v12.tex}.}
+
+\begin{document}
+\sloppy\emergencystretch=3em
+
+\begin{abstract}
+For $74$ rational Ramanujan-type series $\sum_n(A+Bn)u_nz^n=C/\pi$ with Apéry-like coefficients, the truncated sums $S_p=\sum_{n<p}(A+Bn)u_nz^n$ satisfy $S_p\equiv A\chi(p)p\pmod{p^2}$ but not the congruence modulo $p^3$ that holds for hypergeometric series. We state a conjectural law modulo $p^3$ for all $74$ series, and a law modulo $p^4$ for $70$ of them. The $p^2$ term is a Frobenius-twisted $p$-adic logarithm of an algebraic number $W$, supported on the primes dividing the denominator of $z$, in a quadratic subfield of the genus field. The $p^3$ term is an $L$-value plus a quadratic form in the logarithms plus finite dilogarithms.
+
+We then prove a series of structural results. Each of the eight families $\binom{2n}nu_n$ involved is an explicit algebraic pull-back of a \emph{good} Apéry-like family, for which the law holds without anomaly. Combined with Beukers' supercongruences for modular families, this gives the correct Dwork congruence modulo $p^3$ for these Hadamard products. Numerically, the anomaly is exactly the defect of truncating in the pulled-back coordinate rather than the good one. The remaining step, evaluating this defect at the CM point, is stated precisely and left open.
+
+\textbf{The conjectures are not proved.} Statements labelled Theorem, Proposition or Lemma are proved; Proposition~\ref{prop:corrected} is conditional on Beukers' Theorem~1.13 for the good families. Statements labelled Observation are numerical.
+\end{abstract}
+
+\maketitle
+\tableofcontents
+
+\section{Introduction}
+
+\subsection{Background}
+For a rational Ramanujan series $\sum_n(A+Bn)u_nz^n=C/\pi$ of hypergeometric type, Zudilin conjectured $S_p\equiv A\chi(p)p\pmod{p^3}$. The main paper of this repository proves the refinement
+\[
+S_p\equiv A\chi(p)p+c\,p^3L(3-p,\chi)\pmod{p^4}
+\]
+for the rational hypergeometric series. The same law holds numerically for the Apéry-like families with $d=0$ in the recurrence $(n+1)^3u_{n+1}=(2n+1)(an^2+an+b)u_n-n(cn^2+d)u_{n-1}$: Apéry, Domb, Almkvist--Zudilin and others.
+
+It fails, already modulo $p^3$, for $74$ further rational series (\texttt{scripts/anomalous\_catalogue.py}). These come from eleven families:
+\begin{itemize}
+\item the eight \emph{C-families}, with coefficients $\binom{2n}nu_n$ and $u_n$ one of Zagier's sporadic sequences $(7,2,-8)$ (6A), $(10,3,9)$, $(11,3,-1)$ (L5), $(12,4,32)$ (L8), $(17,6,72)$, $(9,3,27)$ (L9), $(32,12,256)$ and $(54,21,729)$;
+\item Franel$^4$ (level $10$);
+\item Cooper's level-$7$ sequence;
+\item the Almkvist--Zudilin sequence $(14,6,192,-12)$.
+\end{itemize}
+This note describes what replaces the law for these series.
+
+\subsection{Summary}
+\begin{itemize}
+\item \emph{Conjectures} (\S\ref{sec:conj}). The $p^2$ law (Conjecture~\ref{conj:A}) holds for all $74$ series, and the $p^4$ law (Conjecture~\ref{conj:B}) for $70$ of them. Each fit was checked on $144$--$702$ primes not used to make it.
+\item \emph{Proved results} (\S\ref{sec:proved}):
+\begin{itemize}
+\item a Clausen-type identity for every Zagier triple (Theorem~\ref{thm:clausen});
+\item explicit pull-backs of nine C-family pairs from good families (Theorem~\ref{thm:pullbacks}), with a ballot-number corollary;
+\item the Frobenius-twist lemma and the reduction of $p$-adic to finite dilogarithms;
+\item an exact formula for Dwork's Frobenius matrix of a symmetric-square family;
+\item the corrected Dwork congruence for the Hadamard products (Proposition~\ref{prop:corrected}).
+\end{itemize}
+\item \emph{Numerical structure} (\S\ref{sec:numerics}):
+\begin{itemize}
+\item the dichotomy ``Frobenius matrix equals truncation modulo $p^3$'' (good families) versus ``modulo $p^2$ only'' (anomalous families);
+\item the anomaly as a single family-level defect $\rho_p$;
+\item a Frobenius-twisted law for the good families at algebraic points;
+\item explicit CM data for 6A at $z=1/96$.
+\end{itemize}
+\item \emph{The open step} (\S\ref{sec:open}): evaluating the defect at the CM point. We record what is excluded and what is expected.
+\end{itemize}
+
+\section{Notation}\label{sec:notation}
+Let $p\ge7$ be a prime not dividing $6\,\mathrm{num}(z)\,\mathrm{den}(z)\,ABD$. Write $\chi=\chi_D$, where $D$ is the discriminant of the CM point. For a prime $\ell$ put
+\[
+q_p(\ell)=\frac{\ell^{p-1}-1}{p}\bmod p,\qquad \lambda_p(\ell)=\frac{p-1}{p}\log_p\ell\bmod p^2 .
+\]
+Let $k=\Q(\sqrt m)$ and let $g\in k^\times$ be a unit at $p$. Write $g^{p^2-1}\equiv1+p(\alpha+\beta\sqrt m)\pmod{p^2}$ and put $\Imk\log_p(g):=\beta\bmod p$. Let $\sigma_p$ be the Frobenius of $k$ at $p$, and put
+\[
+\ell_p(g)=-\frac1p\log_p\frac{\sigma_p(g)}{g^p}\in\mathcal O_k\otimes\Z_p .
+\]
+The \emph{finite dilogarithm} is $\Li_{2,p}(x)=\sum_{j=1}^{p-1}x^j/j^2$ for $x\in\F_p$ or $\F_{p^2}$. For $\alpha\in k$ we write $\Li_{2,p}(\alpha)=\Rek+\Imk\sqrt m$ in $\F_p[\sqrt m]$. $L(3-p,\chi)$ is read modulo $p$ through $B_{p-2,\chi}$, as in the main paper.
+
+\section{The conjectures}\label{sec:conj}
+
+\begin{conjecture}[$p^2$ law]\label{conj:A}
+For each of the $74$ series there are a quadratic subfield $k$ of the genus field of the CM order ($k=\Q$ allowed), a positive integer $N$ and $W\in k^\times$ such that
+\[
+S_p\equiv A\chi(p)p+\chi(p)\,p^2X_p\pmod{p^3},\qquad X_p=\tfrac1N\,\Imk\log_p(W),
+\]
+for all admissible $p$; for $k=\Q$, $\Imk\log_p$ is replaced by $q_p$. Moreover, $W$ is a unit times a product of primes of $k$ lying over primes that divide $\mathrm{den}(z)$.
+\end{conjecture}
+
+\begin{remark}
+Conjecture~\ref{conj:A} has been checked for all $74$ series, at every admissible prime below $4000$, or below $2500$ when $|D|\ge100$. Each fit was made on $150$ primes and checked on the remaining $190$--$370$. The ``moreover'' statement holds for all $74$.
+\begin{itemize}
+\item For the $30$ series with $k=\Q$, every prime in $W$ divides $\mathrm{den}(z)$.
+\item For the $44$ series with $k$ quadratic, every split prime $\ell=\mathfrak p\bar{\mathfrak p}$ with $v_{\mathfrak p}(W)\ne v_{\bar{\mathfrak p}}(W)$ divides $\mathrm{den}(z)$. Only these primes and units contribute to $\Imk\log_p$. In $7$ cases $W$ is a unit; all of these have $k$ real.
+\end{itemize}
+When the class number of the CM order is at least $4$, $k$ is a real quadratic field. For the C-families, $\Q(t_0,\sqrt D)$ is then multiquadratic, where $x(t_0)=z$ as in \S\ref{sec:proved}. The data are in \texttt{data/anomalous/fit\_p2.json}, \texttt{fit\_cm.json}, \texttt{fit\_quadsub\_all.json} and \texttt{p2\_quadsub\_summary.json}.
+\end{remark}
+
+\begin{conjecture}[$p^4$ law]\label{conj:B}
+For each of the $70$ series of Table~\ref{tab:main} there are rational numbers $c$, $d_x$, $d_\alpha$, $d'_\alpha$ and a quadratic form $Q$ with rational coefficients such that
+\begin{multline*}
+S_p\equiv A\chi(p)p+p^2\Bigl(\tfrac1N\,\chi(p)\leg mp\operatorname{Im}\ell_p(W)+\chi(p)\textstyle\sum_\ell a_\ell\lambda_p(\ell)\Bigr)\\
++p^3\Bigl[c\,L(3-p,\chi)+\chi(p)\Bigl(Q\bigl(q_p(\ell),\Imk\log_pg_t\bigr)+\sum_xd_x\Li_{2,p}(x)\\
++\sum_\alpha\bigl(d_\alpha\Rek\Li_{2,p}(\alpha)+d'_\alpha\leg mp\Imk\Li_{2,p}(\alpha)\bigr)\Bigr)\Bigr]\pmod{p^4}.
+\end{multline*}
+Here $x$ runs over rational $S$-units and $\alpha$ over $S$-units of $k$, in each case with $1-x$, resp.\ $1-\alpha$, also an $S$-unit, where $S$ is the set of primes dividing $6zAB$.
+\end{conjecture}
+
+\begin{remark}[evidence and normalization]
+Each fit was made on the first $150$--$440$ admissible primes above $200$ and checked on all remaining primes below $4000$--$8000$: between $144$ and $702$ held-out primes, with no exception. A spurious identity would hold at a held-out prime with probability $1/p$. Some points of normalization:
+\begin{itemize}
+\item The representation is not unique: the $\Li_{2,p}$ satisfy functional equations, and $\Li_{2,p}(x)$ may be replaced by $\Li_{2,p}(x)/(1-x)$ with the same heights.
+\item The coefficient $c$ is canonical only when $k$ is real or $k=\Q$. When $k=\Q(\sqrt D)$ is the CM field, $L(3-p,\chi)$ can be traded for finite dilogarithms of $k$. For example, two valid fits for 6A at $1/896$ have $c=-7$ and $c=0$. This is consistent with $B(k)\otimes\Q$ having rank one, with regulator a multiple of $L(2,\chi)$.
+\item The \emph{unconstrained} fits produce the first-order term $(1-(\frac mp))X_p$ exactly. By Lemma~\ref{lem:twist} this is the Frobenius twist built into the formula above.
+\end{itemize}
+Four series of the $74$ have Conjecture~\ref{conj:A} but no small fit of the form of Conjecture~\ref{conj:B}: 6A at $-1/2704$ and $-1/1123600$, $(10,3,9)$ at $-1/1123596$, and Leg$(54,21,729)$ at $1/27000108$. Fits and status: \texttt{data/anomalous/fit\_p3dilog.json}, \texttt{fit\_p3q2\_lean*.json}, \texttt{p3\_status.json}.
+\end{remark}
+
+\begin{example}
+\begin{itemize}
+\item 6A, $\sum(5n+1)u_n/96^n$, $D=-8$: $X_p=-\operatorname{Im}_{\Q(\sqrt{-2})}\log_p(1+\sqrt{-2})$; here $3\mid96$.
+\item L8, $\sum(6n+1)u_n/64^n$, $D=-4$: $S_p\equiv\chi(p)p\,2^{1-p}-6p^3L(3-p,\chi_{-4})\pmod{p^4}$.
+\item Leg$(32,12,256)$, $\sum(8n+1)u_n(-1/4032)^n$, $D=-7$: $k=\Q(\sqrt7)$ is real, $X_p=\frac14\operatorname{Im}\log_p(5+\sqrt7)$, and $c=\frac{63}{64}$.
+\end{itemize}
+\end{example}
+
+\section{Proved results}\label{sec:proved}
+
+\subsection{A Clausen-type identity}
+For a triple $(a,b,c)$ define $u_n$ by $u_0=1$, $u_1=b$ and $(n+1)^2u_{n+1}=(an^2+an+b)u_n-cn^2u_{n-1}$. Put $f(t)=\sum u_nt^n$ and $F(x)=\sum\binom{2n}nu_nx^n$. Then $L_2f=0$ and $L_3F=0$, where
+\begin{align*}
+L_2&=\theta^2-t(a\theta^2+a\theta+b)+ct^2(\theta+1)^2,\\
+L_3&=\theta_x^3-2x(2\theta_x+1)(a\theta_x^2+a\theta_x+b)+4cx^2(\theta_x+1)(2\theta_x+1)(2\theta_x+3).
+\end{align*}
+The equation for $L_3$ comes from $(n+1)^3v_{n+1}=2(2n+1)(an^2+an+b)v_n-4cn(4n^2-1)v_{n-1}$ for $v_n=\binom{2n}nu_n$.
+
+\begin{theorem}\label{thm:clausen}
+For every $(a,b,c)$, with $x(t)=t(1-at+ct^2)/(1-ct^2)^2$, we have $F(x(t))=(1-ct^2)f(t)^2$ in $\Q[[t]]$.
+\end{theorem}
+
+\begin{proof}
+Work in the differential field $\Q(a,b,c,t)(G_0,G_1)$ with $G_0'=G_1$ and $G_1'=PG_1+QG_0$, where $g''=Pg'+Qg$ is the equation $L_2g=0$. Writing $\theta_x=\frac{x}{x'(t)}\frac d{dt}$, one checks that $L_3\bigl((1-ct^2)G_0^2\bigr)=0$ identically (\texttt{scripts/prove\_clausen.py}; the same computation with $1+ct^2$ in place of $1-ct^2$ fails). Specializing $G_0\mapsto g$, $G_1\mapsto g'$ and polarizing gives $(1-ct^2)\,\mathrm{Sym}^2\ker L_2\subset\ker L_3^{\,x(t)}$. Since $x=t+O(t^2)$ and $L_3$ has indicial polynomial $\theta_x^3$ at $0$, the holomorphic solutions at $0$ form a line. Both sides of the identity lie on it and have constant term $1$.
+\end{proof}
+
+\subsection{Pull-backs from good families}
+\begin{theorem}\label{thm:pullbacks}
+For a good family $(A,B,C,D)$, with $(n+1)^3g_{n+1}=(2n+1)(An^2+An+B)g_n-n(Cn^2+D)g_{n-1}$ and $F_{\rm good}=\sum g_nw^n$,
+\[
+F_{\rm C}\Bigl(\frac{s\,w}{Q(w)}\Bigr)=\sqrt{Q(w)}\;F_{\rm good}(w)
+\]
+for the following nine pairs:
+\begin{center}
+\begin{tabular}{lllc}
+\toprule
+C-family & good family & $Q(w)$ & $s$\\
+\midrule
+6A & Apéry $(17,5,1,0)$ & $(1-w)^2$ & $1$\\
+$(10,3,9)$ & Apéry & $(1+w)^2$ & $1$\\
+$(10,3,9)$ & $(7,3,81,0)$ & $(1-9w)^2$ & $-1$\\
+L5 & $(11,5,125,0)$ & $1-22w+125w^2$ & $-1$\\
+L8 & $(12,4,16,0)$ & $(1+4w)^2$ & $1$\\
+$(17,6,72)$ & Domb $(10,4,64,0)$ & $(1+8w)^2$ & $1$\\
+$(17,6,72)$ & $(7,3,81,0)$ & $(1+9w)^2$ & $1$\\
+L9 & $(9,3,-27,0)$ & $1-18w-27w^2$ & $-1$\\
+Leg$(32,12,256)$ & $(16,8,256,0)$ & $(1+16w)^2$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+
+\begin{proof}
+As for Theorem~\ref{thm:clausen}. Work in $\Q(w)(S,y_0,y_1,y_2)$ with $S^2=Q$, $S'=Q'/2S$, and $y_2'$ given by the good operator. The operator $L_3$ of the C-family, written in $w$ through $x=sw/Q$, annihilates $Sy_0$ identically (\texttt{scripts/prove\_pullbacks.py}; a control with a wrong $Q$ fails). Uniqueness of the holomorphic solution, as before, finishes the proof.
+\end{proof}
+
+The pairs were found by comparing mirror maps; the two families in each pair have the same mirror map. Leg$(54,21,729)$ is related to Domb by a cubic relation that is not yet covered.
+
+\begin{corollary}[ballot numbers]\label{cor:ballot}
+With Apéry's numbers $a_k$,
+\[
+\binom{2n}nu^{\rm 6A}_n=\sum_{k\le n}(-1)^{n-k}\frac{2k+1}{n+k+1}\binom{2n}{n-k}a_k,\qquad
+\binom{2n}nu^{(10,3,9)}_n=\sum_{k\le n}\frac{2k+1}{n+k+1}\binom{2n}{n-k}a_k .
+\]
+\end{corollary}
+\begin{proof}
+Lagrange inversion of $w=x(1\mp w)^2$ applied to $(1\mp w)w^k$, together with $k\binom{2n}{n-k}+(k+1)\binom{2n}{n-k-1}=\frac{n(2k+1)}{n+k+1}\binom{2n}{n-k}$.
+\end{proof}
+
+\subsection{The Frobenius twist}
+\begin{lemma}\label{lem:twist}
+Let $p\nmid2m$ and let $g\in k^\times$ be a unit at $p$, with $I_p(g)$ the $\sqrt m$-component of $\frac{p-1}p\log_pg$ modulo $p^2$. Then
+\[
+\leg mp\operatorname{Im}\ell_p(g)\equiv I_p(g)+p\Bigl(1-\leg mp\Bigr)\Imk\log_p(g)\pmod{p^2}.
+\]
+\end{lemma}
+\begin{proof}
+Write $\log_pg=u+v\sqrt m$, so $v\equiv-p\,\Imk\log_p(g)\pmod{p^2}$.
+\begin{itemize}
+\item If $(\frac mp)=1$, then $\operatorname{Im}\ell_p(g)=\frac{p-1}pv=I_p(g)$.
+\item If $(\frac mp)=-1$, then $\operatorname{Im}\ell_p(g)=\frac{p+1}pv$, and $-\operatorname{Im}\ell_p(g)-I_p(g)=-2v\equiv2p\,\Imk\log_p(g)\pmod{p^2}$.
+\end{itemize}
+\end{proof}
+
+\subsection{Finite dilogarithms}
+\begin{lemma}\label{lem:dilog}
+Let $R$ be the $p$-adic completion of $\Z_p[z,(1-z^p)^{-1}]$. Then $\Li_2^{(p)}(z)=\sum_{p\nmid j}z^j/j^2$ lies in $R$, and
+\[
+\Li_2^{(p)}(z)\equiv\frac{\Li_{2,p}(z)}{1-z^p}\pmod{pR}.
+\]
+\end{lemma}
+\begin{proof}
+Put $j=r+np$. Then $j^{-2}=\sum_{i\ge0}(i+1)(-p/r)^in^ir^{-2}$, and $\sum_nn^iw^n=A_i(w)/(1-w)^{i+1}$ with $A_i$ the Eulerian polynomials. So the $i$-th term is $p^i$ times an element of $\Z_p[z,(1-z^p)^{-1}]$, and the series converges in $R$, which embeds in $\Z_p[[z]]$. Modulo $p$ only the term $i=0$ survives.
+\end{proof}
+By Coleman and Besser--de Jeu \cite{Col,BdJ}, $\Li_2^{(p)}=(1-p^{-2}\mathrm{Fr})\mathrm{reg}_p[z]_2$. This is how finite dilogarithms enter.
+
+\subsection{Dwork's Frobenius matrix of a symmetric square}
+Let $r_n(v)$ be the deformation of the recurrence obtained by replacing $n$ by $n+v$, with $r_0=1$. Put $Y_j=[v^j](x^v\sum r_n(v)x^n)$, $\mathcal Y=(\theta^iY_j)_{i,j\le2}$, $\Delta=\mathrm{diag}(1,p,p^2)$ and $\Phi(x)=\mathcal Y(x)\Delta\mathcal Y(x^p)^{-1}$, as in the main paper. Let $q$ be the mirror map and $\delta=\frac1p\log\frac{q(x^p)}{q(x)^p}$.
+
+\begin{lemma}\label{lem:sym2}
+For the C-families and for every symmetric-square family,
+\[
+\Phi=W(x)\,\mathsf E(-\delta)\,\Delta\,W(x^p)^{-1},
+\]
+where $W$ is the lower triangular matrix with rows $(Y_0,0,0)$, $(\theta Y_0,Y_0s,0)$ and $(\theta^2Y_0,2s\theta Y_0+Y_0\theta s,Y_0s^2)$, and $s=\theta\log q$.
+\end{lemma}
+\begin{proof}
+For a symmetric square, $Y_j=Y_0(\log q)^j/j!$ with the Frobenius normalization, so $\mathcal Y=W\mathsf E(\log q)$. Then use $\log q(x^p)=p\log q+p\delta$ and $\mathsf E(pu)=\Delta^{-1}\mathsf E(u)\Delta$.
+\end{proof}
+
+\subsection{The corrected Dwork congruence for Hadamard products}
+Let $t^\sigma=t(q^p)$ be the excellent Frobenius lift \cite{Beu}.
+
+\begin{proposition}\label{prop:corrected}
+Let $x=sw/Q(w)$ be a pull-back of Theorem~\ref{thm:pullbacks}. Suppose the good family satisfies Beukers' congruence $F_{\rm good}(w)\equiv F_{{\rm good},p}(w)F_{\rm good}(w^\sigma)\pmod{p^3}$, which is \cite[Theorem~1.13]{Beu} under his assumption~(II). Then
+\[
+F_{\rm C}(x)\equiv\Lambda_p(x)\,F_{\rm C}(x^\sigma)\pmod{p^3},\qquad\Lambda_p=\sqrt{Q(w)/Q(w^\sigma)}\;F_{{\rm good},p}(w).
+\]
+\end{proposition}
+\begin{proof}
+The mirror maps coincide, so $x^\sigma=sw^\sigma/Q(w^\sigma)$. Apply Theorem~\ref{thm:pullbacks} at $w$ and at $w^\sigma$, and divide.
+\end{proof}
+
+Beukers observes that for Hadamard products the truncation $F_{{\rm C},p}$ gives the congruence only modulo $p^2$ \cite[Remark~1.14]{Beu}. Proposition~\ref{prop:corrected} supplies the correct factor modulo $p^3$, and $F_{{\rm C},p}\equiv\Lambda_p\pmod{p^2}$. Numerically, for the seven pairs with $Q$ a square or a quadratic, at $p=7,11$, the factor $\Lambda_p$ gives the congruence modulo $p^3$ and the truncation only modulo $p^2$ (\texttt{scripts/g1\_corrected\_congruence.py}).
+
+\section{Numerical structure}\label{sec:numerics}
+
+\begin{observation}[Frobenius matrix versus truncation]\label{obs:dichotomy}
+Put $G_j=\sum_{n<p}[v^j]r_n(pv)\,x^n$. The first row of $\Phi$ agrees with $(G_0,G_1,G_2)$ as follows.
+\begin{itemize}
+\item \emph{Modulo $p^3$}: hypergeometric $(16,4,0)$, Apéry, Domb and $(12,4,16,0)$.
+\item \emph{Modulo $p^2$ only}: every C-family, including the degenerate triple $(2,1,1)$ with $u_n=1$, and AZ$(14,6,192,-12)$.
+\end{itemize}
+These were checked at $p=7,11,13$ (\texttt{h1\_frobenius.py}, \texttt{h1\_frobenius\_az.py}). Behind this, the factorization $r_{mp+k}(pv)\equiv r_m(v)r_k(p(m+v))$ holds modulo $p^2$ but not $p^3$ for the C-families; it replaces Lemma~Hp of the main paper. For the C-families the defect has the universal shape
+\[
+(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(G_0,G_1,G_2)+p^2\rho_p(x)\,(1,3,2)\pmod{p^3},\qquad\rho_p\equiv N_p(x)/a(x)^p\pmod p .
+\]
+\end{observation}
+
+\begin{observation}[the anomaly is $\rho_p$]\label{obs:rho}
+$S_p\equiv A\chi(p)p-p^2\,((A+B\theta)\rho_p)(z)\pmod{p^3}$. This holds at all $116$ admissible primes $7\le p\le41$ tested, for $12$ series from five C-families, with rational, CM-field and real-quadratic $W$.
+\end{observation}
+
+\begin{observation}[Beukers' congruence on these families]\label{obs:beukers}
+$F(t)\equiv F_p(t)F(t^\sigma)$ holds modulo $p^3$ for all seven good families of Theorem~\ref{thm:pullbacks}, and only modulo $p^2$ for all eight C-families ($p=7,11$; \texttt{g1\_beukers\_check.py}). This agrees with \cite[Theorem~1.13, Remark~1.14]{Beu}.
+\end{observation}
+
+\begin{observation}[twisted law at algebraic points]\label{obs:twisted}
+Let $w_0$ be the root of $sw/Q(w)=z$ and $k=\Q(w_0)$. Write $A+B\theta_x=\sqrt Q\,(A'+B'\theta_w)\sqrt Q^{-1}$ and $T_p=\sum_{k<p}(A'+B'k)(w_0)\,g_kw_0^k$. Then
+\[
+T_p\equiv\psi(p)\,p\,\frac{\sigma_p\bigl(A'(w_0)\eta\bigr)}\eta\pmod{p^3},
+\]
+with $\eta$ the square root of $w_0$ times the normalizing constant of the involution of the good family, and $\psi$ a quadratic character. Two cases were checked:
+\begin{itemize}
+\item 6A at $1/96$ from Apéry: $w_0=49-20\sqrt6$, $\eta=5-2\sqrt6$; $58$ of $58$ primes;
+\item L8 at $1/64$ from $(12,4,16,0)$: $\eta=2(2-\sqrt3)$; $49$ of $49$ primes.
+\end{itemize}
+At split primes this is the clean law; at inert primes it is a pure Frobenius twist. So the good family has \emph{no anomaly} at $w_0$, and the anomaly of $S_p$ is the defect of truncating in $x$ instead of $w$ (\texttt{twisted\_law\_algebraic\_point.py}).
+\end{observation}
+
+\begin{observation}[CM data for 6A at $1/96$]\label{obs:cm}
+From the mirror map, $\tau_0=i/\sqrt2$. Write $w_{\rm Ap}=(\eta(\tau)\eta(6\tau)/(\eta(2\tau)\eta(3\tau)))^{12}$.
+\begin{itemize}
+\item $w_{\rm Ap}(\tau_0)=w_0$ and $3^{12}(\eta(3\tau_0)/\eta(\tau_0))^{24}=w_0^{-1}$.
+\item The disc $-8$ point with $\Gamma_0(6)$-Heegner structure has $w_{\rm Ap}=1$, the zero of $Q$. So $1-w_0$ is a difference of two disc $-8$ singular moduli that differ in the level structure at $3$, and $96=-N(1-w_0)$.
+\item The $20$ values of $w_{\rm Ap}$ at discriminant $-8\cdot11^2$ with $\tau_0$'s level structure form a monic irreducible integer polynomial of degree $20$ (\texttt{cm\_values\_6A\_96.py}).
+\end{itemize}
+\end{observation}
+
+\section{The proof strategy and the open step}\label{sec:open}
+
+For the $61$ series of the C-families covered by Theorem~\ref{thm:pullbacks}, a proof of Conjecture~\ref{conj:A} reduces to three steps.
+\begin{enumerate}
+\item[(G1)] Beukers' congruence modulo $p^3$ for the good families. This is \cite[Theorem~1.13]{Beu} once his assumption~(II) is verified for each of the seven families; it holds numerically (Observation~\ref{obs:beukers}).
+\item[(G2)] The twisted law at the algebraic point $w_0$ (Observation~\ref{obs:twisted}). At split primes it should follow from \cite[Theorem~1.22]{Beu}, which allows algebraic values $t(\alpha)$; this needs checking. At inert primes it is open and should follow from the involution of the good family.
+\item[(G3)] \emph{The open step.} Compute, modulo $p^3$, the difference between the $x$-truncation and the factor $\Lambda_p$ of Proposition~\ref{prop:corrected}, with the operator $(A+B\theta_x)$ applied, at $x=z$. By Observation~\ref{obs:rho} this is $-p^2((A+B\theta)\rho_p)(z)$, and Conjecture~\ref{conj:A} asserts it equals $\chi(p)p^2X_p$.
+\end{enumerate}
+
+\subsection*{What is known about (G3)}
+The following have been tested for 6A at $1/96$, where $X_p$ lies in $\Q(\sqrt{-2})$ while $w_0$ lies in $\Q(\sqrt6)$, and do \emph{not} produce $X_p$:
+\begin{itemize}
+\item Fermat quotients, twisted or not, of $w_0$, $1\pm w_0$, $1-4w_0$, $5\pm2\sqrt6$, $3+\sqrt6$, $2+\sqrt6$, $2$ and $3$;
+\item the Apéry deformation ratio $R_1/R_0$ at $w_0$;
+\item Frobenius quotients of $t$, $1-ct^2$ and $1-at+ct^2$ along the lift $x\mapsto x^p$;
+\item the CM values of eta quotients at $\tau_0$, which are real and lie in $\Q(\sqrt6)$.
+\end{itemize}
+At an ordinary CM point the excellent lift sends $w_0$ to its Shimura-reciprocity conjugate, which is in $\{w_0,1/w_0\}$ and still free of $K$. The first place where an element of $K=\Q(\sqrt{-2})$ itself appears is the derivative term $\theta_xw^\sigma$ in $(A+B\theta_x)\Lambda_p$. At the CM point it carries the isogeny factor $p/(c\tau_0+d)^2$, with $c\tau_0+d\in\mathcal O_K$ of norm $p$ and constrained by the level structure at $3$, which also involves the unit-root coordinates of Katz's splitting. The expected outcome is that the fixed difference between $c\tau_0+d$ and the normalized generator of $\mathfrak p$ is a generator of a prime above $3$, namely $1+\sqrt{-2}$. We have not carried this out.
+
+\subsection*{Other open points}
+\begin{itemize}
+\item Leg$(54,21,729)$ is related to Domb only by a cubic relation, not yet covered by Theorem~\ref{thm:pullbacks}.
+\item Franel$^4$ (five series), Cooper~7 (one) and AZ$(14,6,192,-12)$ (three) need their own transformations. Their $p^2$ terms are proportional to those of 6A and L5 series with the same $D$, and Franel$^4$ and Cooper~7 are among Beukers' exceptions in \cite[Remark~1.14]{Beu}.
+\item The $p^3$ term (Conjecture~\ref{conj:B}): the finite dilogarithms should come from syntomic regulators of Bloch-group elements (Lemma~\ref{lem:dilog}), and the $L$-term from the level-$N$ Eisenstein class as in the main paper. Neither is worked out.
+\item The four series without a validated $p^4$ fit.
+\end{itemize}
+
+\section{The seventy series}\label{sec:table}
+Columns: the series $\sum(A+Bn)u_nz^n$; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ in the representative fit (canonical only when $k$ is real or $\Q$); and the number of held-out primes at which the $p^4$ identity was checked.
+
+\input{anomalous_table.tex}
+
+\section*{Reproducibility}
+All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Exact $S_p$ modulo $p^4$: \texttt{c/lawdata.c}, \texttt{run\_anomalous.py}. $p^2$ fits: \texttt{fit\_p2.py}, \texttt{fit\_cm.py}, \texttt{fit\_quadsub.py}. $p^4$ fits: \texttt{fit\_p3dilog.py}, \texttt{fit\_p3q2.py} (\texttt{LEAN=1}), \texttt{p3\_status.py}. Proofs: \texttt{prove\_clausen.py}, \texttt{prove\_pullbacks.py}, \texttt{verify\_lemmas.py}, \texttt{ballot\_identity\_check.py}. Numerics of \S\ref{sec:numerics}: \texttt{h1\_frobenius*.py}, \texttt{h1\_sym2\_formula.py}, \texttt{g1\_beukers\_check.py}, \texttt{g1\_corrected\_congruence.py}, \texttt{twisted\_law\_algebraic\_point.py}, \texttt{cm\_values\_6A\_96.py}. The history of the working notes is in \texttt{notes/proof\_sketch/history/}.
+
+\begin{thebibliography}{99}
+\bibitem{BdJ} A.~Besser and R.~de~Jeu, The syntomic regulator for the $K$-theory of fields, \emph{Ann. Sci. \'Ec. Norm. Sup\'er. (4)} \textbf{36} (2003), 867--924.
+\bibitem{Beu} F.~Beukers, Supercongruences using modular forms, \emph{Algebra Number Theory} \textbf{20} (2026), 1727--1768; arXiv:2403.03301. (Theorem numbers as in arXiv v3; to be checked against the published version.)
+\bibitem{BV-III} F.~Beukers and M.~Vlasenko, Dwork crystals III: from excellent Frobenius lifts towards supercongruences, \emph{Int. Math. Res. Not. IMRN} 2023, 20433--20483.
+\bibitem{CTYZ} H.~H.~Chan, Y.~Tanigawa, Y.~Yang and W.~Zudilin, New analogues of Clausen's identities arising from the theory of modular forms, \emph{Adv. Math.} \textbf{228} (2011), 1294--1314.
+\bibitem{Col} R.~F.~Coleman, Dilogarithms, regulators and $p$-adic $L$-functions, \emph{Invent. Math.} \textbf{69} (1982), 171--208.
+\bibitem{Dw69} B.~Dwork, $p$-adic cycles, \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{37} (1969), 27--115.
+\bibitem{KatzDwork} N.~M.~Katz, Travaux de Dwork, in: \emph{S\'eminaire Bourbaki 1971/72}, Lecture Notes in Math. \textbf{317}, Springer, Berlin, 1973, 167--200.
+\bibitem{Zag} D.~Zagier, Integral solutions of Ap\'ery-like recurrence equations, in: \emph{Groups and Symmetries}, CRM Proc. Lecture Notes \textbf{47}, Amer. Math. Soc., Providence, 2009, 349--366.
+\bibitem{Zud} W.~Zudilin, Ramanujan-type supercongruences, \emph{J. Number Theory} \textbf{129} (2009), 1848--1857.
+\end{thebibliography}
+\end{document}

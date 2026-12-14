@@ -1,5 +1,8 @@
 # Conjectural p-adic laws for the anomalous Apéry-like 1/π series (overnight run, 2026-12-13/14)
 
+> **Consolidated write-up (14 Dec 2026):** `notes/proof_sketch/anomalous_series_draft.tex` / `.pdf` — conjectures, proved results, numerical structure and the open step. Earlier working versions are in `notes/proof_sketch/history/`.
+
+
 Companion to `notes/apery_like_survey.md`. All statements are numerical conjectures: exact computations of
 S_p = Σ_{n<p} (A+Bn) u_n z^n mod p^4 for every prime 7 ≤ p ≤ 4000 not dividing the data
 (`scripts/c/lawdata.c`, data in `data/anomalous/NN.txt`, catalogue `scripts/anomalous_catalogue.py`), and fits of the
