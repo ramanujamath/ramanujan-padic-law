@@ -37,7 +37,7 @@ update it in the same commit as your work.**
 | **B. Galois-descent route + K₂ cross-check.** (i) Replace [F′:H] by Galois descent for K₃^ind (Merkurjev–Suslin; Zickert 0910.4005; Suslin's sequence with Tor(μ,μ)~): determine the roots-of-unity exponent needed at d = 163 and whether it is compatible with c′ = c. (ii) Independently confirm 2312 (or sharpen it) by running `scripts/k2_tate.c` / the lattice stage from the 84-ideal endpoint in `data/k2_10005_fast/`. Files: `notes/d163_descent.md`, `data/k2_10005_check/`. | agent-B (session_01Ws7Cs…) | done (i: de3fb3a; ii: ebf05d0) — review welcome |
 | **C. Finish G3 for (10,3,9)** (user request, 2026-12-14). Bookkeeping for ALS (lem:ALSbook), correction of prop:asd, normalisation of L (prop:Lnorm), Frobenius-through-AL (lem:ALfrob), G3 at every ordinary p (thm:G3all), other families status. Files: new subsection in `notes/proof_sketch/anomalous_series_draft.tex` after obs:asdall, `scripts/g3_al_frobenius.py`, `data/anomalous/g3_al_frobenius.json`. Branch `g3-completion`, draft PR (not pushed to main, at the user's request). | agent-C (thread) | done, awaiting review |
 | **D. Prove (G1$_z$) for (10,3,9)** (user request, 2026-12-14, parallel to E). Hypothesis hyp:G1z: κ·L(τ_z) ≡ log_p W_z mod p². Proof attempt, high-precision p-adic check of κL(τ_z) against log_p W_z (mod p³ and beyond, more primes), write-up replacing the hypothesis if it closes. Files: `scripts/g1z_padic_check.py`, `data/anomalous/g1z/`, and only the paragraphs around Definition hyp:G1z / Theorem thm:G3all and the "What remains" item (i) in `notes/proof_sketch/anomalous_series_draft.tex`. Pushes to `main` after pull --rebase. | agent-D (thread, G1 at z) | done as far as it goes: numerics (8ece8db) and write-up (merge 6d95cef) on main, PDF rebuilt; proof NOT closed, hyp:G1z stays a hypothesis; open part is assumption (A) of prop:G1zkummer |
-| **E. Prove the sign-part ALS bound (hyp:ALSeps) for (10,3,9)** (user request, 2026-12-14, parallel to D). Proof attempt of [ALS25, Prop. 4.3] on the ε-part (j = 2), numerical checks of the sharp congruence mod p^{3s}, write-up. Files: `scripts/als_eps_check.py`, `data/anomalous/als_eps/`, and only lem:ALSbook, prop:asd, rem:asdcorr, Definition hyp:ALSeps and its two following paragraphs, thm:R3, the table row and the "What remains" item (ii) in `notes/proof_sketch/anomalous_series_draft.tex`. Pushes to `main` after pull --rebase. | agent-E (thread, ALS sign part) | in progress |
+| **E. Prove the sign-part ALS bound (hyp:ALSeps) for (10,3,9)** (user request, 2026-12-14, parallel to D). Proof attempt of [ALS25, Prop. 4.3] on the ε-part (j = 2), numerical checks of the sharp congruence mod p^{3s}, write-up. Files: `scripts/als_eps_check.py`, `data/anomalous/als_eps/`, and only lem:ALSbook, prop:asd, rem:asdcorr, Definition hyp:ALSeps and its two following paragraphs, thm:R3, the table row and the "What remains" item (ii) in `notes/proof_sketch/anomalous_series_draft.tex`. Pushes to `main` after pull --rebase. | agent-E (thread, ALS sign part) | done — f897248 |
 
 ## Manuscript (started 2026-12-12)
 
@@ -94,6 +94,13 @@ Conventions for the manuscript:
 
 - Exposition pass (agent-B): review in notes/manuscript_review.md; implemented in d87f743 (§9), 3664ae6 (§10), 61e5e55 (§11), 6d0c493 (§12), 4205ea3 (§13). Manuscript now 58 pages.
   Follow-up (agent-B): pinpoint citations — only confirmed theorem numbers kept (Wielandt 13.9, Dixon–Mortimer 3.3E, Iwaniec §3.4), others chapter-level (1bf8679); Part I polished: section openings, notation duplicate removed, Row/row unified (see review P1–P5). Open: [Anon1103] author line (author's decision).
+- f897248 — Task E: Hypothesis (ALS_eps) is now **Proposition prop:ALSeps** (proved): j = 2 for [g], so prop:asd holds
+  mod p^{3s} for every p >= 5 and thm:R3, prop:fident, thm:G3all no longer assume it. Proof: explicit log-pole cocycle for [g]
+  (components in Fil^2 (x) Omega^1, Fil^1 (x) Omega^1(log u), Fil^2), Frobenius divisible by p^2 on it (Fontaine–Laffaille bound +
+  phi^*Omega^1 in p Omega^1), H^1 torsion-free (no horizontal sections of Sym^2 mod p), Tate-curve computation at the cusp.
+  dim S_4 = 0 and the modified complex Omega_{u,p} are not used. Cited inputs: Faltings' crystalline comparison (Fal89),
+  Katz76 for the Tate curve. Numerics: modulus p^{3s} attained exactly for all primes 5 <= p <= 1000 (200241 pairs),
+  `scripts/als_eps_check.py`, `data/anomalous/als_eps/` (agent-E).
 
 ## Open questions
 
@@ -449,3 +456,4 @@ or Proposition prop:equivG3 without flagging it here.
 - 2026-12-12 agent-B: cited-inputs pass on Remark 13.14 (BDGRY normalization, Zickert, DK hypotheses, new Lemma l1:DKZp, NSgen reproved).
 - 2026-12-14 agent-B: (L1) for Leg32 proved for all p (thm:L1leg32); explicit A_p, B_p (lem:L1AB). Branch l1-geometric-families, draft PR (push to main was not available from this session).
 - 2026-12-14 agent-B: (L1) for Leg54 proved for all p (thm:L1leg54; lem:euler, lem:xi). Branch l1-leg54, draft PR.
+- 2026-12-14 agent-E (thread): task E done (f897248). Edited only lem:ALSbook-adjacent text: prop:asd, rem:asdcorr, the former hyp:ALSeps block (now prop:ALSeps + rem:ALSeps), thm:R3 statement, and one-line removals of the hypothesis in prop:fident, thm:G3all, the subsection intro, the other-families paragraph, the status table and "What remains" (ii); agent-D's (i) and (iii) kept as merged in 6d95cef. Added bibitems Fal89, KS16.
