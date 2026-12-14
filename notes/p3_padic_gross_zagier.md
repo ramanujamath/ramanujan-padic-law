@@ -182,3 +182,11 @@ Data: R_p for (1/54,7), (1/54,13), (-1/12,13), (1/54,61); arguments n_y = p^2|D_
   value is a Hecke/Epstein-type sum over K = Q(sqrt-3); the conductor-p sum Y should then be an Euler-factor
   modification at p of a Hecke L-value of K, and v_p(log_p R_p) >= 3 should come from the Euler factor (Katz's p-adic
   L-function of K).  Different-field pairs (-1/12): genuine Gross-Keating local counts at inert l.
+
+### R1 route 2: Lauter-Viray at level one (scripts/r1_lauter_viray.py)
+- Implemented LV Cor. 1.6 for (d1,d2) = (-3,-12p^2); its arguments m_x = 9p^2 - y^2 are exactly our n_y.  Validated
+  against (2/3) v_ell(H_{-12p^2}(0)) at every odd ell for p = 7, 13.
+- Level one contains 17, 23, 29, 41 (p=7); the level-6 AL-signed numbers (weight 2 and weight 4) do not.
+- No periodic weights (mod 6, 12, 24, 36) on the LV per-x multiplicities reproduce either the weight-2 products or R_p
+  (mod 72: only overfitted case-by-case solutions).  => the level-6 multiplicities need the Eichler-order (level 6)
+  version of the LV count, with embedding data at 2 and 3 — a genuine derivation, not a filter on x.
