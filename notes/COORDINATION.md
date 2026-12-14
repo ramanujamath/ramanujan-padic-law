@@ -153,6 +153,16 @@ Conventions for the manuscript:
   cycle (Bertolini–Darmon–Prasanna), which is not a priori a log of an algebraic number. The Mellit/Gross–Zagier
   mechanism needs that cusp component to vanish, e.g. through the sign or a Heegner-cycle relation. Suggest checking this
   first, at 6A / 1/96: does the CM cycle at τ_z − τ_pole pair to zero with the level-6 newform 6.4.a.a?
+  → (A, same day) Checked with PARI (mfatkineigenvalues, weight 4 newspaces): 5.4.a.a (W5 = +1), 6.4.a.a (W2 = W3 = W6 = +1),
+  8.4.a.a (W8 = +1), 9.4.a.a (W9 = +1) are invariant under every Atkin–Lehner involution of their level. So
+  S_4(Γ0(N)+) ≠ 0 for N = 5, 6, 8, 9: the obstruction space is nonzero for L5, 6A, L8 and L9. At levels 10 and 12 the
+  newforms have W2 = W5 = −1 and W3 = W4 = −1 respectively, but oldforms from levels 5 and 6 survive. Consequence:
+  G3 cannot follow from Katz plus a Mellit-type "Eisenstein only" argument. Either the f-component of x·h's
+  polar part vanishes at the relevant CM pair (test: the regularized Petersson product ⟨x·h, f⟩, or the Eichler
+  integral of f at τ_pole against τ_z), or X_p carries a p-adic Abel–Jacobi term of a Heegner cycle (BDP), and
+  Conjecture A's form "X_p = (1/N) Im log_p W" would need an extra term. The decisive cheap test is archimedean:
+  is the analogous real double Eichler integral of x·h at τ_z (for 6A at 1/96) the log of an algebraic number
+  (lindep against logs of units and primes of K and of Q(√6))?
 
 ## Log
 
