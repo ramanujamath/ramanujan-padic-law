@@ -176,6 +176,33 @@ So in the good coordinate there is no anomaly at $p^2$, and at each point the $p
 where $\Delta_p$ is the defect of truncating in $x$ rather than in $w$, and the two series differ only through their defects. For $(10,3,9)$ at $-1/2700$ the validated fit of Conjecture~\ref{conj:B} contains $114\,L(3-p,\chi_{-3})$ and no $L(3-p,\chi_{-4})$, so the defect $\Delta_p$ itself carries $L$-values (it must cancel the irrational part of the $L$-combination above). The anomaly modulo $p^4$ is therefore not separated from the $L$-values by this decomposition; a closed form of $\Delta_p$ modulo $p^4$ would settle the $p^3$ term for both series at once.
 \end{observation}
 
+\begin{observation}[the good side for all series of 6A and $(10,3,9)$]\label{obs:goodsideall}
+The law of Observation~\ref{obs:aperyp4} holds at every one of the $25$ series of 6A and $(10,3,9)$. For 6A at $z$ let $w_0=\bigl(2z+1-\sqrt{1+4z}\bigr)/(2z)$, and for $(10,3,9)$ at $z$ let $w_0=\bigl(1-2z-\sqrt{1-4z}\bigr)/(2z)$; write $\sqrt{1\pm4z}=s\sqrt m$ with $s>0$ rational and $m$ squarefree, so that $w_0\in\Q(\sqrt m)$, and let $\alpha,\beta$ and $T_p$ be as in Observation~\ref{obs:aperyp4}. Let $D'$ be the discriminant of $\Q(\sqrt{Dm})$. Then at every prime $17\le p<2000$ with $(\frac mp)=1$ that does not divide $z$, $s$, $A$ or $m$, for both embeddings of $\sqrt m$ in $\Z_p$,
+\[
+T_p\equiv\alpha\Bigl(\chi_D(p)\,p+p^3\bigl(\kappa\,L(3-p,\chi_D)+\kappa'\,L(3-p,\chi_{D'})\bigr)\Bigr)\pmod{p^4},\qquad \kappa,\kappa'\in\Q(\sqrt m),
+\]
+with the constants below ($L_d$ stands for $L(3-p,\chi_d)$, written for the $(10,3,9)$ series; the 6A series in the same row has the same $w_0$ and the same combination). The constants were found by lattice reduction on $25$ primes and checked on the remaining $113$ to $122$ primes of each series, with no exception (\texttt{scripts/good\_side\_p4\_all.py}, \texttt{data/anomalous/outside/good\_side\_p4\_all.json}).
+\begin{center}\small
+\begin{tabular}{llll}
+6A at & $(10,3,9)$ at & $m$ & $\kappa L_D+\kappa'L_{D'}$\\\hline
+$1/96$ & $1/100$ & $6$ & $(\tfrac{81}{5}-\tfrac{36}{5}\sqrt{6})\,L_{-3}+(-\tfrac{128}{15}+\tfrac{16}{5}\sqrt{6})\,L_{-8}$\\
+$1/320$ & $1/324$ & $5$ & $(\tfrac{273}{11}-\tfrac{126}{11}\sqrt{5})\,L_{-3}+(-\tfrac{225}{22}+\tfrac{195}{44}\sqrt{5})\,L_{-15}$\\
+$1/896$ & $1/900$ & $14$ & $(\tfrac{768}{31}-\tfrac{208}{31}\sqrt{14})\,L_{-8}+(-\tfrac{1911}{124}+\tfrac{126}{31}\sqrt{14})\,L_{-7}$\\
+$1/10400$ & $1/10404$ & $26$ & $(\tfrac{224}{5}-\tfrac{44}{5}\sqrt{26})\,L_{-24}+(-\tfrac{1859}{80}+\tfrac{91}{20}\sqrt{26})\,L_{-39}$\\
+$1/39200$ & $1/39204$ & $2$ & $(\tfrac{62031}{791}-\tfrac{43884}{791}\sqrt{2})\,L_{-3}+(-\tfrac{30528}{791}+\tfrac{21576}{791}\sqrt{2})\,L_{-24}$\\
+$-1/49$ & $-1/45$ & $5$ & $(\tfrac{25}{4}-\tfrac{5}{2}\sqrt{5})\,L_{-15}+(-6+3\sqrt{5})\,L_{-3}$\\
+$-1/112$ & $-1/108$ & $21$ & $(\tfrac{936}{59}-\tfrac{192}{59}\sqrt{21})\,L_{-3}+(-\tfrac{392}{59}+\tfrac{91}{59}\sqrt{21})\,L_{-7}$\\
+$-1/400$ & $-1/396$ & $11$ & $(\tfrac{5082}{227}-\tfrac{1496}{227}\sqrt{11})\,L_{-11}+(-\tfrac{3264}{227}+\tfrac{1008}{227}\sqrt{11})\,L_{-4}$\\
+$-1/2704$ & $-1/2700$ & $3$ & $(\tfrac{86526}{1931}-\tfrac{49704}{1931}\sqrt{3})\,L_{-3}+(-\tfrac{48832}{1931}+\tfrac{28336}{1931}\sqrt{3})\,L_{-4}$\\
+$-1/24304$ & $-1/24300$ & $93$ & $(\tfrac{537360}{7489}-\tfrac{55680}{7489}\sqrt{93})\,L_{-3}+(-\tfrac{222952}{7489}+\tfrac{69409}{22467}\sqrt{93})\,L_{-31}$\\
+$-1/1123600$ & $-1/1123596$ & $59$ & $(\tfrac{18010694}{163595}-\tfrac{7034216}{490785}\sqrt{59})\,L_{-59}+(-\tfrac{12399296}{163595}+\tfrac{1614288}{163595}\sqrt{59})\,L_{-4}$\\
+$1/50$ & $1/54$ & $3$ & $(\tfrac{99}{8}-\tfrac{33}{4}\sqrt{3})\,L_{-3}+(-8+4\sqrt{3})\,L_{-4}$\\
+$--$ & $-1/12$ & $3$ & $(\tfrac{54}{11}-\tfrac{24}{11}\sqrt{3})\,L_{-3}+(-\tfrac{64}{33}+\tfrac{16}{11}\sqrt{3})\,L_{-4}$\\
+\end{tabular}
+\end{center}
+So the structure of the fitted laws of Conjecture~\ref{conj:B} (logarithms, their products, finite dilogarithms) does not occur on the good side, at all $25$ points, including the three open ones: there the $p^2$ term vanishes, and the $p^3$ term is the pair of $L$-values of the two odd quadratic characters of $\Q(\sqrt D,\sqrt m)$. In particular $v_p(T_p-\alpha\chi_D(p)p)\ge3$ at every tested prime, while $S_p\not\equiv A\chi_D(p)p\pmod{p^3}$ at almost every prime. The whole anomaly of these series, at $p^2$ and at $p^3$, is therefore carried by the truncation defect $\Delta_p=S_p-\frac A\alpha T_p$, and Conjectures~\ref{conj:A} and~\ref{conj:B} for these $25$ series are statements about $\Delta_p$ alone. For the validated series the fitted $p^3$ term of Conjecture~\ref{conj:B} has no $L(3-p,\chi_{D'})$ (or has it only through dilogarithms of roots of unity), so $\Delta_p$ must cancel the rational part of $\kappa'L(3-p,\chi_{D'})$.
+\end{observation}
+
 \begin{example}
 \begin{itemize}
 \item 6A, $\sum(5n+1)u_n/96^n$, $D=-8$: $X_p=-\operatorname{Im}_{\Q(\sqrt{-2})}\log_p(1+\sqrt{-2})$; here $3\mid96$.
@@ -2741,7 +2768,7 @@ The rational families need the local terms at the level primes, and the remainin
 \item (G2) for $(17,6,72)$ and for $(10,3,9)$ at $-1/12$, $1/54$: Beukers' Theorem~1.13 does not cover Domb or $(7,3,81,0)$. For L5, the sign $(\frac d5)$ observed at split primes (Section~\ref{subsec:G2split}) has to be matched with \cite[Theorem~1.22]{Beu}.
 \item Franel$^4$ (five series), Cooper~7 (one) and AZ$(14,6,192,-12)$ (three). The transformations are Theorem~\ref{thm:outside}, and the corrected Dwork congruence modulo $p^3$ is Corollary~\ref{cor:outsidecong}. Open: the chain of \S\ref{sec:open} at the corresponding quadratic points of L5 and L9 (or of the hypergeometric families), in twisted form.
 \item The $p^3$ term (Conjecture~\ref{conj:B}). What is proved here stops at $p^3$. The corrected congruences (Proposition~\ref{prop:corrected}, Corollary~\ref{cor:outsidecong}) inherit the precision of Beukers' congruence for the good family, which is modulo $p^3$; for the four routes of Corollary~\ref{cor:outsidecong} they fail modulo $p^4$ at every prime tested. A proof along these lines needs two inputs that are not worked out: the Frobenius structure of the good family modulo $p^4$ at $w$, which for hypergeometric families is where the term $c\,p^3L(3-p,\chi)$ of the main paper comes from, and the defect $\rho_p$ of Observation~\ref{obs:rho} to the next order in $p$. Observation~\ref{obs:aperyp4} supplies the first input numerically at two quadratic Apéry points and at the hypergeometric point of Leg54, and shows that the second carries $L$-values. The finite dilogarithms should then come from syntomic regulators of Bloch-group elements (Lemma~\ref{lem:dilog}).
-\item The four series without a validated $p^4$ fit. Three of them share their Apéry point with another series (Observation~\ref{obs:fourpoints}); fits with the $S$-units and dilogarithms of these extra quadratic fields, larger $S$, twisted first-order terms and further $L$-values all fail, and so do fits for Leg54 that add the dilogarithms of $(1\pm\sqrt Q)/2$, $1-\sqrt Q$ and $\sqrt Q$ coming from the multiplier of Proposition~\ref{prop:legpull}(1), together with $L(3-p,\chi_{-3})$ and the $S$-units of $\Q(\sqrt{-3})$. At both shared Apéry points (of 6A at $-1/2704$ and at $-1/1123600$), and for Leg54 at the rational point $-1/300^3$ of $G_3$, the good-side truncation has an exact-looking $p^4$ law with a single $L$-combination (Observation~\ref{obs:aperyp4}); what is missing is the truncation defect $\Delta_p$ modulo $p^4$.
+\item The four series without a validated $p^4$ fit. Three of them share their Apéry point with another series (Observation~\ref{obs:fourpoints}); fits with the $S$-units and dilogarithms of these extra quadratic fields, larger $S$, twisted first-order terms and further $L$-values all fail, and so do fits for Leg54 that add the dilogarithms of $(1\pm\sqrt Q)/2$, $1-\sqrt Q$ and $\sqrt Q$ coming from the multiplier of Proposition~\ref{prop:legpull}(1), together with $L(3-p,\chi_{-3})$ and the $S$-units of $\Q(\sqrt{-3})$. At both shared Apéry points (of 6A at $-1/2704$ and at $-1/1123600$), and for Leg54 at the rational point $-1/300^3$ of $G_3$, the good-side truncation has an exact-looking $p^4$ law with a single $L$-combination (Observation~\ref{obs:aperyp4}); what is missing is the truncation defect $\Delta_p$ modulo $p^4$. The same good-side law holds at all $25$ series of 6A and $(10,3,9)$ (Observation~\ref{obs:goodsideall}).
 \end{itemize}
 
 \section{The seventy series}\label{sec:table}
