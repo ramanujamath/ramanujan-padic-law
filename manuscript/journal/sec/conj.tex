@@ -5,7 +5,7 @@ Each of the $74$ series is an identity $\sum_n(A+Bn)u_nz^n=C/\pi$ with $A,B,z\in
 \[
 S_p=\sum_{n<p}(A+Bn)u_nz^n .
 \]
-The list of series, with their data, is in Table~\ref{tab:main} (Appendix~\ref{app:table}) for the $70$ series of Conjecture~\ref{conj:B}; the remaining four are named in Remark~\ref{rem:conjB}.
+The list of series, with their data, is in Table~\ref{tab:main} (Appendix~\ref{app:table}) for the $70$ series with a fit of the form of Conjecture~\ref{conj:B} under the standard choice of $S$; the remaining four are named in Remark~\ref{rem:conjB}, and two of them are covered by Observation~\ref{obs:gauss}.
 
 Let $p\ge7$ be a prime not dividing $6\,\mathrm{num}(z)\,\mathrm{den}(z)\,ABD$. Write $\chi=\chi_D$, where $D$ is the discriminant of the CM point. For a prime $\ell$ put
 \[
@@ -36,7 +36,7 @@ When the class number of the CM order is at least $4$, $k$ is a real quadratic f
 \end{remark}
 
 \begin{conjecture}[$p^4$ law]\label{conj:B}
-For each of the $70$ series of Table~\ref{tab:main} there are rational numbers $c$, $d_x$, $d_\alpha$, $d'_\alpha$ and a quadratic form $Q$ with rational coefficients such that
+For each of the $70$ series of Table~\ref{tab:main}, and for 6A at $-1/2704$ and $-1/1123600$ (Observation~\ref{obs:gauss}), there are rational numbers $c$, $d_x$, $d_\alpha$, $d'_\alpha$ and a quadratic form $Q$ with rational coefficients such that
 \begin{multline*}
 S_p\equiv A\chi(p)p+p^2\Bigl(\tfrac1N\,\chi(p)\leg mp\operatorname{Im}\ell_p(W)+\chi(p)\textstyle\sum_\ell a_\ell\lambda_p(\ell)\Bigr)\\
 +p^3\Bigl[c\,L(3-p,\chi)+\chi(p)\Bigl(Q\bigl(q_p(\ell),\Imk\log_pg_t\bigr)+\sum_xd_x\Li_{2,p}(x)\\
@@ -52,8 +52,20 @@ Each fit was made on the first $150$--$440$ admissible primes above $200$ and ch
 \item The coefficient $c$ is canonical only when $k$ is real or $k=\Q$. When $k=\Q(\sqrt D)$ is the CM field, $L(3-p,\chi)$ can be traded for finite dilogarithms of $k$. For example, two valid fits for 6A at $1/896$ have $c=-7$ and $c=0$. This is consistent with $B(k)\otimes\Q$ having rank one, with regulator a multiple of $L(2,\chi)$.
 \item The \emph{unconstrained} fits produce the first-order term $(1-(\frac mp))X_p$ exactly. By Lemma~\ref{lem:twist} this is the Frobenius twist built into the formula above.
 \end{itemize}
-Four series of the $74$ have Conjecture~\ref{conj:A} but no small fit of the form of Conjecture~\ref{conj:B}: 6A at $-1/2704$ and $-1/1123600$, $(10,3,9)$ at $-1/1123596$, and Leg$(54,21,729)$ at $1/27000108$. Appendix~\ref{app:numerics} records what is known about these four series. The fits are in the files \repofile{data/anomalous/fit_p3dilog.json} and \repofile{data/anomalous/p3_status.json} of the accompanying repository.
+Four series of the $74$ have Conjecture~\ref{conj:A} but no small fit of the form of Conjecture~\ref{conj:B} with $S$ the primes of $6zAB$ below $50$: 6A at $-1/2704$ and $-1/1123600$, $(10,3,9)$ at $-1/1123596$, and Leg$(54,21,729)$ at $1/27000108$. The first two have such a fit once $S$ is the set of primes dividing $2\,\mathrm{den}(z)$ (Observation~\ref{obs:gauss}); the last two have none. Appendix~\ref{app:numerics} records what is known about these series. The fits are in the files \repofile{data/anomalous/fit_p3dilog.json}, \repofile{data/anomalous/p3_status.json} and \repofile{data/anomalous/outside/fit_p3_gauss_8.json} of the accompanying repository.
 \end{remark}
+
+\begin{observation}[the $p^4$ law for 6A at $-1/2704$ and $-1/1123600$]\label{obs:gauss}
+For 6A at $z=-1/2704=-1/52^2$ ($109+855n$) and at $z=-1/1123600=-1/1060^2$ ($14903+207621n$), $D=-4$ and $k=\Q(i)$, Conjecture~\ref{conj:B} holds numerically when the dilogarithms are taken over the $S$-units of $\Q(i)$ for $S=\{2,13\}$, resp.\ $S=\{2,5,53\}$, the primes dividing $2\,\mathrm{den}(z)$. The rule ``primes of $6zAB$ below $50$'' puts $3$, $5$, $19$ (resp.\ $3$, $17$, $23$) into $S$ and leaves $53$ out, and a search of small height then misses the needed elements, which have $13$ or $53$ in their norm or denominator. For $-1/2704$ the fit uses $60$ features, is made on $150$ primes and holds at all $587$ remaining admissible primes below $6000$; it has
+\[
+c=\tfrac72,\qquad Q=q_2^2+\tfrac12q_2q_{13}-\tfrac52q_2(I_0-I_1)-q_{13}\bigl(3I_0-\tfrac72I_1\bigr)-\tfrac12I_0(I_0-I_1),
+\]
+with $I_0,I_1$ the two logarithms $\Imk\log_p(-3-2i)$, $\Imk\log_p(2+3i)$ of the $p^2$ term, and dilogarithms at
+\[
+i,\ 1+i,\ -2+2i,\ \tfrac{1+i}2,\ 3+2i,\ \tfrac{1+5i}2,\ \tfrac{5+i}4,\ \tfrac{1+5i}{13},\ \tfrac{5+12i}{13}
+\]
+(\repofile{data/anomalous/outside/fit_p3_gauss_8.json}). For $-1/1123600$ the fit uses $138$ features (dilogarithms of $\{2,5\}$-units of small height and of $\{2,5,53\}$-units such as $7\pm2i$, $(7+2i)/5$, $(-1+7i)$, $(2+7i)/4$), is made on $178$ primes and holds at all $558$ remaining primes below $6000$ (\repofile{data/anomalous/outside/fit_p3_gauss_10.json}). The same recipe does not give a fit for the other two series: with $S$ the primes of $2\,\mathrm{den}(z)$ ($\{2,3,23,59\}$ in $\Q(\sqrt{177})$, resp.\ $\{2,3,53,89\}$ in $\Q(\sqrt{89})$), with the first-order logarithms at these primes, with $L(3-p,\chi_{-4})$, $L(3-p,\chi_{-3})$ from the good side (Observation~\ref{obs:goodsideall}) and with the $S$-units of $\Q(\sqrt{-3})$, $\Q(\sqrt{-59})$, $\Q(\sqrt{-267})$ added, every fit fails at all of about $300$ held-out primes. For $(10,3,9)$ at $-1/1123596$ ($D=-59$, $h(-59)=3$) the Hilbert class field has degree $6$ and contains the cubic field of discriminant $-59$; dilogarithms of its $S$-units are the next candidate and are not tried here.
+\end{observation}
 
 \begin{example}
 \begin{itemize}
