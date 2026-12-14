@@ -6,9 +6,10 @@ integration by parts  E1 = 2 int F0 dx,  E2 = int E1 dL = E1 L - int L dE1,  E3 
 (and F1^2 = 2 F0 F2), one gets the branch-free real formulas
   E2 = 2 I01 S1/S0 + 2 I02 - 2 I11,
   E3 = E2 lq - E1 lq^2/2 + (l^2 I01 - 2 l I02 + 2 I03) + 2 (l I11 - I12) + 2 I21,   lq = l + S1/S0 = log|q|,
-  V  = E2 + (E3 - p0)/(2 pi y) = E2 - (E3 - p0)/lq,   p0 = L(chi_{-3},2)/2.
+  V  = E2 + (E3 - p0)/(2 pi y) = E2 - (E3 - p0)/lq,   p0 fixed by V(tau_0)=0 at the conifold x=1/36.
 All rational partial sums come from gp with a proven error T (rounding plus tail); the rest is mpmath.iv
-(outward-rounded interval arithmetic). p0 is enclosed by Euler-Maclaurin with the standard remainder bound.
+(outward-rounded interval arithmetic). p0 is the certified conifold enclosure from p0_conifold_certified.py
+(width < 10^-168); it is checked to contain L(chi_{-3},2)/2, which is enclosed here by Euler-Maclaurin.
 Agrees with g3_archimedean_green.py (q-series, floating point) to all 80 digits printed."""
 import os, subprocess
 from fractions import Fraction as Fr
@@ -28,7 +29,14 @@ for j in range(1, m+1):
 # |R_m| <= 2 zeta(2m)/(2 pi)^(2m) * |f^{(2m-1)}(K)|  <=  4/(2*3)^(2m) * |f^{(2m-1)}(K)|   (zeta(2m)<=2, 2pi>6)
 Rm = 4 * abs(Fr(fder(2*m-1, K))) / Fr(6)**(2*m)
 L2 = ivfr(S) + iv.mpf([-1, 1]) * ivfr(Rm)
-p0 = L2 / 2
+# certified p0 from the conifold connection (p0_conifold_certified.py)
+_HERE = os.path.dirname(os.path.abspath(__file__)); _J = os.path.dirname(_HERE) + '/data/anomalous/p0_conifold_interval.json'
+if not os.path.exists(_J):
+    subprocess.run([sys.executable, _HERE + '/p0_conifold_certified.py'], check=True)
+_d = json.load(open(_J))
+_e = lambda t: iv.mpf(int(t[0])) * iv.mpf(2)**t[1]
+p0 = iv.mpf([_e(_d['p0_lo']).a, _e(_d['p0_hi']).b])
+assert p0.a <= (L2/2).b and (L2/2).a <= p0.b      # consistent with p0 = L(chi_{-3},2)/2
 mp.prec = 600
 assert abs(mp.mpf(L2.a) - mp.mpf(1)/9*(mp.psi(1, mp.mpf(1)/3) - mp.psi(1, mp.mpf(2)/3))) < mp.mpf(10)**-150
 # ---- read data
