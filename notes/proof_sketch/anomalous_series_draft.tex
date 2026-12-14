@@ -712,6 +712,37 @@ Open in detail, but each ingredient is standard: Katz's $p$-adic Maass--Shimura 
 
 \emph{What the numerics already confirm.} (P4) predicts that the real and the $p$-adic regulator are logarithms of the same $W$. This is exactly Observation~\ref{obs:arch}: $34$ of $34$ series, to about $80$ digits, with the archimedean side computed independently of all $p$-adic data. The imaginary-$k$ families fit too. There the Kummer element satisfies $|W/W'|=1$, so the real regulator vanishes, and so does the signed Green function. So the shape of (P3)--(P4) is confirmed. What a proof still needs is (P0) and (P3), that is, a $p$-adic Abel--Jacobi formula for meromorphic Eichler integrals at ordinary CM points.
 
+\subsection*{\texorpdfstring{(P3): the motivic framework and a first $p$-adic computation}{(P3): the motivic framework and a first p-adic computation}}
+
+\emph{Framework.} Brown and Fonseca \cite{BF25} attach to two points $z,w$ of a modular curve the motive $M_{z,w}=H^1_{\rm cusp}(Y_\Gamma\smallsetminus\{w\},\{z\};\mathcal V_k)$. Its de Rham realization is described by meromorphic forms with poles along $w$. For CM points and $k=2m$ it contains a Gross--Zagier extension
+\[
+0\to\Q(-m)\to\mathcal{GZ}_{z,w}\to\Q(-m-1)\to0 ,
+\]
+whose single-valued period is proportional to $G_{m+1}(z,w)$. The Gross--Zagier conjecture becomes the statement that this extension is Kummer. In our setting $k=2$, i.e.\ $\mathcal V_2=\mathrm{Sym}^2$ and weight-four $g=2xh$; the pole is $w=\tau_{\rm pole}$, the zero of $F$, and $z=\tau_z$. So (P4) is the case $m=1$ of their framework, and Observation~\ref{obs:arch} is a numerical verification of the Gross--Zagier conjecture for these pairs. (P3) asks for the crystalline realization of the same extension. For a Kummer class with parameter $W$, the Frobenius-invariant splitting compared with the Hodge filtration gives $\log_pW$. The natural $p$-adic analytic avatar is the Bertolini--Darmon--Prasanna one: $\theta\Psi^\flat=\sum_{p\nmid n}a_nn^{-2}q^n$ (where $g=\sum a_nq^n$), evaluated at the canonical lift $\tau_z$. Here $\theta$ at CM points replaces the Maass--Shimura $\delta_{-2}$ of $V=\mathrm{Re}[\delta_{-2}(\Psi-p_0)](\tau_z)$. The constant $p_0$ is killed by depletion. Overconvergence of Eichler-integral-corrected objects is the theme of Bringmann--Guerzhoy--Kane and Candelori--Castella \cite{CC17}.
+
+\emph{The computation} (\texttt{scripts/p3\_depleted\_cm.py}), for $(10,3,9)$.
+\begin{itemize}
+\item On the Zagier Hauptmodul $t$ one has $t=\eta(\tau)^4\eta(6\tau)^8/(\eta(2\tau)^8\eta(3\tau)^4)$ and $f(t)=\eta(2\tau)^6\eta(3\tau)/(\eta(\tau)^3\eta(6\tau)^2)$; these were fitted and then checked to $O(q^{60})$.
+\item By Theorem~\ref{thm:clausen}, $x=t(1-at+ct^2)/(1-ct^2)^2$ and $F=(1-ct^2)f^2$. So $g=2F\theta_qx$ and $\theta\Psi^\flat$ are explicit $q$-series. Re-expanding in $t$ modulo $p^K$, we find that
+\[
+\theta\Psi^\flat\cdot H(t)^{Kp}\,(1-ct^2)^{K(p-1)}\pmod{p^K},\qquad H(t)=\sum_{n<p}u_nt^n ,
+\]
+is a polynomial, for $p=7,13,19$ and $K=1,2$. For $p=7,K=1$ the exponents $(1,6)$ suffice; for $K=2$, $(14,12)$. So $\theta\Psi^\flat$ is a $p$-adic modular function on the ordinary locus. Its only poles are at the pole $t=\pm1/\sqrt c$ of $x$, as (P1) predicts. It can therefore be evaluated at any ordinary point.
+\item The four points with $x(t)=z$ form one Atkin--Lehner orbit. For $z=1/100$ they are $t=5\pm2\sqrt6$ and $(5\pm2\sqrt6)/9$.
+\end{itemize}
+
+\emph{Result.} Put $C=2cBz\,\theta\Psi^\flat(t_z)/\sqrt{P(z)}$ and $T_0=-\log_pW/p$.
+\begin{itemize}
+\item At every ordinary CM point tested, $C\equiv\pm T_0\pmod p$. The tests were $z=1/100$ at $p=19$, and $z=-1/12$ and $z=1/54$ at $p=13$. The sign is $+$ on one Atkin--Lehner pair and $-$ on the other, as the signs of $F$ predict.
+\item This is (P2)--(P3) modulo $p$ in the strong sense: an honest $p$-adic evaluation of a $p$-adic modular function at a canonical lift reproduces $\log_pW$. It is consistent with the anomaly theorem.
+\item Modulo $p^2$, however, $C\ne\pm T_0$, and the ratio $C/T_0$ depends on the series. For example, at $p=13$, $(C/T_0)^2\equiv1+11\cdot13$ for $z=-1/12$ and $1+7\cdot13$ for $z=1/54$. It also differs from $(S_p-Ap)/p^2$ in the second digit.
+\end{itemize}
+The reason is structural. $g$ is not a $T_p$-eigenform: $v_p(a_{mp}-a_m)=0$ for most $m$. Depletion therefore does not reduce to an Euler factor. $U_p$ moves the pole divisor $w$ to its $T_p$-translates, which include the CM points of conductor $p$. The expected refinement of (P3) is
+\[
+\theta\Psi^\flat(\tau_z)=\mathcal G_p\bigl(z,(1-VU)\,w\bigr),
+\]
+a $p$-adic Green value against the depleted pole divisor. Its second digit should contain $\log_p$ of the Gross--Zagier numbers of the conductor-$p$ CM points. We have not yet identified these. The data are in \texttt{data/anomalous/p3\_cm\_values.json}.
+
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
 \subsection*{Other open points}
@@ -745,6 +776,8 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{BEY} J.~H.~Bruinier, S.~Ehlen and T.~Yang, Average CM-values of higher Green's function and factorization, \emph{Amer. J. Math.} \textbf{144} (2022), 1241--1298; arXiv:1812.08523.
 \bibitem{Col96} R.~F.~Coleman, Classical and overconvergent modular forms, \emph{Invent. Math.} \textbf{124} (1996), 215--241.
 \bibitem{Daas} M.~A.~Daas, CM-values of $p$-adic $\Theta$-functions, arXiv:2309.17251.
+\bibitem{BF25} F.~Brown and T.~J.~Fonseca, Single-valued periods of meromorphic modular forms and a motivic interpretation of the Gross--Zagier conjecture, arXiv:2508.04844.
+\bibitem{CC17} L.~Candelori and F.~Castella, A geometric perspective on $p$-adic properties of mock modular forms, \emph{Res. Math. Sci.} \textbf{4} (2017), Paper 5; arXiv:1605.05765.
 \bibitem{DV25} H.~Darmon and J.~Vonk, $p$-adic Green's functions for real quadratic geodesics, \emph{Res. Number Theory} \textbf{11} (2025), Paper 40.
 \bibitem{Has25} H.~Hassan, $p$-adic higher Green's functions for Stark--Heegner cycles, arXiv:2509.09446.
 \bibitem{Li21} Y.~Li, Algebraicity of higher Green functions at a CM point, arXiv:2106.13653.

@@ -249,6 +249,14 @@ Conventions for the manuscript:
 - Consequence: thm:alldigits (defect rho_p has no terms in degrees >= 2p) is unconditional for those families/ranges.
 - Open: the two Glaisher-type congruences A_p = beta_p, B_p = 0 for all p in the four geometric-weight families.
 
+### B-agent (2026-12-14): P3 literature + first p-adic CM evaluation of the depleted Eichler integral
+- Framework: Brown-Fonseca arXiv:2508.04844 (motive M_{z,w}, Gross-Zagier extension Q(-m) -> GZ -> Q(-m-1), single-valued
+  period = G_{m+1}(z,w)); our case m=1 with w = pole of x. (P3) = crystalline realization; BDP avatar theta Psi^flat at canonical lift.
+- Computed for (10,3,9): theta Psi^flat = sum_{p not | n} a_n n^-2 q^n is p-adic modular; f*H(t)^{Kp}(1-9t^2)^{K(p-1)} is a
+  polynomial mod p^K (p=7,13,19; K=1,2). Values at the 4 CM points (AL orbit): 2cBz f/sqrt(P) = +-(-log_p W/p) mod p
+  (z=1/100 p=19; z=-1/12, 1/54 p=13). Mod p^2 there is a series-dependent correction (g is not T_p-eigen; depletion moves
+  the pole divisor to conductor-p CM points). Script scripts/p3_depleted_cm.py; data -> data/anomalous/p3_cm_values.json.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.
