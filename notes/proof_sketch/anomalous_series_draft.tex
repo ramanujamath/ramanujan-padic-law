@@ -391,6 +391,28 @@ This is a congruence for a truncated solution of $\mathcal Dy=x$, the finite ana
 \end{enumerate}
 
 \subsection*{What is known about (G3)}
+\begin{observation}[the truncated companion and the $p$-depleted Eichler integral]\label{obs:depleted}
+Let $g=2x\,h=\sum_ng_nq^n$ and let $\Psi^\flat(q)=\sum_{p\nmid n}g_nq^n/n^3$ be the $p$-depleted triple Eichler integral. As power series in $x$ modulo $p$ (degrees $<5p$; toy, 6A, $(10,3,9)$, L8, L5 at $p=7,11,13$),
+\[
+\Psi^\flat(q(x))\equiv\frac{2\,s_p(x)}{F(x)}+\nu_p(x^p)\pmod p,\qquad\nu_p\in\F_p[[y]] .
+\]
+Here $F(x)=\sum_nv_nx^n$ is the full period (\texttt{scripts/g3\_depleted\_eichler.py}). For the toy triple $\nu_p=0$. In the presentation $\Psi^\flat\equiv(2s_p/P_p)\,\mu(x^p)+\nu_p(x^p)$, the factor is $\mu(y)=2/F(y)$ (checked to $y^8$ for 6A at $p=11$); this is equivalent to the display, since $F(x)\equiv P_p(x)F(x^p)$.
+\end{observation}
+
+Since $\theta$ kills series in $x^p$ modulo $p$, applying $A+B\theta$ gives, formally,
+\[
+(A+B\theta)(2s_p)\equiv(A+B\theta)\bigl(F\,\Psi^\flat\bigr)-\bigl((A+B\theta)F\bigr)\,\nu_p(x^p)\pmod p .
+\]
+The last term carries the factor $(A+B\theta)F$, whose truncation vanishes modulo $p$ at the $1/\pi$ point. Formally,
+\[
+(A+B\theta)(F\Psi^\flat)=\bigl((A+B\theta)F\bigr)\Psi^\flat+B\,F\,\theta_x\Psi^\flat,\qquad\theta_x=\frac1{F\sqrt P}\,\theta_q .
+\]
+So (G3) becomes the following statement: at the CM point,
+\[
+\chi(p)X_p\ \text{``}{\equiv}\text{''}\ \frac{4c\,\varepsilon_p\,B\,z}{\sqrt{P(z)}}\;\bigl(\theta_q^{-2}(x\,h)\bigr)^\flat(\tau_0).
+\]
+The right side is the value at the CM point of the $p$-depleted \emph{double} Eichler integral of the weight-four form $x\,h$. The quotation marks indicate that evaluating these series at $|z|_p=1$ needs an overconvergence argument (unit-root splitting at the canonical lift), which we have not supplied. In Katz's theory such values of $p$-depleted Eichler integrals of Eisenstein series are $p$-adic logarithms of elliptic units. The remaining tasks are: write $x\,h$ as an Eisenstein series plus a derivative of a weakly holomorphic form, or pull it back to the good family where $x$ becomes rational in $w$; then apply Katz's formula.
+
 The following have been tested for 6A at $1/96$, where $X_p$ lies in $\Q(\sqrt{-2})$ while $w_0$ lies in $\Q(\sqrt6)$, and do \emph{not} produce $X_p$:
 \begin{itemize}
 \item Fermat quotients, twisted or not, of $w_0$, $1\pm w_0$, $1-4w_0$, $5\pm2\sqrt6$, $3+\sqrt6$, $2+\sqrt6$, $2$ and $3$;
