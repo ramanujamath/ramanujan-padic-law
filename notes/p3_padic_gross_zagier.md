@@ -74,3 +74,14 @@ exactly what the numerics show. log_p p = 0 (cyclotomic choice) — no log p eve
 * (H3c) Splitting / Eisenstein-part ambiguities change h_p by a multiple of the AJ class, which vanishes by (H4).
 * Shnidman (arXiv:1407.0785) §8: local heights at p vanish only in the limit along the ring class tower (Thm 41);
   Prop. 34: Σ_{v|p}⟨x, T_m x⟩_v for p|m are Fourier coefficients of a p-adic modular form; corrects Nekovář II.5.
+
+### Conditional proof (draft: Theorem thm:P3cond), 2026-12-14
+* Lemma lem:unfold (H2) — proved: E'=E/E[p]^can; E'/E'[pbar] ≅ E; other p−1 quotients have conductor p.
+* Lemma lem:split (H3b) — proved: unit-root subspace = CM eigenline complementary to Fil^1 at ANY ordinary CM point
+  (Berthelot–Ogus + endomorphisms commute with crystalline Frobenius); canonical and quasi-canonical lifts alike.
+* Lemma lem:AJ (H4) — proved given Zhang's projector: S_4(Γ0(6)) = <6.4.a.a>, all AL eigenvalues +1 (PARI),
+  signs of g (−,+,−) ⇒ projection 1−1+1−1 = 0 ⇒ AJ(Δ^ε)=0 ⇒ global p-adic height 0.
+* Lemma lem:awayp (H5) — standard (Nekovář): h_ℓ = i_ℓ log_p ℓ.
+* Hypothesis (G): ζ ↦ h_p(Δ^ε_ζ, Δ_w) = (2cBz/√P) θF + const, F Coleman primitive of g (p-adic analogue of G^ε = −3V).
+* Theorem: (G) ⇒ C/T0 = 1 − p + log_p Y/log_p W with W, Y from the same intersection numbers as the archimedean
+  Green values; mod p this gives χ(p)X_p ≡ −log_p W/p, given v_p(log_p Y) ≥ 2 (observed).

@@ -288,6 +288,12 @@ Conventions for the manuscript:
   Besser); (H4) global height 0 by AL-signature (no newform); (H5) local heights at l != p have the same intersection
   numbers as at infinity. Explains why the archimedean lindep relation predicts p-adic digits.
 
+### B-agent (2026-12-14): conditional proof of P3 for (10,3,9) (Theorem thm:P3cond)
+- Proved: unfolding lemma; splitting lemma (unit-root = CM eigenline at every ordinary CM point, via Berthelot-Ogus);
+  AJ vanishing (S_4(Gamma0(6)) = <6.4.a.a>, AL eigenvalues all +1 vs signs of g (-,+,-)).
+- Remaining hypothesis (G): local p-adic height at p of the signed Heegner-cycle pair = theta of Coleman primitive of g
+  (p-adic analogue of G^eps = -3V). Plus v_p(log_p Y) >= 2 for the mod-p corollary (observed).
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.

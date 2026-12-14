@@ -833,6 +833,59 @@ Combining (H3)--(H5): $\frac{2cBz}{\sqrt{P(z)}}\mathcal L(\zeta)=-\sum_\ell i_\e
 
 \emph{Open points.} (i) (H3) is the main gap. (ii) The observed $v_p(p\log_pY)=3$ should follow from the norm relation of Heegner cycles, $\sum_{\zeta\ {\rm cond}\ p}\Delta_\zeta=T_p\Delta_z-\Delta_{z^{\sigma_{\mathfrak p}}}-\Delta_{z^{\sigma_{\bar{\mathfrak p}}}}$, combined with the action of $T_p$ on the Tate component; we have not checked this. (iii) The construction of Hassan \cite{Has25} (and Darmon--Vonk \cite{DV25}) treats the analogous $p$-adic higher Green pairing in the real-quadratic setting; our case is its ordinary-CM counterpart. (iv) Brown--Dupont's interpretation of single-valued integration as ``a $p$-adic period at the infinite prime'' \cite{BD18}, together with Brown--Fonseca \cite{BF25}, suggests an alternative purely motivic route: compare the crystalline Frobenius on $M_{z,w}$ with the single-valued (complex conjugation) structure.
 
+\subsection*{\texorpdfstring{Proof of Conjecture~\ref{conj:P3} for $(10,3,9)$, assuming the Green normalization}{Proof of the p-adic Gross-Zagier conjecture for (10,3,9), assuming the Green normalization}}
+
+\emph{Setting.} $N=6$, $g=2xh$. The pole $w$ has discriminant $-3$, and the Atkin--Lehner signs of $g$ are $\varepsilon=(\varepsilon_{W_2},\varepsilon_{W_3},\varepsilon_{W_6})=(-,+,-)$. Let $z$ be a CM point with $\mathrm{End}(E_z)=\mathcal O_{D_z}$. Let $p\ge5$, $p\nmid N$, be split in $K_z=\Q(\sqrt{D_z})$ and in $\Q(\sqrt{-3})$. Write $p=\mathfrak p\bar{\mathfrak p}$ in $K_z$ and suppose that $z$ is \emph{Frobenius-fixed}: $E_z/E_z[\mathfrak p]$ defines the same point of $X_0(6)/\langle W\rangle$ as $E_z$. This holds, for instance, when the ring class group of $D_z$ is trivial; this covers $D_z=-4,-12,-8$. For a cycle $\Delta$ put $\Delta^\varepsilon=\sum_W\varepsilon_WW^*\Delta$. Heegner cycles on the Kuga--Sato threefold $W_2\to X_0(6)$ are taken with Zhang's projector \cite{Zha97}; $\Delta_\zeta$ lies over $\zeta$ and $\Delta_w$ over $w$.
+
+\begin{lemma}[unfolding; (H2)]\label{lem:unfold}
+Let $F$ be a $p$-adic modular function of weight $0$ in Katz's sense, analytic at the points involved. Then
+\[
+\bigl((1-VU)F\bigr)(z)=\Bigl(1-\frac1p\Bigr)F(z)-\frac1p\sum_{\zeta}F(\zeta),
+\]
+where $\zeta$ runs over the $p-1$ points of $T_p(z)$ whose endomorphism ring is the order of conductor $p$ in $\mathcal O_{D_z}$.
+\end{lemma}
+\begin{proof}
+On the ordinary locus, $VF(E)=F(E/E[p]^{\rm can})$ and $UF(E)=\frac1p\sum_CF(E/C)$, the sum over the $p$ subgroups $C\subset E[p]$ of order $p$ other than the canonical one. For the CM lift $E=E_z$ the canonical subgroup is $E[\mathfrak p]$ for one of the two primes; call it $\mathfrak p$. Then $E'=E/E[\mathfrak p]$ again has CM by $\mathcal O_{D_z}$, and its canonical subgroup is $E'[\mathfrak p]$. Among the other subgroups, $E'/E'[\bar{\mathfrak p}]\simeq E/E[p]\simeq E$. For the remaining $p-1$ subgroups $C$, $C$ is not $\mathcal O_{D_z}$-stable, so $\mathrm{End}(E'/C)$ is the order of conductor $p$. Hence
+\[
+VUF(z)=\frac1p\Bigl(F(z)+\sum_{C}F(E'/C)\Bigr).
+\]
+Since $z$ is Frobenius-fixed, $E'$ is the point $z$, and $\{E'/C\}$ is the set of conductor-$p$ points of $T_p(z)$. The level structure is carried along because $p\nmid N$. Weight $0$ means no trivializations intervene.
+\end{proof}
+
+\begin{lemma}[splittings at ordinary CM points; (H3b)]\label{lem:split}
+Let $E/L$ be an elliptic curve over a finite extension $L/\Q_p$, with good ordinary reduction and CM, defined over $L$, by an order of $K$, where $p$ splits in $K$. Then the unit-root subspace $U\subset H^1_{\rm dR}(E/L)$ (Katz) is the CM eigenline complementary to $\mathrm{Fil}^1$. Consequently, Katz's $\theta$ and the Maass--Shimura $\delta$ (which uses the CM splitting) agree on the value at $E$ of any $p$-adic modular form. This holds at canonical and quasi-canonical lifts alike, in particular at $z$ and at every $\zeta$ of Lemma~\ref{lem:unfold}.
+\end{lemma}
+\begin{proof}
+By the Berthelot--Ogus comparison, $H^1_{\rm dR}(E/L)\simeq H^1_{\rm cris}(\bar E/W)\otimes L$, and $U$ is the slope-$0$ part of the crystalline Frobenius. Every endomorphism of $E$ reduces to an endomorphism of $\bar E$ commuting with Frobenius, so it preserves $U$. Since $K$ acts on the two-dimensional space through two distinct characters, $U$ is one of the two eigenlines. By ordinarity $U\cap\mathrm{Fil}^1=0$, and $\mathrm{Fil}^1$ is itself an eigenline, so $U$ is the other one. The statement about $\theta$ follows, since $\theta$ is defined by the unit-root splitting fibrewise (Katz).
+\end{proof}
+
+\begin{lemma}[vanishing of Abel--Jacobi classes; (H4)]\label{lem:AJ}
+For every CM point $\zeta$, the Abel--Jacobi image of $\Delta_\zeta^\varepsilon$ in the Bloch--Kato Selmer group of the weight-four Scholl motive of level $6$ vanishes. Hence Nekov\'a\v{r}'s global $p$-adic height $\langle\Delta_\zeta^\varepsilon,\Delta_w\rangle$ is $0$.
+\end{lemma}
+\begin{proof}
+After Zhang's projector, the relevant cohomology is the parabolic part, i.e.\ the $S_4(\Gamma_0(6))$-part. Here $\dim S_4(\Gamma_0(6))=1$, spanned by $f=6.4.a.a$, and $S_4(\Gamma_0(M))=0$ for $M=1,2,3$. All Atkin--Lehner eigenvalues of $f$ are $+1$. So the $f$-component of $\Delta^\varepsilon_\zeta$ is $\bigl(\sum_W\varepsilon_W\lambda_W(f)\bigr)\Delta_\zeta^f=(1-1+1-1)\Delta_\zeta^f=0$; this was checked with PARI's \texttt{mfatkineigenvalues}. Nekov\'a\v{r}'s height depends only on Abel--Jacobi classes \cite{Nek95}.
+\end{proof}
+
+\begin{lemma}[places away from $p$; (H5)]\label{lem:awayp}
+For $\ell\ne p$, $h_\ell(\Delta^\varepsilon_\zeta,\Delta_w)=i_\ell\cdot\log_p\ell$. Here $i_\ell\in\Q$ is the local arithmetic intersection number on the integral model at $\ell$, the same number that multiplies $\log\ell$ in the decomposition of the archimedean height \cite{GZ,Zha97}. Nekov\'a\v{r}'s height is taken with the cyclotomic $\ell_K=\log_p\circ N$, so $\log_pp=0$.
+\end{lemma}
+This is standard: at places $v\nmid p$, Nekov\'a\v{r}'s local heights are intersection numbers times $\ell_K(\varpi_v)$ \cite{Nek95}.
+
+\noindent\textbf{Hypothesis (G) (Green normalization; the remaining part of (H3a)).} The function $\zeta\mapsto h_p(\Delta^\varepsilon_\zeta,\Delta_w)$ on the ordinary locus is $\frac{2cBz}{\sqrt{P(z)}}\,\theta\mathcal F+\text{const}$, where $\mathcal F$ is a Coleman primitive of weight $-2$ of $g$ itself, and $\theta$ is Katz's operator. This is the $p$-adic counterpart of the archimedean identity $G^\varepsilon=-3V$, which holds to $10^{-6}$ (lattice sums) and to $80$ digits through $X_\infty=\log W$. It is the higher-weight analogue of the Coleman--Gross/Besser description of local heights at $p$ \cite{Bes04,Bes05}.
+
+\begin{theorem}\label{thm:P3cond}
+Assume (G). In the setting above, with $C$ and $T_0$ as defined earlier,
+\[
+\frac{C}{T_0}=1-p+\frac{\log_pY}{\log_pW},\qquad W=\prod_\ell\ell^{-i_\ell(z)},\quad Y=\prod_{\zeta}\prod_\ell\ell^{-i_\ell(\zeta)},
+\]
+where $i_\ell(\cdot)$ are the local intersection numbers of Lemma~\ref{lem:awayp}. These are the same rational numbers that express the archimedean Green values: $\log W=G(z,w)$ and $\log Y=\sum_\zeta G(\zeta,w)$, in the normalization of Observation~\ref{obs:arch}. In particular $\chi(p)X_p\equiv-\log_pW/p\pmod p$, which is the $p$-adic part of (G3) for $(10,3,9)$ at such $p$.
+\end{theorem}
+\begin{proof}
+By (G) and step (b), $\theta\Psi^\flat=(1-VU)\theta\mathcal F$; additive constants drop out by Lemma~\ref{lem:unfold}, since $(1-\frac1p)-\frac{p-1}p=0$. Lemma~\ref{lem:unfold} gives $C=(1-\frac1p)\,h_p(z)-\frac1p\sum_\zeta h_p(\zeta)$, where $h_p(\cdot)=h_p(\Delta^\varepsilon_\cdot,\Delta_w)$; Lemma~\ref{lem:split} justifies evaluating $\theta$ with the CM splitting at all these points. By Lemmas~\ref{lem:AJ} and~\ref{lem:awayp}, $0=h_p(\cdot)+\sum_{\ell\ne p}i_\ell\log_p\ell$, so $h_p(z)=\log_pW$ and $\sum_\zeta h_p(\zeta)=\log_pY$. The term $\ell=p$ drops out because $\log_pp=0$. Divide by $T_0=-\log_pW/p$. At the real place, the same decomposition with Zhang's archimedean height gives $G=-\sum_\ell i_\ell\log\ell$, with the term $\ell=p$ included. The mod-$p$ statement follows because $\log_pY/\log_pW\in p\Z_p$, which is the observed $v_p(p\log_pY)=3$; it needs only $v_p(\log_pY)\ge2$.
+\end{proof}
+
+\emph{Status.} Lemmas~\ref{lem:unfold}--\ref{lem:AJ} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. Hypothesis (G) is the one remaining input. The numerics test Theorem~\ref{thm:P3cond} itself, $(G)$ included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
+
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
 \subsection*{Other open points}
