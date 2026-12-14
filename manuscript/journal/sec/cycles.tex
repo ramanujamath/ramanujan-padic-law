@@ -1,15 +1,15 @@
 \section{Heegner cycles and a $p$-adic Gross--Zagier formula}\label{sec:cycles}
 
 \subsection{A $p$-adic route to (G3)}
-We describe the route to a proof of (G3), for the C-families with real $k$ first. Each step is marked as \emph{proved here}, \emph{standard} (with reference), \emph{numerical}, or \emph{open}.
+We describe the general route to (G3) for the C-families. For $(10,3,9)$ the route is carried out in Sections~\ref{sec:ordinary} and~\ref{sec:inert} (Theorems~\ref{thm:G3all} and~\ref{thm:G3inert}); here we explain the framework and record, for each step, whether it is proved here, standard (with reference), only numerical, or open in general.
 
 \begin{enumerate}
 \item[(P0)] \emph{The anomaly as a truncated companion.} We have $\chi(p)X_p\equiv2c\,\varepsilon_pz\,((A+B\theta)(2s_p))(z)\pmod p$, with $2s_k=\binom{2k}kw_k$.
 \begin{itemize}
 \item The Frobenius-matrix form in degrees $<2p$ is proved here (Proposition~\ref{prop:defect}, Lemma~\ref{lem:companion}).
 \item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) given the Lucas-type supercongruence (L1). (L1) is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54 and L9 for every $p\ge5$, and for $(17,6,72)$ for every $p<3000$ and, for all $p$, modulo three explicit Franel congruences (Proposition~\ref{prop:L1sym}, Theorems~\ref{thm:L1leg32}, \ref{thm:L1leg54} and~\ref{thm:L1L9}, Proposition~\ref{prop:L1franel}, Corollary~\ref{cor:L1}).
-\item The passage from $\rho_p$ to $S_p$ (Observation~\ref{obs:rho}) is numerical.
-\item The latter reduces to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with (G1) and (G2). The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ ought to give it, and this is the cleanest way to organize (P0). Open.
+\item The passage from $\rho_p$ to $S_p$ is Hypothesis~\ref{hyp:T}, which is supported numerically (Observation~\ref{obs:closed}).
+\item The latter reduces to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with steps (G1) and (G2) of \S\ref{sec:form}. The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ should give it, and this is the cleanest way to organize (P0); in general this is open.
 \end{itemize}
 
 \item[(P1)] \emph{Overconvergence.} The form $g=2x\,h$ has weight four and is meromorphic, with poles only at CM points (Observation~\ref{obs:poles}). Coleman's theorem on $\theta^{k-1}$ and $p$-depletion \cite{Col96} then gives the following. The $p$-depleted form $g^\flat$, and its Eichler integral $\Psi^\flat=\theta^{-3}g^\flat$ of weight $-2$, are rigid analytic on the ordinary locus of $X_0(N)$ minus the residue discs of the poles. For $p$ inert in the field of a pole, that pole lies in a supersingular disc and is not removed. Standard, modulo the routine extension from holomorphic to meromorphic forms.
@@ -25,7 +25,7 @@ Open in detail, but each ingredient is standard: Katz's $p$-adic Maass--Shimura 
 \item[(P4)] \emph{Reduction to a Kummer class.} Over a CM point, $\mathrm{Sym}^2H^1(E_z)$ splits as $\Q(-1)\oplus(\psi^2\text{-part})$. The component that is not killed by the Atkin--Lehner symmetry argument, i.e.\ the absence of matching cusp forms, is the Tate part. There the extension group is $\mathrm{Ext}^1(\Q(0),\Q(1))=(\text{field})^\times\otimes\Q$: a Kummer class. Its real regulator is $\log|W|$ and its $p$-adic regulator is $\log_pW$. Averaging over the Galois orbit of the CM points (the trace to the genus field) puts $W$ in the quadratic subfield $k$ of the genus field. This step is the $p$-adic analogue of the algebraicity of higher Green functions at CM points. That algebraicity was conjectured by Gross--Zagier \cite[Ch.~V]{GZ}, proved on average by Bruinier--Ehlen--Yang \cite{BEY} and at a single CM point by Li \cite{Li21}. A $p$-adic factorization of the same kind, for CM values of $p$-adic theta functions, is due to Daas \cite{Daas}. The $p$-adic statement for ordinary CM points is open.
 \end{enumerate}
 
-\emph{What the numerics already confirm.} (P4) predicts that the real and the $p$-adic regulator are logarithms of the same $W$. This is exactly Observation~\ref{obs:arch}: $34$ of $34$ series, to about $80$ digits, with the archimedean side computed independently of all $p$-adic data. The imaginary-$k$ families fit too. There the Kummer element satisfies $|W/W'|=1$, so the real regulator vanishes, and so does the signed Green function. So the shape of (P3)--(P4) is confirmed. What a proof still needs is (P0) and (P3), that is, a $p$-adic Abel--Jacobi formula for meromorphic Eichler integrals at ordinary CM points.
+\emph{What the numerics already confirm.} (P4) predicts that the real and the $p$-adic regulator are logarithms of the same $W$. This is exactly Observation~\ref{obs:arch}: $34$ of $34$ series, to about $80$ digits, with the archimedean side computed independently of all $p$-adic data. The imaginary-$k$ families fit too. There the Kummer element satisfies $|W/W'|=1$, so the real regulator vanishes, and so does the signed Green function. So the shape of (P3)--(P4) is confirmed numerically. In general a proof needs (P0) and (P3), that is, a $p$-adic Abel--Jacobi formula for meromorphic Eichler integrals at ordinary CM points. For $(10,3,9)$ these are supplied in Sections~\ref{sec:ordinary} and~\ref{sec:inert}, by Kummer theory and Dwork's Frobenius respectively.
 
 \subsection{The motivic framework and a $p$-adic computation}\label{subsec:P3}
 
@@ -181,22 +181,24 @@ Its residue is $(a_{-1}A^2-2a_{-2}AB+a_{-3}B^2)/(w-\bar w)$, where $G=\sum a_n\z
 Hence $g$ is, up to a constant, the unique $\varepsilon$-isotypic Green form of $\Delta_w$. The constant is fixed by the archimedean normalization ($\kappa_6=3$, Observation~\ref{obs:arch}).
 \end{lemma}
 
-\noindent\textbf{Hypothesis (G1) (higher-weight Coleman--Gross formula).} Let $\mathcal F_w$ be a Coleman primitive, with coefficients in $\mathcal V_2$, of the Green form of $\Delta_w$. Then, for CM points $\zeta$ with $p$ ordinary and split, Nekov\'a\v{r}'s local height is
+\begin{hypothesis}[(CG): higher-weight Coleman--Gross formula]\label{hyp:CG}
+Let $\mathcal F_w$ be a Coleman primitive, with coefficients in $\mathcal V_2$, of the Green form of $\Delta_w$. Then, for CM points $\zeta$ with $p$ ordinary and split, Nekov\'a\v{r}'s local height is
 \[
 h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\langle\mathrm{cl}(\Delta_\zeta),\mathcal F_w(\zeta)\rangle .
 \]
-For $k=0$ this is Besser's theorem identifying Nekov\'a\v{r}'s local height with the Coleman--Gross pairing $\int_E\omega_D$ \cite{Bes04,Bes05}. The higher-weight version reduces heights of fibred cycles to local systems on the curve, as in Shnidman's ``Tate vector'' computation \cite{Shn16} and Nekov\'a\v{r} \cite{Nek95}. By Lemma~\ref{lem:split}, pairing with $\mathrm{cl}(\Delta_\zeta)=AB$ is evaluation of $\theta$ of the weight-$(-2)$ primitive. So (G1) and Lemma~\ref{lem:green} together give $h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\frac{2cBz}{\sqrt{P(z)}}\,\theta\mathcal F(\zeta)+\mathrm{const}$ with $\mathcal F$ a Coleman primitive of $g$. \emph{(G1) is a general statement about $p$-adic heights of fibred cycles. It does not involve our particular forms, and it is the only hypothesis left.}
+\end{hypothesis}
+For $k=0$ this is Besser's theorem identifying Nekov\'a\v{r}'s local height with the Coleman--Gross pairing $\int_E\omega_D$ \cite{Bes04,Bes05}. The higher-weight version reduces heights of fibred cycles to local systems on the curve, as in Shnidman's ``Tate vector'' computation \cite{Shn16} and Nekov\'a\v{r} \cite{Nek95}. By Lemma~\ref{lem:split}, pairing with $\mathrm{cl}(\Delta_\zeta)=AB$ is evaluation of $\theta$ of the weight-$(-2)$ primitive. So (CG) and Lemma~\ref{lem:green} together give $h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\frac{2cBz}{\sqrt{P(z)}}\,\theta\mathcal F(\zeta)+\mathrm{const}$ with $\mathcal F$ a Coleman primitive of $g$. \emph{(CG) is a general statement about $p$-adic heights of fibred cycles. It does not involve our particular forms, and it is the only hypothesis left.}
 
-\emph{Reduction of (G1).} Write $\mathcal V=\mathcal V_2$ for the coefficient system.
+\emph{Reduction of (CG).} Write $\mathcal V=\mathcal V_2$ for the coefficient system.
 \begin{enumerate}
-\item[(G1a)] By Lemma~\ref{lem:AJ}, the Abel--Jacobi class of $\Delta^\varepsilon_\zeta$ vanishes globally, hence also in $H^1_f(\Q_p,V)$. For such pairs, Nekov\'a\v{r}'s local height at $p$ is the $p$-adic logarithm, via the cyclotomic $\ell$, of the Kummer class of the biextension of $(\Delta^\varepsilon_\zeta,\Delta_w)$ in $\mathrm{Ext}^1(\Q_p(0),\Q_p(1))$; see Nekov\'a\v{r}'s construction from mixed extensions \cite{Nek95} and Besser's comparison \cite{Bes04}. This biextension is the $p$-adic realization of the Brown--Fonseca Gross--Zagier extension of $M_{\zeta,w}=H^1(Y\smallsetminus\{w\},\{\zeta\};\mathcal V)$ \cite{BF25}.
-\item[(G1b)] The crystalline period of a Kummer class is obtained by comparing the Frobenius-invariant lift of the generator with the Hodge filtration. In the de Rham realization of $M_{\zeta,w}$, the generator is the Green form, i.e.\ $g$ by Lemma~\ref{lem:green}. Its Frobenius-equivariant primitive is the Coleman primitive with coefficients, which exists by the overconvergence results of Coleman and Bordignon (H1). So the period is $\langle\mathrm{cl}(\Delta_\zeta),\mathcal F(\zeta)\rangle$. This is the higher-weight form of ``Coleman integration computes the Frobenius structure on relative cohomology''; for $k=0$ it is Besser's theorem \cite{Bes04,Bes05}.
-\item[(G1c)] By Lemma~\ref{lem:split}, pairing with $\mathrm{cl}(\Delta_\zeta)=AB$ is $\theta$ of the weight-$(-2)$ primitive.
+\item[(CGa)] By Lemma~\ref{lem:AJ}, the Abel--Jacobi class of $\Delta^\varepsilon_\zeta$ vanishes globally, hence also in $H^1_f(\Q_p,V)$. For such pairs, Nekov\'a\v{r}'s local height at $p$ is the $p$-adic logarithm, via the cyclotomic $\ell$, of the Kummer class of the biextension of $(\Delta^\varepsilon_\zeta,\Delta_w)$ in $\mathrm{Ext}^1(\Q_p(0),\Q_p(1))$; see Nekov\'a\v{r}'s construction from mixed extensions \cite{Nek95} and Besser's comparison \cite{Bes04}. This biextension is the $p$-adic realization of the Brown--Fonseca Gross--Zagier extension of $M_{\zeta,w}=H^1(Y\smallsetminus\{w\},\{\zeta\};\mathcal V)$ \cite{BF25}.
+\item[(CGb)] The crystalline period of a Kummer class is obtained by comparing the Frobenius-invariant lift of the generator with the Hodge filtration. In the de Rham realization of $M_{\zeta,w}$, the generator is the Green form, i.e.\ $g$ by Lemma~\ref{lem:green}. Its Frobenius-equivariant primitive is the Coleman primitive with coefficients, which exists by the overconvergence results of Coleman and Bordignon (H1). So the period is $\langle\mathrm{cl}(\Delta_\zeta),\mathcal F(\zeta)\rangle$. This is the higher-weight form of ``Coleman integration computes the Frobenius structure on relative cohomology''; for $k=0$ it is Besser's theorem \cite{Bes04,Bes05}.
+\item[(CGc)] By Lemma~\ref{lem:split}, pairing with $\mathrm{cl}(\Delta_\zeta)=AB$ is $\theta$ of the weight-$(-2)$ primitive.
 \end{enumerate}
-(G1a) and (G1c) are formal. The content is (G1b) with coefficients in $\mathrm{Sym}^2$ of the Gauss--Manin system on a curve with a pole at an ordinary CM point.
+(CGa) and (CGc) are formal. The content is (CGb) with coefficients in $\mathrm{Sym}^2$ of the Gauss--Manin system on a curve with a pole at an ordinary CM point.
 
-\begin{proposition}[(G1b) from standard comparison theorems]\label{prop:G1}
-Assume $p\nmid 6$ is split in $\Q(\sqrt{-3})$ and in $K_\zeta$, and that $\zeta$ and $w$ have distinct reductions on $X_0(6)_{\F_p}$; for the points used this holds because $v_p(x(\zeta))\ge0$, as the products $\prod_\zeta x(\zeta)$ show. Then (G1b) holds:
+\begin{proposition}[(CGb) from standard comparison theorems]\label{prop:G1}
+Assume $p\nmid 6$ is split in $\Q(\sqrt{-3})$ and in $K_\zeta$, and that $\zeta$ and $w$ have distinct reductions on $X_0(6)_{\F_p}$; for the points used this holds because $v_p(x(\zeta))\ge0$, as the products $\prod_\zeta x(\zeta)$ show. Then (CGb) holds:
 \[
 h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\langle\mathrm{cl}(\Delta_\zeta),\mathcal F(\zeta)\rangle,
 \]
@@ -270,22 +272,22 @@ Two consequences. First, Observation~\ref{obs:xsweep}(ii) is the mod-$p$ content
 
 
 
-\subsection{The theorem under Hypothesis (G1)}
-\emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
+\subsection{The theorem under Hypothesis~(CG)}
+\emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (CG) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
 \Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .
 \]
-Here $\prod_\zeta x(\zeta)$ is rational, computed at the real place from eta quotients to $10^{-125}$. For $p=13$ it is $2^{-12}3^{-40}5^{-16}11^{-4}17^{-6}23^{-4}$ for $z=1/54$, and $2^{-24}3^{-12}11^{-4}23^{-2}(107\cdot251\cdot311\cdot443\cdot491\cdot503)^{-2}$ for $z=-1/12$. These are the same Gross--Zagier primes as in weight four. The depleted primitive is $p$-adic modular, with denominator $H^{p^K}(1-ct^2)^{K(p-1)}$ modulo $p^K$, and it agrees with the prediction modulo $13^2$ at all four CM points: $1+0\cdot13$ for $z=1/54$ and $11+4\cdot13$ for $z=-1/12$. This validates every convention used in the weight-four argument in the case where (G1) is known.
+Here $\prod_\zeta x(\zeta)$ is rational, computed at the real place from eta quotients to $10^{-125}$. For $p=13$ it is $2^{-12}3^{-40}5^{-16}11^{-4}17^{-6}23^{-4}$ for $z=1/54$, and $2^{-24}3^{-12}11^{-4}23^{-2}(107\cdot251\cdot311\cdot443\cdot491\cdot503)^{-2}$ for $z=-1/12$. These are the same Gross--Zagier primes as in weight four. The depleted primitive is $p$-adic modular, with denominator $H^{p^K}(1-ct^2)^{K(p-1)}$ modulo $p^K$, and it agrees with the prediction modulo $13^2$ at all four CM points: $1+0\cdot13$ for $z=1/54$ and $11+4\cdot13$ for $z=-1/12$. This validates every convention used in the weight-four argument in the case where (CG) is known.
 
 \begin{theorem}\label{thm:P3cond}
-Assume (G1). In the setting above, with $C$ and $T_0$ as defined earlier,
+Assume (CG). In the setting above, with $C$ and $T_0$ as defined earlier,
 \[
 \frac{C}{T_0}=1-p+\frac{\log_pY}{\log_pW},\qquad W=\prod_\ell\ell^{-i_\ell(z)},\quad Y=\prod_{\zeta}\prod_\ell\ell^{-i_\ell(\zeta)},
 \]
 where $i_\ell(\cdot)$ are the local intersection numbers of Lemma~\ref{lem:awayp}. These are the same rational numbers that express the archimedean Green values: $\log W=G(z,w)$ and $\log Y=\sum_\zeta G(\zeta,w)$, in the normalization of Observation~\ref{obs:arch}. In particular $\chi(p)X_p\equiv-\log_pW/p\pmod p$, which is the $p$-adic part of (G3) for $(10,3,9)$ at such $p$.
 \end{theorem}
 \begin{proof}
-By (G1), Lemma~\ref{lem:green} and step (b), $\theta\Psi^\flat=(1-VU)\theta\mathcal F$; additive constants drop out by Lemma~\ref{lem:unfold}, since $(1-\frac1p)-\frac{p-1}p=0$. Lemma~\ref{lem:unfold} gives $C=(1-\frac1p)\,h_p(z)-\frac1p\sum_\zeta h_p(\zeta)$, where $h_p(\cdot)=h_p(\Delta^\varepsilon_\cdot,\Delta_w)$; Lemma~\ref{lem:split} justifies evaluating $\theta$ with the CM splitting at all these points. By Lemmas~\ref{lem:AJ} and~\ref{lem:awayp}, $0=h_p(\cdot)+\sum_{\ell\ne p}i_\ell\log_p\ell$, so $h_p(z)=\log_pW$ and $\sum_\zeta h_p(\zeta)=\log_pY$. The term $\ell=p$ drops out because $\log_pp=0$. Divide by $T_0=-\log_pW/p$. At the real place, the same decomposition with Zhang's archimedean height gives $G=-\sum_\ell i_\ell\log\ell$, with the term $\ell=p$ included. The mod-$p$ statement follows because $\log_pY/\log_pW\in p\Z_p$, which is the observed $v_p(p\log_pY)=3$; it needs only $v_p(\log_pY)\ge2$.
+By (CG), Lemma~\ref{lem:green} and step (b), $\theta\Psi^\flat=(1-VU)\theta\mathcal F$; additive constants drop out by Lemma~\ref{lem:unfold}, since $(1-\frac1p)-\frac{p-1}p=0$. Lemma~\ref{lem:unfold} gives $C=(1-\frac1p)\,h_p(z)-\frac1p\sum_\zeta h_p(\zeta)$, where $h_p(\cdot)=h_p(\Delta^\varepsilon_\cdot,\Delta_w)$; Lemma~\ref{lem:split} justifies evaluating $\theta$ with the CM splitting at all these points. By Lemmas~\ref{lem:AJ} and~\ref{lem:awayp}, $0=h_p(\cdot)+\sum_{\ell\ne p}i_\ell\log_p\ell$, so $h_p(z)=\log_pW$ and $\sum_\zeta h_p(\zeta)=\log_pY$. The term $\ell=p$ drops out because $\log_pp=0$. Divide by $T_0=-\log_pW/p$. At the real place, the same decomposition with Zhang's archimedean height gives $G=-\sum_\ell i_\ell\log\ell$, with the term $\ell=p$ included. The mod-$p$ statement follows because $\log_pY/\log_pW\in p\Z_p$, which is the observed $v_p(p\log_pY)=3$; it needs only $v_p(\log_pY)\ge2$.
 \end{proof}
 
 
@@ -294,7 +296,7 @@ For $(10,3,9)$ at a Frobenius-fixed ordinary CM point (class number one, $p$ spl
 \[
 R_p^{\,p-1}\equiv1\pmod{p^3},\qquad\text{i.e. } v_p(\log_pR_p)\ge3 .
 \]
-By Proposition~\ref{prop:equivG3} and Theorem~\ref{thm:wronskian}, this is equivalent, given (G1), to (G3) for the series at $z$, at the prime $p$. Checked: $(z,p)=(1/54,7),(1/54,13),(1/54,61)$ give $v_p(\log_pR_p)=3$, and $(-1/12,13)$ gives $4$. In each case the conductor-one datum has $v_p(\log_pW^2)=1$.
+By Proposition~\ref{prop:equivG3} and Theorem~\ref{thm:wronskian}, this is equivalent, given (CG), to (G3) for the series at $z$, at the prime $p$. Checked: $(z,p)=(1/54,7),(1/54,13),(1/54,61)$ give $v_p(\log_pR_p)=3$, and $(-1/12,13)$ gives $4$. In each case the conductor-one datum has $v_p(\log_pW^2)=1$.
 
 \begin{lemma}[the tame bound]\label{lem:tame}
 Let $K$ be imaginary quadratic with $p$ split, $H_p/H$ the ring class field of conductor $p$ over the Hilbert class field, and $\alpha\in H_p^\times$ a unit above $p$. Then $v_p(\log_pN_{H_p/H}\alpha)\ge1$ at a prime of $H$ above $p$, and in general no more.
@@ -309,7 +311,7 @@ Lemma~\ref{lem:tame} explains the weight-two control $v_p(\log_p\prod_\zeta x(\z
 \item[(R2)] \emph{Conductor tower.} Shnidman \cite{Shn16} shows that suitably normalized local heights at $p$ along the conductor-$p^j$ tower tend to $0$. A Hecke recursion between levels $j-1,j,j+1$, as in the Mahler-moment formula of Proposition~\ref{prop:equivG3}, might propagate that limit down to $j=1$ with one extra factor of $p$.
 \item[(R3)] \emph{Quasi-canonical lifts.} Conductor-$p$ CM points are quasi-canonical lifts of level one (Gross). At the level of the formal group the deformation-theoretic intersection numbers at $p$ are explicit, and the extra $p$ may come from the length computation of Gross--Keating type at $p$ itself.
 \end{enumerate}
-A first attempt at (R1) was negative. We tried to recover the factorization of $R_p$ from the data, as $\log R_p=\lambda\sum_{|y|<M}y\,\chi(y)\log F_\varepsilon(M^2-y^2)$ with $M^2=p^2|D_zD_w|/4$, $\chi$ periodic modulo $6$, $12$ or $24$, and $F_\varepsilon(n)=\prod_{d\mid n}d^{\varepsilon(n/d)}$ for eight choices of $\varepsilon$. Fitted jointly on the four known cases, this has only trivial solutions. So the Atkin--Lehner-signed level-$6$ factorization is not a single symmetric sum, and it must be derived from \cite{Li21}-type formulas for $\Gamma_0(6)^+$ and the non-fundamental discriminant $-3p^2$. \emph{On (R3).} For every series of $(10,3,9)$ and every $p\ge7$, the point $z$ and the pole $w$ lie in different residue discs, since $v_p(z)\ge0$ while $w$ is $x=\infty$. The conductor-$p$ points lie in the disc of $z$. So there is no intersection at $p$, and (R3) as a length computation is void. What remains at $p$ is the Frobenius structure on the disc of $z$:
+A naive form of (R1) fails. One may try to recover the factorization of $R_p$ from the data, as $\log R_p=\lambda\sum_{|y|<M}y\,\chi(y)\log F_\varepsilon(M^2-y^2)$ with $M^2=p^2|D_zD_w|/4$, $\chi$ periodic modulo $6$, $12$ or $24$, and $F_\varepsilon(n)=\prod_{d\mid n}d^{\varepsilon(n/d)}$ for eight choices of $\varepsilon$. Fitted jointly on the four known cases, this has only trivial solutions. So the Atkin--Lehner-signed level-$6$ factorization is not a single symmetric sum, and it must be derived from \cite{Li21}-type formulas for $\Gamma_0(6)^+$ and the non-fundamental discriminant $-3p^2$. \emph{On (R3).} For every series of $(10,3,9)$ and every $p\ge7$, the point $z$ and the pole $w$ lie in different residue discs, since $v_p(z)\ge0$ while $w$ is $x=\infty$. The conductor-$p$ points lie in the disc of $z$. So there is no intersection at $p$, and (R3) as a length computation is void. What remains at $p$ is the Frobenius structure on the disc of $z$:
 \begin{lemma}[Frobenius criterion]\label{lem:frobcrit}
 Let $z$ be a Frobenius-fixed canonical lift, $W$ a Serre--Tate coordinate with $\varphi(W)=W^p$, and $\mathcal L$ analytic on the disc. Suppose $\mathcal L-c\,\varphi^*\mathcal L=\mathcal R$ for some constant $c\ne1$. Then
 \[
@@ -332,7 +334,7 @@ Then $h:=\theta^{-3}(g-pVg)$ is a $p$-adic modular function of weight $-2$, $\th
 \[
 \sum_{\zeta\ \mathrm{cond}\ p}\mathcal L(\zeta)=p^2\,(\theta Uh)(z),\qquad\text{so}\qquad v_p(\log_pY)\ge2 .
 \]
-With Proposition~\ref{prop:equivG3} and Theorem~\ref{thm:P3cond}, this gives (G3) at $p$ for the series at $z$, assuming (G1).
+With Proposition~\ref{prop:equivG3} and Theorem~\ref{thm:P3cond}, this gives (G3) at $p$ for the series at $z$, assuming (CG).
 \end{theorem}
 \begin{proof}
 Formally $\theta^{-2}V=p^{-2}V\theta^{-2}$, so $\mathcal R:=\mathcal L-\frac1pV\mathcal L=\theta^{-2}(g-pVg)=\theta h$. For $n=m'p^s$ with $p\nmid m'$, $(\mathrm A^{\rm sh}_\chi)$ with $\chi_{-3}(p)=1$ gives $v_p(g_n-pg_{n/p})\ge3s=v_p(n^3)$, so the coefficients $h_n=(g_n-pg_{n/p})/n^3$ are $p$-integral. (The weaker $(\mathrm A_\chi)$ gives only $2s+1$, which is not enough for $s\ge2$.) Hence $h$ and $Uh$ are $p$-adic modular functions with integral $q$-expansions (Katz). Lemma~\ref{lem:frobcrit} with $c=1/p$ gives $\sum_\zeta\mathcal L(\zeta)=p\,(U\mathcal R)(z)=p\,(U\theta h)(z)=p^2(\theta Uh)(z)$, using $U\theta=p\,\theta U$. The point $z$ lies in a residue disc not containing the reductions of the poles, as checked above. So the $q$-expansion principle on the ordinary locus gives $(\theta Uh)(z)\in\Z_p$.
