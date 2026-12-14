@@ -1,0 +1,129 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{Background}
+A rational Ramanujan series for $1/\pi$ is an identity
+\[
+\sum_{n\ge0}(A+Bn)\,u_n\,z^n=\frac{C}{\pi},
+\]
+with $A,B,z\in\Q$, $C$ an algebraic number and $u_n$ the coefficients of a period of a one-parameter family of $K3$ surfaces, evaluated at a CM point. Its $p$-adic shadow is the truncation
+\[
+S_p=\sum_{n<p}(A+Bn)\,u_n\,z^n .
+\]
+For the four hypergeometric families $u_n=(\frac12)_n(\frac1s)_n(1-\frac1s)_n/n!^3$, $s\in\{2,3,4,6\}$, Van Hamme and Zudilin \cite{Zud} conjectured $S_p\equiv A\chi(p)p\pmod{p^3}$, where $\chi$ is the quadratic character of the CM field. In \cite{Jha} we proved the refinement
+\[
+S_p\equiv A\chi(p)p+c\,p^3L(3-p,\chi)\pmod{p^4}
+\]
+for all $36$ rational hypergeometric series, with $c\in\Q$ explicit. The same law holds numerically for the Ap\'ery-like families with $d=0$ in the recurrence
+\[
+(n+1)^3u_{n+1}=(2n+1)(an^2+an+b)u_n-n(cn^2+d)u_{n-1},
+\]
+the families of Ap\'ery, Domb, Almkvist--Zudilin and others.
+
+It fails, already modulo $p^3$, for $74$ further rational series. They come from eleven families (the series are listed in Table~\ref{tab:main} and Appendix~\ref{app:table}):
+\begin{itemize}
+\item the eight \emph{C-families}, with coefficients $v_n=\binom{2n}nu_n$, where $u_n$ is one of Zagier's sporadic sequences \cite{Zag} with parameters $(a,b,c)$: $(7,2,-8)$ (6A), $(10,3,9)$, $(11,3,-1)$ (L5), $(12,4,32)$ (L8), $(17,6,72)$, $(9,3,27)$ (L9), and the Legendre-type triples $(32,12,256)$ (Leg32) and $(54,21,729)$ (Leg54);
+\item the Franel$^4$ family of level $10$, Cooper's level-$7$ family, and the Almkvist--Zudilin family $(14,6,192,-12)$.
+\end{itemize}
+We call these series \emph{anomalous}. This paper describes what replaces the law of \cite{Jha} for them and proves part of it. The $36$ series of \cite{Jha} are not treated again; where a result of \cite{Jha} is needed, we cite it.
+
+\subsection{The conjectures}
+Fix a series, let $D$ be the discriminant of its CM point and $\chi=\chi_D$. In \S\ref{sec:conj} we state:
+\begin{itemize}
+\item \emph{Conjecture~\ref{conj:A} (the $p^2$ law).} There are a quadratic subfield $k$ of the genus field of the CM order ($k=\Q$ allowed), an integer $N\ge1$ and $W\in k^\times$, supported on the primes above $\mathrm{den}(z)$, such that for all admissible $p$
+\[
+S_p\equiv A\chi(p)p+\chi(p)p^2X_p\pmod{p^3},\qquad X_p=\tfrac1N\Imk\log_p(W).
+\]
+\item \emph{Conjecture~\ref{conj:B} (the $p^4$ law).} For $70$ of the $74$ series, $S_p$ modulo $p^4$ is a Frobenius-twisted form of $X_p$, plus $p^3$ times an $L$-value, a quadratic form in Fermat quotients and finite dilogarithms of $S$-units.
+\end{itemize}
+Conjecture~\ref{conj:A} holds for all $74$ series at every admissible prime below $4000$ (below $2500$ when $|D|\ge100$), with the data $(k,N,W)$ fitted on $150$ primes and checked on the remaining $190$--$370$. Conjecture~\ref{conj:B} was fitted on $150$--$440$ primes and checked on $144$--$702$ further primes, with no exception. For the remaining four series we have no fit; Appendix~\ref{app:numerics} records what is known about them.
+
+\subsection{Main results}
+Throughout, $p\ge5$ is a prime not dividing $6\,\mathrm{num}(z)\,\mathrm{den}(z)\,ABD$, and for a C-family with triple $(a,b,c)$ we write $P(x)=1-4ax+16cx^2$ and
+\[
+\mathcal D=\theta^3-2x(2\theta+1)(a\theta^2+a\theta+b)+4cx^2(\theta+1)(2\theta+1)(2\theta+3),\qquad\theta=x\frac{d}{dx},
+\]
+for the operator annihilating $F(x)=\sum_nv_nx^n$.
+
+\subsubsection*{Structure}
+\begin{mainthm}[\S\ref{sec:structure}]\label{mthm:structure}
+\begin{enumerate}
+\item For every triple $(a,b,c)$, $F\bigl(t(1-at+ct^2)/(1-ct^2)^2\bigr)=(1-ct^2)f(t)^2$, where $f=\sum u_nt^n$ (Theorem~\ref{thm:clausen}).
+\item Each C-family is an algebraic pull-back $F(sw/Q(w))=\sqrt{Q(w)}\,F_{\rm good}(w)$ of a family with $d=0$, for the nine pairs of Theorem~\ref{thm:pullbacks}; Leg32 and Leg54 are also M\"obius pull-backs of the hypergeometric families with $s=2,3$, and Leg54 is a cubic pull-back of Domb's family (Proposition~\ref{prop:legpull}).
+\item Franel$^4$ is a pull-back of L5 and of the hypergeometric family $s=4$, the Almkvist--Zudilin family $(14,6,192,-12)$ of L9, and Cooper's level-$7$ family of the hypergeometric family $s=6$ (Theorem~\ref{thm:outside}).
+\item If the good family satisfies Beukers' congruence modulo $p^3$ \cite[Theorem~1.13]{Beu}, then each C-family satisfies the Dwork congruence modulo $p^3$ with the corrected factor $\Lambda_p=\sqrt{Q(w)/Q(w^\sigma)}F_{{\rm good},p}(w)$ (Proposition~\ref{prop:corrected}).
+\end{enumerate}
+\end{mainthm}
+
+So the anomaly is the defect of truncating in the pulled-back coordinate $x$ instead of the good coordinate $w$. The eleven series of Leg32 and Leg54 become, after the M\"obius change of variable, series of \cite{Jha}.
+
+\subsubsection*{All digits of the Frobenius matrix}
+Let $s_k\in\F_p$ ($0\le k<p$) solve the recurrence of $v_k$ for $k\ge2$, with $s_0=0$ and $s_1=1$, and put $\varepsilon_p\equiv u_{p-1}\pmod p$. By Lemma~\ref{lem:companion}, $s_k=\frac12\binom{2k}kw_k$, where $w_k$ is the Ap\'ery companion sequence of $u_k$.
+
+\begin{mainthm}[\S\ref{sec:digits}]\label{mthm:digits}
+Let $(a,b,c)$ be one of 6A, $(10,3,9)$, L5, L8, L9, Leg32, Leg54, and $p\ge5$ with $p\nmid c$. Then for all $m\ge1$ and $0\le k<p$
+\[
+v_{mp+k}\equiv v_m\,r_k(mp)+p^2m(2m-1)\Bigl(\frac{2(u_p-u_1)}{p^2}v_k-4c\,\varepsilon_ps_k\Bigr)v_{m-1}\pmod{p^3},
+\]
+where $r_k(v)$ is the deformation of the recurrence used to build Dwork's Frobenius matrix. The same holds for $(17,6,72)$ at every $p<3000$, and at every $p$ for which three explicit congruences for Franel numbers hold (Proposition~\ref{prop:L1franel}).
+\end{mainthm}
+
+This is Theorem~\ref{thm:alldigits}, made unconditional by the Lucas-type congruence (L1) of Corollary~\ref{cor:L1}. In terms of Dwork's Frobenius matrix $\Phi$ it says that the defect $\Phi_{00}-G_0$ is $p^2x^p(\alpha_pP_p+\beta_ps_p)$ modulo $p^3$ in all degrees, with $\beta_p=-4c\varepsilon_p$.
+
+\subsubsection*{The anomaly as an Eichler integral}
+Let $q$ be the mirror map, $h=F\theta_qx/x$, and $g=2xh=\sum_ng_nq^n$. This is a meromorphic modular form of weight four, and its poles are CM points (\S\ref{sec:form}). Let $f=\sum_{p\nmid n}g_nn^{-2}q^n$ be the derivative of its $p$-depleted triple Eichler integral.
+
+\begin{mainthm}[Theorem~\ref{thm:wronskian}]\label{mthm:wronskian}
+Let $(a,b,c)$ be one of 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9 and $p\nmid c$. Then $f(q(x))/\sqrt{P(x)}$ is congruent modulo $p$ to twice the Wronskian of $s_p(x)=\sum_{k<p}s_kx^k$ and $H(x)=\sum_{k<p}v_kx^k$, divided by $H$. Consequently, if $z\in\Z_{(p)}$ satisfies $H(z)\not\equiv0$ and $\sum_{k<p}(A+Bk)v_kz^k\equiv0\pmod p$, then
+\[
+C:=\frac{2cBz}{\sqrt{P(z)}}\,f(\tau_z)\equiv T_s:=4cz\sum_{k<p}(A+Bk)\,s_kz^k\pmod p .
+\]
+\end{mainthm}
+
+\subsubsection*{The family $(10,3,9)$}
+For $(10,3,9)$ the form $g$ lives on $X_0(6)$, its poles are the two points of discriminant $-3$, and its Atkin--Lehner signs are $(-,+,-)$. Thirteen series belong to this family; for eight of them $W=W_z$ is rational:
+\[
+z\in\Bigl\{\tfrac1{54},\ \tfrac1{100},\ -\tfrac1{12},\ \tfrac1{324},\ -\tfrac1{108},\ -\tfrac1{2700},\ -\tfrac1{24300},\ \tfrac1{39204}\Bigr\}.
+\]
+Let $\mathcal L$ be the unique Coleman primitive of $g$ on the ordinary locus with $q$-expansion $\sum g_nn^{-2}q^n$ (Proposition~\ref{prop:Lnorm}), and $\kappa=2cBz/\sqrt{P(z)}$.
+
+\begin{mainthm}[\S\ref{sec:ordinary}]\label{mthm:ordinary}
+Let $z$ be one of these eight series and $p\ge5$ a prime split in the CM field $K_z$ and prime to $\mathrm{num}(P(z))$ and $B$. Then
+\[
+\kappa\,\mathcal L(\tau_z)=\log_pW_z
+\]
+exactly. If moreover $\sum_{k<p}(A+Bk)v_kz^k\equiv0\pmod p$, then
+\[
+4cz\sum_{k<p}(A+Bk)\,s_kz^k\equiv-\frac{\log_pW_z}{p}\pmod p .
+\]
+\end{mainthm}
+
+The extra hypothesis is the reduction modulo $p$ of the congruence $S_p\equiv A\chi(p)p\pmod{p^2}$; it follows from Dwork's theorem that his Frobenius matrix is the Frobenius structure of the $F$-crystal of the family (Lemma~\ref{lem:tatefunc}).
+
+The proof (Corollary~\ref{cor:G1zeight} and Theorem~\ref{thm:G3all}) has three parts. First, an exact identity $C\equiv(1-\eta_p/p)\kappa\mathcal L(\tau_z)$ (Proposition~\ref{prop:fident}), where $\eta_p=\chi_{-3}(p)(\frac{P(z)}p)$ comes from the fact that Frobenius acts on $\tau_z$ through an Atkin--Lehner involution; for the eight series $\eta_p=1$. Second, $\kappa\mathcal L(\tau_z)$ is the crystalline period of an extension $E_z$ of $\Q_p$ by $\Q_p(1)$ of representations of $G_\Q$, cut out of the relative cohomology of a Kuga--Sato threefold; this uses the comparison theorems of $p$-adic Hodge theory (Proposition~\ref{prop:Cholds}). Third, by Kummer theory over $\Q$ such an extension is determined by its local invariants at the primes $\ell\ne p$, which we compute: they vanish away from $6\,\mathrm{den}(z)$, and at $\ell=2,3,5,11$ they are computed from local monodromy (Propositions~\ref{prop:Bsupport}, \ref{prop:Bl511}, \ref{prop:Bl23}).
+
+\begin{corollary}\label{cor:introA}
+Let $z$ and $p$ be as in Theorem~\ref{mthm:ordinary}. If
+\begin{equation}\tag{T}\label{eq:T}
+\chi(p)X_p\equiv\varepsilon_p\cdot4cz\sum_{k<p}(A+Bk)\,s_kz^k\pmod p ,
+\end{equation}
+then Conjecture~\ref{conj:A} holds for the series at $z$ and the prime $p$.
+\end{corollary}
+
+The congruence \eqref{eq:T} relates the truncated series $S_p$ to the truncated companion sum. It was verified at $1147$ of $1147$ pairs (series, prime) across $65$ series, and Theorem~\ref{mthm:digits} proves its analogue for the Frobenius matrix; what is missing is the passage from $\Phi$ to $S_p$ (Hypothesis~\ref{hyp:T}).
+
+\subsubsection*{Further results}
+\begin{itemize}
+\item \emph{Inert primes} (\S\ref{sec:inert}). For the eight series and $p$ inert in $K_z$, the congruence of Theorem~\ref{mthm:ordinary} holds, given the local computation (B) at the primes dividing $6\,\mathrm{den}(z)$ and three inputs from the literature on $F$-crystals and Coleman integration that we state precisely (Theorem~\ref{thm:G3inert}).
+\item \emph{Quadratic $W$} (\S\ref{sec:twisted}). For the five other series of $(10,3,9)$, $W_z$ lies in a real quadratic field $F$, and the same method gives $\kappa\mathcal L(\tau_z)=r_zb_p(W_z)+y_pb_p(\mathfrak u)$ with $\mathfrak u$ a fundamental unit of $F$ (Corollary~\ref{cor:G1ztwist}). The coefficient $y_p$ is a single rational number under a motivic hypothesis, and then its numerator exceeds $10^{285}$ unless it vanishes (Proposition~\ref{prop:unitexp}).
+\item \emph{The other five C-families} (\S\ref{sec:families}). For 6A, L5, L8, $(17,6,72)$ and L9 every step except the identification of the local invariants is proved (Theorem~\ref{thm:G3fam}).
+\item \emph{The $13$ series of $(10,3,9)$ for $1/\pi$} are proved from the modular parametrization (Lemma~\ref{lem:ramrel}).
+\item \emph{The real place} (\S\ref{sec:arch}). For all $34$ series of $(10,3,9)$, L8 and $(17,6,72)$, the signed higher Green function of Gross and Zagier at $(\tau_z,\tau_{\rm pole})$, suitably scaled, equals $\Imk\log W$ to $80$ digits, with the same $W$ as in Conjecture~\ref{conj:A} (Observation~\ref{obs:arch}).
+\end{itemize}
+
+\subsection{What is used from the literature}
+Besides standard facts on modular curves and CM, the proofs use: the Lucas congruences of Malik and Straub \cite{MalS16}; the Atkin--Swinnerton-Dyer congruences for meromorphic forms of Allen, Long and Saad \cite{ALS25}; Coleman's theory of overconvergent forms and Coleman integration \cite{Col96,Bes02}, extended to meromorphic forms with poles at ordinary points as in \cite{Bor26}; the crystalline comparison theorem for smooth proper varieties with a horizontal normal crossings divisor \cite{Fal89,Tsu99,Yam03,NN16,Bei13}; and the Picard--Lefschetz formula \cite{SGA7}. Proposition~\ref{prop:corrected} and Corollary~\ref{cor:outsidecong} use \cite[Theorem~1.13]{Beu}, which requires an assumption that we have verified numerically but not proved for the good families involved. Theorem~\ref{thm:G3inert} uses, in addition, the inputs (I1), (I2), (I4) stated in \S\ref{sec:inert}.
+
+Statements labelled Theorem, Proposition, Lemma or Corollary are proved, under the hypotheses they state. Statements labelled Observation are numerical; each says how it was checked, and the computations are in the accompanying repository \cite{Repo}. Statements labelled Conjecture or Hypothesis are not proved.
+
+\subsection{Organization}
+Section~\ref{sec:conj} fixes notation and states the conjectures. Section~\ref{sec:structure} proves the algebraic relations between the families. Section~\ref{sec:digits} computes Dwork's Frobenius matrix modulo $p^3$ and proves the Lucas-type congruences. Section~\ref{sec:form} studies the form $g$: its levels, poles and Atkin--Lehner signs, the two-term congruences it satisfies, and Theorem~\ref{mthm:wronskian}. Section~\ref{sec:arch} records the archimedean identity. Section~\ref{sec:cycles} relates $g$ to Heegner cycles. Sections~\ref{sec:ordinary}--\ref{sec:inert} treat $(10,3,9)$ at ordinary primes, for quadratic $W$, and at inert primes, and Section~\ref{sec:families} the other five C-families. Section~\ref{sec:openproblems} lists what remains open. Appendix~\ref{app:numerics} collects numerical observations, Appendix~\ref{app:table} lists the $70$ series of Conjecture~\ref{conj:B}, and Appendix~\ref{app:repro} describes the computations.

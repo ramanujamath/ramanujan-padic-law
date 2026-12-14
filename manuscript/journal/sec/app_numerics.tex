@@ -1,0 +1,43 @@
+\section{Numerical observations}\label{app:numerics}
+This appendix records numerical facts that are used as evidence in the text but are not proved. All computations are exact modular arithmetic unless stated otherwise; the scripts are cited at each place.
+
+
+\begin{observation}[the four series sit at Apéry points shared with other series]\label{obs:fourpoints}
+By Theorem~\ref{thm:pullbacks}, a series of 6A at $z$ lies over the Apéry point $w$ with $w/(1-w)^2=z$, and a series of $(10,3,9)$ over the point with $w/(1+w)^2=z$. Three of the four series share their Apéry point with another series:
+\begin{itemize}
+\item 6A at $-1/1123600$ and $(10,3,9)$ at $-1/1123596$ both lie over the roots of $w^2+1123598w+1=0$. Its discriminant is $1123596\cdot1123600=4\cdot1060^2\cdot69^2\cdot59$, so $w\in\Q(\sqrt{59})$.
+\item 6A at $-1/2704$ lies over $w=-(2\pm\sqrt3)^6$, the roots of $w^2+2702w+1=0$, and so does $(10,3,9)$ at $-1/2700$, which has a validated $p^4$ fit with rational $W$, two finite dilogarithms and $c=114$.
+\end{itemize}
+So two of the four failures are paired, and a third is paired with a success. In the pair $-1/2704$, $-1/2700$ the Apéry point is the same while the CM field changes from $\Q(\sqrt{-3})$ to $\Q(i)$ and $k$ from $\Q$ to $\Q(i)$. This suggests that the missing fits need $S$-units of the field of $w$, or of the compositum with $k$, rather than a different mechanism. Allowing in addition the $S$-units of $\Q(\sqrt3)$ for 6A at $-1/2704$, of $\Q(\sqrt{59})$, $\Q(\sqrt{177})$, $\Q(\sqrt{-59})$ for 6A at $-1/1123600$, of $\Q(\sqrt{59})$, $\Q(i)$, $\Q(\sqrt{-59})$ for $(10,3,9)$ at $-1/1123596$, and of $\Q(\sqrt{-3})$, $\Q(\sqrt{-267})$ for Leg$(54,21,729)$ at $1/27000108$ does not produce a fit: $0$ of $354$, $266$ and $256$, and $1$ of $148$ held-out primes (\texttt{data/anomalous/outside/fit\_p3\_four\_*.json}). So the extra fields alone do not supply the missing terms. Further negative results: adding the dilogarithms of $w_0/(w_0-1)=(2+\sqrt3)^3/52$ and its conjugate (and of the corresponding elements $(530\pm69\sqrt{59})/1060$ for the $\Q(\sqrt{59})$ pair), allowing primes up to $100$ in $S$ (the denominators of the last three series contain $53$, $59$ and $53\cdot89$), first-order corrections twisted by the characters of the genus field, and $L(3-p,\chi)$ for the odd genus characters of conductor $228$ and $708$, plain or twisted by $(\frac3p)$, $(\frac{59}p)$, $(\frac{177}p)$: no fit for any of the four series (\texttt{data/anomalous/outside/fit\_p3\_*.json}).
+\end{observation}
+
+\begin{observation}[the good side at the shared Apéry point]\label{obs:aperyp4}
+Let $w_0=-(2+\sqrt3)^6$, a root of $w^2+2702w+1=0$, and let $g_n$ be Apéry's numbers. By Theorem~\ref{thm:pullbacks} the series of 6A at $-1/2704$ and of $(10,3,9)$ at $-1/2700$ become $(\alpha+\beta\theta_w)F_{\rm Ap}$ at $w_0$, with $\alpha,\beta\in\Q(\sqrt3)$:
+\[
+\alpha=Q(w_0)\Bigl(A\mp\frac{Bw_0}{Q(-w_0)}\Bigr),\qquad\beta=\frac{B\,Q(w_0)^2}{Q(-w_0)},\qquad Q(w)=1\mp w,
+\]
+where the upper sign is 6A; concretely $\alpha_{\rm 6A}=-1008592-582374\sqrt3$ and $\alpha_{(10,3,9)}=2326050+1342800\sqrt3$. For primes $p$ with $(\frac3p)=1$ and either embedding of $\sqrt3$ in $\Z_p$, the truncation $T_p=\sum_{n<p}(\alpha+\beta n)g_nw_0^n$ satisfies
+\[
+T_p\equiv\alpha\Bigl(\chi(p)\,p-\frac{872+506\sqrt3}{1931}\,p^3\bigl(56\,L(3-p,\chi_{-4})-57\sqrt3\,L(3-p,\chi_{-3})\bigr)\Bigr)\pmod{p^4}
+\]
+for both series, with the same constant. Here $\chi(p)=\chi_{-3}(p)=\chi_{-4}(p)$ at these primes, and $1931=-N(436+253\sqrt3)$; at $p=1931$ the identity holds in the form $T_p\equiv\alpha\chi(p)p+p^3\gamma(\dots)$ with $\gamma_{\rm 6A}=913276+527280\sqrt3$, $\gamma_{(10,3,9)}=-2106000-1215900\sqrt3$. The constants were found on $30$ primes and checked at all $142$ such primes below $2000$ other than $1931$, both embeddings: $284$ of $284$ for each series (\repofile{scripts/apery_point_p4.py}, \repofile{data/anomalous/outside/apery_point_p4.json}).
+
+The same holds at the second shared Apéry point. Let $w_0=-561799+73140\sqrt{59}$, a root of $w^2+1123598w+1=0$; by Theorem~\ref{thm:pullbacks} the series of 6A at $-1/1123600$ and of $(10,3,9)$ at $-1/1123596$ become $(\alpha+\beta\theta_w)F_{\rm Ap}$ at $w_0$ with $\alpha,\beta\in\Q(\sqrt{59})$ given by the same formulas, $\alpha_{\rm 6A}=-108268972400+14095421550\sqrt{59}$ and $\alpha_{(10,3,9)}=18793828494-2446747728\sqrt{59}$. For primes $p$ with $(\frac{59}p)=1$, $p\ne5,23,53,32719$, and either embedding,
+\[
+T_p\equiv\alpha\Bigl(\chi(p)\,p+\frac{-119224+15522\sqrt{59}}{490785}\,p^3\bigl(312\,L(3-p,\chi_{-4})+59\sqrt{59}\,L(3-p,\chi_{-59})\bigr)\Bigr)\pmod{p^4}
+\]
+for both series, where $\chi(p)=\chi_{-4}(p)=\chi_{-59}(p)$ and $490785=3\cdot5\cdot32719$. The constants were found by lattice reduction on $25$ primes and checked at all $141$ such primes below $2000$, both embeddings: $282$ of $282$ for each series (same script).
+
+For Leg$(54,21,729)$ at $1/27000108$ (the fourth series, $87659+1500000n$, $D=-267$) the good side is rational. By Proposition~\ref{prop:legpull}(1), with $x=-w/(1-108w)$ and $Q=1-108w$, one has $\theta_x=Q\theta_w$ and $(A+B\theta_x)F_{\rm Leg54}=\sqrt Q\bigl((A-54Bw)+BQ\,\theta_w\bigr)G_3$; at $x=1/27000108$ this gives $w=-1/300^3$, $\sqrt Q=53\sqrt{89}/500$, $A-54Bw=87662$ and $BQ=1500006$. For all primes $p<2000$ not dividing $2\cdot3\cdot5\cdot53\cdot89\cdot827\cdot43831\cdot250001$,
+\[
+\sum_{n<p}(87662+1500006\,n)\binom{2n}n\frac{(3n)!}{n!^3}\Bigl(\frac{-1}{300^3}\Bigr)^n\equiv87662\Bigl(\chi_{-3}(p)\,p+\frac{39}{41350}\,p^3L(3-p,\chi_{-3})\Bigr)\pmod{p^4},
+\]
+$297$ of $297$ primes (\repofile{scripts/leg54_good_side_p4.py}); here $41350=2\cdot5^2\cdot827$. The sign is $\chi_{-3}(p)$, not $\chi_{-267}(p)=\chi_{-3}(p)\chi_{89}(p)$: the factor $\chi_{89}(p)$ comes from $\sqrt Q$, which lies in $\Q_p$ only when $(\frac{89}p)=1$. The unit of the $p^2$ term of this series (Conjecture~\ref{conj:A}), $500-53\sqrt{89}$ of norm $-1$, is $500(1-\sqrt Q)$, so the anomaly is produced by the multiplier $\sqrt Q$.
+
+So in the good coordinate there is no anomaly at $p^2$, and at each point the $p^3$ term is a single $L$-combination, the same for both series. This is the analogue at a quadratic point of the law $c\,p^3L(3-p,\chi)$ of \cite{Jha}, with the two odd characters of $\Q(\sqrt{-3},i)$, respectively $\Q(\sqrt{-59},i)$, in place of one; in both cases the second character is $\chi_{-4}\chi_m$ for the real field $\Q(\sqrt m)$ of the point, and its coefficient carries a factor $\sqrt m$. Consequently, at split primes,
+\[
+\frac{S_p}{A}\equiv\frac{T_p}{\alpha}+\frac{\Delta_p}{A}\pmod{p^4},
+\]
+where $\Delta_p$ is the defect of truncating in $x$ rather than in $w$, and the two series differ only through their defects. For $(10,3,9)$ at $-1/2700$ the validated fit of Conjecture~\ref{conj:B} contains $114\,L(3-p,\chi_{-3})$ and no $L(3-p,\chi_{-4})$, so the defect $\Delta_p$ itself carries $L$-values (it must cancel the irrational part of the $L$-combination above). The anomaly modulo $p^4$ is therefore not separated from the $L$-values by this decomposition; a closed form of $\Delta_p$ modulo $p^4$ would settle the $p^3$ term for both series at once.
+\end{observation}
+

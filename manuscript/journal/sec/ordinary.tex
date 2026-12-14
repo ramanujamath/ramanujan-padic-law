@@ -1,0 +1,516 @@
+\section{\texorpdfstring{The family $(10,3,9)$ at ordinary primes}{The family (10,3,9) at ordinary primes}}\label{sec:ordinary}
+This section proves that the depleted Eichler integral of \S\ref{sec:form} at the CM point $\tau_z$ is $\log_pW_z$, for the eight series of $(10,3,9)$ with rational $W_z$ and every ordinary prime (Corollary~\ref{cor:G1zeight}), and deduces the congruence $C\equiv\eta_pT_0\pmod p$ (Theorem~\ref{thm:G3all}). Unlike Theorem~\ref{thm:P3cond}, the argument needs no Frobenius-fixed hypothesis, no restriction on $p$ modulo $3$ or on the class number, and no $p$-adic heights.
+
+\emph{Setting.} $(a,b,c)=(10,3,9)$, $g=2F\theta_qx$, $\chi=\chi_{-3}(p)$. Let $z\in\Q$ be the parameter of a series, $\tau_z$ the corresponding CM point of $X_0(6)$, and $\kappa=2cBz/\sqrt{P(z)}$, the factor in the definition of $C$. Let $p\ge5$ be prime to the numerators and denominators of $z$, $P(z)$ and $B$, and \emph{ordinary} for $\tau_z$, i.e.\ split in $K_z$. Then $\tau_z$ has a canonical lift and lies in a residue disc of the ordinary locus that contains no pole of $g$ (the poles are the points where $x=\infty$). Write $\mathcal W$ for the wide open obtained from the ordinary locus of $X_0(6)$ by removing the residue discs of the poles that are ordinary (none if $p\equiv2\pmod3$).
+
+\begin{proposition}[normalization of $\mathcal L$]\label{prop:Lnorm}
+Let $p\ge5$ (either residue modulo $3$).
+\begin{itemize}
+\item[(a)] $h:=\theta^{-3}(g-\chi pVg)$ exists as an overconvergent $p$-adic modular form of weight $-2$ on $\mathcal W$, with $q$-expansion $\sum_n(g_n-\chi pg_{n/p})n^{-3}q^n$.
+\item[(b)] $g$ has a unique Coleman primitive $\mathcal F$ on $\mathcal W$ (a Coleman section of weight $-2$ with $\theta^3\mathcal F=g$). It satisfies $\mathcal F-\frac{\chi}{p^2}V\mathcal F=h$, and its $q$-expansion at $\infty$ is $\sum_{n\ge1}g_nn^{-3}q^n$.
+\item[(c)] Consequently $\mathcal L:=\theta\mathcal F$ has $q$-expansion $\sum_{n\ge1}g_nn^{-2}q^n$, with no constant term, and $\mathcal L\circ W_Q=\varepsilon_Q\mathcal L$ for $Q=2,3,6$.
+\end{itemize}
+\end{proposition}
+\begin{proof}
+(a) By Lemma~\ref{lem:ALSbook}, $F[g]=\chi p^2[g]$ in $H^1(X,\Omega^\bullet_u)$, and $F=p^3V$ on classes, so $V[g]=\frac{\chi}{p}[g]$ and $[g-\chi pVg]=0$. Restriction to $\mathcal W$ is compatible with $F$, so the class of $g-\chi pVg$ in $H^1_{\rm rig}(\mathcal W,\mathrm{Sym}^2)$ vanishes. Coleman's criterion \cite{Col96} for the image of $\theta^{k-1}$, extended to meromorphic forms as in (P1), gives $h$. Its $q$-expansion is forced by $\theta^3$.
+
+(b) Coleman primitives of $g$ exist and are unique up to global horizontal sections of $\mathrm{Sym}^2$ over $\mathcal W$ \cite{Bes04}; there are none, since the monodromy of $\mathrm{Sym}^2$ is irreducible. So $\mathcal F$ is unique. Since $\theta^3V=p^3V\theta^3$,
+\[
+\theta^3\Bigl(\mathcal F-\frac{\chi}{p^2}V\mathcal F\Bigr)=g-\chi pVg=\theta^3h ,
+\]
+so $\mathcal F-\frac\chi{p^2}V\mathcal F-h$ is a global horizontal Coleman section, hence $0$. On the residue disc of $\infty$ (which contains the cusp; we use the canonical extension, so no $\log q$ occurs) put $\mathcal F_q=\sum_{n\ge1}g_nn^{-3}q^n$. Coefficientwise $\mathcal F_q-\frac\chi{p^2}V\mathcal F_q=\sum_n(g_n-\chi pg_{n/p})n^{-3}q^n=h$. So $D=\mathcal F-\mathcal F_q$ satisfies $\theta^3D=0$ on the disc and $D=\frac\chi{p^2}VD$. A weight $-2$ section on the disc killed by $\theta^3$ is a constant $d_0$ (each $q^n$, $n\ge1$, is multiplied by $n^3\ne0$), and $Vd_0=d_0$. So $d_0=\frac{\chi}{p^2}d_0$, i.e.\ $d_0=0$.
+
+(c) The first claim is (b) with $\theta$ applied. For the second, $W_Q^*\mathcal F$ is a Coleman primitive of $W_Q^*g=\varepsilon_Qg$, so equals $\varepsilon_Q\mathcal F$ by uniqueness.
+\end{proof}
+So the normalization of $\mathcal L$ by its $q$-expansion, previously assumed, is a theorem, and it holds at primes of both residues modulo $3$. The four exact leading-digit matches after Theorem~\ref{thm:R3} are now consequences rather than evidence for it.
+
+\begin{lemma}[Frobenius acts through an Atkin--Lehner involution]\label{lem:ALfrob}
+Let $s=2(\theta_qx)^2/(xg)$. Then $s^2=P(x)$, $s$ is a rational function on $X_0(6)$, and $s\circ W_Q=\varepsilon_Qs$. Let $\varphi$ be the canonical-lift Frobenius on the ordinary locus. Then $\varphi(\tau_z)=W\tau_z$ for a unique $W\in\{1,W_2,W_3,W_6\}$, and
+\[
+\varepsilon_p:=\varepsilon_W=\Bigl(\frac{P(z)}{p}\Bigr),\qquad \eta_p:=\chi_{-3}(p)\,\varepsilon_p .
+\]
+\end{lemma}
+\begin{proof}
+Since $\theta_qx=xF\sqrt{P(x)}$ and $g=2F\theta_qx$, $s=\sqrt{P(x)}$ as $q$-series. It is a quotient of two weight-four forms on $\Gamma_0(6)$ with rational $q$-expansions, hence in $\Q(X_0(6))$. As $x\circ W_Q=x$, $(\theta_qx)|_2W_Q=\theta_qx$, so $s|W_Q=\varepsilon_Q^{-1}s=\varepsilon_Qs$. The map $t\mapsto x$ has degree $4$ and its fibres are the orbits of the Atkin--Lehner group, which acts simply transitively on a generic fibre. On a CM point with $p$ split in $K_z$, $\varphi(\tau_z)=E_z/E_z[\mathfrak p]$ for the prime $\mathfrak p\mid p$ that is the kernel of the reduction of Frobenius, and by CM theory this is $\sigma(\tau_z)$ with $\sigma$ the Artin symbol of $\mathfrak p^{\pm1}$ in the ring class field. As $x(\tau_z)=z\in\Q$, $\sigma(\tau_z)$ is in the same fibre, so equals $W\tau_z$ for some $W$. (The sign of the exponent does not matter, since the group has exponent $2$.) This $W$ is unique, because the stabilizer of $\tau_z$ is trivial: if $W'\tau_z=\tau_z$ then $s(\tau_z)=\varepsilon_{W'}s(\tau_z)$ with $s(\tau_z)^2=P(z)\ne0$, so $\varepsilon_{W'}=1$ and $W'\in\{1,W_3\}$, and the fixed points of $W_3:t\mapsto1/(9t)$ are the poles $t=\pm\frac13$, where $x=\infty$. This holds at every $z$, including $1/54$ and $-1/12$, where $E_{\tau_z}$ has $j=0$ or $1728$. Finally $s(W\tau_z)=\varepsilon_Ws(\tau_z)$, and $s(\sigma\tau_z)=\sigma(s(\tau_z))=\sigma(\sqrt{P(z)})=(\frac{P(z)}p)\sqrt{P(z)}$, since $\mathfrak p$ has residue degree one and $\sigma$ restricts to $\mathrm{Frob}_p$ on $\Q(\sqrt{P(z)})$.
+\end{proof}
+When $-3P(z)$ and $D_z$ agree modulo squares, $\eta_p=\chi_{D_z}(p)=1$ at every ordinary $p$. This holds for $8$ of the $13$ series of $(10,3,9)$, among them both class-number-four points:
+\[
+\begin{array}{lcccccccc}
+z&1/54&1/100&-1/12&1/324&-1/108&-1/2700&-1/24300&1/39204\\\hline
+D_z&-3&-8&-4&-120&-84&-228&-372&-408
+\end{array}
+\]
+It fails for $-1/45$ ($D_z=-15$, $P(z)$ a square, so $\eta_p=\chi_{-3}(p)$) and $-1/396$ ($D_z=-132$, $\eta_p=\chi_{-4}(p)$). For $1/900$, $1/10404$ and $-1/1123596$, Observation~\ref{obs:G1zhigh}(c) gives $D_z=-168,-312,-708$; there $\eta_p=(\frac6p),(\frac2p),(\frac{177}p)$ at ordinary $p$, which is $-1$ at about half of them.
+
+\begin{proposition}[an exact identity]\label{prop:fident}
+With $h$ as in Proposition~\ref{prop:Lnorm} and $f=\theta\Psi^\flat=\sum_{p\nmid n}g_nn^{-2}q^n$,
+\[
+f=\theta h-p\,V(\theta Uh),\qquad \theta h=\mathcal L-\frac{\chi}{p}V\mathcal L .
+\]
+$\theta h$ and $\theta Uh$ have $p$-integral $q$-expansions, and
+\[
+C\equiv\kappa\,(\theta h)(\tau_z)=\Bigl(1-\frac{\eta_p}{p}\Bigr)\kappa\mathcal L(\tau_z)\pmod p .
+\]
+\end{proposition}
+\begin{proof}
+$\theta h=\sum(g_n-\chi pg_{n/p})n^{-2}q^n$ and $pV\theta Uh=\sum_m(g_{pm}-\chi pg_m)(pm)^{-2}q^{pm}$; their difference has coefficient $g_n/n^2$ at $p\nmid n$ and $0$ at $p\mid n$. The second identity is $\theta^{-2}V=p^{-2}V\theta^{-2}$ applied to $\theta h=\theta^{-2}(g-\chi pVg)$, with Proposition~\ref{prop:Lnorm}. Integrality: by Proposition~\ref{prop:asd}, $v_p(g_{m'p^s}-\chi pg_{m'p^{s-1}})\ge3s$, which is at least $2s$ (for $\theta h$) and at least $2s+1$ (for $\theta Uh$, whose coefficient is $(g_{pm}-\chi pg_m)/(p^3m^2)$). Both are then $p$-adic modular functions of weight zero on $\mathcal W$ with integral $q$-expansions, and by the $q$-expansion principle \cite{Katz76} their values at the ordinary points $\tau_z$ and $\varphi(\tau_z)$, which lie outside the pole discs, are integral over $\Z_p$; see Remark~\ref{rem:classfour} for the field in which they lie. Evaluating $f=\theta h-pV(\theta Uh)$ at $\tau_z$ gives $C=\kappa(\theta h)(\tau_z)-p\kappa(\theta Uh)(\varphi\tau_z)\equiv\kappa(\theta h)(\tau_z)\pmod p$, since both terms lie in $\Z_p$ by that remark. Finally $(V\mathcal L)(\tau_z)=\mathcal L(\varphi\tau_z)=\mathcal L(W\tau_z)=\varepsilon_p\mathcal L(\tau_z)$ by Lemma~\ref{lem:ALfrob} and Proposition~\ref{prop:Lnorm}(c).
+\end{proof}
+
+\begin{remark}[points that are not Frobenius-fixed; class number four]\label{rem:classfour}
+Neither Proposition~\ref{prop:fident} nor Theorem~\ref{thm:G3all} below asks $\tau_z$ to be fixed by $\varphi$, so the unfolding argument behind Theorem~\ref{thm:P3cond}, which does, is not needed. What changes when $\tau_z$ is not Frobenius-fixed is only the field of values. For $p$ split in $K_z$, $\tau_z$ is defined over the completion of the ring class field at a prime above $\mathfrak p$, which is unramified over $\Q_p$ of degree the order of $\mathfrak p$ in the class group; for the class-number-four points $1/324$ and $-1/108$ the class group is $(\Z/2)^2$, so this degree is $1$ or $2$, and $\tau_z$, $\varphi(\tau_z)$ are defined over $W(\F_{p^2})$. The values of $\theta h$, $\theta Uh$ and $\mathcal L$ there need not lie in $\Q_p$, and neither need $s(\tau_z)=\sqrt{P(z)}$, which is a unit as $p\nmid P(z)$. But the quotients $\theta h/s$, $\theta Uh/s$ and $\mathcal L/s$ have the same Atkin--Lehner signs in numerator and denominator ($U$ commutes with $W_Q$ for $p\nmid Q$, and Proposition~\ref{prop:Lnorm}(c)), so they are invariant under the Atkin--Lehner group. On the ordinary locus they are therefore rigid functions of $x$ over $\Q_p$, and their values at $x=z\in\Q$ lie in $\Q_p$, integral by the $q$-expansion principle. With $\kappa=2cBz/s(\tau_z)$,
+\[
+\kappa(\theta h)(\tau_z)=2cBz\,\tfrac{\theta h}{s}(z),\qquad \kappa\mathcal L(\tau_z)=2cBz\,\tfrac{\mathcal L}{s}(z),\qquad \kappa(\theta Uh)(\varphi\tau_z)=2cBz\,\varepsilon_p\,\tfrac{\theta Uh}{s}(z),
+\]
+using $s(W\tau_z)=\varepsilon_Ws(\tau_z)$ in the last one. So all three lie in $\Z_p$ (the second in $p\Z_p$, as in the proof of Theorem~\ref{thm:G3all}), whatever the residue degree of $\tau_z$. This is the form in which Observation~\ref{obs:G1zhigh} computes them. At $1/324$ and $-1/108$ the mod-$p$ data are consistent with (G3) (Section~\ref{sec:numerics}); by this remark Theorem~\ref{thm:G3all} applies to them as stated.
+\end{remark}
+
+\begin{hypothesis}[(G1$_z$)]\label{hyp:G1z}
+$\kappa\,\mathcal L(\tau_z)\equiv\log_pW_z\pmod{p^2}$, with $\mathcal L$ normalized as in Proposition~\ref{prop:Lnorm} and $W_z$ the rational number of Conjecture~A at $z$.
+\end{hypothesis}
+This is what Hypothesis~(G1) of \S\ref{subsec:P3proof}, Lemma~\ref{lem:AJ} and Lemma~\ref{lem:awayp} give at the single point $z$ when the additive constant in (G1) is zero: $\kappa\mathcal L(\tau_z)=h_p(\Delta^\varepsilon_z,\Delta_w)=\log_pW_z$. Proposition~\ref{prop:Lnorm} removes the ambiguity on the side of $\mathcal L$. What remains is the identification of Nekov\'a\v{r}'s local height with the Coleman primitive. We know no reference that proves it in weight four for these cycles: Besser \cite{Bes04,Bes05} treats $k=0$, and \cite[\S8]{Shn16} concerns the vanishing of local heights at $p$ for other cycles, not a Coleman-integral formula. So the height route leaves (G1$_z$) open. On the route below, which avoids heights, (G1$_z$) is proved for the eight series with rational $W_z$ (Corollary~\ref{cor:G1zeight}): (A) by Theorem~\ref{thm:Afromcomp} and Proposition~\ref{prop:Cholds}, and (B) by Proposition~\ref{prop:Bsupport} away from $6\,\mathrm{den}(z)$ and Propositions~\ref{prop:Bl511} and~\ref{prop:Bl23} at $\ell=2,3,5,11$, with $\lambda_\tau$ from Lemma~\ref{lem:lamexact}. For the five series with quadratic $W_z$ the same route proves the twisted (A), (B) and (C), and reduces the twisted (G1$_z$) to the vanishing of one coordinate $y_p$ along the unit line of the Selmer group (Corollary~\ref{cor:G1ztwist}); under Hypothesis~(Mot$_z$) this is one rational number for all $p$ (Proposition~\ref{prop:unitexp}). For those series, and for the other families, (G1$_z$) stays a hypothesis, which is why we keep the definition.
+
+\subsection{Kummer theory} In the chain above, Nekov\'a\v{r}'s heights serve one purpose: to turn the vanishing of Lemma~\ref{lem:AJ} into $h_p=-\sum_{\ell\ne p}h_\ell$. Over $\Q$ this step can be done with Kummer theory alone. Done that way, it also forces the additive constant in (G1) to be $0$.
+
+\begin{lemma}[Kummer classes over $\Q$ are determined away from $p$]\label{lem:kummerQ}
+Let $S$ be a finite set of primes containing $p$, and let $0\to\Q_p(1)\to E\to\Q_p\to0$ be an extension of continuous $\Q_p$-representations of $G_{\Q,S}$ that is crystalline at $p$. For $\ell\in S\smallsetminus\{p\}$ let $e_\ell\in\Q_p$ be the image of the class of $E|_{G_{\Q_\ell}}$ under $H^1(\Q_\ell,\Q_p(1))=\Q_\ell^\times\hat\otimes\Q_p\xrightarrow{\mathrm{ord}_\ell}\Q_p$. Then $[E]$ is the Kummer class of $\beta=\prod_{\ell\ne p}\ell^{e_\ell}\in\Z[1/S]^\times\otimes\Q_p$, and the crystalline period of $E|_{G_{\Q_p}}$, i.e.\ its image under the Bloch--Kato logarithm $H^1_f(\Q_p,\Q_p(1))=\Z_p^\times\hat\otimes\Q_p\to\Q_p$, is $\sum_{\ell\ne p}e_\ell\log_p\ell$. If every $e_\ell$ is rational, this is $\log_p\beta$ with $\beta\in\Q^\times$.
+\end{lemma}
+\begin{proof}
+Kummer theory gives $\Z[1/S]^\times/p^n\hookrightarrow H^1(G_{\Q,S},\mu_{p^n})$ with cokernel $\mathrm{Pic}(\Z[1/S])[p^n]=0$. Passing to the limit and inverting $p$, $H^1(G_{\Q,S},\Q_p(1))=\Z[1/S]^\times\otimes\Q_p=\bigoplus_{\ell\in S}\Q_p\,\delta(\ell)$, because $\Z^\times=\{\pm1\}$ is torsion. Write $[E]=\sum_{\ell\in S}b_\ell\,\delta(\ell)$. Restricted to $G_{\Q_\ell}$ with $\ell\ne p$, $\delta(\ell')$ has valuation $\mathrm{ord}_\ell\ell'$, so $b_\ell=e_\ell$. At $p$, $H^1_f(\Q_p,\Q_p(1))$ is the image of $\Z_p^\times\hat\otimes\Q_p$ \cite[Ex.~3.9]{BK90}. It contains $\delta(\ell)$ for $\ell\ne p$ but not $\delta(p)$, so crystallinity forces $b_p=0$. Finally the Bloch--Kato logarithm of $\delta(u)$, $u\in\Z_p^\times$, is $\log_pu$.
+\end{proof}
+
+\begin{proposition}[(G1$_z$) without heights]\label{prop:G1zkummer}
+Let $z$ be one of the eight series with rational $W_z$, and $p$ an ordinary prime as in the setting. Assume:
+\begin{itemize}
+\item[(A)] the specialization at $\tau_z$ of the extension $\mathcal E$ of Proposition~\ref{prop:G1}, projected to the Tate component and summed over the Atkin--Lehner orbit of $\tau_z$ with the signs $\varepsilon$, is $D_{\rm cris}$ of the restriction to $G_{\Q_p}$ of an extension $E_z$ of $\Q_p$ by the untwisted $\Q_p(1)$ of $G_{\Q,S}$-representations, crystalline at $p$, whose crystalline period is $\rho_z\kappa\mathcal L(\tau_z)$ for some $\rho_z\in\Q^\times$ independent of $p$;
+\item[(B)] for $\ell\ne p$ the valuation $e_\ell$ of $E_z|_{G_{\Q_\ell}}$ is $-\rho_z\,i_\ell(z)$, where $i_\ell(z)$ is the rational local intersection number of Lemma~\ref{lem:awayp} (For $\ell\nmid6\,\mathrm{den}(z)$ this is proved in Proposition~\ref{prop:Bsupport}, with $i_\ell(z)=0$.)
+\end{itemize}
+Then $\kappa\mathcal L(\tau_z)=\log_pW_z$ exactly, with $W_z=\prod_\ell\ell^{-i_\ell(z)}$. In particular (G1$_z$) holds, and the additive constant is $0$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:kummerQ} applied to $E_z$, $\rho_z\kappa\mathcal L(\tau_z)=-\rho_z\sum_{\ell}i_\ell(z)\log_p\ell$. Divide by $\rho_z$.
+\end{proof}
+Assumption (B) is Lemma~\ref{lem:awayp} in Galois-cohomological form. The constant $\rho_z$ cancels (Remark~\ref{rem:rhocancels}). Step 5 of Proposition~\ref{prop:G1}, Nekov\'a\v{r}'s local height at $p$, Lemma~\ref{lem:AJ} and a weight-four version of \cite{Bes04} are not used. We now show that (A) follows from the comparison theorem of $p$-adic Hodge theory, applied to one relative cohomology group with good reduction at $p$, together with three statements proved below: the Galois character of the Tate components (Lemma~\ref{lem:tatechar}), the Frobenius-equivariant lift (Lemma~\ref{lem:froblift}) and the Hodge lift (Lemma~\ref{lem:hodgelift}).
+
+\emph{Set-up.} Let $X=X_0(6)$, let $V=\mathrm{Sym}^2R^1\pi_*$ for the universal elliptic curve, realized on the fine-level cover $X'$ and descended with the integral projector $e_{G'}$ as in Lemma~\ref{lem:ALSbook}(a), and let $j_*V$ be its middle extension across the cusps. Let $u=\{u_+,u_-\}$ be the poles of $g$ ($t=\pm\frac13$), $U=X\smallsetminus u$, and $Z_z=x^{-1}(z)$. For $p$ as in the setting, $Z_z$ consists of four points permuted simply transitively by the Atkin--Lehner group: an Atkin--Lehner element with a fixed point fixes $s$ up to sign, so its fixed points lie over $x=\infty$ or $P(x)=0$ (Lemma~\ref{lem:ALfrob}). The reductions modulo $p$ of $Z_z$, of $u_\pm$ and of the cusps are pairwise distinct, as in Proposition~\ref{prop:G1}. Put
+\[
+M_z=e_\varepsilon H^1(U,Z_z;j_*V),
+\]
+relative cohomology, in each realization: algebraic de Rham over $\Q$, $p$-adic \'etale as a $G_\Q$-module, and rigid over $\Q_p$ with its Frobenius $\Phi$. Up to the integral projectors $e_\varepsilon e_{G'}$ and Scholl's projector, $M_z$ is $H^3$ of the Kuga--Sato threefold over $U$ relative to its fibre over $Z_z$; this is the realization of the Brown--Fonseca motive \cite{BF25}. It sits in an exact sequence
+\[
+0\to e_\varepsilon\Bigl(\bigoplus_{\tau\in Z_z}V_\tau\Bigr)\to M_z\to e_\varepsilon H^1(U,j_*V)\to0 .\tag{$*$}
+\]
+It is exact on the left because $H^0(U,j_*V)=0$ (Step 2 of Proposition~\ref{prop:G1}). By the Gysin sequence, Lemma~\ref{lem:green}(ii) ($H^1(X,j_*V)^\varepsilon=0$) and $H^2(X,j_*V)=0$, the quotient is $e_\varepsilon\bigoplus_\pm V_{u_\pm}(-1)$, which is the Tate line of $V_{u_+}(-1)$ (proof of Proposition~\ref{prop:asd}). In de Rham cohomology it is spanned by $[g]$. So Lemma~\ref{lem:green}(ii) now does the job that Lemma~\ref{lem:AJ} did for heights.
+
+For a CM point $\tau$ with $\mathrm{End}(E_\tau)$ the order of conductor $f_\tau$ in $K$, let $\alpha_\tau=f_\tau\sqrt{d_K}\in\mathrm{End}(E_\tau)$, normalized by its action on invariant differentials, for a fixed $\sqrt{d_K}\in\overline\Q$. It has trace $0$, so under $\mathrm{End}(H^1(E_\tau))=\mathrm{Sym}^2H^1(E_\tau)(1)\oplus\Q_p$ it gives a vector $t_\tau\in V_\tau(1)$. This vector spans the Tate line $L_1L_2$, where $L_1=\mathrm{Fil}^1$ and $L_2$ are the two $K$-eigenlines of $H^1(E_\tau)$. In de Rham terms $t_\tau$ is $\pm2\sqrt{D_\tau}\,\omega\eta$ with $\langle\omega,\eta\rangle=1$, which does not depend on the choice of $\omega\in L_1$.
+
+\begin{lemma}[the Galois character of the Tate components]\label{lem:tatechar}
+Put $v_z=e_\varepsilon t_{\tau_z}$ and $v_u=e_\varepsilon t_{u_+}$. Both are nonzero, and for $\sigma\in G_\Q$
+\[
+\sigma v_z=\chi_{D_z}(\sigma)\,\chi_{P(z)}(\sigma)\,v_z,\qquad\sigma v_u=\chi_{-3}(\sigma)\,v_u ,
+\]
+where $\chi_d$ is the character of $\Q(\sqrt d)$. Consequently, pushing $(*)$ out along the $G_\Q$-equivariant projection onto $\Q_pv_z(-1)$ (along the $K$-eigenlines $L_1^2\oplus L_2^2$ at each point) and twisting by the inverse of the quotient $\Q_pv_u(-2)$ gives an extension of continuous $G_\Q$-modules
+\[
+0\to\Q_p(1)\otimes\chi_m\to E_z\to\Q_p\to0,\qquad m=-3D_zP(z).
+\]
+For the eight series with rational $W_z$, $-3P(z)$ and $D_z$ agree modulo squares, so $\chi_m=1$ and $E_z$ is an extension of $\Q_p$ by the untwisted $\Q_p(1)$.
+\end{lemma}
+\begin{proof}
+Let $\sigma\in G_\Q$. Conjugation by $\sigma$ carries $(E_\tau,\alpha_\tau)$ to $(E_{\sigma\tau},\chi_K(\sigma)\alpha_{\sigma\tau})$, since $\sigma(\sqrt{d_K})=\chi_K(\sigma)\sqrt{d_K}$ and conjugate curves have the same endomorphism ring. So $\sigma t_\tau=\chi_K(\sigma)t_{\sigma\tau}$. The Atkin--Lehner operators are defined over $\Q$ and commute with $\sigma$, and $e_\varepsilon W=\varepsilon_We_\varepsilon$. If $\pi:E_\tau\to E_{\tau'}$ is an isogeny between curves with the same endomorphism ring, then $\pi\alpha_\tau=\alpha_{\tau'}\pi$, and $W_Q=Q^{-1}\pi_Q^*$ on $\mathrm{Sym}^2H^1(1)$ is conjugation by $\pi_Q^*$ on trace-zero endomorphisms; hence $W_Q t_{\tau'}=t_\tau$ when $\tau'=W_Q\tau$ and the conductors agree. Now $x(\sigma\tau_z)=z$, so $\sigma\tau_z=W_\sigma\tau_z$ for a unique $W_\sigma$, and $\sigma\tau_z$ has the conductor of $\tau_z$. As in the proof of Lemma~\ref{lem:ALfrob}, $\varepsilon_{W_\sigma}s(\tau_z)=s(\sigma\tau_z)=\sigma(s(\tau_z))=\chi_{P(z)}(\sigma)s(\tau_z)$, and $s(\tau_z)=\pm\sqrt{P(z)}\neq0$. Therefore
+\[
+\sigma v_z=e_\varepsilon\,\sigma t_{\tau_z}=\chi_K(\sigma)\,e_\varepsilon t_{W_\sigma\tau_z}=\chi_K(\sigma)\,e_\varepsilon W_\sigma t_{\tau_z}=\chi_K(\sigma)\varepsilon_{W_\sigma}v_z=\chi_{D_z}(\sigma)\chi_{P(z)}(\sigma)v_z .
+\]
+$v_z\ne0$ because its four components sit at four distinct points. The point $u_+$ is rational and $E_{u_+}$ has CM by $\Q(\sqrt{-3})$, so $\sigma t_{u_+}=\chi_{-3}(\sigma)t_{u_+}$, and $\sigma$ commutes with $e_\varepsilon$. $W_3$ fixes $u_+$ and acts on its Tate line by $+1$ (Lemma~\ref{lem:ALSbook}(e)), and $W_2$ moves $u_+$ to $u_-$, so $v_u=\frac12(t_{u_+}-W_2t_{u_+})\ne0$. The $K$-eigenline decomposition of $H^1(E_\tau)$ is permuted by $G_\Q$ compatibly with the points, so the projection is equivariant. Since $t_\tau\in V_\tau(1)$, the Tate part of $V_\tau$ is $\Q_pt_\tau(-1)$ and that of $V_{u}(-1)$ is $\Q_pt_u(-2)$. So $E_z$ is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_{D_z}\chi_{P(z)}\chi_{-3}$. The last sentence is the table of $D_z$ above.
+\end{proof}
+For the five series with quadratic $W_z$ the lemma gives $m=5,6,2,33,177$ modulo squares, the fields of Observation~\ref{obs:G1zhigh}(b), and $\chi_m(p)=\chi_{-3}(p)(\frac{P(z)}p)=\eta_p$ at every ordinary $p$. So the twist found numerically is the Galois character of the Tate components.
+
+\begin{lemma}[the Frobenius-equivariant lift]\label{lem:froblift}
+Let $p$ be ordinary for $\tau_z$, as in the setting, and $\mu=\chi_{-3}(p)p^2$, so that $\Phi[g]=\mu[g]$ (Lemma~\ref{lem:ALSbook}(e)). Let $\mathcal F^\sharp$ be the Coleman primitive of $g$ with values in $V$ on $\mathcal W$, the section that corresponds to $\mathcal F$ of Proposition~\ref{prop:Lnorm} under Coleman's dictionary \cite{Col96,BDP}, as in (G1c). Then $[g]$ has a unique lift $\tilde g$ to the rigid realization of $M_z$ with $\Phi\tilde g=\mu\tilde g$, namely the class of the pair $\bigl(g,(\mathcal F^\sharp(\tau))_{\tau\in Z_z}\bigr)$.
+\end{lemma}
+\begin{proof}
+The rigid cohomology of the pair over the ordinary locus is computed on $\mathcal W$ with the canonical Frobenius lift $\varphi$, which is overconvergent. It maps $Z_z$ to itself, since $\varphi(\tau_z)=W\tau_z$ (Lemma~\ref{lem:ALfrob}) and $\varphi$ commutes with the Atkin--Lehner group, and it maps pole discs to pole discs. Classes are pairs $(\omega,a)$, with $\omega$ an overconvergent $V$-valued $1$-form and $a\in\bigoplus_{\tau\in Z_z}V_\tau$, modulo pairs $(\nabla\sigma,\sigma|_{Z_z})$. Restriction from $U$ to this pair is compatible with $\Phi$ and is the identity on the subobject $e_\varepsilon\bigoplus V_\tau$, which injects on both sides because $H^0(\mathcal W,V)=0$. Proposition~\ref{prop:Lnorm}(b) says, in terms of $V$-valued sections, that $G:=\Phi\mathcal F^\sharp-\mu\mathcal F^\sharp$ is overconvergent; applying $\nabla$, $\Phi g=\mu g+\nabla G$. Hence
+\[
+\Phi\bigl(g,\mathcal F^\sharp|_{Z_z}\bigr)=\bigl(\mu g+\nabla G,(\Phi\mathcal F^\sharp)|_{Z_z}\bigr)
+\equiv\bigl(\mu g,(\Phi\mathcal F^\sharp-G)|_{Z_z}\bigr)=\mu\bigl(g,\mathcal F^\sharp|_{Z_z}\bigr),
+\]
+where $\varphi(Z_z)=Z_z$ is used to evaluate $\Phi\mathcal F^\sharp$ on $Z_z$. Two $\mu$-eigen lifts of $[g]$ differ by a $\mu$-eigenvector in $e_\varepsilon\bigoplus V_\tau$, and there is none: every eigenvalue of a power $\Phi^f$ on $\bigoplus V_\tau$ is a Weil number of weight $2$ (the points have good reduction, $V_\tau$ is $\mathrm{Sym}^2$ of $H^1$ of an elliptic curve, and $\Phi^f$ permutes the points), of complex absolute value $p^f$, while $\mu^f=\pm p^{2f}$. So the $\mu$-eigen lift is unique in the realization over $U$ and over $\mathcal W$, restriction carries one to the other, and since restriction is the identity on the subobject, the lift over $U$ is $(g,0)+(0,\mathcal F^\sharp|_{Z_z})$.
+\end{proof}
+
+\begin{lemma}[the Hodge lift]\label{lem:hodgelift}
+The lift of $[g]$ to $\mathrm{Fil}^2$ of the de Rham realization of $M_z$ is the class of $(g,s|_{Z_z})$, where $s$ is a rational section of $\mathrm{Fil}^2V=\omega^{\otimes2}$ over $X$, regular away from $u$. In particular its Tate coordinate is $0$ at every point of $Z_z$.
+\end{lemma}
+\begin{proof}
+$\mathrm{Fil}^2V_\tau$ meets the Tate line only in $0$, so the $\mathrm{Fil}^2$-lift is unique modulo $\mathrm{Fil}^2$ of the subobject, which has Tate coordinate $0$. Near $u_\pm$ choose a frame $\omega,\eta$ with $\omega$ spanning $\mathrm{Fil}^1$; by Kodaira--Spencer, $\nabla\omega=\omega\otimes a+\eta\otimes b$ with $b$ a local generator of $\Omega^1$. Then $\nabla(f\omega^2)=(df+2fa)\,\omega^2+2fb\,\omega\eta$. Write $g=G\,\omega^2\otimes b$ with $G$ having a double pole. If $f$ has a simple pole with the right leading coefficient, $g-\nabla(f\omega^2)$ has at most simple poles, with values in $\mathrm{Fil}^1V\otimes\Omega^1$. A global $s$ with these polar parts exists: $\omega^{\otimes2}$ is a line bundle of degree $2$ on $X\simeq\mathbb P^1$ ($\Gamma_0(6)$ has no elliptic points, and $h^0=\dim M_2(\Gamma_0(6))=3$), so $\omega^{\otimes2}(u_++u_-)$ has vanishing $H^1$ and its sections have arbitrary leading polar coefficients at $u_\pm$. Replacing $s$ by $e_\varepsilon s$ keeps this. Then $g-\nabla s$ is a section of $\mathrm{Fil}^1V\otimes\Omega^1(\log)$, hence defines $[g]$ in $\mathrm{Fil}^2$ of the logarithmic de Rham complex, and $(g,0)-(\nabla s,s|_{Z_z})=(g-\nabla s,-s|_{Z_z})$ shows that $(g,s|_{Z_z})$ is the $\mathrm{Fil}^2$-lift. Finally $s(\tau)\in\mathrm{Fil}^2V_\tau=L_1^2$, which has Tate coordinate $0$. Passing from $Rj_*$ to $j_*$ at the cusps is harmless: the map between the two relative groups is injective and strict for the Hodge filtration.
+\end{proof}
+
+\begin{theorem}[(A) from the comparison theorem]\label{thm:Afromcomp}
+Let $z$ be one of the eight series with rational $W_z$, and $p$ ordinary as in the setting. Assume:
+\begin{itemize}
+\item[(C)] the $G_\Q$-module $M_z$ is unramified outside a finite set $S\ni p$ independent of $p$ apart from $p$ itself, is crystalline at $p$, and $D_{\rm cris}(M_z)$ is the rigid realization with its Frobenius $\Phi$ and the Hodge filtration of the de Rham realization, compatibly with $(*)$, $e_\varepsilon$ and the Tate projections.
+\end{itemize}
+Then the extension $E_z$ of Lemma~\ref{lem:tatechar} is an extension of $\Q_p$ by $\Q_p(1)$ of $G_{\Q,S}$-modules, crystalline at $p$, whose crystalline period is $\rho_z\,\kappa\,\mathcal L(\tau_z)$, with $\rho_z\in\Q^\times$ independent of $p$. So (A) holds, with the normalizing constant $\rho_z$.
+\end{theorem}
+\begin{proof}
+By (C) and Lemma~\ref{lem:tatechar}, $E_z$ is crystalline at $p$ and unramified outside $S$. For an extension of $\Q_p$ by $\Q_p(1)$, the Bloch--Kato logarithm of its class is the difference between the $\Phi$-equivariant lift and the $\mathrm{Fil}^0$-lift of a generator of $D_{\rm cris}(\Q_p)$ \cite{BK90}. Before the twist by $v_u(-2)^{-1}$ these are the lifts of $[g]$ in Lemmas~\ref{lem:froblift} and~\ref{lem:hodgelift}. Their difference is $(0,\mathcal F^\sharp|_{Z_z}-s|_{Z_z})$, and its Tate projection is that of $\mathcal F^\sharp|_{Z_z}$.
+
+It remains to compare normalizations. The de Rham classes $t_\tau^{\rm dR}$ of the cycles $\Gamma_{\alpha_\tau}$ are defined over $\Q(\tau)$, and $\sigma\in G_\Q$, acting on coefficients, moves them as in the proof of Lemma~\ref{lem:tatechar}. So $v_z^{\rm dR}/\sqrt{D_zP(z)}$ and $v_u^{\rm dR}/\sqrt{-3}$ are $\Q$-rational vectors, and since $g$ has rational $q$-expansion, $[g]=a\sqrt{-3}\,v_u^{\rm dR}(-2)$ with $a\in\Q^\times$. On the other side, by Lemma~\ref{lem:split} the unit-root line at $\tau_z$ is $L_2$, and under Coleman's dictionary the $L_1L_2$-component of $\mathcal F^\sharp(\tau_z)$ is $r_0\,\theta\mathcal F(\tau_z)\,\omega_{\rm can}\eta_{\rm can}$ with $r_0\in\Q^\times$ universal, as in (G1c). Here $\omega_{\rm can}$ is Katz's canonical differential and $\langle\omega_{\rm can},\eta_{\rm can}\rangle=1$; since $\eta_{\rm can}\in L_2$, $\omega_{\rm can}\eta_{\rm can}=\omega\eta$ for any $\omega\in L_1$, and $t_{\tau_z}^{\rm dR}=\pm2\sqrt{D_z}\,\omega\eta$. No transcendental period enters. The components at the other points of $Z_z$ are the $\varepsilon$-translates, by Proposition~\ref{prop:Lnorm}(c). Collecting $r_0$, $a$, the factor $\pm2$ and the factor of $e_\varepsilon$ into one $r_1\in\Q^\times$, the period of $E_z$ is
+\[
+r_1\sqrt{\frac{-3}{D_z}}\;\mathcal L(\tau_z)=\rho_z\,\kappa\,\mathcal L(\tau_z),\qquad \rho_z=\frac{r_1}{2cBz}\sqrt{\frac{-3P(z)}{D_z}}\in\Q^\times,
+\]
+because $\kappa=2cBz/\sqrt{P(z)}$ and $-3P(z)/D_z$ is a square for the eight series. All the constants are independent of $p$.
+\end{proof}
+So Proposition~\ref{prop:G1zkummer} holds with (A) replaced by (C), and (C) is proved in Proposition~\ref{prop:Cholds} below. Two features of the argument are worth recording. First, the de Rham correction $s$ of Lemma~\ref{lem:hodgelift} has no Tate component, so no algebraic constant can appear in (G1$_z$): this is why the additive constant is $0$, independently of Lemma~\ref{lem:kummerQ}. Second, the Galois twist is forced: (G1$_z$) can hold in the untwisted form only when $-3D_zP(z)$ is a square, and this is exactly the split between the eight rational and the five quadratic $W_z$.
+
+\begin{remark}[the constant $\rho_z$ is not needed]\label{rem:rhocancels}
+The normalization $\rho_z=1$ is not needed. In Proposition~\ref{prop:G1zkummer}, (A) and (B) refer to the same extension $E_z$ with the same normalization, so $\rho_z$ cancels in the proof. What (B) asks is that the local invariants of $E_z$ at $\ell\ne p$ be $\rho_z$ times those of $W_z$, that is $e_\ell/\rho_z=\mathrm{ord}_\ell W_z$, with $\rho_z$ the constant of Theorem~\ref{thm:Afromcomp}. Rescaling $E_z$, or the generators $v_z,v_u$, multiplies $e_\ell$ and $\rho_z$ by the same factor and changes nothing. The value of $\rho_z$ in the normalization of Lemma~\ref{lem:green} and Observation~\ref{obs:arch} is therefore irrelevant to (G1$_z$).
+\end{remark}
+
+\begin{proposition}[(C) holds]\label{prop:Cholds}
+Let $z$ be one of the eight series with rational $W_z$ and $p\ge5$ ordinary as in the setting, so that the reductions modulo $p$ of $Z_z$, $u_\pm$ and the cusps are pairwise distinct and $p$ is unramified in $L_z=\Q(\sqrt{D_z},\sqrt{P(z)})$. Then (C) holds, with $S$ the set of primes dividing $6p\,\mathrm{den}(z)$, the primes ramified in $L_z$, and the primes modulo which two points of $Z_z$ meet.
+\end{proposition}
+\begin{proof}
+We check the hypotheses of the comparison theorems for one pair of smooth varieties with good reduction, and then the compatibilities that (C) lists.
+
+\emph{(a) The model.} Fix $N'\ge3$ prime to $6p$, and let $X'$ be the modular curve of level $\Gamma_0(6)\cap\Gamma(N')$, a fine moduli space, smooth and projective over $\Z[1/6N']$, with universal elliptic curve $\mathcal E'$. Let $\bar W'$ be Deligne's smooth projective compactification of $\mathcal E'\times_{X'}\mathcal E'$, the Kuga--Sato threefold, smooth and projective over $\Z[1/6N']$, with boundary a relative normal crossings divisor over the cusps \cite[\S1]{Sch90}. Let $u'$ and $Z'$ be the preimages of $u$ and $Z_z$ in $X'$ and $D_1=\pi^{-1}(u')$, $D_2=\pi^{-1}(Z')$. Over $\Z_{(p)}$, after an unramified extension over which the points are defined, $u'$ and $Z'$ are disjoint étale sections, away from the cusps, because their reductions are pairwise distinct; so $D_1$ and $D_2$ are disjoint smooth horizontal divisors, each a disjoint union of copies of $E_\tau\times E_\tau$ with good reduction. Thus $(\bar W',D_1\sqcup D_2)$ is a smooth proper scheme with a horizontal normal crossings divisor over $\Z_p^{\rm ur}$.
+
+\emph{(b) The projectors.} Scholl's projector $\Pi$ lies in the group algebra of a finite group of automorphisms of $\bar W'$ over $X'$ (translations by $N'$-torsion, $[-1]$ on each factor, and the swap), and $\Pi\,R\bar\pi_*\Q_p=j_*\mathrm{Sym}^2R^1\pi_*\Q_p[-2]$ on $X'$ \cite[Thm.~1.2.1]{Sch90}; the same holds for the de Rham and rigid realizations, by the same Leray argument. These automorphisms preserve $D_1$ and $D_2$, so
+\[
+\Pi\,H^3\bigl(\bar W'\smallsetminus D_1,\,D_2\bigr)=H^1\bigl(X'\smallsetminus u',\,Z';\,j_*V\bigr)
+\]
+in every realization. The group $G'=(\Gamma_0(6)\cap\Gamma(N'))\backslash\Gamma_0(6)$ acts on $X'$ by automorphisms over $X$, and $e_{G'}$ descends this to $H^1(U,Z_z;j_*V)$. The Atkin--Lehner operators are correspondences on $\bar W'$ given by isogenies of degree dividing $6$; they preserve $D_1\cup D_2$ because the Atkin--Lehner group permutes $u_\pm$ and permutes $Z_z$. All three projectors are algebraic correspondences defined over $\Z[1/6N']$, so they act compatibly on all realizations and commute with the comparison maps below.
+
+\emph{(c) Comparison and crystallinity.} The group $H^3(\bar W'\smallsetminus D_1,D_2)$ is the cohomology of $\bar W'_{\Q_p}\smallsetminus D_1$ with compact support along $D_2$, that is of $Rj_{1*}j_{2!}\Q_p$. For a smooth proper model with a horizontal normal crossings divisor $D_1\cup D_2$ over $W(k)$, the crystalline comparison for exactly this mixed cohomology, compatible with the Galois action, Frobenius and the Hodge filtration, is Yamashita's open $C_{\rm cris}$, announced in \cite[Thm.~3.3]{Yam03}. It also follows from \cite{NN16}, which treats finite diagrams of varieties (here the restriction $D_2\to\bar W'\smallsetminus D_1$) and identifies $D_{\rm pst}$ with Hyodo--Kato cohomology, together with \cite{Bei13}: with a model of good reduction the base log structure is trivial, so the monodromy $N$ vanishes and inertia acts trivially, and the representation is crystalline. Its $D_{\rm cris}$ is the log-crystalline cohomology of the special fibre of the pair, which is the rigid cohomology of $(\bar W'_{\F_p}\smallsetminus D_{1,\F_p},D_{2,\F_p})$ with its Frobenius $\Phi$ \cite{Fal89,Tsu99}. Applying the projectors of (b) gives crystallinity of $M_z$ and the identification of $D_{\rm cris}(M_z)$ with the rigid realization, with $\Phi$ and with the Hodge filtration of the de Rham realization.
+
+\emph{(d) Compatibilities.} The sequence $(*)$ is the long exact sequence of the pair, which every realization has and every comparison map respects, since it is induced by the restriction $D_2\to\bar W'\smallsetminus D_1$. The Tate projection on $V_\tau$ is the kernel of the derivation by which the endomorphism $\alpha_\tau$ of $E_\tau$ acts on $\mathrm{Sym}^2H^1(E_\tau)$. This is an algebraic correspondence, so it is respected too. The quotient of $(*)$ is a line in every realization, so it needs no compatibility beyond exactness. In particular no compatibility with the Gysin map at $u_\pm$ is used: the Galois character on the quotient is computed in the étale realization alone (Lemma~\ref{lem:tatechar}), and the Frobenius on it in the rigid one (Lemma~\ref{lem:froblift}).
+
+\emph{(e) Ramification away from $p$.} Let $\ell\notin S$. Then $X_{\Z_{(\ell)}}$ is smooth (as $\ell\nmid6$); the points of $Z_z$ are defined over an extension unramified at $\ell$ (as $\ell$ is unramified in $L_z$); and they are pairwise distinct modulo $\ell$ and distinct from $u_\pm$ (as $\ell\nmid\mathrm{den}(z)$) and from the cusps. The last two follow from the values of $F_z(t)=\mathrm{den}(z)\,t(1-t)(1-9t)-\mathrm{num}(z)(1-9t^2)^2$, whose roots are the $t$-coordinates of $Z_z$: at the cusps $t=0,1,\frac19$ these values are $-\mathrm{num}(z)$ times $1,64,\frac{64}{81}$; the leading coefficient is $-81\,\mathrm{num}(z)$; at $t=\pm\frac13$ they are $-\frac49\mathrm{den}(z)$ and $-\frac{16}9\mathrm{den}(z)$. Here $\mathrm{num}(z)=\pm1$ for all eight series. So the pair of (a), with $N'$ prime to $\ell$, has good reduction at $\ell$, and the cohomology of $Rj_{1*}j_{2!}$ is unramified at $\ell$ by smooth and proper base change for a relative normal crossings divisor \cite[XIII]{SGA7}. The set $S$ does not depend on $p$ except through $p$ itself.
+\end{proof}
+
+So (A) of Proposition~\ref{prop:G1zkummer} holds, with the constant $\rho_z$ of Theorem~\ref{thm:Afromcomp}. What remains of (G1$_z$) is (B). Its content is local at a few primes.
+
+\begin{proposition}[(B) away from $6\,\mathrm{den}(z)$]\label{prop:Bsupport}
+In the setting of Proposition~\ref{prop:Cholds}, let $\ell\ne p$ be a prime with $\ell\nmid6\,\mathrm{den}(z)$. Then $E_z$ is split at $\ell$, i.e.\ $e_\ell=0$. Consequently
+\[
+\kappa\,\mathcal L(\tau_z)=\sum_{\ell\mid6\,\mathrm{den}(z)}c_\ell\,\log_p\ell,\qquad c_\ell=e_\ell/\rho_z\in\Q_p,
+\]
+and (G1$_z$) holds if and only if $c_\ell=\mathrm{ord}_\ell W_z$ for the primes $\ell\mid6\,\mathrm{den}(z)$.
+\end{proposition}
+\begin{proof}
+If $\ell$ is not in the set $S$ of Proposition~\ref{prop:Cholds}, $E_z$ is unramified at $\ell$, and $H^1_{\rm ur}(\Q_\ell,\Q_p(1))=\Q_p(1)/(\mathrm{Frob}_\ell-1)=0$ because Frobenius acts by $\ell\ne1$. So $e_\ell=0$.
+
+Otherwise $\ell\nmid6\,\mathrm{den}(z)$, but either $\ell$ ramifies in $L_z$ or two points of $Z_z$ meet modulo $\ell$. (For the eight series these are the primes $\ell\ge5$ dividing the numerator of $P(z)$: $5$ for $1/54$ and $1/324$, $7$ for $-1/108$, $13,19$ for $-1/2700$, $7,13,31$ for $-1/24300$, and $5,7,17$ for $1/39204$.) Let $K'/\Q_\ell$ be a finite extension over which the points of $Z_z$ are defined. Over $\mathcal O_{K'}$ the curve $X$ is smooth, and $u_\pm$ and the cusps reduce to distinct points, away from the reductions of $Z_z$, as in (e) above. Blowing up the special fibre repeatedly at the points where two sections of $Z_z$ meet gives a semistable model $\mathcal X$ whose special fibre is $X_{\F}$ with trees of projective lines attached, on which all the sections of $Z_z\cup u\cup\{\text{cusps}\}$ are disjoint and pass through smooth points, and $u$ and the cusps lie on the component $X_{\F}$. The coefficient sheaf $V$ is pulled back from $X_{\mathcal O_{K'}}$, where it is lisse away from the cusps (the elliptic curves have good reduction there) and tame at the cusps. The terms of $(*)$ are unramified over $K'$: the subobject because the points are $K'$-rational with good reduction, the quotient because $(X,u\cup\{\text{cusps}\})$ has good reduction at $\ell$. So inertia acts unipotently on $M_z$, and by the Picard--Lefschetz formula \cite[XV]{SGA7}, \cite{RZ82} its logarithm is $N(x)=\sum_i\langle x,\delta_i\rangle\,\delta_i$, summed over the vanishing cycles $\delta_i$ at the double points of the special fibre. Each $\delta_i$ is the boundary of an $\ell$-adic disc in $U$ that contains no point of $u$ or of the cusps, only points of $Z_z$, and on which $V$ is constant. So $\delta_i$ is null-homologous in the relative homology $H_1(U,Z_z;V^\vee)$, every $\langle x,\delta_i\rangle$ vanishes, $N=0$, and $M_z$ is unramified over $K'$. Then the class of $E_z|_{G_{K'}}$ in $H^1(K',\Q_p(1))$ is $0$, and since restriction multiplies the valuation by the ramification index of $K'/\Q_\ell$, $e_\ell=0$.
+
+The displayed formula is Lemma~\ref{lem:kummerQ} applied to $E_z$, with crystallinity from Proposition~\ref{prop:Cholds}, divided by $\rho_z$. The last sentence follows because $W_z$ is supported on primes dividing $6\,\mathrm{den}(z)$ (the list in Observation~\ref{obs:G1zhigh}) and the $\log_p\ell$ enter linearly.
+\end{proof}
+
+\begin{lemma}[the values $\lambda_\tau$]\label{lem:lamexact}
+Let $\lambda=f_0'/f_0+\tau'/(2i\,\mathrm{Im}\,\tau)$, with $'=d/dt$, the function on $X_0(6)$ whose value at a CM point locates the second eigenline (step (d) of Proposition~\ref{prop:Bl511}). Then:
+\begin{enumerate}
+\item[(i)] $\lambda=\dfrac{x'}{2x}\,e+\dfrac{9t}{1-9t^2}$, where $e=\delta_2F/(F^2s)$ is the weight-zero function of Lemma~\ref{lem:ramrel} and $x'=dx/dt$;
+\item[(ii)] for each of the eight series and every $\tau\in Z_z$, with $t_\tau=t(\tau)$,
+\[
+\lambda_\tau=-\frac{A}{B}\,\frac{x'(t_\tau)}{2z}+\frac{9t_\tau}{1-9t_\tau^2};
+\]
+\item[(iii)] $\lambda_{u_0}=\frac32$ and $\lambda_{u_1}=-\frac32$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) On weight one put $\delta_1=\theta_q-\frac1{4\pi\,\mathrm{Im}\,\tau}$. As $\theta_q=\frac1{2\pi i}\frac d{d\tau}=(\theta_qt)\frac d{dt}$ with $\theta_qt=1/(2\pi i\tau')$,
+\[
+\frac{\delta_1f_0}{f_0}=\theta_qt\Bigl(\frac{f_0'}{f_0}-\frac{2\pi i\tau'}{4\pi\,\mathrm{Im}\,\tau}\Bigr)=\theta_qt\cdot\lambda .
+\]
+Since $F=(1-9t^2)f_0^2$, $\delta_2F/F=2\delta_1f_0/f_0+\theta_q\log(1-9t^2)$, and $\theta_qt=xFs/x'$ because $\theta_qx=xFs$ (Lemma~\ref{lem:ALfrob}). Dividing by $\theta_qt$ gives $\lambda=\frac{x'}{2xFs}\frac{\delta_2F}F+\frac{9t}{1-9t^2}$, which is (i).
+
+(ii) $F|_2W_Q=\varepsilon_QF$, $\delta_2$ commutes with the slash action, and $s\circ W_Q=\varepsilon_Qs$, so $e\circ W_Q=e$. The four points of $Z_z=x^{-1}(z)$ form one Atkin--Lehner orbit (Lemma~\ref{lem:ALfrob}), which contains $\tau_z$, and $e(\tau_z)=e_z=-A/B$ by Lemma~\ref{lem:ramrel}. So $e=-A/B$ on $Z_z$, and (i) with $x(\tau)=z$ gives (ii).
+
+(iii) The poles lie over $x=\infty$, where $x$ has double poles, so each is fixed by an Atkin--Lehner involution $W=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$ ($W_3$, Lemma~\ref{lem:green}(iii)). At its fixed point $u$, $\mu=\sqrt{\det W}/(cu+d)$ has $\mu^2=\frac{d(W\tau)}{d\tau}(u)=-1$. The weight-four form $G=F^2s$ is finite and nonzero at $u$ ($F$ has a simple zero there, from $1-9t^2$, and $s$ a double pole) and $G|_4W=\varepsilon_WG$; evaluating at $u$ gives $\varepsilon_W=\mu^{-4}=1$, and then $\delta_4G(u)=\mu^6\delta_4G(u)=-\delta_4G(u)$, so $\delta_4G(u)=0$. Now $\delta_4G/G=4\delta_1f_0/f_0+2\theta_q\log(1-9t^2)+\theta_q\log s$, so
+\[
+\lambda=\frac{\delta_4G}{4G\,\theta_qt}-\frac{s'}{4s}+\frac{9t}{1-9t^2},
+\]
+and as $\Gamma_0(6)$ has no elliptic points, $t$ is a local coordinate at $u$ and $\theta_qt(u)\ne0$. Hence $\lambda_u=\lim_{t\to t(u)}\bigl(-\frac{s'}{4s}+\frac{9t}{1-9t^2}\bigr)$, which is $\frac32$ at $t=-\frac13$ and $-\frac32$ at $t=\frac13$.
+\end{proof}
+Reduced modulo each irreducible factor of the numerator of $x-z$, (ii) is a polynomial in $t_\tau$ of degree less than $4$ with rational coefficients. For all eleven factors these are exactly the polynomials recognized by \texttt{lindep} at $300$ digits in the scripts below, and (iii) is the value used there (\repofile{scripts/lambda_exact.py}, exact arithmetic in sympy, output in \repofile{data/anomalous/b_local/lambda_exact.json}). For example, for $\frac1{100}$, $\lambda_\tau=\frac{147-15t}{16}$ on $t^2-10t+1=0$ and $\frac{81t-117}{16}$ on $81t^2-90t+1=0$.
+
+\begin{proposition}[(B) at $\ell=5$ and $\ell=11$]\label{prop:Bl511}
+For $z=\frac1{100},-\frac1{2700},-\frac1{24300}$ at $\ell=5$ and for $z=\frac1{39204}$ at $\ell=11$,
+\[
+c_\ell=\mathrm{ord}_\ell W_z,\qquad\text{i.e.}\qquad c_5=-1,\ 4,\ -8,\qquad c_{11}=\tfrac12 .
+\]
+The value $\lambda_\tau\in\Q(t(\tau))$ that locates the second CM eigenline at the points of $Z_z$, used in step (d), is given exactly by Lemma~\ref{lem:lamexact}.
+\end{proposition}
+\begin{proof}
+Fix $\ell$ and $z$ as in the statement, write $m_\ell=\mathrm{ord}_\ell(t(\tau)-t(u_0))$ below, and let $u_0$ be the pole at $t=-\frac13$, the point $w=\frac12+\frac i{2\sqrt3}$ of Lemma~\ref{lem:green}, with $j=0$ and $\mathrm{End}(E_{u_0})=\Z[\zeta_3]$; $W_2$ moves it to the pole at $t=+\frac13$, and $W_3$ fixes it.
+
+(a) \emph{Geometry at $\ell$.} Since $\ell\nmid6$, $X=X_0(6)$ with the coordinate $t$ is $\mathbb P^1$ over $\Z_\ell$, the universal curve has good reduction away from the cusps $t=0,1,\frac19,\infty$, and $V$ is lisse there. The points $t=\pm\frac13$ and the four cusps are pairwise distinct modulo $\ell$. As $\mathrm{ord}_\ell z=-2$ and $x$ has double poles at $t=\pm\frac13$, every point of $Z_z$ lies in the residue disc of a pole. Exactly two of them lie in the disc of $u_0$, they are swapped by $W_3$, and each has $m_\ell=1$: this is read off from the factorization of $x-z$ over $\Q_\ell$ (for $\frac1{100}$, $x-z$ is a multiple of $(t^2-10t+1)(81t^2-90t+1)$, and each factor is $\equiv(t-2)(t-3)$ modulo $5$; for the other three, $x-z$ is an irreducible quartic whose roots lie in the unramified quadratic extension of $\Q_\ell$, two of them with $\mathrm{ord}_\ell(t+\frac13)=1$). The other two points lie in the disc of $W_2u_0$ and are the $W_2$-images. The discriminants of the two points in the disc of $u_0$ are $-8$ and $-72$ for $\frac1{100}$, and $D_z=-228,-372,-408$, each twice, for the other three.
+
+(b) \emph{The local monodromy.} Let $K'$ be the unramified extension of $\Q_\ell$ generated by the points of $Z_z$. Blow up as in the proof of Proposition~\ref{prop:Bsupport}. Now the disc bounded by the vanishing cycle $\delta$ at the double point created by $\tau\in Z_z$ and $u_0$ contains $u_0$. In $H_1(U,Z_z;V^\vee)$ a small loop around $\tau\in Z_z$ is a boundary, so $\delta\otimes v$ is homologous to a loop around $u_0$ with the constant coefficient $v$. The Picard--Lefschetz formula \cite[XV]{SGA7}, \cite{RZ82} then gives, on $M_z$,
+\[
+N(x)=\sum_{\tau\in Z_z}m_\ell\,P_{u_\tau\to\tau}\,\mathrm{Res}_{u_\tau}x,
+\]
+where $u_\tau$ is the pole in whose residue disc $\tau$ lies and $P_{u_\tau\to\tau}:V_{u_\tau}\to V_\tau$ is the identification of the two fibres through the special fibre: both are $V$ of the common reduction $\bar E$ of $E_{u_0}$ and $E_\tau$, inertia acting trivially. The normalization of the sign is fixed by the case $V=\Q_p$, where $M$ is $H^1(\mathbb P^1\smallsetminus\{u_0,\infty\},\{\tau,\infty\})$ and the extension is the Kummer class of $t(\tau)-t(u_0)$, of valuation $m_\ell$. So, in the units $v_z,v_u$ of Lemma~\ref{lem:tatechar}, $e_\ell$ is $m_\ell$ times the coefficient of $t_\tau$ in the Tate projection of $P_{u_0\to\tau}(t_{u_0})$, for $\tau$ in the disc of $u_0$. In $\mathrm{End}(H^1(\bar E))$ the vectors $t_{u_0},t_\tau$ are the reductions of $\alpha_{u_0}=\sqrt{-3}$ and $\alpha_\tau=f_\tau\sqrt{d_K}$, and the projection along the $K$-eigenlines at $\tau$ is the orthogonal projection onto $\Q\alpha_\tau$ for the reduced trace of $\mathcal B=\mathrm{End}(\bar E)\otimes\Q$. Hence the contribution of one point is
+\[
+m_\ell\,\frac{s_\tau}{2D_\tau},\qquad s_\tau=\mathrm{tr}(\alpha_{u_0}\alpha_\tau)\in\Z .
+\]
+Here $\bar E$ is supersingular ($\ell\equiv2\pmod3$), $\mathcal B=B_{\ell,\infty}$, and $n_\tau=12|D_\tau|-s_\tau^2$ is the reduced norm of $\alpha_{u_0}\alpha_\tau-\alpha_\tau\alpha_{u_0}$, so $n_\tau>0$ and $\mathcal B\simeq(-3,-n_\tau)$, which forces $\mathrm{ord}_\ell n_\tau$ odd. The $W_3$- and $W_2$-translates contribute equally, and the same symmetrization enters the period in Theorem~\ref{thm:Afromcomp}, so $c_\ell$ is the ratio computed at one point.
+
+(c) \emph{The constant $\rho_z$.} We make the constants of Theorem~\ref{thm:Afromcomp} explicit in the Katz frame, $\langle\omega_{\rm can},\eta_{\rm can}\rangle=1$, $t_\tau=2\sqrt{D_\tau}\,\omega\eta$ with the same choice of sign at every CM point. By Lemma~\ref{lem:green}(iii), $G=a_{-2}\zeta^{-2}+\dots$ with $a_{-2}=\sigma\frac23(2\pi i)^{-2}$, where $\sigma=\pm1$ is defined by $s\sim12\sigma x$ near $u_0$; so $\mathrm{Res}_{u_0}(g\,\omega_{\rm can}^2dq/q)=\frac43\sigma\,\omega\eta=\frac{2\sigma}{3\sqrt{-3}}\,t_{u_0}$. The Tate component of the Coleman primitive at $\tau$ is $\mathcal F_1\,\omega\eta$ with $\mathcal F_1=-2\theta^{-2}g$, i.e.\ $-2\mathcal L(\tau)\,\omega\eta=-\mathcal L(\tau)\,t_\tau/\sqrt{D_\tau}$. So the period of $E_z$ is $-\frac{3\sqrt{-3}}{2\sigma\sqrt{D_z}}\mathcal L(\tau_z)$, and with $\kappa=2cBz/s(\tau_z)$,
+\[
+\rho_z=-\frac{3\sqrt{-3}\,s(\tau_z)}{4cBz\,\sigma\sqrt{D_z}},\qquad
+c_\ell=\frac{e_\ell}{\rho_z}=-\frac{2cBz\,\sigma\,m_\ell\,s_\tau}{3\sqrt{-3}\sqrt{D_\tau}\,s(\tau)}=-m_\ell B\,\frac{u_2}{u_1},
+\]
+with $u_2=s_\tau/(2\sqrt{-3}\sqrt{D_\tau})$ and $u_1=s(\tau)/(12\sigma z)$, using $c=9$. Both are $\equiv1$ modulo the prime above $\ell$: $\alpha_{u_0}\alpha_\tau+\alpha_\tau\alpha_{u_0}=s_\tau$ acts on $\mathrm{Lie}(\bar E)$ by $2\sqrt{-3}\sqrt{D_\tau}$, and on the disc of $u_0$, $s=12\sigma x(1+O(x^{-1}))$ with $x(\tau)=z$, $\mathrm{ord}_\ell z=-2$. Therefore $c_\ell\in\Q$ satisfies
+\[
+|c_\ell|=\frac{2cB\,|z|\,m_\ell\,|s_\tau|}{3\,|D_\tau|\sqrt{-3P(z)/D_\tau}},\qquad c_\ell\equiv-m_\ell B\pmod\ell,\tag{$\dagger$}
+\]
+and the congruence fixes the sign, as $m_\ell B\not\equiv0\pmod\ell$ in all four cases.
+
+(d) \emph{Computing $s_\tau$ by $\ell$-adic transport.} The weight-one form $f_0=\eta(2\tau)^6\eta(3\tau)/(\eta(\tau)^3\eta(6\tau)^2)$ is $\sum_nu_nt^n$, with $u_n$ the $(10,3,9)$ sequence, and satisfies
+\[
+t(1-t)(1-9t)f''+(1-20t+27t^2)f'+(9t-3)f=0\qquad(f'=df/dt),
+\]
+whose singular points are the cusps only (both checked on $q$-expansions to $O(q^{120})$). In the frame $(\omega,\nabla_{d/dt}\omega)$, where $\omega$ is the class with periods $(f_0,\tau f_0)$, the second $K$-eigenline at a CM point $\tau$ is spanned by $\nabla\omega-\lambda_\tau\omega$ with $\lambda_\tau=f_0'/f_0+\tau'/(2i\,\mathrm{Im}\,\tau)$, and $\lambda_\tau\in\Q(t(\tau))$. By Lemma~\ref{lem:lamexact}, $\lambda_{u_0}=\frac32$, and for $\frac1{100}$, $\lambda_\tau=\frac{147-15t}{16}$ on $t^2-10t+1=0$ and $\frac{81t-117}{16}$ on $81t^2-90t+1=0$; for the three quartic cases $\lambda_\tau$ is the cubic polynomial in $t(\tau)$ given by Lemma~\ref{lem:lamexact}(ii) modulo the quartic (\repofile{data/anomalous/b_local/lambda_exact.json}). The crystal $H^1_{\rm cris}(\bar E)$ is $H^1_{\rm dR}$ of every fibre over the residue disc, identified by horizontal transport, which converges on the disc \cite{KatzDwork}; on it $\alpha_{u_0}$ and $\alpha_\tau$ act by their de Rham actions at $u_0$ and $\tau$. With the local solutions $\phi_A,\phi_B$ of the equation at $t=-\frac13$ ($\phi_A=1+O(t+\frac13)$, $\phi_B=(t+\frac13)+\dots$), the class $\omega_\tau$ transports to $\phi_A(t_\tau)\omega+\phi_B(t_\tau)\nabla\omega$ at $u_0$, and similarly for $\nabla\omega_\tau$. Writing $J_P=\alpha_P/\sqrt{D_P}$ (the difference of the two eigenprojectors), $s_\tau^2=-3D_\tau\,\mathrm{tr}(J_{u_0}J_\tau)^2$, which we compute in $K'$ to precision $\ell^{36}$:
+\[
+\begin{array}{c|cccccc}
+(z,\ell)&D_\tau&\mathrm{tr}(J_{u_0}J_\tau)^2&|s_\tau|&n_\tau&\text{($\dagger$)}&\mathrm{ord}_\ell W_z\\\hline
+(\frac1{100},5)&-8&\frac23&4&2^4\cdot5&-1&-1\\
+(\frac1{100},5)&-72&\frac23&12&2^4\cdot3^2\cdot5&-1&-1\\
+(-\frac1{2700},5)&-228&\frac{16}{19}&24&2^4\cdot3^3\cdot5&4&4\\
+(-\frac1{24300},5)&-372&\frac{64}{31}&48&2^4\cdot3^3\cdot5&-8&-8\\
+(\frac1{39204},11)&-408&\frac2{17}&12&2^4\cdot3^3\cdot11&\frac12&\frac12
+\end{array}
+\]
+Since $s_\tau\in\Z$ and $s_\tau^2<12|D_\tau|$, precision $\ell^{36}$ determines $s_\tau^2$ exactly. In every case $\mathrm{ord}_\ell n_\tau=1$ and the Hilbert symbol of $(-3,-n_\tau)$ is $-1$ exactly at $\ell$ and $\infty$, as (b) requires; the quaternion constraint alone leaves several values of $s_\tau$ (e.g.\ $4$ and $6$ for $D_\tau=-8$), so the transport is needed. The two points in the disc of $u_0$ for $\frac1{100}$, which have different conductors, give the same $c_5$, as $W_3$-equivariance requires.
+\end{proof}
+
+\emph{Method} (\repofile{scripts/b_local_5_11.py}, output in \repofile{data/anomalous/b_local/b_local_5_11.json}; mpmath and cypari2, about $90$ seconds). The script checks $f_0=\sum u_nt^n$ and the differential equation on $q$-expansions, finds each point of $Z_z$ by Newton's method on $t(\tau)$ at $320$ digits, computes $D_\tau$ and $\lambda_\tau$ and recognizes $\lambda_\tau$ in $\Q(t(\tau))$ by \texttt{lindep} (residual below $10^{-300}$), sums $260$ terms of $\phi_A,\phi_B$ in exact rational arithmetic, evaluates them $\ell$-adically at the roots of $x-z$ in the residue disc of $u_0$ (in $\Q_\ell[y]/(h(y))$ for each $\ell$-adic factor $h$), and evaluates ($\dagger$).
+
+\emph{(B) at $\ell=2,3$: the supersingular annulus.} At $2$ and $3$ the method of Proposition~\ref{prop:Bl511} goes through once residue discs are replaced by the supersingular annulus and the transport is made single-valued on a Kummer cover.
+
+(a) \emph{Geometry.} The Deligne--Rapoport model of $X_0(6)$ at $\ell\in\{2,3\}$ is semistable with one supersingular crossing point, of thickness $T_2=3$ at $2$ and $T_3=2$ at $3$. Its tube is an open annulus, cusp-free,
+\[
+A_2=\{0<\mathrm{ord}_2\xi<3\},\ \xi=t-1,\qquad A_3=\{0<\mathrm{ord}_3\xi<2\},\ \xi=1/t,
+\]
+separating the cusps $\{1,\frac19\}$ from $\{0,\infty\}$ at $2$, and $\{\infty,\frac19\}$ from $\{0,1\}$ at $3$. Both poles lie in it: $\mathrm{ord}_2\xi(u_0)=2$, $\mathrm{ord}_2\xi(u_1)=1$, $\mathrm{ord}_3\xi(u_\pm)=1$, where $u_0,u_1$ are the poles at $t=-\frac13,+\frac13$. So do all points of $Z_z$ at which $\mathrm{ord}_\ell W_z\ne0$; the split points of $\frac1{100}$ at $3$ do not. Write $p_P=\mathrm{ord}_\ell\xi(P)$ for $P\in A_\ell$.
+
+(b) \emph{Monodromy.} The differential equation has no nonzero single-valued solution on $A_\ell$. Its solutions are $\xi^{1/3}L_1,\xi^{2/3}L_2$ at $2$ and $\xi^{1/4}L_1,\xi^{3/4}L_2$ at $3$, with $L_i$ Laurent series converging on all of $A_\ell$ (from the indicial equations and a three-term recurrence). So $V$ is trivialized on the Kummer cover $\pi:A'_\ell\to A_\ell$, $\eta^{e}=\xi$, with $e_2=3$, $e_3=4$, prime to $\ell$, and there are exactly $e$ transports $P^{(j)}_{u\to\tau}$ from $V_u$ to $V_\tau$ along $A_\ell$, one for each $\eta_\tau\in\pi^{-1}(\tau)$, i.e.\ for each branch $\rho$ of $(\xi_\tau/\xi_u)^{1/e}$. When $\xi_\tau/\xi_u\equiv1$ modulo the maximal ideal, $P^{(0)}$ denotes the transport along the branch $\rho\equiv1$; it is unique, as $\mu_e$ injects into the residue field. With $J_P=\alpha_P/\sqrt{D_P}$ as in Proposition~\ref{prop:Bl511}, $\mathrm{tr}(J_uJ_\tau)=a+b\rho+d\rho^{-1}$ with $b=d=0$ at $2$ and $a=0$ at $3$ (to $60$ digits in every case). So at $2$ the trace is the same on all three branches, and at $3$ the branches give $\pm\mathrm{tr}$ and the average over the four branches is $0$. In every case $s_\tau=\sqrt{D_uD_\tau}\,\mathrm{tr}(J_uJ_\tau)$ is an integer with $\mathrm{ord}_\ell n_\tau$ odd and $(-3,-n_\tau)_\ell=-1$, as at $5$ and $11$.
+
+\begin{lemma}[Local monodromy on the supersingular annulus]\label{lem:annulusN}
+Let $\ell\in\{2,3\}$, $T=T_\ell$, $e=e_\ell$, and let $\tau\in Z_z\cap A_\ell$. In the Picard--Lefschetz formula of Proposition~\ref{prop:Bl511}(b) the term $m_\ell P_{u_\tau\to\tau}$ is replaced by
+\[
+\sum_{u\in\{u_0,u_1\}}\Bigl(i_\ell(\tau,u)\,P^{(0)}_{u\to\tau}+G_T(p_\tau,p_u)\,\frac1e\sum_{j}P^{(j)}_{u\to\tau}\Bigr),\qquad
+i_\ell(\tau,u)=\max\Bigl(0,\mathrm{ord}_\ell\Bigl(\frac{\xi_\tau}{\xi_u}-1\Bigr)\Bigr),
+\]
+where $G_T(p,q)=\min(p,q)\,(T-\max(p,q))/T$ is the Green function of the segment $[0,T]$ with Dirichlet conditions at both ends.
+\end{lemma}
+\begin{proof}
+(1) \emph{Locality.} Over a finite extension $K'$ over which $Z_z$, $u_\pm$ and the cusps are sections, take a semistable model $\mathcal X$ on which they are disjoint and pass through smooth points, as in the proof of Proposition~\ref{prop:Bsupport}. By \cite[IX, XV]{SGA7}, \cite{RZ82}, $N=\sum_n\langle x,\delta_n\rangle\delta_n$ over the double points $n$ of the special fibre, with coefficients in $V$. The double points whose vanishing cycles meet the cycles of $\tau$ and $u$ both lie in the tube of the supersingular point, i.e.\ over $A_\ell$; the others contribute $0$ to the $(\tau,u)$ entry, as in Proposition~\ref{prop:Bsupport}. So the entry depends only on $(A_\ell,V|_{A_\ell},\tau,u)$.
+
+(2) \emph{Local Picard--Lefschetz.} Over $A_\ell$ the special fibre of $\mathcal X$ is a chain of projective lines between the two ordinary components $Y_0$ (the end $\mathrm{ord}_\ell\xi\to0$) and $Y_T$, with double points $n$ of thickness $\ell_n$ in units of $\mathrm{ord}_\ell$ summing to $T$, and a finite tree attached at radius $p$ for each cluster of our sections with $p_P=p$; two points $P,Q$ of a cluster share a side branch of length $\mathrm{ord}_\ell(\xi_P/\xi_Q-1)$ when this is positive. At a double point on a side branch, $V$ is constant near the vanishing cycle, since the branch lies in a disc, and \cite[XV]{SGA7} applies as in Proposition~\ref{prop:Bl511}(b). At a double point of the chain the local model is $ab=\varpi^m$ with $a=\xi$, and $V$ has monodromy of order $e$ around the vanishing cycle by (b). After the tame base change $K''=K'(\varpi^{1/e})$, the Kummer cover $\pi:A'_\ell\to A_\ell$, $\eta^e=\xi$, turns it into the standard model $\eta\eta'=\varpi''^{\,m}$ with $\pi^*V$ constant, so \cite[XV]{SGA7} applies there. The cover is finite étale and Galois with group $\mu_e$, tame as $\ell\nmid e$, so descending along it the vanishing cycle at $n$ carries the invariants $V^{\mu_e}$, with length $\ell_n$.
+
+(3) \emph{The graph with coefficients.} Let $\Gamma$ be the dual graph over $A_\ell$, metrized by the $\ell_n$, and $\mathcal F$ the sheaf on $\Gamma$ whose stalk at a vertex or edge is $H^0$ of the corresponding piece of the generic fibre with coefficients in $V$. On the open chain each piece is an annulus homotopic to $A_\ell$, so $\mathcal F=V^{\mu_e}$, which is a line: by (b) the exponents of $V$ are $\frac23,1,\frac43$ at $2$ and $\frac12,1,\frac32$ at $3$. On a side branch $\mathcal F=V$. At the end vertices $\mathcal F=0$: $Y_0$ and $Y_T$ are the ordinary components $X_0(3)_{\F_2}$, $X_0(2)_{\F_3}$, on which $\mathrm{Sym}^2$ of the universal $H^1$ has no global sections because its geometric monodromy is open in $\mathrm{SL}_2(\Z_p)$ (Igusa). Summing (2) over the double points, the $(\tau,u)$ entry is computed on $\Gamma$. For $P\in\{\tau,u\}$ and $v\in V_P$ choose a $1$-chain $\varphi_P$ on $\Gamma$ with coefficients in $\mathcal F$ whose boundary is $v$ at the leaf of $P$ and otherwise lies on $Y_0\cup Y_T$, where $\mathcal F=0$. Then the entry is $\sum_n\ell_n\langle\varphi_\tau(n),\varphi_u(n)\rangle$. Explicitly, $\varphi_P$ is $v$, transported, along the side branch of $P$, and on the chain it is $h_P(r)\,\pi_P(v)$, where $r=\mathrm{ord}_\ell\xi\in[0,T]$, $\pi_P(v)\in V^{\mu_e}$ is the invariant part of $v$ transported to the chain, and $h_P=a_P-\mathbf 1_{(p_P,T]}$ for a free constant $a_P$.
+
+(4) \emph{Normalization by the toric part.} Changing $a_P$ adds the chain $F_a$ equal to $a\in V^{\mu_e}$ on $[0,T]$ and $0$ elsewhere. It is a cycle because $\mathcal F(Y_0)=\mathcal F(Y_T)=0$, and these cycles make up $H_1(\Gamma,\mathcal F)$, a line. Its image is the toric part at $\ell$ of $H^1(X,j_*V)=H^1_{\rm par}(X,V)$; the cusps lie on $Y_0$ and $Y_T$. The map is injective because $\langle F_a,F_a\rangle=T\langle a,a\rangle\ne0$ for $a\ne0$: the pairing on $V$ is $\mu_e$-invariant, so it is nondegenerate on $V^{\mu_e}$. (This matches $S_4(\Gamma_0(6))=\langle6.4.a.a\rangle$, which is Steinberg at $2$ and $3$.) The Atkin--Lehner group acts on $\mathcal X$, since the blow-ups are along its orbits, and so on $\Gamma$ and $\mathcal F$, preserving lengths and the pairing. $W_\ell$ reverses the chain, $r\mapsto T-r$, and $W_{6/\ell}$ preserves it. The cycles that enter $c_\ell$ are $\varepsilon$-isotypic, $\sum_W\varepsilon(W)W_*\varphi_P$. Changing $a_P$ changes them by $\sum_W\varepsilon(W)W_*F_a$, which lies in $H_1(\Gamma,\mathcal F)^\varepsilon\subset H^1_{\rm par}(X,V)^\varepsilon=0$ (Lemma~\ref{lem:green}(ii)). So the $\varepsilon$-isotypic entry does not depend on the $a_P$, and we take the $W$-equivariant choice orthogonal to $H_1(\Gamma,\mathcal F)$: $\int_0^Th_P\,dr=0$, i.e.\ $a_P=(T-p_P)/T$. With $p=\min(p_\tau,p_u)$ and $q=\max(p_\tau,p_u)$,
+\[
+\int_0^Th_\tau h_u\,dr=\frac{(T-p)(T-q)\,p-p\,(T-q)(q-p)+pq\,(T-q)}{T^2}=\frac{p(T-q)}T=G_T(p_\tau,p_u).
+\]
+This is why the ends are Dirichlet: the normalization that the $\varepsilon$-part forces is the one in which both ends absorb.
+
+(5) \emph{The two terms.} The chain contributes $G_T(p_\tau,p_u)$ times the composite $V_u\to V^{\mu_e}\to V_\tau$ of the transports onto the chain. The projection onto $\mu_e$-invariants is the average over $\mu_e$, and the $e$ transports differ by the monodromy, so this composite is $\frac1e\sum_jP^{(j)}_{u\to\tau}$. A side branch shared by $\tau$ and $u$ exists only when $\xi_\tau/\xi_u\equiv1$ modulo the maximal ideal, i.e.\ when $\tau$ and $u$ lie in one disc of a chain component. It has length $i_\ell(\tau,u)$, carries the whole of $V$, and the transport through that disc is $P^{(0)}$. A point $P$ off $A_\ell$, in a residue disc of $Y_0$ or $Y_T$, has $\varphi_P=0$ on the chain after the normalization, because its side branch ends on an end vertex; so its entry with the poles is $0$. In a residue disc of a component without invariants the same recipe gives the branch length $m_\ell$. That is step (b) of Proposition~\ref{prop:Bl511}, which fixes the normalization and the sign.
+\end{proof}
+
+\begin{proposition}[(B) at $\ell=2$ and $\ell=3$]\label{prop:Bl23}
+For all eight series, $c_2=\mathrm{ord}_2W_z$ and $c_3=\mathrm{ord}_3W_z$. More precisely, for every $\ell\mid6\,\mathrm{den}(z)$ and every $\tau\in Z_z$ meeting a pole $\ell$-adically,
+\[
+c_\ell=-\frac{6Bz}{s(\tau)}\sum_{u\in\{u_0,u_1\}}\sigma_u\,w_\ell(\tau,u)\,\mathrm{tr}(J_uJ_\tau),\qquad \sigma_{u_0}=-1,\ \sigma_{u_1}=+1,
+\]
+with $s$ the rational function of Lemma~\ref{lem:ALfrob}, $s(\tau)^2=P(z)$, and $s\sim12\sigma_ux$ near $u$. The weight is $w_\ell=m_\ell$ at $\ell=5,11$ (only $u_0$), $w_2=G_3(p_\tau,p_u)$ at $2$, with the trace taken on any branch, and $w_3=i_3(\tau,u)$ at $3$, with the trace taken on the branch $P^{(0)}$. The values $\lambda_\tau$ and $\lambda_u$ that enter $J_\tau,J_u$ are those of Lemma~\ref{lem:lamexact}.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:annulusN} and steps (b) and (c) of Proposition~\ref{prop:Bl511}, each pole $u$ contributes its weight times the Tate coefficient of $P_{u\to\tau}(\mathrm{Res}_u)$. The residue at $u_1$ is computed as at $u_0$ in step (c), with $D_{u_1}=-12$ and $\sigma_{u_1}$: the factor $\sqrt{D_u}$ of the residue cancels the one in $s_\tau=\sqrt{D_uD_\tau}\,\mathrm{tr}(J_uJ_\tau)$, and the contribution is $-6Bz\sigma_uw\,\mathrm{tr}(J_uJ_\tau)/s(\tau)$, which is $-m_\ell Bu_2/u_1$ of step (c) when $w=m_\ell$. At $\ell=2$ only the Green term occurs, since $p_\tau\in\{\frac12,\frac32,\frac52\}$ and $p_u\in\{1,2\}$ never coincide, and the branch average of the trace is the trace. At $\ell=3$ the Green term drops out, since the branch average of the trace is $0$ by (b), and only the collision term on the branch $P^{(0)}$ remains. The right-hand side is evaluated in $\Q_\ell(t(\tau))$ to precision $\ell^{90}$. This determines it exactly: each $s_\tau=\sqrt{D_uD_\tau}\,\mathrm{tr}(J_uJ_\tau)$ is an integer with $s_\tau^2<4|D_uD_\tau|$, since $n_\tau>0$, and $s(\tau)\sqrt{D_uD_\tau}$ is rational because $-3P(z)D_\tau$ is a square (Observation~\ref{obs:tatechar}(a)). The value is rational and equals $\mathrm{ord}_\ell W_z$ in every case, sign included. One point of each $\Q_\ell$-conjugacy class suffices; every other point of $Z_z$ in $A_\ell$ gives the same value, and the split points of $\frac1{100}$ at $3$ lie off $A_3$, so $c_3=0$ there: by step (3) of the lemma their paths to the poles pass through an end component, where the Dirichlet Green function vanishes:
+\[
+\begin{array}{c|ccc|c}
+(z,\ell)&D_\tau&p_\tau&w(\tau,u_0),\,w(\tau,u_1)&c_\ell=\mathrm{ord}_\ell W_z\\\hline
+(\frac1{54},2)&-12,-48&\frac52,\frac12&\frac13,\frac16\ /\ \frac16,\frac13&-1\\
+(\frac1{100},2)&-72,-8&\frac32&\frac12,\frac12&2\\
+(-\frac1{12},2)&-36,-4&\frac32&\frac12,\frac12&2\\
+(\frac1{324},2)&-120&\frac32&\frac12,\frac12&-2\\
+(-\frac1{108},2)&-84&\frac32&\frac12,\frac12&-2\\
+(-\frac1{2700},2)&-228&\frac32&\frac12,\frac12&-2\\
+(-\frac1{24300},2)&-372&\frac32&\frac12,\frac12&10\\
+(\frac1{39204},2)&-408&\frac32&\frac12,\frac12&2\\\hline
+(\frac1{54},3)&-12,-48&1&0,\frac12\ /\ \frac12,0&\frac12\\
+(\frac1{100},3)&-72,-8&0,2&\text{off }A_3&0\\
+(-\frac1{12},3)&-36,-4&\frac12,\frac32&0,0&0\\
+(\frac1{324},3)&-120&1&0,1\ /\ 1,0&1\\
+(-\frac1{108},3)&-84&1&\frac12,0\ /\ 0,\frac12&2\\
+(-\frac1{2700},3)&-228&1&0,\frac12\ /\ \frac12,0&-4\\
+(-\frac1{24300},3)&-372&1&0,\frac32\ /\ \frac32,0&6\\
+(\frac1{39204},3)&-408&1&0,1\ /\ 1,0&-\frac52
+\end{array}
+\]
+The same formula with $w=m_\ell$ gives $c_5=-1,4,-8$ and $c_{11}=\frac12$ directly, without the congruence used in Proposition~\ref{prop:Bl511}.
+\end{proof}
+
+\emph{Method} (\repofile{scripts/b_local_2_3.py}, output in \repofile{data/anomalous/b_local/b_local_2_3.json}; it reuses the functions of \repofile{scripts/b_local_5_11.py}). The script computes the Laurent solutions on $A_\ell$ exactly, transports the CM frames $J_P$ $\ell$-adically to precision $\ell^{90}$, checks the branch structure of (b) and the integrality and quaternion condition of $s_\tau$, and evaluates the signed formula of Proposition~\ref{prop:Bl23} at $\ell=2,3$ and at $\ell=5,11$; it prints \texttt{all match: True}.
+
+\emph{What the proof rests on.} Lemma~\ref{lem:annulusN} uses the Picard--Lefschetz formula \cite[XV]{SGA7} at each double point, after the tame base change and Kummer cover of its step (2), Igusa's theorem on the end components, and $H^1_{\rm par}(X,V)^\varepsilon=0$; the values $\lambda_\tau,\lambda_u$ are proved in Lemma~\ref{lem:lamexact}. The weights $w_2,w_3$ were found by fitting before the lemma was written down, so the sixteen values above are an independent check of it.
+
+\begin{corollary}[(G1$_z$) for the eight series]\label{cor:G1zeight}
+Let $z$ be one of the eight series of $(10,3,9)$ with rational $W_z$, and $p$ an ordinary prime as in Proposition~\ref{prop:G1zkummer}. Then $\kappa\mathcal L(\tau_z)=\log_pW_z$. In particular (G1$_z$) holds, with additive constant $0$.
+\end{corollary}
+\begin{proof}
+Assumption (A) of Proposition~\ref{prop:G1zkummer} holds by Theorem~\ref{thm:Afromcomp} and Proposition~\ref{prop:Cholds}. For (B), $c_\ell=e_\ell/\rho_z=\mathrm{ord}_\ell W_z$ holds at $\ell\nmid6\,\mathrm{den}(z)$ by Proposition~\ref{prop:Bsupport}, at $\ell=5,11$ by Proposition~\ref{prop:Bl511}, and at $\ell=2,3$ by Proposition~\ref{prop:Bl23}. By Lemma~\ref{lem:kummerQ}, $\rho_z\kappa\mathcal L(\tau_z)=\sum_{\ell\ne p}e_\ell\log_p\ell=\rho_z\log_pW_z$.
+\end{proof}
+
+
+\emph{The primes dividing $6\,\mathrm{den}(z)$.} By Propositions~\ref{prop:Cholds} and~\ref{prop:Bsupport}, (G1$_z$) for the eight series is equivalent to a statement at the primes dividing $6\,\mathrm{den}(z)$ alone:
+\[
+c_\ell=e_\ell/\rho_z=\mathrm{ord}_\ell W_z\qquad\text{for }\ell\in\{2,3\}\text{ and }\ell=5\ (1/100,\ -1/2700,\ -1/24300),\ \ell=11\ (1/39204).
+\]
+At $\ell\mid\mathrm{den}(z)$ the points of $Z_z$ and $u_\pm$ meet modulo $\ell$: $x(\tau_z)=z$ is $\ell$-adically close to $x(u_\pm)=\infty$. So $e_\ell$ is the local intersection of the cycles over $Z_z$ and $u_\pm$ on an integral model at $\ell$, of the Gross--Zagier--Zhang type \cite{GZ,Zha97}: the poles have CM by orders in $\Q(\sqrt{-3})$, the points of $Z_z$ by orders in $\Q(\sqrt{D_z})$, and the local term is weighted by $P_1$ (the Legendre polynomial of degree $k-1=1$) of the angle $s_\tau/(2\sqrt{-3}\sqrt{D_\tau})$ between the reductions of $\alpha_\tau$ and $\alpha_u$. At $\ell=5$ and $11$ this is Proposition~\ref{prop:Bl511}, and at $\ell=2,3$ it is Proposition~\ref{prop:Bl23}, with $\lambda_\tau$ from Lemma~\ref{lem:lamexact}; together they give Corollary~\ref{cor:G1zeight}. The rest of this paragraph records the obstruction as it stood before that proposition and the explicit-cycle route that was tried in parallel. What blocked the method of Proposition~\ref{prop:Bl511} there was concrete. The curve $X_0(6)$ has bad reduction at $2$ and $3$: its Deligne--Rapoport model is two copies of $X_0(3)$, resp.\ $X_0(2)$, crossing at the supersingular points, and the poles, of discriminants $-3$ and $-12$, are supersingular at $2$ and $3$, so they reduce into the crossing points; at $\ell\in\{2,3\}$ dividing $\mathrm{den}(z)$ the points of $Z_z$ that meet them modulo $\ell$ do too. (Every nonzero $\mathrm{ord}_\ell W_z$ with $\ell\in\{2,3\}$ occurs at an $\ell$ dividing $\mathrm{den}(z)$.) There the coefficient system $V$ is no longer constant on a residue disc, the vanishing cycles of step (b) are those of the model and not of the points, and the local term is the level-$N$ contribution of \cite[III]{GZ}, which in weight four needs the Eichler order of level $N/\ell$ in $B_{\ell,\infty}$ and a regular model of $X_0(6)$ with the Sym$^2$ local system extended across the crossings. On the rigid side this is the supersingular annulus $A_\ell$, where the local system has finite monodromy and becomes constant on a Kummer cover; this is how Lemma~\ref{lem:annulusN} and Proposition~\ref{prop:Bl23} get around it. Note also that the four series with $\mathrm{den}(z)$ a product of $2$ and $3$ ($\frac1{54}$, $-\frac1{12}$, $\frac1{324}$, $-\frac1{108}$) depend only on $\ell=2,3$. We know no result that supplies them. The algebraicity theorems for CM values of higher Green functions \cite{BEY21,BLY24} concern the archimedean value, which they show is $\frac1r\log|\alpha|$ for an algebraic $\alpha$; they give neither the local terms at primes dividing the level $6$ nor a link between $\alpha$ and the $\ell$-adic valuations $e_\ell$ of $E_z$. Such a link would follow from an explicit higher Chow cycle on the Kuga--Sato threefold whose boundary is the $\varepsilon$-combination of CM cycles, as in \cite{Sre22} for weight two: its value at the CM fibres would be one element $\beta\in\Q^\times\otimes\Q$ governing the archimedean, $\ell$-adic and $p$-adic realizations at once, and $\beta=W_z$ would give (B) at every $\ell$. We have not found such a cycle. The obstruction is concrete. On $X_0(6)$,
+\[
+j=\frac{(3t+1)^3(243t^3-405t^2+225t+1)^3}{t(t-1)^2(9t-1)^6},\qquad j-1728=\frac{(27t^2-18t-1)^2(729t^4-972t^3+270t^2-540t+1)^2}{t(t-1)^2(9t-1)^6}
+\]
+(checked against $j=E_4^3/\Delta$ to $O(q^{40})$). So $u_-$ ($t=-\frac13$) has $j=0$ and $u_+$ has $j=54000$, but the fibre $j=0$ also contains the three roots of $243t^3-405t^2+225t+1$. A cycle pulled back from the $j$-line whose boundary is the graph of the CM automorphism over $j=0$, or over $j=1728$ as in Mellit's construction \cite{Mel08} ($x_1+x_2=0$, $f=y_1-iy_2$ on $y^2=x^3+ax+b$), therefore also has boundary at the other points of that fibre. For $z=-\frac1{12}$, $Z_z$ is cut out by $(3t^2+6t-1)(27t^2-18t-1)$ and contains the two roots of $27t^2-18t-1$, but the four roots of the quartic factor lie outside $u\cup Z_z$. Removing the extra boundary needs the $\varepsilon$-combination of CM cycles over those points to be rationally trivial, which is a statement of the same kind as (B). A cycle adapted to the level-$6$ structure, or a reduction of the $\varepsilon$-twisted pairing to level one, would avoid this. The second does not hold in the naive form. Since $\pi_a=\pi_1\circ W_a$, a level-one pairing at $\tau_z$ is a level-$6$ pairing against $W_a(\pi_1^{*}(y))$, the Atkin--Lehner image of a full fibre of $\pi_1\colon X_0(6)\to X(1)$. We tested exactly, in $\mathbb{Q}(\sqrt{-3})$, whether $[u_-]-[u_+]$ lies in the span of such divisors $W_a(\pi_1^{*}(\pi_1(W_aP)))$, $a\in\{1,2,3,6\}$, with $P$ running over the Hecke-orbit points reached from $u_\pm$ in up to three steps (2370 points, 384 divisors). It does not: the rank goes up by one in each case. The fibres over $j=0$ and $j=54000$ always carry other CM points that do not cancel. So the extra boundary cannot be removed this way, and we stop this route (script \repofile{scripts/x06_level_one_split.py}). What is proved is that the period is $\sum c_\ell\log_p\ell$ over the primes dividing $6\,\mathrm{den}(z)$ only, which is the ``moreover'' of Conjecture~\ref{conj:A}. If the $c_\ell$ are rational and independent of $p$, as the semistable description of $e_\ell$ suggests, Observation~\ref{obs:G1zhigh}(a) rules out every rational vector $(c_\ell)\ne(\mathrm{ord}_\ell W_z)$ of small height, but numerics alone cannot rule out all of them.
+
+\subsection{\texorpdfstring{The five series with quadratic $W_z$}{The five series with quadratic Wz}}\label{sec:twisted}
+ For the five series with quadratic $W_z$ the extension $E_z$ of Lemma~\ref{lem:tatechar} is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$, with $F=\Q(\sqrt m)$ real quadratic, $m=5,6,2,33,177$ for $z=-\frac1{45},\frac1{900},\frac1{10404},-\frac1{396},-\frac1{1123596}$, and class number $1$ in each case. We carry the chain over. Write $\alpha\mapsto\alpha'$ for the conjugation of $F$, $\mathfrak u_m$ for a fundamental unit ($\frac{1-\sqrt5}2$, $5-2\sqrt6$, $1+\sqrt2$, $23-4\sqrt{33}$, $62423-4692\sqrt{177}$), and $(\cdot)^-$ for the part of a $\mathrm{Gal}(F/\Q)$-module on which conjugation acts by $-1$. For $\alpha\in F^\times$ define $b_p(\alpha)\in\Q_p$ and $b_\infty(\alpha)\in\mathbb R$ by
+\[
+\log_p\alpha-\log_p\alpha'=2\,b_p(\alpha)\sqrt m\ \text{ in }F\otimes\Q_p,\qquad b_\infty(\alpha)=\frac{\log|\alpha|-\log|\alpha'|}{2\sqrt m}\ \text{ (real embedding, }\sqrt m>0).
+\]
+So $b_p$ is the $b_p$ of Observation~\ref{obs:G1zhigh}(b) ($\log_pW=a_p+b_p\sqrt m$), $b_\infty$ is $\operatorname{Im}_k\log$ of Observation~\ref{obs:arch}, both are additive, and both vanish on $\Q^\times$ and on roots of unity. Since $\mathfrak u_m\mathfrak u_m'=\pm1$, $b_p(\mathfrak u_m)=\log_p\mathfrak u_m/\sqrt m\ne0$ and $b_\infty(\mathfrak u_m)=\log|\mathfrak u_m|/\sqrt m\ne0$.
+
+\begin{lemma}[twisted Kummer classes]\label{lem:kummertw}
+Let $S\ni p$ be a finite set of primes containing those ramified in $F$, and $0\to\Q_p(1)\otimes\chi_m\to E\to\Q_p\to0$ an extension of $G_{\Q,S}$-representations, crystalline at $p$.
+\begin{itemize}
+\item[(a)] Restriction to $G_F$ identifies $H^1(G_{\Q,S},\Q_p(1)\otimes\chi_m)$ with $(\mathcal O_{F,S}^\times\otimes\Q_p)^-$. Write $[E]|_{G_F}=\kappa(\beta)$, $\beta\in(\mathcal O_{F,S}^\times\otimes\Q_p)^-$.
+\item[(b)] Let $\ell\ne p$. If $\ell$ is inert or ramified in $F$, then $H^1(\Q_\ell,\Q_p(1)\otimes\chi_m)=0$. If $\ell=\mathfrak l\mathfrak l'$ splits, restriction to $G_{F_{\mathfrak l}}=G_{\Q_\ell}$ followed by $\mathrm{ord}_\ell$ identifies $H^1(\Q_\ell,\Q_p(1)\otimes\chi_m)$ with $\Q_p$, and sends $[E]$ to $e_{\mathfrak l}=v_{\mathfrak l}(\beta)=\frac12\bigl(v_{\mathfrak l}(\beta)-v_{\mathfrak l'}(\beta)\bigr)$.
+\item[(c)] $v_{\mathfrak p}(\beta)=0$ for $\mathfrak p\mid p$, and the Bloch--Kato logarithm of $E|_{G_{\Q_p}}$, with values in $D_{\rm dR}(\Q_p(1)\otimes\chi_m)=\sqrt m\,\Q_p\subset F\otimes\Q_p$, is $\log_p\beta=b_p(\beta)\sqrt m$.
+\item[(d)] $\beta$ is determined by the $e_{\mathfrak l}$ up to a factor in $(\mathcal O_F^\times\otimes\Q_p)^-=\Q_p\cdot\mathfrak u_m$. The class $\kappa(\mathfrak u_m)$ is crystalline at $p$ and restricts to $0$ at every $\ell\ne p$.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+(a) $\mathrm{Gal}(F/\Q)$ has order $2$, so inflation--restriction identifies $H^1(G_{\Q,S},\Q_p(1)\otimes\chi_m)$ with the part of $H^1(G_{F,S},\Q_p(1))$ on which the conjugation acts by $\chi_m=-1$. Kummer theory over $\mathcal O_{F,S}$, as in Lemma~\ref{lem:kummerQ} (the class group is finite), gives $H^1(G_{F,S},\Q_p(1))=\mathcal O_{F,S}^\times\otimes\Q_p$.
+(b) If $\ell$ is inert, Frobenius acts on $\Q_p(1)\otimes\chi_m$ by $-\ell\ne1$; if $\ell$ is ramified, inertia acts through $\chi_m\ne1$. Either way $H^0(\Q_\ell,\Q_p(1)\otimes\chi_m)=0$ and, by local duality, $H^2(\Q_\ell,\Q_p(1)\otimes\chi_m)=H^0(\Q_\ell,\Q_p\otimes\chi_m)^\vee=0$. The local Euler characteristic at $\ell\ne p$ is $0$, so $H^1=0$. If $\ell$ splits, $\chi_m$ is trivial on $G_{\Q_\ell}$ and the identification is that of Lemma~\ref{lem:kummerQ}. As $\beta'=\beta^{-1}$ in $F^\times\otimes\Q_p$, $v_{\mathfrak l'}(\beta)=-v_{\mathfrak l}(\beta)$.
+(c) If $p$ is inert in $F$, the valuation at $p$ is conjugation-invariant and so vanishes on the minus part. If $p$ splits, crystallinity at $\mathfrak p$ kills the coefficient of $\mathfrak p$ as in Lemma~\ref{lem:kummerQ}. In both cases the Bloch--Kato logarithm on $G_F$ is $\log_p$ at the places above $p$, which on the minus part is $\frac12(\log_p\beta-\log_p\beta')=b_p(\beta)\sqrt m$.
+(d) The kernel of $\beta\mapsto(v_{\mathfrak l}(\beta))_{\mathfrak l}$ on $(\mathcal O_{F,S}^\times\otimes\Q_p)^-$ is $(\mathcal O_F^\times\otimes\Q_p)^-$, and $\mathcal O_F^\times\otimes\Q=\Q\,\mathfrak u_m$ lies in the minus part because $\mathfrak u_m'=\pm\mathfrak u_m^{-1}$. The class of a unit has valuation $0$ everywhere, so it vanishes at split $\ell$, and at inert or ramified $\ell$ by (b); it is crystalline at $p$ by \cite[Ex.~3.9]{BK90}.
+\end{proof}
+
+\begin{proposition}[twisted (C) and (A)]\label{prop:Ctwist}
+Let $z$ be one of the five series and $p\ge5$ ordinary as in Proposition~\ref{prop:Cholds}. Then (C) holds, with the same set $S$, and the extension $E_z$ of Lemma~\ref{lem:tatechar} is crystalline at $p$, unramified outside $S$, with Bloch--Kato logarithm $\rho_z\,\kappa\mathcal L(\tau_z)$, where
+\[
+\rho_z=\frac{r_1}{2cBz}\sqrt{\frac{-3P(z)}{D_z}}=q_z\sqrt m,\qquad q_z\in\Q^\times\ \text{independent of }p .
+\]
+Consequently $b_p(\beta)=q_z\,\kappa\mathcal L(\tau_z)$ for the element $\beta$ of Lemma~\ref{lem:kummertw}(a) attached to $E_z$.
+\end{proposition}
+\begin{proof}
+The proof of Proposition~\ref{prop:Cholds} uses about $z$ only that $\mathrm{num}(z)=\pm1$, in step (e), and this holds for all thirteen series; the primes ramified in $F\subset L_z(\sqrt{-3})$ divide $3\,\mathrm{disc}(L_z)$ and lie in $S$. The proof of Theorem~\ref{thm:Afromcomp} goes through word for word up to its last display. There $-3P(z)/D_z=m/D_z^2$ is $m$ times a square instead of a square, so $\rho_z\in\Q^\times\sqrt m$. Since $v_z^{\rm dR}/\sqrt{D_zP(z)}$ and $v_u^{\rm dR}/\sqrt{-3}$ are $\Q$-rational, the logarithm lies in $\sqrt m\,\Q_p=D_{\rm dR}(\Q_p(1)\otimes\chi_m)$, and Lemma~\ref{lem:kummertw}(c) gives the last sentence.
+\end{proof}
+
+\begin{proposition}[twisted (B)]\label{prop:Btwist}
+In the setting of Proposition~\ref{prop:Ctwist}, put $c_{\mathfrak l}=e_{\mathfrak l}/\rho_z$ for $\mathfrak l$ above a split $\ell\ne p$.
+\begin{itemize}
+\item[(a)] $e_\ell=0$, i.e.\ $E_z$ is split at $\ell$, for every $\ell\ne p$ with $\ell\nmid6\,\mathrm{den}(z)$, and for every $\ell\mid6\,\mathrm{den}(z)$ that is inert or ramified in $F$.
+\item[(b)] At the split primes $\ell\mid6\,\mathrm{den}(z)$,
+\[
+c_{\mathfrak l}\sqrt m=\frac{r_z}2\bigl(v_{\mathfrak l}(W_z)-v_{\mathfrak l'}(W_z)\bigr),
+\]
+with $\sqrt m$ read in $F_{\mathfrak l}=\Q_\ell$. This holds at all sixteen places of $\Q(t_\tau)$ above these $\ell$ (four of degree one, or two of degree two, for each pair $(z,\ell)$), each of which lies over $\mathfrak l$ or $\mathfrak l'$:
+\[
+\begin{array}{c|cccc|c}
+(z,\ell)&\text{places}&\text{weights}&c_{\mathfrak l}\sqrt m&\frac12(v_{\mathfrak l}-v_{\mathfrak l'})(W_z)&r_z\\\hline
+(\frac1{900},5)&4&m_\ell=1&\pm\frac3{16}&\pm\frac32&\frac18\\
+(\frac1{10404},17)&4&m_\ell=1&\pm\frac1{16}&\pm\frac32&\frac1{24}\\
+(-\frac1{396},2)&2&G_3=\frac12,\frac12&\pm6&\pm6&1\\
+(-\frac1{1123596},2)&2&G_3=\frac12,\frac12&\mp2&\mp6&\frac13\\
+(-\frac1{1123596},23)&4&m_\ell=1&\pm4&\pm12&\frac13
+\end{array}
+\]
+\end{itemize}
+In particular $\beta=(W_z/W_z')^{q_zr_z/2}\cdot\mathfrak u_m^{\,q_zy_p}$ in $(\mathcal O_{F,S}^\times\otimes\Q_p)^-$ for a unique $y_p\in\Q_p$. For $-\frac1{45}$ there is no split prime dividing $6\,\mathrm{den}(z)=2\cdot3^3\cdot5$, so $\beta$ is a pure unit.
+\end{proposition}
+\begin{proof}
+(a) For $\ell\notin S$ the proof of Proposition~\ref{prop:Bsupport} applies, with $H^1_{\rm ur}(\Q_\ell,\Q_p(1)\otimes\chi_m)=0$ because Frobenius acts by $\pm\ell\ne1$. For $\ell\in S$, $\ell\nmid6\,\mathrm{den}(z)$, the same proof shows that the class vanishes over a finite extension $K'$ of $\Q_\ell$, and restriction $H^1(\Q_\ell,-)\to H^1(K',-)$ is injective with $\Q_p$-coefficients. At inert or ramified $\ell$ the group is $0$ by Lemma~\ref{lem:kummertw}(b).
+(b) The geometry at $\ell$ is that of Propositions~\ref{prop:Bl511} and~\ref{prop:Bl23}: at $\ell=5,17,23$, with $\mathrm{ord}_\ell z=-2$, each point of $Z_z$ lies in the residue disc of one pole with $m_\ell=1$; at $\ell=2$ the points lie on the supersingular annulus with $p_\tau=\frac32$, and Lemma~\ref{lem:annulusN} gives the Green weights $G_3(\frac32,p_u)=\frac12$ for both poles. So the signed formula of Proposition~\ref{prop:Bl23} computes $c_{\mathfrak l}$, with $\lambda_\tau$ from Lemma~\ref{lem:lamexact}(ii), whose proof uses only Lemma~\ref{lem:ramrel} and so holds for all thirteen series, and $\lambda_{u}$ from Lemma~\ref{lem:lamexact}(iii). Exactness is as in Proposition~\ref{prop:Bl23}: $s_\tau\in\Z$ with $s_\tau^2<4|D_uD_\tau|$, and now $s(\tau)\sqrt{D_uD_\tau}\in\Q^\times\sqrt m$, so $c_{\mathfrak l}\sqrt m$ is rational with bounded denominator and its $\ell$-adic value to precision $\ell^{36}$ ($\ell\ge5$) or $2^{90}$ determines it. The table is the output. The last sentence follows from (a), (b), Lemma~\ref{lem:kummertw}(b),(d) and $e_{\mathfrak l}=\rho_zc_{\mathfrak l}$, since $(W_z/W_z')^{1/2}$ has $v_{\mathfrak l}=\frac12(v_{\mathfrak l}-v_{\mathfrak l'})(W_z)$.
+\end{proof}
+\emph{Method and consistency checks} (\repofile{scripts/b_local_twisted.py}, output in \repofile{data/anomalous/b_local/b_local_twisted.json}; it reuses \repofile{scripts/b_local_2_3.py}). Besides the table, the script evaluates the signed formula at every place where Lemma~\ref{lem:kummertw}(b) forces $0$. Where a point meets a pole there, the value is indeed $0$: at the ramified $\ell=2$ for $\frac1{900}$ and $\frac1{10404}$ the two poles contribute with weights $\frac12,\frac12$ and cancel to $2^{-83}$, and at the ramified $\ell=5,11,59$ (for $-\frac1{45},-\frac1{396},-\frac1{1123596}$), with $m_\ell=\frac12$, the trace vanishes to $\ell^{-32}$. At $\ell=3$ no point of $Z_z$ meets a pole on $A_3$, so all weights are $0$. These are checks of Lemma~\ref{lem:annulusN} and Proposition~\ref{prop:Bl23} in a case they were not fitted to. It also computes $\lambda_\tau$ by \texttt{lindep} and checks that it equals Lemma~\ref{lem:lamexact}(ii) exactly for the five irreducible factors of $x-z$, and it computes in $F$ (PARI \texttt{bnfinit}) the minus part of $W_z$: it is supported exactly on the split primes dividing $6\,\mathrm{den}(z)$ listed in the table; the ramified primes $2,3,11,59$ that divide $W_z$ drop out of $W_z/W_z'$.
+
+\begin{corollary}[twisted (G1$_z$) up to the unit]\label{cor:G1ztwist}
+For the five series and every ordinary $p$ as in Proposition~\ref{prop:Cholds},
+\[
+\kappa\mathcal L(\tau_z)=r_z\,b_p(W_z)+y_p\,b_p(\mathfrak u_m),\qquad y_p\in\Q_p .
+\]
+So the twisted form of (G1$_z$), $\kappa\mathcal L(\tau_z)=r_zb_p(W_z)$, holds if and only if $y_p=0$. For $-\frac1{45}$, where $W_z=-\mathfrak u_m$, the statement is that $\kappa\mathcal L(\tau_z)/b_p(\mathfrak u_m)$ equals $r_z+y_p$, and (G1$_z$) says it is $-\frac43$.
+\end{corollary}
+\begin{proof}
+Apply $b_p$ to the last display of Proposition~\ref{prop:Btwist} and divide by $q_z$ (Proposition~\ref{prop:Ctwist}). As in Remark~\ref{rem:rhocancels}, the value of $q_z$ is not needed.
+\end{proof}
+Numerically $y_p=0$: Observation~\ref{obs:G1zhigh}(b) gives $\kappa\mathcal L(\tau_z)\equiv r_zb_p(W_z)$ modulo $p^{K+1}$ at $563$, $66$, $22$ and $5$ pairs for $K=1,\dots,4$, and $v_p(b_p(\mathfrak u_m))=1$ at all but two of the $563$ (below), so $v_p(y_p)\ge K$ there.
+
+\emph{The exponent of the unit.} Corollary~\ref{cor:G1ztwist} isolates the one datum that the local computations cannot reach, and Lemma~\ref{lem:kummertw}(d) says why. The Bloch--Kato Selmer group $H^1_f(\Q,\Q_p(1)\otimes\chi_m)$, of classes unramified away from $p$ and crystalline at $p$, is the line $\Q_p\,\kappa(\mathfrak u_m)$, and its classes are $0$ at every $\ell\ne p$, not merely unramified. So $y_p$ is the coordinate of $[E_z]$ along a Selmer line, and no local condition, at $\ell\ne p$ or at $p$, sees it. In particular the ``exponent of the fundamental unit in $W_z$'' is not a local invariant. As a number it depends on the choice of generators of the primes of $F$: with PARI's generators $W_z/W_z'=\mathfrak u_m^{2u}\prod(\gamma/\gamma')^{v_\gamma}$ with $u=1,\frac12,1,4,4$. What is canonical is $y_p$, the deviation from $W_z^{r_z}$; for $-\frac1{45}$ the canonical number is $r_z+y_p$, predicted to be $-\frac43$. A determination of $y_p$ needs a global input that ties the classes $E_z$ for different $p$ to one object, and a second realization in which the unit is visible.
+
+\begin{definition}[Hypothesis (Mot$_z$)]\label{hyp:Motz}
+There is a morphism $\xi_z\colon\Q(0)\to\Q(1)\otimes\chi_m[1]$ in Voevodsky's category $DM_{\rm gm}(\Q)\otimes\Q$ \cite{Voe00} whose $p$-adic \'etale realization is $[E_z]$ for every ordinary $p$. Here $E_z$ is built from the cycle classes $v_z,v_u$ of Lemma~\ref{lem:tatechar}, so its normalization does not depend on $p$. Equivalently, the elements $\beta$ of Lemma~\ref{lem:kummertw}(a) attached to $E_z$ at the various $p$ are the images of one $\beta_{\rm mot}\in(F^\times\otimes\Q)^-$.
+\end{definition}
+\emph{Why (Mot$_z$) is expected.} $\mathrm{Hom}(\Q(0),\Q(1)\otimes\chi_m[1])=H^1_{\mathcal M}(F,\Q(1))^-=(F^\times\otimes\Q)^-$, and its $p$-adic realization is the Kummer map \cite{Voe00,Hub00}. The group $M_z$ is cut out by the correspondences $e_\varepsilon$, $e_{G'}$ and Scholl's projector from the cohomology of the pair $(\bar W'\smallsetminus D_1,D_2)$ of the proof of Proposition~\ref{prop:Cholds}, whose motive exists in $DM_{\rm gm}$ together with the triangle that realizes $(*)$. The Tate line at $\tau$ is the class of the graph $\Gamma_{\alpha_\tau}$ in $h^2(E_\tau\times E_\tau)$, and the projection onto it along the $K$-eigenlines is given by algebraic cycles (Chow--K\"unneth for abelian surfaces \cite{DM91}); the same holds at the poles. So the composite that defines $E_z$ in Lemma~\ref{lem:tatechar} (restrict to the Tate line of the quotient, take the connecting map, project to the Tate line of the subobject) is a morphism in $DM_{\rm gm}$. This sketch has one step that is not routine, and it is the real content of (Mot$_z$). The triangle realizes $(*)$ with quotient the Tate line of the poles only because $H^1(X,j_*V)^\varepsilon=0$ (Lemma~\ref{lem:green}(ii)), and that is a statement about realizations. In $DM_{\rm gm}$ one needs the corresponding motive to vanish: the Chow motive $N_\varepsilon=(\bar W',e_\varepsilon\Pi)$, with $\Pi$ Scholl's cuspidal projector, has zero realizations because $S_4(\Gamma_0(6))^\varepsilon=0$, and $\xi_z$ is defined as a morphism between Artin--Tate objects only if $N_\varepsilon=0$. Otherwise the $\varepsilon$-part of the motive of the pair has a third graded piece $N_\varepsilon$, invisible to every realization, and the connecting map need not factor through $\mathrm{Hom}(\Q(0),\Q(1)\otimes\chi_m[1])$. A homologically trivial idempotent is $0$ when the motive is finite-dimensional in Kimura's sense \cite{Kim05}, so $N_\varepsilon=0$ would follow from Kimura finite-dimensionality of the Kuga--Sato threefold $\bar W'$; we know no reference that proves it for this threefold. Given $N_\varepsilon=0$, the rest is in the literature: the $\ell$-adic realization commutes with the six operations \cite{CD16}, so it carries the localization triangle of the pair to the long exact sequence of relative \'etale cohomology used in Proposition~\ref{prop:Cholds}, and on $\mathrm{Hom}(\Q(0),\Q(1)[1])=F^\times\otimes\Q$ it is the Kummer map \cite{Hub00,CD16}. The same input appears in \cite{BF25}: there the Gross--Zagier conjecture is derived from a standard conjecture on motives, and it is proved unconditionally in level $1$ and weight $4$, where the relevant motive (of $\mathcal M_{1,3}$) is mixed Tate. Deligne's conjecture on $1$-motives \cite{BRS03}, which would give a Kummer description directly, does not apply: it concerns the part of $H^j(X,Y)$ of weights $\le2$, while the graded pieces of $(*)$ have weights $2$ and $4$. So we state (Mot$_z$) as a hypothesis, and its exact content is $N_\varepsilon=0$.
+
+\begin{definition}[Hypothesis (Arch$_z$)]\label{hyp:Archz}
+Under (Mot$_z$), the real regulator of $\xi_z$, i.e.\ $b_\infty$ of the element $\beta_{\rm mot}\in(F^\times\otimes\Q)^-$ that it defines, is $q_z\,X_\infty(z)$, with $q_z$ of Proposition~\ref{prop:Ctwist} and $X_\infty$ of Observation~\ref{obs:arch}.
+\end{definition}
+This is the archimedean twin of Proposition~\ref{prop:Ctwist}: the real period of the extension of mixed Hodge structures is the Tate coordinate of the difference between the $\mathrm{Fil}^0$-lift and the real lift, the real lift is given by the single-valued primitive of $g$, whose Tate coordinate at $\tau_z$ is the regularized Green value $V$ (the motivic interpretation of \cite{BF25}), and the de Rham constants are those of Theorem~\ref{thm:Afromcomp}. We have not proved it.
+
+Only a weaker form is needed. Call (Arch$'$) the statement that the real regulator of $\xi_z$ is $c\,q_zX_\infty(z)$ for one real number $c\ne0$, the same for all thirteen series. This is what the comparison above gives without fixing normalizations: the constants $a$, $\pm2$ and the factor of $e_\varepsilon$ are shared by the $p$-adic and the real computation, the Tate projection is along the $K$-eigenlines in both (they are the unit-root splitting at $p$ by Lemma~\ref{lem:split} and the Hodge splitting at $\infty$), and only the dictionary constant between the $V$-valued primitive and the scalar Eichler integrals ($r_0$ at $p$) can differ. Assume (Mot$_z$) for the eight series with rational $W_z$ as well. There $\beta_{\rm mot}=W_z^{q_zr_z}$ by Corollary~\ref{cor:G1zeight}, so (Arch$'$) gives $q_zr_z\log W_z=c\,q_zX_\infty(z)$, and Observation~\ref{obs:arch} gives $|c-1|<10^{-79}$. For the five series, (Arch$'$) and Proposition~\ref{prop:unitexp}(a) then give $y\,b_\infty(\mathfrak u_m)=(c-1)r_zb_\infty(W_z)+c\,(X_\infty(z)-r_zb_\infty(W_z))$, so $|y|<10^{-78}$ without knowing $c$.
+
+\begin{proposition}[what fixes the unit exponent]\label{prop:unitexp}
+Let $z$ be one of the five series.
+\begin{itemize}
+\item[(a)] Under (Mot$_z$), $\beta_{\rm mot}=(W_z/W_z')^{q_zr_z/2}\,\mathfrak u_m^{q_zy}$ with $y\in\Q$, and $y_p=y$ for every ordinary $p$. So the twisted (G1$_z$) at one ordinary prime implies it at all of them.
+\item[(b)] Under (Mot$_z$), if $y\ne0$ then the numerator of $y$ is divisible by every prime $p$ at which Observation~\ref{obs:G1zhigh}(b) checked $\kappa\mathcal L(\tau_z)\equiv r_zb_p(W_z)\pmod{p^2}$ and $v_p(b_p(\mathfrak u_m))=1$. These are $115$, $113$, $121$, $107$ and $105$ primes below $1500$ for the five series in the order of the table of Observation~\ref{obs:G1zhigh}(b), with product above $10^{310}$, $10^{298}$, $10^{324}$, $10^{285}$ and $10^{289}$; the two exceptions are $p=29,37$ for $-\frac1{396}$, where $v_p(b_p(\mathfrak u_m))=2$.
+\item[(c)] Under (Mot$_z$) and (Arch$_z$),
+\[
+y=\frac{X_\infty(z)-r_z\,b_\infty(W_z)}{b_\infty(\mathfrak u_m)},
+\]
+and Observation~\ref{obs:arch} gives $|y|<10^{-80}$. So $y=0$, and (G1$_z$) holds in its twisted form at every ordinary $p$, as soon as the denominator of $y$ is known to be below $10^{80}$ and the error of the computed $X_\infty(z)$ is certified. With (b) the requirement drops to a denominator below $10^{364}$: if $y=a/b\ne0$, then $|a|>10^{285}$ and $|y|<10^{-78}$ force $b>10^{363}$.
+\end{itemize}
+\end{proposition}
+\begin{proof}
+(a) For every $p$, $\beta_{\rm mot}$ is the $\beta$ of Lemma~\ref{lem:kummertw}(a). By Proposition~\ref{prop:Btwist}(b) its minus valuations are those of $(W_z/W_z')^{q_zr_z/2}$, and these are rational, so $\beta_{\rm mot}(W_z/W_z')^{-q_zr_z/2}$ lies in $(\mathcal O_F^\times\otimes\Q)^-=\Q\,\mathfrak u_m$ and defines $y\in\Q$ independent of $p$. Compare with Proposition~\ref{prop:Btwist}.
+(b) By (a) and Corollary~\ref{cor:G1ztwist}, $y\,b_p(\mathfrak u_m)=\kappa\mathcal L(\tau_z)-r_zb_p(W_z)\equiv0\pmod{p^2}$, so $v_p(y)\ge1$ when $v_p(b_p(\mathfrak u_m))=1$. The values of $v_p(b_p(\mathfrak u_m))$ are computed from $\mathfrak u_m^{p^2-1}$ modulo $p^3$ (\texttt{unit\_divisibility} in \repofile{scripts/b_local_twisted.py}).
+(c) Apply $b_\infty$ to (a) and use (Arch$_z$): $q_zX_\infty(z)=q_zr_zb_\infty(W_z)+q_zy\,b_\infty(\mathfrak u_m)$, and $b_\infty(\mathfrak u_m)\ne0$. Observation~\ref{obs:arch} is $X_\infty(z)=r_zb_\infty(W_z)$ to about $80$ digits for all thirteen series of $(10,3,9)$; for the five it was recomputed here, with agreement to $82$ digits (\repofile{scripts/g3_archimedean_green.py}).
+\end{proof}
+So the exponent of the fundamental unit is explained in the following sense. It is the coordinate of one global class along the Selmer line, invisible to every local computation. Under (Mot$_z$) it is a single rational number shared by all $p$ and by the real place, the $p$-adic data force it to be $0$ or of height above $10^{285}$, and under (Arch$_z$) it is pinned to $0$ by the real Green value, which sees the unit through $b_\infty(\mathfrak u_m)=\log|\mathfrak u_m|/\sqrt m$. In other words, $W_z$ carries exactly the power of $\mathfrak u_m$ that makes the archimedean identity of Observation~\ref{obs:arch} hold, and (Mot$_z$) transfers that to every $p$. For $-\frac1{45}$, where all of $W_z$ is a unit, this is the whole content.
+
+\emph{What is missing.} The unit exponent is not closed. The steps still open, in order of difficulty:
+\begin{itemize}
+\item[(1)] $N_\varepsilon=0$, the motivic vanishing behind (Mot$_z$) (see the paragraph after Definition~\ref{hyp:Motz}). This is the one input of a different kind: it would follow from Kimura finite-dimensionality of $\bar W'$, or from a model of the $\varepsilon$-part that is mixed Artin--Tate, as $\mathcal M_{1,3}$ is in level $1$ \cite{BF25}.
+\item[(2)] (Arch$'$): the real period of the Hodge realization of $M_z$ is the Tate coordinate at $\tau_z$ of the single-valued primitive of $g$, with a dictionary constant independent of $z$. This is a computation with Bol's identity, the archimedean twin of Theorem~\ref{thm:Afromcomp}; the eight rational series then fix the constant.
+\item[(3)] A bound $\mathrm{den}(y)<10^{364}$. Here $\mathrm{den}(y)$ divides $\mathrm{num}(q_z)\,\mathrm{den}(q_zy)$; the second factor is supported on the primes where the integral \'etale lattices or the projectors $e_\varepsilon,e_{G'},\Pi$ and the Tate projections are not integral, and the first needs $q_z$ explicitly.
+\item[(4)] A certified error bound for $X_\infty(z)$, which is now a value of a $q$-series computed in floating point.
+\end{itemize}
+Steps (2)--(4) are finite computations. Step (1) is not, and until it is supplied the twisted (G1$_z$) rests on (Mot$_z$). The rational series need neither hypothesis, because there $(\mathcal O_\Q^\times\otimes\Q)=0$ and the local data determine $\beta$ (Lemma~\ref{lem:kummerQ}).
+
+\subsection{The congruence at ordinary primes}
+\begin{theorem}[(G3) for $(10,3,9)$ at every ordinary prime]\label{thm:G3all}
+In the setting above, $\kappa\mathcal L(\tau_z)\in p\Z_p$ and
+\[
+C\equiv T_0\pmod p\iff\kappa\mathcal L(\tau_z)\equiv\eta_p\log_pW_z\pmod{p^2}.
+\]
+In particular, under (G1$_z$), which holds for the eight series in the table above by Corollary~\ref{cor:G1zeight}, $C\equiv\eta_pT_0\pmod p$, and (G3) holds at $(z,p)$ whenever $\eta_p=1$. By Lemma~\ref{lem:ALfrob} this covers every ordinary $p\ge5$, of either residue modulo $3$, for the eight series in the table above, including the class-number-four points $1/324$ and $-1/108$.
+\end{theorem}
+\begin{proof}
+Put $\ell=\log_pW_z$; as $W_z$ is a $p$-adic unit times a power of $p$ and $\log_pp=0$, $\ell\in p\Z_p$, so $T_0=-\ell/p\in\Z_p$. By Proposition~\ref{prop:fident}, $\kappa\mathcal L(\tau_z)=\frac{p}{p-\eta_p}\kappa(\theta h)(\tau_z)\in p\Z_p$, and $C\equiv-\eta_p\kappa\mathcal L(\tau_z)/p\pmod p$ because $\kappa\mathcal L(\tau_z)\equiv0\pmod p$. So $C\equiv T_0$ iff $\eta_p\kappa\mathcal L(\tau_z)\equiv\ell\pmod{p^2}$.
+\end{proof}
+This route does not use conductor-$p$ points, Lemma~\ref{lem:frobcrit}, the Frobenius-fixed hypothesis, or $v_p(\log_pY)\ge2$. Comparing with Theorem~\ref{thm:P3cond}, it also gives $v_p(\log_pY)\ge2$ at Frobenius-fixed points under the same hypotheses. Conversely, at every pair with $\eta_p=1$ where $C\equiv T_0$ has been verified, Theorem~\ref{thm:G3all} shows that (G1$_z$) holds modulo $p^2$; so the data below are a direct test of (G1) at $z$.
+
+\emph{The sign at $p\equiv2\pmod3$.} For the unnormalized primitive of Lemma~\ref{lem:frobcrit} one finds $\mathcal L(\tau_z)\equiv\chi_{-3}(p)\log_pW_z$ at Frobenius-fixed points; with the normalization of Proposition~\ref{prop:Lnorm} the factor $\chi_{-3}(p)$ moves into $\eta_p=\chi_{-3}(p)\varepsilon_p$, and Theorem~\ref{thm:G3all} needs no separate sign. The factor $\chi_{-3}(p)$ is the Frobenius of the pole, which is supersingular exactly when $p\equiv2\pmod3$ (Lemma~\ref{lem:ALSbook}(e)); the factor $\varepsilon_p$ comes from Frobenius moving $\tau_z$ by an Atkin--Lehner involution. For the eight series above they cancel at ordinary $p$. For $-1/45$ and $-1/396$ they do not always cancel, and Theorem~\ref{thm:G3all} predicts $C\equiv-T_0\pmod p$ at the ordinary primes with $\eta_p=-1$. With the quadratic $W_z$ of Observation~\ref{obs:G1zhigh}(b) this was tested, at precision $p^4$ and beyond, and it holds. By Lemma~\ref{lem:tatechar}, $G_\Q$ acts on the twisted Tate line $\Q_p(1)\otimes\chi_m$ of $E_z$ through $\chi_m$, $m=-3D_zP(z)$, which at an ordinary $p$ is unramified with $\chi_m(\mathrm{Frob}_p)=\chi_{-3}(p)(\frac{P(z)}p)\chi_{D_z}(p)=\eta_p$. On the de Rham side the same number is the ratio of the Frobenius eigenvalues on the two Tate lines: $\chi_{-3}(p)\,p$ on that of the pole, which is $-p$ exactly when the pole is supersingular (Lemma~\ref{lem:ALSbook}(e)), and $\varepsilon_p\,p$ on that of $\tau_z$, which $\varphi$ moves to $W\tau_z$ (Lemma~\ref{lem:ALfrob}); this ratio is the factor $1-\eta_p/p$ of Proposition~\ref{prop:fident}. So the sign $\eta_p$ in Theorem~\ref{thm:G3all} is produced by the proof chain itself, on both sides of the comparison, and at $p\equiv2\pmod3$ it is the supersingular pole that contributes $\chi_{-3}(p)=-1$. What the chain does not produce is (G1$_z$) itself, i.e.\ (C) and (B).
+
+\begin{observation}[the sign from the series alone]\label{obs:tatechar}
+\emph{Method} (\repofile{scripts/g3_tate_character.py}, output in \repofile{data/anomalous/g3_tate_character.json}; pure Python, exact arithmetic modulo $p^3$). For all $13$ series and all primes $7\le p<5000$ prime to $z$, $P(z)$, $A$ and $B$, the script computes $S_p$, the character $\chi(p)$ with $S_p\equiv A\chi(p)p\pmod{p^2}$, the anomaly $X_p$, $\varepsilon^u_p=u_{p-1}\bmod p$, and the value of $\kappa\mathcal L(\tau_z)$ predicted by (G1$_z$), i.e.\ $\log_pW_z$ or $r_zb_p(W_z)$ with $W_z$ as in Observation~\ref{obs:G1zhigh}.
+\begin{itemize}
+\item[(a)] The squarefree part of $-3P(z)D_z$ is $1$ for the eight series with rational $W_z$, and equals $m$ for the other five.
+\item[(b)] $\chi(p)=\chi_{P(z)D_z}(p)$ and $\varepsilon^u_p=\chi_{-3}(p)$ at all $8629$ pairs, so $\chi(p)\varepsilon^u_p=\chi_{-3P(z)D_z}(p)$, the character of Lemma~\ref{lem:tatechar}, at every prime.
+\item[(c)] At all $4293$ ordinary pairs, $\chi(p)X_p\equiv-\varepsilon^u_p\eta_p\,\kappa\mathcal L(\tau_z)/p\pmod p$, which by Theorem~\ref{thm:wronskian} and Observation~\ref{obs:closed} is the congruence $C\equiv\eta_pT_0$ of Theorem~\ref{thm:G3all}. Of these pairs $2032$ have $p\equiv2\pmod3$, where the pole is supersingular, and $845$ have $\eta_p=-1$.
+\item[(d)] The same congruence, with $\eta_p:=\chi_{-3P(z)D_z}(p)$, also holds at all $4336$ pairs with $p$ inert in $K_z$, where $\tau_z$ is supersingular and Theorem~\ref{thm:G3all} does not apply.
+\end{itemize}
+There are no exceptions.
+\end{observation}
+

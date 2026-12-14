@@ -1,0 +1,65 @@
+\section{Notation and conjectures}\label{sec:conj}
+
+\subsection{The series}\label{sec:notation}
+Each of the $74$ series is an identity $\sum_n(A+Bn)u_nz^n=C/\pi$ with $A,B,z\in\Q$, where $u_n$ is one of the eleven sequences of \S\ref{sec:intro} and $z$ is the value at a CM point $\tau_z$ of the Hauptmodul of the family. The series of the C-families are those with $x=z$ in the notation of \S\ref{sec:structure}; the CM point has discriminant $D$ (written $D_z$ when the point matters), and $K_z=\Q(\sqrt{D_z})$. We write
+\[
+S_p=\sum_{n<p}(A+Bn)u_nz^n .
+\]
+The list of series, with their data, is in Table~\ref{tab:main} (Appendix~\ref{app:table}) for the $70$ series of Conjecture~\ref{conj:B}; the remaining four are named in Remark~\ref{rem:conjB}.
+
+Let $p\ge7$ be a prime not dividing $6\,\mathrm{num}(z)\,\mathrm{den}(z)\,ABD$. Write $\chi=\chi_D$, where $D$ is the discriminant of the CM point. For a prime $\ell$ put
+\[
+q_p(\ell)=\frac{\ell^{p-1}-1}{p}\bmod p,\qquad \lambda_p(\ell)=\frac{p-1}{p}\log_p\ell\bmod p^2 .
+\]
+Let $k=\Q(\sqrt m)$ and let $g\in k^\times$ be a unit at $p$. Write $g^{p^2-1}\equiv1+p(\alpha+\beta\sqrt m)\pmod{p^2}$ and put $\Imk\log_p(g):=\beta\bmod p$. Let $\sigma_p$ be the Frobenius of $k$ at $p$, and put
+\[
+\ell_p(g)=-\frac1p\log_p\frac{\sigma_p(g)}{g^p}\in\mathcal O_k\otimes\Z_p .
+\]
+The \emph{finite dilogarithm} is $\Li_{2,p}(x)=\sum_{j=1}^{p-1}x^j/j^2$ for $x\in\F_p$ or $\F_{p^2}$. For $\alpha\in k$ we write $\Li_{2,p}(\alpha)=\Rek+\Imk\sqrt m$ in $\F_p[\sqrt m]$. $L(3-p,\chi)$ is read modulo $p$ through $B_{p-2,\chi}$, as in the main paper.
+
+\subsection{The conjectures}
+\begin{conjecture}[$p^2$ law]\label{conj:A}
+For each of the $74$ series there are a quadratic subfield $k$ of the genus field of the CM order ($k=\Q$ allowed), a positive integer $N$ and $W\in k^\times$ such that
+\[
+S_p\equiv A\chi(p)p+\chi(p)\,p^2X_p\pmod{p^3},\qquad X_p=\tfrac1N\,\Imk\log_p(W),
+\]
+for all admissible $p$; for $k=\Q$, $\Imk\log_p$ is replaced by $q_p$. Moreover, $W$ is a unit times a product of primes of $k$ lying over primes that divide $\mathrm{den}(z)$.
+\end{conjecture}
+
+\begin{remark}
+Conjecture~\ref{conj:A} has been checked for all $74$ series, at every admissible prime below $4000$, or below $2500$ when $|D|\ge100$. Each fit was made on $150$ primes and checked on the remaining $190$--$370$. The ``moreover'' statement holds for all $74$.
+\begin{itemize}
+\item For the $30$ series with $k=\Q$, every prime in $W$ divides $\mathrm{den}(z)$.
+\item For the $44$ series with $k$ quadratic, every split prime $\ell=\mathfrak p\bar{\mathfrak p}$ with $v_{\mathfrak p}(W)\ne v_{\bar{\mathfrak p}}(W)$ divides $\mathrm{den}(z)$. Only these primes and units contribute to $\Imk\log_p$. In $7$ cases $W$ is a unit; all of these have $k$ real.
+\end{itemize}
+When the class number of the CM order is at least $4$, $k$ is a real quadratic field. For the C-families, $\Q(t_0,\sqrt D)$ is then multiquadratic, where $x(t_0)=z$ as in \S\ref{sec:structure}. The fits are in the accompanying repository, files \repofile{data/anomalous/fit_p2.json}, \repofile{data/anomalous/fit_cm.json} and \repofile{data/anomalous/fit_quadsub_all.json}.
+\end{remark}
+
+\begin{conjecture}[$p^4$ law]\label{conj:B}
+For each of the $70$ series of Table~\ref{tab:main} there are rational numbers $c$, $d_x$, $d_\alpha$, $d'_\alpha$ and a quadratic form $Q$ with rational coefficients such that
+\begin{multline*}
+S_p\equiv A\chi(p)p+p^2\Bigl(\tfrac1N\,\chi(p)\leg mp\operatorname{Im}\ell_p(W)+\chi(p)\textstyle\sum_\ell a_\ell\lambda_p(\ell)\Bigr)\\
++p^3\Bigl[c\,L(3-p,\chi)+\chi(p)\Bigl(Q\bigl(q_p(\ell),\Imk\log_pg_t\bigr)+\sum_xd_x\Li_{2,p}(x)\\
++\sum_\alpha\bigl(d_\alpha\Rek\Li_{2,p}(\alpha)+d'_\alpha\leg mp\Imk\Li_{2,p}(\alpha)\bigr)\Bigr)\Bigr]\pmod{p^4}.
+\end{multline*}
+Here $x$ runs over rational $S$-units and $\alpha$ over $S$-units of $k$, in each case with $1-x$, resp.\ $1-\alpha$, also an $S$-unit, where $S$ is the set of primes dividing $6zAB$.
+\end{conjecture}
+
+\begin{remark}[evidence and normalization]\label{rem:conjB}
+Each fit was made on the first $150$--$440$ admissible primes above $200$ and checked on all remaining primes below $4000$--$8000$: between $144$ and $702$ held-out primes, with no exception. A spurious identity would hold at a held-out prime with probability $1/p$. Some points of normalization:
+\begin{itemize}
+\item The representation is not unique: the $\Li_{2,p}$ satisfy functional equations, and $\Li_{2,p}(x)$ may be replaced by $\Li_{2,p}(x)/(1-x)$ with the same heights.
+\item The coefficient $c$ is canonical only when $k$ is real or $k=\Q$. When $k=\Q(\sqrt D)$ is the CM field, $L(3-p,\chi)$ can be traded for finite dilogarithms of $k$. For example, two valid fits for 6A at $1/896$ have $c=-7$ and $c=0$. This is consistent with $B(k)\otimes\Q$ having rank one, with regulator a multiple of $L(2,\chi)$.
+\item The \emph{unconstrained} fits produce the first-order term $(1-(\frac mp))X_p$ exactly. By Lemma~\ref{lem:twist} this is the Frobenius twist built into the formula above.
+\end{itemize}
+Four series of the $74$ have Conjecture~\ref{conj:A} but no small fit of the form of Conjecture~\ref{conj:B}: 6A at $-1/2704$ and $-1/1123600$, $(10,3,9)$ at $-1/1123596$, and Leg$(54,21,729)$ at $1/27000108$. Appendix~\ref{app:numerics} records what is known about these four series. The fits are in the files \repofile{data/anomalous/fit_p3dilog.json} and \repofile{data/anomalous/p3_status.json} of the accompanying repository.
+\end{remark}
+
+\begin{example}
+\begin{itemize}
+\item 6A, $\sum(5n+1)u_n/96^n$, $D=-8$: $X_p=-\operatorname{Im}_{\Q(\sqrt{-2})}\log_p(1+\sqrt{-2})$; here $3\mid96$.
+\item L8, $\sum(6n+1)u_n/64^n$, $D=-4$: $S_p\equiv\chi(p)p\,2^{1-p}-6p^3L(3-p,\chi_{-4})\pmod{p^4}$.
+\item Leg$(32,12,256)$, $\sum(8n+1)u_n(-1/4032)^n$, $D=-7$: $k=\Q(\sqrt7)$ is real, $X_p=\frac14\operatorname{Im}\log_p(5+\sqrt7)$, and $c=\frac{63}{64}$.
+\end{itemize}
+\end{example}
+

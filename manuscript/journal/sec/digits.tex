@@ -1,0 +1,548 @@
+\section{The Frobenius matrix and the anomaly}\label{sec:digits}\label{sec:numerics}
+
+This section compares the Frobenius matrix $\Phi$ of the differential operator $\mathcal D$ of a C-family with its truncations, in the notation of \S\ref{sec:structure}. The defect is described exactly in degrees below $2p$ (Proposition~\ref{prop:defect}) and, under two congruences (L0), (L1) for the sequence $u_n$, in all degrees (Theorem~\ref{thm:alldigits}); (L0) and (L1) are then proved for seven of the eight C-families. The link between the defect and the truncated series $S_p$ is Hypothesis~\ref{hyp:T}.
+
+\begin{observation}[Frobenius matrix versus truncation]\label{obs:dichotomy}
+Put $G_j=\sum_{n<p}[v^j]r_n(pv)\,x^n$. The first row of $\Phi$ agrees with $(G_0,G_1,G_2)$ as follows.
+\begin{itemize}
+\item \emph{Modulo $p^3$}: hypergeometric $(16,4,0)$, Apéry, Domb and $(12,4,16,0)$.
+\item \emph{Modulo $p^2$ only}: every C-family, including the degenerate triple $(2,1,1)$ with $u_n=1$, and AZ$(14,6,192,-12)$.
+\end{itemize}
+These were checked at $p=7,11,13$ (\repofile{scripts/h1_frobenius.py}, \repofile{scripts/h1_frobenius_az.py}). Behind this, the factorization $r_{mp+k}(pv)\equiv r_m(v)r_k(p(m+v))$ holds modulo $p^2$ but not $p^3$ for the C-families; it replaces the factorization modulo $p^3$ used for the hypergeometric families in \cite{Jha}. For the C-families the defect has the universal shape
+\[
+(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(G_0,G_1,G_2)+p^2\rho_p(x)\,(1,3,2)\pmod{p^3},\qquad\rho_p\equiv N_p(x)/a(x)^p\pmod p .
+\]
+\end{observation}
+
+\begin{observation}[the anomaly is $\rho_p$]\label{obs:rho}
+$S_p\equiv A\chi(p)p-p^2\,((A+B\theta)\rho_p)(z)\pmod{p^3}$. This holds at all $116$ admissible primes $7\le p\le41$ tested, for $12$ series from five C-families, with rational, CM-field and real-quadratic $W$.
+\end{observation}
+
+The defect $\rho_p$ has an explicit form. The coefficients $v_n=\binom{2n}n u_n$ satisfy
+\[
+n^3v_n=2(2n-1)(am^2+am+b)\,v_{n-1}-4c\,m(4m^2-1)\,v_{n-2},\qquad m=n-1 .
+\]
+Let $s_k\in\F_p$ $(0\le k<p)$ solve the same recurrence for $k\ge2$ with $s_0=0$, $s_1=1$. Since the recurrence at $k=1$ would force $s_1=0$, the series $s_p(x)=\sum_{k<p}s_kx^k$ is a truncated solution of the inhomogeneous equation $\mathcal Dy=x$, not of $\mathcal Dy=0$. Put $\varepsilon_p\equiv u_{p-1}\pmod p$; numerically $\varepsilon_p=\pm1$.
+
+\begin{observation}[closed form of the defect and of the anomaly]\label{obs:closed}
+For all eight C-families and the toy triple $(2,1,1)$, at the six primes $13\le p\le31$ with $p\nmid c$:
+\begin{enumerate}
+\item $\rho_p(x)\equiv x^p\bigl(\alpha_pP_p(x)+\beta_p\,s_p(x)\bigr)\pmod p$, where $\alpha_p\in\F_p$, $\beta_p=-4c\,\varepsilon_p$ and $c$ is the third entry of the triple. In particular $\rho_p$ is a polynomial supported in degrees $p,\dots,p+\frac{p-1}2$. For the toy triple, $s_k\equiv\frac12\binom{2k}kH^{(2)}_k$ and $\alpha_p=0$; also $\alpha_p=0$ for 6A and L5.
+\item Since $((A+B\theta)P_p)(z)\equiv0\pmod p$, the term $\alpha_p$ does not reach $S_p$. Hence
+\[
+S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\Bigl(\sum_{k<p}(A+Bk)\,s_kz^k\Bigr)p^2\pmod{p^3},
+\qquad\text{i.e.}\qquad
+\chi(p)X_p\equiv4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)s_kz^k\pmod p .
+\]
+This was checked directly from the series, without the Frobenius matrix: $65$ series, $1147$ of $1147$ prime checks with $11\le p<80$ (\repofile{scripts/anomaly_second_solution.py}).
+\end{enumerate}
+\end{observation}
+
+Part~(2) is the one statement of this section that we cannot prove. We isolate it.
+
+\begin{hypothesis}[(T)]\label{hyp:T}
+Let $z$ be a series of a C-family with triple $(a,b,c)$, and let $p\ge5$ be a prime with $p\nmid c\,\mathrm{den}(z)$. Then
+\[
+\chi(p)X_p\equiv4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)\,s_kz^k\pmod p .
+\]
+\end{hypothesis}
+
+Equivalently $S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\bigl(\sum_{k<p}(A+Bk)s_kz^k\bigr)p^2\pmod{p^3}$. This is the congruence \eqref{eq:T} of the introduction. Proposition~\ref{prop:defect} and Theorem~\ref{thm:alldigits} below determine the defect $\rho_p$ of the Frobenius matrix; what is missing is Observation~\ref{obs:rho}, the passage from $\Phi$ to $S_p$.
+
+Part (2) gives an exact finite-sum formula for the anomaly. Its origin is elementary: running the recurrence for $v_{p+k}$ across $n=p$, the term $v_{p-1}$ is divisible by $p$ and its coefficient supplies another factor $p$. Proposition~\ref{prop:defect} makes this precise.
+
+\begin{proposition}[the defect in degrees below $2p$]\label{prop:defect}
+Let $p\ge5$, $p\nmid c$, and assume $u_p\equiv u_1=b\pmod{p^2}$. Then, modulo $p^3$, the coefficients of $\Phi_{00}-G_0$ vanish in degrees $<p$, and for $0\le k<p$
+\[
+[x^{p+k}](\Phi_{00}-G_0)\equiv p^2\Bigl(\frac{2(u_p-b)}{p^2}\,v_k-4c\,\varepsilon_p\,s_k\Bigr)\pmod{p^3}.
+\]
+In particular part~(1) of Observation~\ref{obs:closed} holds in degrees below $2p$, with $\alpha_p\equiv2(u_p-b)/p^2$ and $\beta_p=-4c\varepsilon_p$.
+\end{proposition}
+\begin{proof}
+Write $U(x^p)=I+N(x^p)$, so $U(x^p)^{-1}=I-N(x^p)+O(x^{2p})$. The $(j,0)$ entries of $U$ are $F_0,\theta F_0,\theta^2F_0$; each has $x^1$-coefficient $v_1$. Hence, for $0\le k<p$,
+\[
+[x^{p+k}]\Phi_{00}=v_{p+k}-v_1\bigl(F_0[k]+pF_1[k]+p^2F_2[k]\bigr),\qquad [x^k]\Phi_{00}=v_k=[x^k]G_0 .
+\]
+For $k<p$ the coefficients $F_i[k]=[v^i]r_k(v)$ are $p$-integral, so $F_0[k]+pF_1[k]+p^2F_2[k]\equiv r_k(p)\pmod{p^3}$. Also $G_0$ has no terms of degree $\ge p$.
+
+The sequences $k\mapsto v_{p+k}$ and $k\mapsto r_k(p)$ satisfy the same recurrence, the third-order recurrence shifted by $p$. Let $\sigma_k$ be its solution with $\sigma_{-1}=1$, $\sigma_0=0$. Then exactly
+\[
+v_{p+k}=v_p\,r_k(p)+v_{p-1}\,\sigma_k .
+\]
+First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $k\ge2$ the recurrence for $\sigma_k/p$ reduces modulo $p$ to the unshifted one, so $\sigma_k\equiv4cp\,s_k\pmod{p^2}$. Next, $\binom{2p-2}{p-1}=\frac{p}{2(2p-1)}\binom{2p}p\equiv-p\pmod{p^2}$, so $v_{p-1}\equiv-p\,\varepsilon_p\pmod{p^2}$. Therefore $v_{p-1}\sigma_k\equiv-4c\,\varepsilon_p\,p^2s_k\pmod{p^3}$.
+
+Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
+\end{proof}
+
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation holds in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54, L9 (all $p\ge5$) and for $(17,6,72)$ at $p<3000$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is Hypothesis~\ref{hyp:T}.
+
+\begin{theorem}[all digits]\label{thm:alldigits}
+Let $p\ge5$ with $p\nmid c$. Assume:
+\begin{enumerate}
+\item[\textup{(L0)}] $u_p\equiv u_1\pmod{p^2}$;
+\item[\textup{(L1)}] $u_{mp}\equiv u_m+m^2(u_p-u_1)\,u_{m-1}\pmod{p^3}$ for all $m\ge1$.
+\end{enumerate}
+Put $\alpha_p=2(u_p-u_1)/p^2$ and $R_k=\alpha_pv_k-4c\,\varepsilon_ps_k$. Then for all $m\ge1$ and $0\le k<p$,
+\[
+v_{mp+k}\equiv v_m\,r_k(mp)+p^2\,m(2m-1)\,R_k\,v_{m-1}\pmod{p^3}.
+\]
+Equivalently,
+\[
+F_0(x)\equiv\sum_{j=0}^2\bigl(G_j(x)+c_jp^2x^pR(x)\bigr)\,(\theta^jF_0)(x^p)\pmod{p^3},\qquad (c_0,c_1,c_2)=(1,3,2).
+\]
+So the defect $\rho_p=x^pR$ of Observation~\ref{obs:dichotomy} has no terms in degrees $\ge2p$.
+\end{theorem}
+\begin{proof}
+Shifting the third-order recurrence by $mp$ gives exactly
+\[
+v_{mp+k}=v_{mp}\,r_k(mp)+v_{mp-1}\,\sigma_k(mp),
+\]
+where $\sigma(mp)$ is the solution with $\sigma_{-1}=1$, $\sigma_0=0$.
+
+\emph{The $\sigma$-term.} We have $(mp+1)^3\sigma_1=-4c\,mp(4m^2p^2-1)$, so $\sigma_1\equiv4cmp\pmod{p^2}$. Reducing the recurrence modulo $p$ then gives $\sigma_k\equiv4cmp\,s_k\pmod{p^2}$.
+
+\emph{The $v_{mp}$-term.} By Jacobsthal--Kazandzidis, $\binom{2mp}{mp}\equiv\binom{2m}m\pmod{p^3}$. Together with (L1) and $\binom{2m}m=\frac{2(2m-1)}m\binom{2m-2}{m-1}$ this gives
+\[
+v_{mp}\equiv v_m+p^2\alpha_p\,m(2m-1)\,v_{m-1}\pmod{p^3}.
+\]
+Since $r_k(mp)\equiv v_k\pmod p$, the term $v_{mp}r_k(mp)$ contributes $v_mr_k(mp)+p^2\alpha_pm(2m-1)v_{m-1}v_k$.
+
+\emph{The claim $v_{mp-1}\equiv-\varepsilon_p\,p\,(2m-1)\,v_{m-1}\pmod{p^2}$} is proved by induction on $m$.
+\begin{itemize}
+\item For $m=1$ it is the computation in Proposition~\ref{prop:defect}.
+\item For $m\ge2$, the statement for $m-1$ at $k=p-1$ gives $v_{mp-1}\equiv v_{m-1}r_{p-1}((m-1)p)\pmod{p^2}$. In $r_{p-1}(v)$ exactly one factor is not a $p$-adic unit, namely $2(2(j+v)-1)$ with $2j-1=p$. So $r_{p-1}(v)=(p+2v)Q(v)$ with $Q$ having $p$-integral coefficients, and $pQ(0)=v_{p-1}\equiv-\varepsilon_pp$. Hence $r_{p-1}((m-1)p)=(2m-1)p\,Q((m-1)p)\equiv-\varepsilon_p(2m-1)p\pmod{p^2}$.
+\end{itemize}
+Multiplying, $v_{mp-1}\sigma_k\equiv-4c\varepsilon_p\,p^2m(2m-1)v_{m-1}s_k\pmod{p^3}$.
+
+Adding the two contributions gives the congruence. The power-series form is the same congruence read coefficient by coefficient: the coefficient of $x^{mp+k}$ on the right is $\sum_jp^jm^jF_j[k]\,v_m+p^2R_k\sum_jc_j(m-1)^jv_{m-1}$, and $\sum_jc_j(m-1)^j=m(2m-1)$.
+\end{proof}
+
+\begin{remark}[the hypotheses]
+The theorem rests entirely on (L0) and (L1), which concern only the second-order Zagier sequence $u$. Both hold for all nine triples, all primes $5\le p<60$ with $p\nmid c$, and $m\le7$: $945$ of $945$ checks (\repofile{scripts/lucas_dwork_cfamily.py}). The same script checks the conclusion directly, $2205$ of $2205$. For the sporadic sequences, two-term supercongruences $u(mp^r)\equiv u(mp^{r-1})\pmod{p^{\lambda r}}$ were conjectured by Osburn--Sahu--Straub \cite{OSS} and established for all fifteen original sporadic sequences, the last case by Alinquant--Osburn \cite{AO}. The exponent $\lambda$ is $2$ or $3$ depending on the sequence. In particular (L0) holds for the sporadic families. When $\lambda=3$, (L1) is the case $r=1$. When $\lambda=2$, (L1) is a refinement giving the exact error term modulo $p^3$: $u_{mp}-u_m\equiv m^2(u_p-u_1)\,u_{m-1}$. As far as we know this refinement is new. A uniform route to (L1) is suggested by the recurrence itself. Shifting the second-order recurrence by $mp$ and running it for $p$ steps gives exactly
+\[
+u_{(m+1)p}=\rho_p(mp)\,u_{mp}+\tau_p(mp)\,u_{mp-1},
+\]
+with $\rho,\tau$ the solutions of the shifted recurrence with initial values $(\rho_{-1},\rho_0)=(0,1)$ and $(\tau_{-1},\tau_0)=(1,0)$. Numerically (for $p=13$, $m\le3$, four families) two congruences hold modulo $p^2$, and modulo $p^3$ when $u_p\equiv u_1\pmod{p^3}$:
+\[
+\rho_p(mp)\equiv\frac{am^2+am+b}{(m+1)^2},\qquad \tau_p(mp)\,u_{mp-1}\equiv-\frac{cm^2}{(m+1)^2}\,u_{(m-1)p}.
+\]
+So $m\mapsto u_{mp}$ satisfies the recurrence of $u$ to that precision. (L1) is the statement that the $p^2$-corrections to these two congruences combine to $m^2(u_p-u_1)u_{m-1}$. Proving it requires the $p$-adic expansion of the rational functions $\rho_p(v)$ and $\tau_p(v)$ at $v\in p\Z$ to order $p^3$. For the first function the expansion has a closed form. For all seven triples with $u_p\not\equiv u_1\pmod{p^3}$, at $p=13,17,19$,
+\[
+(p+v)^2\rho_p(v)\big|_{v=mp}\equiv p^2\,(am^2+am+b)+p^4\,\beta_p\,\bigl((m+1)^4+m^4\bigr)\pmod{p^5},\qquad\beta_p=\frac{u_p-u_1}{p^2}
+\]
+(\repofile{scripts/lucas_transfer.py}). The corresponding expansions of $\tau_p$, $\rho_{p-1}$ and $\tau_{p-1}$ have no such simple closed form at order $p^3$--$p^4$. A uniform proof along these lines would need Wolstenholme-type congruences for each recurrence. Binomial-sum formulas for $u_n$ give a better route, carried out next.
+\end{remark}
+
+\subsection{Proof of (L1) from binomial sums}
+
+Throughout $p\ge5$ and $H_r=\sum_{i\le r}1/i$. Three digit facts are used.
+\begin{enumerate}
+\item[(D1)] (Jacobsthal) $\binom{ap}{bp}\equiv\binom ab\pmod{p^3}$.
+\item[(D2)] $\dfrac{(ap+b)!}{p^a\,a!}\equiv\bigl((p-1)!\bigr)^a\,b!\,(1+apH_b)\pmod{p^2}$ for $0\le b<p$, using $H_{p-1}\equiv0\pmod p$. Hence, without carry ($d\le b$),
+$\binom{ap+b}{cp+d}\equiv\binom ac\binom bd\bigl(1+p(aH_b-cH_d-(a-c)H_{b-d})\bigr)\pmod{p^2}$.
+\item[(D3)] $\dfrac{(ap+b)!}{p^a\,a!}\equiv(-1)^ab!\pmod p$. Hence, for one carry, e.g.\ $M=Jp+s$ with $2s\ge p$: $\binom{2M}{M}\equiv-p\,(2J+1)\binom{2J}{J}\frac{(2s-p)!}{s!^2}\pmod{p^2}$.
+\end{enumerate}
+Writing $\binom{mp}{k}=\frac{mp}k\binom{mp-1}{k-1}$ and applying (D2), with $H_{p-r}\equiv H_{r-1}$, gives for $k=jp+r$, $0<r<p$:
+\begin{equation}\label{eq:Cmpk}
+\binom{mp}{jp+r}\equiv\frac{mp}{r}\binom{m-1}{j}\binom{p-1}{r-1}\Bigl(1-\frac{jp}{r}-p(m-1)H_{r-1}\Bigr)\pmod{p^3}.
+\end{equation}
+The bracket does not depend on $j$ except through $jp/r$.
+
+\begin{proposition}\label{prop:L1sym}
+\textup{(L0)} and \textup{(L1)} hold for all $p\ge5$ and all $m\ge1$ for 6A, $(10,3,9)$, L5 and L8.
+\end{proposition}
+\begin{proof}
+The four sequences are $\sum\binom nk^3$, $\sum\binom nk^2\binom{2k}k$, $\sum\binom nk^2\binom{n+k}k$ and $\sum\binom nk\binom{2k}k\binom{2n-2k}{n-k}$. Split $u_{mp}$ by $k=jp+r$. By (D1) the terms with $r=0$ sum to $u_m$ modulo $p^3$.
+
+\emph{$(10,3,9)$.} By \eqref{eq:Cmpk}, $\binom{mp}{k}^2\equiv p^2m^2r^{-2}\binom{m-1}j^2\pmod{p^3}$. By Lucas, $\binom{2k}k\equiv\binom{2j}j\binom{2r}r\pmod p$. So the terms with $r\neq0$ sum to $p^2m^2u_{m-1}\sum_{r=1}^{p-1}\binom{2r}r/r^2$. The case $m=1$ identifies the constant: $p^2\sum_r\binom{2r}r/r^2\equiv u_p-u_1$.
+
+\emph{6A and L5.} For 6A the cube of \eqref{eq:Cmpk} vanishes modulo $p^3$. For L5, $\binom{mp+k}{k}\equiv\binom{m+j}j\pmod p$, so the same computation gives $p^2m^2\,(\cdots)\sum_{r=1}^{p-1}r^{-2}\equiv0$. Thus $u_{mp}\equiv u_m$, which is (L1) with $u_p\equiv u_1\pmod{p^3}$.
+
+\emph{L8.} The summand is symmetric under $k\mapsto mp-k$, which exchanges $r$ and $p-r$. So the terms with $r\ne0$ are twice those with $0<r<p/2$. For these, put $j'=m-1-j$. Then $\binom{2k}k\equiv\binom{2j}j\binom{2r}r\pmod p$. By (D3), $\binom{2mp-2k}{mp-k}\equiv-p(2j'+1)\binom{2j'}{j'}c_r\pmod{p^2}$ with $c_r=(p-2r)!/(p-r)!^2$. With \eqref{eq:Cmpk} modulo $p^2$, the terms with $r\ne0$ sum to
+\[
+-2p^2m\,L\sum_j\binom{m-1}j\binom{2j}j\binom{2j'}{j'}(2j'+1),\qquad L=\sum_{0<r<p/2}\frac{(-1)^{r-1}}{r}\binom{2r}rc_r .
+\]
+Averaging over $j\leftrightarrow j'$ replaces $2j'+1$ by $j+j'+1=m$. So the sum is $-2p^2m^2Lu_{m-1}$, and $m=1$ gives $-2p^2L\equiv u_p-u_1$.
+
+In each case the case $m=1$ exhibits $u_p-u_1$ as $p^2$ times a $p$-integral sum, which is (L0).
+\end{proof}
+
+The other four families have only formulas with a geometric weight:
+\[
+\begin{array}{lll}
+(17,6,72): & u_n=\sum_k\binom nk8^{n-k}(-1)^kf_k, & f_k=\sum_i\binom ki^3\ \text{(Franel)};\\
+\text{Leg32}: & u_n=\sum_k\binom nk16^{n-k}(-1)^k\binom{2k}k^2;&\\
+\text{Leg54}: & u_n=\sum_k\binom nk27^{n-k}(-1)^k\frac{(3k)!}{k!^3};&\\
+\text{L9}: & u_n=\sum_k\binom nk3^{n-k}g_k, & g_{3i}=(-1)^i\frac{(3i)!}{i!^3},\ g_k=0\text{ if }3\nmid k.
+\end{array}
+\]
+A search over sums of products of binomials without geometric weights found nothing for these four. The weight $\lambda^{n-k}$ brings in the Fermat quotient $q=(\lambda^{p-1}-1)/p$, and the proof reduces (L1) to two congruences for each prime.
+
+\begin{proposition}[reduction]\label{prop:L1red}
+Let $u_n=\sum_k\binom nk\lambda^{n-k}g_k$ with $\lambda\in\Z$, $p\nmid\lambda$. Assume:
+\begin{enumerate}
+\item[\textup{(G0)}] $g_{jp}\equiv g_j\pmod{p^3}$;
+\item[\textup{(G1)}] $g_{jp+r}\equiv g_j\,(g_r+pj\varphi_r)+pj\,g_{j-1}\psi_r\pmod{p^2}$ for $0<r<p$, with $\varphi_r,\psi_r\in\Z_p$.
+\end{enumerate}
+Then there are $A_p,B_p\in\Z_p$, depending only on $p$, with
+\[
+u_{mp}\equiv u_m+m\,(u_p-u_1)\,u_{m-1}+p^2m(m-1)\bigl(A_pu_{m-1}+B_pu_{m-2}\bigr)\pmod{p^3}\qquad(m\ge1).
+\]
+Consequently, if $u_p\equiv u_1\pmod{p^2}$ and the vectors $(u_{m-1},u_{m-2})$, $m=2,3,4$, span $\F_p^2$, then \textup{(L1)} holds for all $m$ if and only if it holds for $m=2,3,4$.
+\end{proposition}
+\begin{proof}
+Write $\lambda^{mp-k}=\lambda^{p-r}\lambda^{m-1-j}(1+pq)^{m-1-j}$ for $k=jp+r$.
+
+\emph{Terms with $r=0$.} By (D1) and (G0) these give $\sum_j\binom mj\lambda^{m-j}(1+pq)^{m-j}g_j$. Since $\binom mj(m-j)=m\binom{m-1}j$, this is $u_m+pq\lambda mu_{m-1}+p^2q^2\lambda^2\binom m2u_{m-2}$ modulo $p^3$.
+
+\emph{Terms with $r\ne0$.} Insert \eqref{eq:Cmpk} and (G1), and put $K_r=\binom{p-1}{r-1}\lambda^{p-r}/r$. The leading part is $pm\,S_0\,u_{m-1}$ with $S_0=\sum_rK_rg_r$. The $p^2$-part is linear in three sums over $j$, each weighted by $\binom{m-1}j\lambda^{m-1-j}$: namely $\sum g_j=u_{m-1}$, $\sum jg_j$ and $\sum jg_{j-1}$. Pascal's rule gives $\sum_jj\binom{m-1}j\lambda^{m-1-j}g_j=(m-1)(u_{m-1}-\lambda u_{m-2})$ and $\sum_jj\binom{m-1}j\lambda^{m-1-j}g_{j-1}=(m-1)u_{m-2}$.
+
+All $m$-dependence is therefore $m$ or $m(m-1)$ times $u_{m-1}$ or $u_{m-2}$. The coefficient of $mu_{m-1}$ at order $p$ is $p(\lambda q+S_0)$; the case $m=1$ shows it equals $u_p-u_1$ modulo $p^3$. The rest is $p^2m(m-1)(A_pu_{m-1}+B_pu_{m-2})$, with $A_p,B_p$ finite sums over $r$ of $K_r$ times $\varphi_r,\psi_r,g_r,H_{r-1},q$.
+
+For the consequence: under $u_p\equiv u_1\pmod{p^2}$ the error in (L1) is $p^2m(m-1)\bigl((A_p-\beta_p)u_{m-1}+B_pu_{m-2}\bigr)$ with $\beta_p=(u_p-u_1)/p^2$. Here $m(m-1)\in\{2,6,12\}$ are units, so by the rank condition vanishing at $m=2,3,4$ forces $A_p\equiv\beta_p$ and $B_p\equiv0$.
+\end{proof}
+
+\emph{The hypotheses (G0)--(G1) for the four families.} (G0) follows from (D1) in each case; for the Franel numbers, the terms with $p\nmid i$ are cubes of multiples of $p$. For (G1):
+\begin{itemize}
+\item For $\binom{2k}k^2$ and $(3k)!/k!^3$ use (D2) without carry and (D3) with one carry. The carry produces a factor $(2j+1)$ or $(3j+1)$, of the form $g_j(g_r+pj\varphi_r)$. Two carries vanish on both sides modulo $p^2$.
+\item For the Franel numbers, expand $f_{jp+r}=\sum_{a,b}\binom{jp+r}{ap+b}^3$ by (D2). The term linear in $a$ is turned into $\tfrac j2f_j$ by the symmetry $a\leftrightarrow j-a$.
+\item For L9, $3\mid jp+r$ with $j\equiv1\pmod3$ forces exactly one carry. By (D3) it contributes $pj\,g_{j-1}\psi_r$; this is why $\psi$ appears.
+\end{itemize}
+In all four cases $\psi\equiv0$ except for L9, and $\psi_r=-(-1)^{(p+r)/3}r!/((p+r)/3)!^3$ when $r\equiv-p\pmod3$.
+
+The expansion of Proposition~\ref{prop:L1red} was checked exactly for $p=7,11,13$ and $m\le5$ (\repofile{scripts/lucas_reduction.py}). For L9 the error was checked to lie in the span of $(u_{m-1},u_{m-2})$, $m\le7$, $p\le31$.
+
+\begin{corollary}\label{cor:L1}
+\textup{(L1)} holds for all $m$:
+\begin{itemize}
+\item for 6A, $(10,3,9)$, L5 and L8, for every $p\ge5$;
+\item for Leg32 and Leg54, for every $p\ge5$ (Theorems~\ref{thm:L1leg32} and~\ref{thm:L1leg54} below);
+\item for L9, for every $p\ge5$ (Theorem~\ref{thm:L1L9} below);
+\item for $(17,6,72)$, for every prime $5\le p<3000$, and at every prime where the three Franel congruences of Proposition~\ref{prop:L1franel} hold.
+\end{itemize}
+For $(17,6,72)$ and L9, (L0), (L1) at $m=2,3,4$ and the rank condition were verified prime by prime: $4\times428$ certificates, Leg32 and Leg54 included. Hence Theorem~\ref{thm:alldigits} holds unconditionally in these ranges (with $p\nmid c$).
+\end{corollary}
+
+\subsection{\texorpdfstring{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}{Explicit Ap, Bp, and proofs for Leg32 and Leg54}}
+
+Collecting the $p^2$-terms in the proof of Proposition~\ref{prop:L1red} gives $A_p$ and $B_p$ in closed form.
+
+\begin{lemma}\label{lem:L1AB}
+In Proposition~\ref{prop:L1red}, with $K_r=\binom{p-1}{r-1}\lambda^{p-r}/r$ and $S_0=\sum_{r=1}^{p-1}K_rg_r$,
+\[
+u_p-u_1\equiv p\,(\lambda q+S_0)\pmod{p^3},
+\]
+and modulo $p$
+\[
+A_p\equiv\sum_{r=1}^{p-1}K_r\Bigl(\varphi_r-\frac{g_r}r-H_{r-1}g_r\Bigr),\qquad
+B_p\equiv\frac{\lambda^2q^2}2+\sum_{r=1}^{p-1}K_r\Bigl(\psi_r-\lambda\varphi_r+\frac{\lambda g_r}r+\lambda qg_r\Bigr),
+\]
+where $K_r\equiv(-1)^{r-1}\lambda^{1-r}/r\pmod p$. In particular, if $u_p\equiv u_1\pmod{p^2}$, $A_p\equiv\beta_p$ and $B_p\equiv0$, then \textup{(L1)} holds for every $m\ge1$, with no rank condition.
+\end{lemma}
+\begin{proof}
+For $k=jp+r$, $r\ne0$, put $w_j=\binom{m-1}j\lambda^{m-1-j}$. By \eqref{eq:Cmpk} and (G1) the term is $pmK_rw_j$ times
+\[
+\Bigl(1-\frac{jp}r-p(m-1)H_{r-1}+pq(m-1-j)\Bigr)\bigl(g_jg_r+pjg_j\varphi_r+pjg_{j-1}\psi_r\bigr)\pmod{p^2}.
+\]
+Sum over $j$ with $\sum_jw_jg_j=u_{m-1}$, $\sum_jjw_jg_j=(m-1)(u_{m-1}-\lambda u_{m-2})$ and $\sum_jjw_jg_{j-1}=(m-1)u_{m-2}$. The order-$p$ part is $pmS_0u_{m-1}$. The order-$p^2$ part is $p^2m(m-1)$ times the displayed sums: the terms $pq(m-1)u_{m-1}$ and $-pq\sum_jjw_jg_j$ leave only $\lambda qg_r$ in $B_p$. The terms with $r=0$ add $p\lambda qmu_{m-1}$ and $p^2m(m-1)\frac{\lambda^2q^2}2u_{m-2}$. The case $m=1$ gives $u_p-u_1$.
+\end{proof}
+
+Let $t(n,r)=(-1)^r\binom nr\binom{n+r}r$, so that $\sum_rt(n,r)x^r$ is the shifted Legendre polynomial $P_n(1-2x)$.
+
+\begin{lemma}\label{lem:cheb}
+For $n\ge1$, as polynomials in $\varepsilon$,
+\[
+\sum_{r=0}^n\frac{(-n)_r(n)_r}{(2r)!}\binom{\varepsilon+2r}r=\frac{(-1)^n}2\binom\varepsilon n .
+\]
+\end{lemma}
+\begin{proof}
+Put $a_r=(-n)_r(n)_r/(2r)!$. Since $T_n(z)={}_2F_1(-n,n;\tfrac12;\tfrac{1-z}2)$, we have $\sum_ra_ry^r=T_n(1-y/2)$. Substitute $y=(1+x)^2/x$, so that $1-y/2=-(x+x^{-1})/2$ and $T_n(1-y/2)=(-1)^n(x^n+x^{-n})/2$. Multiply by $(1+x)^\varepsilon\in\Q[\varepsilon][[x]]$ and take the coefficient of $x^0$. On the left this is $\sum_ra_r[x^r](1+x)^{\varepsilon+2r}$; on the right it is $\frac{(-1)^n}2[x^n](1+x)^\varepsilon$.
+\end{proof}
+
+\begin{lemma}\label{lem:legharm}
+For $n\ge1$ and $t_r=t(n,r)$:
+\begin{enumerate}
+\item[(i)] $\sum_{r=1}^nt_r/r=-2H_n$ and $\sum_{r=1}^nt_r/r^2=-2H_n^2$;
+\item[(ii)] $\sum_{r=1}^nt_r\,(H_{2r}-H_r)/r=-H_n^{(2)}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Comparing poles, $\sum_{r=0}^nt_r/(x+r)=x^{-1}\prod_{j=1}^n(j-x)/(j+x)$. Expand both sides minus $1/x$ at $x=0$; the right side is $-2H_n+2H_n^2x+O(x^2)$.
+
+(ii) Differentiate Lemma~\ref{lem:cheb} at $\varepsilon=0$. Since $\frac{d}{d\varepsilon}\binom{\varepsilon+2r}r\big|_0=\binom{2r}r(H_{2r}-H_r)$ and $a_r\binom{2r}r=nt_r/(n+r)$, this gives
+\[
+\sum_{r=1}^n\frac{t(n,r)\,(H_{2r}-H_r)}{n+r}=-\frac1{2n^2}.
+\]
+Now $t(n,r)-t(n-1,r)=\frac{2r}{n+r}t(n,r)$. So the left side $f(n)$ of (ii) satisfies $f(n)-f(n-1)=-1/n^2$, and $f(0)=0$.
+\end{proof}
+
+\begin{theorem}\label{thm:L1leg32}
+\textup{(L0)} and \textup{(L1)} hold for Leg32, $u_n=\sum_k\binom nk16^{n-k}(-1)^k\binom{2k}k^2$, for every prime $p\ge5$ and every $m\ge1$.
+\end{theorem}
+\begin{proof}
+Let $N=(p-1)/2$, $t_r=t(N,r)$, $D_r=H_{2r}-H_r$, and let $q_2=(2^{p-1}-1)/p$. Three inputs:
+\begin{enumerate}
+\item[(a)] $\binom{2r}r^2/16^r=\binom{-1/2}r^2\equiv t_r\pmod{p^2}$ for $r\le N$, because $t_r=\binom{-1/2+p/2}r\binom{-1/2-p/2}r$ and the terms linear in $p$ cancel. For $N<r<p$, $\binom{2r}r^2\equiv0\pmod{p^2}$.
+\item[(b)] Lehmer: $H_N\equiv-2q_2+pq_2^2\pmod{p^2}$. Also $q=q_{16}\equiv4q_2+6pq_2^2\pmod{p^2}$, and $H^{(2)}_N\equiv0\pmod p$.
+\item[(c)] (G1) holds with $\psi_r=0$, $\varphi_r=4g_rD_r$ for $r\le N$ (by (D2)) and $\varphi_r=0$ for $r>N$ (both sides vanish modulo $p^2$).
+\end{enumerate}
+\emph{(L0) and $\beta_p$.} Modulo $p^2$, $K_r\equiv(-1)^{r-1}(1+pq)(1-pH_{r-1})16^{1-r}/r$. By (a), $S_0\equiv-16(1+pq)\sum_{r\le N}t_r(1-pH_{r-1})/r$. Lemma~\ref{lem:legharm}(i) and (b) give
+\[
+\lambda q+S_0\equiv p\Bigl(-128q_2^2+16\sum_{r\le N}\frac{t_rH_{r-1}}r\Bigr)\pmod{p^2}.
+\]
+By Lemma~\ref{lem:L1AB} this is (L0), and $\beta_p$ is the bracket.
+
+\emph{$A_p\equiv\beta_p$.} Modulo $p$, $K_rg_r\equiv-16t_r/r$ for $r\le N$ and $g_r\equiv0$ for $r>N$. By Lemma~\ref{lem:L1AB} and (c), $A_p\equiv-16\sum_rt_r(4D_r-H_r)/r$. Hence, using $H_r-H_{r-1}=1/r$,
+\[
+A_p-\beta_p\equiv-64\sum_r\frac{t_rD_r}r+16\sum_r\frac{t_r}{r^2}+128q_2^2=64H_N^{(2)}-32H_N^2+128q_2^2\equiv0
+\]
+by Lemma~\ref{lem:legharm} and (b).
+
+\emph{$B_p\equiv0$.} Likewise $B_p\equiv128q^2-256\sum_rt_r(q+1/r-4D_r)/r=128q^2-256\bigl(-2qH_N-2H_N^2+4H_N^{(2)}\bigr)$. With $q\equiv4q_2$ and $H_N\equiv-2q_2$ this is $2048q_2^2-2048q_2^2=0$.
+
+Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
+\end{proof}
+
+The identity in Lemma~\ref{lem:legharm}(ii) was found numerically. Lemma~\ref{lem:L1AB} was checked against the expansion of $u_{mp}$, $m\le5$, for all four families at $7\le p<40$; the inputs (a), (b) and the formula for $\beta_p$ at $5\le p<150$ (\repofile{scripts/l1_geometric_proof.py}).
+
+\emph{Leg54.} Here $g_r$ is not a square, and the terms with one carry ($p<3r<2p$) are $\equiv0\pmod p$ only. They enter $A_p,B_p$ through $\varphi_r=3g_r/p$. Everything reduces to one congruence for a harmonic sum over $1\le r<p$, which follows from Euler's transformation. Put $T(a,r)=(-a)_r(1+a)_r/r!^2\in\Q[a]$. Then $T(n,r)=t(n,r)$ for integers $n\ge0$, $T(a,r)=T(-1-a,r)$, and $T(a,r)\in\Z_{(p)}[a]$ for $r<p$.
+
+\begin{lemma}\label{lem:euler}
+For $r\ge1$, as rational functions of $a$,
+\[
+T(a,r)\sum_{i=0}^{r-1}\Bigl(\frac1{i-a}+\frac1{1+a+i}\Bigr)=\sum_{k=0}^{r-1}\frac{T(a,k)}{r-k}.
+\]
+\end{lemma}
+\begin{proof}
+Euler's transformation ${}_2F_1(A,B;C;x)=(1-x)^{C-A-B}{}_2F_1(C-A,C-B;C;x)$ with $A=-a+\varepsilon$, $B=1+a+\varepsilon$, $C=1+\varepsilon$ reads
+\[
+\sum_{r\ge0}\frac{(-a+\varepsilon)_r(1+a+\varepsilon)_r}{(1+\varepsilon)_r\,r!}x^r=(1-x)^{-\varepsilon}\sum_{k\ge0}\frac{(1+a)_k(-a)_k}{(1+\varepsilon)_k\,k!}x^k
+\]
+in $\Q(a)[[\varepsilon,x]]$. Take the coefficient of $\varepsilon x^r$. On the left it is $T(a,r)\bigl(\sum_{i<r}(\frac1{i-a}+\frac1{1+a+i})-H_r\bigr)$. Since $(1-x)^{-\varepsilon}=1+\varepsilon\sum_{m\ge1}x^m/m+O(\varepsilon^2)$, on the right it is $\sum_{k<r}T(a,k)/(r-k)-H_rT(a,r)$.
+\end{proof}
+
+\begin{lemma}\label{lem:xi}
+Let $p\ge5$ and
+\[
+\Xi(a)=\sum_{r=1}^{p-1}\frac1r\Bigl(\sum_{k=0}^{r-1}\frac{T(a,k)}{r-k}-2H_rT(a,r)\Bigr)\in\Z_{(p)}[a].
+\]
+Then every coefficient of $\Xi$ is $\equiv0\pmod p$. Hence, if $a_0\in\Z_p$ and $a_0\notin\{0,\dots,p-2\}\cup\{-1,\dots,1-p\}$,
+\[
+\sum_{r=1}^{p-1}\frac{T(a_0,r)}r\Bigl(\sum_{i=0}^{r-1}\Bigl(\frac1{i-a_0}+\frac1{1+a_0+i}\Bigr)-2H_r\Bigr)\equiv0\pmod p .
+\]
+\end{lemma}
+\begin{proof}
+Exchanging the sums, $\Xi(a)=\sum_{k=0}^{p-2}c_kT(a,k)-2\sum_{r=1}^{p-1}H_rT(a,r)/r$ with $c_k=\sum_{m=1}^{p-1-k}\frac1{m(m+k)}$. Here $c_0=H^{(2)}_{p-1}\equiv0$, and for $k\ge1$, $c_k=(H_{p-1-k}+H_k-H_{p-1})/k\equiv2H_k/k\pmod p$, because $H_{p-1-k}\equiv H_k$ and $H_{p-1}\equiv0$. So $\Xi(a)\equiv-2H_{p-1}T(a,p-1)/(p-1)\equiv0$. The second statement is $\Xi(a_0)$, by Lemma~\ref{lem:euler}.
+\end{proof}
+
+\begin{theorem}\label{thm:L1leg54}
+\textup{(L0)} and \textup{(L1)} hold for Leg54, $u_n=\sum_k\binom nk27^{n-k}(-1)^k(3k)!/k!^3$, for every prime $p\ge5$ and every $m\ge1$.
+\end{theorem}
+\begin{proof}
+Let $M=\lfloor(p-1)/3\rfloor$, $L=p-1-M$, and $\theta\in\{\frac13,\frac23\}$ with $-\theta=M-p/3$. Let $t_r=t(M,r)$, $D_r=H_{3r}-H_r$, $v_r=(3r)!/(27^rr!^3)=(-1)^rg_r/27^r$, $q_3=(3^{p-1}-1)/p$ and $\epsilon=\bigl(\frac p3\bigr)$. Four inputs:
+\begin{enumerate}
+\item[(a)] $v_r=(\frac13)_r(\frac23)_r/r!^2=T(-\theta,r)$. Since $-\theta\equiv M\pmod p$, $v_r\equiv t_r\pmod p$ for $r\le M$; for $M<r<p$, $v_r\equiv0\pmod p$. Moreover, for $\Psi\in\Z_{(p)}[a]$ with $\Psi(a)=\Psi(-1-a)$, Taylor expansion at $M$ gives $\Psi(-\theta)\equiv\frac23\Psi(M)+\frac13\Psi(M-p)=\frac23\Psi(M)+\frac13\Psi(L)\pmod{p^2}$.
+\item[(b)] By Wolstenholme, $H_L\equiv H_M+pH^{(2)}_M\pmod{p^2}$. Lehmer \cite{Leh}: $H_M\equiv-\frac32q_3+\frac34pq_3^2-\epsilon\frac p6B_{p-2}(\frac13)\pmod{p^2}$; Z.-H.~Sun \cite{SunZH}: $H^{(2)}_M\equiv\frac\epsilon2B_{p-2}(\frac13)\pmod p$. Hence
+\[
+2H_M+H_L\equiv3H_M+pH^{(2)}_M\equiv-\tfrac92q_3+\tfrac94pq_3^2\pmod{p^2},
+\]
+and $H_M\equiv-\frac32q_3\pmod p$. Also $q=q_{27}\equiv3q_3+3pq_3^2\pmod{p^2}$.
+\item[(c)] (G1) holds with $\psi_r=0$ and $\varphi_r\equiv3g_rD_r\pmod p$. Without carry this is (D2). With one carry, (D3) gives the factor $3j+1$, so $\varphi_r=3g_r/p$; and $g_rD_r\equiv g_r/p$, since $p\mid g_r$ and $D_r$ has the single non-integral term $1/p$. With two carries, $\varphi_r=0$, $p^2\mid g_r$ and $pD_r\in\Z_p$.
+\item[(d)] $X:=\sum_{r=1}^{p-1}v_rD_r/r\equiv0\pmod p$. Indeed $\sum_{i<r}\bigl(\frac1{i+\theta}+\frac1{1-\theta+i}\bigr)=\sum_{i<r}\bigl(\frac3{3i+1}+\frac3{3i+2}\bigr)=3H_{3r}-H_r$, so the sum in Lemma~\ref{lem:xi} at $a_0=-\theta$ is $3X$.
+\end{enumerate}
+\emph{(L0) and $\beta_p$.} Modulo $p^2$, $K_rg_r\equiv-27(1+pq)(1-pH_{r-1})v_r/r$, and $pv_r\equiv0\pmod{p^2}$ for $r>M$. So
+\[
+S_0\equiv-27(1+pq)\sum_{r=1}^{p-1}\frac{v_r}r+27p\sum_{r\le M}\frac{t_rH_{r-1}}r\pmod{p^2}.
+\]
+Apply (a) to $\Psi(a)=\sum_{r=1}^{p-1}T(a,r)/r$. For integers $0\le n<p$, $\Psi(n)=-2H_n$ by Lemma~\ref{lem:legharm}(i). So $\sum_rv_r/r\equiv-\frac23(2H_M+H_L)\equiv3q_3-\frac32pq_3^2$ by (b), and
+\[
+\lambda q+S_0\equiv p\Bigl(-\frac{243}2q_3^2+27\sum_{r\le M}\frac{t_rH_{r-1}}r\Bigr)\pmod{p^2}.
+\]
+By Lemma~\ref{lem:L1AB} this is (L0), and $\beta_p$ is the bracket.
+
+\emph{$A_p\equiv\beta_p$.} Modulo $p$, $K_rg_r\equiv-27v_r/r$, and $v_rH_r\equiv0$ for $r>M$. By Lemma~\ref{lem:L1AB} and (c),
+\[
+A_p\equiv-27\sum_{r=1}^{p-1}\frac{v_r(3D_r-H_r)}r=-81X+27\sum_{r\le M}\frac{t_rH_{r-1}}r+27\sum_{r\le M}\frac{t_r}{r^2}\equiv\beta_p,
+\]
+by (d), $\sum_rt_r/r^2=-2H_M^2$ (Lemma~\ref{lem:legharm}(i)) and $H_M\equiv-\frac32q_3$.
+
+\emph{$B_p\equiv0$.} Likewise $B_p\equiv\frac{729}2q^2+729\sum_rv_r(3D_r-\frac1r-q)/r=\frac{729}2q^2+729\bigl(3X+2H_M^2+2qH_M\bigr)$. With $X\equiv0$, $q\equiv3q_3$ and $H_M\equiv-\frac32q_3$ this is $729q_3^2(\frac92+\frac92-9)=0$.
+
+Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
+\end{proof}
+
+Lemma~\ref{lem:euler} was checked symbolically for $r\le10$, the vanishing of $\Xi$ modulo $p$ for $5\le p<60$, and (a), (b), (d), the two cited congruences in (b) and the formula for $\beta_p$ for $5\le p<200$; (c) was read off from data for $7\le p<40$ (\repofile{scripts/l1_geometric_proof.py}). The vanishing of $\Xi$ modulo $p$ was first seen numerically: the $\varepsilon$-linear part of $\sum_{r<p}\frac1r(-a+\varepsilon)_r(1+a+\varepsilon)_r/(1+\varepsilon)_r^2$ vanishes modulo $p$ (numerically the whole sum is even in $\varepsilon$ modulo $p$, checked through $\varepsilon^3$ for $p\le23$).
+
+\emph{L9.} The sequence $g$ of L9 vanishes off multiples of $3$, and on them it is the sequence of Leg54. The proof of Theorem~\ref{thm:L1leg54} carries over, with one carry producing $\psi$.
+
+\begin{theorem}\label{thm:L1L9}
+\textup{(L0)} and \textup{(L1)} hold for L9, $u_n=\sum_i\binom n{3i}3^{n-3i}(-1)^i(3i)!/i!^3$, for every prime $p\ge5$ and every $m\ge1$.
+\end{theorem}
+\begin{proof}
+Here $\lambda=3$, $g_{3s}=(-1)^s(3s)!/s!^3=(-27)^sv_s$ and $g_k=0$ for $3\nmid k$. Let $M$, $L$, $t_s=t(M,s)$, $D_s=H_{3s}-H_s$ and $v_s$ be as in the proof of Theorem~\ref{thm:L1leg54}, but now $q=q_3=(3^{p-1}-1)/p$. Put
+\[
+Y=\sum_{s=M+1}^{L}\frac{v_s/p}{s}\in\Z_p .
+\]
+\emph{(G0), (G1).} (G0) holds by (D1), both sides vanishing when $3\nmid j$. For (G1), let $k=jp+r$ with $3\mid k$.
+\begin{itemize}
+\item If $3\mid j$, then $r=3s$ with $s\le M$, and (D2) gives $g_{jp+r}\equiv g_j(g_r+pjD_sg_r)\pmod{p^2}$. So $\varphi_{3s}=g_{3s}D_s$, and $\varphi_r=0$ for $3\nmid r$.
+\item If $j\equiv1\pmod3$, then $r\equiv-p\pmod3$ and $s'=(p+r)/3\in[M+1,L]$. Write $j=3j''+1$. The index $k/3=j''p+s'$ has one carry, and (D3) gives $(3k/3)!/(k/3)!^3\equiv-p(3j''+1)\frac{(3j'')!}{j''!^3}\cdot\frac{r!}{s'!^3}\pmod{p^2}$. So $g_{jp+r}\equiv pj\,g_{j-1}\psi_r$ with $\psi_r=-(-1)^{s'}r!/s'!^3$, and $g_j=0$.
+\item If $j\equiv2\pmod3$, two carries make both sides $\equiv0\pmod{p^2}$.
+\end{itemize}
+\emph{The sums.} Modulo $p$, $K_{3s}g_{3s}\equiv-v_s/s\equiv-t_s/s$. For the carry terms, $(3s')!=(p+r)!\equiv-p\,r!\pmod{p^2}$, so $r!/s'!^3\equiv-27^{s'}v_{s'}/p$, and
+\[
+K_r\psi_r\equiv(-1)^{r-1+s'}3^{1-r+3s'}\frac{v_{s'}/p}{r}=9\,\frac{v_{s'}/p}{3s'-p}\equiv\frac{3\,v_{s'}/p}{s'}\pmod p ,
+\]
+since $1-r+3s'=p+1$ and $r-1+s'=4s'-p-1$ is even. So the $\psi$-terms contribute $3Y$ to $B_p$.
+
+\emph{(L0) and $\beta_p$.} Modulo $p^2$, $K_{3s}g_{3s}\equiv-(1+pq)(1-pH_{3s-1})v_s/s$. In the proof of Theorem~\ref{thm:L1leg54}, $\sum_{r<p}v_r/r\equiv3q-\frac32pq^2\pmod{p^2}$, and $v_r\equiv0\pmod{p^2}$ for $r>L$. Hence $\sum_{s\le M}v_s/s\equiv3q-\frac32pq^2-pY$ and
+\[
+\lambda q+S_0\equiv p\Bigl(-\frac32q^2+Y+\sum_{s\le M}\frac{t_sH_{3s-1}}s\Bigr)\pmod{p^2}.
+\]
+By Lemma~\ref{lem:L1AB} this is (L0), and $\beta_p$ is the bracket.
+
+\emph{Two inputs from Leg54.} First, in step (c) of the proof of Theorem~\ref{thm:L1leg54}, $v_rD_r\equiv v_r/p$ for $M<r\le L$ and $v_rD_r\equiv0$ for $r>L$. So step (d) reads $\sum_{s\le M}t_sD_s/s+Y\equiv0\pmod p$. Second, $\sum_{s\le M}t_s/s=-2H_M$ and $\sum_{s\le M}t_s/s^2=-2H_M^2$ (Lemma~\ref{lem:legharm}), with $H_M\equiv-\frac32q$.
+
+\emph{$A_p\equiv\beta_p$.} By Lemma~\ref{lem:L1AB}, $A_p\equiv\sum_s(-t_s/s)\bigl(D_s-\frac1{3s}-H_{3s-1}\bigr)=\sum_{s\le M}t_sH_s/s$. Hence
+\[
+A_p-\beta_p\equiv-\sum_s\frac{t_sD_s}s+\frac13\sum_s\frac{t_s}{s^2}+\frac32q^2-Y\equiv Y-\frac23\cdot\frac94q^2+\frac32q^2-Y=0 .
+\]
+\emph{$B_p\equiv0$.} By Lemma~\ref{lem:L1AB},
+\[
+B_p\equiv\frac92q^2+\sum_s\Bigl(-\frac{t_s}s\Bigr)\Bigl(-3D_s+\frac1s+3q\Bigr)+3Y
+=\frac92q^2+3\sum_s\frac{t_sD_s}s+2H_M^2+6qH_M+3Y\equiv q^2\Bigl(\frac92+\frac92-9\Bigr)=0 .
+\]
+Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
+\end{proof}
+
+\emph{$(17,6,72)$.} Here $\lambda=8$ and $g_k=(-1)^kf_k$. The Franel numbers have no product formula, and the proof stops at three explicit congruences.
+
+\begin{proposition}\label{prop:L1franel}
+Let $p\ge5$, $q=q_8=(8^{p-1}-1)/p$, and $F'_r=\sum_b\binom rb^3(H_r-H_b)$. For $(17,6,72)$, \textup{(G0)} and \textup{(G1)} hold with $\psi=0$ and $\varphi_r=3(-1)^rF'_r$, and modulo $p$
+\[
+A_p\equiv8\sum_{r=1}^{p-1}\frac{f_rH_r}{r\,8^r}-24\sum_{r=1}^{p-1}\frac{F'_r}{r\,8^r},\qquad
+B_p\equiv32q^2+64\sum_{r=1}^{p-1}\frac{3F'_r-f_r/r-qf_r}{r\,8^r}.
+\]
+Consequently \textup{(L0)} and \textup{(L1)} for all $m$ hold at every prime $p$ for which
+\begin{align*}
+&\text{(I)}\quad\sum_{r=1}^{p-1}\frac{f_r}{r\,8^r}\equiv q-\frac p2q^2\ \Bigl(\equiv\frac1p\log_p8^{p-1}\Bigr)\pmod{p^2},\\
+&\text{(II)}\quad\sum_{r=1}^{p-1}\frac{F'_r}{r\,8^r}\equiv0\pmod p,\qquad
+\text{(III)}\quad\sum_{r=1}^{p-1}\frac{f_r}{r^2\,8^r}\equiv-\frac{q^2}2\pmod p .
+\end{align*}
+\end{proposition}
+\begin{proof}
+(G0) holds since the terms with $p\nmid i$ in $f_{jp}$ are cubes of multiples of $p$. For (G1), expand $f_{jp+r}=\sum_{a,b}\binom{jp+r}{ap+b}^3$. Terms with $b>r$ are $\equiv0\pmod{p^3}$. For $b\le r$, (D2) gives $\binom{jp+r}{ap+b}\equiv\binom ja\binom rb\bigl(1+p(jH_r-aH_b-(j-a)H_{r-b})\bigr)\pmod{p^2}$. Cube, sum over $a$ using $\sum_aa\binom ja^3=\sum_a(j-a)\binom ja^3=\frac j2f_j$, and then use the symmetry $b\leftrightarrow r-b$: $f_{jp+r}\equiv f_j(f_r+3pjF'_r)$. The signs give $\varphi_r=3(-1)^rF'_r$.
+
+With $K_r\equiv(-1)^{r-1}8^{1-r}/r$, we get $K_rg_r\equiv-8f_r/(r8^r)$ and $K_r\varphi_r\equiv-24F'_r/(r8^r)$, and Lemma~\ref{lem:L1AB} gives the formulas for $A_p$ and $B_p$. Write $\Sigma_1=\sum_rf_r/(r8^r)=q+p\gamma$, which is (I) modulo $p$. Modulo $p^2$, $K_rg_r\equiv-8(1+pq)(1-pH_{r-1})f_r/(r8^r)$, so
+\[
+\lambda q+S_0\equiv8q-8(1+pq)\Sigma_1+8p\sum_r\frac{H_{r-1}f_r}{r8^r}\equiv p\Bigl(-8\gamma-8q^2+8\sum_r\frac{H_rf_r}{r8^r}-8\sum_r\frac{f_r}{r^28^r}\Bigr)\pmod{p^2}.
+\]
+This is (L0), and $\beta_p$ is the bracket. By (I), $\gamma\equiv-q^2/2$; with (III), $\beta_p\equiv8\sum_rH_rf_r/(r8^r)$, which is $A_p$ by (II). Finally (I)--(III) give $B_p\equiv32q^2+64\bigl(\frac{q^2}2-q^2\bigr)=0$. Lemma~\ref{lem:L1AB} finishes the proof.
+\end{proof}
+
+The congruences (I) and (III) hold for $5\le p<3000$, and (II) for $5\le p<1000$. The formulas for $A_p$, $B_p$ of Theorem~\ref{thm:L1L9} and Proposition~\ref{prop:L1franel} were checked against the expansion of $u_{mp}$, $m\le5$, at $7\le p<45$, and the congruences used in the proof of Theorem~\ref{thm:L1L9} for $5\le p<200$ (\repofile{scripts/l1_l9_franel.py}). Congruence (I) is the Franel analogue of the identity $\sum_{r<p}v_r/r\equiv\frac1p\log_p27^{p-1}\pmod{p^2}$ used for Leg54. A proof would need the analogue of Lemma~\ref{lem:xi} for the Franel numbers.
+
+\subsection{The companion sequence}
+The sums $s_k$ have a description through Ap\'ery's companion sequence. the identity $\sum_{r<p}f_rx^r\equiv\sum_{k\le M}\frac{(3k)!}{k!^3}x^{2k}(1+x)^k(1-2x)^{p-1-3k}\pmod p$, which follows from Franel's cubic generating function; at $x=1/8$ the inner argument is $x^2(1+x)/(1-2x)^3=1/24$.
+
+\begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
+Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$ $(m=n-1)$ for $n\ge2$, with $w_0=0$ and $w_1=1$. Then $s_k=\frac12\binom{2k}kw_k$ for $0\le k<p$.
+\end{lemma}
+\begin{proof}
+Put $\tilde s_n=\frac12\binom{2n}nw_n$. Since $\binom{2n}n=\frac{2(2n-1)}n\binom{2n-2}{n-1}$ and $4c\,m(4m^2-1)\binom{2n-4}{n-2}=2c(2n-1)m^2\binom{2n-2}{n-1}$, dividing the third-order recurrence at $n$ by $2(2n-1)\binom{2n-2}{n-1}$ gives Zagier's recurrence at $n$. So $\tilde s$ satisfies the third-order recurrence for $n\ge2$, and $\tilde s_0=0$, $\tilde s_1=1$. For $k<p$ the leading coefficient $k^3$ is a unit, so $s_k\equiv\tilde s_k$.
+\end{proof}
+
+\begin{example}[the toy triple]\label{ex:toy}
+For $(a,b,c)=(2,1,1)$ we have $u_n=1$, $v_n=\binom{2n}n$, $w_k=H^{(2)}_k$, and $x=t/(1+t)^2$. For every prime $7\le p<140$ and every $t\in\F_p\setminus\{0,\pm1\}$, $2024$ cases in all,
+\[
+\sum_{k<p}\binom{2k}kH^{(2)}_k\,x^k\equiv2\,\frac{1+t}{1-t}\Bigl(\pounds_2\Bigl(\frac t{1+t}\Bigr)-\pounds_2\Bigl(\frac1{1+t}\Bigr)\Bigr)\pmod p,
+\qquad\pounds_2(y)=\sum_{k=1}^{p-1}\frac{y^k}{k^2}
+\]
+(\repofile{scripts/toy_companion_dilog.py}). The prefactor $(1+t)/(1-t)=(1-4x)^{-1/2}$ is the period $F(x)$ itself, not its truncation. For the genuine C-families $F$ is not algebraic. A search with coefficients given by truncations $\sum_{n<p}[v^j]r_n\,x^n$ and finite dilogarithms and log-products of $mt$, $m\in\{1,\pm\sqrt c,\lambda_1,\lambda_2\}$, failed for 6A at four primes. So for the genuine families the companion sum is not a finite polylogarithm of $t$ alone. It must be evaluated at the CM point, which is the content of (G3).
+\end{example}
+
+Hence
+\[
+\chi(p)X_p\equiv2c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)\binom{2k}kw_kz^k\pmod p .
+\]
+The sequence $w$ is the classical companion of $u$ in Ap\'ery's method. Its Ap\'ery limits $\lim w_n/u_n$ were computed to $40$ digits, $|w_n/u_n-w_{n-1}/u_{n-1}|<10^{-37}$ at $n=700$:
+\[
+\text{6A}:\ \tfrac14\zeta(2),\quad(10,3,9):\ \tfrac12L(2,\chi_{-3}),\quad\text{L5}:\ \tfrac15\zeta(2),\quad\text{L8}:\ \tfrac12L(2,\chi_{-4}),\quad(17,6,72):\ \tfrac58L(2,\chi_{-3}).
+\]
+For L9 and the two Legendre-type families the ratio does not converge by $n=700$. So $y=\sum_k\binom{2k}kw_kx^k$ solves $\mathcal Dy=2x$. In modular terms, let $q$ be the mirror coordinate, $q=x\exp(F_1/F_0)$, and $P(x)=1-4ax+16cx^2$ the leading coefficient of $\mathcal D$. Then
+\[
+\theta_q x/x=F\sqrt{P(x)},\qquad \theta_q^3\Bigl(\frac yF\Bigr)=2\,x\,h,\qquad h=F^2\sqrt{P(x)}=F\,\frac{\theta_qx}x .
+\]
+These were checked to $q^{28}$ for 6A, $(10,3,9)$, L5, L8 and $(17,6,72)$; the second follows from the first by Bol's identity. In each case $h$ is a Hecke-eigen Eisenstein series of weight four with $a_\ell=1+\ell^3$ for $5\le\ell\le23$ (for $\ell\ne5$ in the case of L5); at the primes dividing the level ($2,3$, or $5$ for L5) the eigenvalues differ (\repofile{scripts/companion_eisenstein.py}). So $y/F$ is a triple Eichler-type integral of $x\,h$: a weight-four Eisenstein series times the modular function $x=t(1-at+ct^2)/(1-ct^2)^2$ of the Hauptmodul $t$. Observation~\ref{obs:closed} thus says that the anomaly is the truncation of this Eisenstein-type integral at the CM point $z$. This suggests that (G3) is an instance of Katz's $p$-adic Kronecker limit formula \cite{Katz76}. That formula expresses $p$-adic Eisenstein values at CM points through $p$-adic logarithms of elliptic units. It would explain why $W$ is a unit times primes above the primes $\ell\mid\mathrm{den}(z)$ (Conjecture~\ref{conj:A}). We have not checked this link.
+
+\subsection{Further numerical structure}
+
+\begin{observation}[Beukers' congruence on these families]\label{obs:beukers}
+$F(t)\equiv F_p(t)F(t^\sigma)$ holds modulo $p^3$ for all seven good families of Theorem~\ref{thm:pullbacks}, and only modulo $p^2$ for all eight C-families ($p=7,11$; \repofile{scripts/g1_beukers_check.py}). This agrees with \cite[Theorem~1.13, Remark~1.14]{Beu}.
+\end{observation}
+
+\begin{observation}[twisted law at algebraic points]\label{obs:twisted}
+Let $w_0$ be the root of $sw/Q(w)=z$ and $k=\Q(w_0)$. Write $A+B\theta_x=\sqrt Q\,(A'+B'\theta_w)\sqrt Q^{-1}$ and $T_p=\sum_{k<p}(A'+B'k)(w_0)\,g_kw_0^k$. Then
+\[
+T_p\equiv\psi(p)\,p\,\frac{\sigma_p\bigl(A'(w_0)\eta\bigr)}\eta\pmod{p^3},
+\]
+with $\eta$ the square root of $w_0$ times the normalizing constant of the involution of the good family, and $\psi$ a quadratic character. Two cases were checked:
+\begin{itemize}
+\item 6A at $1/96$ from Apéry: $w_0=49-20\sqrt6$, $\eta=5-2\sqrt6$; $58$ of $58$ primes;
+\item L8 at $1/64$ from $(12,4,16,0)$: $\eta=2(2-\sqrt3)$; $49$ of $49$ primes.
+\end{itemize}
+At split primes this is the clean law; at inert primes it is a pure Frobenius twist. So the good family has \emph{no anomaly} at $w_0$, and the anomaly of $S_p$ is the defect of truncating in $x$ instead of $w$ (\repofile{scripts/twisted_law_algebraic_point.py}).
+\end{observation}
+
+\begin{observation}[CM data for 6A at $1/96$]\label{obs:cm}
+From the mirror map, $\tau_0=i/\sqrt2$. Write $w_{\rm Ap}=(\eta(\tau)\eta(6\tau)/(\eta(2\tau)\eta(3\tau)))^{12}$.
+\begin{itemize}
+\item $w_{\rm Ap}(\tau_0)=w_0$ and $3^{12}(\eta(3\tau_0)/\eta(\tau_0))^{24}=w_0^{-1}$.
+\item The disc $-8$ point with $\Gamma_0(6)$-Heegner structure has $w_{\rm Ap}=1$, the zero of $Q$. So $1-w_0$ is a difference of two disc $-8$ singular moduli that differ in the level structure at $3$, and $96=-N(1-w_0)$.
+\item The $20$ values of $w_{\rm Ap}$ at discriminant $-8\cdot11^2$ with $\tau_0$'s level structure form a monic irreducible integer polynomial of degree $20$ (\repofile{scripts/cm_values_6A_96.py}).
+\end{itemize}
+\end{observation}
+
+\subsection{(G2) at split primes}\label{subsec:G2split}
+For a series pulled back from a good family, (G2) concerns $T_p=\sum_{k<p}(A'+B'k)(w_0)\,g_kw_0^k$ (Observation~\ref{obs:twisted}). Beukers proves congruences for sums of exactly this shape at CM values of the Hauptmodul \cite[Theorems~1.22, 1.24]{Beu}. Let $t$ be a Hauptmodul for $\Gamma_0(N)^+$ and $\Theta=F_{\rm good}(t)$ as in his Theorem~1.13, $\alpha$ a CM point with $t(\alpha)=w_0$, and
+\[
+\delta(\alpha)=\frac{t(\alpha)}{t'(\alpha)}\Bigl(\frac2{\alpha-\bar\alpha}+\frac{\Theta'(\alpha)}{\Theta(\alpha)}\Bigr),\qquad{}'=\frac d{d\tau}.
+\]
+Theorem~1.22 says: if $p\nmid N$ splits in $\Q(\alpha)$, $p=|c\alpha+d|^2$ with $\gcd(c,d)=1$, $N\mid c$, $c|\alpha|^2,c(\alpha+\bar\alpha)\in\Z$, and $\delta(\alpha)$ is a $p$-unit with $t(\alpha)\in\Z_p$, then $\sum_{k<p}(1-k/\delta(\alpha))g_kt(\alpha)^k\equiv p\pmod{p^3}$. Theorem~1.24 gives $\equiv-p$ when instead $p=N|c\alpha+d|^2$, $\gcd(c,dN)=1$ and $Nc|\alpha|^2,c(\alpha+\bar\alpha)\in\Z$. What is needed is that the operator $A'+B'\theta_w$ coming from the series is proportional to $1-\theta_w/\delta(\alpha)$.
+
+\begin{lemma}\label{lem:Bdelta}
+Let the good family satisfy the hypotheses of \cite[Theorem~1.13]{Beu}, let $\alpha$ be a CM point with $t(\alpha)=w_0$ and $\delta(\alpha)\ne0,\infty$, and suppose $\bigl((A'+B'\theta_w)F_{\rm good}\bigr)(w_0)\in\bar\Q\,\pi^{-1}$. This holds when the C-family series is a Ramanujan-type series, because $((A+B\theta_x)F_{\rm C})(z)=\sqrt{Q(w_0)}\,((A'+B'\theta_w)F_{\rm good})(w_0)$. If $A'(w_0)\ne0$, then
+\[
+\frac{B'(w_0)}{A'(w_0)}=-\frac1{\delta(\alpha)} .
+\]
+\end{lemma}
+\begin{proof}
+Put $u=F_{\rm good}(w_0)=\Theta(\alpha)$ and $v=(\theta_wF_{\rm good})(w_0)$. With $D=q\frac d{dq}$, $\alpha-\bar\alpha=2iy$ and $\Theta'=2\pi i\,D\Theta$,
+\[
+u-\frac v{\delta(\alpha)}=\frac{\Theta^2}{\Theta+iy\Theta'}=\frac{\Theta(\alpha)^2}{-2\pi y\,(\partial_2\Theta)(\alpha)},\qquad\partial_2\Theta=D\Theta-\frac{\Theta}{2\pi y},
+\]
+where $\partial_2$ is the Maass--Shimura operator. Let $\Omega$ be a period of an elliptic curve over $\bar\Q$ with CM by $\Q(\alpha)$. By Shimura \cite{Shi75}, $\Theta(\alpha)\in\bar\Q\,\Omega^2$ and $(\partial_2\Theta)(\alpha)\in\bar\Q\,\Omega^4$. Also $\Theta(\alpha)\ne0$, since $\Theta$ vanishes only at the pole of $t$, and $y$ is algebraic. So $u-v/\delta\in\bar\Q^\times\pi^{-1}$. If $(A',B')(w_0)$ were not proportional to $(1,-1/\delta)$, then $u$ would be a $\bar\Q$-linear combination of $A'u+B'v$ and $u-v/\delta$, so $u\in\bar\Q\,\pi^{-1}$. Then $\pi\Omega^2$ would be algebraic, which contradicts G.~V.~Chudnovsky's theorem that $\pi$ and $\Omega$ are algebraically independent \cite{ChudTr}.
+\end{proof}
+
+\begin{proposition}\label{prop:G2split}
+Let a series of 6A or $(10,3,9)$ (from Ap\'ery, $N=6$), L5 ($N=5$), L8 ($N=8$) or L9 ($N=9$) satisfy the hypotheses of Lemma~\ref{lem:Bdelta}, with $\alpha$ such that $t(\alpha)=w_0$. Let $p\ge5$, $p\nmid N$, with $A'(w_0)$, $B'(w_0)$ $p$-adic units, satisfy the hypotheses of \cite[Theorem~1.22]{Beu} (resp.\ \cite[Theorem~1.24]{Beu}) at $\alpha$. Then
+\[
+T_p\equiv p\,A'(w_0)\quad(\text{resp.}\ -p\,A'(w_0))\pmod{p^3}.
+\]
+At a prime $p$ that splits in $k=\Q(w_0)$, this is (G2) with $\psi(p)=\pm1$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:Bdelta}, $T_p=A'(w_0)\sum_{k<p}(1-k/\delta(\alpha))g_kw_0^k$. Beukers' $t$ is $\pm w$, and the sign does not change this sum. Apply \cite[Theorems~1.22, 1.24]{Beu}. At a split prime $\sigma_p$ is trivial on $k$, so the right side of Observation~\ref{obs:twisted} is $\psi(p)pA'(w_0)$.
+\end{proof}
+
+\emph{Numerical checks} (\repofile{scripts/g2_beukers_split.gp}, \repofile{data/anomalous/g2/beukers_split.txt}). The families above are the ones that Beukers' Theorem~1.13 covers \cite[Remark~1.14]{Beu}. They carry $37$ series: ten each of 6A, $(10,3,9)$ and L8, four of L5 and three of L9.
+\begin{itemize}
+\item For all $37$ series, $\alpha$ was computed from the mirror map and recognized as a quadratic irrationality, and $\delta(\alpha)$ agrees with $-A'(w_0)/B'(w_0)$ to between $80$ and $166$ digits. This confirms Lemma~\ref{lem:Bdelta} independently.
+\item At the $577$ primes $7\le p<400$ that split in $\Q(\alpha)$ and in $k$, with $A'B'(w_0)$ a unit, the congruence $T_p\equiv\pm pA'(w_0)\pmod{p^3}$ holds in both embeddings of $w_0$ ($1154$ of $1154$ cases). Every one of these primes satisfies the hypotheses of Theorem~1.22 or of Theorem~1.24 at $\alpha$.
+\item For 6A, $(10,3,9)$, L8 and L9 the observed sign is $+1$ exactly at the primes of Theorem~1.22 and $-1$ exactly at those of Theorem~1.24. For L5 all the primes satisfy Theorem~1.22, but the observed sign is $+1$ for $p\equiv1\pmod5$ and $-1$ for $p\equiv4\pmod5$. Since $p\equiv d^2\pmod5$, this sign is the Legendre symbol $(\frac d5)$. This suggests that for the family $(\eta)$ the theorem holds with a character, as for a form on $\Gamma_0(5)$ with character $(\frac{\cdot}5)$. We have not checked this against Beukers' proof, so for L5 (G2) remains numerical.
+\end{itemize}
+
+\emph{Leg32 and Leg54.} By Proposition~\ref{prop:legpull}(1), the good families are the hypergeometric families of \cite{Jha} at levels $2$ and $3$, and $w_0$ is rational: $-108w_0/(1-108w_0)$ (resp.\ $-64w_0/(1-64w_0)$) is the parameter $z$ of \cite{Jha}. The eight Leg54 series become Rows $5$--$10$, $23$, $24$, and the three Leg32 series become Rows $2$--$4$. So $T_p$ is the truncated sum $S_p$ of \cite{Jha}, and \cite[Theorem~1.1]{Jha} gives $T_p\equiv\chi(p)pA'(w_0)\pmod{p^3}$ (indeed modulo $p^4$ with its correction term). This holds at every prime $p\ge5$ not dividing the denominator of $z$, split or inert. This is (G2) for these $11$ series.
+
+\emph{Not covered.} The $11$ series of $(17,6,72)$ and the two series $-1/12$, $1/54$ of $(10,3,9)$ come from Domb or from $(7,3,81,0)$. For these two series $w_0$ lies outside the disc of convergence of Ap\'ery's series. Beukers' Theorem~1.13 excludes both good families \cite[Remark~1.14]{Beu}, so (G2) is open for these $13$ series, at split and at inert primes. For the other series (G2) at inert primes is also still open.
+

@@ -1,0 +1,209 @@
+\section{The anomaly as an Eichler integral}\label{sec:form}
+
+For the $61$ series of the C-families covered by Theorem~\ref{thm:pullbacks}, a proof of Conjecture~\ref{conj:A} reduces to three steps.
+\begin{enumerate}
+\item[(G1)] Beukers' congruence modulo $p^3$ for the good families. This is \cite[Theorem~1.13]{Beu} once his assumption~(II) is verified for each of the seven families; it holds numerically (Observation~\ref{obs:beukers}).
+\item[(G2)] The twisted law at the algebraic point $w_0$ (Observation~\ref{obs:twisted}). At split primes it follows from \cite[Theorems~1.22, 1.24]{Beu} for the $37$ series of 6A, $(10,3,9)$, L5, L8 and L9 (Lemma~\ref{lem:Bdelta}, Proposition~\ref{prop:G2split}), except for the sign for L5 (\S\ref{sec:openproblems}). For the $11$ series of Leg32 and Leg54 it holds at all primes by the main paper (Section~\ref{subsec:G2split}). It is open for $(17,6,72)$ and two $(10,3,9)$ series, whose good families Beukers excludes, and at inert primes it is open in general; there it should follow from the involution of the good family.
+\item[(G3)] \emph{The open step.} Compute, modulo $p^3$, the difference between the $x$-truncation and the factor $\Lambda_p$ of Proposition~\ref{prop:corrected}, with the operator $(A+B\theta_x)$ applied, at $x=z$. By Observation~\ref{obs:rho} this is $-p^2((A+B\theta)\rho_p)(z)$, and Conjecture~\ref{conj:A} asserts it equals $\chi(p)p^2X_p$. By Observation~\ref{obs:closed} the step is equivalent to a statement about one finite sum. For the series of a C-family with triple $(a,b,c)$,
+\[
+4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)\,s_kz^k\equiv\tfrac1N\,\Imk\log_p(W)\pmod p .
+\]
+This is a congruence for a truncated solution of $\mathcal Dy=x$, the finite analogue of an Eichler-type integral of the period.
+\end{enumerate}
+
+\subsection{The truncated companion and the depleted Eichler integral}
+\begin{observation}[the truncated companion and the $p$-depleted Eichler integral]\label{obs:depleted}
+Let $g=2x\,h=\sum_ng_nq^n$ and let $\Psi^\flat(q)=\sum_{p\nmid n}g_nq^n/n^3$ be the $p$-depleted triple Eichler integral. As power series in $x$ modulo $p$ (degrees $<5p$; toy, 6A, $(10,3,9)$, L8, L5 at $p=7,11,13$),
+\[
+\Psi^\flat(q(x))\equiv\frac{2\,s_p(x)}{F(x)}+\nu_p(x^p)\pmod p,\qquad\nu_p\in\F_p[[y]] .
+\]
+Here $F(x)=\sum_nv_nx^n$ is the full period (\repofile{scripts/g3_depleted_eichler.py}). For the toy triple $\nu_p=0$. In the presentation $\Psi^\flat\equiv(2s_p/P_p)\,\mu(x^p)+\nu_p(x^p)$, the factor is $\mu(y)=2/F(y)$ (checked to $y^8$ for 6A at $p=11$); this is equivalent to the display, since $F(x)\equiv P_p(x)F(x^p)$.
+\end{observation}
+
+Since $\theta$ kills series in $x^p$ modulo $p$, applying $A+B\theta$ gives, formally,
+\[
+(A+B\theta)(2s_p)\equiv(A+B\theta)\bigl(F\,\Psi^\flat\bigr)-\bigl((A+B\theta)F\bigr)\,\nu_p(x^p)\pmod p .
+\]
+The last term carries the factor $(A+B\theta)F$, whose truncation vanishes modulo $p$ at the $1/\pi$ point. Formally,
+\[
+(A+B\theta)(F\Psi^\flat)=\bigl((A+B\theta)F\bigr)\Psi^\flat+B\,F\,\theta_x\Psi^\flat,\qquad\theta_x=\frac1{F\sqrt P}\,\theta_q .
+\]
+So (G3) becomes the following statement: at the CM point,
+\[
+\chi(p)X_p\ \text{``}{\equiv}\text{''}\ \frac{4c\,\varepsilon_p\,B\,z}{\sqrt{P(z)}}\;\bigl(\theta_q^{-2}(x\,h)\bigr)^\flat(\tau_0).
+\]
+The right side is the value at the CM point of the $p$-depleted \emph{double} Eichler integral of the weight-four form $x\,h$. The quotation marks indicate that evaluating these series at $|z|_p=1$ needs an overconvergence argument (unit-root splitting at the canonical lift), which we have not supplied. In Katz's theory such values of $p$-depleted Eichler integrals of Eisenstein series are $p$-adic logarithms of elliptic units. The remaining tasks are: write $x\,h$ as an Eisenstein series plus a derivative of a weakly holomorphic form, or pull it back to the good family where $x$ becomes rational in $w$; then apply Katz's formula.
+
+\begin{observation}[the poles of $x$ are CM points]\label{obs:poles}
+The form $x\,h=F\,\theta_qx$ is meromorphic of weight four. Its poles in $\mathcal H$ are the poles of $x$, i.e.\ the zeros of $F=(1-ct^2)f(t)^2$, where $ct^2=1$. Locating these zeros numerically from $70$ terms of $F(q)$ (to $30$ digits) gives the following points, up to translation by $1$, in the strip searched ($|q|<0.6$):
+\[
+\begin{array}{lll}
+\text{family} & \tau_{\rm pole} & \text{discriminant}\\\hline
+(10,3,9) & \tfrac12+\tfrac{i}{2\sqrt3} & -3\\
+\text{6A} & \tfrac13+\tfrac{i}{3\sqrt2},\ \tfrac23+\tfrac{i}{3\sqrt2} & -8\\
+\text{L8} & \tfrac12+\tfrac{i}{2\sqrt2} & -32\\
+\text{L5} & \tfrac{2+i}5,\ \tfrac{3+i}5 & -4\\
+(17,6,72) & \tfrac12+\tfrac{i}{\sqrt6} & -96\\
+\text{L9} & \tfrac i6,\ \tfrac12+\tfrac i3 & -144,\ -576\\
+\text{Leg}(32,12,256) & \tfrac{1+i}2 & -4\\
+\text{Leg}(54,21,729) & \tfrac12+\tfrac{i}{\sqrt3} & -192
+\end{array}
+\]
+So $x\,h$ is a weight-four meromorphic modular form whose poles lie at CM points.
+\end{observation}
+
+This places (G3) in a known framework. A weight-$2k$ meromorphic form with poles at CM points arises from the higher Green function $G_k(\tau,\tau')$ by differentiation in $\tau$. Its $(2k-1)$-fold Eichler integral recovers $G_k$, up to Eisenstein and polynomial terms. Gross and Zagier conjectured that $G_k$ at a pair of CM points is a rational multiple of the logarithm of an algebraic number \cite[Ch.~V]{GZ}. This has since been proved in many cases (Mellit, Li, Bruinier--Ehlen--Yang). Here $k=2$, the series point $\tau_z$ and the pole $\tau_{\rm pole}$ are both CM, and (G3) asserts that the $p$-adic analogue of $G_2(\tau_z,\tau_{\rm pole})$ is a $p$-adic logarithm of an algebraic number $W$. Two consistency checks:
+\begin{itemize}
+\item For 6A at $1/96$ both points have discriminant $-8$. Observation~\ref{obs:cm} found that $1-w_0$ is a difference of two disc $-8$ singular moduli. This is exactly the shape of the Gross--Zagier factorization.
+\item For $(10,3,9)$ the poles lie at the elliptic point of discriminant $-3$, and every series of this family has $D=-3$.
+\end{itemize}
+So Conjecture~\ref{conj:A} for the C-families is plausibly a $p$-adic Gross--Zagier statement for the higher Green function $G_2$. The Eisenstein part of $x\,h$ is covered by Katz's formula; the polar part is the $p$-adic higher Green function. This identification is heuristic. Its precise normalization (which $G_2$, and which level structure) has not been worked out.
+
+
+\subsection{The Wronskian theorem}
+\begin{theorem}[the Eichler-integral value is the truncated companion]\label{thm:wronskian}
+Let $(a,b,c)$ be one of the six C-families $6$A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, and let $p\ge5$ be a prime with $p\nmid c$. Let $s_p(x)=\sum_{k<p}s_kx^k$ be the truncated companion of Observation~\ref{obs:closed}, $H(x)=\sum_{k<p}v_kx^k$, $\theta=x\,d/dx$, and $f=\theta_q\Psi^\flat=\sum_{p\nmid n}g_nn^{-2}q^n$. Then, as power series in $x$ modulo $p$:
+\begin{enumerate}
+\item[(a)] $\Psi^\flat(q(x))\equiv 2s_p(x)/F(x)+\nu_p(x^p)$ for some $\nu_p\in\F_p[[y]]$. This is Observation~\ref{obs:depleted}.
+\item[(b)] $f(q(x))/\sqrt{P(x)}\equiv 2\,\bigl(H\,\theta s_p-s_p\,\theta H\bigr)/H$. That is, the polynomial $Q_p$ of Observation~\ref{obs:xsweep}(i) is twice the Wronskian of $H$ and $s_p$, and $\deg Q_p\le p-2$.
+\item[(c)] Let $z\in\Z_{(p)}$ with $H(z)\not\equiv0$ and $\sum_{k<p}(A+Bk)v_kz^k\equiv0\pmod p$. Let $C$ be the value at $z$ of the mod-$p$ function $2cBz\,f/\sqrt P$, i.e.\ the reduction of $2cBz\,f(\tau_z)/\sqrt{P(z)}$ at an ordinary CM point $\tau_z$. Then
+\[
+C\equiv4cz\sum_{k<p}(A+Bk)\,s_kz^k\pmod p .
+\]
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\emph{Inputs.} (i) The operator $\mathcal D=\theta^3-2x(2\theta+1)(a\theta^2+a\theta+b)+4cx^2(\theta+1)(2\theta+1)(2\theta+3)$ of the recurrence for $v_n$ has leading term $P(x)\theta^3$. Its solutions are $F\cdot\{1,\log q,\log^2q\}$: it is the symmetric square of the Picard--Fuchs operator of the weight-one form $f_0$, since $F=(1-ct^2)f_0^2$. For such an operator Bol's identity reads $\theta_q^3(y/F)=\mathcal Dy\big/\bigl(PF(\theta_x\log q)^3\bigr)$. Moreover $\theta_qx=xF\sqrt P$ (checked to $q^{53}$ for all six families), so $\theta_q^3(y/F)=h\,\mathcal Dy$ with $h=F\theta_qx/x$ and $g=2xh$. (ii) $x(q)\in\Z[[q]]$ with $x=q+O(q^2)$, so $q(x)\in\Z[[x]]$, and $F,h$ have $p$-integral expansions. (iii) Lucas congruences $v_{mp+k}\equiv v_mv_k\pmod p$: these hold for $\binom{2n}n$ by Lucas and for Zagier's six sporadic sequences $u_n$ by Malik--Straub \cite{MalS16}. Hence $F(x)\equiv H(x)F(x^p)\pmod p$.
+
+\emph{(a).} The recurrence defining $s_k$ makes $[x^n]\mathcal Ds_p=0$ for $2\le n\le p-1$ and $[x^1]\mathcal Ds_p=s_1=1$. The truncation affects only degrees $p$ and $p+1$. With $m=n-1$, at $n=p$ the coefficient is $2b\,s_{p-1}-12c\,s_{p-2}$, and at $n=p+1$ it is $0$. Now $s_k\equiv0$ for $\frac{p+1}2\le k\le p-1$. At $n=\frac{p+1}2$ both recurrence coefficients vanish, since $2n-1=p$ and $4m^2-1=p(p-2)$. At $n=\frac{p+3}2$ the coefficient $4m^2-1=p(p+2)$ vanishes and $s_{n-1}=0$. The two consecutive zeros then propagate, since $n^3$ is invertible for $n<p$. Hence $\mathcal D(2s_p)\equiv2x\pmod p$, and by (i)
+\[
+\theta_q^3\bigl(\Psi^\flat-2s_p/F\bigr)\equiv g^\flat-g=-\sum_{p\mid n}g_nq^n\pmod p .
+\]
+All three series are $p$-integral in $q$, by (ii). So the coefficients of $\phi=\Psi^\flat-2s_p/F$ at $q^n$ with $p\nmid n$ vanish modulo $p$. Thus $\phi$ is a series in $q^p$, which is a series in $x^p$ modulo $p$ because $q(x)^p\equiv q(x^p)$.
+
+\emph{(b).} $\theta_q$ kills series in $q^p$ modulo $p$. So $f\equiv\theta_q(2s_p/F)=xF\sqrt P\,\frac d{dx}(2s_p/F)=2\sqrt P\,(F\theta s_p-s_p\theta F)/F$. By (iii), $\theta F/F\equiv\theta H/H$, which gives (b). The polynomials $H$ and $s_p$ have degree $\le\frac{p-1}2$: for $H$ by $\binom{2k}k\equiv0$ in that range, for $s_p$ by the vanishing just shown. Their Wronskian has no top term, so $\deg Q_p\le p-2$.
+
+\emph{(c).} By (b) and the q-expansion principle, $C\equiv2cBz\cdot2(H\theta s_p-s_p\theta H)(z)/H(z)$. The hypothesis says $B(\theta H)(z)\equiv-A\,H(z)$. Substituting gives $B(H\theta s_p-s_p\theta H)(z)\equiv H(z)\,((A+B\theta)s_p)(z)$.
+\end{proof}
+
+The hypothesis of (c) is the mod-$p$ part of the $1/\pi$ congruence, $S_p\equiv0\pmod p$, already used in Observation~\ref{obs:closed}(2). Its status is that of $S_p\equiv A\chi(p)p\pmod{p^2}$. As a consistency check, $Q_p\equiv2(H\theta s_p-s_p\theta H)$ was verified directly from the mirror map for all six families at $p=13,31,61,97$, and the vanishing $2bs_{p-1}\equiv12cs_{p-2}$ for nine triples at all $p<400$.
+
+\emph{What Theorem~\ref{thm:wronskian} does and does not settle.} With Observation~\ref{obs:closed}(2) it gives $\chi(p)X_p\equiv\varepsilon_pC\pmod p$. This turns step (P2) below into a theorem modulo $p$, for all six families and without any $p$-adic Hodge theory: the hypergeometric anomaly \emph{is} the value of the depleted Eichler integral at the CM point. The theorem does \emph{not} prove (G3). (G3) asserts that this common value equals $\frac1N\Imk\log_pW/p$, and that is the $p$-adic Gross--Zagier step (P3)--(P4), equivalently $v_p(\log_pY)\ge2$ for $(10,3,9)$ (Proposition~\ref{prop:equivG3}). What the theorem achieves is to make the two sides of (G3) both finite, explicit and independent of the Frobenius-matrix machinery. One side is $4cz\sum_{k<p}(A+Bk)s_kz^k$; the other is a Fermat quotient of $W$. The remaining gap is now exactly one $p$-adic Gross--Zagier congruence.
+
+
+\subsection{Two-term congruences}\label{subsec:ALS}
+\begin{lemma}[bookkeeping for \cite{ALS25}]\label{lem:ALSbook}
+Let $p\ge5$, $X=X_0(6)$, $u=\{u_+,u_-\}$ the poles of $g$, $k=4$, and $\varepsilon=(-,+,-)$ the Atkin--Lehner signs of $g$.
+\begin{itemize}
+\item[(a)] \emph{Fine level.} $\Gamma_0(6)$ is not a fine moduli problem. Put $N'=5$ if $p\ge7$ and $N'=7$ if $p=5$, and let $X'$ be the curve of $\Gamma_0(6)\cap\Gamma(N')$ over $\Z[1/6N',\zeta_{N'}]$. Then $X=X'/G'$ with $G'$ a quotient of $\mathrm{SL}_2(\Z/N')$, whose order $120$ or $336$ is prime to $p$. The projector $e_{G'}=|G'|^{-1}\sum_{\sigma\in G'}\sigma$ is integral, so the $G'$-invariants of the integral complex of \cite[\S3]{ALS25} on $X'$ form an $F$-stable direct summand. This is the form in which \cite[Prop.~2.5, Lemma~3.3]{ALS25} are stated.
+\item[(b)] \emph{Atkin--Lehner operators.} For $Q\in\{2,3,6\}$ the map $(E,C_6)\mapsto(E/C_Q,(C_6+E[Q])/C_Q)$, with the level-$N'$ structure pushed forward along the isogeny $\pi_Q$ of degree prime to $N'$, is an involution of the moduli problem over $\Z[1/6N',\zeta_{N'}]$. Put $W_Q=Q^{-1}\pi_Q^*$ on $\mathrm{Sym}^2H^1$. Then $W_Q^2=1$, since the composite of $\pi_Q$ with the second isogeny is $[Q]$, which acts on $\mathrm{Sym}^2H^1$ by $Q^2$. The factor $Q^{-1}$ is a $p$-adic unit, $W_Q$ permutes $\{u_\pm\}$, and it maps functions regular off $u$ to functions regular off $u$. So $W_Q$ preserves the integral lattice of \cite[\S3]{ALS25}, together with its $p$-modified version $\Omega_{u,p}$ of \cite[\S4]{ALS25}. It commutes with $G'$ and with the crystalline Frobenius $F$, because $\pi_Q$ is defined over $\Z_p$. On forms it is the usual involution $g\mapsto g|_4W_Q$, and $g|_4W_Q=\varepsilon_Qg$ (checked on $q$-expansions, \repofile{scripts/g3_al_symmetry.py}).
+\item[(c)] \emph{Sign part.} $e_\varepsilon=\prod_Q\frac12(1+\varepsilon_QW_Q)$ is integral for $p$ odd and commutes with $F$. So $e_\varepsilon e_{G'}$ cuts out an $F$-stable direct summand of the integral cohomology, containing $[g]$.
+\item[(d)] \emph{Normalization.} The cusp $\infty$ has parameter $q$, with Frobenius lift $q\mapsto q^p$, so $\gamma_p=1$ in \cite[Thm.~1.1]{ALS25}. On $q$-expansions $F\bigl(\sum a_nq^n\bigr)=p^{k-1}\sum a_nq^{pn}$, i.e.\ $F=p^3V$ on classes of weight-four forms. If $F[g]=\mu[g]$, then \cite[Prop.~3.5]{ALS25} applied to $T-\mu$ reads
+\[
+p^3g(mp^{s-1})\equiv\mu\,g(mp^s)\pmod{p^{3s+j}}\qquad(p\nmid m,\ s\ge1),
+\]
+with $j$ as in \cite[Cor.~4.2, Prop.~4.3]{ALS25}.
+\item[(e)] \emph{The eigenvalue.} $\mu=\chi_{-3}(p)\,p^2$, for every $p\ge5$.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+Only (e) needs proof. The sign part $V_\varepsilon$ is one-dimensional and is the Tate line $T\subset\mathrm{Sym}^2H^1(E_{u_+})$, embedded through the residue at $u_+$ (proof of Proposition~\ref{prop:asd} below). By \cite[Lemma~3.3]{ALS25}, $F$ acts on the residue part as $p$ times the crystalline Frobenius of $\mathrm{Sym}^2H^1(E_{u_+})$. Let $K=\Q(\sqrt{-3})$, so that $E_{u_+}$ has CM by $\mathcal O_K$, and let $\omega,\eta$ span the two $K$-eigenlines of $H^1_{\rm crys}(E_{u_+})$. The Tate line is $T=K\cdot\omega\eta$: it is the line on which $W_3$ acts by $+1$ (eigenvalues $\pm i$ on $\omega,\eta$, hence $-1,+1,-1$ on $\omega^2,\omega\eta,\eta^2$). If $p$ splits in $K$, $F$ is $K$-linear, $F\omega=\pi\omega$, $F\eta=\bar\pi\eta$ with $\pi\bar\pi=p$, so $F(\omega\eta)=p\,\omega\eta$. If $p$ is inert, $F$ is $K$-semilinear and swaps the eigenlines: $F\omega=a\eta$, $F\eta=b\omega$ with $-ab=\det F=p$, so $F(\omega\eta)=ab\,\omega\eta=-p\,\omega\eta$. In both cases $F=\chi_{-3}(p)\,p$ on $T$, and $\mu=p\cdot\chi_{-3}(p)\,p$. This argument does not use \cite[Remark~9]{ALS25} and works equally at supersingular primes.
+\end{proof}
+
+\begin{proposition}[the two-term congruence for $(10,3,9)$]\label{prop:asd}
+For every prime $p\ge5$, $s\ge1$ and $p\nmid m$,
+\[
+g(mp^s)\equiv\chi_{-3}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}} .
+\]
+In particular $(\mathrm A^{\rm sh}_\chi)$ and $(\mathrm A_\chi)$ hold. \cite[Cor.~4.2]{ALS25} alone gives the modulus $p^{3s-2}$.
+\end{proposition}
+\begin{proof}
+Work on $X=X_0(6)$ over $\Q$ with Hauptmodul $t$. The poles of $g$ are $u_\pm:t=\pm\frac13$. These are rational non-elliptic CM points ($\Gamma_0(6)$ has no elliptic points), of pole order $2$, with distinct reductions away from the cusps for $p\ge5$. $g$ vanishes at every cusp (Lemma~\ref{lem:green}). So $g\in S_4(X,\star u)$ and $p\ge5$ is good in the sense of \cite[Def.~1]{ALS25}.
+
+The Atkin--Lehner involutions act on $t$ by $W_3:t\mapsto1/(9t)$, $W_2:t\mapsto(1-t)/(1-9t)$ and $W_6:t\mapsto(1-9t)/(9(1-t))$. So $W_3$ fixes $u_+$ and $u_-$, and $W_2,W_6$ swap them. By Lemma~\ref{lem:ALSbook}(b,c) the sign part $V_\varepsilon=e_\varepsilon H^1(X,\Omega^\bullet_u)\otimes\Q_p$ is $F$-stable and contains $[g]$.
+
+$\dim V_\varepsilon=1$: the cuspidal part $2\dim S_4(\Gamma_0(6))=2$ comes from $6.4.a.a$, whose signs are $(+,+,+)$, so it contributes nothing. The pole part is $S(u_+)\oplus S(u_-)$ with $S(u)=\mathrm{Sym}^2H^1(E_u)$, permuted by $W_2$, so its $\varepsilon$-part is isomorphic to $S(u_+)^{W_3=+1}$, the Tate line. Hence $F[g]=\mu[g]$ with $\mu=\chi_{-3}(p)p^2$ by Lemma~\ref{lem:ALSbook}(e).
+
+By Lemma~\ref{lem:ALSbook}(d), $p^3g(mp^{s-1})\equiv\chi_{-3}(p)p^2g(mp^s)\pmod{p^{3s+j}}$. Dividing by $p^2$ gives the relation modulo $p^{3s+j-2}$. \cite[Cor.~4.2]{ALS25} gives $j\ge-\mathrm{ord}_p((-\mathrm{ord}_uf-1)!)=0$, hence the modulus $p^{3s-2}$. Proposition~\ref{prop:ALSeps} below gives $j=2$, hence $p^{3s}$.
+\end{proof}
+
+\begin{remark}[correction]\label{rem:asdcorr}
+An earlier version of this proposition took $j=0$ to give the modulus $p^{3s}$. That conflated the ratio $\chi_{-3}(p)p$ of consecutive coefficients with the Frobenius eigenvalue $\chi_{-3}(p)p^2$, which carries an extra $p^2$. The $\Gamma_0(2)$ example of \cite{ALS25} (after Bönisch--Duhr--Maggio) shows the same shape: there $\dim S_4=0$, \cite[Prop.~4.3]{ALS25} gives $j=2$, the stated congruence is modulo $p^{3s+2}$ for $T-(\frac{-1}p)p^2$, and dividing by $p^2$ gives $p^{3s}$. For $\Gamma_0(6)$ one has $\dim S_4=1$, so \cite[Prop.~4.3]{ALS25} does not apply as stated. The sharp modulus is proved directly in Proposition~\ref{prop:ALSeps}.
+\end{remark}
+
+\begin{proposition}[the bound $j=2$ for $g$]\label{prop:ALSeps}
+Let $p\ge5$. In the setting of Lemma~\ref{lem:ALSbook}, the class $[g]$ satisfies the conclusion of \cite[Prop.~4.3(3)]{ALS25} with $j=k+\mathrm{ord}_ug=2$:
+\[
+p^3g(mp^{s-1})\equiv\chi_{-3}(p)\,p^2g(mp^s)\pmod{p^{3s+2}}\qquad(p\nmid m,\ s\ge1).
+\]
+Equivalently, $h=\theta^{-3}(g-\chi_{-3}(p)pVg)$ has a $p$-integral $q$-expansion. The proof uses neither $\dim S_4(X)=0$ nor the modified complex $\Omega_{u,p}$; the sign part enters only through the eigenvalue $F[g]=\mu[g]$.
+\end{proposition}
+\begin{proof}
+Work on the fine-level curve $X'$ of Lemma~\ref{lem:ALSbook}(a) over $W=\Z_p[\zeta_{N'}]$, with all objects $G'$-invariant. Let $H$ be the relative de Rham cohomology of the universal generalized elliptic curve (canonical extension at the cusps), with Gauss--Manin connection $\nabla$ and Hodge line $\omega\subset H$. Put $E=\mathrm{Sym}^2H$, with $\mathrm{Fil}^2E=\omega^2$, $\mathrm{Fil}^1E=\omega H$, $\mathrm{Fil}^0E=E$. Let $\Omega^\bullet_u$ be the integral complex of \cite[\S3]{ALS25} with log poles along $\bar u$, the closure of the preimage of $u$; $\bar u$ is \'etale over $W$, because $u_\pm$ are $\Q$-rational and reduce to distinct points away from the cusps for $p\ge5$. Its degree-zero term is $E$, its degree-one term contains $E\otimes\Omega^1_{X'}(\log\bar u)$, and $\nabla(\mathrm{Fil}^i)\subset\mathrm{Fil}^{i-1}\otimes\Omega^1$. We use three standard facts.
+\begin{itemize}
+\item[(F1)] $H^1(X',\Omega^\bullet_u)$ is the log-crystalline cohomology of the reduction. It is computed by the \v{C}ech--de~Rham complex $\check C^\bullet$ of the $p$-adic completions of an affine covering $\{U_i\}$, and the Frobenius $F$ acts on $\check C^\bullet$ by $\Phi\circ\varphi_i^*$ on $U_i$, for Frobenius lifts $\varphi_i$ respecting the log structure, together with homotopy terms $\sum_{n\ge1}\Phi\,\varphi^*\bigl(\frac{\Delta^n}{n!}\nabla_\partial^{\,n-1}(\cdot)\bigr)$, $\Delta\in p\hat{\mathcal O}$, on overlaps and for a change of lift (Faltings \cite{Fal89}; see also \cite{KS16}).
+\item[(F2)] $\Phi(\varphi^*\mathrm{Fil}^iE)\subset p^iE$, because $\Phi(\varphi^*\omega)\subset pH$ for $H^1$ of an elliptic curve; and $\varphi^*\Omega^1(\log)\subset p\,\Omega^1(\log)$ for any Frobenius lift respecting the log structure.
+\item[(F3)] On the Tate curve at a cusp above $\infty$, with the lift $q\mapsto q^p$: $\nabla\omega_{\rm can}=\eta_{\rm can}\,dq/q$, $\nabla\eta_{\rm can}=0$, $\Phi\omega_{\rm can}=p\,\omega_{\rm can}$ and $\Phi\eta_{\rm can}=\eta_{\rm can}$ \cite{Katz76}. This gives $F=p^3V$ on $q$-expansions, as in Lemma~\ref{lem:ALSbook}(d).
+\end{itemize}
+
+\emph{Step 1: $H^1(X',\Omega^\bullet_u)$ is torsion-free.} Its $p$-torsion is a quotient of $H^0(X'_{\F_p},\Omega^\bullet_u\otimes\F_p)$, the horizontal global sections of $E\bmod p$. Let $s$ be one. Its image in $\mathrm{Gr}^0E=\omega^{-2}$ is a global section of a line bundle of negative degree on each component, so it is $0$ and $s\in\mathrm{Fil}^1$. The maps $\mathrm{Gr}^i\to\mathrm{Gr}^{i-1}\otimes\Omega^1(\log\text{cusps})$ induced by $\nabla$ are $i$ times the Kodaira--Spencer isomorphism, hence injective for $i=1,2$ and $p\ge5$. So $\nabla s=0$ forces $s\in\mathrm{Fil}^2$ and then $s=0$. Hence $H^1$ is torsion-free, and $H^0=0$.
+
+\emph{Step 2: an explicit cocycle for $[g]$.} Let $\omega_t=f_0\,\omega_{\rm can}$, an integral section of $\omega$ that is invariant under $\Gamma_0(6)$. Then $g\,\omega_{\rm can}^2\,dq/q=G(t)\,\omega_t^2\,dt$ with
+\[
+G(t)=2(1-9t^2)x'(t)=\frac{2(9t^2-18t+1)(9t^2-2t+1)}{(3t-1)^2(3t+1)^2}.
+\]
+At $u_+$, with $w=t-\frac13$, $G=a/w^2+b/w+c(w)$, where $a=-\frac8{27}$, $b=-\frac89$ and $c$ is regular; at $u_-$ the same holds with $a=\frac{32}{27}$, $b=-\frac{32}9$. All are $p$-integral. Take $U_0=X'\smallsetminus\bar u$ and affine neighbourhoods $U_\pm$ of $\bar u_\pm$ not meeting $\bar u_\mp$ or the cusps. Since
+\[
+\nabla\Bigl(\frac{\omega_t^2}{w}\Bigr)=-\omega_t^2\frac{dw}{w^2}+\frac{2\,\omega_t\nabla\omega_t}{w},
+\]
+the class of $g$ is represented by the cocycle $e$ with components
+\[
+\sigma_0=g\,\omega_{\rm can}^2\frac{dq}{q}\ \text{on }U_0,\qquad
+\sigma_\pm=\Bigl(\frac bw+c\Bigr)\omega_t^2\,dw+\frac{2a\,\omega_t\nabla\omega_t}{w}\ \text{on }U_\pm,\qquad
+\tau_{0\pm}=\frac{a\,\omega_t^2}{w}\ \text{on }U_0\cap U_\pm .
+\]
+All components are integral, by the $q$-expansion principle for $\sigma_0$ ($g$ has integral coefficients and vanishes at the cusps). Moreover $\sigma_0\in\mathrm{Fil}^2\otimes\Omega^1$, $\sigma_\pm\in\mathrm{Fil}^1\otimes\Omega^1(\log\bar u)$ and $\tau_{0\pm}\in\mathrm{Fil}^2$.
+
+\emph{Step 3: $F(e)\in p^2\check C^1$.} Choose the lift on $U_\pm$ with $\varphi^*w=w^p$; it extends to the $p$-adic completion because $U_\pm$ is \'etale over the $w$-line, and it respects $\bar u_\pm$. By (F2), $\Phi\varphi^*$ maps $\mathrm{Fil}^2\otimes\Omega^1$ into $p^3$, $\mathrm{Fil}^1\otimes\Omega^1(\log)$ into $p^2$ and $\mathrm{Fil}^2$ into $p^2$. In a homotopy term applied to $\sigma\in\mathrm{Fil}^i\otimes\Omega^1$ with $i\ge1$, the summand $n$ has valuation at least $v_p(\Delta^n/n!)+\max(0,i+1-n)$, using $\nabla^{n-1}\mathrm{Fil}^i\subset\mathrm{Fil}^{i-n+1}$. This is at least $2$ for $n=1,2$, and for $n\ge3$ because $n-v_p(n!)\ge2$ when $p\ge5$. So every component of $F(e)$ is divisible by $p^2$. Since $\mu=\chi_{-3}(p)p^2$, we get $(F-\mu)e=p^2z$ with $z$ an integral cocycle.
+
+\emph{Step 4: an integral primitive.} $F[g]=\mu[g]$ in $H^1\otimes\Q_p$ (the dimension count in the proof of Proposition~\ref{prop:asd} and Lemma~\ref{lem:ALSbook}(e); this part does not use the present proposition), so $[z]$ is torsion, hence $0$ by Step 1. So $z=d\xi$ with $\xi$ an integral $0$-cochain, and on $U_0$
+\[
+(F_{\varphi_0}-\mu)\sigma_0=\nabla(p^2\xi_0).
+\]
+
+\emph{Step 5: the cusp.} Restrict to the formal disc at a cusp above $\infty$ and pass from $\varphi_0$ to the lift $q\mapsto q^p$. By (F1) this adds $\nabla$ of a homotopy term applied to $\sigma_0\in\mathrm{Fil}^2\otimes\Omega^1$, which is divisible by $p^2$ by the estimate of Step 3. So, by (F3),
+\[
+(p^3Vg-\mu g)\,\omega_{\rm can}^2\frac{dq}q=\nabla\bigl(B\omega_{\rm can}^2+C\omega_{\rm can}\eta_{\rm can}+D\eta_{\rm can}^2\bigr),\qquad B,C,D\in p^2W[[q^{1/N'}]].
+\]
+By (F3) the right side is $\bigl(\theta B\,\omega^2+(2B+\theta C)\,\omega\eta+(C+\theta D)\,\eta^2\bigr)dq/q$. Comparing components gives $C=-\theta D$, $B=\frac12\theta^2D$ and $p^3Vg-\mu g=\frac12\theta^3D$. At $n=mp^s$ this reads $p^3g(mp^{s-1})-\mu\,g(mp^s)=\frac12n^3D_n\in p^{3s+2}\Z_p$.
+\end{proof}
+
+\begin{remark}[relation to {\cite[Prop.~4.3]{ALS25}}]\label{rem:ALSeps}
+The proof shows where the bound $j=k+\mathrm{ord}_uf$ comes from. For a pole of order $m<p$ the correcting terms are $\nabla$ of $\omega^{k-2-r}(\nabla\omega)^r/w^{m-1-r}$, so the log-pole representative lies in $\mathrm{Fil}^{k-1-m}\otimes\Omega^1(\log)$. Frobenius gains $p^{k-1-m}$ from the coefficients and one more $p$ from $\Omega^1$, which gives $j=k-m=k+\mathrm{ord}_uf$. The hypothesis $\dim S_k(X)=0$ is not used. Its role is played by the eigenvalue relation $F[g]=\mu[g]$, i.e.\ by the fact that $[g]$ lies in the sign part $V_\varepsilon$, which has no cuspidal component. This replaces the earlier Hypothesis~(ALS$_\varepsilon$), which asserted the conclusion of \cite[Prop.~4.3]{ALS25} on $V_\varepsilon$ without proof.
+\end{remark}
+\emph{Numerical check.} The modulus $p^{3s}$ in Proposition~\ref{prop:asd} is attained exactly, i.e.\ the minimum of $v_p\bigl(g(mp^s)-\chi_{-3}(p)pg(mp^{s-1})\bigr)$ over $m$ equals $3s$, for every prime $5\le p\le1000$ and every $s$ in range: $s\le4$ for $p\le19$, $s\le3$ for $p\le53$, $s\le2$ for $p\le293$ and $s=1$ beyond, $200241$ pairs $(m,s)$ in all (coefficients modulo $p^K$ up to $q^{2\cdot10^5}$, \repofile{scripts/als_eps_check.py}, output in \repofile{data/anomalous/als_eps/}). The weak form $(\mathrm A_\chi)$ holds at all $17638$ pairs with $5\le p\le500$, $m\le14000/p$ (\repofile{scripts/r3_asd_congruence.py}).
+
+\begin{observation}[two-term congruences in all six families]\label{obs:asdall}
+For each C-family, let $g=2F\theta_qx$, computed through the mirror map; it has integral coefficients. Then
+\[
+g_{pm}\equiv\lambda_p\,g_m\pmod{p^{3+2v_p(m)}},\qquad
+\lambda_p=\begin{cases}\chi_{-3}(p)\,p&(10,3,9),\ (17,6,72),\ \text{L9},\\ \chi_{-4}(p)\,p&\text{L8},\\ p&6\text{A},\ \text{L5},\end{cases}
+\]
+for every prime $7\le p\le43$ with $p\nmid c$, and for $m\le700/p$. With any other sign the congruence fails at some such $p$.
+\end{observation}
+\emph{The eigenvalue is explained.} The poles of $x$ are the two points $t=\pm1/\sqrt c$, i.e.\ $ct^2=1$, which are conjugate over $\Q(\sqrt c)$. Frobenius acts on the Tate line of $\mathrm{Sym}^2H^1(E_{\rm pole})$ by $\chi_{D_{\rm pole}}(p)\,p$, and it permutes the two poles through $\chi_c:=\big(\frac{c}{\cdot}\big)$, the character of $\Q(\sqrt c)$. So one expects $\lambda_p=\chi_{D_{\rm pole}}(p)\,\chi_c(p)\,p$, and this matches all six families:
+\[
+\begin{array}{lccccc}
+&c&\chi_c&D_{\rm pole}&\chi_{D_{\rm pole}}\chi_c&\text{observed}\\\hline
+(10,3,9)&9&1&-3&\chi_{-3}&\chi_{-3}\\
+6\text{A}&-8&\chi_{-8}&-8&1&1\\
+\text{L5}&-1&\chi_{-4}&-4&1&1\\
+\text{L8}&32&\chi_8&-32&\chi_{-4}&\chi_{-4}\\
+(17,6,72)&72&\chi_8&-96&\chi_{-3}&\chi_{-3}\\
+\text{L9}&27&\chi_{12}&-144&\chi_{-3}&\chi_{-3}
+\end{array}
+\]
+This is the eigenvalue that \cite[Cor.~1.2]{ALS25} attaches to the pole part when the two poles are taken together with their Galois action. So the congruences of Observation~\ref{obs:asdall} are what that framework predicts, once the cuspidal part is absent from the class of $g$.
+
+Two points stand out. First, the character is not that of the pole's CM field alone: L8 has a pole of discriminant $-32$ but character $\chi_{-4}$, because of the factor $\chi_c$. Second, there is no cuspidal factor even for $6$A and L5. So the cusp-form obstruction seen at the real place for those families does not enter the class of $g$ in $H^1_{\rm dR}$. The mechanism of Theorem~\ref{thm:R3} therefore applies to all six families. At primes with $\lambda_p=+p$, the same proof gives $\sum_\zeta\mathcal L(\zeta)=p^2(\theta Uh)(z)$ at Frobenius-fixed ordinary points.
+

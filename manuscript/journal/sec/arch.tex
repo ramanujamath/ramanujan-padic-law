@@ -1,0 +1,94 @@
+\section{The archimedean identity}\label{sec:arch}
+The real analogue of (G3) holds exactly, with the \emph{same} $W$, for the families with real $k$.
+
+\emph{Construction.} Let $E_3=\theta_q^{-3}g$ and $E_2=\theta_q^{-2}g$ be the termwise Eichler integrals of $g=2x\,h$. Put $\Phi=E_3-p_0$, where $p_0$ is the Ap\'ery limit $\lim w_n/u_n$ of the family. Then $\Phi$ is a weight $-2$ modular function with the Fricke sign of $g$. For 6A, $(10,3,9)$ and L5 the Fricke relation $N\tau^2\Phi(-1/N\tau)=\varepsilon_N\Phi(\tau)$, imposed near the fixed point $i/\sqrt N$, determines $p_0$, and the value agrees with the Ap\'ery limit to $80$ digits. Let
+\[
+V=\operatorname{Re}\Bigl(E_2(\tau_z)+\frac{\Phi(\tau_z)}{2\pi\,\operatorname{Im}\tau_z}\Bigr)=-(4\pi)^{-1}\bigl(R_{-2}\Phi\bigr)(\tau_z),
+\]
+the value at the CM point of the image of $\Phi$ under the raising operator. By Bol's identity this is the higher-Green-type function whose third derivative is $g$.
+
+\begin{observation}[archimedean Conjecture~A, exact normalization]\label{obs:arch}
+Define the archimedean anomaly
+\[
+X_\infty(z)=\frac{2c\,B\,z}{\sqrt{P(z)}}\;V,\qquad P(z)=1-4az+16cz^2,
+\]
+the real counterpart of the formal $p$-adic expression $\chi(p)X_p\approx\frac{4c\varepsilon_pBz}{\sqrt{P(z)}}\bigl(\theta_q^{-2}(xh)\bigr)^\flat(\tau_0)$ above. For every series of $(10,3,9)$ ($13$), L8 ($10$) and $(17,6,72)$ ($11$),
+\[
+X_\infty(z)=\operatorname{Im}_k\log W\qquad\text{exactly, to about }80\text{ digits},
+\]
+with $W$ the datum of Conjecture~\ref{conj:A} taken from the $p$-adic fits (normalization $\frac1N$ included). Here
+\begin{itemize}
+\item $\operatorname{Im}_k\log W=\log W$ when $W\in\Q$;
+\item $\operatorname{Im}_k\log\alpha=\frac{\log|\alpha|-\log|\alpha'|}{2\sqrt m}$ for $k=\Q(\sqrt m)$ real, i.e.\ the coefficient of $\sqrt m$.
+\end{itemize}
+No rational factor remains. Examples (\repofile{scripts/g3_archimedean_green.py}):
+\begin{itemize}
+\item $(10,3,9)$ at $1/100$: $X_\infty=\log\frac45$ and $W=2^2\cdot5^{-1}$.
+\item $(17,6,72)$ at $1/81$: $X_\infty=-8\log3$ and $W=3^{-8}$.
+\end{itemize}
+\end{observation}
+
+So the $p$-adic Conjecture~\ref{conj:A} has an exact real twin. The same expression, a regularized higher-Green-type value at the CM point scaled by $2cBz/\sqrt{P(z)}$, equals $\operatorname{Im}_k\log W$ with the same $W$, the $p$-adic logarithm on one side and the real one on the other. This is the shape of a Gross--Zagier formula with a $p$-adic counterpart. The real identity is itself a precise conjecture, accessible to the methods of Gross--Zagier and Mellit/Li, and it would explain the $p$-adic one through (G3).
+
+\emph{Identification with the higher Green function.} Let $G_2^{\Gamma_0(N)}(\tau,\tau')=\sum_{\gamma}Q_1(\cosh d(\tau,\gamma\tau'))$, with $Q_1(t)=\frac t2\log\frac{t+1}{t-1}-1$, and let $G^\varepsilon(\tau,\tau')=\sum_{Q}\varepsilon_QG_2(\tau,W_Q\tau')$ be the sum with the Atkin--Lehner signs of $g$. A direct lattice summation, Richardson-extrapolated to about $10^{-6}$ (\repofile{scripts/g3_green_lattice.py}), gives:
+\begin{itemize}
+\item $G^\varepsilon(\tau_z,\tau_{\rm pole})=-3V$ for $(10,3,9)$ (at $1/100$, $1/324$, $-1/108$);
+\item $G^\varepsilon(\tau_z,\tau_{\rm pole})=-2\sqrt2\,V$ for L8 (at $1/64$);
+\item $G^\varepsilon(\tau_z,\tau_{\rm pole})=-3\sqrt2\,V$ for $(17,6,72)$ (at $1/81$).
+\end{itemize}
+So $V$ is the signed higher Green function of Gross--Zagier, up to a constant depending only on the family, and Observation~\ref{obs:arch} becomes the Gross--Zagier-type formula $G^\varepsilon(\tau_z,\tau_{\rm pole})=-\kappa_N\,\frac{\sqrt{P(z)}}{2cBz}\operatorname{Im}_k\log W$ with $\kappa_6=3$, $\kappa_8=2\sqrt2$, $\kappa_{12}=3\sqrt2$.
+
+\emph{L9.} Here the Atkin--Lehner signs are all $+$ and $x$ has two inequivalent poles, $p_a=i/6$ and $p_b=\frac12+\frac i3$. Fitting $\frac{\sqrt{P(z)}}{2cBz}\log W=\alpha\,G^\varepsilon(\tau_z,p_a)+\beta\,G^\varepsilon(\tau_z,p_b)$ on the series $1/640332$ and $-1/54$ gives $\alpha=0.2234$, $\beta=-0.3738$. With these weights the third series, $-1/243$, is predicted to give $-0.07994$, against the actual $-0.07991$: a relative error of $4\cdot10^{-4}$, at a lattice-sum accuracy of about $10^{-5}$ (\repofile{scripts/g3_green_lattice.py}, \texttt{l9\_test}). This supports the same Green-function identity for L9, including the two series at which the sign argument for the cusp obstruction did not apply.
+
+\emph{Imaginary $k$.} For 6A (at $1/96$, $1/320$, $1/896$, $-1/49$) and L5 (at $1/72$) the signed Green function \emph{vanishes}: $|G^\varepsilon|<10^{-6}$. This is what the real place predicts. For $W$ in an imaginary quadratic field, $\log|\alpha|-\log|\alpha'|=0$, so the real twin of $\operatorname{Im}_k\log W$ is $0$. For these families $V$ itself is non-zero, so $V$ is not the Green function there, and the $p$-adic anomaly must come from a piece that is invisible at the real place. The mechanism of the vanishing is explicit for 6A. Its poles $p_1=\frac13+\frac{i}{3\sqrt2}$ and $p_2=\frac23+\frac{i}{3\sqrt2}=1-\bar p_1$ satisfy $W_2p_1\equiv p_1$ and $W_3p_1\equiv W_6p_1\equiv p_2$ modulo $\Gamma_0(6)$. With the signs $(+,-,-)$ this gives
+\[
+G^\varepsilon(\tau,p_1)=2\bigl(G_2(\tau,p_1)-G_2(\tau,1-\bar p_1)\bigr),
+\]
+which is anti-invariant under $\tau\mapsto-\bar\tau$. It therefore vanishes at every series point, all of which have real part $0$ or $\frac12$. So $G^\varepsilon$ is the archimedean shadow of an anti-invariant (\emph{imaginary}) quantity, exactly as $\operatorname{Im}_k$ is for imaginary $k$: at a prime $p$ split in $k$, $\operatorname{Im}_k\log_p$ is non-zero, while at the real place it is zero.
+
+The even combination $G_2(\tau_z,p_1)+G_2(\tau_z,p_2)$ has signature $(+,+,+)$, which is that of the cusp form $6.4.a.a$. It is not a logarithm of $|W|$: its ratio to $\sum c_j\log|\alpha_j|$ is $-0.325$ at $1/96$ and $-0.209$ at $1/320$. This is not a sign of a cusp-form obstruction: the even combination has the wrong signature and is not the relevant Green function, and the sign part with signature $(+,-,-)$ contains no cusp form (Lemmas~\ref{lem:signfam} and~\ref{lem:greenfam}). The value $V$ for these families is neither combination, and its meaning is open. The real place gives no information on 6A and L5 beyond the vanishing, because $k$ is imaginary; for them (G3) is a genuinely $p$-adic statement, and the $p$-adic chain is proved up to (G1$_z$) (Theorem~\ref{thm:G3fam}).
+
+\subsection{The cusp-form obstruction}\label{subsec:cusp}
+\emph{Levels.} The weight-two form $F(q)$ lies in $M_2(\Gamma_0(N))$, found by exact linear algebra on $180$ coefficients, for the following $N$:
+\[
+\text{6A},(10,3,9):6,\quad\text{L5}:5,\quad\text{L8}:8,\quad(17,6,72):12,\quad\text{L9}:36,\quad\text{Leg}(32,12,256):2 .
+\]
+Moreover $F|W_Q=\pm F$ for every Atkin--Lehner involution $W_Q$ (\repofile{scripts/g3_levels.py}), so $x$ is a function on $X_0(N)^+$. The relevant cusp forms are therefore the Atkin--Lehner-invariant vectors of $S_4(\Gamma_0(N))$, oldforms included:
+\begin{itemize}
+\item $N=5,6,8$: the newforms $5.4.a.a$, $6.4.a.a$, $8.4.a.a$;
+\item $N=12$: the invariant oldform from $6.4.a.a$ (the newform $12.4.a.a$ has $W_3=W_4=-1$);
+\item $N=36$: the invariant oldforms from $9.4.a.a$ and $6.4.a.a$ (the newform $36.4.a.a$ has $W_4=W_9=-1$).
+\end{itemize}
+For Leg$(54,21,729)$ the series $F(q)$ is not in $M_2(\Gamma_0(N))$ for $N<600$, with several characters tried. Its coefficients grow like $6^n$, so it is not a holomorphic form in this $q$, and this family is left aside here.
+
+\emph{Symmetry.} The function $x$ is invariant under every $W_Q$. This was checked as $x(W_Q\tau)/x(\tau)=\exp\bigl(2\pi i\int_\tau^{W_Q\tau}h/F\bigr)=1$, along a path avoiding the zeros of $F$, to $10^{-6}$ (\repofile{scripts/g3_al_symmetry.py}). Hence the polar form $g=2x\,h$ has the Atkin--Lehner signs of $h$, which equal those of $F$:
+\[
+\begin{array}{ll}
+\text{6A}: (W_2,W_3,W_6)=(+,-,-), & (10,3,9): (-,+,-),\\
+\text{L5}: W_5=-, & \text{L8}: W_8=-,\\
+(17,6,72): (W_3,W_4,W_{12})=(-,+,-), & \text{L9}: (W_4,W_9,W_{36})=(+,+,+).
+\end{array}
+\]
+The Green function to use is the correspondingly signed sum $\sum_Q\epsilon_QG_2(\tau,W_Q\tau')$. Its cusp-form obstruction is the space of weight-four cusp forms with the same Atkin--Lehner signature:
+\begin{itemize}
+\item Levels $5$, $6$, $8$: the only cusp forms are $5.4.a.a$, $6.4.a.a$, $8.4.a.a$, with all signs $+$. They do not match the signatures above.
+\item Level $12$: $12.4.a.a$ has $W_3=W_4=-1$, and the oldforms from $6.4.a.a$ have $W_3=+1$; neither matches $(W_3,W_4)=(-,+)$.
+\end{itemize}
+So \emph{for every family except L9 the cusp obstruction vanishes identically, by Atkin--Lehner symmetry}, at every series point. For L9 it vanishes too, by the extra involutions of $X_0(9)$ (see the end of the next paragraph). Gross--Zagier's algebraicity statement then applies with no condition on cusp forms.
+
+\emph{L9.} Here $g$ is invariant under all of $\Gamma_0(36)^+$. Atkin--Lehner-invariant oldforms from $9.4.a.a$ and from $6.4.a.a$ exist. By Kohnen--Zagier and Gross--Kohnen--Zagier, the $f$-component is proportional to $c_f(|D_z|)\,c_f(|D_{\rm pole}|)$, with $c_f(|D|)^2$ proportional to $L(f\otimes\chi_D,2)$, and both newforms have $\varepsilon(f)=+1$. For each L9 series we computed the root number of $f\otimes\chi_D$ at the fundamental discriminant of $\tau_z$, with the conductor of the twist from \texttt{lfunconductor} (\repofile{scripts/g3_cusp_obstruction.py}):
+\begin{itemize}
+\item $f_9\otimes\chi_D$ has root number $-1$ at all three series ($D=-163,-4,-7$), so the $9.4.a.a$ component vanishes.
+\item $f_6\otimes\chi_{-163}$ also has root number $-1$, so $1/640332$ is clear.
+\item For $-1/54$ and $-1/243$ the $6.4.a.a$ component is not killed by signs. Both have \emph{rational} $W$, namely $2$ and $3^2$.
+\end{itemize}
+Their discriminants $-4\cdot24^2$ and $-7\cdot24^2$ are not fundamental, and the Hecke multipliers on $c_f(|D|)$ at $2$ and $3$, as well as the even-level Kohnen--Zagier normalization, were not computed. These two series were the only remaining test cases for the cusp-form question at level $36$. The question is settled for all three L9 series: in the variable $\tau'=\tau+\frac12$, L9 lives on $X_0(9)$, whose only weight-four cusp form $\eta(3\tau')^8$ is fixed by $W_9$ and by the two involutions $A$, $B$ that swap the poles, so the sign part contains no cusp form (Lemma~\ref{lem:signfam}). The Atkin--Lehner elements of $\Gamma_0(36)$ alone do not see $A$ and $B$.
+
+The following have been tested for 6A at $1/96$, where $X_p$ lies in $\Q(\sqrt{-2})$ while $w_0$ lies in $\Q(\sqrt6)$, and do \emph{not} produce $X_p$:
+\begin{itemize}
+\item Fermat quotients, twisted or not, of $w_0$, $1\pm w_0$, $1-4w_0$, $5\pm2\sqrt6$, $3+\sqrt6$, $2+\sqrt6$, $2$ and $3$;
+\item the Apéry deformation ratio $R_1/R_0$ at $w_0$;
+\item Frobenius quotients of $t$, $1-ct^2$ and $1-at+ct^2$ along the lift $x\mapsto x^p$;
+\item the CM values of eta quotients at $\tau_0$, which are real and lie in $\Q(\sqrt6)$.
+\end{itemize}
+At an ordinary CM point the excellent lift sends $w_0$ to its Shimura-reciprocity conjugate, which is in $\{w_0,1/w_0\}$ and still free of $K$. The first place where an element of $K=\Q(\sqrt{-2})$ itself appears is the derivative term $\theta_xw^\sigma$ in $(A+B\theta_x)\Lambda_p$. At the CM point it carries the isogeny factor $p/(c\tau_0+d)^2$, with $c\tau_0+d\in\mathcal O_K$ of norm $p$ and constrained by the level structure at $3$, which also involves the unit-root coordinates of Katz's splitting. The expected outcome is that the fixed difference between $c\tau_0+d$ and the normalized generator of $\mathfrak p$ is a generator of a prime above $3$, namely $1+\sqrt{-2}$. We have not carried this out.

@@ -1,0 +1,180 @@
+\section{Relations between the families}\label{sec:structure}
+
+This section proves the algebraic relations between the anomalous families and families without anomaly, and the Frobenius-theoretic lemmas used later. Several identities are equalities of power series that we prove by verifying, in exact arithmetic, that an explicit differential operator annihilates an explicit expression in a differential field; the computations are in the accompanying repository.
+
+\subsection{A Clausen-type identity}
+For a triple $(a,b,c)$ define $u_n$ by $u_0=1$, $u_1=b$ and $(n+1)^2u_{n+1}=(an^2+an+b)u_n-cn^2u_{n-1}$. Put $f(t)=\sum u_nt^n$ and $F(x)=\sum\binom{2n}nu_nx^n$. Then $L_2f=0$ and $L_3F=0$, where
+\begin{align*}
+L_2&=\theta^2-t(a\theta^2+a\theta+b)+ct^2(\theta+1)^2,\\
+L_3&=\theta_x^3-2x(2\theta_x+1)(a\theta_x^2+a\theta_x+b)+4cx^2(\theta_x+1)(2\theta_x+1)(2\theta_x+3).
+\end{align*}
+The equation for $L_3$ comes from $(n+1)^3v_{n+1}=2(2n+1)(an^2+an+b)v_n-4cn(4n^2-1)v_{n-1}$ for $v_n=\binom{2n}nu_n$.
+
+\begin{theorem}\label{thm:clausen}
+For every $(a,b,c)$, with $x(t)=t(1-at+ct^2)/(1-ct^2)^2$, we have $F(x(t))=(1-ct^2)f(t)^2$ in $\Q[[t]]$.
+\end{theorem}
+
+\begin{proof}
+Work in the differential field $\Q(a,b,c,t)(G_0,G_1)$ with $G_0'=G_1$ and $G_1'=PG_1+QG_0$, where $g''=Pg'+Qg$ is the equation $L_2g=0$. Writing $\theta_x=\frac{x}{x'(t)}\frac d{dt}$, one checks that $L_3\bigl((1-ct^2)G_0^2\bigr)=0$ identically (\repofile{scripts/prove_clausen.py}; the same computation with $1+ct^2$ in place of $1-ct^2$ fails). Specializing $G_0\mapsto g$, $G_1\mapsto g'$ and polarizing gives $(1-ct^2)\,\mathrm{Sym}^2\ker L_2\subset\ker L_3^{\,x(t)}$. Since $x=t+O(t^2)$ and $L_3$ has indicial polynomial $\theta_x^3$ at $0$, the holomorphic solutions at $0$ form a line. Both sides of the identity lie on it and have constant term $1$.
+\end{proof}
+
+\subsection{Pull-backs from good families}
+\begin{theorem}\label{thm:pullbacks}
+For a good family $(A,B,C,D)$, with $(n+1)^3g_{n+1}=(2n+1)(An^2+An+B)g_n-n(Cn^2+D)g_{n-1}$ and $F_{\rm good}=\sum g_nw^n$,
+\[
+F_{\rm C}\Bigl(\frac{s\,w}{Q(w)}\Bigr)=\sqrt{Q(w)}\;F_{\rm good}(w)
+\]
+for the following nine pairs:
+\begin{center}
+\begin{tabular}{lllc}
+\toprule
+C-family & good family & $Q(w)$ & $s$\\
+\midrule
+6A & Apéry $(17,5,1,0)$ & $(1-w)^2$ & $1$\\
+$(10,3,9)$ & Apéry & $(1+w)^2$ & $1$\\
+$(10,3,9)$ & $(7,3,81,0)$ & $(1-9w)^2$ & $-1$\\
+L5 & $(11,5,125,0)$ & $1-22w+125w^2$ & $-1$\\
+L8 & $(12,4,16,0)$ & $(1+4w)^2$ & $1$\\
+$(17,6,72)$ & Domb $(10,4,64,0)$ & $(1+8w)^2$ & $1$\\
+$(17,6,72)$ & $(7,3,81,0)$ & $(1+9w)^2$ & $1$\\
+L9 & $(9,3,-27,0)$ & $1-18w-27w^2$ & $-1$\\
+Leg$(32,12,256)$ & $(16,8,256,0)$ & $(1+16w)^2$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+
+\begin{proof}
+As for Theorem~\ref{thm:clausen}. Work in $\Q(w)(S,y_0,y_1,y_2)$ with $S^2=Q$, $S'=Q'/2S$, and $y_2'$ given by the good operator. The operator $L_3$ of the C-family, written in $w$ through $x=sw/Q$, annihilates $Sy_0$ identically (\repofile{scripts/prove_pullbacks.py}; a control with a wrong $Q$ fails). Uniqueness of the holomorphic solution, as before, finishes the proof.
+\end{proof}
+
+The pairs were found by comparing mirror maps; the two families in each pair have the same mirror map. Leg$(54,21,729)$ is not of this shape over Domb, but it is related to Domb by a cubic map and, like Leg32, to a hypergeometric family by a M\"obius map.
+
+\begin{proposition}[further pull-backs of Leg54 and Leg32]\label{prop:legpull}
+Let $G_3(w)=\sum_n\binom{2n}n\frac{(3n)!}{n!^3}w^n$ and $G_2(w)=\sum_n\binom{2n}n^3w^n$; these are the good families $(54,12,0,0)$ and $(32,8,0,0)$. Let $F_{\rm Domb}(w)=\sum_nd_nw^n$ with $d_n=\sum_k\binom nk^2\binom{2k}k\binom{2n-2k}{n-k}$.
+\begin{enumerate}
+\item \emph{M\"obius.} $F_{\rm Leg54}\bigl(\frac{-w}{1-108w}\bigr)=\sqrt{1-108w}\,G_3(w)$ and $F_{\rm Leg32}\bigl(\frac{-w}{1-64w}\bigr)=\sqrt{1-64w}\,G_2(w)$. These are pull-backs of the shape of Theorem~\ref{thm:pullbacks}, with $s=-1$ and $Q=1-108w$, resp.\ $Q=1-64w$.
+\item \emph{Cubic.}
+\[
+F_{\rm Leg54}\Bigl(\frac{-w^2}{(1+2w)^2(1-16w)}\Bigr)=(1+2w)\sqrt{\frac{1-16w}{1-4w}}\;F_{\rm Domb}(w).
+\]
+\item \emph{Mirror maps.} In (1) $q_x(x(w))=-q_w$, and in (2) $q_x(x(w))=-q_w^2$. Hence for odd $p$ the excellent Frobenius lifts are compatible, $x^\sigma=x(w^\sigma)$, and the argument of Proposition~\ref{prop:corrected} applies to all three relations: if the good family satisfies Beukers' congruence modulo $p^3$, then $F_{\rm C}(x)\equiv\Lambda_p\,F_{\rm C}(x^\sigma)$ with $\Lambda_p=\mu(w)F_{{\rm good},p}(w)/\mu(w^\sigma)$, where $\mu$ is the multiplier in (1) or (2).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) and (2) are proved as Theorem~\ref{thm:pullbacks}, in $\Q(w)(S,y_0,y_1,y_2)$ with $S^2$ the square of the multiplier, by checking that the C-family operator written through $\theta_x=\frac x{x'(w)}\frac d{dw}$ annihilates $Sy_0$ identically (\repofile{scripts/prove_leg54_domb.py}; a control with a wrong multiplier fails, and the first $40$ coefficients are compared independently). In (1), $x=-w+O(w^2)$. In (2), $x=-w^2+O(w^3)$, so the pulled-back operator has indicial polynomial $(\theta_w/2)^3$ at $w=0$; in both cases the holomorphic solutions at $0$ form a line, and both sides have constant term $1$. Part (2) is part (1) composed with the classical cubic relation $F_{\rm Domb}(w)=(1-4w)^{-1}G_3\bigl(w^2/(1-4w)^3\bigr)$, since $(1-4w)^3-108w^2=(1+2w)^2(1-16w)$. (3): by (1) and (2) the pulled-back C-family operator has the solutions $\mu y_0$ and $\mu y_1$, where $y_0,y_1$ are the holomorphic and the logarithmic Frobenius solutions of the good family. Since $x=-w^k(1+O(w))$ with $k=1$, resp.\ $k=2$, the logarithmic solution of the C-family pulls back to $k\,\mu y_1$ plus a multiple of $\mu y_0$, and comparing leading terms gives $q_x(x(w))=-q_w^k$ exactly. The first $14$ coefficients were also compared directly (\repofile{scripts/leg54_mirror_maps.gp}). For odd $p$, $q_x^p=-(q_w^p)^k$, which is the compatibility of the lifts. The congruence follows as in Proposition~\ref{prop:corrected}.
+\end{proof}
+
+The good families in (1) are hypergeometric, so the eight Leg54 series and the three Leg32 series are, after this change of variable, series of \cite{Jha} at levels $3$ and $2$ (Section~\ref{subsec:G2split}). Domb is not covered by Beukers' Theorem~1.13 \cite[Remark~1.14]{Beu}, so for Leg54 the route through (1) is the one that connects to known results.
+
+\begin{corollary}[ballot numbers]\label{cor:ballot}
+With Apéry's numbers $a_k$,
+\[
+\binom{2n}nu^{\rm 6A}_n=\sum_{k\le n}(-1)^{n-k}\frac{2k+1}{n+k+1}\binom{2n}{n-k}a_k,\qquad
+\binom{2n}nu^{(10,3,9)}_n=\sum_{k\le n}\frac{2k+1}{n+k+1}\binom{2n}{n-k}a_k .
+\]
+\end{corollary}
+\begin{proof}
+Lagrange inversion of $w=x(1\mp w)^2$ applied to $(1\mp w)w^k$, together with $k\binom{2n}{n-k}+(k+1)\binom{2n}{n-k-1}=\frac{n(2k+1)}{n+k+1}\binom{2n}{n-k}$.
+\end{proof}
+
+\subsection{The Frobenius twist}
+\begin{lemma}\label{lem:twist}
+Let $p\nmid2m$ and let $g\in k^\times$ be a unit at $p$, with $I_p(g)$ the $\sqrt m$-component of $\frac{p-1}p\log_pg$ modulo $p^2$. Then
+\[
+\leg mp\operatorname{Im}\ell_p(g)\equiv I_p(g)+p\Bigl(1-\leg mp\Bigr)\Imk\log_p(g)\pmod{p^2}.
+\]
+\end{lemma}
+\begin{proof}
+Write $\log_pg=u+v\sqrt m$, so $v\equiv-p\,\Imk\log_p(g)\pmod{p^2}$.
+\begin{itemize}
+\item If $(\frac mp)=1$, then $\operatorname{Im}\ell_p(g)=\frac{p-1}pv=I_p(g)$.
+\item If $(\frac mp)=-1$, then $\operatorname{Im}\ell_p(g)=\frac{p+1}pv$, and $-\operatorname{Im}\ell_p(g)-I_p(g)=-2v\equiv2p\,\Imk\log_p(g)\pmod{p^2}$.
+\end{itemize}
+\end{proof}
+
+\subsection{Finite dilogarithms}
+\begin{lemma}\label{lem:dilog}
+Let $R$ be the $p$-adic completion of $\Z_p[z,(1-z^p)^{-1}]$. Then $\Li_2^{(p)}(z)=\sum_{p\nmid j}z^j/j^2$ lies in $R$, and
+\[
+\Li_2^{(p)}(z)\equiv\frac{\Li_{2,p}(z)}{1-z^p}\pmod{pR}.
+\]
+\end{lemma}
+\begin{proof}
+Put $j=r+np$. Then $j^{-2}=\sum_{i\ge0}(i+1)(-p/r)^in^ir^{-2}$, and $\sum_nn^iw^n=A_i(w)/(1-w)^{i+1}$ with $A_i$ the Eulerian polynomials. So the $i$-th term is $p^i$ times an element of $\Z_p[z,(1-z^p)^{-1}]$, and the series converges in $R$, which embeds in $\Z_p[[z]]$. Modulo $p$ only the term $i=0$ survives.
+\end{proof}
+By Coleman and Besser--de Jeu \cite{Col,BdJ}, $\Li_2^{(p)}=(1-p^{-2}\mathrm{Fr})\mathrm{reg}_p[z]_2$. This is how finite dilogarithms enter.
+
+\subsection{Dwork's Frobenius matrix of a symmetric square}
+Let $r_n(v)$ be the deformation of the recurrence obtained by replacing $n$ by $n+v$, with $r_0=1$. Put $Y_j=[v^j](x^v\sum r_n(v)x^n)$, $\mathcal Y=(\theta^iY_j)_{i,j\le2}$, $\Delta=\mathrm{diag}(1,p,p^2)$ and $\Phi(x)=\mathcal Y(x)\Delta\mathcal Y(x^p)^{-1}$, as in \cite{Jha}. Let $q$ be the mirror map and $\delta=\frac1p\log\frac{q(x^p)}{q(x)^p}$.
+
+\begin{lemma}\label{lem:sym2}
+For the C-families and for every symmetric-square family,
+\[
+\Phi=W(x)\,\mathsf E(-\delta)\,\Delta\,W(x^p)^{-1},
+\]
+where $W$ is the lower triangular matrix with rows $(Y_0,0,0)$, $(\theta Y_0,Y_0s,0)$ and $(\theta^2Y_0,2s\theta Y_0+Y_0\theta s,Y_0s^2)$, and $s=\theta\log q$.
+\end{lemma}
+\begin{proof}
+For a symmetric square, $Y_j=Y_0(\log q)^j/j!$ with the Frobenius normalization, so $\mathcal Y=W\mathsf E(\log q)$. Then use $\log q(x^p)=p\log q+p\delta$ and $\mathsf E(pu)=\Delta^{-1}\mathsf E(u)\Delta$.
+\end{proof}
+
+\subsection{The corrected Dwork congruence for Hadamard products}
+Let $t^\sigma=t(q^p)$ be the excellent Frobenius lift \cite{Beu}.
+
+\begin{proposition}\label{prop:corrected}
+Let $x=sw/Q(w)$ be a pull-back of Theorem~\ref{thm:pullbacks}. Suppose the good family satisfies Beukers' congruence $F_{\rm good}(w)\equiv F_{{\rm good},p}(w)F_{\rm good}(w^\sigma)\pmod{p^3}$, which is \cite[Theorem~1.13]{Beu} under his assumption~(II). Then
+\[
+F_{\rm C}(x)\equiv\Lambda_p(x)\,F_{\rm C}(x^\sigma)\pmod{p^3},\qquad\Lambda_p=\sqrt{Q(w)/Q(w^\sigma)}\;F_{{\rm good},p}(w).
+\]
+\end{proposition}
+\begin{proof}
+The mirror maps coincide, so $x^\sigma=sw^\sigma/Q(w^\sigma)$. Apply Theorem~\ref{thm:pullbacks} at $w$ and at $w^\sigma$, and divide.
+\end{proof}
+
+Beukers observes that for Hadamard products the truncation $F_{{\rm C},p}$ gives the congruence only modulo $p^2$ \cite[Remark~1.14]{Beu}. Proposition~\ref{prop:corrected} supplies the correct factor modulo $p^3$, and $F_{{\rm C},p}\equiv\Lambda_p\pmod{p^2}$. Numerically, for the seven pairs with $Q$ a square or a quadratic, at $p=7,11$, the factor $\Lambda_p$ gives the congruence modulo $p^3$ and the truncation only modulo $p^2$ (\repofile{scripts/g1_corrected_congruence.py}).
+
+\subsection{The three families outside the C-families}\label{sec:outside}
+The remaining three families are not Hadamard products $\binom{2n}nu_n$. In the form $(n+1)^3u_{n+1}=(2n+1)(an^2+an+b)u_n-n(cn^2+d)u_{n-1}$ they are
+\[
+\text{Franel}^4=\textstyle\sum_k\binom nk^4:\ (6,2,-64,4),\qquad\text{Cooper 7}:\ (13,4,-27,3),\qquad(14,6,192,-12).
+\]
+Each is an algebraic pull-back, along a double cover of genus $0$, either of a good family or of one of the C-families L5 and L9. Write $F_X=\sum_nu_nx^n$ for each family, $F_{\rm L5}$ and $F_{\rm L9}$ for the generating functions of $\binom{2n}nu_n$ with $u_n$ Zagier's $(11,3,-1)$ and $(9,3,27)$, and
+\[
+F_{1/4}(w)=\sum_n\frac{(4n)!}{n!^4}w^n,\qquad F_{1/6}(w)=\sum_n\frac{(6n)!}{(3n)!\,n!^3}w^n
+\]
+for the good hypergeometric families $(128,24,0,0)$ and $(864,120,0,0)$.
+
+\begin{theorem}\label{thm:outside}
+As power series in $t$,
+\begin{align*}
+F_{\rm Fr^4}\Bigl(\frac{t(1-t)}4\Bigr)&=\frac1{1+t}\,F_{\rm L5}\Bigl(\frac{t(1-t)^2}{4(1+t)^2}\Bigr),\\
+F_{(14,6,192,-12)}\Bigl(\frac{t(1-t)}4\Bigr)&=\frac1{1-3t}\,F_{\rm L9}\Bigl(-\frac{t(1-t)^2}{4(1-3t)^2}\Bigr),\\
+F_{\rm Fr^4}\Bigl(\frac{2t(1-6t)}{1+64t^2}\Bigr)&=\frac{\sqrt{1+64t^2}}{1+44t}\,F_{1/4}\Bigl(\frac{2t(1-6t)^5}{(1+44t)^4(1+64t^2)}\Bigr),\\
+F_{\rm C7}\Bigl(\frac{2t(1-13t)}{1+27t^2}\Bigr)&=\sqrt{\frac{1+27t^2}{1+464t+3403t^2}}\;F_{1/6}\Bigl(\frac{2t(1-13t)^7}{(1+27t^2)(1+464t+3403t^2)^3}\Bigr).
+\end{align*}
+\end{theorem}
+
+\begin{proof}
+As for Theorem~\ref{thm:pullbacks}. Write each identity as $F_X(X(t))=m(t)F_G(W(t))$, with $m(t)^2\in\Q(t)$. In the differential field $\Q(t)(m,y_0,y_1,y_2)$, with $m'$ determined by $m^2$ and $y_2'$ by the operator of the family $G$, the operator of the family $X$, written in $t$ through $x=X(t)$, annihilates $m\,y_0$ identically. This is checked in exact arithmetic by computations in the accompanying repository (\repofile{scripts/prove_outside.py}); the same computation with a wrong multiplier fails. Since $X(t)=t/4+O(t^2)$ or $2t+O(t^2)$ and the operator of $X$ has indicial polynomial $\theta^3$ at $0$, the holomorphic solutions at $t=0$ form a line, and both sides lie on it with constant term $1$.
+\end{proof}
+
+The identities were found by searching for polynomial relations between the mirror maps. For Franel$^4$ and $(14,6,192,-12)$ against L5 and L9 the relation has bidegree $(3,2)$, for Franel$^4$ against $F_{1/4}$ bidegree $(6,2)$, and for Cooper~7 against $F_{1/6}$ bidegree $(8,2)$. In each case the curve is a double cover of the $x$-line branched at singular points of the family $X$: at $x=1/16$ for the first two, at the roots of $(1-16x)(1+4x)$ for Franel$^4$ over $F_{1/4}$, and at the roots of $(1-27x)(1+x)$ for Cooper~7. No relation of bidegree up to $(12,2)$ was found between $(14,6,192,-12)$ and the hypergeometric families, nor between Cooper~7 and Apéry or $(9,3,-27,0)$. Composing the first two identities with Theorem~\ref{thm:pullbacks} also expresses Franel$^4$ and $(14,6,192,-12)$ through the good families $(11,5,125,0)$ and $(9,3,-27,0)$.
+
+\begin{corollary}\label{cor:outsidecong}
+Let $X$ be one of the three families and $G$ the good family reached through Theorem~\ref{thm:outside}, composed with Theorem~\ref{thm:pullbacks} for the routes through L5 and L9. Suppose $G$ satisfies Beukers' congruence $F_G(w)\equiv F_{G,p}(w)F_G(w^\sigma)\pmod{p^3}$ \cite[Theorem~1.13]{Beu}. Then, with the excellent lift $t^\sigma$ and $m$ the product of the multipliers along the route,
+\[
+F_X(x)\equiv\Lambda_p\,F_X(x^\sigma)\pmod{p^3},\qquad\Lambda_p=\frac{m(t)}{m(t^\sigma)}\,F_{G,p}(w),
+\]
+where $x=X(t)$ and $w$ is the corresponding point of $G$.
+\end{corollary}
+
+\begin{proof}
+The identity of Theorem~\ref{thm:outside} identifies the solution spaces, so the ratio of the logarithmic and holomorphic solutions of $X$ at $X(t)$ equals that of $G$ at $W(t)$. Both maps have a simple zero at $t=0$, with $X'(0)=\pm W'(0)$, so the canonical coordinates agree up to sign: $q_X(X(t))=\pm q_G(W(t))$. For odd $p$ the excellent lift $q\mapsto q^p$ respects the sign, so $x^\sigma=X(t^\sigma)$ and $w^\sigma=W(t^\sigma)$. Apply the identity at $t$ and at $t^\sigma$, and divide.
+\end{proof}
+
+At $p=7,11,13$ (for Cooper~7 at $p=7,11$), on power series modulo $p^4$ with $3p$ coefficients, the factor $\Lambda_p$ gives the congruence modulo $p^3$ and not modulo $p^4$, while the truncation $F_{X,p}$ gives it only modulo $p^2$, for all four routes (\repofile{scripts/outside_corrected_congruence.py}, \repofile{data/anomalous/outside/corrected_congruence.json}). So the three families behave exactly like the C-families, which is why their series are anomalous; Franel$^4$ and Cooper~7 are among the exceptions in \cite[Remark~1.14]{Beu}. The dependence on assumption~(II) of \cite{Beu} is the same as in Proposition~\ref{prop:corrected}.
+
+\emph{The series.} The CM points of the nine series sit at quadratic points of the cover. Through L5 and L9 the parameter is $t=\frac12\bigl(1\pm\sqrt{1-16z}\bigr)$, which lies in $\Q(\sqrt5)$ for Franel$^4$ at $-1/20$, $1/36$, $1/196$, $1/1296$ and for $(14,6,192,-12)$ at $1/36$; in $\Q(\sqrt{10})$ for Franel$^4$ at $1/5776$; and in $\Q(\sqrt2)$ and $\Q(\sqrt{29})$ for $(14,6,192,-12)$ at $1/144$ and $1/2916$. Over $F_{1/4}$, the Franel$^4$ series at $-1/20$ lies over the rational point $t=1/4$, $w=-1/6635520$; the other four lie over points of $\Q(\sqrt2)$, $\Q(\sqrt{10})$, $\Q(\sqrt{65})$, $\Q(\sqrt2)$. The Cooper~7 series at $1/125$ lies over a point of $\Q(\sqrt7)$. So the method of \S\ref{sec:families} for L5 and L9 applies to these series only in a twisted form, at points that are not rational on the C-family's line, as for the five quadratic-$W_z$ series of $(10,3,9)$. It is consistent with the observed proportionality of the $p^2$ terms of Franel$^4$ and L5 series with the same $D$. The twisted chain at these points is not carried out here.
+
