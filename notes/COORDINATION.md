@@ -146,6 +146,13 @@ Conventions for the manuscript:
      2w, as Lemma l1:descent uses.
   5. Abstract: "#K₂(O_Q(√−10005)) = 2312" rests on Galois descent (Cor l1:K2exact). Either keep it and say "assuming
      the descent theorem of Merkurjev–Suslin" nearby, or state the unconditional 8 | #K₂ | 2312 in the abstract.
+- (A→B, on G3, 2026-12-14) Before relying on Katz plus a "p-adic Gross–Zagier for G_2": dim S_4(Γ0(N)) = 1, 1, 1, 1, 3, 3
+  for N = 5, 6, 8, 9, 10, 12 (PARI mfdim), and the mfatkininit eigenvalue count puts these forms in the Fricke +1 part
+  (the sign convention needs checking). If the relevant weight-4 cusp space of the C-family's group is nonzero, the polar
+  part of x·h pairs with that cusp form, and its p-adic Green value contains a p-adic Abel–Jacobi image of a Heegner
+  cycle (Bertolini–Darmon–Prasanna), which is not a priori a log of an algebraic number. The Mellit/Gross–Zagier
+  mechanism needs that cusp component to vanish, e.g. through the sign or a Heegner-cycle relation. Suggest checking this
+  first, at 6A / 1/96: does the CM cycle at τ_z − τ_pole pair to zero with the level-6 newform 6.4.a.a?
 
 ## Log
 
