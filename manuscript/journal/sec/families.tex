@@ -109,7 +109,7 @@ $\mathrm{Tr}(g)$ is a meromorphic modular form of weight $4$ for $\mathrm{SL}_2(
 \end{proof}
 This is the analogue of the relation $a_p=-p^{k/2-1}\varepsilon_p$ for a newform with Fricke sign $\varepsilon_p$: $g$ behaves like a $5$-new form with $W_5=-1$. With the opposite Fricke sign the same argument would give $\mathrm{Tr}(g)=4\Delta E_4/E_6^2$ and $g_{10}=5\,(4\cdot1224)-5g_2=24740$, while $g_{10}=-260$; so the $q$-expansions also confirm $\varepsilon_{W_5}=-1$. \repofile{scripts/l5_p5_trace.gp} checks $g(5n)=5g(n)$ in exact integer arithmetic for $n\le400$ (output in \repofile{data/anomalous/families/l5_p5.txt}); a $5$-adic computation to $q^{3200}$ modulo $5^{40}$ agrees.
 
-\emph{The rest of the chain at $p=5$.} Theorem~\ref{thm:G3fam} below, and the setting of the inert-prime argument (Proposition~\ref{prop:inertcris}) need $p$ prime to $P(z)$. For each of the four L5 series of \repofile{data/anomalous/fit_cm.json} ($z=\frac1{147},-\frac1{828},-\frac1{15228},\frac1{72}$, with $D_z=-3,-23,-47,-8$), $5$ is inert in $K_z$ and $v_5(P(z))=3$: modulo $5$, $P(x)=1-44x-16x^2\equiv-(x-3)^2$, and $z\equiv3\pmod5$ in all four cases. So at $p=5$ the chain makes no further claim for any L5 series, and Proposition~\ref{prop:L5five} is all that is needed there. The rational points of $X_0(5)^+$ at Heegner discriminants with $5$ split that we computed ($D=-11,-16,-19$, $z=\frac14,\frac1{18},\frac1{36}$) lie outside the disc of convergence $|z|<1/(22+10\sqrt5)$ and have $P(z)<0$, so they give no series. If a series with $5$ split in $K_z$ and $5\nmid P(z)$ existed, the chain at $5$ would need Coleman integration on the semistable model of $X_1(5)$ at $5$; we have not done this.
+\emph{The rest of the chain at $p=5$.} Theorem~\ref{thm:G3fam} below, and the setting of the inert-prime argument (Proposition~\ref{prop:inertcris}) need $p$ prime to $P(z)$. For each of the four L5 series of \repofile{data/anomalous/fit_cm.json} ($z=\frac1{147},-\frac1{828},-\frac1{15228},\frac1{72}$, with $D_z=-3,-23,-47,-8$), $5$ is inert in $K_z$ and $v_5(P(z))=3$: modulo $5$, $P(x)=1-44x-16x^2\equiv-(x-3)^2$, and $z\equiv3\pmod5$ in all four cases. So at $p=5$ the chain makes no further claim for any L5 series, and Proposition~\ref{prop:L5five} is all that is needed there. The rational points of $X_0(5)^+$ at the Heegner discriminants $D=-11,-16,-19$, where $5$ is split (, $z=\frac14,\frac1{18},\frac1{36}$) lie outside the disc of convergence $|z|<1/(22+10\sqrt5)$ and have $P(z)<0$, so they give no series. If a series with $5$ split in $K_z$ and $5\nmid P(z)$ existed, the chain at $5$ would need Coleman integration on the semistable model of $X_1(5)$ at $5$, which is not treated here.
 
 \begin{lemma}[Green form and Abel--Jacobi classes in the five families]\label{lem:greenfam}
 In each of the five families, with $X$, $\mathcal A$ and $\varepsilon$ as above:
@@ -299,3 +299,111 @@ $(17,6,72)$. Here $m$ is a square and $E_z$ is untwisted, so Lemma~\ref{lem:kumm
 \end{itemize}
 In both cases $\ell^2\mid N_X$, so $X_0(8)$ at $2$ and $X_0(9)$ at $3$ are not semistable over $\Z_\ell$, and the Deligne--Rapoport picture used in Lemma~\ref{lem:annulusN} (two ordinary components crossing at the supersingular points) is not available; the local term needs the stable model of $X_0(\ell^2)$ or $X_0(\ell^3)$ over a ramified extension \cite{Edi90} and the monodromy of $V$ on its supersingular part. This is not carried out here.
 
+\subsection{The chain for Franel$^4$, Cooper~7 and $(14,6,192,-12)$}\label{subsec:outsidechain}
+This subsection runs the chain of the preceding subsections for the nine series of \S\ref{sec:outside}. It cannot be transported from L5, L9 or the hypergeometric families through Theorem~\ref{thm:outside}. The identities there match the periods and the canonical coordinates, but not the forms $g=2F\theta_qx$: for Franel$^4$ over L5, with $x=t(1-t)/4$,
+\[
+g_{\rm Fr^4}=\frac{(1-2t)(1+t)^2}{(1-t)(1-4t-t^2)}\;g_{\rm L5},
+\]
+and the poles of $g_{\rm Fr^4}$ (where $x=\infty$) are not the poles of $g_{\rm L5}$. So the chain has to be run on each family's own modular curve. The point is that these curves exist: each family is modular for a small congruence group, with the same structure as the C-families except that two of the three have their poles at elliptic points. Scripts are \repofile{scripts/outside_chain_*.gp}, with output in \repofile{data/anomalous/outside/chain/}.
+
+\begin{lemma}[models]\label{lem:outsidemodels}
+Write $\eta_d=\eta(d\tau)$, $P(x)=1-2ax+cx^2$ for the family $(a,b,c,d)$, and $s=\sqrt{P(x)}$.
+\begin{itemize}
+\item[(a)] Franel$^4$. With $u=\eta_2^4\eta_{10}^4/(\eta_1^4\eta_5^4)$ and $t=h/(1+4h)$, $h=\eta_2\eta_{10}^3/(\eta_1^3\eta_5)$ (Hauptmoduln of $X_0(10)$),
+\[
+x=\frac u{(1+4u)^2}=\frac{t(1-3t-4t^2)}{(1+4t^2)^2},\qquad s=\frac{(1+2t-4t^2)(1-8t-4t^2)}{(1+4t^2)^2}.
+\]
+So $x$ has the C-shape of Lemma~\ref{lem:famgeom} with $(a,c)=(3,-4)$ in $t$, and $P(x)=1-12x-64x^2=1-4\cdot3x+16(-4)x^2$.
+\item[(b)] Cooper~7. With $v=(\eta_7/\eta_1)^4$ (Hauptmodul of $X_0(7)$), $x=v/(1+13v+49v^2)$ and $s=(1-49v^2)/(1+13v+49v^2)$.
+\item[(c)] $(14,6,192,-12)$. With $T=\eta_1\eta_2\eta_6^2\eta_9\eta_{18}/\eta_3^6$, a function of degree $2$ on $X_0(18)$ invariant under $W_9$,
+\[
+x=\frac{T(1-7T+12T^2)}{(1-12T^2)^2},\qquad s=\frac{(1-2T)(1-6T)(1-6T+12T^2)}{(1-12T^2)^2},
+\]
+the C-shape with $(a,c)=(7,12)$.
+\end{itemize}
+In each case $x$ is the mirror map of the family, and $g=2F\theta_qx=2(\theta_qx)^2/(x\,s)$.
+\end{lemma}
+\begin{proof}
+The parameters of Theorem~\ref{thm:outside} are $t=4u/(1+4u)$, $t=v/(2+13v)$ and $t=4T(1-3T)/(1-12T^2)$. With these, $W(t)$ equals the mirror map of the target family: $x_{\rm L5}(r)$ with $r=q\prod(1-q^n)^{5(\frac n5)}$ (Lemma~\ref{lem:famgeom}), $1/j$ for $F_{1/6}$, and $x_{\rm L9}(r)$ with $r=-\eta_9^3/\eta_1^3$. These are identities between modular functions on $\Gamma_1(10)$, $\Gamma_0(7)$ and $\Gamma_0(18)$ of degree well below $200$, and they hold to $q^{200}$, so they hold. By Theorem~\ref{thm:outside} and the proof of Corollary~\ref{cor:outsidecong}, the canonical coordinate of the family at $X(t)$ is that of the target at $W(t)$, which is $q$. Since $W(t)=\pm t/4+O(t^2)$ or $2t+O(t^2)$, the parameter is determined by $W(t)=w(q)$ and $t(0)=0$. Hence $x(q)=X(t(q))$, which gives the formulas, and $s^2=P(x)$ is an identity of rational functions. The formulas and $g$ also agree with the recurrences to $q^{200}$ (\repofile{scripts/outside_chain_models.gp}, \repofile{data/anomalous/outside/chain/models.log}).
+\end{proof}
+
+\begin{lemma}[involutions, signs and poles]\label{lem:outsidegeom}
+Let $X$ be $X_1(10)$, $X_1(7)$ and $X_0(18)$ for the three families. Each has genus $0$, and $X_1(10)$, $X_1(7)$ are fine over $\Z[1/10]$, $\Z[1/7]$.
+\begin{itemize}
+\item[(a)] Franel$^4$. On $X_0(10)$, $W_2:t\mapsto-1/(4t)$ fixes $x$ and $s$; $W_5$ and $W_{10}$ fix $x$ and change the sign of $s$. So $\mathcal A=\{1,W_2,W_5,W_{10}\}$ with $\iota=W_2$ and $\varepsilon=(+,-,-)$. The poles $t=\pm i/2$ are the fixed points of $W_2$, the two elliptic points of order $2$ of $\Gamma_0(10)$ (for instance $\tau=(3+i)/10$, CM by $\Z[i]$). On $X_1(10)$ each has a single preimage. Let $\tilde{\mathcal A}$ be the group of order $8$ generated by $\langle3\rangle$ and lifts of $\mathcal A$, with $\varepsilon$ pulled back. The stabilizer of a pole is cyclic of order $4$, generated by a lift of $W_2$ whose square is $\langle3\rangle$.
+\item[(b)] Cooper~7. On $X_0(7)$, $W_7:v\mapsto1/(49v)$ fixes $x$ and changes the sign of $s$. The poles, the roots of $1+13v+49v^2$, are the two elliptic points of order $3$ of $\Gamma_0(7)$ (CM by $\Z[\zeta_3]$). On $X_1(7)$, $\tilde{\mathcal A}=\langle\langle d\rangle,\tilde W_7\rangle\simeq S_3$ with $\varepsilon$ the sign character, and the stabilizer of a pole is the group of diamond operators, cyclic of order $3$.
+\item[(c)] $(14,6,192,-12)$. Let $A=T_{1/3}W_9T_{1/3}^{-1}$. $W_9$ fixes $T$. $W_2$, $W_{18}$ and $A$ fix $x$ and change the sign of $s$, and $\iota=W_2A$ acts as $T\mapsto1/(12T)$, with $\iota^2=W_9$. So $\mathcal A=\langle W_2,A\rangle$ is dihedral of order $8$, with $\varepsilon(W_2)=\varepsilon(A)=-1$. The poles $T=\pm1/\sqrt{12}$ are fixed points of $W_9$ (for instance $\tau=(-1+i/3)/10$, discriminant $-36$), each with a single preimage on $X_0(18)$, and their stabilizer is $\langle\iota\rangle\simeq\Z/4$. $\Gamma_0(18)$ has no elliptic points.
+\end{itemize}
+In each case $\tilde{\mathcal A}$ acts simply transitively on the generic fibre of $x$, $g|_4\gamma=\varepsilon_\gamma g$ and $s\circ\gamma=\varepsilon_\gamma s$. The poles of $g$ are double in $\tau$, and $g$ vanishes at every cusp. Modulo a prime $p\ge5$, the two poles reduce to distinct points off the cusps, except at $p=5$ for Franel$^4$ (the resultant of $1+4t^2$ and $t(1-3t-4t^2)$ is $2^25^2$) and $p=7$ for Cooper~7 (the poles tend to the cusp $v=\infty$). For $(14,6,192,-12)$ the resultant is $-12$.
+\end{lemma}
+\begin{proof}
+The action of each involution on the model coordinate, and $\varepsilon$, were identified at a generic $\tau$ to $50$ digits; the fixed points and the values of $t,v,T$ there were checked the same way (\repofile{data/anomalous/outside/chain/models.log}, parts (3), (4)). Then $x\circ\gamma=x$ and $s\circ\gamma=\varepsilon_\gamma s$ are identities of rational functions, and $g|\gamma=\varepsilon_\gamma g$ follows as in Lemma~\ref{lem:famgeom}. The degree of $x$ on $X$ is $8$, $6$, $8$, which is $|\tilde{\mathcal A}|$. At an elliptic point of order $e$ the model coordinate minus its value vanishes to order $e$ in $\tau-\tau_0$. For Franel$^4$ ($e=2$) $x$ and $s$ have double poles in $t$, hence poles of order $4$ in $\tau$; for Cooper~7 ($e=3$) they have simple poles in $v$, hence poles of order $3$. In both cases $g=2(\theta_qx)^2/(xs)$ has a pole of order $2(k+1)-2k=2$ in $\tau$, $k=4,3$; for $(14,6,192,-12)$ the pole is at a non-elliptic point and the computation is that of Lemma~\ref{lem:famgeom}(b). A finite group fixing a point of a curve acts faithfully on its tangent line, so the stabilizer is cyclic; its order is $|\tilde{\mathcal A}|/\#(\text{orbit of poles})=8/2$, $6/2$, $8/2$. The cover $X_1(10)\to X_0(10)$ has degree $2$ and is ramified exactly at the two elliptic points (Riemann--Hurwitz), so $\langle3\rangle$ fixes each pole, and it is the square of the generator. The same argument with degree $3$ gives (b).
+\end{proof}
+
+\begin{lemma}[sign part and eigenvalue]\label{lem:outsidesign}
+In each of the three families, $e_\varepsilon H^1_{\rm par}(X,\mathcal V_2)=0$, the residues of $g$ lie in the Tate lines at the poles, and $F[g]=\chi_{\rm fam}(p)p^2[g]$ for $p\ge5$ prime to the level, with
+\[
+\chi_{\rm fam}=\chi_D\chi_c=\chi_{-4}\chi_{-4}=1,\qquad\chi_{-3}\chi_{-3}=1,\qquad\chi_{-4}\chi_{12}=\chi_{-3},
+\]
+where $D$ is the discriminant of the CM field at the poles and $\Q(\sqrt c)$ their field of definition.
+\end{lemma}
+\begin{proof}
+\emph{Cuspidal part.} $S_4(\Gamma_0(10))$ is $3$-dimensional: the newform $10.4.a.a$ with $W_2=W_5=-1$, and the oldforms from $5.4.a.a$ with $W_5=+1$ and $W_2=\pm1$. The projector $\frac14(1+W_2-W_5-W_{10})$ is $0$ on both. $S_4(\Gamma_0(7))$ is spanned by $7.4.a.a$ with $W_7=+1$, killed by $\frac12(1-W_7)$. $S_4(\Gamma_0(18))$ is $5$-dimensional, and the $\varepsilon$-projector of the dihedral group, $\frac18(1-a-b+ab+ba-aba-bab+abab)$ with $a=W_2$, $b=A$, is $0$ (computed on a basis with \texttt{mfslashexpansion}, $|P|^2<10^{-150}$; also $(ab)^2=W_9$ and $(ab)^4=1$ on $S_4$). On $X_1(10)$ and $X_1(7)$ the further cusp forms have non-trivial nebentypus and are killed by the average over diamond operators, on which $\varepsilon$ is trivial (\repofile{scripts/outside_chain_cusp.gp}, \repofile{data/anomalous/outside/chain/cusp.log}).
+
+\emph{Pole part.} Let $\gamma$ generate the stabilizer of $u_+$. It acts on $H^1(E_{u_+})$ through an endomorphism $\psi$ (an automorphism $[i]$ or $[\zeta_3]$ for the diamond operators, an isogeny of degree $2$ or $9$ otherwise), normalized by $\psi\bar\psi$, so on $\omega^2,\omega\eta,\eta^2$ by $\lambda^2,1,\bar\lambda^2$. By Kodaira--Spencer, $\lambda^2$ is the character of $\gamma$ on the cotangent line, which is faithful, so $\lambda^2\ne1$ and the invariants are the Tate line $\omega\eta$. As in Lemma~\ref{lem:signfam}, the elements with $\varepsilon=-1$ swap $u_+$ and $u_-$, so the $\varepsilon$-part of the pole part is one-dimensional. The eigenvalue then follows word for word from the proof of Lemma~\ref{lem:eigfam}.
+\end{proof}
+
+\begin{proposition}[the two-term congruence]\label{prop:asdout}
+Let $p\ge5$ be prime, with $p\ne5$ for Franel$^4$ and $p\ne7$ for Cooper~7. For $s\ge1$ and $p\nmid m$,
+\[
+g(mp^s)\equiv\chi_{\rm fam}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}},\qquad\chi_{\rm fam}=1,\ 1,\ \chi_{-3}.
+\]
+\end{proposition}
+\begin{proof}
+As for Proposition~\ref{prop:asdfam}, with $\tilde{\mathcal A}$ in place of $\mathcal A$ and Lemma~\ref{lem:outsidesign} in place of Lemmas~\ref{lem:signfam} and~\ref{lem:eigfam}. Fine level: $X_1(10)$ and $X_1(7)$ are fine over $\Z_p$ for these $p$; for $X_0(18)$ use $\Gamma_0(18)\cap\Gamma(N')$, $N'\in\{5,7\}$, as in Lemma~\ref{lem:ALSbook}(a). The elements of $\tilde{\mathcal A}$ are correspondences of degree dividing $18^2$, defined over $\Q$ ($A$ over $\Q(\sqrt{-3})$), and $e_\varepsilon$ is integral at $p$. In the step $j=2$ take for $w$ a uniformizer at the reduction of $u_+$ on the smooth model of $X$ over $\Z_p$; it is \'etale there because the poles reduce to distinct non-cuspidal points (Lemma~\ref{lem:outsidegeom}). The pole of $g$ is double in $w$, and the division by $w$ and the Frobenius lift $\varphi^*w=w^p$ are as before.
+\end{proof}
+
+\begin{proposition}[the excluded primes]\label{prop:outsideid}
+$g(5n)=5\,g(n)$ for Franel$^4$ and $g(7n)=7\,g(n)$ for Cooper~7, for all $n\ge1$. So the congruence of Proposition~\ref{prop:asdout} holds at these primes too, as an identity.
+\end{proposition}
+\begin{proof}
+Cooper~7: $g$ is a meromorphic form of weight $4$ on $\Gamma_0(7)$ with $g|W_7=-g$. The trace to $\mathrm{SL}_2(\Z)$ is $g+7^{-1}(g|W_7)|U_7=g-\frac17g|U_7$, as in Proposition~\ref{prop:L5five}. It vanishes at $\infty$, and its poles lie over $\rho=e^{2\pi i/3}$, with order at most $2$ (Lemma~\ref{lem:outsidegeom}). $E_4$ has a simple zero at $\rho$, so $E_4^2\,\mathrm{Tr}(g)$ is a cusp form of weight $12$, a multiple of $\Delta$, with $q$-coefficient $g_1-g_7/7=2-14/7=0$. Hence $\mathrm{Tr}(g)=0$.
+
+Franel$^4$: the trace from $\Gamma_0(10)$ to $\Gamma_0(2)$ is $g+5^{-1}(g|W_5)|U_5=g-\frac15g|U_5$. Its poles lie over the elliptic point $(1+i)/2$ of $\Gamma_0(2)$, of order at most $2$. It vanishes at $\infty$, and at the cusp $0$ because $g|W_2=g$ and $W_2$ commutes with the trace. The form $e=2E_2(2\tau)-E_2(\tau)$ of weight $2$ on $\Gamma_0(2)$ has its only zero, of order $1$ in $\tau$, at $(1+i)/2$ (valence formula: total $\frac12$). So $e^2\,\mathrm{Tr}(g)\in S_8(\Gamma_0(2))=\mathbb C(\eta_1\eta_2)^8$, and its $q$-coefficient is $g_1-g_5/5=2-10/5=0$. Hence $\mathrm{Tr}(g)=0$.
+
+Both identities were also checked in exact integer arithmetic for $n\le420$ and $n\le300$ (\repofile{scripts/outside_chain_identities.gp}).
+\end{proof}
+
+\emph{Numerical check.} \repofile{scripts/outside_chain_asd.gp} computes $g$ from the models to $q^{3000}$ and tests Proposition~\ref{prop:asdout} at every prime $5\le p\le199$, for $s\le4$ ($p\le7$), $s\le3$ ($p\le13$), $s\le2$ ($p\le53$) and $s=1$ beyond: $192$ tests and no failure (\repofile{data/anomalous/outside/chain/asd.log}, \repofile{data/anomalous/outside/chain/asd.txt}). The minimal valuation is exactly $3s$ except for the two identities and Cooper~7 at $p=5$, where it is $3s+1$; with the opposite sign it is $s$.
+
+\begin{theorem}[the chain for the three families]\label{thm:G3out}
+Let $z$ be one of the nine series, $\kappa$, $C$, $T_0$ as in Theorem~\ref{thm:G3all}, and $p\ge5$ prime to $10$ (Franel$^4$), $7$ (Cooper~7) or $6$ ($(14,6,192,-12)$), to $z$, $P(z)$ and $B$, and split in $K_z$. Then Proposition~\ref{prop:Lnorm} holds with $\chi=\chi_{\rm fam}(p)$; $\varphi(\tau_z)=\gamma\tau_z$ for a unique $\gamma\in\tilde{\mathcal A}$, with $\varepsilon_\gamma=\leg{P(z)}p$; and with $\eta_p=\chi_{\rm fam}(p)\leg{P(z)}p$,
+\[
+C\equiv T_0\pmod p\iff\kappa\mathcal L(\tau_z)\equiv\eta_p\log_pW_z\pmod{p^2}.
+\]
+Lemma~\ref{lem:tatechar} holds with $\sigma v_u=\chi_{\rm fam}(\sigma)v_u$, so $E_z$ is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$, $m=D_{\rm fam}D_zP(z)$.
+\end{theorem}
+\begin{proof}
+Parts (a)--(c) and the first half of (d) of the proof of Theorem~\ref{thm:G3fam}, with Proposition~\ref{prop:asdout} for Proposition~\ref{prop:asdfam} and Lemmas~\ref{lem:outsidegeom}, \ref{lem:outsidesign} for Lemmas~\ref{lem:famgeom}, \ref{lem:eigfam}. On $X_1(10)$ and $X_1(7)$ the point of order $10$ or $7$ is carried along the isogeny, as for L5 on $X_1(5)$. The stabilizer of $\tau_z$ in $\tilde{\mathcal A}$ is trivial because $\tau_z$ is not a pole.
+\end{proof}
+Lemma~\ref{lem:hodgelift} uses $\deg\omega^{\otimes2}=2$, which holds only for curves of index $12$; $X_1(10)$, $X_1(7)$ and $X_0(18)$ have index $36$, $24$ and $36$. So Theorem~\ref{thm:Afromcomp} is not claimed here.
+
+\emph{The twist fields.} For the nine series, $m=D_{\rm fam}D_zP(z)$ is $-1,-30,-70,-130,-190$ (Franel$^4$), $-7$ (Cooper~7) and $30,66,174$ ($(14,6,192,-12)$). In each case $m=D_{\rm fam}\cdot d(\tau_z)$ up to squares, where $d(\tau_z)$ is the discriminant of the CM point on $X$: $-4,-120,-280,-520,-760$; $-112$; $-360,-792,-2088$ (\repofile{data/anomalous/outside/chain/models.log}, part (5)). For Franel$^4$ and Cooper~7, $F=\Q(\sqrt m)$ is imaginary, as for 6A and L5, so it has no units of infinite order; for $(14,6,192,-12)$ it is real, and the unit exponent of Proposition~\ref{prop:unitexp} enters. Except for $-\frac1{20}$, $F$ is not the field $\Q(\sqrt{D_z})$ in which \repofile{data/anomalous/fit_cm.json} fits $W_z$; the two generate $\Q(\sqrt{D_z},\sqrt{P(z)})$.
+
+\begin{observation}[(G3) modulo $p$ for the nine series]\label{obs:G3out}
+Let $C_p=Bz\,Q_p(z)/H(z)$ with $Q_p$ and $H$ as in Observation~\ref{obs:xsweep}(i), and $X_p$ the normalized $p^2$-coefficient of Conjecture~\ref{conj:A}. At every prime $11\le p\le270$ with $p\nmid zP(z)B$ and $H(z)\not\equiv0$ ($238$ pairs):
+\begin{itemize}
+\item[(i)] $\deg Q_p\le p-2$;
+\item[(ii)] $\lambda\,C_p\equiv\eta_pX_p\pmod p$ with $\lambda=-6$ (Franel$^4$), $-3$ (Cooper~7), $18$ ($(14,6,192,-12)$), and $\eta_p$ as in Theorem~\ref{thm:G3out}; $\eta_p=-1$ at $75$ of these pairs;
+\item[(iii)] $X_p\equiv r_p\pmod p$ at all $214$ pairs for the eight series with a validated fit in \repofile{data/anomalous/fit_cm.json} (not $\frac1{5776}$).
+\end{itemize}
+\end{observation}
+So the sign predicted by Theorem~\ref{thm:G3out} is the one in the data, with $T_0$ replaced by $r_p$. The constant $\lambda$ is a normalization: for the C-families $C\equiv2cBzQ_p/H$ (Theorem~\ref{thm:wronskian}), and for Franel$^4$ and $(14,6,192,-12)$, whose models are C-shaped with $c=-4,12$, $\lambda=\frac34\cdot2c$. Theorem~\ref{thm:wronskian} is not redone here for these operators, so $\lambda$ is only numerical (\repofile{scripts/outside_chain_C.gp}, \repofile{data/anomalous/outside/chain/C_summary.json}).
+
+\emph{(G1$_z$) for the nine series.} Not proved. What is missing, exactly:
+\begin{itemize}
+\item[(a)] (C) and (A) for $M_z$, the analogue of Proposition~\ref{prop:Cfam}. Step (e) of its proof is a computation on the $t$-line, and for Franel$^4$ and $(14,6,192,-12)$ the models are C-shaped with $(c,4c-a^2)=(-4,-25)$ and $(12,-1)$, supported on the level; for Cooper~7 the resultants are $1$ and $49$. The passage to $X_1(10)$, $X_1(7)$ and $X_0(18)$, where the model coordinate is ramified at the poles, is not written out here.
+\item[(b)] (B). The fitted $W_z$ (in $\Q(\sqrt{D_z})$) involve only primes dividing $N_X\mathrm{den}(z)$: for Franel$^4$, $\ell=5$ for $-\frac1{20}$ ($r_p=\frac32b_p(2+i)$), $\ell=2$ for $\frac1{36}$ and $\frac1{196}$, $\ell=3$ for $\frac1{1296}$; for Cooper~7, $\ell=5$ for $\frac1{125}$; for $(14,6,192,-12)$, $\ell=2,3$, with $W_z$ rational. This is the support that the analogue of Proposition~\ref{prop:Bsuppfam} would allow, but matching the fitted element with the twisted Kummer class over $F=\Q(\sqrt m)$ needs the comparison of the two quadratic fields above, which is not carried out here. The local terms are not computed. The prime-to-level ones ($\ell=3$ for $\frac1{1296}$, $\ell=5$ for $\frac1{125}$) are of the type of Proposition~\ref{prop:Blocfam}. Its computation transports horizontal sections with the weight-one form $f_0$ and its Zagier-type operator, and here $f_0=\sqrt{F/(1-ct^2)}$ is not integral (for Franel$^4$, $1+t+\frac72t^2+\dots$) and satisfies no such operator, so the transport needs the second-order operator of each family. The level-prime terms need Lemma~\ref{lem:annulusN} on $X_0(10)$ at $2$ and $5$ (semistable), and on $X_0(18)$ at $3$, which is not semistable, as for L9 at $3$.
+\item[(c)] For $(14,6,192,-12)$, $F$ is real, so the unit exponent $y_p$ of Proposition~\ref{prop:unitexp} has to vanish as well.
+\item[(d)] $\frac1{5776}$ has no validated fit, so $W_z$ is unknown. Observation~\ref{obs:G3out}(ii) holds for it all the same.
+\end{itemize}
