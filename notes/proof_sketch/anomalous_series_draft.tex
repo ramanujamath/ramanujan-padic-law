@@ -438,6 +438,21 @@ This places (G3) in a known framework. A weight-$2k$ meromorphic form with poles
 \end{itemize}
 So Conjecture~\ref{conj:A} for the C-families is plausibly a $p$-adic Gross--Zagier statement for the higher Green function $G_2$. The Eisenstein part of $x\,h$ is covered by Katz's formula; the polar part is the $p$-adic higher Green function. This identification is heuristic. Its precise normalization (which $G_2$, and which level structure) has not been worked out.
 
+\subsubsection*{The cusp-form obstruction}
+Weight-four cusp forms invariant under all Atkin--Lehner involutions exist at the levels of several families: $5.4.a.a$, $6.4.a.a$, $8.4.a.a$ and $9.4.a.a$. For such $f$ the polar part of $x\,h$ has an $f$-component. Its Green value contains the (here $p$-adic) Abel--Jacobi image of a Heegner cycle, which need not be a logarithm of an algebraic number (Bertolini--Darmon--Prasanna). This component vanishes by a sign argument.
+\begin{itemize}
+\item All four forms have root number $\varepsilon(f)=+1$. In weight four this is forced by $W_N=+1$.
+\item Let $D$ be a Heegner discriminant ($D\equiv\square\bmod 4N$). Then $\varepsilon(f\otimes\chi_D)=-\varepsilon(f)=-1$, so $L(f\otimes\chi_D,2)=0$. By Kohnen--Zagier the coefficient $c_f(|D|)$ of the Shimura lift vanishes, and with it the $f$-part of the Heegner divisor of discriminant $D$.
+\item By Gross--Kohnen--Zagier the $f$-part of $G_2(\tau_z,\tau_{\rm pole})$ is proportional to $c_f(|D_z|)\,c_f(|D_{\rm pole}|)$, so it vanishes as soon as one of the two points is a Heegner point.
+\end{itemize}
+For every C-family series we located $\tau_z$ on the mirror map (120 terms), found $D_z$, and computed the root number and central value of $L(f\otimes\chi_D,s)$, with the conductor of the twist found by \texttt{lfunconductor} (\texttt{scripts/g3\_cusp\_obstruction.py}).
+\begin{itemize}
+\item \emph{Pole side.} The pole discriminants of 6A ($-8$), L5 ($-4$), L8 ($-32$), $(17,6,72)$ ($-96$) and L9 ($-144$, $-576$) all give twisted root number $-1$. So every series of these families is free of the obstruction.
+\item \emph{$(10,3,9)$.} Its pole ($-3$) is not a Heegner discriminant for $N=6$. But $\tau_z$ is Heegner (root number $-1$) for $11$ of its $13$ series. The two exceptions are $-1/12$ ($D_z=-4$) and $1/54$ ($D_z=-3$, the pole's own discriminant). Both are fixed points of Atkin--Lehner involutions, and both have rational $W$.
+\item \emph{Leg$(32,12,256)$} has no weight-four cusp forms. For \emph{Leg$(54,21,729)$} we assumed level $3$, where $S_4(\Gamma_0(3))=0$.
+\end{itemize}
+So in the generic case the cusp-form obstruction vanishes identically, and (G3) is consistent with the Gross--Zagier picture. The cases that still need an argument are the Atkin--Lehner fixed points, $(10,3,9)$ at $-1/12$ and at $1/54$.
+
 The following have been tested for 6A at $1/96$, where $X_p$ lies in $\Q(\sqrt{-2})$ while $w_0$ lies in $\Q(\sqrt6)$, and do \emph{not} produce $X_p$:
 \begin{itemize}
 \item Fermat quotients, twisted or not, of $w_0$, $1\pm w_0$, $1-4w_0$, $5\pm2\sqrt6$, $3+\sqrt6$, $2+\sqrt6$, $2$ and $3$;

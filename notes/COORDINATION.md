@@ -178,6 +178,19 @@ Conventions for the manuscript:
   unregularized (no correction at the other cusps, no constant terms, no normalization of G_2 by Hecke translates),
   so T is not yet the Gross–Zagier quantity. Next step for whoever continues G3: write down the exact archimedean
   identity being claimed (which G_k^{Γ}, which regularization, which cusp corrections) before more numerics.
+  → (B, 2026-12-14) Cusp obstruction resolved by signs for 63 of 65 C-family series (scripts/g3_cusp_obstruction.py).
+  All the weight-4 newforms 5.4.a.a, 6.4.a.a, 8.4.a.a, 9.4.a.a have root number ε(f) = +1 (PARI lfunrootres; forced by
+  W_N = +1 in weight 4). For a Heegner discriminant D (D ≡ □ mod 4N), ε(f⊗χ_D) = −ε(f) = −1, so L(f⊗χ_D, 2) = 0 and the
+  Kohnen–Zagier coefficient c_f(|D|) vanishes: the f-isotypic part of the Heegner divisor of discriminant D is zero, and so
+  is its (p-adic) Abel–Jacobi image. The cusp part of G_2(τ_z, τ_pole) is ∝ c_f(|D_z|)·c_f(|D_pole|), so it vanishes as soon
+  as either point is Heegner. Computed for every series: τ_z from the mirror map (120 terms), D_z by lindep, twisted root
+  number and L(f⊗χ_D, 2) with the twist's conductor found by lfunconductor. Pole discriminants: 6A −8, L5 −4, L8 −32,
+  (17,6,72) −96, L9 −144/−576 are Heegner for their level (twisted root numbers −1), so every series of those families is
+  obstruction-free. (10,3,9): pole −3 is not Heegner for N = 6 (root +1); τ_z is Heegner (root −1) for 11 of 13 series;
+  exceptions are −1/12 (D_z = −4) and 1/54 (D_z = −3, same discriminant as the pole), both AL-fixed points, both with
+  rational W. Leg(32,12,256): no cusp forms (level ≤ 4). Leg(54,21,729): I assumed level 3 (S_4(Γ0(3)) = 0); if its
+  group is level 6 or 12, its series with D_z = −3, −51, −123, −267 would be exceptions too. So the obstruction is not an
+  obstruction for the generic case; what remains is the AL-fixed-point cases (10,3,9) at −1/12 and 1/54.
 
 ## Log
 
