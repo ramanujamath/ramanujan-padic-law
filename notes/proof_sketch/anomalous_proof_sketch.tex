@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 2). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 3). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -272,7 +272,7 @@ When $k=\Q(\sqrt D)$ is the CM field itself, the fits show that $L(3-p,\chi)$ ca
 
 With Theorem~\ref{thm:clausen} and Lemmas~\ref{lem:twist} and~\ref{lem:dilog} in hand, the following four statements are what a complete proof of Conjecture~\ref{conj:B} for the $61$ series of the C-families requires. Each is stated in the form in which it would be used.
 
-\begin{hypothesis}[H1: Dwork matrix for $L_3$]\label{H1}
+\begin{hypothesis}[H1: Dwork matrix for $L_3$; superseded by H1$'$ in Section~\ref{sec:H1}]\label{H1}
 Let $\Phi^{(x)}$ be the matrix of Dwork's operator for $L_3$ with Frobenius lift $x\mapsto x^p$. Then the analogue of Proposition~\texttt{prop:Phi} of the main paper holds: the first row of $\Phi^{(x)}$ is $(P_p,pG_1,p^2G_2)+p^3R_p\cdot(\ast)$ modulo $p^4$, where $P_p,G_1,G_2$ are the truncated sums and their $v$-derivatives. The main paper's proof uses the product formula $r_n(v)$ of hypergeometric coefficients. For $L_3$ it has to be replaced by the Beukers--Vlasenko theory of Dwork crystals \cite{BV-III}, which applies to $v_n=\binom{2n}nu_n$ since these are constant terms of powers of a Laurent polynomial.
 \end{hypothesis}
 
@@ -309,6 +309,52 @@ Each of these families is related to a C-family, or to a symmetric square of a w
 \begin{remark}[the four excluded series]
 For 6A at $z=-1/2704$ and $z=-1/1123600$, for $(10,3,9)$ at $-1/1123596$ ($D=-59$) and for Leg$(54,21,729)$ at $1/27000108$ ($D=-267$), Conjecture~\ref{conj:A} holds (validated), but no small fit of the form of Conjecture~\ref{conj:B} was found, even with more than $200$ dilogarithm features. In the sketch this would mean that the Bloch-group element of Step~4 needs $S$-units of the whole ring class field, not only of its quadratic subfields.
 \end{remark}
+
+\section{H1 revisited: the Frobenius matrix on the $x$-line}\label{sec:H1}
+
+This section records what happens when the main paper's Dwork construction is carried out for the coefficients $v_n=\binom{2n}nu_n$. The outcome is that H1, as stated in Section~\ref{sec:gaps}, is \emph{false}: the first row of the Frobenius matrix agrees with the truncated sums only modulo $p^2$. The defect, however, has a rigid shape. It accounts for the whole anomalous $p^2$ term of every series tested. So the corrected hypothesis H1$'$ below replaces H1 and also absorbs most of H3.
+
+\subsection{The construction (proved)}
+Define $r_n(v)$ by $r_0=1$, $r_{-1}=r_{-2}=0$ and
+\[
+(n+v)^3r_n=2(2n+2v-1)\bigl(a(n+v-1)^2+a(n+v-1)+b\bigr)r_{n-1}-4c(n+v-1)\bigl(4(n+v-1)^2-1\bigr)r_{n-2}.
+\]
+So $r_n(0)=v_n$, and $G(v,x)=\sum_nr_n(v)x^n$ satisfies $D_vG=v^3$, where $D_v$ is $L_3$ with $\theta_x$ replaced by $\theta_x+v$. Exactly as in the main paper, $Y_j=[v^j](x^vG)$ satisfy $L_3Y_j=0$ for $j\le2$. Put $\mathcal Y=U(x)\mathsf E(\log x)$, $\Delta=\mathrm{diag}(1,p,p^2)$ and $\Phi(x)=U(x)\Delta U(x^p)^{-1}$. Then $\theta\Phi=M\Phi-p\Phi M(x^p)$. For $j\le2$ put $G_j=\sum_{n<p}[v^j]r_n(pv)\,x^n$, so $G_0=P_p=\sum_{n<p}v_nx^n$. None of this uses a product formula.
+
+\subsection{What fails}
+In the hypergeometric case the key input is the interpolation identity $r_{mp+k}(pv)=r_m(v)\,r_k(p(m+v))\,H_p(m+v)/H_p(v)$, with $H_p\equiv1\pmod{p^3}$ (Lemma~\texttt{lem:Hp} of the main paper). For the $v_n$ above, exact computation (\texttt{scripts/h1\_frobenius.py}) shows the following.
+\begin{itemize}
+\item $r_{mp+k}(pv)\equiv r_m(v)\,r_k(p(m+v))\pmod{p^2}$ holds, but fails modulo $p^3$. This was checked for 6A, L8 and $(10,3,9)$, for $p=7,11$, $m=1,2$ and all $k<p$; the defect has valuation exactly $2$, already for $k=0$.
+\item Correspondingly, $(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(P_p,pG_1,p^2G_2)\pmod{p^2}$, but not modulo $p^3$, for all four families tested.
+\end{itemize}
+
+\subsection{The shape of the defect (numerical)}
+\begin{hypothesis}[H1$'$]\label{H1p}
+There is $\rho_p\in\Z_p[x,a(x)^{-1}]^\dagger$, $a(x)=1-4ax+16cx^2$, such that
+\[
+(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(P_p,\ pG_1,\ p^2G_2)+p^2\rho_p(x)\,(1,\,3,\,2)\pmod{p^3}.
+\]
+The vector $(1,3,2)$ is the same for every family, and $\rho_p\equiv N_p(x)/a(x)^p\pmod p$ for a polynomial $N_p$ of degree about $3p$. Moreover $\rho_p=O(x^p)$.
+\end{hypothesis}
+
+Evidence: exact computation of $\Phi$ to order $x^{6p}$ for 6A, L8, $(10,3,9)$ and Leg$(32,12,256)$ at $p=7,11$ (and $13$). The three defect entries are proportional, with ratios $3$ and $2$, at every coefficient. After multiplication by $a(x)^p$ the defect becomes a polynomial, far below the truncation order.
+
+\subsection{The anomaly is $\rho_p$}
+\begin{proposition}[numerical]\label{prop:rho}
+For every series tested,
+\[
+S_p\equiv A\chi(p)p-p^2\,\bigl((A+B\theta)\rho_p\bigr)(z)\pmod{p^3},\qquad\text{i.e.}\qquad X_p\equiv-\chi(p)\,\bigl((A+B\theta)\rho_p\bigr)(z)\pmod p .
+\]
+Here $\rho_p(z)$ means the reduction $N_p(\bar z)/a(\bar z)^p$.
+\end{proposition}
+This was checked at all $116$ admissible primes $7\le p\le41$ for $12$ series of five families: L8 at $1/64$; $(10,3,9)$ at $1/100,1/324,-1/12,1/54,1/900,-1/45$; 6A at $1/96$; L8 at $1/160$; $(17,6,72)$ at $1/144$; Leg$(32,12,256)$ at $-1/192$ and $-1/4032$; Leg$(54,21,729)$ at $-1/108$. These include rational, CM-field and real-quadratic $W$. There were no exceptions.
+
+\emph{Interpretation.} Write $S_p=((A+B\theta)P_p)(z)$ and $P_p=\Phi_{00}-p^2\rho_p$ modulo $p^3$, and use the second row $\Phi_{1*}=\theta\Phi_{0*}+p\Phi_{0*}M(x^p)$. Proposition~\ref{prop:rho} says that $\bigl((A+B\theta)\Phi_{00}\bigr)$, transported to the CM point, is $\equiv A\chi(p)p\pmod{p^3}$. In other words, \emph{the CM part of the main paper's argument goes through for these families without any anomaly}. The anomalous term is the family-level defect $\rho_p$ evaluated at $z$. Consequently:
+\begin{enumerate}
+\item Conjecture~\ref{conj:A} is equivalent to an identity for one function per family: $-\chi(p)((A+B\theta)\rho_p)(z)\equiv\frac1N\Imk\log_p(W)$.
+\item Hypothesis H3 can be replaced by the problem of finding $\rho_p$ in closed form. A first guess fails: $\rho_p/P_p$ is not a combination of the Frobenius quotients $\frac1p\bigl(\varphi(t(x^p))/\varphi(t(x))^p-1\bigr)$ of $\varphi\in\{t/x,\,1-ct^2,\,1-at+ct^2,\,1+ct^2,\,1-at\}$ and their $\theta$-derivatives (\texttt{scripts/h1\_rho\_closed\_form.py}).
+\item What remains of H1 is to \emph{prove} H1$'$. This needs an explicit form of the $p^2$ defect of the factorization $r_{mp+k}(pv)\approx r_m(v)r_k(p(m+v))$, replacing Lemma~\texttt{lem:Hp}. The universality of $(1,3,2)$, as the coefficients of $(1+\partial)(1+2\partial)$ with $\partial=T\,d/dT$, suggests that the defect comes from the factor $\binom{2n}n$ through a $p^2$ analogue of the interpolating function $H_p$.
+\end{enumerate}
 
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
