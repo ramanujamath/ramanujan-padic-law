@@ -369,7 +369,15 @@ Adding the two contributions gives the congruence. The power-series form is the 
 \end{proof}
 
 \begin{remark}[the hypotheses]
-The theorem rests entirely on (L0) and (L1), which concern only the second-order Zagier sequence $u$. Both hold for all nine triples, all primes $5\le p<60$ with $p\nmid c$, and $m\le7$: $945$ of $945$ checks (\texttt{scripts/lucas\_dwork\_cfamily.py}). The same script checks the conclusion directly, $2205$ of $2205$. For the sporadic sequences, two-term supercongruences $u(mp^r)\equiv u(mp^{r-1})\pmod{p^{\lambda r}}$ were conjectured by Osburn--Sahu--Straub \cite{OSS} and established for all fifteen original sporadic sequences, the last case by Alinquant--Osburn \cite{AO}. The exponent $\lambda$ is $2$ or $3$ depending on the sequence. In particular (L0) holds for the sporadic families. When $\lambda=3$, (L1) is the case $r=1$. When $\lambda=2$, (L1) is a refinement giving the exact error term modulo $p^3$: $u_{mp}-u_m\equiv m^2(u_p-u_1)\,u_{m-1}$. As far as we know this refinement is new.
+The theorem rests entirely on (L0) and (L1), which concern only the second-order Zagier sequence $u$. Both hold for all nine triples, all primes $5\le p<60$ with $p\nmid c$, and $m\le7$: $945$ of $945$ checks (\texttt{scripts/lucas\_dwork\_cfamily.py}). The same script checks the conclusion directly, $2205$ of $2205$. For the sporadic sequences, two-term supercongruences $u(mp^r)\equiv u(mp^{r-1})\pmod{p^{\lambda r}}$ were conjectured by Osburn--Sahu--Straub \cite{OSS} and established for all fifteen original sporadic sequences, the last case by Alinquant--Osburn \cite{AO}. The exponent $\lambda$ is $2$ or $3$ depending on the sequence. In particular (L0) holds for the sporadic families. When $\lambda=3$, (L1) is the case $r=1$. When $\lambda=2$, (L1) is a refinement giving the exact error term modulo $p^3$: $u_{mp}-u_m\equiv m^2(u_p-u_1)\,u_{m-1}$. As far as we know this refinement is new. A uniform route to (L1) is suggested by the recurrence itself. Shifting the second-order recurrence by $mp$ and running it for $p$ steps gives exactly
+\[
+u_{(m+1)p}=\rho_p(mp)\,u_{mp}+\tau_p(mp)\,u_{mp-1},
+\]
+with $\rho,\tau$ the solutions of the shifted recurrence with initial values $(\rho_{-1},\rho_0)=(0,1)$ and $(\tau_{-1},\tau_0)=(1,0)$. Numerically (for $p=13$, $m\le3$, four families) two congruences hold modulo $p^2$, and modulo $p^3$ when $u_p\equiv u_1\pmod{p^3}$:
+\[
+\rho_p(mp)\equiv\frac{am^2+am+b}{(m+1)^2},\qquad \tau_p(mp)\,u_{mp-1}\equiv-\frac{cm^2}{(m+1)^2}\,u_{(m-1)p}.
+\]
+So $m\mapsto u_{mp}$ satisfies the recurrence of $u$ to that precision. (L1) is the statement that the $p^2$-corrections to these two congruences combine to $m^2(u_p-u_1)u_{m-1}$. Proving it requires the $p$-adic expansion of the rational functions $\rho_p(v)$ and $\tau_p(v)$ at $v\in p\Z$ to order $p^3$; we have not carried this out.
 \end{remark}
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
