@@ -27,7 +27,8 @@
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{44}{section*.12}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{65}{section*.15}%
 \contentsline {subsection}{\tocsubsection {}{}{The other five families}}{77}{section*.16}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{84}{section*.17}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{85}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{86}{section*.18}%
-\contentsline {section}{\tocsection {}{}{References}}{86}{section*.19}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{84}{section*.17}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{87}{section*.18}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{88}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{89}{section*.19}%
+\contentsline {section}{\tocsection {}{}{References}}{89}{section*.20}%
