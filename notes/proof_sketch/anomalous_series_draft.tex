@@ -961,6 +961,21 @@ ordinary $p<700$ checked & $58$ & $59$ & $61$ & $55$ & $56$
 
 There are $289$ pairs $(z,p)$ and no failure. This includes the two series of class number four, where the canonical lift is not Frobenius-fixed and the unfolding argument above does not apply as stated. At every supersingular prime ($(D/p)=-1$), $H(t_z)\equiv0$, as it must be, since $H$ is the Hasse invariant. Two pairs are excluded because $v_p(T_0)>0$: $(1/100,67)$ and $(-1/108,23)$. Compared with the seven pairs at which (P3) was checked above, this tests the whole chain (P0)--(P2), (H1)--(H5) at the level of the leading digit across a full range of primes. By Proposition~\ref{prop:equivG3} it is equivalent to $v_p(\log_pY)\ge2$ at the Frobenius-fixed points among them.
 
+\begin{observation}[all six C-families, modulo $p$]\label{obs:xsweep}
+Let $(a,b,c)$ be a C-family, $P(x)=1-4ax+16cx^2$, and $H(x)=\sum_{n<p}v_nx^n$ the truncated period. Let $f=\theta\Psi^\flat=\sum_{p\nmid n}g_nn^{-2}q^n$ with $g=2F\theta_qx$, expanded in $x$ through the mirror map. Then:
+\begin{enumerate}
+\item[(i)] $\bigl(f/\sqrt{P(x)}\bigr)\,H(x)\equiv Q_p(x)\pmod p$ for a polynomial $Q_p$ of degree at most $p-2$. Hence
+\[
+C\equiv 2cBz\,\frac{Q_p(z)}{H(z)}\pmod p,
+\]
+with no root-finding, since $x=z$ is rational. $H(z)\equiv0$ exactly at the supersingular primes.
+\item[(ii)] $C^2\equiv r_p^2\pmod p$. Here $r_p$ is the $p^2$-coefficient datum of Conjecture~\ref{conj:A} as fitted from the hypergeometric sums: $r_p=-\log_pW/p$ for rational $W$, and $r_p=\sum a_\ell q_p(\ell)+\sum c_\ell\,b(\pi_\ell)$ in general (\texttt{fit\_cm.py}).
+\end{enumerate}
+We checked (i) for $6$A, $(10,3,9)$, L5, L8, $(17,6,72)$ and L9 at every prime $7\le p<300$. We checked (ii) for all $38$ series of these families whose Conjecture~\ref{conj:A} fit is exact: $1068$ pairs $(z,p)$ with $H(z)\not\equiv0$, and no failure (\texttt{scripts/p3\_modp\_xsweep.py}, \texttt{data/anomalous/p3\_modp\_xsweep*.json}). The two sides are computed independently: $C$ from the meromorphic Eichler integral, $r_p$ from the truncated hypergeometric sums.
+\end{observation}
+
+Two consequences. First, Observation~\ref{obs:xsweep}(ii) is the mod-$p$ content of the chain (P0)--(P2) together with Conjecture~\ref{conj:P3}, and it now holds uniformly across the six families. Second, it holds for $6$A and L5. For these families the archimedean argument fails, because of the cusp-form obstruction from $6.4.a.a$ (resp.\ the level-$5$ form), and Lemma~\ref{lem:AJ} has no analogue. So modulo $p$ the depleted Eichler integral does not see the Abel--Jacobi image of the Heegner cycle. A plausible reason is that the cusp-form part of the $p$-adic height enters $C$ only through $p\cdot(\text{its Coleman integral})$, because of the factor $1-p^{-1}$ in the unfolding. This would make Lemma~\ref{lem:AJ} unnecessary for the mod-$p$ statement, but it has not been checked. Part (i) says that $C$ modulo $p$ is the value at $z$ of an explicit rational function, polynomial of degree $\le p-2$ over the Hasse invariant. This is the form in which Observation~\ref{obs:closed} expresses the anomaly: a truncated companion sum. So (i) and (ii) together restate (G3) modulo $p$ as an identity between two finite objects at $z$.
+
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
 \Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .

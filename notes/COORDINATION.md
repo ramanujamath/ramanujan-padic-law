@@ -306,6 +306,11 @@ Conventions for the manuscript:
   (weight-2 analogue has v = 1). Mod-p form: (theta^{p-3} g^flat)(z) == Fermat quotient of W.
 - scripts/p3_modp_sweep.py: C^2 == T0^2 mod p for all five (10,3,9) CM series, 289 ordinary pairs p < 700, 0 failures.
 
+### B-agent (2026-12-14): P3 mod p for all six C-families (Observation obs:xsweep)
+- x-coordinate pipeline (scripts/p3_modp_xsweep.py): (f/sqrtP)*H == poly of degree <= p-2 mod p; C == 2cBz Q(z)/H(z).
+- C^2 == r_p^2 (Conjecture-A datum) at 1068 pairs, 38 exact-fit series of 6A, (10,3,9), L5, L8, (17,6,72), L9, p < 300.
+  Holds for 6A/L5 despite the cusp obstruction: the AJ-vanishing lemma is not needed mod p.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.

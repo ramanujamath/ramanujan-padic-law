@@ -130,3 +130,11 @@ global function exists (higher Green values are logs only at CM pairs) => explai
 Sweep: C^2 == T0^2 mod p at every root (t_z in F_{p^d}), all five CM series, 7 <= p < 700: ordinary p counts
 58/59/61/55/56 for z = -1/12, 1/54, 1/100, 1/324, -1/108 (289 pairs, 0 failures; includes the class-number-4 series);
 H(t_z) == 0 at every supersingular p. Excluded: (1/100,67), (-1/108,23) with v_p(T0) > 0.
+
+### All six C-families mod p (scripts/p3_modp_xsweep.py; Observation obs:xsweep)
+(i) (f/sqrt P(x)) * H(x) == Q_p(x) mod p, deg Q_p <= p-2 (H = truncated period = Hasse invariant), checked for 6A,
+(10,3,9), L5, L8, (17,6,72), L9 at all 7 <= p < 300.  So C == 2cBz Q_p(z)/H(z) mod p: no root-finding (x = z rational).
+(ii) C^2 == r_p^2 mod p, r_p = Conjecture-A datum from fit_cm.json (rational W: -log_p W/p; 6A/L5: q- and b-features).
+38 exact-fit series, 1068 (z,p) pairs, p < 300, 0 failures.  Includes 6A and L5, where the archimedean argument fails
+(cusp obstruction) and Lemma AJ has no analogue: mod p the depleted Eichler integral does not see the AJ image.
+(Plausible reason, unchecked: the cusp part enters C only through p * (Coleman integral) via the factor 1 - 1/p.)
