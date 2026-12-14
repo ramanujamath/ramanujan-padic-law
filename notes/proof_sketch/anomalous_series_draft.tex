@@ -741,7 +741,21 @@ The reason is structural. $g$ is not a $T_p$-eigenform: $v_p(a_{mp}-a_m)=0$ for 
 \[
 \theta\Psi^\flat(\tau_z)=\mathcal G_p\bigl(z,(1-VU)\,w\bigr),
 \]
-a $p$-adic Green value against the depleted pole divisor. Its second digit should contain $\log_p$ of the Gross--Zagier numbers of the conductor-$p$ CM points. We have not yet identified these. The data are in \texttt{data/anomalous/p3\_cm\_values.json}.
+a $p$-adic Green value against the depleted pole divisor. Concretely, on Coleman functions at a Frobenius-fixed ordinary CM point, $VU$ unfolds over the $p$ non-canonical quotients of $E_{\varphi z}$. One of them is $E_z$ itself; the other $p-1$ are the points $z'$ of conductor $p$ in $T_p(z)$. Writing $L$ for the Coleman (Green) value, normalized so that $\frac{2cBz}{\sqrt{P(z)}}L(z)=\log_pW$, this gives
+\[
+\theta\Psi^\flat(z)=\Bigl(1-\frac1p\Bigr)L(z)-\frac1p\sum_{z'}L(z'),\qquad\text{i.e.}\qquad \frac{C}{T_0}=1-p+\frac{\log_pY}{\log_pW},
+\]
+where $\log Y=\frac{2cBz}{\sqrt{P(z)}}\sum_{z'}V(z')$ is a Gross--Zagier value for the Hecke-translated divisor.
+\begin{itemize}
+\item \emph{Checks.} For $z=-1/12$, $p=13$ the data give exactly $C/T_0\equiv1-p\pmod{p^2}$, so the conductor-$p$ term vanishes to that precision. It does not vanish for $z=1/54$ ($p=13$), $1/100$ ($p=19$) and $1/324$ ($p=31$).
+\item \emph{Archimedean side} (\texttt{scripts/p3\_hecke\_translate.py}; $V$ evaluated after reduction by $\Gamma_0(6)^+$, with the Atkin--Lehner signs). In each case exactly two of the $p+1$ translates reproduce $V(z)$, the conductor-one points, and $\frac{2cBz}{\sqrt{P(z)}}V(z)=\log W$. The conductor-$p$ sums are
+\[
+\log Y=0.530177\ (z=-1/12,\,p=13),\quad -1.248018\ (1/54,\,13),\quad -6.725826\ (1/100,\,19).
+\]
+None of these is a small combination of $\log2,\dots,\log19$ at $10^{-9}$. They are expected to involve primes up to about $9p^2/4$, from the Gross--Zagier factorization for discriminants $-3p^2$ and $-3$.
+\item Identifying $Y$, and checking $\log_pY$ against the second $p$-adic digit, is the next test of (P3).
+\end{itemize}
+The data are in \texttt{data/anomalous/p3\_cm\_values.json}.
 
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
