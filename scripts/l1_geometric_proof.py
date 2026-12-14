@@ -1,6 +1,6 @@
-"""Checks for the all-p proof of (L1) for Leg32 and for the explicit A_p, B_p
+"""Checks for the all-p proof of (L1) for Leg32 and Leg54 and for the explicit A_p, B_p
 of Proposition prop:L1red (notes/proof_sketch/anomalous_series_draft.tex,
-subsection "Explicit A_p, B_p and the proof for Leg32").
+subsection "Explicit A_p, B_p, and proofs for Leg32 and Leg54").
 
 1. Lemma l1:cheb  sum_r (-n)_r (n)_r/(2r)! * C(e+2r,r) = (-1)^n C(e,n)/2  (polynomials in e).
 2. Lemma l1:harm  t(n,r)=(-1)^r C(n,r)C(n+r,r):
@@ -8,6 +8,9 @@ subsection "Explicit A_p, B_p and the proof for Leg32").
 3. Lemma l1:AB    explicit A_p, B_p (with phi, psi read off from data) agree with
    the A_p, B_p extracted from u_{mp}, m=2..5, for all four geometric families.
 4. Leg32: the mod-p formulas used in the proof, prime by prime.
+5. Leg54: Lemma lem:euler (exact, r<=10), the vanishing of Xi(a) mod p as a
+   polynomial, and the congruences used in the proof of Theorem thm:L1leg54,
+   prime by prime.
 Run:  python3 scripts/l1_geometric_proof.py [Pmax]
 """
 import sys
@@ -124,3 +127,77 @@ for p in primes(5, PMAX):
     x = beta - (-128 * q2 * q2 + 16 * s)
     assert x.numerator % p == 0
 print('4. Leg32 congruences (Lehmer, q_16, t_r, beta_p): OK for 7<=p<%d' % PMAX)
+
+# ---------- 5. Leg54 ----------
+a = sp.symbols('a')
+def Tpoly(r):
+    return sp.expand(sp.Mul(*[(i - a) * (1 + a + i) for i in range(r)]) / sp.factorial(r) ** 2)
+for r in range(1, 11):
+    lhs = sp.expand(sum(sp.cancel(Tpoly(r) / (i - a)) + sp.cancel(Tpoly(r) / (1 + a + i)) for i in range(r)))
+    rhs = sp.expand(sum(Tpoly(k) / (r - k) for k in range(r)))
+    assert lhs == rhs, r
+print('5a. Lemma (Euler): OK for r<=10')
+
+def xi_poly_zero(p):
+    # Xi(u) = sum_r (1/r) T_r [sum_{i<r} (2i+1)/(i(i+1)-u) - 2H_r], T_r = prod_{i<r}(i(i+1)-u)/r!^2,
+    # computed mod p as a polynomial in u = a(1+a); returns True if it is 0 in F_p[u].
+    def mul_lin(P, c):  # P(u)*(c-u)
+        out = [0] * (len(P) + 1)
+        for k, x in enumerate(P):
+            out[k] = (out[k] + c * x) % p; out[k + 1] = (out[k + 1] - x) % p
+        return out
+    tot = [0] * p
+    for r in range(1, p):
+        roots = [i * (i + 1) % p for i in range(r)]
+        c = inv(factorial(r) ** 2, p)
+        full = [1]
+        for x in roots: full = mul_lin(full, x)
+        acc = [(-2 * Hmod(r, p) * y) % p for y in full]
+        for i in range(r):
+            P = [1]
+            for k, x in enumerate(roots):
+                if k != i: P = mul_lin(P, x)
+            for k, y in enumerate(P): acc[k] = (acc[k] + (2 * i + 1) * y) % p
+        for k, y in enumerate(acc): tot[k] = (tot[k] + y * c * inv(r, p)) % p
+    return all(x == 0 for x in tot)
+for p in primes(5, 60):
+    assert xi_poly_zero(p), p
+print('5b. Xi(a) = 0 in F_p[a]: OK for 5<=p<60')
+
+def D3(r): return H(3 * r) - H(r)
+for p in primes(5, PMAX):
+    M = (p - 1) // 3; L = p - 1 - M
+    q3 = Fr((3 ** (p - 1) - 1) // p); q27 = Fr((27 ** (p - 1) - 1) // p)
+    HM, HM2, HL = H(M), H(M, 2), H(L)
+    def zero(x, k): return Fr(x).numerator % p ** k == 0
+    assert zero(HL - HM - p * HM2, 2)
+    assert zero(HM + Fr(3, 2) * q3, 1)
+    eps = 1 if p % 3 == 1 else -1
+    Bp = sum(comb(p - 2, k) * (Fr(-1, 2) if k == 1 else Fr(int(sp.bernoulli(k).p), int(sp.bernoulli(k).q)))
+             * Fr(1, 3) ** (p - 2 - k) for k in range(p - 1))          # B_{p-2}(1/3), B_1 = -1/2
+    assert zero(HM + Fr(3, 2) * q3 - Fr(3, 4) * p * q3 ** 2 + eps * Fr(p, 6) * Bp, 2)   # Lehmer
+    assert zero(HM2 - eps * Bp / 2, 1)                                                     # Z.-H. Sun
+    assert zero(3 * HM + p * HM2 + Fr(9, 2) * q3 - Fr(9, 4) * p * q3 ** 2, 2)
+    assert zero(q27 - 3 * q3 - 3 * p * q3 ** 2, 2)
+    v = [Fr(factorial(3 * r), 27 ** r * factorial(r) ** 3) for r in range(p)]
+    for r in range(1, p):
+        assert zero(v[r] - (t(M, r) if r <= M else 0), 1)
+    assert zero(sum(v[r] / r for r in range(1, p)) + Fr(2, 3) * (2 * HM + HL), 2)
+    X = sum(v[r] * D3(r) / r for r in range(1, p))
+    assert zero(X, 1), p
+    lam = 27
+    u = lambda n: sum(comb(n, k) * lam ** (n - k) * (-1) ** k * (factorial(3 * k) // factorial(k) ** 3)
+                      for k in range(n + 1))
+    d = u(p) - u(1); assert d % (p * p) == 0
+    s = sum(t(M, r) * H(r - 1) / r for r in range(1, M + 1))
+    assert zero(Fr(d, p * p) - (-Fr(243, 2) * q3 ** 2 + 27 * s), 1)
+print('5c. Leg54 congruences (H_L, Lehmer, Z.-H. Sun, their combination, q_27, v_r, sum v_r/r, X, beta_p): OK for 5<=p<%d' % PMAX)
+
+# phi_r = 3 g_r (H_3r - H_r) mod p in (G1) for Leg54
+lam, g = FAM['Leg54']
+for p in primes(7, 40):
+    G = [g(k) for k in range(5 * p + 1)]
+    for r in range(1, p):
+        ph, ps = phipsi(G, p, r)
+        assert ps == 0 and (Fr(3 * G[r]) * D3(r) - ph).numerator % p == 0, (p, r)
+print('5d. Leg54 (G1): psi_r=0, phi_r = 3 g_r (H_3r-H_r) mod p: OK for 7<=p<40')
