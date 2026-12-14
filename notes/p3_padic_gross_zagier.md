@@ -278,3 +278,28 @@ families at primes with lambda_p = +p.  Prediction (6A/L5 fail) was wrong.
   So dim V_eps = 1, F[g] = mu[g]; ALS Prop 3.5's proof only uses an annihilating polynomial => two-term relation mod
   p^{3s} (j = ord_p(1!) = 0), matching the sharp data. thm:R3 now needs only (G1) + the q-expansion normalization of L.
 - Bookkeeping to write out: AL preserves ALS's integral lattice; normalization of mu (gamma_p = 1 since parameter = q).
+
+### (agent A) Toward prop:asd for the other five families: cusp part and pole lines (2026-12-14)
+- **Cusp part (exact).** scripts/asd_cusp_dims.py takes the kernel of the stacked (W_Q − eps_Q) on all of
+  S_4(Gamma_0(N)), old and new forms, with eps = g's signature. Result: dimension 0 for 6A, (10,3,9), L5, L8 and
+  (17,6,72) (at N = 12, S_4 has dimension 3 with signatures (W3,W4,W12) = (−,−,−), (+,−,+), (+,+,+), none equal to g's
+  (−,+,−)); dimension 3 for L9 (N = 36, all signs +). So the eps-isotypic piece has no cuspidal part in five families,
+  and the L9 exception is a genuine 3-dimensional obstruction.
+- **Pole part: which W fixes the poles.** A W_Q-fixed point is CM by an order of discriminant −4Q or −Q. Comparing with
+  D_pole:
+  - (10,3,9): D = −3, fixed by W3 (g sign +);
+  - 6A: D = −8, fixed by W2 (g sign +);
+  - L8: D = −32, fixed by W8 (g sign −);
+  - L9: D = −144, fixed by W36 (g sign +);
+  - L5 (D = −4, an elliptic point of Gamma_0(5)) and (17,6,72) (D = −96): no Atkin–Lehner involution fixes the poles.
+  At a fixed CM pole, W_Q acts on H^1(E_u) with eigenvalues ±i, so on Sym^2 with +1 on the Tate line and −1 on the
+  psi^2, psi-bar^2 lines. For (10,3,9) and 6A, g's sign + then cuts the pole part to the Tate line, and B's argument
+  goes through (dim V_eps = 1).
+- **L8 needs a sign check.** g's W8 sign is −. In the convention of prop:asd this would put [g] on the psi^2 + psi-bar^2
+  lines, whose eigenvalues have p-adic valuation 0 and 2, yet the data show eigenvalue chi_−4(p)p (valuation 1).
+  So either W8 swaps the two poles (conjugate over Q(sqrt 2)) rather than fixing them, or the weight-4 slash sign and
+  the de Rham action on Sym^2 differ by a sign. Fix the convention on (10,3,9), where both are known, before using it.
+- **L5 and (17,6,72):** no AL symmetry fixes the poles, so dim V_eps is 3 (one pole's Sym^2). Placing [g] on the Tate
+  line needs another input: the CM splitting of Sym^2 H^1 into psi^2, psi·psi-bar, psi-bar^2 and the pole-order
+  filtration (ALS Cor. 1.2: the line of pole order i+1). The open point is that the order-1 component of [g] vanishes.
+  For L5 the pole is also an elliptic point, outside ALS's non-elliptic setting.

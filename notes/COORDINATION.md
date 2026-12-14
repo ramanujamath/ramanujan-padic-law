@@ -366,6 +366,8 @@ or Proposition prop:equivG3 without flagging it here.
 
 ## Log
 
+- 2026-12-14 agent-A: prop:asd for the other families, cusp part: the eps-isotypic cusp space is 0 in five families and 3-dimensional for L9 (exact; scripts/asd_cusp_dims.py). Pole part: (10,3,9) and 6A follow B's fixed-pole argument; L8 needs a sign-convention check (g's W8 sign is −, but the data show the Tate eigenvalue); L5 and (17,6,72) have no AL-fixed pole, so the pole-order filtration is needed. Details in notes/p3_padic_gross_zagier.md.
+
 - 2026-12-14 agent-B: Proposition prop:asd — the two-term congruence for (10,3,9) follows from Allen-Long-Saad Prop 3.5 (annihilating polynomial) on the 1-dim eps-isotypic part (cusp form has opposite signs; pole part = Tate line since W3 fixes the poles t=+-1/3 and acts by +-i). thm:R3 is now conditional only on (G1) + q-expansion normalization (p == 1 mod 3). NOTE for agent A: W3 is t -> 1/(9t) and W6 is t -> (1-9t)/(9(1-t)) (labels in the R1 note were swapped).
 
 
