@@ -1195,10 +1195,11 @@ $\mathcal L(\zeta)=c\,\mathcal L(\zeta^p)+\mathcal R(\zeta)=c\,\mathcal L(1)+\ma
 In weight two, $\mathcal L=\log x$, $c=1/p$ and $\mathcal R=\frac1p\log(x^p/\varphi^*x)$, Dwork's Fermat-quotient function. Generically $(U\mathcal R)(1)\not\equiv0$, which gives the observed $v_p=1$. In weight four one needs (a) the constant $c$ for the weight-zero component of the Coleman primitive of $g$, whose residue lies in the Tate line with eigenvalue $p$ (Lemma~\ref{lem:green}); and (b) the vanishing of $(U\mathcal R)(1)$ modulo $p$. Both points can now be settled for $p\equiv1\pmod3$, modulo one congruence.
 
 \begin{theorem}[(R3): the extra factor of $p$]\label{thm:R3}
-Let $p\equiv1\pmod3$, $p\ge7$, and let $z$ be a Frobenius-fixed ordinary CM point of $(10,3,9)$ (class number one, $p$ split in $K_z$). Normalize $\mathcal L=\theta^{-2}g$ by its $q$-expansion $\sum_ng_nn^{-2}q^n$ at $\infty$. Recall the Atkin--Swinnerton-Dyer-type congruence (Proposition~\ref{prop:asd})
+Let $p\equiv1\pmod3$, $p\ge7$, and let $z$ be a Frobenius-fixed ordinary CM point of $(10,3,9)$ (class number one, $p$ split in $K_z$). Normalize $\mathcal L=\theta^{-2}g$ by its $q$-expansion $\sum_ng_nn^{-2}q^n$ at $\infty$. Recall the sharp Atkin--Swinnerton-Dyer-type congruence of Proposition~\ref{prop:asd}:
 \[
-(\mathrm A_\chi)\qquad g_{pm}\equiv\chi_{-3}(p)\,p\,g_m\pmod{p^{3+2v_p(m)}}\qquad(m\ge1).
+(\mathrm A^{\rm sh}_\chi)\qquad g(m'p^s)\equiv\chi_{-3}(p)\,p\,g(m'p^{s-1})\pmod{p^{3s}}\qquad(p\nmid m',\ s\ge1).
 \]
+It implies the weaker form $(\mathrm A_\chi)$, $g_{pm}\equiv\chi_{-3}(p)pg_m\pmod{p^{3+2v_p(m)}}$; only the weaker form appears in the coefficients of $\theta Uh$, but the integrality of $h$ itself needs the sharp one.
 Then $h:=\theta^{-3}(g-pVg)$ is a $p$-adic modular function of weight $-2$, $\theta Uh=\sum_m\frac{g_{pm}-pg_m}{p^3m^2}q^m$ has $p$-integral expansion, and
 \[
 \sum_{\zeta\ \mathrm{cond}\ p}\mathcal L(\zeta)=p^2\,(\theta Uh)(z),\qquad\text{so}\qquad v_p(\log_pY)\ge2 .
@@ -1206,7 +1207,7 @@ Then $h:=\theta^{-3}(g-pVg)$ is a $p$-adic modular function of weight $-2$, $\th
 With Proposition~\ref{prop:equivG3} and Theorem~\ref{thm:P3cond}, this gives (G3) at $p$ for the series at $z$, assuming (G1).
 \end{theorem}
 \begin{proof}
-Formally $\theta^{-2}V=p^{-2}V\theta^{-2}$, so $\mathcal R:=\mathcal L-\frac1pV\mathcal L=\theta^{-2}(g-pVg)=\theta h$. By $(\mathrm A_\chi)$ with $\chi_{-3}(p)=1$, the coefficients $h_n=(g_n-pg_{n/p})/n^3$ are $p$-integral at all $p$-power levels, so $h$ and $Uh$ are $p$-adic modular functions with integral $q$-expansions (Katz). Lemma~\ref{lem:frobcrit} with $c=1/p$ gives $\sum_\zeta\mathcal L(\zeta)=p\,(U\mathcal R)(z)=p\,(U\theta h)(z)=p^2(\theta Uh)(z)$, using $U\theta=p\,\theta U$. The point $z$ lies in a residue disc not containing the reductions of the poles, as checked above. So the $q$-expansion principle on the ordinary locus gives $(\theta Uh)(z)\in\Z_p$.
+Formally $\theta^{-2}V=p^{-2}V\theta^{-2}$, so $\mathcal R:=\mathcal L-\frac1pV\mathcal L=\theta^{-2}(g-pVg)=\theta h$. For $n=m'p^s$ with $p\nmid m'$, $(\mathrm A^{\rm sh}_\chi)$ with $\chi_{-3}(p)=1$ gives $v_p(g_n-pg_{n/p})\ge3s=v_p(n^3)$, so the coefficients $h_n=(g_n-pg_{n/p})/n^3$ are $p$-integral. (The weaker $(\mathrm A_\chi)$ gives only $2s+1$, which is not enough for $s\ge2$; this was pointed out in review.) Hence $h$ and $Uh$ are $p$-adic modular functions with integral $q$-expansions (Katz). Lemma~\ref{lem:frobcrit} with $c=1/p$ gives $\sum_\zeta\mathcal L(\zeta)=p\,(U\mathcal R)(z)=p\,(U\theta h)(z)=p^2(\theta Uh)(z)$, using $U\theta=p\,\theta U$. The point $z$ lies in a residue disc not containing the reductions of the poles, as checked above. So the $q$-expansion principle on the ordinary locus gives $(\theta Uh)(z)\in\Z_p$.
 \end{proof}
 
 \emph{Why weight two differs.} In weight two $\mathcal L=\log x$ carries no extra $\theta$, and the same computation gives $\sum_\zeta\mathcal L(\zeta)=p\,(Uh_2)(z)$ with $h_2=\frac1p\log(x^p/\varphi^*x)$. The second factor $p$ in weight four is exactly $U\theta=p\,\theta U$.
