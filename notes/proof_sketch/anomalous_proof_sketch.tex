@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 8). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 9). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -514,7 +514,7 @@ F(t)\equiv F_p(t)\,F(t^\sigma)\pmod{p^3}.
 F_{\rm C}(x)\equiv\sqrt{\frac{Q(w)}{Q(w^\sigma)}}\;F_{{\rm good},p}(w)\;F_{\rm C}(x^\sigma)\pmod{p^3},\qquad x=\frac{sw}{Q(w)},\ x^\sigma=x(w^\sigma).
 \]
 The anomaly is the difference, modulo $p^3$, between the $x$-truncation $F_{{\rm C},p}(x)$ and the factor $\sqrt{Q(w)/Q(w^\sigma)}\,F_{{\rm good},p}(w)$. The two agree modulo $p^2$ (Beukers' Remark~1.14; our H1$'$).
-\item \emph{Where the CM field enters.} In Theorem~1.22 the number $\lambda=c\alpha+d\in\mathcal O_K$ has norm $ep$, with $e$ the degree of an Atkin--Lehner involution. Write $\lambda=\pi\mu$ with $N(\pi)=p$, so $N(\mu)=e$. The terms of the C-series involving $B$ (the $\theta$-derivatives) bring in $\theta w^\sigma=p\,(\theta w)(p\alpha)$, a ratio of derivatives of the Hauptmodul at isogenous CM points. This ratio is controlled by $\lambda$. Its Frobenius-twisted logarithm is $\Imk\log_p\mu$ plus terms in $\pi$ that cancel. For 6A at $1/96$ ($D=-8$, level $6$), $e=3$ and $\mu=1+\sqrt{-2}$, which is exactly the $W$ found numerically ($X_p=-\Imk\log_p(1+\sqrt{-2})$). This also explains the earlier observation that $W$ lies above a prime $\ell$ dividing the denominator of $z$. In the higher class number cases, other primes of $\mathrm{den}(z)$ appear as well, e.g.\ $N(W)=2^6\cdot3\cdot5^2$ for 6A at $1/10400$. There $\mu$ has to be replaced by an element of the ring class field.
+\item \emph{Where the CM field enters (corrected in the seventh pass).} An earlier version of this item attributed $W$ to the Atkin--Lehner number $c\alpha+d$ of Theorem~1.22, of norm $ep$. That is wrong for 6A at $1/96$. The Apéry point is $w_0=w_{\rm Ap}(\tau_0)$ at the same CM point $\tau_0=i/\sqrt2$, for $\Gamma_0(6)+$ (checked numerically to $25$ digits). For $\alpha=i/\sqrt2$ and $N=6$ the condition $ep=d^2+18c'^2$ forces $e\in\{1,2\}$, so the Atkin--Lehner number has norm $1$ or $2$, not $3$. See the next subsection for the corrected mechanism.
 \end{enumerate}
 
 \paragraph{Updated status of the plan.} (G1) and (G2, split) reduce to Beukers' theorems plus verification of assumption~(II) for the good families. (G2, inert) is the twisted law, observed on all $107$ primes tested and to be proved by the involution. (G3) is the remaining genuinely new step. It is a mod $p^3$ refinement of Beukers' Remark~1.14 for Hadamard products: compute the $p^2$ defect of $F_{{\rm C},p}(x)$ against $\sqrt{Q(w)/Q(w^\sigma)}F_{{\rm good},p}(w)$, and evaluate it at the CM point through the Atkin--Lehner number $\mu$.
@@ -529,6 +529,18 @@ The anomaly is the difference, modulo $p^3$, between the $x$-truncation $F_{{\rm
 3^{12}\Bigl(\frac{\eta(3\tau_0)}{\eta(\tau_0)}\Bigr)^{24}=49+20\sqrt6=w_0^{-1},
 \]
 identified to $60$ digits. So the Apéry point $w_0$ of Theorem~\ref{thm:pullbacks} is itself a CM value of an eta quotient. These values are real and lie in $\Q(\sqrt6)$, and twisted fits with $\Q(\sqrt6)$ or $\Q(\sqrt{-3})$ data do not reproduce $X_p=-\operatorname{Im}\log_p(1+\sqrt{-2})$. So the CM-field number $1+\sqrt{-2}$, a generator of a prime above $3\mid96$, enters through the Galois action on these CM values (Shimura reciprocity: the Frobenius at $p$ acts through the class of $\mathfrak p$ and its position relative to $\mathfrak p_3$). This is the mechanism to be made precise in (G3).
+
+\subsection{Corrected mechanism: differences of singular moduli (seventh pass)}
+For the pull-back $x=sw/Q(w)$ we have $\mathrm{den}(z)=\pm N(Q(w_0))/N(w_0)$ up to rational squares. For 6A at $1/96$, $N(1-w_0)=(1-w_0)(1-w_0')=1-98+1=-96$. The factor $\sqrt{Q(w_0)}$ is the multiplier of the pull-back, and $Q(w)$ vanishes exactly where the pull-back degenerates. So $Q(w_0)$ is a product of \emph{differences of singular moduli} $w(\tau_0)-w(\tau_1)$, with $\tau_1$ a point where $Q(w(\tau_1))=0$. By Gross--Zagier, the primes dividing such differences are those at which the two CM curves become congruent. This matches the rule of the previous subsection: the unbalanced primes of $W$ are the primes dividing $\mathrm{den}(z)$ that split in $k$. Two checks:
+\begin{itemize}
+\item L8 at $1/64$: $(1+4w_0)^2=64w_0$, and the only prime is $2$, which ramifies in $\Q(i)$. So $W$ should be rational, and indeed $X_p=-q_p(2)$.
+\item 6A at $-1/400$ ($D=-4$): $5\mid400$ splits in $\Q(i)$, and the observed unbalanced set is $\{5\}$.
+\end{itemize}
+In Beukers' factor $\sqrt{Q(w)/Q(w^\sigma)}$, evaluated at the CM point, the denominator is $Q$ at $w(p\tau_0)$, a CM value of conductor $p$. Its factorization over the primes above $\ell\mid\mathrm{den}(z)$ depends on the class of $\mathfrak p$ by Shimura reciprocity. The conjecture for (G3) is therefore:
+\[
+X_p=\text{(Frobenius-twisted logarithm of the ratio } Q(w(\tau_0))\,/\,Q(w(p\tau_0))\text{, projected to the $k$-isotypic part)},
+\]
+which by Gross--Zagier-type factorizations is $\frac1N\Imk\log_pW$ with $W$ supported on the primes of $\mathrm{den}(z)$ split in $k$.
 
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
