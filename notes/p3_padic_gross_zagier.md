@@ -149,3 +149,10 @@ D(2 s_p) == 2x mod p exactly; then theta_q^3(Psi^flat - 2s_p/F) == -sum_{p|n} g_
 With Obs closed(2): chi(p) X_p == eps_p C.  Step (P2) is a theorem mod p.
 NOT a proof of G3: G3 = (this common value) == Fermat quotient of W, i.e. still the p-adic GZ step (P3)-(P4)
 (for (10,3,9): v_p(log_p Y) >= 2).  Both sides of G3 are now explicit finite objects.
+
+### GZ step in rational form (draft: Lemma lem:tame and routes R1-R3)
+Target for (10,3,9), Frobenius-fixed points: R_p := Y^p in Q, R_p^(p-1) == 1 mod p^3 (v_p(log_p R_p) >= 3).
+Data: v = 3,3,4,3 at (1/54,7),(1/54,13),(-1/12,13),(1/54,61); conductor-one W has v_p(log_p W^2) = 1.
+Lemma lem:tame: norms from the conductor-p ring class field (tame, totally ramified at p) only give v >= 1 —
+explains weight 2; the weight-4 extra p must come from the shape of the GZ numbers. Routes: (R1) GKZ sum over x split
+mod p (odd weight); (R2) Shnidman conductor-tower limit + Hecke recursion; (R3) Gross-Keating lengths at quasi-canonical lifts.

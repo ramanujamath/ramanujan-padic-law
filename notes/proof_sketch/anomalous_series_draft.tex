@@ -1005,6 +1005,28 @@ The hypothesis of (c) is the mod-$p$ part of the $1/\pi$ congruence, $S_p\equiv0
 
 \emph{What Theorem~\ref{thm:wronskian} does and does not settle.} With Observation~\ref{obs:closed}(2) it gives $\chi(p)X_p\equiv\varepsilon_pC\pmod p$. This turns step (P2) below into a theorem modulo $p$, for all six families and without any $p$-adic Hodge theory: the hypergeometric anomaly \emph{is} the value of the depleted Eichler integral at the CM point. The theorem does \emph{not} prove (G3). (G3) asserts that this common value equals $\frac1N\Imk\log_pW/p$, and that is the $p$-adic Gross--Zagier step (P3)--(P4), equivalently $v_p(\log_pY)\ge2$ for $(10,3,9)$ (Proposition~\ref{prop:equivG3}). What the theorem achieves is to make the two sides of (G3) both finite, explicit and independent of the Frobenius-matrix machinery. One side is $4cz\sum_{k<p}(A+Bk)s_kz^k$; the other is a Fermat quotient of $W$. The remaining gap is now exactly one $p$-adic Gross--Zagier congruence.
 
+\subsubsection*{\texorpdfstring{The Gross--Zagier step in rational form}{The Gross-Zagier step in rational form}}
+For $(10,3,9)$ at a Frobenius-fixed ordinary CM point (class number one, $p$ split in $K_z$), the remaining input is the following congruence. Let $R_p:=Y^p\in\Q^\times$, the Gross--Zagier number of the conductor-$p$ translates in the normalization of Conjecture~\ref{conj:P3}; $p\log Y$ is the logarithm of a rational number. Then the target is
+\[
+R_p^{\,p-1}\equiv1\pmod{p^3},\qquad\text{i.e. } v_p(\log_pR_p)\ge3 .
+\]
+By Proposition~\ref{prop:equivG3} and Theorem~\ref{thm:wronskian}, this is equivalent, given (G1), to (G3) for the series at $z$, at the prime $p$. Checked: $(z,p)=(1/54,7),(1/54,13),(1/54,61)$ give $v_p(\log_pR_p)=3$, and $(-1/12,13)$ gives $4$. In each case the conductor-one datum has $v_p(\log_pW^2)=1$.
+
+\begin{lemma}[the tame bound]\label{lem:tame}
+Let $K$ be imaginary quadratic with $p$ split, $H_p/H$ the ring class field of conductor $p$ over the Hilbert class field, and $\alpha\in H_p^\times$ a unit above $p$. Then $v_p(\log_pN_{H_p/H}\alpha)\ge1$ at a prime of $H$ above $p$, and in general no more.
+\end{lemma}
+\begin{proof}
+At a prime $\mathfrak P\mid p$ the extension $H_{p,\mathfrak P}/H_{\mathfrak p}=L/\Q_p$ is totally and tamely ramified, of degree $e\mid p-1$. We have $\log_p\alpha\in\mathfrak P_L$, and the local norm turns $\log_p$ into the trace. A tame trace maps $\mathfrak P_L$ onto $p\Z_p$, so the bound is $v_p\ge1$, and it is attained for generic $\alpha$.
+\end{proof}
+
+Lemma~\ref{lem:tame} explains the weight-two control $v_p(\log_p\prod_\zeta x(\zeta))=1$: there the factors are values of one modular function at Galois-conjugate points, i.e.\ a norm. The weight-four numbers satisfy one more divisibility than norms do. So a proof must use the shape of the Gross--Zagier numbers of conductor-$p$ CM pairs, not just their field of definition. By the symmetry $\sum_{\zeta\in T_pz}G(\zeta,w)=\sum_{\eta\in T_pw}G(z,\eta)$, the target is equivalently a statement about the conductor-$p$ translates of the \emph{pole}: $\sum_{\eta}\log_p\alpha(z,\eta)\equiv0\pmod{p^2}$, with $\eta$ of discriminant $-3p^2$. Three routes look possible:
+\begin{enumerate}
+\item[(R1)] \emph{Explicit factorization.} The Gross--Kohnen--Zagier formula for $G_2$ at a pair of discriminants $(D_z,-3p^2)$ is a sum over $x$ with $x^2<3p^2|D_z|$ and $x\equiv\cdot\pmod{2N}$. The terms carry the odd weight $x/(p\sqrt{3|D_z|})$ and the local multiplicities of the primes $\ell\mid(3p^2|D_z|-x^2)/4$, as in Lauter--Viray for non-maximal orders. One would split the sum by $x\bmod p$ and show that the Fermat-quotient sum $\sum e_\ell\,q_p(\ell)$ vanishes modulo $p^2$. The odd weight pairs $x$ with $-x$, and the involution $x\mapsto x+p\cdot(\ast)$ of the residue classes modulo $p$ is the natural candidate.
+\item[(R2)] \emph{Conductor tower.} Shnidman \cite{Shn16} shows that suitably normalized local heights at $p$ along the conductor-$p^j$ tower tend to $0$. A Hecke recursion between levels $j-1,j,j+1$, as in the Mahler-moment formula of Proposition~\ref{prop:equivG3}, might propagate that limit down to $j=1$ with one extra factor of $p$.
+\item[(R3)] \emph{Quasi-canonical lifts.} Conductor-$p$ CM points are quasi-canonical lifts of level one (Gross). At the level of the formal group the deformation-theoretic intersection numbers at $p$ are explicit, and the extra $p$ may come from the length computation of Gross--Keating type at $p$ itself.
+\end{enumerate}
+None of these is carried out here. The congruence $R_p^{p-1}\equiv1\pmod{p^3}$ is the one remaining arithmetic input for (G3) in this family.
+
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
 \Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .
