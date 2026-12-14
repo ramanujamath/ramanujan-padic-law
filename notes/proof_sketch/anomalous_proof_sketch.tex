@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 10). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 11). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -555,6 +555,33 @@ is a difference of two singular moduli of the \emph{same} discriminant $-8$ that
 \paragraph{Correction.} The previous subsection proposed evaluating Beukers' factor at $w^\sigma=w(p\tau_0)$. At an \emph{ordinary} CM point ($p$ split in $K$) that is not the right $p$-adic value. The CM curve is its own canonical lift, so the excellent lift sends $w_0$ to the CM point of $E/E[\mathfrak p]$. By Shimura reciprocity this is $\sigma_{\mathfrak p}(w_0)$: same discriminant, same level structure, and $\sigma_{\mathfrak p}$ acts on $\sqrt6$ by $(\frac6p)$. So $w^\sigma(w_0)\in\{w_0,1/w_0\}$. This is exactly the twist in the verified law $T_p\equiv\psi(p)p\,\sigma_p(A'\eta)/\eta$, and it is still $K$-free.
 
 \paragraph{Consequence for (G3).} The $\Q(\sqrt{-2})$-component of $W$ cannot come from CM values of $w$, or of the eta quotients at $\tau_0$, which are real and lie in $\Q(\sqrt6)$. The remaining source is the Frobenius eigenvector at the CM point. In the $x$-truncation the $\theta$-derivative terms pair the $(1,1)$-line, eigenvalue $\chi(p)p$, with the unit-root line, whose eigenvalue is a Hecke character value $\pi_{\mathfrak p}^2\in K$ normalized at the level-$3$ structure. The working conjecture for (G3) becomes: \emph{$X_p$ is the Frobenius-twisted logarithm of the ratio of the unit-root eigenvector coordinates at the two disc $-8$ points $\tau_0$ and $\tau_1$ (which differ at $3$)}. That ratio is an element of $K$ generating a prime above $3$, namely $1+\sqrt{-2}$. Testing this requires the $p$-adic unit-root splitting at $\tau_0$ (Katz), which we have not yet computed.
+
+\subsection{G1 confirmed; the corrected Dwork congruence for Hadamard products (ninth pass)}
+
+\paragraph{Beukers' congruence, checked.} With the excellent lift $t^\sigma=t(q(t)^p)$, the congruence $F(t)\equiv F_p(t)F(t^\sigma)$, checked coefficientwise below $3p$ (\texttt{scripts/g1\_beukers\_check.py}), gives the following at $p=7$ and $11$.
+\begin{itemize}
+\item It holds \emph{modulo $p^3$} for all seven good families of Theorem~\ref{thm:pullbacks}: Apéry, Domb, $(12,4,16,0)$, $(16,8,256,0)$, $(7,3,81,0)$, $(9,3,-27,0)$ and $(11,5,125,0)$.
+\item It holds only \emph{modulo $p^2$} for all eight C-families, including Leg$(54,21,729)$.
+\end{itemize}
+This is Beukers' Theorem~1.13 and Remark~1.14 confirmed on our families. It also confirms numerically the input (G1) needs.
+
+\begin{proposition}[corrected congruence for the Hadamard products]\label{prop:corrected}
+Let $x=sw/Q(w)$ be one of the pull-backs of Theorem~\ref{thm:pullbacks}, with $x^\sigma=x(q^p)$ and $w^\sigma=w(q^p)$ the excellent lifts. Suppose the good family satisfies Beukers' congruence $F_{\rm good}(w)\equiv F_{{\rm good},p}(w)F_{\rm good}(w^\sigma)\pmod{p^3}$, which is his Theorem~1.13 under his assumption~(II). Then
+\[
+F_{\rm C}(x)\equiv\Lambda_p(x)\,F_{\rm C}(x^\sigma)\pmod{p^3},\qquad\Lambda_p=\sqrt{\frac{Q(w)}{Q(w^\sigma)}}\;F_{{\rm good},p}(w).
+\]
+\end{proposition}
+
+\begin{proof}
+The two families have the same mirror map ($q_x(x(w))=q_w(w)$, from the mirror-map comparison of the third pass), so $x^\sigma=sw^\sigma/Q(w^\sigma)$. Apply Theorem~\ref{thm:pullbacks} at $w$ and at $w^\sigma$, and divide.
+\end{proof}
+
+Numerically, for the seven pairs at $p=7,11$ (\texttt{scripts/g1\_corrected\_congruence.py}): with the truncation $F_{{\rm C},p}$ the congruence holds only modulo $p^2$, and with $\Lambda_p$ it holds modulo $p^3$. So $\Lambda_p$ is the correct mod-$p^3$ factor for the Hadamard products in Beukers' Remark~1.14, and
+\[
+F_{{\rm C},p}(x)\equiv\Lambda_p(x)\pmod{p^2},\qquad\text{anomaly}=\frac{\Lambda_p-F_{{\rm C},p}}{p^2}\bmod p .
+\]
+
+\paragraph{Where $K$ enters (heuristic, to be checked).} The series involves $(A+B\theta_x)$, so evaluating $(A+B\theta_x)\Lambda_p$ at $z$ brings in $\theta_x\log Q(w^\sigma)$, i.e.\ the derivative of the excellent lift. At an ordinary CM point the excellent lift is realized by an isogeny of degree $p$, $\tau\mapsto(a\tau+b)/(c\tau+d)$ with determinant $p$. So the derivative contains the factor $p/(c\tau_0+d)^2$, where $c\tau_0+d\in\mathcal O_K$ has norm $p$, possibly times an Atkin--Lehner degree. This is the first place in the computation where an element of $K$ itself, rather than of the real subfield $\Q(\sqrt6)$, appears. The level structure at $3$ constrains $c\tau_0+d$ to a suborder, as in the third-pass discussion, so $c\tau_0+d$ differs from the normalized generator $\pi_{\mathfrak p}$ by a fixed element supported above $3$. The Frobenius-twisted logarithm of that fixed element is the candidate for $\Imk\log_p(1+\sqrt{-2})$. Making this exact is the remaining computation in (G3).
 
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
