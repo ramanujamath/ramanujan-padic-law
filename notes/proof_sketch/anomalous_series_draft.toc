@@ -5,24 +5,26 @@
 \contentsline {section}{\tocsection {}{3}{The conjectures}}{3}{section.3}%
 \contentsline {section}{\tocsection {}{4}{Proved results}}{4}{section.4}%
 \contentsline {subsection}{\tocsubsection {}{4.1}{A Clausen-type identity}}{4}{subsection.4.1}%
-\contentsline {subsection}{\tocsubsection {}{4.2}{Pull-backs from good families}}{4}{subsection.4.2}%
+\contentsline {subsection}{\tocsubsection {}{4.2}{Pull-backs from good families}}{5}{subsection.4.2}%
 \contentsline {subsection}{\tocsubsection {}{4.3}{The Frobenius twist}}{5}{subsection.4.3}%
-\contentsline {subsection}{\tocsubsection {}{4.4}{Finite dilogarithms}}{5}{subsection.4.4}%
+\contentsline {subsection}{\tocsubsection {}{4.4}{Finite dilogarithms}}{6}{subsection.4.4}%
 \contentsline {subsection}{\tocsubsection {}{4.5}{Dwork's Frobenius matrix of a symmetric square}}{6}{subsection.4.5}%
 \contentsline {subsection}{\tocsubsection {}{4.6}{The corrected Dwork congruence for Hadamard products}}{6}{subsection.4.6}%
 \contentsline {section}{\tocsection {}{5}{Numerical structure}}{6}{section.5}%
 \contentsline {subsection}{\tocsubsection {}{}{Proof of (L1) from binomial sums}}{9}{section*.2}%
 \contentsline {subsection}{\tocsubsection {}{}{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}}{11}{section*.3}%
-\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{15}{section.6}%
+\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{16}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{16}{section*.4}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{17}{section*.5}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{18}{section*.6}%
-\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{19}{section*.7}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{19}{section*.6}%
+\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{20}{section*.7}%
 \contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{21}{section*.8}%
 \contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{24}{section*.9}%
-\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{25}{section*.10}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{31}{section*.11}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{36}{section*.12}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{36}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{37}{section*.13}%
-\contentsline {section}{\tocsection {}{}{References}}{37}{section*.14}%
+\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{26}{section*.10}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{32}{section*.11}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{36}{section*.12}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{38}{section*.13}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{40}{section*.14}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{40}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{42}{section*.15}%
+\contentsline {section}{\tocsection {}{}{References}}{42}{section*.16}%
