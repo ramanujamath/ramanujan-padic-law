@@ -226,3 +226,18 @@ constant c for the weight-0 component (Tate residue, eigenvalue p) and (UR)(1) =
 - **Next.** Derive the count from Yang-Yin's formula for X_0(6)^* (their local factors W_l and the big-CM lattice), or
   from optimal embeddings into level-6 Eichler orders with w's actual level structure; fit only after that, using the
   eight primes above as test data (cheap to extend: p = 31, 37 take a few minutes each).
+
+### R1, agent A (2026-12-14, later): no published formula covers the needed case
+- Yang–Yin (Trans. AMS 371 (2019); arXiv:1711.02983) prove CM-value factorizations only for j (N = 1, Gross–Zagier/Dorman)
+  and for the Weber function omega_2 on Gamma_0(2) (Yui–Zagier conjecture). Both assume fundamental d1, d2 with
+  (d1, d2) = 1 (for N = 2 also d_i == 1 mod 8). Ye (arXiv:1708.08783, 1704.05990) shows that the difference of a
+  Hauptmodul of any genus-zero Gamma_0(N) is a Borcherds lift and derives Gross–Zagier-type formulas under similar
+  hypotheses. Our pair is outside all of these: the group is Gamma_0(6)^+ (not Gamma_0(N)), the discriminant -12p^2 is
+  non-fundamental, d1 d2 = 36 p^2 is a square (same CM field Q(sqrt-3)), and w is not a Heegner point of X_0(6).
+- In the same-field case the local intersection at l counts homomorphisms Hom(E_w, E_zeta) over F_l-bar beyond the
+  rank-2 characteristic-zero lattice. Since d1 d2 is a square, the "x" parametrisation degenerates: m_y = (3p-y)(3p+y).
+  So the level-6 count is new mathematics, not a specialisation of a known theorem.
+- Status: step 1 (the level-6 count) is open. Steps 2–3 depend on it. The eight-prime weight-2 table above is the
+  test set for any candidate. Suggestion: pursue G3 via R2 or R3, or treat the degenerate same-field GZ count as a
+  separate project. One possible lead: the archimedean counterpart of a same-field pair is a Hecke/Epstein value
+  (Observation obs:arch, "imaginary k"), which may give the formula more directly than embedding counts.
