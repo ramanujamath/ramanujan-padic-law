@@ -85,3 +85,12 @@ exactly what the numerics show. log_p p = 0 (cyclotomic choice) — no log p eve
 * Hypothesis (G): ζ ↦ h_p(Δ^ε_ζ, Δ_w) = (2cBz/√P) θF + const, F Coleman primitive of g (p-adic analogue of G^ε = −3V).
 * Theorem: (G) ⇒ C/T0 = 1 − p + log_p Y/log_p W with W, Y from the same intersection numbers as the archimedean
   Green values; mod p this gives χ(p)X_p ≡ −log_p W/p, given v_p(log_p Y) ≥ 2 (observed).
+
+### Hypothesis (G) reduced to the general (G1) (2026-12-14)
+* Lemma lem:green (proved): (i) g = 2xh vanishes at all four cusps (x = t(1−t)(1−9t)/(1−9t²)² vanishes at t = 0,1,1/9,∞);
+  (ii) H^1_par(X0(6), Sym²)^ε = 0 for ε = (−,+,−) (only 6.4.a.a, signs +++), so [g]^ε is determined by its residue at w —
+  no splitting choice enters; (iii) w = 1/2 + i/(2√3) is fixed by M = [[3,−2],[6,−3]] (type W3, ε = +1), acting by −1
+  on the tangent space; hence G(ζ) = g (dτ/dζ)² is even with a double pole, and the residue
+  (a_{−1}A² − 2a_{−2}AB + a_{−3}B²)/(w − w̄) is a multiple of AB = the Tate (Heegner) class.
+* Remaining (G1): Nekovář's local height at p of fibred cycles = ⟨cl(Δ_ζ), Coleman primitive (with coefficients) of the
+  Green form of Δ_w⟩ — the higher-weight Besser/Coleman–Gross theorem (k = 0: Besser, math/0209006, math/0301029).

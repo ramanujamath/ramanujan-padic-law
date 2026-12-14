@@ -871,20 +871,42 @@ For $\ell\ne p$, $h_\ell(\Delta^\varepsilon_\zeta,\Delta_w)=i_\ell\cdot\log_p\el
 \end{lemma}
 This is standard: at places $v\nmid p$, Nekov\'a\v{r}'s local heights are intersection numbers times $\ell_K(\varpi_v)$ \cite{Nek95}.
 
-\noindent\textbf{Hypothesis (G) (Green normalization; the remaining part of (H3a)).} The function $\zeta\mapsto h_p(\Delta^\varepsilon_\zeta,\Delta_w)$ on the ordinary locus is $\frac{2cBz}{\sqrt{P(z)}}\,\theta\mathcal F+\text{const}$, where $\mathcal F$ is a Coleman primitive of weight $-2$ of $g$ itself, and $\theta$ is Katz's operator. This is the $p$-adic counterpart of the archimedean identity $G^\varepsilon=-3V$, which holds to $10^{-6}$ (lattice sums) and to $80$ digits through $X_\infty=\log W$. It is the higher-weight analogue of the Coleman--Gross/Besser description of local heights at $p$ \cite{Bes04,Bes05}.
+\begin{lemma}[$g$ is the Green form of $\Delta_w$; (G2)]\label{lem:green}
+Let $X=X_0(6)$, $\mathcal V_2=\mathrm{Sym}^2$, and take the $\varepsilon$-isotypic part for $\varepsilon=(-,+,-)$.
+\begin{enumerate}
+\item[(i)] $g=2xh$ vanishes at all four cusps, since $x=t(1-t)(1-9t)/(1-9t^2)^2$ vanishes at $t=0,1,\frac19,\infty$ and $h$ is holomorphic there. So $[g]$ lies in the interior (parabolic) cohomology $H^1_{\rm par}(X\smallsetminus\{w\},\mathcal V_2)$.
+\item[(ii)] $H^1_{\rm par}(X,\mathcal V_2)^\varepsilon=0$. By Eichler--Shimura it is $(S_4\oplus\bar S_4)^\varepsilon$, and $S_4(\Gamma_0(6))=\langle6.4.a.a\rangle$ has Atkin--Lehner signs $(+,+,+)$. So the residue map
+\[
+H^1_{\rm par}(X\smallsetminus\{w\},\mathcal V_2)^\varepsilon\longrightarrow\mathrm{Sym}^2H^1(E_w)
+\]
+is injective, and $[g]^\varepsilon$ is determined by its residue at $w$. In particular, no choice of splitting enters.
+\item[(iii)] The residue of $g$ at $w$ lies in the Tate component, the class of $\Delta_w$. To see this, note that $w=\frac12+\frac{i}{2\sqrt3}$ is fixed by the Atkin--Lehner element $M=\left(\begin{smallmatrix}3&-2\\6&-3\end{smallmatrix}\right)$ of type $W_3$. Here $\varepsilon_{W_3}=+1$, and $M$ acts on the tangent space at $w$ by $-1$, as computed numerically. In the disc coordinate $\zeta=(\tau-w)/(\tau-\bar w)$ put $G(\zeta)=g(\tau)(d\tau/d\zeta)^2$. Invariance of $g\,d\tau^{\otimes2}$ under $M$ gives $G(-\zeta)=G(\zeta)$. Directly: $x$ is $M$-invariant, hence even in $\zeta$ with a double pole; then $F\,d\tau/d\zeta=\frac1{2\pi i}x'(\zeta)/(x\sqrt{P(x)})$ and $\theta_qx\,d\tau/d\zeta=\frac1{2\pi i}x'(\zeta)$ are both odd, so $G\sim\zeta^{-2}\cdot(\text{even})$. With $A=X-wY$ and $B=X-\bar wY$ the CM eigenvectors, $X-\tau Y=(A-\zeta B)/(1-\zeta)$, so
+\[
+g(\tau)(X-\tau Y)^2d\tau=\frac{G(\zeta)(A-\zeta B)^2\,d\zeta}{w-\bar w}.
+\]
+Its residue is $(a_{-1}A^2-2a_{-2}AB+a_{-3}B^2)/(w-\bar w)$, where $G=\sum a_n\zeta^n$. Evenness gives $a_{-1}=a_{-3}=0$, so the residue is a multiple of $AB$, the Tate class.
+\end{enumerate}
+Hence $g$ is, up to a constant, the unique $\varepsilon$-isotypic Green form of $\Delta_w$. The constant is fixed by the archimedean normalization ($\kappa_6=3$, Observation~\ref{obs:arch}).
+\end{lemma}
+
+\noindent\textbf{Hypothesis (G1) (higher-weight Coleman--Gross formula).} Let $\mathcal F_w$ be a Coleman primitive, with coefficients in $\mathcal V_2$, of the Green form of $\Delta_w$. Then, for CM points $\zeta$ with $p$ ordinary and split, Nekov\'a\v{r}'s local height is
+\[
+h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\langle\mathrm{cl}(\Delta_\zeta),\mathcal F_w(\zeta)\rangle .
+\]
+For $k=0$ this is Besser's theorem identifying Nekov\'a\v{r}'s local height with the Coleman--Gross pairing $\int_E\omega_D$ \cite{Bes04,Bes05}. The higher-weight version reduces heights of fibred cycles to local systems on the curve, as in Shnidman's ``Tate vector'' computation \cite{Shn16} and Nekov\'a\v{r} \cite{Nek95}. By Lemma~\ref{lem:split}, pairing with $\mathrm{cl}(\Delta_\zeta)=AB$ is evaluation of $\theta$ of the weight-$(-2)$ primitive. So (G1) and Lemma~\ref{lem:green} together give the former Hypothesis (G): $h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\frac{2cBz}{\sqrt{P(z)}}\,\theta\mathcal F(\zeta)+\mathrm{const}$ with $\mathcal F$ a Coleman primitive of $g$. \emph{(G1) is a general statement about $p$-adic heights of fibred cycles. It no longer involves our particular forms, and it is the only hypothesis left.}
 
 \begin{theorem}\label{thm:P3cond}
-Assume (G). In the setting above, with $C$ and $T_0$ as defined earlier,
+Assume (G1). In the setting above, with $C$ and $T_0$ as defined earlier,
 \[
 \frac{C}{T_0}=1-p+\frac{\log_pY}{\log_pW},\qquad W=\prod_\ell\ell^{-i_\ell(z)},\quad Y=\prod_{\zeta}\prod_\ell\ell^{-i_\ell(\zeta)},
 \]
 where $i_\ell(\cdot)$ are the local intersection numbers of Lemma~\ref{lem:awayp}. These are the same rational numbers that express the archimedean Green values: $\log W=G(z,w)$ and $\log Y=\sum_\zeta G(\zeta,w)$, in the normalization of Observation~\ref{obs:arch}. In particular $\chi(p)X_p\equiv-\log_pW/p\pmod p$, which is the $p$-adic part of (G3) for $(10,3,9)$ at such $p$.
 \end{theorem}
 \begin{proof}
-By (G) and step (b), $\theta\Psi^\flat=(1-VU)\theta\mathcal F$; additive constants drop out by Lemma~\ref{lem:unfold}, since $(1-\frac1p)-\frac{p-1}p=0$. Lemma~\ref{lem:unfold} gives $C=(1-\frac1p)\,h_p(z)-\frac1p\sum_\zeta h_p(\zeta)$, where $h_p(\cdot)=h_p(\Delta^\varepsilon_\cdot,\Delta_w)$; Lemma~\ref{lem:split} justifies evaluating $\theta$ with the CM splitting at all these points. By Lemmas~\ref{lem:AJ} and~\ref{lem:awayp}, $0=h_p(\cdot)+\sum_{\ell\ne p}i_\ell\log_p\ell$, so $h_p(z)=\log_pW$ and $\sum_\zeta h_p(\zeta)=\log_pY$. The term $\ell=p$ drops out because $\log_pp=0$. Divide by $T_0=-\log_pW/p$. At the real place, the same decomposition with Zhang's archimedean height gives $G=-\sum_\ell i_\ell\log\ell$, with the term $\ell=p$ included. The mod-$p$ statement follows because $\log_pY/\log_pW\in p\Z_p$, which is the observed $v_p(p\log_pY)=3$; it needs only $v_p(\log_pY)\ge2$.
+By (G1), Lemma~\ref{lem:green} and step (b), $\theta\Psi^\flat=(1-VU)\theta\mathcal F$; additive constants drop out by Lemma~\ref{lem:unfold}, since $(1-\frac1p)-\frac{p-1}p=0$. Lemma~\ref{lem:unfold} gives $C=(1-\frac1p)\,h_p(z)-\frac1p\sum_\zeta h_p(\zeta)$, where $h_p(\cdot)=h_p(\Delta^\varepsilon_\cdot,\Delta_w)$; Lemma~\ref{lem:split} justifies evaluating $\theta$ with the CM splitting at all these points. By Lemmas~\ref{lem:AJ} and~\ref{lem:awayp}, $0=h_p(\cdot)+\sum_{\ell\ne p}i_\ell\log_p\ell$, so $h_p(z)=\log_pW$ and $\sum_\zeta h_p(\zeta)=\log_pY$. The term $\ell=p$ drops out because $\log_pp=0$. Divide by $T_0=-\log_pW/p$. At the real place, the same decomposition with Zhang's archimedean height gives $G=-\sum_\ell i_\ell\log\ell$, with the term $\ell=p$ included. The mod-$p$ statement follows because $\log_pY/\log_pW\in p\Z_p$, which is the observed $v_p(p\log_pY)=3$; it needs only $v_p(\log_pY)\ge2$.
 \end{proof}
 
-\emph{Status.} Lemmas~\ref{lem:unfold}--\ref{lem:AJ} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. Hypothesis (G) is the one remaining input. The numerics test Theorem~\ref{thm:P3cond} itself, $(G)$ included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
+\emph{Status.} Lemmas~\ref{lem:unfold}, \ref{lem:split}, \ref{lem:AJ} and \ref{lem:green} are proved here; Lemma~\ref{lem:AJ} rests on Zhang's projector set-up. Lemma~\ref{lem:awayp} is standard. The only remaining input is (G1), the higher-weight Coleman--Gross description of local heights at $p$. The numerics test Theorem~\ref{thm:P3cond} itself, (G1) included, to eight $p$-adic digits. The other open point, $v_p(\log_pY)\ge2$, is needed for the mod-$p$ corollary and is observed in all cases; it should follow from the norm relations of Heegner cycles.
 
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
