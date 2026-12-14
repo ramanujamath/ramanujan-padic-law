@@ -1634,7 +1634,7 @@ There are no exceptions.
 \end{observation}
 
 \subsection*{(G3) for $(10,3,9)$ at primes inert in $K_z$}
-Here $p$ is inert in $K_z$, so $\tau_z$ has supersingular reduction and no canonical lift. We show that everything on the Galois and crystalline side of the chain goes through unchanged, including the sign, and we isolate the one step that does not: the passage from the finite sum of Theorem~\ref{thm:wronskian}(c) to a crystalline period. That step is the statement (S$_p$) of Definition~\ref{hyp:Sss}. We derive it at every good prime, ordinary or inert, from Dwork's Frobenius $x\mapsto x^p$, given one explicit power-series congruence (Observation~\ref{obs:W}) that is proved only in low degree and checked numerically, a lemma proved at the level of citations, and one $p$-independent normalizing constant (Theorem~\ref{thm:SpDwork}, Proposition~\ref{prop:LD}).
+Here $p$ is inert in $K_z$, so $\tau_z$ has supersingular reduction and no canonical lift. We show that everything on the Galois and crystalline side of the chain goes through unchanged, including the sign, and we isolate the one step that does not: the passage from the finite sum of Theorem~\ref{thm:wronskian}(c) to a crystalline period. That step is the statement (S$_p$) of Definition~\ref{hyp:Sss}. We prove it at every good prime, ordinary or inert, from Dwork's Frobenius $x\mapsto x^p$ (Theorem~\ref{thm:SpDwork}, Proposition~\ref{prop:LD}, Corollary~\ref{cor:Sp}). Besides results of this note, the proof uses general facts from rigid cohomology and Coleman integration, two transcendence theorems, and the classical $1/\pi$ identities of the $13$ series; these inputs are listed after Theorem~\ref{thm:G3inert}.
 
 \emph{Setting.} $p\ge5$ is inert in $K_z$, prime to the numerators and denominators of $z$, $P(z)$, $A$, $B$, $D_z$, and to $\mathrm{den}(z)$, and the four points of $Z_z=x^{-1}(z)$ are pairwise distinct modulo $p$ and distinct from $u_\pm$ and the cusps. These are the conditions of Proposition~\ref{prop:Cholds}; none of them refers to the reduction type. Put
 \[
@@ -1687,50 +1687,143 @@ $T_s\equiv-\eta_p\,\mathcal L^\natural_p(z)/p\pmod p$.
 \end{definition}
 At an ordinary prime (S$_p$) is a theorem: $T_s\equiv C$ by Theorem~\ref{thm:wronskian}(c), $C\equiv-\eta_p\kappa\mathcal L(\tau_z)/p$ by Proposition~\ref{prop:fident} (proof of Theorem~\ref{thm:G3all}), and $\kappa\mathcal L(\tau_z)=\mathcal L^\natural_p(z)$ by Proposition~\ref{prop:inertcris}(b). That proof evaluates the overconvergent function $\theta h$ at $\tau_z$ by the $q$-expansion principle and uses $V\mathcal L(\tau_z)=\varepsilon_p\mathcal L(\tau_z)$. At an inert prime neither step is available: the residue disc of $\tau_z$ is supersingular, $\tau_z$ has no canonical lift, and the mod-$p$ shadow $f/\sqrt P$ of $\theta h$ has a pole at $z$ (Lemma~\ref{lem:ssdouble}(c)).
 
-We now derive (S$_p$) at every good prime, ordinary or inert, from Dwork's Frobenius lift $x\mapsto x^p$ of the $x$-line instead of the canonical lift. The argument is uniform in the reduction type. It rests on one power-series congruence, Observation~\ref{obs:W} below, which is proved only in degrees below $p$ and checked numerically in all degrees; on Lemma~\ref{lem:tatefunc}, whose proof is given at the level of citations; and, for the final identification, on a $p$-independent constant $k_z$ (Proposition~\ref{prop:LD}).
+We now derive (S$_p$) at every good prime, ordinary or inert, from Dwork's Frobenius lift $x\mapsto x^p$ of the $x$-line instead of the canonical lift. The argument is uniform in the reduction type. It has three steps: an exact formula for the inhomogeneous term of Dwork's Frobenius modulo $p^3$, in all degrees (Propositions~\ref{prop:Wexact} and~\ref{prop:Wover}); the Ramanujan relation, which makes the functional defined by $(A,B)$ a Tate functional (Lemmas~\ref{lem:ramrel} and~\ref{lem:tatefunc}); and the comparison of the resulting period with the crystalline one, with normalizing constant $1$ (Proposition~\ref{prop:LD}).
 
 \emph{Notation.} For a function $y$ near a point put $\vec y=(y,\theta y,\theta^2y)^{\mathsf T}$. Let $\Phi(x)=\mathcal Y(x)\Delta\mathcal Y(x^p)^{-1}$ be Dwork's Frobenius matrix of $\mathcal D$ (Lemma~\ref{lem:sym2}), so that $h\mapsto\mathrm{Fr}(h)$, $\vec{\mathrm{Fr}(h)}(x)=\Phi(x)\vec h(x^p)$, maps solutions of $\mathcal Dy=0$ to solutions. Let $\hat s_n\in\Q$ $(n\ge0)$ solve the recurrence of the $v_n$ for all $n\ge2$ with $\hat s_0=0$, $\hat s_1=1$; so $\hat s_k\bmod p=s_k$ for $k<p$, and $y_{\rm an}:=2\sum_n\hat s_nx^n$ is the solution of $\mathcal Dy=2x$ analytic at $0$ with $y_{\rm an}(0)=0$. Put $\lambda=\mu=\chi_{-3}(p)p^2$ and
 \[
 w(x):=\lambda\,\vec y_{\rm an}(x)-\Phi(x)\,\vec y_{\rm an}(x^p)\in\Q_p[[x]]^3 .
 \]
-Then $V\mapsto\mathrm{Fr}(V)$, $\vec{\mathrm{Fr}(V)}(x)=\Phi(x)\vec V(x^p)+w(x)$, maps solutions of $\mathcal Dy=2x$ to $\lambda$ times solutions, and by construction $\mathrm{Fr}(y_{\rm an})=\lambda y_{\rm an}$ on the disc of $0$. In the basis given by $\mathcal Y$ and $\vec y_{\rm an}$ it is the Frobenius structure of the rank-four extension $\mathcal Dy=2x\cdot e$, $\nabla e=0$, whose quotient is the line of $[g]$ (Lemma~\ref{lem:ALSbook}(e)). Any other horizontal Frobenius structure with quotient eigenvalue $\lambda$ that is analytic at $0$ differs from this one by $t(\lambda-1)\vec F$, $t\in\Q_p$, with $F$ the analytic solution; since $F$ is not overconvergent ($F\equiv HF(x^p)\pmod p$ is not rational), at most one value of $t$ gives an overconvergent structure, and Observation~\ref{obs:W} says it is $t=0$.
+Then $V\mapsto\mathrm{Fr}(V)$, $\vec{\mathrm{Fr}(V)}(x)=\Phi(x)\vec V(x^p)+w(x)$, maps solutions of $\mathcal Dy=2x$ to $\lambda$ times solutions, and by construction $\mathrm{Fr}(y_{\rm an})=\lambda y_{\rm an}$ on the disc of $0$. In the basis given by $\mathcal Y$ and $\vec y_{\rm an}$ it is the Frobenius structure of the rank-four extension $\mathcal Dy=2x\cdot e$, $\nabla e=0$, whose quotient is the line of $[g]$ (Lemma~\ref{lem:ALSbook}(e)). Replacing $y_{\rm an}$ by $y_{\rm an}+tF$ replaces $w$ by $w+(\lambda-1)t\vec F$, since $\mathrm{Fr}(F)=F$. Every Frobenius structure on this extension that is analytic on the disc of $0$, with quotient eigenvalue $\lambda$, is of this form: two of them differ by $\lambda$ times the vector of a solution of $\mathcal Dy=0$ analytic at $0$, and these are the multiples of $F$. We write $w^\dagger=w+\tau^\dagger\vec F$ for the one that is overconvergent (Proposition~\ref{prop:Wover}) and $\vec{\mathrm{Fr}^\dagger(V)}(x)=\Phi(x)\vec V(x^p)+w^\dagger(x)$. The proofs below use only $w^\dagger$. Numerically $\tau^\dagger\equiv0\pmod{p^3}$ for $p\le47$ (Observation~\ref{obs:W}), so in computations $w$ can be used instead.
 
 Let $H(x)=\sum_{k<p}v_kx^k$ and $s_p(x)=\sum_{k<p}s_kx^k$ as before, and $\chi=\chi_{-3}(p)$.
 
-\begin{observation}[the inhomogeneous Dwork congruence]\label{obs:W}
-For $p\ge7$, $p\nmid c$:
-\begin{itemize}
-\item[(a)] $\Phi$ and $w$ extend to overconvergent functions on the complement $U_p$ of the residue discs of $\frac14,\frac1{36},\infty$, with $p$-integral coefficients in Dwork's ring;
-\item[(b)] there is $\gamma_p\in\F_p$ with
+\begin{proposition}[the inhomogeneous term exactly]\label{prop:Wexact}
+Let $p\ge5$ and $h=\theta_q^{-3}(g-\chi pVg)=\sum_m(g_m-\chi p\,g_{m/p})\,m^{-3}q^m$, the series of Proposition~\ref{prop:Lnorm}(a), read as a power series in $x$ through the mirror map. Then $h\in\Z_p[[x]]$, and
 \[
-w(x)\equiv p^2\,\vec{\,\bigl(\chi\,2s_p(x)+\gamma_p\,(H(x)H(x^p)-H(x))\bigr)}\pmod{p^3}
+w=\chi p^2\,\vec{(Fh)}-W(x)\,\mathsf E(-\delta)\,R,\qquad R_j=\sum_{n\ge3-j}\frac{\delta^n}{n!}\,a_{j+n}\quad(j=0,1,2),
+\]
+where $a_m=p^m(\theta_q^{m-3}g)(q^p)$ for $m\ge3$, and $W$, $\mathsf E$, $\delta$ are as in Lemma~\ref{lem:sym2}. Every entry of $W\mathsf E(-\delta)R$ lies in $p^3\Z_p[[x]]$. Hence, in all degrees,
+\[
+w\equiv\chi p^2\,\vec{(Fh)}\pmod{p^3}.
+\]
+\end{proposition}
+\begin{proof}
+$h$ is $p$-integral by Proposition~\ref{prop:asd}: $v_p(g_{mp^s}-\chi p\,g_{mp^{s-1}})\ge3s=v_p((mp^s)^3)$ for $p\nmid m$. Write $s_q=\theta\log q$ for the $s$ of Lemma~\ref{lem:sym2}, so that $\theta=s_q\theta_q$. For any series $\phi$ in $q$ the chain rule gives
+\[
+\vec{(F\phi)}=W(x)\,(\phi,\theta_q\phi,\theta_q^2\phi)^{\mathsf T}:
+\]
+the rows of $W$ are $(F,0,0)$, $(\theta F,Fs_q,0)$, $(\theta^2F,2s_q\theta F+F\theta s_q,Fs_q^2)$, which are the coefficients of $\phi,\theta_q\phi,\theta_q^2\phi$ in $F\phi$, $\theta(F\phi)$, $\theta^2(F\phi)$. Put $G_3=\theta_q^{-3}g=\sum_ng_nn^{-3}q^n$ and $\Psi=(G_3,\theta_qG_3,\theta_q^2G_3)^{\mathsf T}$. By Bol's identity (input (i) in the proof of Theorem~\ref{thm:wronskian}), $\mathcal D(FG_3)=2x$; since $FG_3$ and $y_{\rm an}$ are both analytic at $0$ and vanish there, and the analytic solutions of $\mathcal Dy=0$ at $0$ are the multiples of $F$, with $F(0)=1$, we get $y_{\rm an}=FG_3$ and $\vec y_{\rm an}=W(x)\Psi(q)$. By Lemma~\ref{lem:sym2},
+\[
+\Phi(x)\,\vec y_{\rm an}(x^p)=W(x)\,\mathsf E(-\delta)\,\Delta\,\Psi(Q),\qquad Q=q(x^p)=q^p e^{p\delta}.
+\]
+Taylor expansion in $\log q$ gives $(\theta_q^jG_3)(q^pe^{p\delta})=\sum_{n\ge0}\frac{(p\delta)^n}{n!}(\theta_q^{j+n}G_3)(q^p)$. Put $a_m=p^m(\theta_q^mG_3)(q^p)$ for all $m\ge0$; for $m\ge3$ this is the $a_m$ of the statement. Then $(\Delta\Psi(Q))_j=\sum_n\frac{\delta^n}{n!}a_{j+n}$, that is, $\Delta\Psi(Q)=\mathsf E(\delta)\,a+R$ with $a=(a_0,a_1,a_2)^{\mathsf T}$ and $R$ the terms with $j+n\ge3$. So $\Phi(x)\vec y_{\rm an}(x^p)=W(x)\bigl(a+\mathsf E(-\delta)R\bigr)$. For $j\le2$, $a_j=\theta_q^j(VG_3)=p^3\,\theta_q^j\theta_q^{-3}(Vg)$, since $\theta_q^jV=p^jV\theta_q^j$. Hence $\lambda\Psi-a=\chi p^2\,\bigl(\theta_q^j\theta_q^{-3}(g-\chi pVg)\bigr)_j=\chi p^2(h,\theta_qh,\theta_q^2h)^{\mathsf T}$, and
+\[
+w=W(\lambda\Psi-a)-W\mathsf E(-\delta)R=\chi p^2\,\vec{(Fh)}-W\mathsf E(-\delta)R .
+\]
+Integrality: $q(x)\in\Z[[x]]$ with $q=x+O(x^2)$, so $F$, $s_q$ and $W$ have entries in $\Z_p[[x]]$; $g$ has integral $q$-expansion; and $\delta\in\Z_p[[x]]$, because $q(x^p)/q(x)^p\in1+p\Z_p[[x]]$ (Dwork's congruence for the mirror map) and $\frac1p\log(1+pu)\in\Z_p[[u]]$ for $p\ge3$. A term $\frac{\delta^n}{n!}a_m$ with $m=j+n\ge3$ has valuation at least $m-v_p(n!)$. For $n<p$ this is $m\ge3$; for $n\ge p$, $v_p(n!)\le\frac{n-1}{p-1}<\frac n4\le\frac m4$, so it is more than $\frac34m\ge2$, hence at least $3$. So $R$, and with it $W\mathsf E(-\delta)R$, is $0$ modulo $p^3$.
+\end{proof}
+The identity was also checked directly, in all three rows, to $x$-degree $\frac{p(p+1)}2+3p$ at $p=7,11,13$ (Observation~\ref{obs:spgaps}(a)).
+
+\begin{lemma}\label{lem:Fnotrat}
+For $p\ge5$ the reduction of $F$ modulo $p$ does not lie in $\F_p[x,1/P]$.
+\end{lemma}
+\begin{proof}
+Suppose $F\equiv A/P^k$ with $A\in\F_p[x]$. Since $A(x^p)=A^p$ and $P(x^p)=P^p$ in $\F_p[x]$, Dwork's congruence $F\equiv HF(x^p)$ gives $H=F/F(x^p)=(P^k/A)^{p-1}$. As $\F_p[x]$ is factorial and $H$ is a polynomial, $P^k/A$ is a polynomial. But $\deg H\le\frac{p-1}2<p-1$ (as $\binom{2k}k\equiv0$ for $\frac{p-1}2<k<p$), so $P^k/A$ is constant and $H$ is constant, whereas $v_1=6\not\equiv0$.
+\end{proof}
+
+Let $U_p$ be the complement in $\mathbb P^1$ of the residue discs of $\frac14$, $\frac1{36}$ and $\infty$; its reduction is $\mathrm{Spec}\,\F_p[x,1/P]$, and we write $A^\dagger=\Z_p\langle x,1/P\rangle^\dagger$ for the integral overconvergent functions on it.
+
+\begin{proposition}[the reduction of $w^\dagger$]\label{prop:Wover}
+Let $p\ge5$, $p\nmid c$.
+\begin{itemize}
+\item[(a)] $\Phi$ has entries in $A^\dagger\otimes\Q$, and $\Phi\equiv\vec H\,(1,0,0)\pmod p$.
+\item[(b)] Given input (I2) below, there is a unique $\tau^\dagger\in\Q_p$ such that $w^\dagger=w+\tau^\dagger\vec F$ has entries in $A^\dagger\otimes\Q$.
+\item[(c)] $w^\dagger\in p^2(A^\dagger)^3$, and there is $\rho\in\F_p[y,1/P(y)]$ with
+\[
+w^\dagger\equiv\chi p^2\,\vec{\bigl(2s_p+H(x)\,\rho(x^p)\bigr)}\pmod{p^3}
 \]
 (the arrow over the bracket means the vector $(\,\cdot\,,\theta\,\cdot\,,\theta^2\,\cdot\,)$ of that function).
 \end{itemize}
-\end{observation}
-Part (a) for $\Phi$ is Dwork's theorem on the Frobenius structure of a Picard--Fuchs equation \cite{KatzDwork}; for $w$ it is the corresponding statement for the extension, which we have not written out. Part (b) holds in degrees $<p$ with no input: there $\vec y_{\rm an}(x^p)$ contributes nothing, $\lambda\,\vec y_{\rm an}\equiv\chi p^2\,\vec{2s_p}\pmod{p^3}$ because $\hat s_k$ is $p$-integral for $k<p$, and the $\gamma_p$-term starts in degree $p$. In all degrees (b) is an observation (Observation~\ref{obs:spdwork}). Two features make it rigid: with $-\lambda$ in place of $\lambda$ the series $w$ is not even divisible by $p^2$, and the right side is a polynomial of degree at most $p(p+1)/2$, consistent with (a). The constant $\gamma_p$ is not explained; its values for $p=7,11,\dots,47$ are $5,1,4,9,6,21,18,26,32,18,29,39$ (Observation~\ref{obs:spdwork}). We also use, and checked, that $\Phi\equiv\vec H\,(1,0,0)\pmod p$; this follows from Lemma~\ref{lem:sym2}, because $W$ is lower triangular, $\Delta\equiv\mathrm{diag}(1,0,0)$ and $\vec Y_0(x)/Y_0(x^p)\equiv\vec H\pmod p$ by Dwork's congruence.
+\end{proposition}
+\begin{proof}
+(a) Overconvergence is Dwork's theorem \cite{KatzDwork}. The congruence follows from Lemma~\ref{lem:sym2}: $W$ is lower triangular, $\Delta\equiv\mathrm{diag}(1,0,0)$, and $\vec F(x)/F(x^p)\equiv\vec H\pmod p$ by Dwork's congruence.
 
-Now fix one of the $13$ series, so $z\in\Q$, and a good prime $p$ as in the setting, ordinary or inert. Since $z^p\equiv z\pmod p$, the map $x\mapsto x^p$ carries the residue disc $D_z$ of $z$ to itself, and by Observation~\ref{obs:W}(a) $\mathrm{Fr}$ acts on solutions over $D_z$. Define the functional
+We use one fact about Gauss norms. Since the reduction $\mathrm{Spec}\,\F_p[x,1/P]$ of $U_p$ is irreducible and contains $0$, the sup norm on $U_p$ of $f\in A^\dagger\otimes\Q$ equals the largest absolute value of its Taylor coefficients at $0$; and $f$ lies in $A^\dagger$ exactly when that norm is $\le1$, in which case its reduction lies in $\F_p[x,1/P]$ and has the reduced Taylor series at $0$.
+
+(b) Existence is input (I2): a Frobenius structure on the extension, overconvergent on $U_p$ and analytic on the disc of $0$, is $w+\tau\vec F$ for some $\tau$ by the discussion above. If two values of $\tau$ worked, $\vec F$ would be overconvergent, and after scaling its reduction would lie in $\F_p[x,1/P]$, against Lemma~\ref{lem:Fnotrat}.
+
+(c) By Proposition~\ref{prop:Wexact}, $w\in p^2\Z_p[[x]]^3$ and $w\equiv\chi p^2\vec{(Fh)}\pmod{p^3}$. Let $m=v_p(\tau^\dagger)$. If $m<2$, the first entry of $p^{-m}w^\dagger$ is $\equiv(p^{-m}\tau^\dagger)F\not\equiv0\pmod p$, so by the fact above $F\bmod p$ lies in $\F_p[x,1/P]$, against Lemma~\ref{lem:Fnotrat}. So $m\ge2$, $w^\dagger\in p^2(A^\dagger)^3$, and $p^{-2}w^\dagger\equiv\chi\,\vec{(Fh)}+t\vec F$ with $t=p^{-2}\tau^\dagger\bmod p$. Now split $h=\Psi^\flat+h_p$ with $\Psi^\flat=\sum_{p\nmid m}g_mm^{-3}q^m$ as in Theorem~\ref{thm:wronskian} and $h_p=\sum_{p\mid m}(g_m-\chi pg_{m/p})m^{-3}q^m$. The series $h_p$ is integral and a series in $q^p$, hence modulo $p$ a series in $x^p$, as $q(x)^p\equiv q(x^p)$. By Theorem~\ref{thm:wronskian}(a), $\Psi^\flat\equiv2s_p/F+(\text{a series in }x^p)$. Hence $\chi Fh+tF\equiv\chi\bigl(2s_p+F\,\sigma(x^p)\bigr)$ for some $\sigma\in\F_p[[y]]$, and with $F\equiv H(x)F(x^p)$ this is $\chi(2s_p+H(x)\rho(x^p))$, $\rho=F\sigma\in\F_p[[y]]$. As $\theta$ commutes with reduction, this gives the displayed congruence with $\rho\in\F_p[[y]]$.
+
+It remains to see that $\rho\in\F_p[y,1/P(y)]$. The first entry of $p^{-2}w^\dagger$ reduces into $\F_p[x,1/P]$ and $s_p$ is a polynomial, so $H(x)\rho(x^p)\in\F_p(x)$, hence $\rho(x^p)\in\F_p(x)$. It is killed by $d/dx$, so it lies in $\F_p(x^p)$, i.e.\ $\rho\in\F_p(y)$. Over $\overline\F_p$ every pole of $\rho(x^p)$ has order divisible by $p$, while every zero of $H$ has order at most $\deg H<p$; so the poles of $\rho(x^p)$ are poles of $H(x)\rho(x^p)$, i.e.\ zeros of $P$. These are $\frac14,\frac1{36}\in\F_p$, which $y=x^p$ fixes. So the finite poles of $\rho$ are among the zeros of $P(y)$.
+\end{proof}
+
+\begin{observation}[the explicit form of $\rho$]\label{obs:W}
+For $7\le p\le47$, $\rho(y)=\chi\gamma_p\,(H(y)-1)$ for a constant $\gamma_p\in\F_p$, i.e.
+\[
+w\equiv p^2\,\vec{\,\bigl(\chi\,2s_p(x)+\gamma_p\,(H(x)H(x^p)-H(x))\bigr)}\pmod{p^3},
+\]
+a polynomial of degree at most $p(p+1)/2$; with $-\lambda$ in place of $\lambda$ the series $w$ is not even divisible by $p^2$. Since $w$ reduces into $p^2\F_p[x,1/P]$ there, the argument of Proposition~\ref{prop:Wover}(c) gives $\tau^\dagger\equiv0\pmod{p^3}$ for these $p$. The constant $\gamma_p$ is not explained; its values for $p=7,11,\dots,47$ are $5,1,4,9,6,21,18,26,32,18,29,39$ (Observation~\ref{obs:spdwork}). Nothing below uses this observation.
+\end{observation}
+
+Now fix one of the $13$ series, so $z\in\Q$, and a good prime $p$ as in the setting, ordinary or inert. Since $z^p\equiv z\pmod p$, the map $x\mapsto x^p$ carries the residue disc $D_z$ of $z$ to itself, and $z\in U_p$ because $p\nmid P(z)$. So by Proposition~\ref{prop:Wover} $\mathrm{Fr}$ acts on solutions of $\mathcal Dy=0$ over $D_z$ and $\mathrm{Fr}^\dagger$ on those of $\mathcal Dy=2x$. Define the functional
 \[
 \ell_z(V):=2cz\,\bigl(A\,V_0+B\,V_1\bigr),\qquad V=(V_0,V_1,V_2)\in\Q_p^3 ,
 \]
 so that $\ell_z(\vec y(z))=2cz\,((A+B\theta)y)(z)$ and $T_s=\ell_z(\vec{2s_p}(z))$.
 
+Let $\tau_z$ be the CM point in the upper half plane with $q(\tau_z)=z\exp(F_1/F)(z)$, the value of the mirror map at $z$ (analytically continued along $[0,z]$ for $z=-\frac1{12}$, the one series with $|z|>\frac1{36}$), and $y_z=\mathrm{Im}\,\tau_z$. Put
+\[
+e_z:=\frac{\theta F}{F}(z)-\frac1{2\pi y_z\,F(z)\sqrt{P(z)}} ,
+\]
+with $F(z)$ and $\theta F(z)$ continued in the same way. This is the value at $\tau_z$ of the weight-zero nearly holomorphic function $\delta_2F/(F^2s)$, where $\delta_2=\theta_q-\frac1{2\pi\,\mathrm{Im}\,\tau}$ is the Maass--Shimura operator and $s=\sqrt P$ as in Lemma~\ref{lem:ALfrob}, since $\theta_q=Fs\,\theta$.
+
+\begin{lemma}[the Ramanujan relation]\label{lem:ramrel}
+For each of the $13$ series, $A+B\,e_z=0$. Equivalently,
+\[
+\sum_{n\ge0}(A+Bn)\,v_nz^n=\frac{B}{2\pi y_z\sqrt{P(z)}} .
+\]
+This holds given input (I3) below, the identity $\sum(A+Bn)v_nz^n\in\overline\Q\cdot\frac1\pi$.
+\end{lemma}
+\begin{proof}
+By the definition of $e_z$, $((A+B\theta)F)(z)=(A+Be_z)F(z)+B/(2\pi y_z\sqrt{P(z)})$, which gives the equivalence. Next, $e_z\in\overline\Q$. Indeed $\delta_2F=\partial F+\frac16E_2^*F$, where $\partial F=\theta_qF-\frac16E_2F$ is a holomorphic modular form of weight $4$ with rational $q$-expansion and $E_2^*=E_2-\frac3{\pi\,\mathrm{Im}\,\tau}$. So $e_z=\frac{\partial F}{F^2s}(\tau_z)+\frac{E_2^*}{6Fs}(\tau_z)$. The first term is the value of a modular function with rational $q$-expansion at a CM point, hence algebraic; the second is algebraic by Masser's theorem on $E_2^*$ at CM points \cite{Mas75}. Also $y_z$ and $\sqrt{P(z)}$ are algebraic, and $F(\tau_z)=\alpha\,\Omega_z^2$ with $\alpha\in\overline\Q^\times$ and $\Omega_z$ a period of an elliptic curve with CM by $K_z$, because $F$ is a modular form of weight $2$ with rational $q$-expansion \cite{Shi75} ($F(\tau_z)\ne0$: numerically $|F(z)|>\frac12$ for all $13$ points, Observation~\ref{obs:spgaps}(b)). By (I3), $((A+B\theta)F)(z)=C_z/\pi$ with $C_z\in\overline\Q$, so
+\[
+(A+Be_z)\,\alpha\,\Omega_z^2=\frac1\pi\Bigl(C_z-\frac{B}{2y_z\sqrt{P(z)}}\Bigr).
+\]
+If $A+Be_z\ne0$, then $\pi\Omega_z^2$ is algebraic, which contradicts Chudnovsky's theorem that $\pi$ and $\Omega_z$ are algebraically independent \cite{Chu84}. So $A+Be_z=0$.
+\end{proof}
+Numerically $|A+Be_z|<10^{-42}$ at all $13$ points, computed from $F$, $\theta F$ and the mirror map alone (Observation~\ref{obs:spgaps}(b)). This is a direct test of the relation and of (I3).
+
 \begin{lemma}[the Tate functional]\label{lem:tatefunc}
 For every solution $h$ of $\mathcal Dy=0$ on $D_z$, $\ell_z(\vec{\mathrm{Fr}(h)}(z))=\nu_p\,p\;\ell_z(\vec h(z))$, with $\nu_p=\chi_{D_z}(p)\chi_{P(z)}(p)=\chi\,\eta_p$.
 \end{lemma}
-\begin{proof}[Proof (at the level of citations)]
-Solutions of $\mathcal D$ on $D_z$ are the periods of the section $\omega^2$ of $V=\mathrm{Sym}^2$ of the relative $H^1$, and $h\mapsto((A+B\theta)h)(z)$ is pairing with the de Rham vector $\delta_z=A\,\omega^2+B\,\nabla_\theta(\omega^2)$ at $\tau_z$. At a CM point $\mathrm{Fil}^1=L_1$, and $\nabla_\theta\omega=e\,\omega+k\,\eta$ with $\eta\in L_2$ the other CM eigenline and $e$ the value at $\tau_z$ of the Maass--Shimura (CM-split) completion of $\theta F/F$. The Ramanujan relation behind the series, $e=-A/(2B)$ in this normalization (Ramanujan; Chudnovsky; \cite{Zud}), says exactly that $\delta_z=2Bk\,\omega\eta$ lies in the Tate line $L_1L_2$. This is an algebraic statement about de Rham classes, so it holds in the crystalline realization at $p$. There Frobenius preserves $L_1L_2$ whatever the reduction type ($\mathrm{Frob}\circ\alpha=\alpha^\sigma\circ\mathrm{Frob}$ for $\alpha\in\mathcal O_{K_z}$, so Frobenius fixes or swaps $L_1,L_2$), with eigenvalue $\nu_pp$ by Proposition~\ref{prop:inertcris}(c); the Tate line is self-dual and $\nu_p=\pm1$, so the same eigenvalue appears on the dual side, which is the statement.
+\begin{proof}
+Let $\mathcal V$ be the rank-three connection on the $x$-line attached to $\mathcal D$, the Atkin--Lehner-invariant part of $\mathrm{Sym}^2$ of the relative $H^1_{\rm dR}$ of the universal elliptic curve, with the algebraic section $\omega^2$ for which $F$ is a period ($F(x(t))=(1-9t^2)f_0(t)^2$, $f_0$ the period of $\omega$). Its fibre $\mathcal V_z$ at the rational point $z$ is a $\Q$-vector space, identified with $\mathrm{Sym}^2H^1_{\rm dR}(E_{\tau_z})$ and, after $e_\varepsilon$, with the fibre of $e_\varepsilon\bigoplus_{\tau\in Z_z}V_\tau$ of Proposition~\ref{prop:inertcris}. Identify $\mathcal V$ with its dual by the Poincaré pairing $\langle\,,\rangle$. On a disc, the solutions of $\mathcal D$ are the functions $y_\xi=\langle\xi,\omega^2\rangle$ for horizontal sections $\xi$, and $\vec y_\xi=(\langle\xi,\omega^2\rangle,\langle\xi,\nabla_\theta\omega^2\rangle,\langle\xi,\nabla_\theta^2\omega^2\rangle)$. Hence
+\[
+\ell_z(\vec y_\xi(z))=2cz\,\langle\xi(z),\delta_z\rangle,\qquad \delta_z:=A\,\omega^2+B\,\nabla_\theta\omega^2\ \in\mathcal V_z ,
+\]
+a $\Q$-rational vector.
+
+\emph{Step 1: $\delta_z$ spans the Tate line.} Over $\overline\Q$ let $L_1=\mathrm{Fil}^1=\overline\Q\,\omega(\tau_z)$ and $L_2$ the other $K_z$-eigenline of $H^1_{\rm dR}(E_{\tau_z})$, and pick $\eta\in L_2$ with $\langle\omega,\eta\rangle=1$. Write $\nabla_\theta\omega=e\,\omega+k\,\eta$; $k\ne0$ by Kodaira--Spencer. Then $\nabla_\theta\omega^2=2e\,\omega^2+2k\,\omega\eta$ and
+\[
+\delta_z=(A+2Be)\,\omega^2+2Bk\,\omega\eta .
+\]
+Over $\mathbb C$, at a CM point the line $L_2$ is the antiholomorphic line $H^{0,1}$ \cite{Shi75}, so the $\omega^2$-coefficient of $\nabla_\theta\omega^2$ in the decomposition $L_1^2\oplus L_1L_2\oplus L_2^2$ is the Maass--Shimura derivative: $2e=\delta_2F/(F^2s)(\tau_z)=e_z$, the period of $\omega^2$ being $F$ and $\theta=\theta_q/(Fs)$. By Lemma~\ref{lem:ramrel}, $A+2Be=0$, so $\delta_z=2Bk\,\omega\eta\ne0$ lies in the Tate line $L_1L_2$. This is an algebraic statement about a $\Q$-rational de Rham vector, so $\delta_z$ spans the line $\Q_pv_z$ of $\mathcal V_z\otimes\Q_p$, for every $p$.
+
+\emph{Step 2: Frobenius.} By Dwork's theorem \cite{KatzDwork}, $\Phi$ is the Frobenius structure of the $F$-crystal $\mathcal V$: on horizontal sections over $D_z$, $\mathrm{Fr}(y_\xi)=y_{\Phi\xi}$, where $\Phi$ acts on the fibre at $z$ as Frobenius composed with transport from $z^p$ to $z$ inside $D_z$; via Berthelot--Ogus \cite{BO83} this is the crystalline Frobenius of $\mathcal V_z\otimes\Q_p$ (in the numerical check below it is $\Phi(z)M$). By Proposition~\ref{prop:inertcris}(c) it acts on $\Q_pv_z=\Q_p\delta_z$ by $\nu_pp$, whatever the reduction type. Since $\langle\Phi a,\Phi b\rangle=p^2\langle a,b\rangle$ and $\nu_p^2=1$,
+\[
+\langle\Phi\xi,\delta_z\rangle=p^2\langle\xi,\Phi^{-1}\delta_z\rangle=\frac{p^2}{\nu_pp}\langle\xi,\delta_z\rangle=\nu_pp\,\langle\xi,\delta_z\rangle .
+\]
+Multiplying by $2cz$ gives the statement. (The normalization $\Delta=\mathrm{diag}(1,p,p^2)$ of $\mathrm{Fr}$ is that of $\Phi$ on $\mathcal V$; the other convention, $p^2\Phi^{-1}$ on the dual, gives the same eigenvalue on the self-dual Tate line.)
 \end{proof}
 The lemma was checked directly: $\ell_z\Phi(z)M\equiv\nu_pp\,\ell_z\pmod{p^2}$, with $M$ the transport matrix from $z$ to $z^p$, at all $131$ pairs of Observation~\ref{obs:spdwork}.
 
-Let $y_F$ be the solution of $\mathcal Dy=2x$ on $D_z$ with $\mathrm{Fr}(y_F)=\lambda y_F$. It exists and is unique, because the eigenvalues of $\mathrm{Fr}$ on solutions of $\mathcal Dy=0$ over $D_z$ are Weil numbers of weight $2$ and $\lambda=\pm p^2$. Put
+Let $y_F$ be the solution of $\mathcal Dy=2x$ on $D_z$ with $\mathrm{Fr}^\dagger(y_F)=\lambda y_F$. It exists and is unique, because the eigenvalues of $\mathrm{Fr}$ on solutions of $\mathcal Dy=0$ over $D_z$ are Weil numbers of weight $2$ and $\lambda=\pm p^2$. Put
 \[
 \mathcal L^D_p(z):=\ell_z\bigl(\vec y_F(z)\bigr)=2cz\,((A+B\theta)y_F)(z).
 \]
 
 \begin{theorem}[(S$_p$) from Dwork's Frobenius]\label{thm:SpDwork}
-Let $z$ be one of the $13$ series and $p\ge7$ a good prime, ordinary or inert in $K_z$. Assume Observation~\ref{obs:W}. Then
+Let $z$ be one of the $13$ series and $p\ge7$ a good prime, ordinary or inert in $K_z$. Assume the inputs (I1)--(I3) listed after Theorem~\ref{thm:G3inert}. Then
 \[
 T_s\equiv-\eta_p\,\mathcal L^D_p(z)/p\pmod p .
 \]
@@ -1738,46 +1831,93 @@ T_s\equiv-\eta_p\,\mathcal L^D_p(z)/p\pmod p .
 \begin{proof}
 Let $Y_0$ be the solution of $\mathcal Dy=2x$ on $D_z$ with $\vec Y_0(z)=0$. Every solution is $Y_0+h$ with $\mathcal Dh=0$, and by Lemma~\ref{lem:tatefunc}
 \[
-\ell_z\bigl(\vec{\mathrm{Fr}(Y_0+h)}(z)\bigr)-\nu_pp\,\ell_z\bigl(\vec{(Y_0+h)}(z)\bigr)=\ell_z\bigl(\vec{\mathrm{Fr}(Y_0)}(z)\bigr)=:\mathsf c .
+\ell_z\bigl(\vec{\mathrm{Fr}^\dagger(Y_0+h)}(z)\bigr)-\nu_pp\,\ell_z\bigl(\vec{(Y_0+h)}(z)\bigr)=\ell_z\bigl(\vec{\mathrm{Fr}^\dagger(Y_0)}(z)\bigr)=:\mathsf c .
 \]
-Applied to $y_F$ this gives $(\lambda-\nu_pp)\,\mathcal L^D_p(z)=\mathsf c$, and $\mathsf c=\ell_z(\Phi(z)\vec Y_0(z^p))+\ell_z(w(z))$.
+Applied to $y_F$ this gives $(\lambda-\nu_pp)\,\mathcal L^D_p(z)=\mathsf c$, and $\mathsf c=\ell_z(\Phi(z)\vec Y_0(z^p))+\ell_z(w^\dagger(z))$.
 
 First term. In the local coordinate $t=x-z$, $Y_0=O(t^3)$ with Taylor coefficients whose denominators divide $n!$ and powers of $zP(z)$; since $v_p(z^p-z)\ge1$ and $p\ge5$, $\vec Y_0(z^p)$ has components of valuation $\ge3,2,1$. Let $M$ be the transport matrix of $\mathcal D$ from $z$ to $z^p$, so $\vec h(z^p)=M\vec h(z)$; it is a transport over a distance of valuation $\ge1$, so $M\equiv1\pmod p$. Lemma~\ref{lem:tatefunc} says $\ell_z\Phi(z)M=\nu_pp\,\ell_z$. The first two components of $M^{-1}\vec Y_0(z^p)$, the only ones $\ell_z$ sees, have valuation $\ge2$: the third component of $\vec Y_0(z^p)$ enters them only through entries of $M^{-1}-1$. So $\ell_z(\Phi(z)\vec Y_0(z^p))=\nu_pp\,\ell_z(M^{-1}\vec Y_0(z^p))\equiv0\pmod{p^3}$.
 
-Second term. By Observation~\ref{obs:W}, evaluating at $z$ (legitimate by (a)),
+Second term. By Proposition~\ref{prop:Wover}(c), evaluating at $z\in U_p$ (the value of an element of $A^\dagger$ at a $\Z_p$-point of $U_p$ reduces to the value of its reduction),
 \[
-\ell_z(w(z))\equiv p^2\Bigl(\chi\,T_s+\gamma_p\,(H(z^p)-1)\cdot2cz\,((A+B\theta)H)(z)\Bigr)\pmod{p^3},
+\ell_z(w^\dagger(z))\equiv\chi p^2\Bigl(T_s+\rho(z^p)\cdot2cz\,((A+B\theta)H)(z)\Bigr)\pmod{p^3},
 \]
-since $\theta(H(x^p))=p(\theta H)(x^p)$. The last factor vanishes modulo $p$: by $\Phi\equiv\vec H(1,0,0)$ and Lemma~\ref{lem:tatefunc}, $\ell_z(\vec H(z))\,(1,0,0)\equiv\ell_z\Phi(z)\equiv0\pmod p$. (At an inert prime this is also Lemma~\ref{lem:ssdouble}(b).) Hence $\mathsf c\equiv\chi p^2T_s\pmod{p^3}$.
+since $\theta(\rho(x^p))\equiv0\pmod p$, and $\rho(z^p)$ is defined because $P(z^p)\equiv P(z)\not\equiv0$. The last factor vanishes modulo $p$: by $\Phi\equiv\vec H(1,0,0)$ and Lemma~\ref{lem:tatefunc}, $\ell_z(\vec H(z))\,(1,0,0)\equiv\ell_z\Phi(z)\equiv0\pmod p$. (At an inert prime this is also Lemma~\ref{lem:ssdouble}(b).) Hence $\mathsf c\equiv\chi p^2T_s\pmod{p^3}$.
 
 Finally $\lambda-\nu_pp=\chi p^2(1-\eta_p/p)=\chi p(p-\eta_p)$, so $\mathcal L^D_p(z)=\chi\mathsf c/(p(p-\eta_p))\equiv pT_s/(p-\eta_p)\equiv-\eta_p\,pT_s\pmod{p^2}$.
 \end{proof}
 
+\begin{lemma}[$\mathcal L^D$ at an ordinary prime]\label{lem:LDord}
+Let $z$ be one of the $13$ series and $p\ge7$ a good prime split in $K_z$. Given input (I4), $\mathcal L^D_p(z)=\kappa\,\mathcal L(\tau_z)$.
+\end{lemma}
+\begin{proof}
+\emph{The eigen-solution is $F\mathcal F$.} Let $\mathcal F$ be the Coleman primitive of $g$ on $\mathcal W$ (Proposition~\ref{prop:Lnorm}(b)) and $Y=F\mathcal F$, a Coleman function of weight $0$. By Lemma~\ref{lem:ALfrob}, $\theta_qx=xFs$ with $(\theta_qx)|_2W_Q=\theta_qx$ and $s|W_Q=\varepsilon_Qs$, so $F|_2W_Q=\varepsilon_QF$; with Proposition~\ref{prop:Lnorm}(c), $Y$ is Atkin--Lehner invariant, so it is a Coleman function on the image $\mathcal W_x$ of $\mathcal W$ in the $x$-line, a connected wide open whose intersection with $U_p$ contains $D_z$ ($x$ is unramified at $\tau_z$ modulo $p$ by the setting, so $D_z$ is the image of the residue disc of $\tau_z$). By Bol's identity, $\mathcal DY=2x$ on every residue disc. By Proposition~\ref{prop:Lnorm}(b) and Lemma~\ref{lem:froblift}, $\varphi^*Y-\lambda Y$ is overconvergent for the canonical Frobenius $\varphi$. For two overconvergent Frobenius lifts $\varphi,\varphi'$, $\varphi'^*Y-\varphi^*Y=\sum_{n\ge1}\frac{(\varphi'-\varphi)^n}{n!}\varphi^*(\nabla^nY)$ is overconvergent, since $\nabla Y$ is \cite{Col96,Bes02}. So, with Dwork's lift $x\mapsto x^p$, $\vec{\mathrm{Fr}^\dagger(Y)}-\lambda\vec Y=\bigl(\Phi\vec Y(x^p)-\lambda\vec Y\bigr)+w^\dagger$ is overconvergent on $\mathcal W_x\cap U_p$. On each residue disc it is $\lambda$ times the vector of a solution of $\mathcal Dy=0$, so it is a global horizontal section there, and there are none (proof of Proposition~\ref{prop:Lnorm}(b)). Hence $\mathrm{Fr}^\dagger(Y)=\lambda Y$ on $D_z$, i.e.\ $Y=y_F$ there.
+
+\emph{The value.} Katz's $\theta$ is a derivation on $p$-adic modular forms, and on weight $0$ it is $\theta_q=Fs\,\theta$ by the chain rule. With Proposition~\ref{prop:Lnorm}(c),
+\[
+\mathcal L=\theta\mathcal F=\theta(Y/F)=s\bigl(\theta Y-Y\cdot\vartheta\bigr),\qquad\vartheta=\frac{\theta_qF}{F^2s},
+\]
+a $p$-adic modular function of weight $0$ on the ordinary locus. By Lemma~\ref{lem:split}, $\theta$ and the Maass--Shimura operator agree at the ordinary CM point $\tau_z$ \cite{Katz76}, so $\vartheta(\tau_z)$ is the algebraic number $\delta_2F/(F^2s)(\tau_z)=e_z$, which is $-A/B$ by Lemma~\ref{lem:ramrel}. Hence
+\[
+\kappa\,\mathcal L(\tau_z)=\frac{2cBz}{s(\tau_z)}\,s(\tau_z)\Bigl(\theta y_F+\frac AB\,y_F\Bigr)(z)=2cz\,((A+B\theta)y_F)(z)=\mathcal L^D_p(z).\qedhere
+\]
+\end{proof}
+
 \begin{proposition}[$\mathcal L^D$ is the crystalline period]\label{prop:LD}
-There is $k_z\in\Q^\times$, independent of $p$, with $\mathcal L^\natural_p(z)=k_z\,\mathcal L^D_p(z)$ at every good prime. Consequently (S$_p$) holds at every good prime with $p\nmid\mathrm{num}(k_z-1)$ at which Observation~\ref{obs:W} holds, and at all of them if $k_z=1$.
+Let $z$ be one of the eight series with rational $W_z$. Given the inputs (I1)--(I4), $\mathcal L^\natural_p(z)=\mathcal L^D_p(z)$ at every good prime $p\ge7$, ordinary or inert in $K_z$.
 \end{proposition}
 \begin{proof}
-Over $D_z$, the vector $\vec y_F(z)$, read through the identification of solutions of $\mathcal D$ with periods of $\omega^2$, is the component at $\tau_z$ of the $\mu$-eigen lift $\tilde g$ of Proposition~\ref{prop:inertcris}(b), computed with the Frobenius lift $x\mapsto x^p$: the eigen-lift is unique and does not depend on the Frobenius lift used to compute it (the class argument at the end of the proof of Lemma~\ref{lem:froblift}). The Hodge lift has Tate coordinate $0$ (Lemma~\ref{lem:hodgelift}). By the proof of Lemma~\ref{lem:tatefunc}, $\ell_z$ is pairing with an algebraic vector spanning the Tate line, so $\mathcal L^D_p(z)$ and $\mathcal L^\natural_p(z)$ are the Tate coordinate of the same vector in two algebraic, $p$-independent normalizations ($\delta_z$ on one side; $v_z^{\rm dR}/\sqrt{D_zP(z)}$, $[g]$, $\rho_z$ on the other). Their ratio $k_z$ is an algebraic number, and it lies in $\Q_p$ for every good $p$ because both sides do; so $k_z\in\Q^\times$. If $p\nmid\mathrm{num}(k_z-1)$ then $\mathcal L^\natural_p(z)-\mathcal L^D_p(z)=(k_z-1)\mathcal L^D_p(z)\equiv0\pmod{p^2}$, since $\mathcal L^D_p(z)\equiv0\pmod p$ by Theorem~\ref{thm:SpDwork}; combine with that theorem.
+\emph{(i) The eigen-lift on the $x$-line.} Descend the realization of $M_z$ along $x$ by $e_\varepsilon$: the subobject $e_\varepsilon\bigoplus_{\tau\in Z_z}V_\tau$ becomes the fibre $\mathcal V_z$, and the quotient line, spanned by $[g]$, becomes the class of the extension $\mathcal Dy=2x\cdot e$ (Bol's identity matches $e$ with $[g]$: $y_{\rm an}/F=\sum g_nn^{-3}q^n$). Compute rigid cohomology of the pair with the Frobenius lift $x\mapsto x^p$ on $U_p$, with coefficients in $\mathcal V$ (identified with its dual as in Lemma~\ref{lem:tatefunc}). As $x\mapsto x^p$ does not fix $z$, use the Teichmüller point $\tilde z\in D_z$, which it fixes, and identify $\mathcal V_{\tilde z}$ with $\mathcal V_z$ by transport inside $D_z$; this is the comparison of the rigid realization of the pair with its de Rham realization at $z$. Classes are pairs $(\beta,a)$ with $\beta$ an overconvergent $\mathcal V$-valued $1$-form and $a\in\mathcal V_{\tilde z}$, modulo $(\nabla\sigma,\sigma(\tilde z))$. Let $\beta_g$ represent the class of the extension, and let $\xi_F$ be the local primitive on $D_z$ ($\nabla\xi_F=\beta_g$) whose period is $y_F$. Exactly as in the proof of Lemma~\ref{lem:froblift}, with $G$ the overconvergent section corresponding to $w^\dagger$ ($\Phi^*\beta_g=\lambda\beta_g+\nabla G$),
+\[
+\Phi(\beta_g,\xi_F(\tilde z))\equiv(\lambda\beta_g,(\Phi^*\xi_F-G)(\tilde z))=\lambda(\beta_g,\xi_F(\tilde z)),
+\]
+the last step being $\mathrm{Fr}^\dagger(y_F)=\lambda y_F$. The $\lambda$-eigen lift is unique (weights, as there), so $(\beta_g,\xi_F(\tilde z))$ is the descended $\tilde g$ of Proposition~\ref{prop:inertcris}(b). Its component at $z$ is $\xi_F(z)$, and its Tate coordinate is read off by pairing with $\delta_z$: the pairing kills $L_1^2\oplus L_2^2$ and is nonzero on $L_1L_2$. So $\mathcal L^D_p(z)=2cz\langle\xi_F(z),\delta_z\rangle$ is the Tate coordinate of $\tilde g$, in the normalization given by the $\Q$-rational vector $\delta_z$ and the generator $e$.
+
+\emph{(ii) $\mathcal L^\natural_p(z)=k_z\mathcal L^D_p(z)$ with $k_z\in\Q^\times$ independent of $p$.} $\mathcal L^\natural_p(z)$ is $\rho_z^{-1}$ times the Tate coordinate of the same $\tilde g$ in the normalization given by the $\Q$-rational vectors $v_z^{\rm dR}/\sqrt{D_zP(z)}$ and $[g]=a\sqrt{-3}\,v_u^{\rm dR}(-2)$ (proof of Theorem~\ref{thm:Afromcomp}). Both $\delta_z$ and $v_z^{\rm dR}/\sqrt{D_zP(z)}$ span the Tate line in the $\Q$-vector space $\mathcal V_z$, and $e$ and $[g]$ differ by a rational factor. So the ratio is a rational number $k_z\ne0$ built from de Rham data and $\rho_z$, none of which depends on $p$.
+
+\emph{(iii) $k_z=1$.} Take a good prime $p_0\ge7$ split in $K_z$ with $T_s\not\equiv0\pmod{p_0}$; one exists for each of the $13$ series (Observation~\ref{obs:spgaps}(c)). By Theorem~\ref{thm:SpDwork}, $\mathcal L^D_{p_0}(z)\equiv-\eta_{p_0}p_0T_s\not\equiv0\pmod{p_0^2}$, so $\mathcal L^D_{p_0}(z)\ne0$. By Lemma~\ref{lem:LDord} and Proposition~\ref{prop:inertcris}(b), $\mathcal L^D_{p_0}(z)=\kappa\mathcal L(\tau_z)=\mathcal L^\natural_{p_0}(z)$. With (ii), $(k_z-1)\mathcal L^D_{p_0}(z)=0$, so $k_z=1$.
 \end{proof}
-\emph{On $k_z=1$.} At an ordinary prime, Lemma~\ref{lem:split} and Katz's theorem that the $p$-adic $E_2$ at an ordinary CM point takes its algebraic CM value \cite{Katz76} identify $\theta F/F$ at $\tau_z$ with $-A/B$, so $(A+B\theta)y_F=B(\theta y_F-y_F\,\theta F/F)$ there, which is $B\,F\,\theta(y_F/F)$; with the dictionary of Proposition~\ref{prop:Lnorm} this should be $\kappa\mathcal L(\tau_z)/(2cz)$, giving $k_z=1$. The constant in that dictionary ($r_0$ in the proof of Theorem~\ref{thm:Afromcomp}) has not been matched, so we do not claim $k_z=1$ as proved. Numerically $\mathcal L^D_p(z)\equiv\log_pW_z\pmod{p^2}$ at all $131$ pairs, ordinary and inert (Observation~\ref{obs:spdwork}), which under (B) and Proposition~\ref{prop:inertcris}(d) is $k_z\equiv1\pmod p$ wherever $\log_pW_z\not\equiv0\pmod{p^2}$.
+For the five series with quadratic $W_z$ the same three steps apply with the twisted normalization after Proposition~\ref{prop:Bsupport}; we have not written them out.
+
+\begin{corollary}[(S$_p$) at every good prime]\label{cor:Sp}
+For the eight series with rational $W_z$ and every good prime $p\ge7$, ordinary or inert, (S$_p$) holds, given the inputs (I1)--(I4).
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:SpDwork} and Proposition~\ref{prop:LD}.
+\end{proof}
 
 \begin{theorem}[(G3) at inert primes]\label{thm:G3inert}
-Let $z$ be one of the eight series with rational $W_z$ and $p\ge7$ inert in $K_z$, as in the setting. Assume (B) and Observation~\ref{obs:W}, and $p\nmid\mathrm{num}(k_z-1)$ (automatic if $k_z=1$). Then $T_s\equiv T_0\pmod p$, i.e.\ (G3) holds at $(z,p)$.
+Let $z$ be one of the eight series with rational $W_z$ and $p\ge7$ inert in $K_z$, as in the setting. Assume (B) and the inputs (I1)--(I4) below. Then $T_s\equiv T_0\pmod p$, i.e.\ (G3) holds at $(z,p)$.
 \end{theorem}
 \begin{proof}
-By Proposition~\ref{prop:LD}, (S$_p$) holds. By Proposition~\ref{prop:inertcris}(c),(d), $\eta_p=1$ and $\mathcal L^\natural_p(z)=\log_pW_z=-pT_0$. Substitute into (S$_p$).
+By Corollary~\ref{cor:Sp}, (S$_p$) holds. By Proposition~\ref{prop:inertcris}(c),(d), $\eta_p=1$ and $\mathcal L^\natural_p(z)=\log_pW_z=-pT_0$. Substitute into (S$_p$).
 \end{proof}
 For the five series with quadratic $W_z$ the same argument gives $T_s\equiv\eta_pT_0$, with $T_0=-r_zb_p(W_z)/p$.
 
-\emph{What is still open.} The series side of the inert case is now reduced to statements that do not mention the reduction type: (1) Observation~\ref{obs:W}(b) beyond degree $p$, a congruence between explicit power series with rational coefficients, and (a) for $w$; (2) a written-out proof of Lemma~\ref{lem:tatefunc}; (3) $k_z=1$, i.e.\ matching one normalizing constant at a single ordinary prime. Earlier versions of this note listed two routes, Dwork's Frobenius and supersingular CM theory (\cite{Kob13}, \cite{AI19}); the first is the one taken here. Observation~\ref{obs:W}(b) looks provable along the lines of Proposition~\ref{prop:defect} and Theorem~\ref{thm:alldigits}, which control the homogeneous part of $\Phi$ modulo $p^3$; the extra ingredient is the inhomogeneous solution $\hat s_n$ across the multiples of $p$, and the unexplained constant $\gamma_p$.
+\emph{Inputs.} The three gaps of the earlier version are closed: the power-series congruence holds in all degrees (Propositions~\ref{prop:Wexact} and~\ref{prop:Wover}), Lemma~\ref{lem:tatefunc} has a direct proof, and the normalizing constant is $1$ (Proposition~\ref{prop:LD}). The constant $\gamma_p$ of Observation~\ref{obs:W} is no longer used. Besides (B) and results proved in this note, Theorem~\ref{thm:G3inert} uses only the following.
+\begin{itemize}
+\item[(I1)] Dwork's theorem: $\Phi$ is overconvergent on $U_p$ and is the Frobenius of the $F$-crystal $\mathcal V$, compatibly with the Poincaré pairing and, at $z$, with the Berthelot--Ogus comparison \cite{KatzDwork,BO83}.
+\item[(I2)] The extension $\mathcal Dy=2x\cdot e$ has a Frobenius structure with quotient eigenvalue $\lambda$ that is overconvergent on $U_p$ and analytic on the disc of $0$. The obstruction is $\Phi^*[\beta_g]-\lambda[\beta_g]$ in log-rigid cohomology of $(U_p,0)$ with coefficients in $\mathcal V$, and $[\beta_g]$ is the image of $e_\varepsilon[g]$ under restriction and descent along $x$, where $F[g]=\mu[g]$ (Proposition~\ref{prop:asd}). What we have not written out is the compatibility of the Frobenius of \cite{ALS25} with this rigid cohomology, and the log structure at the cusps.
+\item[(I3)] The $13$ classical identities $\sum(A+Bn)v_nz^n\in\overline\Q\cdot\frac1\pi$, of the kind proved in \cite{CTYZ}; we have not checked that each is in print. With the theorems of Masser \cite{Mas75}, Chudnovsky \cite{Chu84} and Shimura \cite{Shi75} they give Lemma~\ref{lem:ramrel}, which is also checked to $42$ digits.
+\item[(I4)] Coleman integration: independence of the Frobenius lift and uniqueness of Frobenius-equivariant primitives \cite{Col96,Bes02}, used in Lemma~\ref{lem:LDord} and Proposition~\ref{prop:LD}(i), and the identification of the descended rigid realization of the pair with the $e_\varepsilon$-part of that of $M_z$, as in Lemma~\ref{lem:froblift}.
+\end{itemize}
+These are general facts, except (I3), which is one classical identity per series. The ordinary-prime input of Proposition~\ref{prop:LD}(iii), a prime with $T_s\not\equiv0$, is a finite computation (Observation~\ref{obs:spgaps}(c)). Earlier versions of this note listed two routes, Dwork's Frobenius and supersingular CM theory (\cite{Kob13}, \cite{AI19}); the first is the one taken here.
 
 \begin{observation}[the Dwork route numerically]\label{obs:spdwork}
-\emph{Method} (\texttt{scripts/g3\_sp\_dwork.py}, output in \texttt{data/anomalous/g3\_sp\_dwork.json}; pure Python, exact rational arithmetic, no input from (G1) or from the finite-sum identities). For each prime $7\le p\le47$ it computes $\Phi$ and $w$ as power series, checks Observation~\ref{obs:W}(b) in all three rows to the degree where both sides stabilize modulo $p^3$, and that it fails with $-\lambda$; then for each of the $13$ series with $p$ good it evaluates $\Phi$ and $w$ at $z$, transports $Y_0$ and a basis of $\mathcal D y=0$ from $z$ to $z^p$ by Taylor series, finds $\nu$ from $\ell_z\Phi(z)M\equiv\nu p\,\ell_z$, and computes $\mathcal L^D_p(z)=\mathsf c/(\lambda-\nu p)\bmod p^2$.
+\emph{Method} (\texttt{scripts/g3\_sp\_dwork.py}, output in \texttt{data/anomalous/g3\_sp\_dwork.json}; pure Python, exact rational arithmetic, no input from (G1) or from the finite-sum identities). For each prime $7\le p\le47$ it computes $\Phi$ and $w$ as power series, checks Observation~\ref{obs:W} in all three rows to the degree where both sides stabilize modulo $p^3$, and that it fails with $-\lambda$; then for each of the $13$ series with $p$ good it evaluates $\Phi$ and $w$ at $z$, transports $Y_0$ and a basis of $\mathcal D y=0$ from $z$ to $z^p$ by Taylor series, finds $\nu$ from $\ell_z\Phi(z)M\equiv\nu p\,\ell_z$, and computes $\mathcal L^D_p(z)=\mathsf c/(\lambda-\nu p)\bmod p^2$.
 \begin{itemize}
-\item[(a)] Observation~\ref{obs:W}(b) holds at all $12$ primes, and fails at all of them with $-\lambda$; $\Phi\bmod p^3$ is a polynomial of degree $\le p+\frac{p-1}2$, and $\Phi\equiv\vec H(1,0,0)\pmod p$.
+\item[(a)] Observation~\ref{obs:W} holds at all $12$ primes, and fails at all of them with $-\lambda$; $\Phi\bmod p^3$ is a polynomial of degree $\le p+\frac{p-1}2$, and $\Phi\equiv\vec H(1,0,0)\pmod p$.
 \item[(b)] Lemma~\ref{lem:tatefunc} holds modulo $p^2$, with $\nu_p=\chi_{D_z}(p)(\frac{P(z)}p)$, at all 131 pairs, 62 of them inert.
 \item[(c)] $\mathcal L^D_p(z)\equiv-\eta_p\,pT_s\pmod{p^2}$ at all 131 pairs: Theorem~\ref{thm:SpDwork}, tested.
 \item[(d)] $\mathcal L^D_p(z)\equiv\log_pW_z\pmod{p^2}$ (resp.\ $r_zb_p(W_z)$) at all 131 pairs. This is computed from Dwork's Frobenius alone and is independent of the finite sum $T_s$.
+\end{itemize}
+\end{observation}
+
+\begin{observation}[the three steps numerically]\label{obs:spgaps}
+\emph{Method} (\texttt{scripts/g3\_sp\_gaps.py}, output in \texttt{data/anomalous/g3\_sp\_gaps.json}; exact rational arithmetic for (a), mpmath at $45$ digits for (b), about $75$ seconds).
+\begin{itemize}
+\item[(a)] Proposition~\ref{prop:Wexact}: $h$ is $p$-integral and $w\equiv\chi p^2\vec{(Fh)}\pmod{p^3}$ in all three rows, to $x$-degree $\frac{p(p+1)}2+3p$, at $p=7,11,13$.
+\item[(b)] Lemma~\ref{lem:ramrel}: $|A+Be_z|<10^{-42}$ at all $13$ points, with $F$, $\theta F$, $F_1$ summed from their series for $|z|<\frac1{40}$ and continued along the negative axis by the differential equation for $z=-\frac1{12}$; $|F(z)|>\frac12$ at all of them.
+\item[(c)] For each of the $13$ series there is an ordinary prime $p\le47$ with $T_s\not\equiv0\pmod p$ (at least two for each; e.g.\ $p=7$ for $\frac1{54}$, $11$ for $\frac1{100}$ and $\frac1{324}$, $13$ for $-\frac1{12}$, $31$ for $-\frac1{1123596}$).
 \end{itemize}
 \end{observation}
 
@@ -1997,7 +2137,7 @@ In every row the rest of the chain is proved: Propositions~\ref{prop:asdfam}, \r
 \item[(ii)] (Closed.) The former Hypothesis~(ALS$_\varepsilon$), the sign-part version of \cite[Prop.~4.3]{ALS25}, is now Proposition~\ref{prop:ALSeps}.
 \item[(iii)] The series with $\eta_p=-1$ at some ordinary $p$ ($-1/45$, $-1/396$, $1/900$, $1/10404$, $-1/1123596$). The prediction $C\equiv\eta_pT_0$ of Theorem~\ref{thm:G3all} now holds numerically, with the quadratic $W_z$ of Observation~\ref{obs:G1zhigh}(b). Lemma~\ref{lem:tatechar} explains the twist: there $E_z$ is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$, and the proof of Theorem~\ref{thm:Afromcomp} goes through with $\rho_z\in\Q(\sqrt m)$. What is open is (C), (B) in its twisted form, and an explanation of the exponent of the fundamental unit, which no local datum away from $p$ determines.
 \item[(iv)] (Closed except for (G1$_z$).) The other five families: the two-term congruence is Proposition~\ref{prop:asdfam}, with the sign $\chi_c(p)$ from Lemma~\ref{lem:eigfam}, the elliptic pole of L5 handled on $X_1(5)$, and no cuspidal piece for L9 on $X_0(9)$ (Lemma~\ref{lem:signfam}). The Green-form lemma and Lemma~\ref{lem:AJ} hold (Lemma~\ref{lem:greenfam}), and Theorem~\ref{thm:G3fam} reduces (G3) to (G1$_z$) as for $(10,3,9)$. Open: (G1$_z$) in each family, i.e.\ (C) and (B) (the results of Propositions~\ref{prop:Cholds} and~\ref{prop:Bsupport} have not been checked for these curves); for 6A and L5 the element $W_z$ cannot be read off at the real place and must come from (B). L5 at $p=5$, where the poles meet the cusps, is closed: there the congruence is the identity $g|U_5=5g$ (Proposition~\ref{prop:L5five}), and $5$ is excluded from the rest of the chain for all four L5 series, because $5$ is inert in $K_z$ and divides $P(z)$.
-\item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument. Numerically the congruence of Theorem~\ref{thm:G3all} holds there too, with $\eta_p=\chi_{-3P(z)D_z}(p)$, the value at $\mathrm{Frob}_p$ of the character of Lemma~\ref{lem:tatechar} (Observation~\ref{obs:tatechar}(d), $4336$ pairs). The Galois and crystalline side of the chain holds there unchanged, sign included (Proposition~\ref{prop:inertcris}), and (G3) follows from (B) and the statement (S$_p$) (Theorem~\ref{thm:G3inert}): the finite sum $T_s$ is the Tate coordinate of the Frobenius-eigen lift of $[g]$, divided by $-\eta_pp$. At ordinary primes (S$_p$) is Theorem~\ref{thm:wronskian}(c) with Proposition~\ref{prop:fident}. At every good prime, ordinary or inert, it now follows from Dwork's Frobenius $x\mapsto x^p$ (Theorem~\ref{thm:SpDwork}, Proposition~\ref{prop:LD}), given three things that are not yet proved: the power-series congruence of Observation~\ref{obs:W} beyond degree $p$ (checked for $p\le47$), a written-out proof of Lemma~\ref{lem:tatefunc}, and the value $k_z=1$ of one normalizing constant. Observation~\ref{obs:inert} checks (S$_p$) and (G3) at the $4336$ inert pairs with $p<5000$.
+\item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument. Numerically the congruence of Theorem~\ref{thm:G3all} holds there too, with $\eta_p=\chi_{-3P(z)D_z}(p)$, the value at $\mathrm{Frob}_p$ of the character of Lemma~\ref{lem:tatechar} (Observation~\ref{obs:tatechar}(d), $4336$ pairs). The Galois and crystalline side of the chain holds there unchanged, sign included (Proposition~\ref{prop:inertcris}), and (G3) follows from (B) and the statement (S$_p$) (Theorem~\ref{thm:G3inert}): the finite sum $T_s$ is the Tate coordinate of the Frobenius-eigen lift of $[g]$, divided by $-\eta_pp$. At ordinary primes (S$_p$) is Theorem~\ref{thm:wronskian}(c) with Proposition~\ref{prop:fident}. At every good prime, ordinary or inert, it now follows from Dwork's Frobenius $x\mapsto x^p$ (Theorem~\ref{thm:SpDwork}, Proposition~\ref{prop:LD}, Corollary~\ref{cor:Sp}), with the normalizing constant equal to $1$, given the general inputs (I1), (I2), (I4) from rigid cohomology and Coleman integration and the classical $1/\pi$ identities (I3) listed after Theorem~\ref{thm:G3inert}. Observation~\ref{obs:inert} checks (S$_p$) and (G3) at the $4336$ inert pairs with $p<5000$.
 \end{itemize}
 
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
@@ -2092,6 +2232,11 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Zag} D.~Zagier, Integral solutions of Ap\'ery-like recurrence equations, in: \emph{Groups and Symmetries}, CRM Proc. Lecture Notes \textbf{47}, Amer. Math. Soc., Providence, 2009, 349--366.
 \bibitem{Zud} W.~Zudilin, Ramanujan-type supercongruences, \emph{J. Number Theory} \textbf{129} (2009), 1848--1857.
 \bibitem{Bes00} A.~Besser, Syntomic regulators and $p$-adic integration I: rigid syntomic regulators, \emph{Israel J. Math.} \textbf{120} (2000), 291--334.
+\bibitem{Bes02} A.~Besser, Coleman integration using the Tannakian formalism, \emph{Math. Ann.} \textbf{322} (2002), 19--48.
+\bibitem{BO83} P.~Berthelot and A.~Ogus, $F$-isocrystals and de Rham cohomology~I, \emph{Invent. Math.} \textbf{72} (1983), 159--199.
+\bibitem{Chu84} G.~V.~Chudnovsky, \emph{Contributions to the Theory of Transcendental Numbers}, Math. Surveys Monogr. \textbf{19}, Amer. Math. Soc., Providence, RI, 1984.
+\bibitem{Mas75} D.~Masser, \emph{Elliptic Functions and Transcendence}, Lecture Notes in Math. \textbf{437}, Springer, Berlin, 1975.
+\bibitem{Shi75} G.~Shimura, On some arithmetic properties of modular forms of one and several variables, \emph{Ann. of Math. (2)} \textbf{102} (1975), 491--515.
 \bibitem{KM85} N.~M.~Katz and B.~Mazur, \emph{Arithmetic Moduli of Elliptic Curves}, Ann. of Math. Stud. \textbf{108}, Princeton Univ. Press, 1985.
 \bibitem{StB85} J.~Stienstra and F.~Beukers, On the Picard--Fuchs equation and the formal Brauer group of certain elliptic $K3$-surfaces, \emph{Math. Ann.} \textbf{271} (1985), 269--304.
 \bibitem{Kob13} S.~Kobayashi, The $p$-adic Gross--Zagier formula for elliptic curves at supersingular primes, \emph{Invent. Math.} \textbf{191} (2013), 527--629.
