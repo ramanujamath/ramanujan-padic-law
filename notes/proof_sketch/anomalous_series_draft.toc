@@ -20,7 +20,7 @@
 \contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{18}{section*.7}%
 \contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{21}{section*.8}%
 \contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{22}{section*.9}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{28}{section*.10}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{28}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{30}{section*.11}%
-\contentsline {section}{\tocsection {}{}{References}}{30}{section*.12}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{29}{section*.10}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{29}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{31}{section*.11}%
+\contentsline {section}{\tocsection {}{}{References}}{31}{section*.12}%

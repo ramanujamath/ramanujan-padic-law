@@ -138,3 +138,14 @@ H(t_z) == 0 at every supersingular p. Excluded: (1/100,67), (-1/108,23) with v_p
 38 exact-fit series, 1068 (z,p) pairs, p < 300, 0 failures.  Includes 6A and L5, where the archimedean argument fails
 (cusp obstruction) and Lemma AJ has no analogue: mod p the depleted Eichler integral does not see the AJ image.
 (Plausible reason, unchecked: the cusp part enters C only through p * (Coleman integral) via the factor 1 - 1/p.)
+
+### Theorem thm:wronskian (proved): the Eichler-integral value is the truncated companion, mod p, all six families
+Inputs: Bol (theta_q^3(y/F) = h * D y, theta_q x = x F sqrt P), integrality of q(x), Lucas congruences for C(2n,n) and
+Zagier's sporadic u_n (Malik-Straub 2016) => F == H(x) F(x^p).
+Key lemma: s_k == 0 for (p+1)/2 <= k <= p-1 (both recurrence coefficients vanish at n=(p+1)/2, (p+3)/2), so
+D(2 s_p) == 2x mod p exactly; then theta_q^3(Psi^flat - 2s_p/F) == -sum_{p|n} g_n q^n => Obs depleted (proved).
+=> f/sqrtP == 2 W(H,s_p)/H, Q_p = 2(H theta s_p - s_p theta H) (checked p=13,31,61,97), and with (A+B theta)H(z) == 0:
+   C == 4cz sum_{k<p} (A+Bk) s_k z^k  (mod p).
+With Obs closed(2): chi(p) X_p == eps_p C.  Step (P2) is a theorem mod p.
+NOT a proof of G3: G3 = (this common value) == Fermat quotient of W, i.e. still the p-adic GZ step (P3)-(P4)
+(for (10,3,9): v_p(log_p Y) >= 2).  Both sides of G3 are now explicit finite objects.

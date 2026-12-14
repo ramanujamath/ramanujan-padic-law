@@ -311,6 +311,11 @@ Conventions for the manuscript:
 - C^2 == r_p^2 (Conjecture-A datum) at 1068 pairs, 38 exact-fit series of 6A, (10,3,9), L5, L8, (17,6,72), L9, p < 300.
   Holds for 6A/L5 despite the cusp obstruction: the AJ-vanishing lemma is not needed mod p.
 
+### B-agent (2026-12-14): Theorem thm:wronskian — (P2) proved mod p for all six C-families
+- Psi^flat == 2 s_p/F + nu(x^p) (Obs depleted) is now proved: s_k == 0 for (p+1)/2 <= k < p gives D(2s_p) == 2x mod p.
+- Q_p = 2 W(H, s_p); C == 4cz sum (A+Bk) s_k z^k mod p. Uses Lucas (Malik-Straub 2016) and Bol.
+- G3 itself still needs the p-adic GZ step (P3)-(P4); the reduction (P0)-(P2) is now unconditional mod p except Obs rho.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.

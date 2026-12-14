@@ -703,7 +703,7 @@ We describe the route to a proof of (G3), for the C-families with real $k$ first
 \[
 \chi(p)X_p\equiv\frac{4c\,\varepsilon_pBz}{\sqrt{P(z)}}\,\bigl(\theta^{-2}(xh)\bigr)^\flat(\tau_z)\pmod p .
 \]
-Open in detail, but each ingredient is standard: Katz's $p$-adic Maass--Shimura operator at CM points, and Coleman's $\theta^{-1}$ on depleted forms.
+Open in detail, but each ingredient is standard: Katz's $p$-adic Maass--Shimura operator at CM points, and Coleman's $\theta^{-1}$ on depleted forms. \emph{Modulo $p$ this step is now proved}, for all six families: Theorem~\ref{thm:wronskian}.
 
 \item[(P3)] \emph{A Bertolini--Darmon--Prasanna formula.} For a cusp form $f$ of weight $k$, Bertolini, Darmon and Prasanna express the $p$-adic Abel--Jacobi image of a generalized Heegner cycle through $\theta^{1-k}f^\flat$ evaluated at CM points \cite[\S3]{BDP}. Our $(\theta^{-2}(xh))^\flat(\tau_z)$ is the analogue with $f$ replaced by the meromorphic $g$, whose principal parts sit at the CM points $\tau_{\rm pole}$. The expected statement is that it equals the $p$-adic Abel--Jacobi (syntomic) regulator of a cycle $\Delta_{z,{\rm pole}}$ on the Kuga--Sato threefold, supported on the CM fibres over $\tau_z$ and $\tau_{\rm pole}$. This is the $p$-adic counterpart of the Gross--Kohnen--Zagier interpretation of $G_2(\tau_z,\tau_{\rm pole})$ as the archimedean height of Heegner cycles. Hassan \cite{Has25} and Darmon--Vonk \cite{DV25} construct $p$-adic higher Green functions of this kind in the $p$-adic upper half-plane (Cerednik--Drinfeld) setting. The ordinary-CM version needed here is open.
 
@@ -976,6 +976,35 @@ We checked (i) for $6$A, $(10,3,9)$, L5, L8, $(17,6,72)$ and L9 at every prime $
 
 Two consequences. First, Observation~\ref{obs:xsweep}(ii) is the mod-$p$ content of the chain (P0)--(P2) together with Conjecture~\ref{conj:P3}, and it now holds uniformly across the six families. Second, it holds for $6$A and L5. For these families the archimedean argument fails, because of the cusp-form obstruction from $6.4.a.a$ (resp.\ the level-$5$ form), and Lemma~\ref{lem:AJ} has no analogue. So modulo $p$ the depleted Eichler integral does not see the Abel--Jacobi image of the Heegner cycle. A plausible reason is that the cusp-form part of the $p$-adic height enters $C$ only through $p\cdot(\text{its Coleman integral})$, because of the factor $1-p^{-1}$ in the unfolding. This would make Lemma~\ref{lem:AJ} unnecessary for the mod-$p$ statement, but it has not been checked. Part (i) says that $C$ modulo $p$ is the value at $z$ of an explicit rational function, polynomial of degree $\le p-2$ over the Hasse invariant. This is the form in which Observation~\ref{obs:closed} expresses the anomaly: a truncated companion sum. So (i) and (ii) together restate (G3) modulo $p$ as an identity between two finite objects at $z$.
 
+\begin{theorem}[the Eichler-integral value is the truncated companion]\label{thm:wronskian}
+Let $(a,b,c)$ be one of the six C-families $6$A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, and let $p\ge5$ be a prime with $p\nmid c$. Let $s_p(x)=\sum_{k<p}s_kx^k$ be the truncated companion of Observation~\ref{obs:closed}, $H(x)=\sum_{k<p}v_kx^k$, $\theta=x\,d/dx$, and $f=\theta_q\Psi^\flat=\sum_{p\nmid n}g_nn^{-2}q^n$. Then, as power series in $x$ modulo $p$:
+\begin{enumerate}
+\item[(a)] $\Psi^\flat(q(x))\equiv 2s_p(x)/F(x)+\nu_p(x^p)$ for some $\nu_p\in\F_p[[y]]$. This is Observation~\ref{obs:depleted}.
+\item[(b)] $f(q(x))/\sqrt{P(x)}\equiv 2\,\bigl(H\,\theta s_p-s_p\,\theta H\bigr)/H$. That is, the polynomial $Q_p$ of Observation~\ref{obs:xsweep}(i) is twice the Wronskian of $H$ and $s_p$, and $\deg Q_p\le p-2$.
+\item[(c)] Let $z\in\Z_{(p)}$ with $H(z)\not\equiv0$ and $\sum_{k<p}(A+Bk)v_kz^k\equiv0\pmod p$. Let $C$ be the value at $z$ of the mod-$p$ function $2cBz\,f/\sqrt P$, i.e.\ the reduction of $2cBz\,f(\tau_z)/\sqrt{P(z)}$ at an ordinary CM point $\tau_z$. Then
+\[
+C\equiv4cz\sum_{k<p}(A+Bk)\,s_kz^k\pmod p .
+\]
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\emph{Inputs.} (i) The operator $\mathcal D=\theta^3-2x(2\theta+1)(a\theta^2+a\theta+b)+4cx^2(\theta+1)(2\theta+1)(2\theta+3)$ of the recurrence for $v_n$ has leading term $P(x)\theta^3$. Its solutions are $F\cdot\{1,\log q,\log^2q\}$: it is the symmetric square of the Picard--Fuchs operator of the weight-one form $f_0$, since $F=(1-ct^2)f_0^2$. For such an operator Bol's identity reads $\theta_q^3(y/F)=\mathcal Dy\big/\bigl(PF(\theta_x\log q)^3\bigr)$. Moreover $\theta_qx=xF\sqrt P$ (checked to $q^{53}$ for all six families), so $\theta_q^3(y/F)=h\,\mathcal Dy$ with $h=F\theta_qx/x$ and $g=2xh$. (ii) $x(q)\in\Z[[q]]$ with $x=q+O(q^2)$, so $q(x)\in\Z[[x]]$, and $F,h$ have $p$-integral expansions. (iii) Lucas congruences $v_{mp+k}\equiv v_mv_k\pmod p$: these hold for $\binom{2n}n$ by Lucas and for Zagier's six sporadic sequences $u_n$ by Malik--Straub \cite{MalS16}. Hence $F(x)\equiv H(x)F(x^p)\pmod p$.
+
+\emph{(a).} The recurrence defining $s_k$ makes $[x^n]\mathcal Ds_p=0$ for $2\le n\le p-1$ and $[x^1]\mathcal Ds_p=s_1=1$. The truncation affects only degrees $p$ and $p+1$. With $m=n-1$, at $n=p$ the coefficient is $2b\,s_{p-1}-12c\,s_{p-2}$, and at $n=p+1$ it is $0$. Now $s_k\equiv0$ for $\frac{p+1}2\le k\le p-1$. At $n=\frac{p+1}2$ both recurrence coefficients vanish, since $2n-1=p$ and $4m^2-1=p(p-2)$. At $n=\frac{p+3}2$ the coefficient $4m^2-1=p(p+2)$ vanishes and $s_{n-1}=0$. The two consecutive zeros then propagate, since $n^3$ is invertible for $n<p$. Hence $\mathcal D(2s_p)\equiv2x\pmod p$, and by (i)
+\[
+\theta_q^3\bigl(\Psi^\flat-2s_p/F\bigr)\equiv g^\flat-g=-\sum_{p\mid n}g_nq^n\pmod p .
+\]
+All three series are $p$-integral in $q$, by (ii). So the coefficients of $\phi=\Psi^\flat-2s_p/F$ at $q^n$ with $p\nmid n$ vanish modulo $p$. Thus $\phi$ is a series in $q^p$, which is a series in $x^p$ modulo $p$ because $q(x)^p\equiv q(x^p)$.
+
+\emph{(b).} $\theta_q$ kills series in $q^p$ modulo $p$. So $f\equiv\theta_q(2s_p/F)=xF\sqrt P\,\frac d{dx}(2s_p/F)=2\sqrt P\,(F\theta s_p-s_p\theta F)/F$. By (iii), $\theta F/F\equiv\theta H/H$, which gives (b). The polynomials $H$ and $s_p$ have degree $\le\frac{p-1}2$: for $H$ by $\binom{2k}k\equiv0$ in that range, for $s_p$ by the vanishing just shown. Their Wronskian has no top term, so $\deg Q_p\le p-2$.
+
+\emph{(c).} By (b) and the q-expansion principle, $C\equiv2cBz\cdot2(H\theta s_p-s_p\theta H)(z)/H(z)$. The hypothesis says $B(\theta H)(z)\equiv-A\,H(z)$. Substituting gives $B(H\theta s_p-s_p\theta H)(z)\equiv H(z)\,((A+B\theta)s_p)(z)$.
+\end{proof}
+
+The hypothesis of (c) is the mod-$p$ part of the $1/\pi$ congruence, $S_p\equiv0\pmod p$, already used in Observation~\ref{obs:closed}(2). Its status is that of $S_p\equiv A\chi(p)p\pmod{p^2}$. As a consistency check, $Q_p\equiv2(H\theta s_p-s_p\theta H)$ was verified directly from the mirror map for all six families at $p=13,31,61,97$, and the vanishing $2bs_{p-1}\equiv12cs_{p-2}$ for nine triples at all $p<400$.
+
+\emph{What Theorem~\ref{thm:wronskian} does and does not settle.} With Observation~\ref{obs:closed}(2) it gives $\chi(p)X_p\equiv\varepsilon_pC\pmod p$. This turns step (P2) below into a theorem modulo $p$, for all six families and without any $p$-adic Hodge theory: the hypergeometric anomaly \emph{is} the value of the depleted Eichler integral at the CM point. The theorem does \emph{not} prove (G3). (G3) asserts that this common value equals $\frac1N\Imk\log_pW/p$, and that is the $p$-adic Gross--Zagier step (P3)--(P4), equivalently $v_p(\log_pY)\ge2$ for $(10,3,9)$ (Proposition~\ref{prop:equivG3}). What the theorem achieves is to make the two sides of (G3) both finite, explicit and independent of the Frobenius-matrix machinery. One side is $4cz\sum_{k<p}(A+Bk)s_kz^k$; the other is a Fermat quotient of $W$. The remaining gap is now exactly one $p$-adic Gross--Zagier congruence.
+
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
 \Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .
@@ -1030,6 +1059,7 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Daas} M.~A.~Daas, CM-values of $p$-adic $\Theta$-functions, arXiv:2309.17251.
 \bibitem{BF25} F.~Brown and T.~J.~Fonseca, Single-valued periods of meromorphic modular forms and a motivic interpretation of the Gross--Zagier conjecture, arXiv:2508.04844.
 \bibitem{CC17} L.~Candelori and F.~Castella, A geometric perspective on $p$-adic properties of mock modular forms, \emph{Res. Math. Sci.} \textbf{4} (2017), Paper 5; arXiv:1605.05765.
+\bibitem{MalS16} A.~Malik and A.~Straub, Divisibility properties of sporadic Ap\'ery-like numbers, \emph{Res. Number Theory} \textbf{2} (2016), Art.~5, doi:10.1007/s40993-016-0036-8.
 \bibitem{Bor26} P.~Bordignon, A $p$-adic cohomological approach to congruences of meromorphic modular forms, arXiv:2601.12157.
 \bibitem{ALS25} Allen, Long, Saad, Atkin and Swinnerton-Dyer congruences for meromorphic modular forms, 2025 (as cited in \cite{Bor26}).
 \bibitem{Nek95} J.~Nekov\'a\v{r}, On the $p$-adic height of Heegner cycles, \emph{Math. Ann.} \textbf{302} (1995), 609--686.
