@@ -1,6 +1,7 @@
 """Step (B) at l = 2, 3 for the eight (10,3,9) series: geometry of the supersingular annulus, horizontal
 sections there, the transported CM pairings s = Trd(alpha_u alpha_tau), and a comparison of the local
-formula |c_l| = sum_u w_l(tau,u) * 6B|z||tr(J_u J_tau)|/sqrt(P(z)) with |ord_l W_z|.
+formula c_l = -(6Bz/s(tau)) sum_u sigma_u w_l(tau,u) tr(J_u J_tau) (prop:Bl23, lem:annulusN) with ord_l W_z,
+sign included; the same formula with w = m_l is checked at l = 5, 11.
 
 Notation as in notes/proof_sketch/anomalous_series_draft.tex, Proposition prop:Bl511 and the remark after it.
   l = 2: annulus A_2 = {0 < ord_2(t-1) < 3}, coordinate X = t-1, monodromy of order 3 (exponents 1/3, 2/3).
@@ -159,6 +160,25 @@ def s_squared(l, P, hm, k, DuDt):
     assert Sq.denominator == 1 and worst > 20, (Sq, worst)
     return int(Sq), worst
 
+SIGMA = {'u0': -1, 'u1': 1}       # s ~ 12 sigma_u x near the pole u (s/x -> -12 at t=-1/3, +12 at t=+1/3)
+
+def s_of_t(r):
+    """the rational function s of lem:ALfrob, s^2 = P(x)"""
+    return ((9 * r ** 2 - 18 * r + 1) * (9 * r ** 2 - 2 * r + 1)) / (1 - 9 * r ** 2) ** 2
+
+def as_rational(el, hm, l):
+    """an element of Q_l[y]/hm that is a rational number: return it, and the valuation of its other coordinates"""
+    L = pari.lift(el); k = int(pari.poldegree(hm))
+    hi = min([10 ** 6] + [int(pari.valuation(pari.polcoef(L, j, 'y'), l)) for j in range(1, k) if pari.polcoef(L, j, 'y') != 0])
+    return F(str(pari.bestappr(pari.polcoef(L, 0, 'y')))), hi
+
+def sqrt1(c, n):
+    """the square root of c == 1 that is == 1, by the binomial series"""
+    x = c - 1; out = 1; term = 1
+    for j in range(1, n):
+        term = term * x * (F(1, 2) - j + 1) / j; out = out + term
+    return out
+
 def green(l, p, q):
     w = SETUP[l][3]; return min(p, q) * (w - max(p, q)) / w
 
@@ -186,7 +206,7 @@ def main():
                     pos = F(int(pari.valuation(pari.norm(XP), l)), k)
                     rec = {'z': zs, 'l': l, 'factor': fac['F'], 'D_tau': D, 'deg': k, 'ord_X': str(pos),
                            'in_annulus': 0 < pos < SETUP[l][3], 'pairs': {}}
-                    total = 0
+                    total = 0; signed = 0
                     if rec['in_annulus']:
                         lamt = sum(c * root ** i for i, c in enumerate(R)); Nt = Nmat(l, sols, XP, lamt)
                         for nm, (Nu, Xu, Du) in Np.items():
@@ -208,17 +228,51 @@ def main():
                             assert abs(Xval - mp.mpf(Xr.numerator) / Xr.denominator) < mp.mpf(10) ** -30
                             wgt = green(l, pos, pu) if l == 2 else max(F(0), dist - pu)
                             total += wgt * Xr
+                            # signed formula of prop:Bl23: at 2 the trace is branch-independent (= aa); at 3 take the
+                            # branch rho == 1 of (X_tau/X_u)^(1/4), i.e. sigma = rho^2 = sqrt(X_tau/X_u) == 1
+                            if wgt != 0:
+                                trb = aa if l == 2 else bb * sqrt1(XP / Xu, 4 * PREC) + dd / sqrt1(XP / Xu, 4 * PREC)
+                                signed = signed + SIGMA[nm] * pari(f'{wgt.numerator}/{wgt.denominator}') * trb
                             rec['pairs'][nm] = {'pos_u': str(pu), 'ord(X_tau-X_u)': str(dist), '|s|': int(sp.sqrt(s2)),
                                                 'n': n, 'hilbert(-3,-n)_l': quat, 'X_u=6B|z||tr|/sqrt(P)': str(Xr),
                                                 'weight': str(wgt), 'digits': acc, 'J_shape_digits': min(shape, 999)}
+                    if signed == 0: cl, hi = F(0), 10 ** 6
+                    else: cl, hi = as_rational(-6 * B * pari(f'{z.numerator}/{z.denominator}') * signed / s_of_t(root), hm, l)
+                    assert hi > 60, hi
                     rec['predicted_|c_l|'] = str(total); rec['|ord_l W_z|'] = str(abs(target))
-                    rec['match'] = (total == abs(target)); pred_by_factor.append(rec['match'])
+                    rec['signed_c_l'] = str(cl); rec['ord_l W_z'] = str(target)
+                    rec['match'] = (total == abs(target)) and (cl == target); pred_by_factor.append(rec['match'])
                     res['series'].append(rec)
                     print(zs, l, D, rec['ord_X'], {u: (p['|s|'], p['weight'], p['X_u=6B|z||tr|/sqrt(P)']) for u, p in rec['pairs'].items()},
-                          'pred', rec['predicted_|c_l|'], 'target', target, rec['match'], flush=True)
+                          'pred', rec['predicted_|c_l|'], 'signed c_l', rec['signed_c_l'], 'target', target, rec['match'], flush=True)
+    res['signed_5_11'] = check_5_11(lam)
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, 'b_local_2_3.json'), 'w') as fh: json.dump(res, fh, indent=1, default=str)
-    print('all match:', all(r['match'] for r in res['series']))
+    print('all match:', all(r['match'] for r in res['series']) and all(r['match'] for r in res['signed_5_11']))
+
+def check_5_11(lam, N=260, prec=36):
+    """the signed formula with w = m_l at l = 5, 11 (disc of u0): reproduces prop:Bl511 without the congruence"""
+    sols = bl.local_solutions(N); out = []
+    for z, B, l, target in bl.CASES:
+        for fac in lam[str(z)]:
+            R = [pari(x) for x in fac['lam']]
+            for h in pari.factorpadic(pari(fac['F']), l, prec)[0]:
+                k = int(pari.poldegree(h)); hm = pari(f'subst(({h})/pollead({h}),t,y)'); root = pari(f'Mod(y,{hm})')
+                vv = int(pari.valuation(pari.norm(root + pari('1/3')), l))
+                if vv < k: continue
+                m = F(vv, k); s = root + pari('1/3'); A = B_ = Ad = Bd = pari(0); sp_ = pari(1)
+                for n in range(N - 1):
+                    A += pari(str(sols[0][n])) * sp_; B_ += pari(str(sols[1][n])) * sp_
+                    Ad += pari(str(sols[0][n + 1] * (n + 1))) * sp_; Bd += pari(str(sols[1][n + 1] * (n + 1))) * sp_
+                    sp_ *= s
+                lt = sum(c * root ** i for i, c in enumerate(R)); Mu = pari('[1,-3/2;0,1]')
+                Mt = pari.matrix(2, 2, [A, Ad - lt * A, B_, Bd - lt * B_])
+                tr = pari.trace(Mu * S * Mu ** -1 * Mt * S * Mt ** -1)
+                cl, hi = as_rational(-6 * B * pari(f'{z.numerator}/{z.denominator}') * SIGMA['u0'] * pari(f'{m.numerator}/{m.denominator}') * tr / s_of_t(root), hm, l)
+                assert hi > 25, hi
+                out.append({'z': str(z), 'l': l, 'D_tau': fac['D'], 'signed_c_l': str(cl), 'ord_l W_z': str(target), 'match': cl == target})
+                print(z, l, fac['D'], 'signed c_l', cl, 'target', target, cl == target, flush=True)
+    return out
 
 if __name__ == '__main__':
     main()
