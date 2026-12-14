@@ -193,7 +193,25 @@ Leg$(32,12,256)$ & $(16,8,256,0)$ & $(1+16w)^2$ & $1$\\
 As for Theorem~\ref{thm:clausen}. Work in $\Q(w)(S,y_0,y_1,y_2)$ with $S^2=Q$, $S'=Q'/2S$, and $y_2'$ given by the good operator. The operator $L_3$ of the C-family, written in $w$ through $x=sw/Q$, annihilates $Sy_0$ identically (\texttt{scripts/prove\_pullbacks.py}; a control with a wrong $Q$ fails). Uniqueness of the holomorphic solution, as before, finishes the proof.
 \end{proof}
 
-The pairs were found by comparing mirror maps; the two families in each pair have the same mirror map. Leg$(54,21,729)$ is related to Domb by a cubic relation that is not yet covered.
+The pairs were found by comparing mirror maps; the two families in each pair have the same mirror map. Leg$(54,21,729)$ is not of this shape over Domb, but it is related to Domb by a cubic map and, like Leg32, to a hypergeometric family by a M\"obius map.
+
+\begin{proposition}[further pull-backs of Leg54 and Leg32]\label{prop:legpull}
+Let $G_3(w)=\sum_n\binom{2n}n\frac{(3n)!}{n!^3}w^n$ and $G_2(w)=\sum_n\binom{2n}n^3w^n$; these are the good families $(54,12,0,0)$ and $(32,8,0,0)$. Let $F_{\rm Domb}(w)=\sum_nd_nw^n$ with $d_n=\sum_k\binom nk^2\binom{2k}k\binom{2n-2k}{n-k}$.
+\begin{enumerate}
+\item \emph{M\"obius.} $F_{\rm Leg54}\bigl(\frac{-w}{1-108w}\bigr)=\sqrt{1-108w}\,G_3(w)$ and $F_{\rm Leg32}\bigl(\frac{-w}{1-64w}\bigr)=\sqrt{1-64w}\,G_2(w)$. These are pull-backs of the shape of Theorem~\ref{thm:pullbacks}, with $s=-1$ and $Q=1-108w$, resp.\ $Q=1-64w$.
+\item \emph{Cubic.}
+\[
+F_{\rm Leg54}\Bigl(\frac{-w^2}{(1+2w)^2(1-16w)}\Bigr)=(1+2w)\sqrt{\frac{1-16w}{1-4w}}\;F_{\rm Domb}(w).
+\]
+\item \emph{Mirror maps.} In (1) $q_x(x(w))=-q_w$, and in (2) $q_x(x(w))=-q_w^2$. Hence for odd $p$ the excellent Frobenius lifts are compatible, $x^\sigma=x(w^\sigma)$, and the argument of Proposition~\ref{prop:corrected} applies to all three relations: if the good family satisfies Beukers' congruence modulo $p^3$, then $F_{\rm C}(x)\equiv\Lambda_p\,F_{\rm C}(x^\sigma)$ with $\Lambda_p=\mu(w)F_{{\rm good},p}(w)/\mu(w^\sigma)$, where $\mu$ is the multiplier in (1) or (2).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) and (2) are proved as Theorem~\ref{thm:pullbacks}, in $\Q(w)(S,y_0,y_1,y_2)$ with $S^2$ the square of the multiplier, by checking that the C-family operator written through $\theta_x=\frac x{x'(w)}\frac d{dw}$ annihilates $Sy_0$ identically (\texttt{scripts/prove\_leg54\_domb.py}; a control with a wrong multiplier fails, and the first $40$ coefficients are compared independently). In (1), $x=-w+O(w^2)$. In (2), $x=-w^2+O(w^3)$, so the pulled-back operator has indicial polynomial $(\theta_w/2)^3$ at $w=0$; in both cases the holomorphic solutions at $0$ form a line, and both sides have constant term $1$. Part (2) is part (1) composed with the classical cubic relation $F_{\rm Domb}(w)=(1-4w)^{-1}G_3\bigl(w^2/(1-4w)^3\bigr)$, since $(1-4w)^3-108w^2=(1+2w)^2(1-16w)$. (3): by (1) and (2) the pulled-back C-family operator has the solutions $\mu y_0$ and $\mu y_1$, where $y_0,y_1$ are the holomorphic and the logarithmic Frobenius solutions of the good family. Since $x=-w^k(1+O(w))$ with $k=1$, resp.\ $k=2$, the logarithmic solution of the C-family pulls back to $k\,\mu y_1$ plus a multiple of $\mu y_0$, and comparing leading terms gives $q_x(x(w))=-q_w^k$ exactly. The first $14$ coefficients were also compared directly (\texttt{scripts/leg54\_mirror\_maps.gp}). For odd $p$, $q_x^p=-(q_w^p)^k$, which is the compatibility of the lifts. The congruence follows as in Proposition~\ref{prop:corrected}.
+\end{proof}
+
+The good families in (1) are hypergeometric, so the eight Leg54 series and the three Leg32 series are, after this change of variable, series of the main paper at levels $3$ and $2$ (Section~\ref{subsec:G2split}). Domb is not covered by Beukers' Theorem~1.13 \cite[Remark~1.14]{Beu}, so for Leg54 the route through (1) is the one that connects to known results.
 
 \begin{corollary}[ballot numbers]\label{cor:ballot}
 With Apéry's numbers $a_k$,
@@ -325,7 +343,7 @@ First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $
 Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
 \end{proof}
 
-The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54 (all $p\ge5$) and for the other families at $p<3000$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54, L9 (all $p\ge5$) and for $(17,6,72)$ at $p<3000$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
 
 \begin{theorem}[all digits]\label{thm:alldigits}
 Let $p\ge5$ with $p\nmid c$. Assume:
@@ -468,9 +486,10 @@ The expansion of Proposition~\ref{prop:L1red} was checked exactly for $p=7,11,13
 \begin{itemize}
 \item for 6A, $(10,3,9)$, L5 and L8, for every $p\ge5$;
 \item for Leg32 and Leg54, for every $p\ge5$ (Theorems~\ref{thm:L1leg32} and~\ref{thm:L1leg54} below);
-\item for $(17,6,72)$ and L9, for every prime $5\le p<3000$.
+\item for L9, for every $p\ge5$ (Theorem~\ref{thm:L1L9} below);
+\item for $(17,6,72)$, for every prime $5\le p<3000$, and at every prime where the three Franel congruences of Proposition~\ref{prop:L1franel} hold.
 \end{itemize}
-For the last two, (L0), (L1) at $m=2,3,4$ and the rank condition were verified prime by prime: $4\times428$ certificates, Leg32 and Leg54 included. Hence Theorem~\ref{thm:alldigits} holds unconditionally in these ranges (with $p\nmid c$).
+For $(17,6,72)$ and L9, (L0), (L1) at $m=2,3,4$ and the rank condition were verified prime by prime: $4\times428$ certificates, Leg32 and Leg54 included. Hence Theorem~\ref{thm:alldigits} holds unconditionally in these ranges (with $p\nmid c$).
 \end{corollary}
 
 \subsection*{\texorpdfstring{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}{Explicit A\_p, B\_p, and proofs for Leg32 and Leg54}}
@@ -623,11 +642,74 @@ Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
 
 Lemma~\ref{lem:euler} was checked symbolically for $r\le10$, the vanishing of $\Xi$ modulo $p$ for $5\le p<60$, and (a), (b), (d), the two cited congruences in (b) and the formula for $\beta_p$ for $5\le p<200$; (c) was read off from data for $7\le p<40$ (\texttt{scripts/l1\_geometric\_proof.py}). The vanishing of $\Xi$ modulo $p$ was first seen numerically: the $\varepsilon$-linear part of $\sum_{r<p}\frac1r(-a+\varepsilon)_r(1+a+\varepsilon)_r/(1+\varepsilon)_r^2$ vanishes modulo $p$ (numerically the whole sum is even in $\varepsilon$ modulo $p$, checked through $\varepsilon^3$ for $p\le23$).
 
-\emph{The other two families.} Lemma~\ref{lem:L1AB} makes $A_p\equiv\beta_p$ and $B_p\equiv0$ explicit, but we have no proof for all $p$.
+\emph{L9.} The sequence $g$ of L9 vanishes off multiples of $3$, and on them it is the sequence of Leg54. The proof of Theorem~\ref{thm:L1leg54} carries over, with one carry producing $\psi$.
+
+\begin{theorem}\label{thm:L1L9}
+\textup{(L0)} and \textup{(L1)} hold for L9, $u_n=\sum_i\binom n{3i}3^{n-3i}(-1)^i(3i)!/i!^3$, for every prime $p\ge5$ and every $m\ge1$.
+\end{theorem}
+\begin{proof}
+Here $\lambda=3$, $g_{3s}=(-1)^s(3s)!/s!^3=(-27)^sv_s$ and $g_k=0$ for $3\nmid k$. Let $M$, $L$, $t_s=t(M,s)$, $D_s=H_{3s}-H_s$ and $v_s$ be as in the proof of Theorem~\ref{thm:L1leg54}, but now $q=q_3=(3^{p-1}-1)/p$. Put
+\[
+Y=\sum_{s=M+1}^{L}\frac{v_s/p}{s}\in\Z_p .
+\]
+\emph{(G0), (G1).} (G0) holds by (D1), both sides vanishing when $3\nmid j$. For (G1), let $k=jp+r$ with $3\mid k$.
 \begin{itemize}
-\item L9 has the same $g$ at multiples of $3$, but also $\psi_r\ne0$.
-\item For $(17,6,72)$ the Franel numbers have no product formula, so there is no partial-fraction identity of the kind used above. Here $B_p\equiv0$ reads $S_1\equiv4q^2$, with $S_1=\sum_rK_r\bigl(\varphi_r-g_r/r-qg_r\bigr)$.
+\item If $3\mid j$, then $r=3s$ with $s\le M$, and (D2) gives $g_{jp+r}\equiv g_j(g_r+pjD_sg_r)\pmod{p^2}$. So $\varphi_{3s}=g_{3s}D_s$, and $\varphi_r=0$ for $3\nmid r$.
+\item If $j\equiv1\pmod3$, then $r\equiv-p\pmod3$ and $s'=(p+r)/3\in[M+1,L]$. Write $j=3j''+1$. The index $k/3=j''p+s'$ has one carry, and (D3) gives $(3k/3)!/(k/3)!^3\equiv-p(3j''+1)\frac{(3j'')!}{j''!^3}\cdot\frac{r!}{s'!^3}\pmod{p^2}$. So $g_{jp+r}\equiv pj\,g_{j-1}\psi_r$ with $\psi_r=-(-1)^{s'}r!/s'!^3$, and $g_j=0$.
+\item If $j\equiv2\pmod3$, two carries make both sides $\equiv0\pmod{p^2}$.
 \end{itemize}
+\emph{The sums.} Modulo $p$, $K_{3s}g_{3s}\equiv-v_s/s\equiv-t_s/s$. For the carry terms, $(3s')!=(p+r)!\equiv-p\,r!\pmod{p^2}$, so $r!/s'!^3\equiv-27^{s'}v_{s'}/p$, and
+\[
+K_r\psi_r\equiv(-1)^{r-1+s'}3^{1-r+3s'}\frac{v_{s'}/p}{r}=9\,\frac{v_{s'}/p}{3s'-p}\equiv\frac{3\,v_{s'}/p}{s'}\pmod p ,
+\]
+since $1-r+3s'=p+1$ and $r-1+s'=4s'-p-1$ is even. So the $\psi$-terms contribute $3Y$ to $B_p$.
+
+\emph{(L0) and $\beta_p$.} Modulo $p^2$, $K_{3s}g_{3s}\equiv-(1+pq)(1-pH_{3s-1})v_s/s$. In the proof of Theorem~\ref{thm:L1leg54}, $\sum_{r<p}v_r/r\equiv3q-\frac32pq^2\pmod{p^2}$, and $v_r\equiv0\pmod{p^2}$ for $r>L$. Hence $\sum_{s\le M}v_s/s\equiv3q-\frac32pq^2-pY$ and
+\[
+\lambda q+S_0\equiv p\Bigl(-\frac32q^2+Y+\sum_{s\le M}\frac{t_sH_{3s-1}}s\Bigr)\pmod{p^2}.
+\]
+By Lemma~\ref{lem:L1AB} this is (L0), and $\beta_p$ is the bracket.
+
+\emph{Two inputs from Leg54.} First, in step (c) of the proof of Theorem~\ref{thm:L1leg54}, $v_rD_r\equiv v_r/p$ for $M<r\le L$ and $v_rD_r\equiv0$ for $r>L$. So step (d) reads $\sum_{s\le M}t_sD_s/s+Y\equiv0\pmod p$. Second, $\sum_{s\le M}t_s/s=-2H_M$ and $\sum_{s\le M}t_s/s^2=-2H_M^2$ (Lemma~\ref{lem:legharm}), with $H_M\equiv-\frac32q$.
+
+\emph{$A_p\equiv\beta_p$.} By Lemma~\ref{lem:L1AB}, $A_p\equiv\sum_s(-t_s/s)\bigl(D_s-\frac1{3s}-H_{3s-1}\bigr)=\sum_{s\le M}t_sH_s/s$. Hence
+\[
+A_p-\beta_p\equiv-\sum_s\frac{t_sD_s}s+\frac13\sum_s\frac{t_s}{s^2}+\frac32q^2-Y\equiv Y-\frac23\cdot\frac94q^2+\frac32q^2-Y=0 .
+\]
+\emph{$B_p\equiv0$.} By Lemma~\ref{lem:L1AB},
+\[
+B_p\equiv\frac92q^2+\sum_s\Bigl(-\frac{t_s}s\Bigr)\Bigl(-3D_s+\frac1s+3q\Bigr)+3Y
+=\frac92q^2+3\sum_s\frac{t_sD_s}s+2H_M^2+6qH_M+3Y\equiv q^2\Bigl(\frac92+\frac92-9\Bigr)=0 .
+\]
+Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
+\end{proof}
+
+\emph{$(17,6,72)$.} Here $\lambda=8$ and $g_k=(-1)^kf_k$. The Franel numbers have no product formula, and the proof stops at three explicit congruences.
+
+\begin{proposition}\label{prop:L1franel}
+Let $p\ge5$, $q=q_8=(8^{p-1}-1)/p$, and $F'_r=\sum_b\binom rb^3(H_r-H_b)$. For $(17,6,72)$, \textup{(G0)} and \textup{(G1)} hold with $\psi=0$ and $\varphi_r=3(-1)^rF'_r$, and modulo $p$
+\[
+A_p\equiv8\sum_{r=1}^{p-1}\frac{f_rH_r}{r\,8^r}-24\sum_{r=1}^{p-1}\frac{F'_r}{r\,8^r},\qquad
+B_p\equiv32q^2+64\sum_{r=1}^{p-1}\frac{3F'_r-f_r/r-qf_r}{r\,8^r}.
+\]
+Consequently \textup{(L0)} and \textup{(L1)} for all $m$ hold at every prime $p$ for which
+\begin{align*}
+&\text{(I)}\quad\sum_{r=1}^{p-1}\frac{f_r}{r\,8^r}\equiv q-\frac p2q^2\ \Bigl(\equiv\frac1p\log_p8^{p-1}\Bigr)\pmod{p^2},\\
+&\text{(II)}\quad\sum_{r=1}^{p-1}\frac{F'_r}{r\,8^r}\equiv0\pmod p,\qquad
+\text{(III)}\quad\sum_{r=1}^{p-1}\frac{f_r}{r^2\,8^r}\equiv-\frac{q^2}2\pmod p .
+\end{align*}
+\end{proposition}
+\begin{proof}
+(G0) holds since the terms with $p\nmid i$ in $f_{jp}$ are cubes of multiples of $p$. For (G1), expand $f_{jp+r}=\sum_{a,b}\binom{jp+r}{ap+b}^3$. Terms with $b>r$ are $\equiv0\pmod{p^3}$. For $b\le r$, (D2) gives $\binom{jp+r}{ap+b}\equiv\binom ja\binom rb\bigl(1+p(jH_r-aH_b-(j-a)H_{r-b})\bigr)\pmod{p^2}$. Cube, sum over $a$ using $\sum_aa\binom ja^3=\sum_a(j-a)\binom ja^3=\frac j2f_j$, and then use the symmetry $b\leftrightarrow r-b$: $f_{jp+r}\equiv f_j(f_r+3pjF'_r)$. The signs give $\varphi_r=3(-1)^rF'_r$.
+
+With $K_r\equiv(-1)^{r-1}8^{1-r}/r$, we get $K_rg_r\equiv-8f_r/(r8^r)$ and $K_r\varphi_r\equiv-24F'_r/(r8^r)$, and Lemma~\ref{lem:L1AB} gives the formulas for $A_p$ and $B_p$. Write $\Sigma_1=\sum_rf_r/(r8^r)=q+p\gamma$, which is (I) modulo $p$. Modulo $p^2$, $K_rg_r\equiv-8(1+pq)(1-pH_{r-1})f_r/(r8^r)$, so
+\[
+\lambda q+S_0\equiv8q-8(1+pq)\Sigma_1+8p\sum_r\frac{H_{r-1}f_r}{r8^r}\equiv p\Bigl(-8\gamma-8q^2+8\sum_r\frac{H_rf_r}{r8^r}-8\sum_r\frac{f_r}{r^28^r}\Bigr)\pmod{p^2}.
+\]
+This is (L0), and $\beta_p$ is the bracket. By (I), $\gamma\equiv-q^2/2$; with (III), $\beta_p\equiv8\sum_rH_rf_r/(r8^r)$, which is $A_p$ by (II). Finally (I)--(III) give $B_p\equiv32q^2+64\bigl(\frac{q^2}2-q^2\bigr)=0$. Lemma~\ref{lem:L1AB} finishes the proof.
+\end{proof}
+
+The congruences (I) and (III) hold for $5\le p<3000$, and (II) for $5\le p<1000$. The formulas for $A_p$, $B_p$ of Theorem~\ref{thm:L1L9} and Proposition~\ref{prop:L1franel} were checked against the expansion of $u_{mp}$, $m\le5$, at $7\le p<45$, and the congruences used in the proof of Theorem~\ref{thm:L1L9} for $5\le p<200$ (\texttt{scripts/l1\_l9\_franel.py}). Congruence (I) is the Franel analogue of the identity $\sum_{r<p}v_r/r\equiv\frac1p\log_p27^{p-1}\pmod{p^2}$ used for Leg54. A proof would need the companion of Lemma~\ref{lem:xi} for the Franel numbers. One possible starting point is the identity $\sum_{r<p}f_rx^r\equiv\sum_{k\le M}\frac{(3k)!}{k!^3}x^{2k}(1+x)^k(1-2x)^{p-1-3k}\pmod p$, which follows from Franel's cubic generating function; at $x=1/8$ the inner argument is $x^2(1+x)/(1-2x)^3=1/24$.
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
 Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$ $(m=n-1)$ for $n\ge2$, with $w_0=0$ and $w_1=1$. Then $s_k=\frac12\binom{2k}kw_k$ for $0\le k<p$.
@@ -685,12 +767,55 @@ From the mirror map, $\tau_0=i/\sqrt2$. Write $w_{\rm Ap}=(\eta(\tau)\eta(6\tau)
 \end{itemize}
 \end{observation}
 
+\subsection{(G2) at split primes}\label{subsec:G2split}
+For a series pulled back from a good family, (G2) concerns $T_p=\sum_{k<p}(A'+B'k)(w_0)\,g_kw_0^k$ (Observation~\ref{obs:twisted}). Beukers proves congruences for sums of exactly this shape at CM values of the Hauptmodul \cite[Theorems~1.22, 1.24]{Beu}. Let $t$ be a Hauptmodul for $\Gamma_0(N)^+$ and $\Theta=F_{\rm good}(t)$ as in his Theorem~1.13, $\alpha$ a CM point with $t(\alpha)=w_0$, and
+\[
+\delta(\alpha)=\frac{t(\alpha)}{t'(\alpha)}\Bigl(\frac2{\alpha-\bar\alpha}+\frac{\Theta'(\alpha)}{\Theta(\alpha)}\Bigr),\qquad{}'=\frac d{d\tau}.
+\]
+Theorem~1.22 says: if $p\nmid N$ splits in $\Q(\alpha)$, $p=|c\alpha+d|^2$ with $\gcd(c,d)=1$, $N\mid c$, $c|\alpha|^2,c(\alpha+\bar\alpha)\in\Z$, and $\delta(\alpha)$ is a $p$-unit with $t(\alpha)\in\Z_p$, then $\sum_{k<p}(1-k/\delta(\alpha))g_kt(\alpha)^k\equiv p\pmod{p^3}$. Theorem~1.24 gives $\equiv-p$ when instead $p=N|c\alpha+d|^2$, $\gcd(c,dN)=1$ and $Nc|\alpha|^2,c(\alpha+\bar\alpha)\in\Z$. What is needed is that the operator $A'+B'\theta_w$ coming from the series is proportional to $1-\theta_w/\delta(\alpha)$.
+
+\begin{lemma}\label{lem:Bdelta}
+Let the good family satisfy the hypotheses of \cite[Theorem~1.13]{Beu}, let $\alpha$ be a CM point with $t(\alpha)=w_0$ and $\delta(\alpha)\ne0,\infty$, and suppose $\bigl((A'+B'\theta_w)F_{\rm good}\bigr)(w_0)\in\bar\Q\,\pi^{-1}$. This holds when the C-family series is a Ramanujan-type series, because $((A+B\theta_x)F_{\rm C})(z)=\sqrt{Q(w_0)}\,((A'+B'\theta_w)F_{\rm good})(w_0)$. If $A'(w_0)\ne0$, then
+\[
+\frac{B'(w_0)}{A'(w_0)}=-\frac1{\delta(\alpha)} .
+\]
+\end{lemma}
+\begin{proof}
+Put $u=F_{\rm good}(w_0)=\Theta(\alpha)$ and $v=(\theta_wF_{\rm good})(w_0)$. With $D=q\frac d{dq}$, $\alpha-\bar\alpha=2iy$ and $\Theta'=2\pi i\,D\Theta$,
+\[
+u-\frac v{\delta(\alpha)}=\frac{\Theta^2}{\Theta+iy\Theta'}=\frac{\Theta(\alpha)^2}{-2\pi y\,(\partial_2\Theta)(\alpha)},\qquad\partial_2\Theta=D\Theta-\frac{\Theta}{2\pi y},
+\]
+where $\partial_2$ is the Maass--Shimura operator. Let $\Omega$ be a period of an elliptic curve over $\bar\Q$ with CM by $\Q(\alpha)$. By Shimura \cite{Shi75}, $\Theta(\alpha)\in\bar\Q\,\Omega^2$ and $(\partial_2\Theta)(\alpha)\in\bar\Q\,\Omega^4$. Also $\Theta(\alpha)\ne0$, since $\Theta$ vanishes only at the pole of $t$, and $y$ is algebraic. So $u-v/\delta\in\bar\Q^\times\pi^{-1}$. If $(A',B')(w_0)$ were not proportional to $(1,-1/\delta)$, then $u$ would be a $\bar\Q$-linear combination of $A'u+B'v$ and $u-v/\delta$, so $u\in\bar\Q\,\pi^{-1}$. Then $\pi\Omega^2$ would be algebraic, which contradicts G.~V.~Chudnovsky's theorem that $\pi$ and $\Omega$ are algebraically independent \cite{ChudTr}.
+\end{proof}
+
+\begin{proposition}\label{prop:G2split}
+Let a series of 6A or $(10,3,9)$ (from Ap\'ery, $N=6$), L5 ($N=5$), L8 ($N=8$) or L9 ($N=9$) satisfy the hypotheses of Lemma~\ref{lem:Bdelta}, with $\alpha$ such that $t(\alpha)=w_0$. Let $p\ge5$, $p\nmid N$, with $A'(w_0)$, $B'(w_0)$ $p$-adic units, satisfy the hypotheses of \cite[Theorem~1.22]{Beu} (resp.\ \cite[Theorem~1.24]{Beu}) at $\alpha$. Then
+\[
+T_p\equiv p\,A'(w_0)\quad(\text{resp.}\ -p\,A'(w_0))\pmod{p^3}.
+\]
+At a prime $p$ that splits in $k=\Q(w_0)$, this is (G2) with $\psi(p)=\pm1$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:Bdelta}, $T_p=A'(w_0)\sum_{k<p}(1-k/\delta(\alpha))g_kw_0^k$. Beukers' $t$ is $\pm w$, and the sign does not change this sum. Apply \cite[Theorems~1.22, 1.24]{Beu}. At a split prime $\sigma_p$ is trivial on $k$, so the right side of Observation~\ref{obs:twisted} is $\psi(p)pA'(w_0)$.
+\end{proof}
+
+\emph{Numerical checks} (\texttt{scripts/g2\_beukers\_split.gp}, \texttt{data/anomalous/g2/beukers\_split.txt}). The families above are the ones that Beukers' Theorem~1.13 covers \cite[Remark~1.14]{Beu}. They carry $37$ series: ten each of 6A, $(10,3,9)$ and L8, four of L5 and three of L9.
+\begin{itemize}
+\item For all $37$ series, $\alpha$ was computed from the mirror map and recognized as a quadratic irrationality, and $\delta(\alpha)$ agrees with $-A'(w_0)/B'(w_0)$ to between $80$ and $166$ digits. This confirms Lemma~\ref{lem:Bdelta} independently.
+\item At the $577$ primes $7\le p<400$ that split in $\Q(\alpha)$ and in $k$, with $A'B'(w_0)$ a unit, the congruence $T_p\equiv\pm pA'(w_0)\pmod{p^3}$ holds in both embeddings of $w_0$ ($1154$ of $1154$ cases). Every one of these primes satisfies the hypotheses of Theorem~1.22 or of Theorem~1.24 at $\alpha$.
+\item For 6A, $(10,3,9)$, L8 and L9 the observed sign is $+1$ exactly at the primes of Theorem~1.22 and $-1$ exactly at those of Theorem~1.24. For L5 all the primes satisfy Theorem~1.22, but the observed sign is $+1$ for $p\equiv1\pmod5$ and $-1$ for $p\equiv4\pmod5$. Since $p\equiv d^2\pmod5$, this sign is the Legendre symbol $(\frac d5)$. This suggests that for the family $(\eta)$ the theorem holds with a character, as for a form on $\Gamma_0(5)$ with character $(\frac{\cdot}5)$. We have not checked this against Beukers' proof, so for L5 (G2) remains numerical.
+\end{itemize}
+
+\emph{Leg32 and Leg54.} By Proposition~\ref{prop:legpull}(1), the good families are the hypergeometric families of the main paper at levels $2$ and $3$, and $w_0$ is rational: $-108w_0/(1-108w_0)$ (resp.\ $-64w_0/(1-64w_0)$) is the main paper's $z$. The eight Leg54 series become Rows $5$--$10$, $23$, $24$, and the three Leg32 series become Rows $2$--$4$. So $T_p$ is the main paper's $S_p$, and Theorem~1.1 of the main paper gives $T_p\equiv\chi(p)pA'(w_0)\pmod{p^3}$ (indeed modulo $p^4$ with its correction term). This holds at every prime $p\ge5$ not dividing the denominator of $z$, split or inert. This is (G2) for these $11$ series.
+
+\emph{Not covered.} The $11$ series of $(17,6,72)$ and the two series $-1/12$, $1/54$ of $(10,3,9)$ come from Domb or from $(7,3,81,0)$. For these two series $w_0$ lies outside the disc of convergence of Ap\'ery's series. Beukers' Theorem~1.13 excludes both good families \cite[Remark~1.14]{Beu}, so (G2) is open for these $13$ series, at split and at inert primes. For the other series (G2) at inert primes is also still open.
+
 \section{The proof strategy and the open step}\label{sec:open}
 
 For the $61$ series of the C-families covered by Theorem~\ref{thm:pullbacks}, a proof of Conjecture~\ref{conj:A} reduces to three steps.
 \begin{enumerate}
 \item[(G1)] Beukers' congruence modulo $p^3$ for the good families. This is \cite[Theorem~1.13]{Beu} once his assumption~(II) is verified for each of the seven families; it holds numerically (Observation~\ref{obs:beukers}).
-\item[(G2)] The twisted law at the algebraic point $w_0$ (Observation~\ref{obs:twisted}). At split primes it should follow from \cite[Theorem~1.22]{Beu}, which allows algebraic values $t(\alpha)$; this needs checking. At inert primes it is open and should follow from the involution of the good family.
+\item[(G2)] The twisted law at the algebraic point $w_0$ (Observation~\ref{obs:twisted}). At split primes it follows from \cite[Theorems~1.22, 1.24]{Beu} for the $37$ series of 6A, $(10,3,9)$, L5, L8 and L9 (Lemma~\ref{lem:Bdelta}, Proposition~\ref{prop:G2split}), with the sign for L5 still to be matched. For the $11$ series of Leg32 and Leg54 it holds at all primes by the main paper (Section~\ref{subsec:G2split}). It is open for $(17,6,72)$ and two $(10,3,9)$ series, whose good families Beukers excludes, and at inert primes it is open in general; there it should follow from the involution of the good family.
 \item[(G3)] \emph{The open step.} Compute, modulo $p^3$, the difference between the $x$-truncation and the factor $\Lambda_p$ of Proposition~\ref{prop:corrected}, with the operator $(A+B\theta_x)$ applied, at $x=z$. By Observation~\ref{obs:rho} this is $-p^2((A+B\theta)\rho_p)(z)$, and Conjecture~\ref{conj:A} asserts it equals $\chi(p)p^2X_p$. By Observation~\ref{obs:closed} the step is equivalent to a statement about one finite sum. For the series of a C-family with triple $(a,b,c)$,
 \[
 4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)\,s_kz^k\equiv\tfrac1N\,\Imk\log_p(W)\pmod p .
@@ -848,7 +973,7 @@ We describe the route to a proof of (G3), for the C-families with real $k$ first
 \item[(P0)] \emph{The anomaly as a truncated companion.} We have $\chi(p)X_p\equiv2c\,\varepsilon_pz\,((A+B\theta)(2s_p))(z)\pmod p$, with $2s_k=\binom{2k}kw_k$.
 \begin{itemize}
 \item The Frobenius-matrix form in degrees $<2p$ is proved here (Proposition~\ref{prop:defect}, Lemma~\ref{lem:companion}).
-\item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) given the Lucas-type supercongruence (L1). (L1) is proved for 6A, $(10,3,9)$, L5, L8, Leg32 and Leg54 for every $p\ge5$, and for the other two families for every $p<3000$ (Proposition~\ref{prop:L1sym}, Theorems~\ref{thm:L1leg32} and~\ref{thm:L1leg54}, Corollary~\ref{cor:L1}).
+\item The vanishing of $\rho_p$ in degrees $\ge2p$ is proved (Theorem~\ref{thm:alldigits}) given the Lucas-type supercongruence (L1). (L1) is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54 and L9 for every $p\ge5$, and for $(17,6,72)$ for every $p<3000$ and, for all $p$, modulo three explicit Franel congruences (Proposition~\ref{prop:L1sym}, Theorems~\ref{thm:L1leg32}, \ref{thm:L1leg54} and~\ref{thm:L1L9}, Proposition~\ref{prop:L1franel}, Corollary~\ref{cor:L1}).
 \item The passage from $\rho_p$ to $S_p$ (Observation~\ref{obs:rho}) is numerical.
 \item The latter reduces to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with (G1) and (G2). The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ ought to give it, and this is the cleanest way to organize (P0). Open.
 \end{itemize}
@@ -2419,7 +2544,8 @@ By (G1), Lemma~\ref{lem:green} and step (b), $\theta\Psi^\flat=(1-VU)\theta\math
 
 \subsection*{Other open points}
 \begin{itemize}
-\item Leg$(54,21,729)$ is related to Domb only by a cubic relation, not yet covered by Theorem~\ref{thm:pullbacks}.
+\item (L1) for $(17,6,72)$ at all $p$: the three Franel congruences (I)--(III) of Proposition~\ref{prop:L1franel}, verified for $p<3000$ (resp.\ $p<1000$).
+\item (G2) for $(17,6,72)$ and for $(10,3,9)$ at $-1/12$, $1/54$: Beukers' Theorem~1.13 does not cover Domb or $(7,3,81,0)$. For L5, the sign $(\frac d5)$ observed at split primes (Section~\ref{subsec:G2split}) has to be matched with \cite[Theorem~1.22]{Beu}.
 \item Franel$^4$ (five series), Cooper~7 (one) and AZ$(14,6,192,-12)$ (three) need their own transformations. Their $p^2$ terms are proportional to those of 6A and L5 series with the same $D$, and Franel$^4$ and Cooper~7 are among Beukers' exceptions in \cite[Remark~1.14]{Beu}.
 \item The $p^3$ term (Conjecture~\ref{conj:B}): the finite dilogarithms should come from syntomic regulators of Bloch-group elements (Lemma~\ref{lem:dilog}), and the $L$-term from the level-$N$ Eisenstein class as in the main paper. Neither is worked out.
 \item The four series without a validated $p^4$ fit.
@@ -2443,6 +2569,7 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Katz76} N.~M.~Katz, $p$-adic interpolation of real analytic Eisenstein series, \emph{Ann. of Math. (2)} \textbf{104} (1976), 459--571.
 \bibitem{GZ} B.~H.~Gross and D.~B.~Zagier, Heegner points and derivatives of $L$-series, \emph{Invent. Math.} \textbf{84} (1986), 225--320.
 \bibitem{AO} B.~Alinquant and R.~Osburn, On sporadic sequences, arXiv:2312.07134.
+\bibitem{ChudTr} G.~V.~Chudnovsky, \emph{Contributions to the Theory of Transcendental Numbers}, Math. Surveys Monogr. \textbf{19}, Amer. Math. Soc., Providence, RI, 1984.
 \bibitem{Leh} E.~Lehmer, On congruences involving Bernoulli numbers and the quotients of Fermat and Wilson, \emph{Ann. of Math. (2)} \textbf{39} (1938), 350--360.
 \bibitem{SunZH} Z.-H.~Sun, Congruences concerning Bernoulli numbers and Bernoulli polynomials, \emph{Discrete Appl. Math.} \textbf{105} (2000), 193--223.
 \bibitem{OSS} R.~Osburn, B.~Sahu and A.~Straub, Supercongruences for sporadic sequences, \emph{Proc. Edinb. Math. Soc.} (2016); arXiv:1312.2195.
