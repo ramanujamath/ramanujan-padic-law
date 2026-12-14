@@ -784,6 +784,30 @@ The chance of agreement is about $10^{-4}$. So, to second $p$-adic order, the va
 \end{itemize}
 The data are in \texttt{data/anomalous/p3\_cm\_values.json}.
 
+\begin{conjecture}[$p$-adic Gross--Zagier for meromorphic Eichler integrals]\label{conj:P3}
+Let $g=\sum a_nq^n$ be one of our meromorphic weight-four forms, with pole divisor $w$ (CM, discriminant $D_w$). Let $z$ be a CM point of discriminant $D_z$, and let $p\ge5$ split in $\Q(\sqrt{D_z})$ and in $\Q(\sqrt{D_w})$. For every CM point $\zeta$ of conductor prime to $p$ or equal to $p$, let $G(\zeta,w)=\log|Y(\zeta,w)|$ denote the normalized higher Green value. By Gross--Zagier and Li it is the logarithm of an algebraic number; normalize it as in Observation~\ref{obs:arch}, so that $Y(z,w)=W$. Then
+\[
+\frac{2cBz}{\sqrt{P(z)}}\;\theta\Psi^\flat(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_pY(z,w)-\frac1p\sum_{\zeta\in T_p(z),\ \mathrm{cond}\ p}\log_pY(\zeta,w),
+\]
+where $\theta\Psi^\flat=\sum_{p\nmid n}a_nn^{-2}q^n$ is evaluated at the canonical lift. Equivalently, with $C$ and $T_0$ as above, $C/T_0=1-p+\log_pY/\log_pW$, where $Y=\prod_\zeta Y(\zeta,w)$.
+\end{conjecture}
+
+\emph{Heuristic derivation.} Each step is marked with its status.
+\begin{enumerate}
+\item[(a)] \emph{Coleman primitive.} Let $\mathcal L$ be a Coleman primitive of $g$, with $\theta^3\mathcal L=g$. It is a locally analytic function on the ordinary locus with logarithmic singularities at the poles, and its $q$-expansion is $\sum a_nn^{-2}q^n$ plus a constant. Coleman \cite{Col96} constructs it for overconvergent $g$; the meromorphic case requires Coleman integration with poles. \emph{Standard modulo details.}
+\item[(b)] \emph{Depletion.} $(1-VU)\mathcal L$ and $\theta\Psi^\flat$ have the same $q$-expansion, and $1-VU$ kills constants. By rigidity on the ordinary locus they coincide. \emph{Standard.}
+\item[(c)] \emph{Unfolding at the canonical lift.} On the ordinary locus, $VF(E)=F(E/E[p]^{\rm can})$ and $UF(E)=\frac1p\sum_{C\ne{\rm can}}F(E/C)$. Suppose $z$ is fixed by the Frobenius lift, which holds when the classes of the primes above $p$ act trivially on the Atkin--Lehner orbit of $\tau_z$, e.g.\ for class number one. Then the $p$ non-canonical quotients of $E_z$ are $E_z^{\sigma_{\bar{\mathfrak p}}}\simeq E_z$ and the $p-1$ points of conductor $p$ in $T_p(z)$. This gives the displayed formula with $\mathcal L$ in place of $\log_pY$. \emph{Elementary.}
+\item[(d)] \emph{Identification.} $\frac{2cBz}{\sqrt{P(z)}}\mathcal L(\zeta)=\log_pY(\zeta,w)$. This is the $p$-adic analogue of the Gross--Zagier conjecture, (P4), via the crystalline realization of the Brown--Fonseca extension. \emph{Conjecture.}
+\end{enumerate}
+
+\emph{Evidence for (d).}
+\begin{itemize}
+\item Modulo $p$: seven (series, prime) pairs.
+\item Beyond: five independent $p$-adic digits, namely second and third digits at $p=13$ for $z=1/54$ and $z=-1/12$, and the second digit at $p=61$ for $z=1/54$. The real-place numbers $Y$ were identified by \texttt{lindep}, independently of all $p$-adic data.
+\item Modulo $13^3$ the measured values are $1+10\cdot13+3\cdot13^2$ ($z=1/54$) and $1+12\cdot13+1\cdot13^2$ ($z=-1/12$), equal to the predictions.
+\item Technically, modulo $p^K$ the denominator needed is $H(t)^{2p^{K-1}}(1-ct^2)^{K(p-1)}$, the Katz-type growth.
+\end{itemize}
+
 \emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
 
 \subsection*{Other open points}

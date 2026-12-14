@@ -23,12 +23,12 @@ import os, time, runpy
 import cypari2
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-def padic_ratio(p, z, B, Wexpr, K=2):
+def padic_ratio(p, z, B, Wexpr, K=2, M=None, E=None):
     pk = cypari2.Pari(); pk.allocatemem(6 * 10**9)
     pk('a=10;b=3;c=9;')
     pk('EtaM(d,L,m)=my(s=Mod(1,m)*eta(q+O(q^(ceil(L/d)+1)))); subst(s,q,q^d)+O(q^L)')
     pk('revN(T,L)=my(Qs=t+O(t^2),k=2,Tp=deriv(T,q)); while(k<L, k=min(2*k,L); Qs=truncate(Qs)+O(t^k); Qs=Qs-(subst(T,q,Qs)-t)/subst(Tp,q,Qs)); Qs')
-    m = p**K; M, E = K * p, K * (p - 1); L = int((M * (p - 1) + 2 * E + 60) * 1.15) + 50
+    m = p**K; M = M or 2 * p**(K - 1); E = E or K * (p - 1); L = int((M * (p - 1) + 2 * E + 60) * 1.1) + 80   # H-exponent 2p^(K-1), pole order K(p-1)
     pk(f'm={m}'); pk(f'L={L}')
     pk('E1=EtaM(1,L,m);E2=EtaM(2,L,m);E3=EtaM(3,L,m);E6=EtaM(6,L,m)')
     pk('tq=q*E1^4*E6^8/(E2^8*E3^4); f0q=E2^6*E3/(E1^3*E6^2); xq=tq*(1-a*tq+c*tq^2)/(1-c*tq^2)^2; Fq=(1-c*tq^2)*f0q^2; gq=2*Fq*q*deriv(xq)')
