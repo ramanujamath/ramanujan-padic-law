@@ -296,6 +296,22 @@ This was checked directly from the series, without the Frobenius matrix: $65$ se
 
 Part (2) gives an exact finite-sum formula for the anomaly. It suggests an elementary origin. Run the recurrence for $v_{p+k}$ across $n=p$: the term $v_{p-1}=\binom{2p-2}{p-1}u_{p-1}$ is divisible by $p$, and its coefficient $4c(p)(4p^2-1)$ supplies another factor $p$. Together they inject $p^2\cdot4c\,\varepsilon_p$ times the second solution $s$. The modulo $p^2$ factorization of Observation~\ref{obs:dichotomy} loses exactly this term.
 
+\begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
+Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$ $(m=n-1)$ for $n\ge2$, with $w_0=0$ and $w_1=1$. Then $s_k=\frac12\binom{2k}kw_k$ for $0\le k<p$.
+\end{lemma}
+\begin{proof}
+Put $\tilde s_n=\frac12\binom{2n}nw_n$. Since $\binom{2n}n=\frac{2(2n-1)}n\binom{2n-2}{n-1}$ and $4c\,m(4m^2-1)\binom{2n-4}{n-2}=2c(2n-1)m^2\binom{2n-2}{n-1}$, dividing the third-order recurrence at $n$ by $2(2n-1)\binom{2n-2}{n-1}$ gives Zagier's recurrence at $n$. So $\tilde s$ satisfies the third-order recurrence for $n\ge2$, and $\tilde s_0=0$, $\tilde s_1=1$. For $k<p$ the leading coefficient $k^3$ is a unit, so $s_k\equiv\tilde s_k$.
+\end{proof}
+Hence
+\[
+\chi(p)X_p\equiv2c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)\binom{2k}kw_kz^k\pmod p .
+\]
+The sequence $w$ is the classical companion of $u$ in Ap\'ery's method. Its Ap\'ery limits $\lim w_n/u_n$ were computed to $40$ digits, $|w_n/u_n-w_{n-1}/u_{n-1}|<10^{-37}$ at $n=700$:
+\[
+\text{6A}:\ \tfrac14\zeta(2),\quad(10,3,9):\ \tfrac12L(2,\chi_{-3}),\quad\text{L5}:\ \tfrac15\zeta(2),\quad\text{L8}:\ \tfrac12L(2,\chi_{-4}),\quad(17,6,72):\ \tfrac58L(2,\chi_{-3}).
+\]
+For L9 and the two Legendre-type families the ratio does not converge by $n=700$. So $\sum_k\binom{2k}kw_kx^k$ solves $\mathcal Dy=2x$, and it is an Eichler-type integral attached to a weight-three Eisenstein series with the character shown. Observation~\ref{obs:closed} thus says the anomaly is the truncation of an Eisenstein Eichler integral at the CM point $z$. This suggests that (G3) is an instance of Katz's $p$-adic Kronecker limit formula \cite{Katz76}. That formula expresses $p$-adic Eisenstein values at CM points through $p$-adic logarithms of elliptic units. It would explain why $W$ is a unit times primes above the primes $\ell\mid\mathrm{den}(z)$ (Conjecture~\ref{conj:A}). This link is not yet checked.
+
 \begin{observation}[Beukers' congruence on these families]\label{obs:beukers}
 $F(t)\equiv F_p(t)F(t^\sigma)$ holds modulo $p^3$ for all seven good families of Theorem~\ref{thm:pullbacks}, and only modulo $p^2$ for all eight C-families ($p=7,11$; \texttt{g1\_beukers\_check.py}). This agrees with \cite[Theorem~1.13, Remark~1.14]{Beu}.
 \end{observation}
@@ -368,6 +384,7 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{CTYZ} H.~H.~Chan, Y.~Tanigawa, Y.~Yang and W.~Zudilin, New analogues of Clausen's identities arising from the theory of modular forms, \emph{Adv. Math.} \textbf{228} (2011), 1294--1314.
 \bibitem{Col} R.~F.~Coleman, Dilogarithms, regulators and $p$-adic $L$-functions, \emph{Invent. Math.} \textbf{69} (1982), 171--208.
 \bibitem{Dw69} B.~Dwork, $p$-adic cycles, \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{37} (1969), 27--115.
+\bibitem{Katz76} N.~M.~Katz, $p$-adic interpolation of real analytic Eisenstein series, \emph{Ann. of Math. (2)} \textbf{104} (1976), 459--571.
 \bibitem{KatzDwork} N.~M.~Katz, Travaux de Dwork, in: \emph{S\'eminaire Bourbaki 1971/72}, Lecture Notes in Math. \textbf{317}, Springer, Berlin, 1973, 167--200.
 \bibitem{Zag} D.~Zagier, Integral solutions of Ap\'ery-like recurrence equations, in: \emph{Groups and Symmetries}, CRM Proc. Lecture Notes \textbf{47}, Amer. Math. Soc., Providence, 2009, 349--366.
 \bibitem{Zud} W.~Zudilin, Ramanujan-type supercongruences, \emph{J. Number Theory} \textbf{129} (2009), 1848--1857.
