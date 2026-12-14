@@ -84,3 +84,18 @@ if __name__ == '__main__':
     print('rho_p = x^p(alpha P_p + beta s_p), beta = -4c u_{p-1}:', check_rho())
     n, g, t, bad = check_series()
     print(f'anomaly closed form: {n} series, {g}/{t} prime checks, failures {bad[:10]}')
+
+def check_alpha(pmax=80):
+    """alpha_p == 2(u_p - b)/p^2 mod p (Proposition prop:defect); also u_p == b mod p^2."""
+    import h1_frobenius as H
+    out = {}
+    for nm, (a, b, c) in list(FAMS.items()) + [('toy (2,1,1)', (2, 1, 1))]:
+        ok = n = 0
+        for p in primes(13, 32):
+            if c % p == 0: continue
+            Phi, G, F = H.frob(a, b, c, p, p + 1)
+            al = md(Fr(Phi[0][0][p] - G[0][p]) / p**2, p)
+            u = zag(a, b, c, p + 1); d = u[p] - b
+            n += 1; ok += d % (p*p) == 0 and (al - 2*(d // (p*p))) % p == 0
+        out[nm] = (ok, n)
+    return out

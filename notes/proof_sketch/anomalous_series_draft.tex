@@ -294,7 +294,32 @@ This was checked directly from the series, without the Frobenius matrix: $65$ se
 \end{enumerate}
 \end{observation}
 
-Part (2) gives an exact finite-sum formula for the anomaly. It suggests an elementary origin. Run the recurrence for $v_{p+k}$ across $n=p$: the term $v_{p-1}=\binom{2p-2}{p-1}u_{p-1}$ is divisible by $p$, and its coefficient $4c(p)(4p^2-1)$ supplies another factor $p$. Together they inject $p^2\cdot4c\,\varepsilon_p$ times the second solution $s$. The modulo $p^2$ factorization of Observation~\ref{obs:dichotomy} loses exactly this term.
+Part (2) gives an exact finite-sum formula for the anomaly. Its origin is elementary: running the recurrence for $v_{p+k}$ across $n=p$, the term $v_{p-1}$ is divisible by $p$ and its coefficient supplies another factor $p$. Proposition~\ref{prop:defect} makes this precise.
+
+\begin{proposition}[the defect in degrees below $2p$]\label{prop:defect}
+Let $p\ge5$, $p\nmid c$, and assume $u_p\equiv u_1=b\pmod{p^2}$. Then, modulo $p^3$, the coefficients of $\Phi_{00}-G_0$ vanish in degrees $<p$, and for $0\le k<p$
+\[
+[x^{p+k}](\Phi_{00}-G_0)\equiv p^2\Bigl(\frac{2(u_p-b)}{p^2}\,v_k-4c\,\varepsilon_p\,s_k\Bigr)\pmod{p^3}.
+\]
+In particular part~(1) of Observation~\ref{obs:closed} holds in degrees below $2p$, with $\alpha_p\equiv2(u_p-b)/p^2$ and $\beta_p=-4c\varepsilon_p$.
+\end{proposition}
+\begin{proof}
+Write $U(x^p)=I+N(x^p)$, so $U(x^p)^{-1}=I-N(x^p)+O(x^{2p})$. The $(j,0)$ entries of $U$ are $F_0,\theta F_0,\theta^2F_0$; each has $x^1$-coefficient $v_1$. Hence, for $0\le k<p$,
+\[
+[x^{p+k}]\Phi_{00}=v_{p+k}-v_1\bigl(F_0[k]+pF_1[k]+p^2F_2[k]\bigr),\qquad [x^k]\Phi_{00}=v_k=[x^k]G_0 .
+\]
+For $k<p$ the coefficients $F_i[k]=[v^i]r_k(v)$ are $p$-integral, so $F_0[k]+pF_1[k]+p^2F_2[k]\equiv r_k(p)\pmod{p^3}$. Also $G_0$ has no terms of degree $\ge p$.
+
+The sequences $k\mapsto v_{p+k}$ and $k\mapsto r_k(p)$ satisfy the same recurrence, the third-order recurrence shifted by $p$. Let $\sigma_k$ be its solution with $\sigma_{-1}=1$, $\sigma_0=0$. Then exactly
+\[
+v_{p+k}=v_p\,r_k(p)+v_{p-1}\,\sigma_k .
+\]
+First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $k\ge2$ the recurrence for $\sigma_k/p$ reduces modulo $p$ to the unshifted one, so $\sigma_k\equiv4cp\,s_k\pmod{p^2}$. Next, $\binom{2p-2}{p-1}=\frac{p}{2(2p-1)}\binom{2p}p\equiv-p\pmod{p^2}$, so $v_{p-1}\equiv-p\,\varepsilon_p\pmod{p^2}$. Therefore $v_{p-1}\sigma_k\equiv-4c\,\varepsilon_p\,p^2s_k\pmod{p^3}$.
+
+Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
+\end{proof}
+
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation is now proved in degrees below $2p$; that $\rho_p$ vanishes in degrees $\ge2p$ remains numerical. Part~(2), the passage from $\rho_p$ to $S_p$, is still Observation~\ref{obs:rho}.
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
 Let $w_n\in\Q$ solve Zagier's recurrence $n^2w_n=(am^2+am+b)w_{n-1}-cm^2w_{n-2}$ $(m=n-1)$ for $n\ge2$, with $w_0=0$ and $w_1=1$. Then $s_k=\frac12\binom{2k}kw_k$ for $0\le k<p$.
