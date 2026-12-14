@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 11). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 12). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -582,6 +582,27 @@ F_{{\rm C},p}(x)\equiv\Lambda_p(x)\pmod{p^2},\qquad\text{anomaly}=\frac{\Lambda_
 \]
 
 \paragraph{Where $K$ enters (heuristic, to be checked).} The series involves $(A+B\theta_x)$, so evaluating $(A+B\theta_x)\Lambda_p$ at $z$ brings in $\theta_x\log Q(w^\sigma)$, i.e.\ the derivative of the excellent lift. At an ordinary CM point the excellent lift is realized by an isogeny of degree $p$, $\tau\mapsto(a\tau+b)/(c\tau+d)$ with determinant $p$. So the derivative contains the factor $p/(c\tau_0+d)^2$, where $c\tau_0+d\in\mathcal O_K$ has norm $p$, possibly times an Atkin--Lehner degree. This is the first place in the computation where an element of $K$ itself, rather than of the real subfield $\Q(\sqrt6)$, appears. The level structure at $3$ constrains $c\tau_0+d$ to a suborder, as in the third-pass discussion, so $c\tau_0+d$ differs from the normalized generator $\pi_{\mathfrak p}$ by a fixed element supported above $3$. The Frobenius-twisted logarithm of that fixed element is the candidate for $\Imk\log_p(1+\sqrt{-2})$. Making this exact is the remaining computation in (G3).
+
+\subsection{An elementary form of the pull-back, and a negative test (tenth pass)}
+
+\paragraph{Ballot-number identity.} Lagrange inversion applied to Theorem~\ref{thm:pullbacks} gives, for 6A from Apéry and for $(10,3,9)$ from Apéry respectively,
+\[
+\binom{2n}nu^{\rm 6A}_n=\sum_{k=0}^n(-1)^{n-k}\frac{2k+1}{n+k+1}\binom{2n}{n-k}a_k,\qquad
+\binom{2n}nu^{(10,3,9)}_n=\sum_{k=0}^n\frac{2k+1}{n+k+1}\binom{2n}{n-k}a_k,
+\]
+where $a_k$ are Apéry's numbers. This follows from $[x^n]\bigl((1\mp w)w^k\bigr)$ with $w=x(1\mp w)^2$, using $k\binom{2n}{n-k}+(k+1)\binom{2n}{n-k-1}=\frac{n(2k+1)}{n+k+1}\binom{2n}{n-k}$. It was also checked for $n<30$. Consequently
+\[
+S_p=\sum_{k<p}a_k\,I_k,\qquad I_k=\sum_{n=k}^{p-1}(A+Bn)(\mp1)^{n-k}\frac{2k+1}{n+k+1}\binom{2n}{n-k}z^n,
+\]
+which splits the anomaly into elementary truncated ballot sums $I_k$ and Apéry-number sums at $w_0$. This is the natural setting for a Sun-type proof modulo $p^3$.
+
+\paragraph{Negative test.} At the $129$ primes $29\le p<4000$ split in $\Q(\sqrt6)$, $X_p$ for 6A at $1/96$ is \emph{not} a small rational combination of the following quantities (fit on $40$ primes, failed on all $89$ held-out ones):
+\begin{itemize}
+\item the Apéry deformation ratio $R_1/R_0$, where $R_j=\sum_{k<p}[v^j]r_k(v)\,w_0^k$, and its $\chi$-twist;
+\item $q_p(2)$ and $q_p(3)$;
+\item the Fermat quotients of $w_0$, $1-w_0$ and $5-2\sqrt6$.
+\end{itemize}
+So the $\Q(\sqrt{-2})$-component is not produced by first-order quantities attached to $w_0$. It must come from the genuinely second-order, CM part of the computation: the unit-root coordinates and the isogeny factor of the ninth pass.
 
 \section{The seventy series}\label{sec:table}
 Columns: the series $\sum(A+Bn)u_nz^n$ in the family; $D$; the field $k$ and $X_p$ (Conjecture~\ref{conj:A}); the constant $c$ of Conjecture~\ref{conj:B} in the representative fit (canonical only when $k$ is real or $k=\Q$; see Remark~\ref{rem:c}); and the number of held-out primes on which the $p^4$ identity was checked. Exact coefficient lists are in \texttt{data/anomalous/fit\_p3dilog.json} (rational $W$) and \texttt{fit\_p3q2\_lean\_all.json} (quadratic $W$).
