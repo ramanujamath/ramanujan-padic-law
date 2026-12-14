@@ -60,7 +60,7 @@ import glob as _g
 LVO = {}
 for f_ in _g.glob(os.path.join(ROOT, 'data', os.environ.get('LVDIR', 'lvals'), 'odd_*.txt')):
     dd = int(os.path.basename(f_)[4:-4])
-    if abs(dd) > 60: continue
+    if abs(dd) > int(os.environ.get('LVMAX', 60)): continue
     tab = {}
     for l_ in open(f_):
         a_ = l_.split()

@@ -67,6 +67,7 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
         Dp = fund_disc(D * m)
         if Dp < 0: Ls.add(Dp)
     if LALL: Ls |= set(LVO)
+    Ls |= {int(x) for x in os.environ.get('LEXTRA', '').split(',') if x}
     Ls = [d for d in Ls if d in LVO or d == D]
     cm_same = m is not None and fund_disc(m) == fund_disc(D)
     rat = sunits(Sd, int(os.environ.get('RATB', 100)))[:int(os.environ.get('RATN', 12))]
@@ -81,6 +82,17 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
         if m2 == m: continue
         q2 = quad_sunits2(m2, Sd, U=int(os.environ.get('QU', 40)), WMAX=int(os.environ.get('QW', 200)), cap=int(os.environ.get('QCAP', 16)))
         extra.append((m2, q2, li2_table(m2, q2, PMIN, PMAX)))
+    # explicit extra elements: EXTRA_ELTS="m:u,v,w;m:u,v,w" -> Li2 of (u+v sqrt m)/w (both components);
+    # EXTRA_LOGS="m:u,v;..." -> first-order feature Im_{Q(sqrt m)} log_p(u+v sqrt m), used in products
+    xel = {}
+    for tok in [t for t in os.environ.get('EXTRA_ELTS', '').split(';') if t]:
+        mm_, e_ = tok.split(':'); xel.setdefault(int(mm_), []).append(tuple(int(c) for c in e_.split(',')))
+    for m2, els in xel.items():
+        extra.append((m2, els, li2_table(m2, els, PMIN, PMAX)))
+    xlogs = []
+    for tok in [t for t in os.environ.get('EXTRA_LOGS', '').split(';') if t]:
+        mm_, e_ = tok.split(':'); u_, v_ = (int(c) for c in e_.split(','))
+        xlogs.append((int(mm_), pari(f'{u_}+{v_}*x')))
     base_q = S
     rows = []; F = {}
     def add(name, val): F.setdefault(name, []).append(val % p)
@@ -102,6 +114,16 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
         tw = kron(m, p) if m else 1
         feats = {}
         for d in Ls: feats[f'L{d}'] = ch * (L if d == D else LVO[d][p])
+        for c_ in [int(x) for x in os.environ.get('LTW', '').split(',') if x]:
+            kc = kron(c_, p)
+            for d in Ls:
+                lv_ = L if d == D else LVO[d][p]
+                feats[f'[{c_}]chL{d}'] = kc * ch * lv_; feats[f'[{c_}]L{d}'] = kc * lv_
+        if os.environ.get('LPLAIN'):
+            for d in Ls: feats[f'plainL{d}'] = (L if d == D else LVO[d][p])
+        for j2, (m2, g2) in enumerate(xlogs):
+            if m2 % p == 0: continue
+            first[f'X{m2}_{j2}'] = imlog_lift(g2, m2, p)[0] % p
         names = list(first)
         if LEAN:
             Xp = 0
@@ -122,6 +144,12 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
             for k, v in feats.items():
                 if k.startswith('Li2b'): add('tw*' + k, tw * v)
                 else: add(k, v)
+            for c_ in [int(x) for x in os.environ.get('LIN_CHARS', '').split(',') if x]:
+                kc = 1 if c_ == 1 else kron(c_, p)
+                for n_ in names: add(f'lin[{c_}]_{n_}', kc * first[n_])
+                if os.environ.get('PROD_CHARS') and c_ != 1:
+                    for a_ in range(len(names)):
+                        for b_ in range(a_, len(names)): add(f'[{c_}]{names[a_]}*{names[b_]}', kc * first[names[a_]] * first[names[b_]])
             for m2, q2, tab2 in extra:
                 t2 = kron(m2, p)
                 for j, e in enumerate(q2):
