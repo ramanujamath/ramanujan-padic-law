@@ -232,6 +232,13 @@ Conventions for the manuscript:
   the real-place shadow of Im_k with k imaginary. The even combination has signature (+,+,+) = that of 6.4.a.a and is not
   log|W| (ratios −0.325, −0.209). V for 6A/L5 is neither combination; open. Also: V − (−G/κ) is not a multiple of the
   AL-signed Eisenstein series E(τ,2) for 6A (ratios vary).
+  → (B, 2026-12-14) Wrote "Toward a p-adic proof of (G3)" in notes/proof_sketch/anomalous_series_draft.tex: steps
+  (P0) anomaly = truncated companion [partly proved], (P1) Coleman overconvergence of the depleted Eichler integral of the
+  meromorphic g [standard], (P2) Katz evaluation at the ordinary CM point [standard ingredients], (P3) a BDP-type p-adic
+  Abel–Jacobi formula for meromorphic Eichler integrals = p-adic higher Green function at ordinary CM points [open; cf. Hassan
+  arXiv:2509.09446, Darmon–Vonk RNT 2025 for the Cerednik–Drinfeld setting], (P4) Kummer class in Ext^1(Q(0),Q(1)) from the
+  Tate part of Sym^2 of the CM motive [open p-adic analogue of Li / Bruinier–Ehlen–Yang]. The archimedean identity is the
+  numerical confirmation of (P3)–(P4).
 
 ## Log
 

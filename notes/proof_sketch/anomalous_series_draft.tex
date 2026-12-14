@@ -539,6 +539,34 @@ The following have been tested for 6A at $1/96$, where $X_p$ lies in $\Q(\sqrt{-
 \end{itemize}
 At an ordinary CM point the excellent lift sends $w_0$ to its Shimura-reciprocity conjugate, which is in $\{w_0,1/w_0\}$ and still free of $K$. The first place where an element of $K=\Q(\sqrt{-2})$ itself appears is the derivative term $\theta_xw^\sigma$ in $(A+B\theta_x)\Lambda_p$. At the CM point it carries the isogeny factor $p/(c\tau_0+d)^2$, with $c\tau_0+d\in\mathcal O_K$ of norm $p$ and constrained by the level structure at $3$, which also involves the unit-root coordinates of Katz's splitting. The expected outcome is that the fixed difference between $c\tau_0+d$ and the normalized generator of $\mathfrak p$ is a generator of a prime above $3$, namely $1+\sqrt{-2}$. We have not carried this out.
 
+\subsection*{\texorpdfstring{Toward a $p$-adic proof of (G3)}{Toward a p-adic proof of (G3)}}
+We describe the route to a proof of (G3), for the C-families with real $k$ first. Each step is marked as \emph{proved here}, \emph{standard} (with reference), \emph{numerical}, or \emph{open}.
+
+\begin{enumerate}
+\item[(P0)] \emph{The anomaly as a truncated companion.} We have $\chi(p)X_p\equiv2c\,\varepsilon_pz\,((A+B\theta)(2s_p))(z)\pmod p$, with $2s_k=\binom{2k}kw_k$.
+\begin{itemize}
+\item The Frobenius-matrix form in degrees $<2p$ is proved here (Proposition~\ref{prop:defect}, Lemma~\ref{lem:companion}).
+\item The passage from $\rho_p$ to $S_p$ (Observation~\ref{obs:rho}) and the vanishing of $\rho_p$ in degrees $\ge2p$ are numerical.
+\item Both reduce to the corrected Dwork congruence (Proposition~\ref{prop:corrected}) together with (G1) and (G2). The Frobenius structure on the rank-four $\mathcal D$-module obtained by adjoining the inhomogeneous solution $y$ of $\mathcal Dy=2x$ ought to give both at once, and this is the cleanest way to organize (P0). Open.
+\end{itemize}
+
+\item[(P1)] \emph{Overconvergence.} The form $g=2x\,h$ has weight four and is meromorphic, with poles only at CM points (Observation~\ref{obs:poles}). Coleman's theorem on $\theta^{k-1}$ and $p$-depletion \cite{Col96} then gives the following. The $p$-depleted form $g^\flat$, and its Eichler integral $\Psi^\flat=\theta^{-3}g^\flat$ of weight $-2$, are rigid analytic on the ordinary locus of $X_0(N)$ minus the residue discs of the poles. For $p$ inert in the field of a pole, that pole lies in a supersingular disc and is not removed. Standard, modulo the routine extension from holomorphic to meromorphic forms.
+
+\item[(P2)] \emph{Evaluation at the CM point.} For $p$ split in $K_z=\Q(\sqrt{D_z})$ the CM point $\tau_z$ is the canonical lift of an ordinary point, and the Frobenius lift fixes it up to Galois conjugation. Katz's unit-root splitting gives $\Psi^\flat$ and $\theta\Psi^\flat$ meaningful values there. Observation~\ref{obs:depleted} identifies the reduction mod $p$ of $F\,\Psi^\flat$ with $2s_p$ up to a series in $x^p$, and $\theta$ kills that series. The truncation of $(A+B\theta)F$ vanishes at the $1/\pi$ point. Together these give
+\[
+\chi(p)X_p\equiv\frac{4c\,\varepsilon_pBz}{\sqrt{P(z)}}\,\bigl(\theta^{-2}(xh)\bigr)^\flat(\tau_z)\pmod p .
+\]
+Open in detail, but each ingredient is standard: Katz's $p$-adic Maass--Shimura operator at CM points, and Coleman's $\theta^{-1}$ on depleted forms.
+
+\item[(P3)] \emph{A Bertolini--Darmon--Prasanna formula.} For a cusp form $f$ of weight $k$, Bertolini, Darmon and Prasanna express the $p$-adic Abel--Jacobi image of a generalized Heegner cycle through $\theta^{1-k}f^\flat$ evaluated at CM points \cite[\S3]{BDP}. Our $(\theta^{-2}(xh))^\flat(\tau_z)$ is the analogue with $f$ replaced by the meromorphic $g$, whose principal parts sit at the CM points $\tau_{\rm pole}$. The expected statement is that it equals the $p$-adic Abel--Jacobi (syntomic) regulator of a cycle $\Delta_{z,{\rm pole}}$ on the Kuga--Sato threefold, supported on the CM fibres over $\tau_z$ and $\tau_{\rm pole}$. This is the $p$-adic counterpart of the Gross--Kohnen--Zagier interpretation of $G_2(\tau_z,\tau_{\rm pole})$ as the archimedean height of Heegner cycles. Hassan \cite{Has25} and Darmon--Vonk \cite{DV25} construct $p$-adic higher Green functions of this kind in the $p$-adic upper half-plane (Cerednik--Drinfeld) setting. The ordinary-CM version needed here is open.
+
+\item[(P4)] \emph{Reduction to a Kummer class.} Over a CM point, $\mathrm{Sym}^2H^1(E_z)$ splits as $\Q(-1)\oplus(\psi^2\text{-part})$. The component that is not killed by the Atkin--Lehner symmetry argument, i.e.\ the absence of matching cusp forms, is the Tate part. There the extension group is $\mathrm{Ext}^1(\Q(0),\Q(1))=(\text{field})^\times\otimes\Q$: a Kummer class. Its real regulator is $\log|W|$ and its $p$-adic regulator is $\log_pW$. Averaging over the Galois orbit of the CM points (the trace to the genus field) puts $W$ in the quadratic subfield $k$ of the genus field. This step is the $p$-adic analogue of the algebraicity of higher Green functions at CM points. That algebraicity was conjectured by Gross--Zagier \cite[Ch.~V]{GZ}, proved on average by Bruinier--Ehlen--Yang \cite{BEY} and at a single CM point by Li \cite{Li21}. A $p$-adic factorization of the same kind, for CM values of $p$-adic theta functions, is due to Daas \cite{Daas}. The $p$-adic statement for ordinary CM points is open.
+\end{enumerate}
+
+\emph{What the numerics already confirm.} (P4) predicts that the real and the $p$-adic regulator are logarithms of the same $W$. This is exactly Observation~\ref{obs:arch}: $34$ of $34$ series, to about $80$ digits, with the archimedean side computed independently of all $p$-adic data. The imaginary-$k$ families fit too. There the Kummer element satisfies $|W/W'|=1$, so the real regulator vanishes, and so does the signed Green function. So the shape of (P3)--(P4) is confirmed. What a proof still needs is (P0) and (P3), that is, a $p$-adic Abel--Jacobi formula for meromorphic Eichler integrals at ordinary CM points.
+
+\emph{Expected scope.} The route covers the C-families on $X_0(N)^+$: 6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9. For L9 the Atkin--Lehner-invariant cusp forms $9.4.a.a$ and $6.4.a.a$ have to be shown to contribute nothing; Kohnen--Zagier signs do this except at two series, and the two-pole fit covers those. The Legendre-type families and the non-C families (Franel$^4$, Cooper 7, AZ$(14,6,192,-12)$) need separate treatment.
+
 \subsection*{Other open points}
 \begin{itemize}
 \item Leg$(54,21,729)$ is related to Domb only by a cubic relation, not yet covered by Theorem~\ref{thm:pullbacks}.
@@ -564,6 +592,13 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Dw69} B.~Dwork, $p$-adic cycles, \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{37} (1969), 27--115.
 \bibitem{Katz76} N.~M.~Katz, $p$-adic interpolation of real analytic Eisenstein series, \emph{Ann. of Math. (2)} \textbf{104} (1976), 459--571.
 \bibitem{GZ} B.~H.~Gross and D.~B.~Zagier, Heegner points and derivatives of $L$-series, \emph{Invent. Math.} \textbf{84} (1986), 225--320.
+\bibitem{BDP} M.~Bertolini, H.~Darmon and K.~Prasanna, Generalized Heegner cycles and $p$-adic Rankin $L$-series, \emph{Duke Math. J.} \textbf{162} (2013), 1033--1148.
+\bibitem{BEY} J.~H.~Bruinier, S.~Ehlen and T.~Yang, Average CM-values of higher Green's function and factorization, \emph{Amer. J. Math.} \textbf{144} (2022), 1241--1298; arXiv:1812.08523.
+\bibitem{Col96} R.~F.~Coleman, Classical and overconvergent modular forms, \emph{Invent. Math.} \textbf{124} (1996), 215--241.
+\bibitem{Daas} M.~A.~Daas, CM-values of $p$-adic $\Theta$-functions, arXiv:2309.17251.
+\bibitem{DV25} H.~Darmon and J.~Vonk, $p$-adic Green's functions for real quadratic geodesics, \emph{Res. Number Theory} \textbf{11} (2025), Paper 40.
+\bibitem{Has25} H.~Hassan, $p$-adic higher Green's functions for Stark--Heegner cycles, arXiv:2509.09446.
+\bibitem{Li21} Y.~Li, Algebraicity of higher Green functions at a CM point, arXiv:2106.13653.
 \bibitem{KatzDwork} N.~M.~Katz, Travaux de Dwork, in: \emph{S\'eminaire Bourbaki 1971/72}, Lecture Notes in Math. \textbf{317}, Springer, Berlin, 1973, 167--200.
 \bibitem{Zag} D.~Zagier, Integral solutions of Ap\'ery-like recurrence equations, in: \emph{Groups and Symmetries}, CRM Proc. Lecture Notes \textbf{47}, Amer. Math. Soc., Providence, 2009, 349--366.
 \bibitem{Zud} W.~Zudilin, Ramanujan-type supercongruences, \emph{J. Number Theory} \textbf{129} (2009), 1848--1857.
