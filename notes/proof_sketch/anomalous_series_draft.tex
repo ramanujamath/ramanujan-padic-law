@@ -753,7 +753,13 @@ where $\log Y=\frac{2cBz}{\sqrt{P(z)}}\sum_{z'}V(z')$ is a Gross--Zagier value f
 \log Y=0.530177\ (z=-1/12,\,p=13),\quad -1.248018\ (1/54,\,13),\quad -6.725826\ (1/100,\,19).
 \]
 None of these is a small combination of $\log2,\dots,\log19$ at $10^{-9}$. They are expected to involve primes up to about $9p^2/4$, from the Gross--Zagier factorization for discriminants $-3p^2$ and $-3$.
-\item Identifying $Y$, and checking $\log_pY$ against the second $p$-adic digit, is the next test of (P3).
+\item \emph{Identification of $Y$ for $z=1/54$, $p=13$.} At $60$ digits, \texttt{lindep} finds
+\[
+13\log Y=-12\log2-64\log3+80\log5+14\log11+9\log17-40\log23
+\]
+(residual $4\cdot10^{-59}$, coefficients $\le80$, stable under adding all primes $\le37$ and the units of $\Q(\sqrt2),\Q(\sqrt3),\Q(\sqrt6)$). Only $3$ and primes inert in $\Q(\sqrt{-3})$ occur, as Gross--Zagier predicts for the discriminants $-3\cdot13^2$ and $-3$.
+\item \emph{The $p$-adic test.} With this $Y$, $v_{13}(13\log_{13}Y)=3$ and $\log_{13}Y/\log_{13}W\equiv11\cdot13$, so the prediction is $C/T_0\equiv1-13+11\cdot13=1+10\cdot13\pmod{13^2}$. The measured value is $1+10\cdot13$. So an archimedean Gross--Zagier number, identified independently, predicts the second $p$-adic digit of the depleted Eichler derivative. This is one digit, i.e.\ a single check with chance agreement $1/13$, but it is exactly what the unfolded (P3) predicts.
+\item For $z=-1/12$ ($p=13$) and $z=1/100$ ($p=19$), no relation with logs of primes $\le80$ (inert, or all $\le41$) and the units above was found, at $150$ and $60$ digits respectively. Presumably the signed sum over the conductor-$p$ translates descends only to a larger field of the ring class field of conductor $p$, because of the Atkin--Lehner signs. Identifying it is the next step. For $z=-1/12$ the $13$-adic data require $\log_{13}Y\equiv0\pmod{13^3}$ relative to $\log_{13}W$.
 \end{itemize}
 The data are in \texttt{data/anomalous/p3\_cm\_values.json}.
 
