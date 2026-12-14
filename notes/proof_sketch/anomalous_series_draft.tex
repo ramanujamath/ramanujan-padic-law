@@ -1689,35 +1689,163 @@ with $W^\ast=-(25828210572268910247+3411353848357787681\sqrt{177})$, taken from 
 \end{observation}
 
 \subsection*{The other five families}
-The argument transfers line by line once two inputs are available: the eigenvalue $F[g]=\chi_{\rm fam}(p)p^2[g]$, with $\chi_{\rm fam}$ the character of Observation~\ref{obs:asdall}, and the analogue of Proposition~\ref{prop:ALSeps}, whose proof needs double poles at points \'etale over $\Z_p$ and a class with no cuspidal component. Then Propositions~\ref{prop:Lnorm} and~\ref{prop:fident}, Lemma~\ref{lem:ALfrob} (with the family's Atkin--Lehner group) and Theorem~\ref{thm:G3all} hold verbatim with $\eta_p=\chi_{\rm fam}(p)(\frac{P(z)}p)$.
+This subsection carries the argument for $(10,3,9)$ over to 6A, L5, L8, $(17,6,72)$ and L9. Proposition~\ref{prop:asdfam} proves the two-term congruence modulo $p^{3s}$ with the sign of Observation~\ref{obs:asdall} in all five families, Lemma~\ref{lem:greenfam} gives the Green-form lemma and Lemma~\ref{lem:AJ}, and Theorem~\ref{thm:G3fam} is the analogue of Theorem~\ref{thm:G3all}. What is left is (G1$_z$), as for $(10,3,9)$.
 
-\begin{observation}[the residue lies in the Tate line in all six families]\label{obs:tateall}
-In each family, $1/x$ is even in the disc coordinate $\zeta=(\tau-w)/(\tau-\bar w)$ at a pole $w$ of $x$: numerically $|c_3/c_2|<2\cdot10^{-72}$ for the Taylor coefficients of $1/x$ in $\zeta$, at $w=\frac13+0.2357i$ (6A), $\frac12+0.2887i$ $(10,3,9)$, $\frac25+\frac i5$ (L5), $\frac12+0.3536i$ (L8), $\frac12+0.4082i$ $(17,6,72)$, $\frac i6$ (L9). Since $g\propto x'^2/(x\sqrt{P(x)})$, this kills the coefficients $a_{-1},a_{-3}$ of $g$ at $w$, so the residue lies in the Tate line.
-\end{observation}
-For $(10,3,9)$ this is proved: $1/x$ is a Hauptmodul of $X_0(6)^+$, and $w$ is a fixed point of $W_3$, hence an elliptic point of order two of $\Gamma_0(6)^+$, where a Hauptmodul is even. In the other families the same argument applies once $1/x$ is known to be a Hauptmodul of a genus-zero group containing $\Gamma_0(N)$ in which $w$ is elliptic of order two. A consequence: a double pole of $g$ fixed by an Atkin--Lehner element forces that element's sign to be $+$. For L8 the sign of $W_8$ is $-$, so $W_8$ swaps the two poles rather than fixing them; this settles the sign check left open for L8 in \texttt{notes/COORDINATION.md}.
+\emph{Models.} In each family $x=t(1-at+ct^2)/(1-ct^2)^2$, $P(x)=1-4ax+16cx^2$, and $t$ is a Hauptmodul of the curve $X$ below, in the variable $\tau'$, where $\tau'=\tau+\frac12$ for $(17,6,72)$ and L9 and $\tau'=\tau$ otherwise. In $\tau'$ the coefficients of $g$ become $(-1)^ng_n$, which changes no congruence between $g(mp^s)$ and $g(mp^{s-1})$ for odd $p$. Write $\eta_d=\eta(d\tau')$.
+\[
+\begin{array}{llll}
+&X&t&\iota:\ t\mapsto\frac1{ct}\\\hline
+6\text{A}&X_0(6)&\eta_1^3\eta_6^9/(\eta_2^3\eta_3^9)&W_2\\
+\text{L5}&X_1(5)&q\prod_n(1-q^n)^{5(\frac n5)}&\langle2\rangle\\
+\text{L8}&X_0(8)&\eta_1^4\eta_4^2\eta_8^4/\eta_2^{10}&m=\left(\begin{smallmatrix}4&-3\\8&-4\end{smallmatrix}\right)\\
+(17,6,72)&X_0(6)&-\eta_2\eta_6^5/(\eta_1^5\eta_3)&W_6\\
+\text{L9}&X_0(9)&-\eta_9^3/\eta_1^3&W_9
+\end{array}
+\]
+None of these groups has elliptic points; L5 is put on $X_1(5)$ for this reason, since its poles are elliptic points of $\Gamma_0(5)$. The involution $m$ of $X_0(8)$ is $T_{1/2}W_8T_{1/2}^{-1}$, with $T_{1/2}:\tau\mapsto\tau+\frac12$.
+
+\begin{lemma}[the geometry of the five families]\label{lem:famgeom}
+Let $N(t)$ be the numerator of $dx/dt$, normalized by $N(0)=1$.
+\begin{itemize}
+\item[(a)] $P(x(t))=N(t)^2/(1-ct^2)^4$. So $s:=\sqrt{P(x)}=N(t)/(1-ct^2)^2$ is a rational function on $X$, and $g\,\omega_{\rm can}^2\,dq/q=G(t)\,\omega_t^2\,dt$ with $G(t)=2(1-ct^2)x'(t)=2N(t)/(1-ct^2)^2$, where $\omega_t$ is a local section of $\omega$ with Kodaira--Spencer image $\omega_t^2\mapsto dt$.
+\item[(b)] The cusps of $X$ are the four zeros of $x$: $t=0$, $t=\infty$ and the roots of $1-at+ct^2$. Hence $g$ vanishes at every cusp. Its only poles are the two points $u_\pm:t=\pm1/\sqrt c$, conjugate over $K_c=\Q(\sqrt c)$, and they are double.
+\item[(c)] The involution $\iota$ of the table fixes $x$ and $s$, and its fixed points are exactly $u_\pm$. An involution $W_-$ with $x\circ W_-=x$ and $s\circ W_-=-s$ swaps $u_+$ and $u_-$:
+\[
+\begin{array}{ll}
+6\text{A}:\ W_3:t\mapsto\frac{t+1}{8t-1},\quad W_6:t\mapsto\frac{1-8t}{8(t+1)};&
+\text{L8}:\ W_8:t\mapsto\frac{1-8t}{8(1-4t)},\quad W_8m:t\mapsto\frac{1-4t}{4(1-8t)};\\
+(17,6,72):\ W_2:t\mapsto\frac{1-8t}{8(1-9t)},\quad W_3:t\mapsto\frac{1-9t}{9(1-8t)};&
+\text{L9}:\ A:t\mapsto\frac{-t+\beta}{1-27\beta t},\ \beta=\frac16-\frac{\sqrt{-3}}{18},\ B=\bar A;\\
+\text{L5}:\ W_5:t\mapsto\frac{-t+\beta_5}{\beta_5t+1},\ \beta_5=\frac{5\sqrt5-11}2,\ W_5\langle2\rangle=\bar W_5.
+\end{array}
+\]
+Here $A=T_{1/3}W_9T_{1/3}^{-1}$ and $B=T_{1/3}^2W_9T_{1/3}^{-2}$, with matrices $\left(\begin{smallmatrix}3&-2\\9&-3\end{smallmatrix}\right)$ and $\left(\begin{smallmatrix}6&-5\\9&-6\end{smallmatrix}\right)$, defined over $\Q(\sqrt{-3})$, and $W_5$ on $X_1(5)$ is defined over $\Q(\sqrt5)$. The group $\mathcal A=\{1,\iota,W_-,\iota W_-\}$ is a Klein four-group, stable under $G_\Q$, and acts simply transitively on the generic fibre of $x$. Every $\gamma\in\mathcal A$ satisfies $g|_4\gamma=\varepsilon_\gamma g$ and $s\circ\gamma=\varepsilon_\gamma s$, with $\varepsilon_\iota=+1$ and $\varepsilon=-1$ on the other two elements.
+\item[(d)] The poles reduce to distinct points off the cusps modulo every prime $p\ge5$, except $p=5$ for L5: the resultant of $1-ct^2$ and $t(1-at+ct^2)$ is supported on $\{2,3\}$, except for L5, where it is $\pm5^3$.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+(a), (d) and the identities $x\circ\gamma=x$, $s\circ\gamma=\varepsilon_\gamma s$ for the maps of $t$ listed in (c) are identities of rational functions, checked exactly in \texttt{scripts/families\_al.gp}. The action of each modular involution on $t$ was identified from the eta quotients to $60$ digits (\texttt{scripts/families\_al\_numeric.gp}, which also checks $g|\gamma/g=\varepsilon_\gamma$); for $W_Q$ on $X_0(N)$ it also follows from the transformation of $\eta(d\tau)$ under $W_Q$. Since $\theta_qx=xFs$ and $g=2F\theta_qx$, we have $g=2(\theta_qx)^2/(x\,s)$. Here $x\circ\gamma=x$ gives $(\theta_qx)|_2\gamma=\theta_qx$, so $g|_4\gamma=\varepsilon_\gamma g$; this was also checked on $q$-expansions. Since $x$ has degree $4$ in $t$ and $\mathcal A$ is a group of order $4$ preserving $x$, its orbits are the generic fibres. $G_\Q$ permutes $\mathcal A$ ($A\leftrightarrow B$, $W_5\leftrightarrow W_5\langle2\rangle$) and preserves $\varepsilon$.
+(b) $x$ has degree $4$, and each curve has $4$ cusps. At a cusp $x$ vanishes, since $\theta_qx/x=F\,s$ is holomorphic on the upper half-plane and $x$ has no zero there (a zero would be a pole of $\theta_qx/x$). Then $g=2F^2x\,s$ vanishes at the cusps, as $F$ and $s$ are finite there. The poles of $g$ are those of $x$, i.e.\ $ct^2=1$; The numerator of $x$ at $t_0=\pm1/\sqrt c$ is $t_0(2-at_0)\ne0$, because $a^2\ne4c$; so $x$ has a double pole, $x'$ a triple pole, and $N(t_0)\ne0$. Hence $G$ has a double pole with leading coefficient $N(t_0)/(2c)\ne0$ in the coordinate $t-t_0$, and $s$ has a double pole.
+(c) $\iota(t)=t$ iff $ct^2=1$. $W_-$ preserves the poles of $x$. If it fixed $u_+$, it would act by $-1$ on a local coordinate $\zeta$ there, so the leading term $\kappa\zeta^{-2}$ of $s$, $\kappa\ne0$, would be invariant, contradicting $s\circ W_-=-s$. So it swaps $u_+$ and $u_-$.
+\end{proof}
+
+\begin{lemma}[the sign part]\label{lem:signfam}
+Let $\varepsilon$ be the character of $\mathcal A$ in Lemma~\ref{lem:famgeom}(c), $S(u)=\mathrm{Sym}^2H^1(E_u)$, and $V_\varepsilon=e_\varepsilon H^1(X,\Omega^\bullet_u)$ with $e_\varepsilon=\frac14\sum_{\gamma\in\mathcal A}\varepsilon_\gamma\gamma$. Then $V_\varepsilon$ is one-dimensional, it is the image of the $\iota$-invariant line of $S(u_+)$, and that line is the Tate line.
+\end{lemma}
+\begin{proof}
+Every $\gamma\in\mathcal A$ other than $\langle2\rangle$ is given by a primitive integral matrix of determinant $Q\in\{2,3,5,6,8,9\}$ with $\gamma^2\in Q\cdot\Gamma$ (for instance $m^2=-8$, $A^2=-9$), so it is induced by a cyclic isogeny $\pi_\gamma$ of degree $Q$, and $\gamma=Q^{-1}\pi_\gamma^*$ is an involution of $\mathrm{Sym}^2H^1$, as in Lemma~\ref{lem:ALSbook}(b); $\langle2\rangle$ is induced by the identity of $E$, with $\langle2\rangle^2=\langle-1\rangle=1$ on $X_1(5)$. Since $\mathcal A$ and $\varepsilon$ are $G_\Q$-stable, $e_\varepsilon$ is defined over $\Q$; it is integral for $p$ odd.
+
+\emph{Cuspidal part.} It is $(S_4\oplus\bar S_4)^\varepsilon$, and in each case $\sum_\gamma\varepsilon_\gamma\lambda_\gamma(f)=0$ for the only cusp form $f$ of $X$:
+\[
+\begin{array}{llll}
+&f&\lambda(f)\text{ on }(\iota,W_-,\iota W_-)&\\\hline
+6\text{A}&6.4.a.a&(+,+,+)&\text{all Atkin--Lehner signs }+\\
+\text{L5}&5.4.a.a&(+,+,+)&\langle2\rangle\text{ trivial; }W_5=+\text{ as }a_5=-5\\
+\text{L8}&8.4.a.a&(+,+,+)&f(\tau+\tfrac12)=-f,\ W_8=+\Rightarrow m=+\\
+(17,6,72)&6.4.a.a&(+,+,+)&\text{all Atkin--Lehner signs }+\\
+\text{L9}&\eta(3\tau)^8&(+,+,+)&f(\tau+\tfrac13)=e^{2\pi i/3}f,\ W_9=+\Rightarrow A=B=+
+\end{array}
+\]
+while $\varepsilon=(+,-,-)$ in every family. These are all the weight-four cusp forms on these curves: $\dim S_4=1$ for $\Gamma_0(6)$, $\Gamma_1(5)$, $\Gamma_0(8)$, $\Gamma_0(9)$, and $S_4=0$ for $\Gamma_0(M)$, $M\le4$. On $\bar S_4$ the elements act through their complex conjugates, which lie in $\mathcal A$ with the same eigenvalue. So the cuspidal part of $V_\varepsilon$ is $0$. For L9 this replaces the three-dimensional space found at level $36$ in the variable $\tau$ (\texttt{scripts/asd\_cusp\_dims.py}): there only the Atkin--Lehner elements of $\Gamma_0(36)$ were imposed, while $A$ and $B$ are not of that form.
+
+\emph{Pole part.} It is $S(u_+)\oplus S(u_-)$ (after extending scalars to $K_c$), and $W_-$ swaps the two summands, so its $\varepsilon$-part is the image of $S(u_+)^{\iota=+1}$. $\iota$ fixes $u_+$, so $\pi_\iota$ is an endomorphism of $E_{u_+}$ of degree $Q$ (an automorphism for $\langle2\rangle$), acting on the two CM eigenlines $\omega,\eta$ of $H^1(E_{u_+})$ by $\psi,\bar\psi$ with $\psi\bar\psi=Q$. So $\iota$ acts on $\omega^2,\omega\eta,\eta^2$ by $\lambda^2,1,\bar\lambda^2$ with $\lambda=\psi/\sqrt Q$. By Kodaira--Spencer $\omega^2$ at $u_+$ is the cotangent line of $X$, on which an involution fixing the non-elliptic point $u_+$ acts by $-1$. So $\lambda^2=\bar\lambda^2=-1$, and the eigenvalues are $-1,+1,-1$. The invariants are the Tate line.
+\end{proof}
+
+\begin{lemma}[the eigenvalue]\label{lem:eigfam}
+Let $D$ be the discriminant of the CM field of $E_{u_\pm}$ and $\chi_{\rm fam}=\chi_D\chi_c$ (the table after Observation~\ref{obs:asdall}). For every prime $p\ge5$ (and $p\ne5$ for L5), the crystalline Frobenius satisfies $F[g]=\mu[g]$ with $\mu=\chi_{\rm fam}(p)\,p^2$.
+\end{lemma}
+\begin{proof}
+For a CM point $u$ let $\alpha_u\in\mathrm{End}(E_u)$ be the element acting on invariant differentials by $f_u\sqrt{d_K}$, for a fixed $\sqrt{d_K}\in\overline\Q$, as before Lemma~\ref{lem:tatechar}, and let $T_u=\sqrt D\,\alpha_u\otimes d\in\mathrm{End}^0(H^1)\otimes\det H^1=S(u)$, where $d$ is a generator of $\det H^1(E_u)$; $T_u$ spans the Tate line. An isogeny between CM curves commutes with the normalized $\alpha$'s, so $W_-T_{u_+}=T_{u_-}$ with the normalization $Q^{-1}\pi^*$. By Lemma~\ref{lem:signfam} the residue of $[g]$ at $u_+$ is $\lambda T_{u_+}$ for a scalar $\lambda\ne0$ (nonzero because the pole is double), and since $[g]$ lies in $V_\varepsilon$, its residue at $u_-$ is $-W_-(\lambda T_{u_+})=-\lambda T_{u_-}$.
+
+Extend scalars linearly to $\overline\Q_p$; then $F$ is linear and maps the residue part at $u$ to that at $\phi(u)$, where $\phi(u_+)=u_+$ if $p$ splits in $K_c$ and $\phi(u_+)=u_-$ if $p$ is inert. Reduction modulo $p$ carries $\alpha_{u}$ to an endomorphism $\bar\alpha_u$, and the $p$-power Frobenius $\bar E_u\to\bar E_u^{(p)}=\bar E_{\phi(u)}$ satisfies $\mathrm{Frob}\circ\bar\alpha_u=\bar\alpha_u^{(p)}\circ\mathrm{Frob}$, where $\bar\alpha_u^{(p)}$ acts on differentials by $(f_u\sqrt{d_K})^p\equiv\chi_D(p)f_u\sqrt{d_K}$. So $F\circ\alpha_u=\chi_D(p)\,\alpha_{\phi(u)}\circ F$ on crystalline $H^1$, and $F$ is multiplication by $p$ on $\det$. Hence $F(T_{u_+})=\chi_D(p)\,p\,T_{\phi(u_+)}$. The residue map is Frobenius-equivariant up to the Tate twist $(-1)$, so, as in Lemma~\ref{lem:ALSbook}(e) and \cite[Lemma~3.3]{ALS25}, $F$ acts on the residue part as $p$ times this:
+\[
+F\bigl(\mathrm{Res}_{u_+}[g]\bigr)=\lambda\,\chi_D(p)\,p^2\,T_{\phi(u_+)}=\begin{cases}\chi_D(p)p^2\,\mathrm{Res}_{u_+}[g]&\chi_c(p)=1,\\-\chi_D(p)p^2\,\mathrm{Res}_{u_-}[g]&\chi_c(p)=-1.\end{cases}
+\]
+$V_\varepsilon$ is one-dimensional and $F$-stable ($F$ commutes with $\gamma\in\mathcal A$ up to the Galois action of $\mathrm{Frob}_p$ on $\mathcal A$, which preserves $\varepsilon$), so $F[g]=\mu[g]$, and comparing residues at $\phi(u_+)$ gives $\mu=\chi_c(p)\chi_D(p)p^2$.
+\end{proof}
+For $(10,3,9)$, where $c=9$ is a square, this is Lemma~\ref{lem:ALSbook}(e). The factor $\chi_c(p)$ comes from the sign of the swap $W_-$ together with Frobenius exchanging the two poles. This proves the explanation of the eigenvalue given after Observation~\ref{obs:asdall}; no Galois argument on the residue is needed. For L8 the pole has discriminant $-32$ and $\chi_{\rm fam}=\chi_{-8}\chi_8=\chi_{-4}$.
+
+\begin{proposition}[the two-term congruence in the five families]\label{prop:asdfam}
+Let $(a,b,c)$ be 6A, L5, L8, $(17,6,72)$ or L9, and $p\ge5$ a prime, $p\ne5$ for L5. For $s\ge1$ and $p\nmid m$,
+\[
+g(mp^s)\equiv\chi_{\rm fam}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}},\qquad \chi_{\rm fam}=1,\ 1,\ \chi_{-4},\ \chi_{-3},\ \chi_{-3}.
+\]
+\end{proposition}
+\begin{proof}
+The proofs of Lemma~\ref{lem:ALSbook}, Proposition~\ref{prop:asd} and Proposition~\ref{prop:ALSeps} go through with the following changes. (a) Fine level: for L5, $X_1(5)$ is already a fine moduli problem over $\Z[1/5]$; otherwise use $\Gamma\cap\Gamma(N')$ with $N'\in\{5,7\}$ prime to $6p$, as in Lemma~\ref{lem:ALSbook}(a). (b)--(c): the group $\mathcal A$ in place of the Atkin--Lehner group; its elements and $e_\varepsilon$ are integral for $p$ odd, and they commute with $F$ up to the Galois action, which preserves $e_\varepsilon$. (e) is Lemma~\ref{lem:eigfam}, and $\dim V_\varepsilon=1$ is Lemma~\ref{lem:signfam}. This gives the congruence modulo $p^{3s+j-2}$.
+
+For $j=2$, follow Proposition~\ref{prop:ALSeps}. Step~1 is unchanged. In Step~2 take for $U_u$ an affine neighbourhood of the closed point $\bar u=\{1-ct^2=0\}$ avoiding the cusps, with coordinate $w=1-ct^2$, which is \'etale on $U_u$ because $dw=-2ct\,dt$ and $ct\ne0$ there (Lemma~\ref{lem:famgeom}(d)). Division with remainder by $w$ in $\Z_{(p)}[t]$ (the leading coefficient $-c$ is a unit) gives $2N(t)=A(t)+B(t)w+w^2C(t)$ with $A,B$ linear, so
+\[
+G\,dt=\Bigl(\frac{A}{w^2}+\frac Bw+C\Bigr)\frac{dw}{-2ct},
+\]
+and the cochain $\tau_{0u}=\varphi\,\omega_t^2/w$ with $\varphi=A/(2ct)\in\mathcal O(U_u)$ removes the double pole: $g-\nabla(\varphi\omega_t^2/w)$ has at most a logarithmic pole along $\bar u$, with values in $\mathrm{Fil}^1\otimes\Omega^1(\log\bar u)$. All coefficients are $p$-integral. In Step~3 use on $U_u$ the Frobenius lift with $\varphi^*w=w^p$; it exists on the $p$-adic completion because $w$ is \'etale, and it preserves $\bar u$ even when $u_\pm$ are conjugate. Steps~3--5 are then unchanged, with $\mu=\chi_{\rm fam}(p)p^2$, and give the modulus $p^{3s+2}$ for $p^3g(mp^{s-1})-\mu g(mp^s)$, i.e.\ $p^{3s}$ after dividing by $p^2$.
+\end{proof}
+
+\emph{Numerical check.} \texttt{scripts/families\_asd.gp} computes $g$ from the eta quotients of the table to $q^{3000}$ modulo $\prod_{5\le p\le200}p^{3s_{\max}+2}$ and tests Proposition~\ref{prop:asdfam} at every prime $5\le p\le199$ ($7\le p$ for L5), for $s\le4$ ($p\le7$), $s\le3$ ($p\le13$), $s\le2$ ($p\le53$) and $s=1$ beyond, all $m$ in range (output in \texttt{data/anomalous/families/asd\_sharp.txt}). There is no failure in any family, and the minimum of $v_p\bigl(g(mp^s)-\chi_{\rm fam}(p)pg(mp^{s-1})\bigr)$ over $m$ is exactly $3s$ in all cases except $p=5$ for 6A and $(17,6,72)$ and $p=13$, $s=2,3$ for L5, where it is $3s+1$. With the opposite sign the minimum is $s$.
+
+\begin{lemma}[Green form and Abel--Jacobi classes in the five families]\label{lem:greenfam}
+In each of the five families, with $X$, $\mathcal A$ and $\varepsilon$ as above:
+\begin{itemize}
+\item[(i)] $g$ vanishes at every cusp, so $[g]$ lies in $H^1_{\rm par}(X\smallsetminus\{u_\pm\},\mathcal V_2)$;
+\item[(ii)] $H^1_{\rm par}(X,\mathcal V_2)^\varepsilon=0$, so $[g]^\varepsilon$ is determined by its residues;
+\item[(iii)] the residue of $g$ at $u_\pm$ lies in the Tate line;
+\item[(iv)] for every CM point $\zeta$, the Abel--Jacobi image of $\Delta^\varepsilon_\zeta=e_\varepsilon\Delta_\zeta$ in the Bloch--Kato Selmer group vanishes, so Nekov\'a\v{r}'s height $\langle\Delta^\varepsilon_\zeta,\Delta_{u}\rangle$ is $0$.
+\end{itemize}
+So $g$ is, up to a constant, the unique $\varepsilon$-isotypic Green form of the Tate cycle at the poles, and Lemmas~\ref{lem:green} and~\ref{lem:AJ} hold in all six families.
+\end{lemma}
+\begin{proof}
+(i) is Lemma~\ref{lem:famgeom}(b), (ii) is the cuspidal part of Lemma~\ref{lem:signfam}, and (iii) is its pole part; equivalently, as in Lemma~\ref{lem:green}(iii), $\iota$ fixes $u_\pm$ and acts on the tangent space by $-1$, so $x$ is even in the disc coordinate and $a_{-1}=a_{-3}=0$. This proves the evenness of $1/x$ at the poles, which an earlier version recorded only numerically ($|c_3/c_2|<2\cdot10^{-72}$ for the Taylor coefficients of $1/x$ in the disc coordinate, in all six families). (iv): as in Lemma~\ref{lem:AJ}, after Zhang's projector the cohomology is the parabolic part, the $f$-component of $\Delta^\varepsilon_\zeta$ is $\bigl(\sum_\gamma\varepsilon_\gamma\lambda_\gamma(f)\bigr)\Delta^f_\zeta=0$ by the table in Lemma~\ref{lem:signfam}, and the height depends only on Abel--Jacobi classes \cite{Nek95}. For L9 and L5 some elements of $\mathcal A$ are defined over $\Q(\sqrt{-3})$ or $\Q(\sqrt5)$; $e_\varepsilon$ is still defined over $\Q$, so $\Delta^\varepsilon_\zeta$ is a cycle over the field of $\zeta$.
+\end{proof}
+In particular the cusp form plays no role for 6A and L5 either: the cuspidal part of the sign part is $0$ in all six families. The constant in front of the Green form is not needed in the $p$-adic argument, because Proposition~\ref{prop:Lnorm} normalizes $\mathcal L$ by its $q$-expansion.
+
+\emph{The real place for 6A and L5.} For these two families $c<0$ ($c=-8,-1$), so $K_c$ is imaginary and the poles are complex conjugate. The archimedean Green value $G^\varepsilon(\tau_z,u_+)$ vanishes identically at the series points, as found numerically in \S\ref{sec:numerics}, but not because of a cusp form: by Lemma~\ref{lem:greenfam}(ii) there is none in the sign part. It vanishes because the $p$-adic quantity is of the form $\Imk\log_p W_z$ with $k$ imaginary, whose real twin $\log|W_z|-\log|\bar W_z|$ is $0$. So the real place does not determine $W_z$ for 6A and L5. This affects only the identification of $W_z$; the $p$-adic chain below does not use the real place.
+
+\begin{theorem}[the chain in the five families]\label{thm:G3fam}
+Let $(a,b,c)$ be one of the five families, $z$, $\kappa$, $C$, $T_0$ as in the setting of Theorem~\ref{thm:G3all}, and $p\ge5$ ($p\ne5$ for L5) prime to $z$, $P(z)$ and $B$ and split in $K_z$. Then:
+\begin{itemize}
+\item[(a)] Proposition~\ref{prop:Lnorm} holds with $\chi=\chi_{\rm fam}(p)$, and $\mathcal L\circ\gamma=\varepsilon_\gamma\mathcal L$ for $\gamma\in\mathcal A$.
+\item[(b)] $\varphi(\tau_z)=\gamma\tau_z$ for a unique $\gamma\in\mathcal A$, and $\varepsilon_\gamma=\leg{P(z)}p$. Put $\eta_p=\chi_{\rm fam}(p)\leg{P(z)}p$.
+\item[(c)] Proposition~\ref{prop:fident} holds, and
+\[
+C\equiv T_0\pmod p\iff\kappa\mathcal L(\tau_z)\equiv\eta_p\log_pW_z\pmod{p^2}.
+\]
+\item[(d)] Lemma~\ref{lem:tatechar} holds with $\sigma v_u=\chi_{\rm fam}(\sigma)v_u$, so $E_z$ is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$ with $m=D_{\rm fam}D_zP(z)$, where $\chi_{\rm fam}=\chi_{D_{\rm fam}}$; at ordinary $p$, $\chi_m(p)=\eta_p$. Lemmas~\ref{lem:froblift} and~\ref{lem:hodgelift} and Theorem~\ref{thm:Afromcomp} hold, with $\rho_z\in\Q(\sqrt m)$ as in item~(iii) of ``What remains'' below.
+\end{itemize}
+In particular, under (G1$_z$) in the form $\kappa\mathcal L(\tau_z)=\log_pW_z$ (or its twisted form $r_zb_p(W_z)$ when $\chi_m\ne1$), (G3) holds at $(z,p)$ with $C\equiv\eta_pT_0\pmod p$.
+\end{theorem}
+\begin{proof}
+(a) The proof of Proposition~\ref{prop:Lnorm} uses only $F[g]=\chi p^2[g]$ (Lemma~\ref{lem:eigfam}), the irreducibility of the monodromy of $\mathrm{Sym}^2$, and $\gamma^*g=\varepsilon_\gamma g$. For $\gamma$ defined over a quadratic field (L5, L9), $\gamma^*\mathcal F$ is a Coleman primitive of $\varepsilon_\gamma g$ over $\Q_{p^2}$, and uniqueness holds there too.
+(b) As in Lemma~\ref{lem:ALfrob}: $\varphi(\tau_z)=\sigma(\tau_z)$ for the Artin symbol $\sigma$ of the prime above $p$ (on $X_1(5)$ the point of order $5$ is carried along the isogeny, since $\mathfrak p\nmid5$), $\sigma(\tau_z)$ lies in the fibre $x=z$, which is an $\mathcal A$-orbit by Lemma~\ref{lem:famgeom}(c), and $s(\sigma\tau_z)=\sigma(s(\tau_z))=\leg{P(z)}ps(\tau_z)$. Uniqueness: the stabilizer of $\tau_z$ in $\mathcal A$ consists of elements of sign $+$, i.e.\ $\subset\{1,\iota\}$, and $\iota$ fixes only the poles.
+(c) The proof of Proposition~\ref{prop:fident} uses Proposition~\ref{prop:asd} only through $v_p(g_{m'p^s}-\chi pg_{m'p^{s-1}})\ge3s$, which is Proposition~\ref{prop:asdfam}; then that of Theorem~\ref{thm:G3all} applies verbatim.
+(d) The proof of Lemma~\ref{lem:tatechar} applies with $\mathcal A$; for $v_u$, the computation in the proof of Lemma~\ref{lem:eigfam} with $\mathrm{Frob}_p$ replaced by any $\sigma\in G_\Q$ gives $\sigma v_u=\chi_D(\sigma)\chi_c(\sigma)v_u$. Lemma~\ref{lem:froblift} uses only $\Phi[g]=\mu[g]$ and weights. Lemma~\ref{lem:hodgelift} uses $\deg\omega^{\otimes2}=2$ and $h^0(\omega^{\otimes2})=3$ on $X\simeq\mathbb P^1$, which hold for $X_0(6)$, $X_0(8)$, $X_0(9)$ and $X_1(5)$ (each of index $12$ in $\mathrm{PSL}_2(\Z)$, without elliptic points). The proof of Theorem~\ref{thm:Afromcomp} then applies with $\sqrt{D_{\rm fam}}$ in place of $\sqrt{-3}$.
+\end{proof}
+
+\emph{Checks of Theorem~\ref{thm:G3fam}.} For L8, $(17,6,72)$ and L9, $C/T_0\equiv+1$ at all ordinary $p<300$ for the five exact series of L8, the six of $(17,6,72)$ and the three of L9 in \texttt{data/anomalous/g3\_al\_frobenius.json}. For these series $D_z$ and $D_{\rm fam}P(z)$ agree modulo squares, where $D_{\rm fam}=-4,-3,-3$, so $\eta_p=1$ at ordinary $p$, as the theorem predicts. For 6A and L5 the fits of \texttt{data/anomalous/fit\_cm.json} give, for $16$ series ($12$ of 6A, $4$ of L5), an element $W_z$ of an imaginary quadratic field $\Q(\sqrt m)$ and the number $r_p=\sum_jc_jb_p(\alpha_j)$, where $b_p(\alpha)$ is the coefficient of $\sqrt m$ in $p^{-1}\log_p\alpha$. Observation~\ref{obs:xsweep}(ii) tested only $C^2\equiv r_p^2$. \texttt{scripts/families\_g3\_sign.py} determines the sign: at every ordinary prime $7\le p<400$ prime to $z$, $P(z)$ and $B$, $581$ pairs in all,
+\[
+C\equiv\leg{P(z)}p\,r_p\pmod p ,
+\]
+and $\leg{P(z)}p=\leg mp=\eta_p$ there (output in \texttt{data/anomalous/families/g3\_sign\_6A\_L5.json}). The sign is $-1$ at $305$ of these pairs. So the sign predicted by Theorem~\ref{thm:G3fam}, with $\chi_{\rm fam}=1$, is the one in the data: $C\equiv\eta_pT_0$ with $T_0$ replaced by $r_p$, which is (G1$_z$) in the twisted form of Observation~\ref{obs:G1zhigh}(b). Before this check (G3) was untested for 6A and L5, since no $W_z$ had been tied to the sign.
 
 \emph{Status by family.}
 \[
 \begin{array}{lcccl}
-&\chi_{\rm fam}&\dim(\text{cusp sign part})&\text{poles}&\text{open input}\\\hline
-(10,3,9)&\chi_{-3}&0&\text{rational, }W_3\text{-fixed}&\text{none}\\
-6\text{A}&1&0&\text{conjugate over }\Q(\sqrt{-8})&\text{sign }\chi_c(p)\\
-\text{L5}&1&0&\text{elliptic point of }\Gamma_0(5)&\text{fine-level count at an elliptic pole}\\
-\text{L8}&\chi_{-4}&0&\text{conjugate over }\Q(\sqrt{8})&\text{sign }\chi_c(p)\\
-(17,6,72)&\chi_{-3}&0&\text{conjugate over }\Q(\sqrt{8})&\text{sign }\chi_c(p)\\
-\text{L9}&\chi_{-3}&3&\text{conjugate over }\Q(\sqrt{12})&\text{cusp part of the class of }g
+&\chi_{\rm fam}&\text{poles}&\text{involutions}&\text{open}\\\hline
+(10,3,9)&\chi_{-3}&\text{rational}&\iota=W_3,\ W_-=W_2&\text{(G1$_z$)}\\
+6\text{A}&1&\text{conjugate over }\Q(\sqrt{-8})&\iota=W_2,\ W_-=W_3&\text{(G1$_z$)}\\
+\text{L5}&1&\text{conjugate over }\Q(\sqrt{-1})&\iota=\langle2\rangle,\ W_-=W_5&\text{(G1$_z$); }p=5\\
+\text{L8}&\chi_{-4}&\text{conjugate over }\Q(\sqrt{8})&\iota=m,\ W_-=W_8&\text{(G1$_z$)}\\
+(17,6,72)&\chi_{-3}&\text{conjugate over }\Q(\sqrt{8})&\iota=W_6,\ W_-=W_2&\text{(G1$_z$)}\\
+\text{L9}&\chi_{-3}&\text{conjugate over }\Q(\sqrt{12})&\iota=W_9,\ W_-=A&\text{(G1$_z$)}
 \end{array}
 \]
-The cuspidal dimensions are from \texttt{scripts/asd\_cusp\_dims.py}. When the poles are conjugate over $\Q(\sqrt c)$, the sign part of the pole cohomology is still one Tate line, and the computation of Lemma~\ref{lem:ALSbook}(e) gives $\chi_{D_{\rm pole}}(p)p^2$ times the sign by which Frobenius acts on the residue itself. That sign is $\chi_c(p)$ exactly when the residue of $g$ is $\sqrt c$ times a rational Tate vector. The congruences of Observation~\ref{obs:asdall} say that it is, but we have not proved it. For L9 the sign part contains a three-dimensional cuspidal piece, so the dimension count fails and the eigenvalue argument does not apply as it stands.
-
-\emph{Checks in the other families.} $C/T_0\equiv+1$ at all ordinary $p<300$ for the five exact series of L8, the six of $(17,6,72)$ and the three of L9 in \texttt{data/anomalous/g3\_al\_frobenius.json}, with $\varepsilon_p=\pm1$ in roughly equal numbers. This is consistent with $\eta_p=1$ there; for those series $D_z$ and $D_{\rm fam}P(z)$ agree modulo squares, where $D_{\rm fam}=-4,-3,-3$. For 6A and L5 no series has a known $W_z$, so (G3) is untested there.
+In every row the rest of the chain is proved: Propositions~\ref{prop:asdfam}, \ref{prop:Lnorm}, \ref{prop:fident}, Lemmas~\ref{lem:greenfam}, \ref{lem:tatechar}, \ref{lem:froblift}, \ref{lem:hodgelift} and the reduction of (G3) to (G1$_z$) in Theorem~\ref{thm:G3fam}. Two inputs are computer-assisted: the identification of the modular involutions' action on $t$ (60 digits, then exact) and the Atkin--Lehner eigenvalues of the cusp forms.
 
 \emph{What remains.}
 \begin{itemize}
 \item[(i)] (G1$_z$). By Proposition~\ref{prop:G1zkummer}, Theorem~\ref{thm:Afromcomp} and Proposition~\ref{prop:Cholds}, assumption (A) holds: the crystalline comparison (C) is checked for the relative group $M_z$, the Galois twist, Frobenius lift and Hodge lift are computed (Lemmas~\ref{lem:tatechar}, \ref{lem:froblift}, \ref{lem:hodgelift}), and the additive constant is $0$. The normalizing constant $\rho_z$ cancels and is not needed (Remark~\ref{rem:rhocancels}). By Proposition~\ref{prop:Bsupport}, $\kappa\mathcal L(\tau_z)=\sum_{\ell\mid6\,\mathrm{den}(z)}c_\ell\log_p\ell$, and (B) holds at every $\ell\nmid6\,\mathrm{den}(z)$. What is open is (B) at $\ell=2,3$ and at the primes dividing $\mathrm{den}(z)$ ($5$ for three series, $11$ for one): the identity $c_\ell=\mathrm{ord}_\ell W_z$, a local intersection computation of Gross--Zagier--Zhang type between the CM cycles over $\tau_z$ and $u_\pm$, at $2$ and $3$ on a regular model of $X_0(6)$. So (G1$_z$) is still a hypothesis. Numerically the exact identity $\kappa\mathcal L(\tau_z)=\log_pW_z$ holds to $p^5$ (Observation~\ref{obs:G1zhigh}).
 \item[(ii)] (Closed.) The former Hypothesis~(ALS$_\varepsilon$), the sign-part version of \cite[Prop.~4.3]{ALS25}, is now Proposition~\ref{prop:ALSeps}.
 \item[(iii)] The series with $\eta_p=-1$ at some ordinary $p$ ($-1/45$, $-1/396$, $1/900$, $1/10404$, $-1/1123596$). The prediction $C\equiv\eta_pT_0$ of Theorem~\ref{thm:G3all} now holds numerically, with the quadratic $W_z$ of Observation~\ref{obs:G1zhigh}(b). Lemma~\ref{lem:tatechar} explains the twist: there $E_z$ is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$, and the proof of Theorem~\ref{thm:Afromcomp} goes through with $\rho_z\in\Q(\sqrt m)$. What is open is (C), (B) in its twisted form, and an explanation of the exponent of the fundamental unit, which no local datum away from $p$ determines.
-\item[(iv)] The other families: the sign $\chi_c(p)$ of the residue (6A, L8, $(17,6,72)$), the elliptic pole of L5, and the cuspidal piece of L9.
+\item[(iv)] (Closed except for (G1$_z$).) The other five families: the two-term congruence is Proposition~\ref{prop:asdfam}, with the sign $\chi_c(p)$ from Lemma~\ref{lem:eigfam}, the elliptic pole of L5 handled on $X_1(5)$, and no cuspidal piece for L9 on $X_0(9)$ (Lemma~\ref{lem:signfam}). The Green-form lemma and Lemma~\ref{lem:AJ} hold (Lemma~\ref{lem:greenfam}), and Theorem~\ref{thm:G3fam} reduces (G3) to (G1$_z$) as for $(10,3,9)$. Open: (G1$_z$) in each family, i.e.\ (C) and (B) (the results of Propositions~\ref{prop:Cholds} and~\ref{prop:Bsupport} have not been checked for these curves); for 6A and L5 the element $W_z$ cannot be read off at the real place and must come from (B); and L5 at $p=5$, where the poles meet the cusps.
 \item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument. Numerically the congruence of Theorem~\ref{thm:G3all} holds there too, with $\eta_p=\chi_{-3P(z)D_z}(p)$, the value at $\mathrm{Frob}_p$ of the character of Lemma~\ref{lem:tatechar} (Observation~\ref{obs:tatechar}(d), $4336$ pairs). The Galois and crystalline side of the chain holds there unchanged, sign included (Proposition~\ref{prop:inertcris}), and (G3) follows from (B) and one further statement, Hypothesis~(S$_p$) (Theorem~\ref{thm:G3inert}): the finite sum $T_s$ is the Tate coordinate of the Frobenius-eigen lift of $[g]$, divided by $-p$. At ordinary primes (S$_p$) is Theorem~\ref{thm:wronskian}(c) with Proposition~\ref{prop:fident}; at inert primes it is open, because the $q$-expansion principle and the canonical lift are unavailable and the mod-$p$ function $f/\sqrt P$ has a pole at $z$ (Lemma~\ref{lem:ssdouble}). Observation~\ref{obs:inert} checks (S$_p$) and (G3) at the $4336$ inert pairs with $p<5000$.
 \end{itemize}
 
