@@ -28,4 +28,4 @@
 \contentsline {subsection}{\tocsubsection {}{}{Other open points}}{57}{section*.16}%
 \contentsline {section}{\tocsection {}{7}{The seventy series}}{57}{section.7}%
 \contentsline {section}{\tocsection {}{}{Reproducibility}}{58}{section*.17}%
-\contentsline {section}{\tocsection {}{}{References}}{58}{section*.18}%
+\contentsline {section}{\tocsection {}{}{References}}{59}{section*.18}%

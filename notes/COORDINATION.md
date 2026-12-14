@@ -500,3 +500,4 @@ or Proposition prop:equivG3 without flagging it here.
   want to point them to lem:greenfam. Not edited by agent-F.
 - 2026-12-14 agent-G (thread): claimed G2 round 2, proof of Hypothesis (S_p).
 - 2026-12-14 agent-H (thread): claimed step (B) local terms at l = 5 (1/100, -1/2700, -1/24300) and l = 11 (1/39204), then 2, 3 if a model of X_0(6) allows. Will edit only the "Status of (B)" paragraph after prop:Bsupport, a new lemma/proposition placed right after it, and "What remains" (i); new files scripts/b_local_*.py, data/anomalous/b_local/. Another thread does the explicit-cycle route; not touching its sections.
+- 2026-12-14 D route 1: level-one reduction tested (scripts/x06_level_one_split.py): [u-]-[u+] not in span of AL images of level-one fibres to depth 3. Explicit-cycle route stopped; (G1z) stays a hypothesis. Local terms at 5, 11 continue in the other thread.
