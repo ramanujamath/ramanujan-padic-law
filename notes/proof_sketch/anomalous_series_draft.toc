@@ -14,21 +14,21 @@
 \contentsline {section}{\tocsection {}{5}{Numerical structure}}{11}{section.5}%
 \contentsline {subsection}{\tocsubsection {}{}{Proof of (L1) from binomial sums}}{14}{section*.2}%
 \contentsline {subsection}{\tocsubsection {}{}{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}}{16}{section*.3}%
-\contentsline {subsection}{\tocsubsection {}{5.1}{(G2) at split primes}}{22}{subsection.5.1}%
-\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{24}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{24}{section*.4}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{26}{section*.5}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{27}{section*.6}%
-\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{28}{section*.7}%
-\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{30}{section*.8}%
-\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{32}{section*.9}%
-\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{34}{section*.10}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{40}{section*.11}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{46}{section*.12}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{68}{section*.15}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{79}{section*.16}%
-\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{87}{section*.17}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{90}{section*.18}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{91}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{92}{section*.19}%
-\contentsline {section}{\tocsection {}{}{References}}{92}{section*.20}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{(G2) at split primes}}{24}{subsection.5.1}%
+\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{26}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{26}{section*.5}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{28}{section*.6}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{29}{section*.7}%
+\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{31}{section*.8}%
+\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{32}{section*.9}%
+\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{35}{section*.10}%
+\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{36}{section*.11}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{42}{section*.12}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{48}{section*.13}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{70}{section*.16}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{82}{section*.17}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{89}{section*.18}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{92}{section*.19}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{93}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{94}{section*.20}%
+\contentsline {section}{\tocsection {}{}{References}}{94}{section*.21}%
