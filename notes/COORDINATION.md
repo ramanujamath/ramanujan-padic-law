@@ -163,6 +163,13 @@ Conventions for the manuscript:
   Conjecture A's form "X_p = (1/N) Im log_p W" would need an extra term. The decisive cheap test is archimedean:
   is the analogous real double Eichler integral of x·h at τ_z (for 6A at 1/96) the log of an algebraic number
   (lindep against logs of units and primes of K and of Q(√6))?
+  → (A) Naive version run (scripts/g3_archimedean_test.py): the holomorphic companion value
+  V = Σ(1+5k)C(2k,k)w_k/96^k at 80 digits has no relation with C, Cπ², C·log of 2, 3, 5+2√6, 1+√2, 2+√3, π√2, π√6, π
+  (and L(2,χ_−8) terms) beyond spurious PSLQ output with coefficients ~10^5. Caveats: (i) the right archimedean object is
+  the regularized higher Green function (nonholomorphic completion, raising operator), not V itself; (ii) τ_z and
+  τ_pole both have discriminant −8, so d1·d2 is a square: this is the degenerate (self-intersection) case of the
+  Gross–Zagier conjecture, where the value involves derivatives and is not expected to be a plain log of an algebraic
+  number. So the G3 framework needs this degenerate case explicitly; 6A at 1/96 is not a clean test of the generic one.
 
 ## Log
 
