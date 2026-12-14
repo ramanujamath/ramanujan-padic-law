@@ -369,7 +369,7 @@ Adding the two contributions gives the congruence. The power-series form is the 
 \end{proof}
 
 \begin{remark}[the hypotheses]
-The theorem rests entirely on (L0) and (L1), which concern only the second-order Zagier sequence $u$. Both hold for all nine triples, all primes $5\le p<60$ with $p\nmid c$, and $m\le7$: $945$ of $945$ checks (\texttt{scripts/lucas\_dwork\_cfamily.py}). The same script checks the conclusion directly, $2205$ of $2205$. When $u_p\equiv u_1\pmod{p^3}$, which happens for the Franel numbers (6A) and the Ap\'ery numbers of $\zeta(2)$ (L5), (L1) becomes the Coster-type supercongruence $u_{mp}\equiv u_m\pmod{p^3}$. In general (L1) is a new Lucas-type supercongruence with an explicit correction term $m^2(u_p-u_1)u_{m-1}$.
+The theorem rests entirely on (L0) and (L1), which concern only the second-order Zagier sequence $u$. Both hold for all nine triples, all primes $5\le p<60$ with $p\nmid c$, and $m\le7$: $945$ of $945$ checks (\texttt{scripts/lucas\_dwork\_cfamily.py}). The same script checks the conclusion directly, $2205$ of $2205$. For the sporadic sequences, two-term supercongruences $u(mp^r)\equiv u(mp^{r-1})\pmod{p^{\lambda r}}$ were conjectured by Osburn--Sahu--Straub \cite{OSS} and established for all fifteen original sporadic sequences, the last case by Alinquant--Osburn \cite{AO}. The exponent $\lambda$ is $2$ or $3$ depending on the sequence. In particular (L0) holds for the sporadic families. When $\lambda=3$, (L1) is the case $r=1$. When $\lambda=2$, (L1) is a refinement giving the exact error term modulo $p^3$: $u_{mp}-u_m\equiv m^2(u_p-u_1)\,u_{m-1}$. As far as we know this refinement is new.
 \end{remark}
 
 \begin{lemma}[the second solution is a Hadamard product]\label{lem:companion}
@@ -638,6 +638,8 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Dw69} B.~Dwork, $p$-adic cycles, \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{37} (1969), 27--115.
 \bibitem{Katz76} N.~M.~Katz, $p$-adic interpolation of real analytic Eisenstein series, \emph{Ann. of Math. (2)} \textbf{104} (1976), 459--571.
 \bibitem{GZ} B.~H.~Gross and D.~B.~Zagier, Heegner points and derivatives of $L$-series, \emph{Invent. Math.} \textbf{84} (1986), 225--320.
+\bibitem{AO} B.~Alinquant and R.~Osburn, On sporadic sequences, arXiv:2312.07134.
+\bibitem{OSS} R.~Osburn, B.~Sahu and A.~Straub, Supercongruences for sporadic sequences, \emph{Proc. Edinb. Math. Soc.} (2016); arXiv:1312.2195.
 \bibitem{BDP} M.~Bertolini, H.~Darmon and K.~Prasanna, Generalized Heegner cycles and $p$-adic Rankin $L$-series, \emph{Duke Math. J.} \textbf{162} (2013), 1033--1148.
 \bibitem{BEY} J.~H.~Bruinier, S.~Ehlen and T.~Yang, Average CM-values of higher Green's function and factorization, \emph{Amer. J. Math.} \textbf{144} (2022), 1241--1298; arXiv:1812.08523.
 \bibitem{Col96} R.~F.~Coleman, Classical and overconvergent modular forms, \emph{Invent. Math.} \textbf{124} (1996), 215--241.
