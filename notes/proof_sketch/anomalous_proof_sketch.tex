@@ -27,7 +27,7 @@
 
 \title[Proof sketch: $p$-adic laws for anomalous Apéry-like $1/\pi$ series]{Anomalous Apéry-like series for $1/\pi$ modulo $p^4$:\\ conjectures and a proof sketch for seventy cases}
 \author{Sumit Kumar Jha}
-\date{14 December 2026 (version 3). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
+\date{14 December 2026 (version 4). Working note; companion to \texttt{notes/anomalous\_conjectures.md}.}
 
 \begin{document}
 \maketitle
@@ -354,6 +354,49 @@ This was checked at all $116$ admissible primes $7\le p\le41$ for $12$ series of
 \item Conjecture~\ref{conj:A} is equivalent to an identity for one function per family: $-\chi(p)((A+B\theta)\rho_p)(z)\equiv\frac1N\Imk\log_p(W)$.
 \item Hypothesis H3 can be replaced by the problem of finding $\rho_p$ in closed form. A first guess fails: $\rho_p/P_p$ is not a combination of the Frobenius quotients $\frac1p\bigl(\varphi(t(x^p))/\varphi(t(x))^p-1\bigr)$ of $\varphi\in\{t/x,\,1-ct^2,\,1-at+ct^2,\,1+ct^2,\,1-at\}$ and their $\theta$-derivatives (\texttt{scripts/h1\_rho\_closed\_form.py}).
 \item What remains of H1 is to \emph{prove} H1$'$. This needs an explicit form of the $p^2$ defect of the factorization $r_{mp+k}(pv)\approx r_m(v)r_k(p(m+v))$, replacing Lemma~\texttt{lem:Hp}. The universality of $(1,3,2)$, as the coefficients of $(1+\partial)(1+2\partial)$ with $\partial=T\,d/dT$, suggests that the defect comes from the factor $\binom{2n}n$ through a $p^2$ analogue of the interpolating function $H_p$.
+\end{enumerate}
+
+\subsection{Further results on H1$'$ (14 December, second pass)}
+
+\begin{lemma}[exact form of $\Phi$]\label{lem:sym2Phi}
+Let $q(x)=x\exp(F_1/F_0)$ be the mirror map of the $x$-family, let $s=\theta\log q$, and put
+\[
+\delta(x)=\frac1p\log\frac{q(x^p)}{q(x)^p}.
+\]
+Let $W(x)$ be the lower triangular matrix with rows $(Y_0,0,0)$, $(\theta Y_0,\ Y_0s,\ 0)$ and $(\theta^2Y_0,\ 2s\,\theta Y_0+Y_0\theta s,\ Y_0s^2)$. Then
+\[
+\Phi(x)=W(x)\,\mathsf E(-\delta(x))\,\Delta\,W(x^p)^{-1}.
+\]
+\end{lemma}
+
+\begin{proof}
+By Theorem~\ref{thm:clausen}, the solutions of $L_3$ are $(1-ct^2)\cdot\mathrm{Sym}^2\ker L_2$, pulled back along $x(t)$. In the Frobenius basis this means $Y_j=Y_0(\log q)^j/j!$ for $j\le2$. This normalization is the Frobenius one: $\log q=\log x+\ell$ with $\ell(0)=0$, so $Y_2/Y_0=\frac12\log^2x+(\log x)\ell+\frac12\ell^2$ has no constant term. Hence $\mathcal Y(x)=W(x)\mathsf E(\log q(x))$. Now $\log q(x^p)=p\log q(x)+p\,\delta(x)$, and $\mathsf E(pu)=\Delta^{-1}\mathsf E(u)\Delta$. So
+\[
+\mathcal Y(x^p)=W(x^p)\,\Delta^{-1}\mathsf E(\log q)\,\mathsf E(\delta)\,\Delta .
+\]
+The matrices $\mathsf E(\cdot)$ commute with one another, so $\Phi=\mathcal Y(x)\Delta\mathcal Y(x^p)^{-1}=W(x)\mathsf E(-\delta)\Delta W(x^p)^{-1}$.
+\end{proof}
+
+The identity was also checked coefficientwise, exactly, for 6A, L8, $(2,1,1)$ and $(16,4,0)$ at $p=7,11$ (\texttt{scripts/h1\_sym2\_formula.py}). In particular
+\[
+\Phi_{00}=\frac{Y_0(x)}{Y_0(x^p)}\Bigl(1+p\,\delta\,\frac{\theta Y_0}{Y_0s}(x^p)+\frac{p^2}2\delta^2\,(Y_0L_{20})(x^p)\Bigr),\qquad L=W^{-1}.
+\]
+So H1$'$ is the statement that the truncation $P_p$ agrees with this explicit expression modulo $p^2$, and the difference divided by $p^2$ is the function $\rho_p$.
+
+\paragraph{The defect comes from the third term of the recurrence.} The same computation for $(a,b,c)=(16,4,0)$, where $v_n=\binom{2n}n^3$ is hypergeometric and the recurrence has two terms, gives agreement modulo $p^3$, as in the main paper. For every triple with $c\ne0$ the agreement is only modulo $p^2$ (checked at $p=7,11,13$). This includes the degenerate triple $(2,1,1)$, where $u_n=1$ and $F=(1-4x)^{-1/2}$. The Frobenius quotient $\delta$ of the mirror map is nonzero modulo $p$ in both cases, so $\delta$ alone does not explain the difference.
+
+\paragraph{The toy case $(2,1,1)$.} Here $\rho_p\bmod p$ is a \emph{polynomial}, $\rho_p\equiv x^{p+1}A_p(x)$ with $\deg A_p=(p-5)/2$. The factor $1-4x^p\equiv(1-4x)^p$ cancels the denominator. We have not yet identified the coefficients of $A_p$.
+
+\paragraph{Negative results.} The following were tested and do not express $\rho_p$:
+\begin{itemize}
+\item the span of $\theta^iP_p\cdot\theta^jQ_\varphi$ ($i,j\le2$) for the Frobenius quotients $Q_\varphi$ of $t/x$, $1\pm ct^2$, $1-at+ct^2$ and $1-at$;
+\item linear relations between the window coefficients $c_{p+j}$ of $\rho_p$ and $v_j$, $jv_j$, $j^2v_j$, $v_{j\pm1}$, or the Lucas defects $(v_{p+j}-v_1v_j)/p$.
+\end{itemize}
+
+\paragraph{Plan.} Two routes look promising.
+\begin{enumerate}
+\item \emph{Transfer matrices.} Write the three-term recurrence as $r_n=T(n+v)\,r_{n-1}$ with $2\times2$ matrices. The Lucas property modulo $p^2$, and its failure modulo $p^3$, come from the block products $\prod_{j=1}^pT(mp+j+pv)$. Computing these modulo $p^3$ should replace Lemma~\texttt{lem:Hp} and prove H1$'$ with an explicit $\rho_p$.
+\item \emph{Comparison with a good coordinate.} The Apéry-like families with $d=0$ (Apéry, Domb, Almkvist--Zudilin, \dots) satisfy the $p^4$ law with no anomaly. Each C-family shares its local system with one of them, related by an algebraic change of coordinate $w=w(x)$; for example 6A and Apéry both have level $6$. Then $\rho_p$ should be the truncation defect of this change of coordinate. At a CM point this produces the algebraic number $W$, which would explain why series with the same $D$ have proportional $p^2$ terms.
 \end{enumerate}
 
 \section{The seventy series}\label{sec:table}
