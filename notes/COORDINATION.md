@@ -211,6 +211,9 @@ Conventions for the manuscript:
   So the obstruction vanishes identically for every family except L9, at every series point. The (10,3,9) exceptions of
   my previous note disappear. Remaining: L9 at −1/54 and −1/243 (f6-oldform component; non-fundamental D = −4·24², −7·24²,
   Hecke multipliers not computed). Leg54 still unresolved (F not modular in this q).
+  → (B) Possible mechanism for the two L9 cases (not established): a_3(6.4.a.a) = −3 and χ_D0(3) = −1 for D0 = −4, −7,
+  so the p ∤ N-type Hecke multiplier (a_3 − χ_D0(3)·3) on c(|D0|·m²), 3 | m, is 0. But 3 | level, and with the U_3-type
+  relation for a form new at 3 the multiplier is a_3 ≠ 0; the oldform at level 36 needs the correct Kohnen–Zagier theory.
 
 ## Log
 
