@@ -1402,8 +1402,7 @@ Neither Proposition~\ref{prop:fident} nor Theorem~\ref{thm:G3all} below asks $\t
 \[
 \kappa(\theta h)(\tau_z)=2cBz\,\tfrac{\theta h}{s}(z),\qquad \kappa\mathcal L(\tau_z)=2cBz\,\tfrac{\mathcal L}{s}(z),\qquad \kappa(\theta Uh)(\varphi\tau_z)=2cBz\,\varepsilon_p\,\tfrac{\theta Uh}{s}(z),
 \]
-using $s(W\tau_z)=\varepsilon_Ws(\tau_z)$ in the last one. So all three lie in $\Z_p$ (the second in $p\Z_p$, as in the proof of Theorem~\ref{thm:G3all}), whatever the residue degree of $\tau_z$. This is the form in which Observation~\ref{obs:G1zhigh} computes them. At $1/324$ and $-1/108$ the mod-$p$ data were already consistent with (G3) (Section~
-ef{sec:numerics}); with this remark Theorem~\ref{thm:G3all} applies to them as stated.
+using $s(W\tau_z)=\varepsilon_Ws(\tau_z)$ in the last one. So all three lie in $\Z_p$ (the second in $p\Z_p$, as in the proof of Theorem~\ref{thm:G3all}), whatever the residue degree of $\tau_z$. This is the form in which Observation~\ref{obs:G1zhigh} computes them. At $1/324$ and $-1/108$ the mod-$p$ data were already consistent with (G3) (Section~\ref{sec:numerics}); with this remark Theorem~\ref{thm:G3all} applies to them as stated.
 \end{remark}
 
 \begin{definition}[Hypothesis (G1$_z$)]\label{hyp:G1z}
@@ -1581,6 +1580,84 @@ This route does not use conductor-$p$ points, Lemma~\ref{lem:frobcrit}, the Frob
 There are no exceptions.
 \end{observation}
 
+\subsection*{(G3) for $(10,3,9)$ at primes inert in $K_z$}
+Here $p$ is inert in $K_z$, so $\tau_z$ has supersingular reduction and no canonical lift. We show that everything on the Galois and crystalline side of the chain goes through unchanged, including the sign, and we isolate the one step that does not: the passage from the finite sum of Theorem~\ref{thm:wronskian}(c) to a crystalline period. That step is Hypothesis~\ref{hyp:Sss} below, and it is open.
+
+\emph{Setting.} $p\ge5$ is inert in $K_z$, prime to the numerators and denominators of $z$, $P(z)$, $A$, $B$, $D_z$, and to $\mathrm{den}(z)$, and the four points of $Z_z=x^{-1}(z)$ are pairwise distinct modulo $p$ and distinct from $u_\pm$ and the cusps. These are the conditions of Proposition~\ref{prop:Cholds}; none of them refers to the reduction type. Put
+\[
+T_s:=4cz\sum_{k<p}(A+Bk)\,s_kz^k\in\F_p,\qquad T_0:=-\frac{\log_pW_z}p\in\Z_p ,
+\]
+with $s_k$ as in Observation~\ref{obs:closed}, and $\varepsilon^u_p=u_{p-1}\bmod p$. By Observation~\ref{obs:closed}(2), $\chi(p)X_p\equiv\varepsilon^u_pT_s\pmod p$ at every prime, ordinary or not, so (G3) at $(z,p)$, in the normalization of Theorem~\ref{thm:G3all}, is the congruence $T_s\equiv T_0\pmod p$. At an ordinary prime $T_s\equiv C$ by Theorem~\ref{thm:wronskian}(c).
+
+\begin{lemma}[the Hasse polynomial at a supersingular point]\label{lem:ssdouble}
+Let $h(t)=\sum_{n<p}u_nt^n\bmod p$ and $x(t)=t(1-t)(1-9t)/(1-9t^2)^2$, so that $F(x(t))=(1-9t^2)f_0(t)^2$ with $f_0=\sum u_nt^n$.
+\begin{itemize}
+\item[(a)] $H(x(t))\equiv(1-9t^2)^{1-p}\,h(t)^2$ in $\F_p(t)$. Hence every zero of $H$ at a point where $x$ is unramified modulo $p$ has even order.
+\item[(b)] In the setting above, $z$ is a zero of $H$ of order exactly $2$: $H(z)\equiv(\theta H)(z)\equiv0$ and $(\theta^2H)(z)\not\equiv0\pmod p$. In particular the hypothesis of Theorem~\ref{thm:wronskian}(c) holds automatically, and $S_p\equiv0\pmod p$.
+\item[(c)] If $s_p(z)\not\equiv0$, the mod-$p$ function $f/\sqrt P\equiv2(H\theta s_p-s_p\theta H)/H$ of Theorem~\ref{thm:wronskian}(b) has a simple pole at $x=z$, with residue $-4z\,s_p(z)$ in the coordinate $x$.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+(a) The identity $F(x(t))=(1-9t^2)f_0(t)^2$ is Clausen's for this family \cite{CTYZ}; we checked it to order $t^{12}$. By the Lucas congruences for $u_n$ and $v_n$ \cite{MalS16}, $f_0(t)\equiv h(t)f_0(t^p)$ and $F(x)\equiv H(x)F(x^p)$. Since $x(t)$ has integral coefficients and no constant term, $x(t)^p\equiv x(t^p)$, so $F(x(t)^p)\equiv(1-9t^{2p})f_0(t^p)^2\equiv(1-9t^2)^pf_0(t^p)^2$. Dividing gives (a) as power series, hence as rational functions. Where $x$ is unramified, the order of a zero of $H$ at $x(t_0)$ equals that of $h^2$ at $t_0$.
+
+(b) The fibre $Z_z$ has four distinct points modulo $p$ and $x$ has degree $4$, so $x$ is unramified over $z$. The polynomial $h$ is the Hasse invariant of the elliptic family attached to $f_0$ \cite{StB85}, so $h(t_z)\equiv0$ exactly when $\tau_z$ is supersingular, i.e.\ when $p$ is inert in $K_z$, and its zeros are simple by Igusa's theorem \cite[\S12.4]{KM85}. With (a), $z$ is a zero of order exactly $2$. Then $\sum(A+Bk)v_kz^k=(AH+B\theta H)(z)\equiv0$, which is the hypothesis of Theorem~\ref{thm:wronskian}(c) and the reduction of $S_p$ modulo $p$.
+
+(c) Write $H=(x-z)^2K$ with $K(z)\not\equiv0$. Then $\theta H/H=2x/(x-z)+xK'/K$, so $2(H\theta s_p-s_p\theta H)/H=2\theta s_p-4xs_p/(x-z)-2xs_pK'/K$, whose polar part at $z$ is $-4z\,s_p(z)/(x-z)$.
+\end{proof}
+So at an inert prime the hypothesis of Theorem~\ref{thm:wronskian}(c) is satisfied, but its conclusion is empty: the function whose value at $z$ it computes has a pole there. The finite sum $T_s$ is still defined, and the data say it is the right quantity (Observation~\ref{obs:inert} below), but nothing identifies it with the value of a $p$-adic modular function at $\tau_z$. Part (b) was checked at all $4336$ inert pairs below, and $s_p(z)\not\equiv0$ at all but $6$ of them.
+
+The Galois and crystalline side needs no ordinarity. Let $E_z$ be the extension of Lemma~\ref{lem:tatechar}, an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$, $m=-3D_zP(z)$.
+
+\begin{proposition}[the crystalline side at an inert prime]\label{prop:inertcris}
+Let $z$ be one of the eight series with rational $W_z$ and $p$ as in the setting.
+\begin{itemize}
+\item[(a)] (C) holds at $p$, so $E_z$ is crystalline at $p$ and its class lies in $H^1_f(\Q_p,\Q_p(1))$.
+\item[(b)] $[g]$ has a unique lift $\tilde g$ to the rigid realization of $M_z$ with $\Phi\tilde g=\mu\tilde g$, $\mu=\chi_{-3}(p)p^2$. The crystalline period of $E_z$ is $\rho_z\,\mathcal L^\natural_p(z)$, where $\mathcal L^\natural_p(z)$ is $\rho_z^{-1}$ times the Tate coordinate of $\tilde g$ on $e_\varepsilon\bigoplus_{\tau\in Z_z}V_\tau$, and $\rho_z$ is the constant of Theorem~\ref{thm:Afromcomp}. At an ordinary prime $\mathcal L^\natural_p(z)=\kappa\mathcal L(\tau_z)$.
+\item[(c)] On the line $\Q_pv_z$ of $D_{\rm cris}$ the Frobenius $\Phi$ acts by $\chi_{D_z}(p)\chi_{P(z)}(p)\,p$, and on $\Q_pv_u$ by $\chi_{-3}(p)\,p$. Their ratio is $\eta_p:=\chi_m(p)$, which is $\chi_{-3}(p)(\frac{P(z)}p)$ at ordinary and $-\chi_{-3}(p)(\frac{P(z)}p)$ at inert $p$; for the eight series $\eta_p=1$ at every $p$.
+\item[(d)] Under (B), $\mathcal L^\natural_p(z)=\log_pW_z$.
+\end{itemize}
+\end{proposition}
+\begin{proof}
+(a) The proof of Proposition~\ref{prop:Cholds} uses only that the pair $(\bar W'\smallsetminus D_1,D_2)$ has good reduction at $p$ with $D_1\cup D_2$ a horizontal normal crossings divisor, that the points of $Z_z$ are defined over an extension unramified at $p$, and that their reductions are distinct from each other, from $u_\pm$ and from the cusps. These are the conditions of the setting; $p$ is unramified in $L_z=\Q(\sqrt{D_z},\sqrt{P(z)})$ because $p\nmid D_zP(z)$. Supersingular reduction of $\tau_z$ plays no role.
+
+(b) Existence and uniqueness: the restriction of $\Phi$ to the subobject $e_\varepsilon\bigoplus V_\tau$ has, on a power $\Phi^f$ that fixes each point, eigenvalues that are Weil numbers of weight $2$, since $V_\tau=\mathrm{Sym}^2H^1$ of an elliptic curve with good (now supersingular) reduction. So $\Phi-\mu$ is invertible on the subobject, and $(*)$ splits $\Phi$-equivariantly over the $\mu$-eigenspace. This is the argument at the end of the proof of Lemma~\ref{lem:froblift}, which does not use the canonical lift. The Hodge lift of Lemma~\ref{lem:hodgelift} is algebraic and has Tate coordinate $0$. So, as in the first paragraph of the proof of Theorem~\ref{thm:Afromcomp}, the Bloch--Kato logarithm of $[E_z]$ is the Tate coordinate of $\tilde g$, in the normalization fixed there by the $\Q$-rational vectors $v_z^{\rm dR}/\sqrt{D_zP(z)}$ and $[g]=a\sqrt{-3}\,v_u^{\rm dR}(-2)$; these do not depend on $p$, and neither does $\rho_z$. At an ordinary prime Lemma~\ref{lem:froblift} computes $\tilde g$, and the rest of the proof of Theorem~\ref{thm:Afromcomp} gives $\mathcal L^\natural_p(z)=\kappa\mathcal L(\tau_z)$.
+
+(c) By (a) and Lemma~\ref{lem:tatechar}, $\Q_pv_z(-1)$ and $\Q_pv_u(-2)$ are crystalline characters of $G_{\Q_p}$, unramified twists of $\Q_p(-1)$ and $\Q_p(-2)$ by $\chi_{D_z}\chi_{P(z)}$ and $\chi_{-3}$; all three are unramified at $p$. The Frobenius of $D_{\rm cris}$ on such a line is the cyclotomic factor times the value of the unramified character at $\mathrm{Frob}_p$. The ratio of the twists is $\chi_m$, and $\chi_{D_z}(p)=-1$ at inert $p$. Geometrically: Frobenius carries the residue disc of $\tau_z$ to that of $\sigma\tau_z=W_\sigma\tau_z$, $\sigma$ a Frobenius at $p$, with $\varepsilon_{W_\sigma}=(\frac{P(z)}p)$ as in Lemma~\ref{lem:ALfrob}; and since $\sigma$ acts on $K_z$ by conjugation, it carries $\alpha_\tau$ to $-\alpha_{\sigma\tau}$, which is the extra sign. This is consistent with Lemma~\ref{lem:ALSbook}(e): $[g]$ spans $\Q_pv_u(-2)$, on which $\Phi$ acts by $\chi_{-3}(p)p\cdot p=\mu$.
+
+(d) Lemma~\ref{lem:kummerQ} and Proposition~\ref{prop:G1zkummer} do not use ordinarity: given (a), the period of $E_z$ is $-\rho_z\sum_\ell i_\ell(z)\log_p\ell$ under (B). By (b) it is $\rho_z\mathcal L^\natural_p(z)$.
+\end{proof}
+So, at an inert prime, (G1$_z$) holds in the form $\mathcal L^\natural_p(z)=\log_pW_z$, given (B), with the same proof as at an ordinary prime. For the five series with quadratic $W_z$ the twisted version after Proposition~\ref{prop:Bsupport} applies in the same way, with period $r_zb_p(W_z)$ and $\eta_p=\chi_m(p)$. Part (c) is the de Rham form of the sign: the factor $1-\eta_p/p$ of Proposition~\ref{prop:fident} is $(\mu-\Phi_{v_z})/\mu$ with $\Phi_{v_z}=\chi_{-3}(p)\eta_pp$ the eigenvalue on the Tate line at $Z_z$, and this description is uniform in the reduction type.
+
+What the inert case lacks is the series side.
+
+\begin{definition}[Hypothesis (S$_p$)]\label{hyp:Sss}
+$T_s\equiv-\eta_p\,\mathcal L^\natural_p(z)/p\pmod p$.
+\end{definition}
+At an ordinary prime (S$_p$) is a theorem: $T_s\equiv C$ by Theorem~\ref{thm:wronskian}(c), $C\equiv-\eta_p\kappa\mathcal L(\tau_z)/p$ by Proposition~\ref{prop:fident} (proof of Theorem~\ref{thm:G3all}), and $\kappa\mathcal L(\tau_z)=\mathcal L^\natural_p(z)$ by Proposition~\ref{prop:inertcris}(b).
+
+\begin{theorem}[(G3) at inert primes, conditional on (S$_p$)]\label{thm:G3inert}
+Let $z$ be one of the eight series with rational $W_z$ and $p$ inert in $K_z$, as in the setting. Assume (B) and (S$_p$). Then $T_s\equiv T_0\pmod p$, i.e.\ (G3) holds at $(z,p)$.
+\end{theorem}
+\begin{proof}
+By Proposition~\ref{prop:inertcris}(c),(d), $\eta_p=1$ and $\mathcal L^\natural_p(z)=\log_pW_z=-pT_0$. Substitute into (S$_p$).
+\end{proof}
+
+\emph{Where the proof is stuck.} Only (S$_p$) is open, and only at inert primes. At an ordinary prime it comes from evaluating the overconvergent function $\theta h$ of Proposition~\ref{prop:fident} at $\tau_z$ by the $q$-expansion principle, together with $V\mathcal L(\tau_z)=\varepsilon_p\mathcal L(\tau_z)$. At an inert prime neither step is available: the residue disc of $\tau_z$ lies in the supersingular locus, so the $q$-expansion principle says nothing there and $\tau_z$ has no canonical lift on which $V$ acts; and the mod-$p$ shadow $f/\sqrt P$ of $\theta h$ has a pole at $z$ (Lemma~\ref{lem:ssdouble}(c)). The Tate coordinate of $\tilde g$ is still defined (Proposition~\ref{prop:inertcris}(b)); it is a Coleman integral computed with any Frobenius lift on the residue discs of $Z_z$, in the sense of \cite{Bes00}. What is missing is a formula for it in terms of the coefficients $s_k$. Two routes look possible.
+\begin{itemize}
+\item[(i)] \emph{Dwork's Frobenius.} Compute $\tilde g$ with the Frobenius lift $x\mapsto x^p$ of the $x$-line instead of the canonical lift. Its Frobenius matrix modulo $p^3$ is the polynomial of Theorem~\ref{thm:alldigits}, which can be evaluated at $z$ whatever the reduction type, and Observation~\ref{obs:rho} says that its defect computes $S_p$. Two things would have to be proved: Observation~\ref{obs:rho}, and that the Tate coordinate of $\tilde g$ at $z$, computed with $x\mapsto x^p$ and parallel transport from $z^p$ to $z$ in the residue disc of $z$, is $-p^2((A+B\theta)\rho_p)(z)$ up to the factor $1-\eta_p/p$. Both statements are uniform in the reduction type, so this route would prove (G3) at all good primes at once.
+\item[(ii)] \emph{Supersingular CM theory.} Relate the Tate coordinate of $\tilde g$ at the supersingular CM points to a $p$-adic modular object on the supersingular disc, as in Kobayashi's $p$-adic Gross--Zagier formula at supersingular primes \cite{Kob13} and the Katz-type $p$-adic $L$-functions of Andreatta--Iovita for $p$ non-split in the CM field \cite{AI19}. Neither treats meromorphic forms or these cycles.
+\end{itemize}
+
+\begin{observation}[the inert primes numerically]\label{obs:inert}
+\emph{Method} (\texttt{scripts/g3\_inert.py}, output in \texttt{data/anomalous/g3\_inert.json}; pure Python, exact arithmetic). For all $13$ series and all primes $7\le p<5000$ inert in $K_z$ and prime to the data of $z$ and $W_z$ ($4336$ pairs):
+\begin{itemize}
+\item[(a)] $z$ is a zero of $H$ of order exactly $2$ at all $4336$ pairs (Lemma~\ref{lem:ssdouble}(b)); $s_p(z)\equiv0$ at $6$ pairs, so $f/\sqrt P$ has a pole at $z$ at the other $4330$.
+\item[(b)] $T_s\equiv\eta_pT_0\pmod p$ at all $4336$ pairs, with $\eta_p=\chi_m(p)$ and $T_0=-\log_pW_z/p$, resp.\ $-r_zb_p(W_z)/p$ for quadratic $W_z$. Here $\eta_p=1$ for the eight rational series and $\eta_p=-1$ at $845$ pairs of the other five. This is (G3) at the inert primes, tested on the finite sum directly; by Proposition~\ref{prop:inertcris}(d) it is also a test of (S$_p$).
+\item[(c)] Observation~\ref{obs:closed}(2), $\chi(p)X_p\equiv\varepsilon^u_pT_s$, holds at all $4336$ pairs. Together with (b) this is Observation~\ref{obs:tatechar}(d).
+\end{itemize}
+There are no exceptions.
+\end{observation}
+
 \emph{Numerical checks} (\texttt{scripts/g3\_al\_frobenius.py}, output in \texttt{data/anomalous/g3\_al\_frobenius.json}).
 \begin{itemize}
 \item Lemma~\ref{lem:ALfrob}: for all $13$ series of $(10,3,9)$ and all $7\le p<1000$ not dividing $z$ or $P(z)$ ($161$ to $165$ primes per series), the element $W$ with $r^p=W(r)$ on a root $r$ of $x(t)=z$ over $\overline{\F}_p$ has $\varepsilon_W=(\frac{P(z)}p)$. No exceptions.
@@ -1641,7 +1718,7 @@ The cuspidal dimensions are from \texttt{scripts/asd\_cusp\_dims.py}. When the p
 \item[(ii)] (Closed.) The former Hypothesis~(ALS$_\varepsilon$), the sign-part version of \cite[Prop.~4.3]{ALS25}, is now Proposition~\ref{prop:ALSeps}.
 \item[(iii)] The series with $\eta_p=-1$ at some ordinary $p$ ($-1/45$, $-1/396$, $1/900$, $1/10404$, $-1/1123596$). The prediction $C\equiv\eta_pT_0$ of Theorem~\ref{thm:G3all} now holds numerically, with the quadratic $W_z$ of Observation~\ref{obs:G1zhigh}(b). Lemma~\ref{lem:tatechar} explains the twist: there $E_z$ is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$, and the proof of Theorem~\ref{thm:Afromcomp} goes through with $\rho_z\in\Q(\sqrt m)$. What is open is (C), (B) in its twisted form, and an explanation of the exponent of the fundamental unit, which no local datum away from $p$ determines.
 \item[(iv)] The other families: the sign $\chi_c(p)$ of the residue (6A, L8, $(17,6,72)$), the elliptic pole of L5, and the cuspidal piece of L9.
-\item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument. Numerically the congruence of Theorem~\ref{thm:G3all} holds there too, with $\eta_p=\chi_{-3P(z)D_z}(p)$, the value at $\mathrm{Frob}_p$ of the character of Lemma~\ref{lem:tatechar} (Observation~\ref{obs:tatechar}(d), $4336$ pairs). A proof would need a supersingular replacement for $V\mathcal L(\tau_z)=\varepsilon_p\mathcal L(\tau_z)$.
+\item[(v)] Primes $p$ inert in $K_z$, where $\tau_z$ is supersingular and has no canonical lift, are outside this argument. Numerically the congruence of Theorem~\ref{thm:G3all} holds there too, with $\eta_p=\chi_{-3P(z)D_z}(p)$, the value at $\mathrm{Frob}_p$ of the character of Lemma~\ref{lem:tatechar} (Observation~\ref{obs:tatechar}(d), $4336$ pairs). The Galois and crystalline side of the chain holds there unchanged, sign included (Proposition~\ref{prop:inertcris}), and (G3) follows from (B) and one further statement, Hypothesis~(S$_p$) (Theorem~\ref{thm:G3inert}): the finite sum $T_s$ is the Tate coordinate of the Frobenius-eigen lift of $[g]$, divided by $-p$. At ordinary primes (S$_p$) is Theorem~\ref{thm:wronskian}(c) with Proposition~\ref{prop:fident}; at inert primes it is open, because the $q$-expansion principle and the canonical lift are unavailable and the mod-$p$ function $f/\sqrt P$ has a pole at $z$ (Lemma~\ref{lem:ssdouble}). Observation~\ref{obs:inert} checks (S$_p$) and (G3) at the $4336$ inert pairs with $p<5000$.
 \end{itemize}
 
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
@@ -1735,5 +1812,10 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{KatzDwork} N.~M.~Katz, Travaux de Dwork, in: \emph{S\'eminaire Bourbaki 1971/72}, Lecture Notes in Math. \textbf{317}, Springer, Berlin, 1973, 167--200.
 \bibitem{Zag} D.~Zagier, Integral solutions of Ap\'ery-like recurrence equations, in: \emph{Groups and Symmetries}, CRM Proc. Lecture Notes \textbf{47}, Amer. Math. Soc., Providence, 2009, 349--366.
 \bibitem{Zud} W.~Zudilin, Ramanujan-type supercongruences, \emph{J. Number Theory} \textbf{129} (2009), 1848--1857.
+\bibitem{Bes00} A.~Besser, Syntomic regulators and $p$-adic integration I: rigid syntomic regulators, \emph{Israel J. Math.} \textbf{120} (2000), 291--334.
+\bibitem{KM85} N.~M.~Katz and B.~Mazur, \emph{Arithmetic Moduli of Elliptic Curves}, Ann. of Math. Stud. \textbf{108}, Princeton Univ. Press, 1985.
+\bibitem{StB85} J.~Stienstra and F.~Beukers, On the Picard--Fuchs equation and the formal Brauer group of certain elliptic $K3$-surfaces, \emph{Math. Ann.} \textbf{271} (1985), 269--304.
+\bibitem{Kob13} S.~Kobayashi, The $p$-adic Gross--Zagier formula for elliptic curves at supersingular primes, \emph{Invent. Math.} \textbf{191} (2013), 527--629.
+\bibitem{AI19} F.~Andreatta and A.~Iovita, Katz type $p$-adic $L$-functions for primes $p$ non-split in the CM field, arXiv:1905.00792.
 \end{thebibliography}
 \end{document}
