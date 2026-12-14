@@ -1,0 +1,51 @@
+# (P3): p-adic Gross–Zagier for meromorphic Eichler integrals — status 2026-12-14
+
+Family (10,3,9) (level 6, pole w of disc −3, Atkin–Lehner signs of g: W2 −, W3 +, W6 −).
+g = 2 F θ_q x = Σ a_n q^n is a meromorphic weight-4 form with poles at w; Ψ = θ^{-3} g = y/F.
+
+## Statement (Conjecture conj:P3 in the draft)
+
+For a CM point z = τ_z of a series (A,B,z) and p ≥ 5 split in both CM fields, with z Frobenius-fixed
+(class number one here), let
+
+* C  = (2cBz/√P(z)) · θΨ^♭(τ_z),  θΨ^♭ = Σ_{p∤n} a_n n^{-2} q^n  (a p-adic modular function, evaluated at the canonical lift);
+* T0 = −log_p(W)/p, W the Kummer number of the series (archimedean: log W = (2cBz/√P(z)) V(τ_z));
+* Y  = Gross–Zagier number of the conductor-p Hecke translates:
+  log Y = (2cBz/√P(z)) Σ_{ζ ∈ T_p(τ_z), cond p} V(ζ),  V = Re δ_{-2}(Ψ − p0) = signed higher Green function / (−3).
+
+Then  **C / T0 = 1 − p + log_p Y / log_p W**  (exact identity in Q_p).
+
+Derivation: Coleman primitive 𝓛 of g; θΨ^♭ = (1 − VU)𝓛 by rigidity; at a Frobenius-fixed canonical lift
+U unfolds over the p non-canonical quotients = {z} ∪ {p − 1 conductor-p points}; and (the conjecture proper)
+(2cBz/√P(z)) 𝓛(ζ) = log_p Y(ζ, w), the p-adic analogue of the Gross–Zagier conjecture (crystalline realization of
+the Brown–Fonseca extension Q(−1) → GZ_{z,w} → Q(−2)).
+
+## Evidence
+
+| z | disc τ_z | p | archimedean identification (ℓ_q = log q) | prediction | measured |
+|---|---|---|---|---|---|
+| 1/54 | −12 | 7 | 7 log Y = 30ℓ2 + 11ℓ3 + 10ℓ5 − 16ℓ11 | 1+3·7+3·7²+1·7³+4·7⁴ | 1+3·7+3·7²+1·7³ (mod 7⁴) |
+| 1/54 | −12 | 13 | 13 log Y = −12ℓ2 − 64ℓ3 + 80ℓ5 + 14ℓ11 + 9ℓ17 − 40ℓ23 | 1+10·13+3·13² | same (mod 13³) |
+| −1/12 | −4 | 13 | 13 log Y = 24ℓ2+40ℓ11+44ℓ23−40ℓ107+32ℓ251−28ℓ311−16ℓ443+8ℓ491−4ℓ503 | 1+12·13+1·13² | same (mod 13³) |
+| 1/54 | −12 | 61 | 61 log Y = 660ℓ2−158ℓ3+140ℓ5+658ℓ11−482ℓ17+64ℓ23+186ℓ29+81ℓ41+94ℓ47+126ℓ59+182ℓ71−176ℓ83−320ℓ101−208ℓ113 | 1+16·61 | same (mod 61²) |
+
+* Eight independent p-adic digits beyond the mod-p level; mod p the statement holds at all 7 measured pairs.
+* In every case v_p(p · log_p Y) = 3, i.e. the conductor-p correction enters at order p only.
+* Gross–Zagier primes divide (D1·D2 − x²)/4 (D1 = disc of the translate, D2 = −3); this also recovers W from the
+  conductor-1 pair (W = 4, √3/2, 4/5 for z = −1/12, 1/54, 1/100).
+
+## Method notes
+
+* Eta quotients: t = η1⁴η6⁸/(η2⁸η3⁴), f(t(q)) = η2⁶η3/(η1³η6²); x = t(1 − 10t + 9t²)/(1 − 9t²)², F = (1 − 9t²)f².
+* p-adic modularity: θΨ^♭ · H(t)^{2p^{K−1}} (1 − 9t²)^{K(p−1)} is a polynomial mod p^K (H = Σ_{n<p} u_n t^n).
+* Everything mod p^K with Newton series reversion (scripts/p3_gz_test.py: padic_ratio, padic_ratio_quadratic).
+* Archimedean side: reduce each Hecke translate by Γ0(6)·{1, W2, W3, W6} to maximal height, evaluate the q-series
+  of V there (arch_logY), lindep against logs of GZ-admissible primes.
+* Limitation: a translate that cannot be lifted above the pole height Im = 1/(2√3) makes the q-series diverge
+  (e.g. z = −1/12 at p = 37). L8 (level 8) has cusps 1/2, 1/4 not reachable by Γ0(8) ∪ W8: needs other-cusp expansions.
+
+## Open
+
+1. Prove step (d) (p-adic Gross–Zagier for higher Green functions at ordinary CM points); steps (a)–(c) are standard/elementary.
+2. Explain v_p(p log_p Y) = 3 (norm compatibility of conductor-p GZ numbers?).
+3. Other families (L8, (17,6,72), L9): need expansions at all cusps of X0(N).
