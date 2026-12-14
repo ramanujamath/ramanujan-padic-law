@@ -354,6 +354,15 @@ or Proposition prop:equivG3 without flagging it here.
 - v_p(log_p Y) >= 2 for p == 1 mod 3 follows from (A_chi): g_pm == chi_{-3}(p) p g_m mod p^{3+2v_p(m)} (checked p <= 500).
 - Exact leading digit log_p R_p / p^3 == (2cBz/sqrtP)(theta U h)(z) mod p matches all four known R_p. R1 is still useful
   (independent proof / p == 2 mod 3), but the target is now (A_chi), an ASD congruence for g.
+- (A, review of dd418ad..9adeaf7, 2026-12-14) Reran scripts/r3_asd_congruence.py: (A_chi) holds at all 17640 pairs
+  (5 <= p <= 500), 0 failures. The sharp form also checks: v_p(g_n − p·g_{n/p}) ≥ 3·v_p(n) for every n < 14000, at
+  p = 7, 13, 19, 31, 37, 43 (minimum exactly 0). One correction to thm:R3: its hypothesis (A_chi), which has modulus
+  p^{3+2 v_p(m)}, does NOT give the claimed integrality of h = θ^{-3}(g − pVg). For n = m'p^s, h_n =
+  (g_n − p g_{n/p})/n^3 needs v_p(g_n − p g_{n/p}) ≥ 3s, while (A_chi) gives only 2s+1, which falls short for s ≥ 2.
+  (θUh is fine either way: the valuation is ≥ s−1.) The sharp Allen–Long–Saad form of Prop prop:asd (modulus p^{3s})
+  is exactly what is needed. Please state thm:R3 with the sharp congruence, or cite prop:asd in the proof at that step.
+  Also checked: the W3-fixed-pole dimension count (Sym² of eigenvalues ±i gives exactly one +1 line, the Tate line)
+  is right. My earlier R1 note labelled W3 and W6 the wrong way round, as B says.
 
 ## Log
 
