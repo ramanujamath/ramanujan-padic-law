@@ -413,6 +413,31 @@ So (G3) becomes the following statement: at the CM point,
 \]
 The right side is the value at the CM point of the $p$-depleted \emph{double} Eichler integral of the weight-four form $x\,h$. The quotation marks indicate that evaluating these series at $|z|_p=1$ needs an overconvergence argument (unit-root splitting at the canonical lift), which we have not supplied. In Katz's theory such values of $p$-depleted Eichler integrals of Eisenstein series are $p$-adic logarithms of elliptic units. The remaining tasks are: write $x\,h$ as an Eisenstein series plus a derivative of a weakly holomorphic form, or pull it back to the good family where $x$ becomes rational in $w$; then apply Katz's formula.
 
+\begin{observation}[the poles of $x$ are CM points]\label{obs:poles}
+The form $x\,h=F\,\theta_qx$ is meromorphic of weight four. Its poles in $\mathcal H$ are the poles of $x$, i.e.\ the zeros of $F=(1-ct^2)f(t)^2$, where $ct^2=1$. Locating these zeros numerically from $70$ terms of $F(q)$ (to $30$ digits) gives the following points, up to translation by $1$, in the strip searched ($|q|<0.6$):
+\[
+\begin{array}{lll}
+\text{family} & \tau_{\rm pole} & \text{discriminant}\\\hline
+(10,3,9) & \tfrac12+\tfrac{i}{2\sqrt3} & -3\\
+\text{6A} & \tfrac13+\tfrac{i}{3\sqrt2},\ \tfrac23+\tfrac{i}{3\sqrt2} & -8\\
+\text{L8} & \tfrac12+\tfrac{i}{2\sqrt2} & -32\\
+\text{L5} & \tfrac{2+i}5,\ \tfrac{3+i}5 & -4\\
+(17,6,72) & \tfrac12+\tfrac{i}{\sqrt6} & -96\\
+\text{L9} & \tfrac i6,\ \tfrac12+\tfrac i3 & -144,\ -576\\
+\text{Leg}(32,12,256) & \tfrac{1+i}2 & -4\\
+\text{Leg}(54,21,729) & \tfrac12+\tfrac{i}{\sqrt3} & -192
+\end{array}
+\]
+So $x\,h$ is a weight-four meromorphic modular form whose poles lie at CM points.
+\end{observation}
+
+This places (G3) in a known framework. A weight-$2k$ meromorphic form with poles at CM points arises from the higher Green function $G_k(\tau,\tau')$ by differentiation in $\tau$. Its $(2k-1)$-fold Eichler integral recovers $G_k$, up to Eisenstein and polynomial terms. Gross and Zagier conjectured that $G_k$ at a pair of CM points is a rational multiple of the logarithm of an algebraic number \cite[Ch.~V]{GZ}. This has since been proved in many cases (Mellit, Li, Bruinier--Ehlen--Yang). Here $k=2$, the series point $\tau_z$ and the pole $\tau_{\rm pole}$ are both CM, and (G3) asserts that the $p$-adic analogue of $G_2(\tau_z,\tau_{\rm pole})$ is a $p$-adic logarithm of an algebraic number $W$. Two consistency checks:
+\begin{itemize}
+\item For 6A at $1/96$ both points have discriminant $-8$. Observation~\ref{obs:cm} found that $1-w_0$ is a difference of two disc $-8$ singular moduli. This is exactly the shape of the Gross--Zagier factorization.
+\item For $(10,3,9)$ the poles lie at the elliptic point of discriminant $-3$, and every series of this family has $D=-3$.
+\end{itemize}
+So Conjecture~\ref{conj:A} for the C-families is plausibly a $p$-adic Gross--Zagier statement for the higher Green function $G_2$. The Eisenstein part of $x\,h$ is covered by Katz's formula; the polar part is the $p$-adic higher Green function. This identification is heuristic. Its precise normalization (which $G_2$, and which level structure) has not been worked out.
+
 The following have been tested for 6A at $1/96$, where $X_p$ lies in $\Q(\sqrt{-2})$ while $w_0$ lies in $\Q(\sqrt6)$, and do \emph{not} produce $X_p$:
 \begin{itemize}
 \item Fermat quotients, twisted or not, of $w_0$, $1\pm w_0$, $1-4w_0$, $5\pm2\sqrt6$, $3+\sqrt6$, $2+\sqrt6$, $2$ and $3$;
@@ -446,6 +471,7 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{Col} R.~F.~Coleman, Dilogarithms, regulators and $p$-adic $L$-functions, \emph{Invent. Math.} \textbf{69} (1982), 171--208.
 \bibitem{Dw69} B.~Dwork, $p$-adic cycles, \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{37} (1969), 27--115.
 \bibitem{Katz76} N.~M.~Katz, $p$-adic interpolation of real analytic Eisenstein series, \emph{Ann. of Math. (2)} \textbf{104} (1976), 459--571.
+\bibitem{GZ} B.~H.~Gross and D.~B.~Zagier, Heegner points and derivatives of $L$-series, \emph{Invent. Math.} \textbf{84} (1986), 225--320.
 \bibitem{KatzDwork} N.~M.~Katz, Travaux de Dwork, in: \emph{S\'eminaire Bourbaki 1971/72}, Lecture Notes in Math. \textbf{317}, Springer, Berlin, 1973, 167--200.
 \bibitem{Zag} D.~Zagier, Integral solutions of Ap\'ery-like recurrence equations, in: \emph{Groups and Symmetries}, CRM Proc. Lecture Notes \textbf{47}, Amer. Math. Soc., Providence, 2009, 349--366.
 \bibitem{Zud} W.~Zudilin, Ramanujan-type supercongruences, \emph{J. Number Theory} \textbf{129} (2009), 1848--1857.
