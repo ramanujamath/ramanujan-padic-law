@@ -168,3 +168,17 @@ Data: R_p for (1/54,7), (1/54,13), (-1/12,13), (1/54,61); arguments n_y = p^2|D_
    non-fundamental discriminant -3p^2 (sum over the AL classes Q | 6 with their own D-pairs and congruence classes of x),
    or compute the per-prime local multiplicities at each l directly (quaternion embedding counts) and fit only the
    l-independent weights.
+
+### R1, route 2 (local multiplicities), first pass — diagnosis
+- Support: for (1/54,7) the y with n_y = 441-y^2 smooth over primes(R) u {p} are {0,1,3,6,7,9,11,12,14,15,19}; all primes
+  == 1 mod 3 (split in Q(sqrt-3)) are absent from every R_p, as GZ predicts, but some inert primes (17,23,29,41 at p=7)
+  are absent too, so the net weight is 0 on y-values (4,13,20,...) that a residue-class rule would keep.
+- Periodic weights chi(y mod 6/12/24/48) x {raw n, F_eps for 8 characters}, matching only primes >= 5 (2,3 free to allow
+  the Atkin-Lehner normalisations n/Q'): no solution, jointly or (implicitly) per case.
+- Diagnosis: for z = 1/54 (D = -12) and the pole w (D = -3) BOTH points have CM by orders in Q(sqrt-3): the same-field,
+  non-coprime case excluded by Gross-Zagier.  Local multiplicities are then not functions of n_y alone (non-transversal
+  intersection), which explains the failure.  (-1/12, D = -4) is a genuine different-field pair.
+- Consequence for strategy: split (R1).  Same-field pairs (1/54, 1/324?, ... check D_z field vs Q(sqrt-3)): the higher Green
+  value is a Hecke/Epstein-type sum over K = Q(sqrt-3); the conductor-p sum Y should then be an Euler-factor
+  modification at p of a Hecke L-value of K, and v_p(log_p R_p) >= 3 should come from the Euler factor (Katz's p-adic
+  L-function of K).  Different-field pairs (-1/12): genuine Gross-Keating local counts at inert l.
