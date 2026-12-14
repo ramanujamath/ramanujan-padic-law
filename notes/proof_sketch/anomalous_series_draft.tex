@@ -903,6 +903,27 @@ For $k=0$ this is Besser's theorem identifying Nekov\'a\v{r}'s local height with
 \end{enumerate}
 (G1a) and (G1c) are formal. The content is (G1b) with coefficients in $\mathrm{Sym}^2$ of the Gauss--Manin system on a curve with a pole at an ordinary CM point.
 
+\begin{proposition}[(G1b) from standard comparison theorems]\label{prop:G1}
+Assume $p\nmid 6$ is split in $\Q(\sqrt{-3})$ and in $K_\zeta$, and that $\zeta$ and $w$ have distinct reductions on $X_0(6)_{\F_p}$; for the points used this holds because $v_p(x(\zeta))\ge0$, as the products $\prod_\zeta x(\zeta)$ show. Then (G1b) holds:
+\[
+h_p(\Delta^\varepsilon_\zeta,\Delta_w)=\langle\mathrm{cl}(\Delta_\zeta),\mathcal F(\zeta)\rangle,
+\]
+where $\mathcal F$ is the Coleman primitive of $g$ with coefficients in $\mathcal V$, normalized by Frobenius equivariance.
+\end{proposition}
+\begin{proof}[Proof sketch]
+\emph{Step 1 (the extension as an $F$-isocrystal).} On $Y'=X_0(6)\smallsetminus\{w\}$ consider the connection $\mathcal E$ on $\mathcal O\oplus\mathcal V$ with off-diagonal term $g$. It is the extension of $\mathcal O$ by $\mathcal V$ classified by $[g]\in H^1_{\rm dR}(Y',\mathcal V)^\varepsilon$. By Lemma~\ref{lem:green}, $[g]^\varepsilon$ is the de Rham class of the geometric extension cut out of the relative cohomology of the Kuga--Sato threefold by the cycle $\Delta_w$, via Zhang's projector and the Leray spectral sequence; this is the de Rham realization of the Brown--Fonseca motive. By Berthelot's functoriality of rigid cohomology, the geometric extension carries a Frobenius structure as an overconvergent $F$-isocrystal on the ordinary locus minus the residue disc of $w$.
+
+\emph{Step 2 (uniqueness of the Frobenius structure).} Two Frobenius structures on $\mathcal E$ compatible with those on $\mathcal O$ and $\mathcal V$ differ by a horizontal, Frobenius-equivariant map $\mathcal O\to\mathcal V$. There is none. Already $H^0(Y',\mathcal V)=0$: the monodromy of the Gauss--Manin system is Zariski-dense in $\mathrm{SL}_2$, so $\mathrm{Sym}^2$ has no invariants, even over residue discs after analytic continuation. Alternatively, at a Frobenius-fixed ordinary point the Frobenius eigenvalues on $\mathrm{Sym}^2$ are $u^2$, $p$ and $p^2u^{-2}$, none equal to $1$. So the Frobenius structure is unique.
+
+\emph{Step 3 (Coleman's primitive is the Frobenius-equivariant section).} Coleman's theory provides a locally analytic horizontal section of $\mathcal E$ that is compatible with Frobenius. Its $\mathcal V$-component is $-\mathcal F$, with $\mathcal F$ a Coleman primitive of $g$ \cite{Col96,Bor26}. By Step 2 this section is the one determined by the geometric Frobenius structure of Step 1.
+
+\emph{Step 4 (specialization).} At the fibre over $\zeta$, which has good reduction distinct from that of $w$, the crystalline comparison theorem for the pair (the open Kuga--Sato variety relative to the fibre over $\zeta$) identifies the specialization of $\mathcal E$ with $D_{\rm cris}$ of the $p$-adic \'etale realization of $M_{\zeta,w}$, compatibly with Frobenius and the Hodge filtration (Faltings, Tsuji; Berthelot--Ogus for the de Rham--crystalline part). Projecting to the Tate component $\mathrm{cl}(\Delta_\zeta)=AB$ gives an extension of $\Q_p(0)$ by $\Q_p(1)$. Its crystalline period, i.e.\ the Frobenius-invariant lift measured against the Hodge filtration, is $\langle\mathrm{cl}(\Delta_\zeta),\mathcal F(\zeta)\rangle$.
+
+\emph{Step 5 (heights).} By Lemma~\ref{lem:AJ}, the local Abel--Jacobi class of $\Delta^\varepsilon_\zeta$ vanishes. Nekov\'a\v{r}'s local height at $p$ is therefore defined directly by the mixed extension, which reduces to this Kummer-type extension of $\Q_p$ by $\Q_p(1)$. It equals $\ell$ applied to its Kummer class \cite{Nek95}; for curves this is Besser's comparison \cite{Bes04}. With the cyclotomic $\ell=\log_p$, the Bloch--Kato exponential identifies this with the crystalline period of Step 4.
+\end{proof}
+
+\emph{Status of Proposition~\ref{prop:G1}.} Steps 2 and 3 are elementary given Coleman's theory. Steps 1, 4 and 5 invoke standard comparison results: rigid functoriality, crystalline comparison for pairs with good reduction, and Nekov\'a\v{r}'s definition of local heights. They must be checked to apply to the Scholl-projected relative motive of the Kuga--Sato threefold, but no new idea is required. Together with Lemmas~\ref{lem:unfold}--\ref{lem:green}, this gives a complete proof outline of Theorem~\ref{thm:P3cond}. The only outstanding items are writing out the comparisons in Steps 1, 4 and 5, and the bound $v_p(\log_pY)\ge2$ for the mod-$p$ corollary.
+
 \emph{Weight-two control.} In weight two the Green form of the pole divisor is $d\log x$, whose Coleman primitive is $\log_px$. So (G1) holds trivially, and the whole chain (depletion, Lemma~\ref{lem:unfold}, rational reconstruction, evaluation) must give
 \[
 \Bigl(\sum_{p\nmid n}c_nn^{-1}q^n\Bigr)(\tau_z)=\Bigl(1-\frac1p\Bigr)\log_px(z)-\frac1p\log_p\prod_\zeta x(\zeta),\qquad \theta_qx/x=\sum c_nq^n .

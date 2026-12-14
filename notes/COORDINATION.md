@@ -294,6 +294,13 @@ Conventions for the manuscript:
 - Remaining hypothesis (G): local p-adic height at p of the signed Heegner-cycle pair = theta of Coleman primitive of g
   (p-adic analogue of G^eps = -3V). Plus v_p(log_p Y) >= 2 for the mod-p corollary (observed).
 
+### B-agent (2026-12-14): G1 reduced to standard comparison theorems (Proposition prop:G1)
+- Uniqueness of the Frobenius structure on the extension F-isocrystal (H^0(Y',Sym^2)=0) identifies Coleman's primitive
+  with the geometric Frobenius; crystalline comparison for pairs + Nekovar's definition (AJ = 0) give h_p = <cl, F>.
+- Weight-2 control (G1 trivially true for dlog x) matches mod 13^2 at all CM points: pipeline conventions validated.
+- Remaining: write out the comparisons (rigid functoriality, Faltings/Tsuji for pairs, Nekovar mixed extensions) for the
+  Scholl-projected relative motive; v_p(log_p Y) >= 2 for the mod-p corollary.
+
 ## Log
 
 - 2026-12-12 agent-A: created this file.

@@ -102,3 +102,15 @@ exactly what the numerics show. log_p p = 0 (cyclotomic choice) — no log p eve
 * Weight-2 control (G1 trivially true: Coleman primitive of dlog x is log_p x): depleted Σ_{p∤n} c_n n^{-1} q^n
   (θx/x = Σ c_n q^n) at the 4 CM points equals (1−1/p) log_p x(z) − (1/p) log_p Π_ζ x(ζ) mod 13^2 for z = 1/54 and −1/12;
   Π_ζ x(ζ) rational (eta quotients, 1e-125): same GZ primes as in weight 4. Denominator mod p^K: H^{p^K}(1−9t²)^{K(p−1)}.
+
+### Proposition prop:G1 — (G1b) from standard comparisons (2026-12-14)
+1. Extension F-isocrystal E on Y' = X0(6) − {w}: O ⊕ Sym² with off-diagonal g; = de Rham realization of the geometric
+   (Kuga–Sato, cycle Δ_w) extension by Lemma green; geometric Frobenius structure by rigid functoriality.
+2. Uniqueness of the Frobenius structure: differences are horizontal Frobenius-equivariant maps O → Sym²; H^0(Y', Sym²) = 0
+   (Zariski-dense monodromy) — so the structure is unique.
+3. Coleman's Frobenius-compatible horizontal section has component −F (Coleman primitive of g) ⇒ equals the geometric one.
+4. Fibre at ζ (good reduction, distinct from w): crystalline comparison for the pair (Faltings/Tsuji, Berthelot–Ogus)
+   ⇒ specialization = D_cris of M_{ζ,w}; Tate projection ⇒ Kummer extension with period ⟨cl(Δ_ζ), F(ζ)⟩.
+5. AJ(Δ^ε_ζ) = 0 locally ⇒ Nekovář's local height = ℓ(Kummer class) = log_p-period (Bloch–Kato exponential).
+Status: steps 2–3 elementary; 1, 4, 5 standard comparisons to be written out for the Scholl-projected relative motive.
+Open beyond this: v_p(log_p Y) ≥ 2 (only for the mod-p corollary; observed in all cases).
