@@ -80,3 +80,30 @@ def arch_logY(z, B, p, prec=140, NT=1500):
         pari(f'S=S+({s})*Vf(w)')
     pari('lam=nrm*(S-2*V0); LW=nrm*V0')
     return pari, min(ims)
+
+def padic_ratio_quadratic(p, z, B, Wexpr, sqrtPz, K=2):
+    """As padic_ratio, but the CM points t (roots of the quartic, factored over Q into quadratics) are taken in
+    Q_p(sqrt disc) when disc is not a square mod p.  sqrtPz: exact sqrt(P(z)) when rational (e.g. '30/54' for z=1/54).
+    Returns, for each root, [Q_p-part, sqrt-part, kronecker(disc,p)] of C/T0 (the sqrt-part must vanish)."""
+    pk = cypari2.Pari(); pk.allocatemem(6 * 10**9)
+    pk('a=10;b=3;c=9;')
+    pk('EtaM(d,L,m)=my(s=Mod(1,m)*eta(q+O(q^(ceil(L/d)+1)))); subst(s,q,q^d)+O(q^L)')
+    pk('revN(T,L)=my(Qs=t+O(t^2),k=2,Tp=deriv(T,q)); while(k<L, k=min(2*k,L); Qs=truncate(Qs)+O(t^k); Qs=Qs-(subst(T,q,Qs)-t)/subst(Tp,q,Qs)); Qs')
+    M, E = 2 * p**(K - 1), K * (p - 1); L = int((M * (p - 1) + 2 * E + 60) * 1.1) + 80
+    pk(f'm={p**K}'); pk(f'L={L}')
+    pk('E1=EtaM(1,L,m);E2=EtaM(2,L,m);E3=EtaM(3,L,m);E6=EtaM(6,L,m)')
+    pk('tq=q*E1^4*E6^8/(E2^8*E3^4); f0q=E2^6*E3/(E1^3*E6^2); xq=tq*(1-a*tq+c*tq^2)/(1-c*tq^2)^2; Fq=(1-c*tq^2)*f0q^2; gq=2*Fq*q*deriv(xq)')
+    pk(f'gv=Vec(gq); ff=Ser(vector(L-1,n,if(n%{p},gv[n]/n^2,0)),q)*q+O(q^L); qt=revN(tq,L); ft=subst(ff,q,qt)')
+    pk(f'u=vector({p}+1); u[1]=1; u[2]=b; for(n=1,{p}-1, u[n+2]=((a*n^2+a*n+b)*u[n+1]-c*n^2*u[n])/(n+1)^2); Hp=sum(n=0,{p}-1,u[n+1]*t^n)')
+    pk(f'G=ft*Hp^{M}*(1-c*t^2)^{E}+O(t^L); Pg=truncate(lift(G))')
+    assert int(pk('poldegree(Pg)')) < L - 50
+    pk(f'zz={z}'); pk('Qz=denominator(zz)*t*(1-a*t+c*t^2)-numerator(zz)*(1-c*t^2)^2')
+    pk(f'T0=-({Wexpr})/{p}; sq={sqrtPz}')
+    res = []
+    for fac in pk('factor(Qz)[,1]'):
+        pk(f'fa={fac}; A2=polcoef(fa,2,t); B1=polcoef(fa,1,t); disc=B1^2-4*A2*polcoef(fa,0,t)')
+        for sgn in (1, -1):
+            pk(f'TT=Mod(((-B1)+({sgn})*s)/(2*A2)*(1+O({p}^{K+8})), s^2-disc)')
+            pk(f'CC=2*c*{B}*zz*subst(Pg,t,TT)/(subst(Hp,t,TT)^{M}*(1-c*TT^2)^{E})/sq; RR=lift(CC/T0)')
+            res.append(str(pk(f'[polcoef(RR,0,s)+O({p}^{K}), polcoef(RR,1,s)+O({p}^{K}), kronecker(disc,{p})]')))
+    return res
