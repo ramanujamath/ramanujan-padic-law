@@ -180,7 +180,7 @@ def find_root_padic(m, l, uvw, prec):
     return best[1]
 
 
-def main(prec=40, N=320, only=None):
+def main(prec=int(os.environ.get('G1Z_PREC', 40)), N=int(os.environ.get('G1Z_N', 320)), only=None):
     data = json.load(open(os.path.join(ROOT, 'data', 'anomalous', 'fit_cm.json')))
     out = {'pf_checked': {}, 'poles': {}, 'series': []}
     sols_cache, lamu_cache = {}, {}
@@ -221,6 +221,9 @@ def main(prec=40, N=320, only=None):
             else:
                 cp = pari.polcompositum(pari.subst(Fp, 't', 'w'), pari(f'w^2-({c})'), 1)[0]
                 Rc, at, bt = cp[0], cp[1], cp[2]
+                # an integral, reduced primitive element, so that the l-adic coordinates are well conditioned
+                pr = pari.polredbest(Rc, 1); Rn = pari.subst(pr[0], 'x', 'w'); ch = pari.subst(pari.lift(pr[1]), 'x', 'w')
+                at = pari(f'Mod(subst(lift({at}),w,{ch}),{Rn})'); bt = pari(f'Mod(subst(lift({bt}),w,{ch}),{Rn})'); Rc = Rn
             for l in ells:
                 for h in pari.factorpadic(Rc, l, prec)[0]:
                     k = int(pari.poldegree(h)); h = pari(h) / pari.pollead(h)
@@ -237,7 +240,7 @@ def main(prec=40, N=320, only=None):
                         if mord <= 0: continue
                         # the series at t_u converges only inside the disc that excludes the other pole
                         rho = Fr(int(pari(f'valuation(norm({2 / rootc}),{l})')), k)
-                        if mord <= rho:
+                        if mord <= rho and not os.environ.get('G1Z_SHARED_DISC'):
                             poles_used.append(f'{mord}(outside the disc: other pole at {rho})'); cl = None; break
                         ys = sols_cache[fam]
                         A = B_ = Ad = Bd = pari(0); sp_ = pari(1)
