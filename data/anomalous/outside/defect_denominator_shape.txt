@@ -1,0 +1,60 @@
+== triple 7 2 -8 p 7 mod p^4
+a(x^p)^0: lowest 7 highest 83  (M=84)
+a(x^p)^1: lowest 7 highest 24  (M=84)
+a(x)^7: highest 24
+== triple 7 2 -8 p 11 mod p^4
+a(x^p)^0: lowest 11 highest 131  (M=132)
+a(x^p)^1: lowest 11 highest 37  (M=132)
+== triple 7 2 -8 p 13 mod p^4
+a(x^p)^0: lowest 13 highest 155  (M=156)
+a(x^p)^1: lowest 13 highest 45  (M=156)
+== triple 10 3 9 p 7 mod p^4
+a(x^p)^0: lowest 7 highest 83  (M=84)
+a(x^p)^1: lowest 7 highest 23  (M=84)
+a(x)^7: highest 23
+== triple 10 3 9 p 11 mod p^4
+a(x^p)^0: lowest 11 highest 131  (M=132)
+a(x^p)^1: lowest 11 highest 38  (M=132)
+== triple 10 3 9 p 13 mod p^4
+a(x^p)^0: lowest 13 highest 155  (M=156)
+a(x^p)^1: lowest 13 highest 44  (M=156)
+== triple 11 3 -1 p 7 mod p^4
+a(x^p)^0: lowest 7 highest 83  (M=84)
+a(x^p)^1: lowest 7 highest 24  (M=84)
+a(x)^7: highest 24
+== triple 11 3 -1 p 11 mod p^4
+a(x^p)^0: lowest 12 highest 131  (M=132)
+a(x^p)^1: lowest 12 highest 38  (M=132)
+== triple 11 3 -1 p 13 mod p^4
+a(x^p)^0: lowest 13 highest 155  (M=156)
+a(x^p)^1: lowest 13 highest 44  (M=156)
+== triple 12 4 32 p 7 mod p^4
+a(x^p)^0: lowest 7 highest 83  (M=84)
+a(x^p)^1: lowest 7 highest 24  (M=84)
+a(x)^7: highest 24
+== triple 12 4 32 p 11 mod p^4
+a(x^p)^0: lowest 11 highest 131  (M=132)
+a(x^p)^1: lowest 11 highest 37  (M=132)
+== triple 12 4 32 p 13 mod p^4
+a(x^p)^0: lowest 13 highest 154  (M=156)
+a(x^p)^1: lowest 13 highest 45  (M=156)
+== triple 17 6 72 p 7 mod p^4
+a(x^p)^0: lowest 7 highest 83  (M=84)
+a(x^p)^1: lowest 7 highest 23  (M=84)
+a(x)^7: highest 23
+== triple 17 6 72 p 11 mod p^4
+a(x^p)^0: lowest 11 highest 131  (M=132)
+a(x^p)^1: lowest 11 highest 37  (M=132)
+== triple 17 6 72 p 13 mod p^4
+a(x^p)^0: lowest 13 highest 155  (M=156)
+a(x^p)^1: lowest 13 highest 45  (M=156)
+== triple 9 3 27 p 7 mod p^4
+a(x^p)^0: lowest 7 highest 83  (M=84)
+a(x^p)^1: lowest 7 highest 24  (M=84)
+a(x)^7: highest 24
+== triple 9 3 27 p 11 mod p^4
+a(x^p)^0: lowest 11 highest 130  (M=132)
+a(x^p)^1: lowest 11 highest 38  (M=132)
+== triple 9 3 27 p 13 mod p^4
+a(x^p)^0: lowest 13 highest 155  (M=156)
+a(x^p)^1: lowest 13 highest 44  (M=156)

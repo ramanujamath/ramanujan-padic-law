@@ -1,0 +1,390 @@
+6A (7,2,-8) 1/96 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/96 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/96 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/96 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/96 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/96 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/320 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/320 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/320 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/320 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/320 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/320 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+2 7 skip AssertionError
+6A (7,2,-8) 1/896 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/896 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/896 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/896 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/896 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/10400 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/10400 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+3 13 skip AssertionError
+3 17 skip ValueError
+6A (7,2,-8) 1/10400 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/10400 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+4 7 skip AssertionError
+4 11 skip ValueError
+6A (7,2,-8) 1/39200 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+4 17 skip ValueError
+6A (7,2,-8) 1/39200 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/39200 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+5 7 skip AssertionError
+6A (7,2,-8) -1/49 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/49 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/49 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/49 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/49 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+6 7 skip AssertionError
+6A (7,2,-8) -1/112 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/112 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/112 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/112 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/112 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/400 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+7 11 skip ValueError
+6A (7,2,-8) -1/400 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/400 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/400 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/400 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/2704 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/2704 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+8 13 skip AssertionError
+6A (7,2,-8) -1/2704 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+8 19 skip ValueError
+6A (7,2,-8) -1/2704 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+9 7 skip AssertionError
+6A (7,2,-8) -1/24304 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+9 13 skip ValueError
+6A (7,2,-8) -1/24304 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/24304 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/24304 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/1123600 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/1123600 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+6A (7,2,-8) -1/1123600 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+10 17 skip ValueError
+6A (7,2,-8) -1/1123600 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+10 23 skip ValueError
+6A (7,2,-8) 1/50 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/50 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/50 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/50 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/50 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+6A (7,2,-8) 1/50 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(10,3,9) 1/100 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(10,3,9) 1/100 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(10,3,9) 1/100 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(10,3,9) 1/100 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(10,3,9) 1/100 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) 1/100 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(10,3,9) 1/324 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(10,3,9) 1/324 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(10,3,9) 1/324 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(10,3,9) 1/324 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(10,3,9) 1/324 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) 1/324 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+14 7 skip ValueError
+(10,3,9) 1/900 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+(10,3,9) 1/900 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+(10,3,9) 1/900 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+(10,3,9) 1/900 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) 1/900 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(10,3,9) 1/10404 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(10,3,9) 1/10404 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+15 13 skip ValueError
+15 17 skip AssertionError
+(10,3,9) 1/10404 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+(10,3,9) 1/10404 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+16 7 skip ValueError
+16 11 skip AssertionError
+(10,3,9) 1/39204 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+16 17 skip ValueError
+(10,3,9) 1/39204 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) 1/39204 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+17 7 skip ValueError
+(10,3,9) -1/45 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(10,3,9) -1/45 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+(10,3,9) -1/45 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+(10,3,9) -1/45 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) -1/45 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+18 7 skip ValueError
+(10,3,9) -1/108 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(10,3,9) -1/108 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(10,3,9) -1/108 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(10,3,9) -1/108 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) -1/108 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(10,3,9) -1/396 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+19 11 skip AssertionError
+(10,3,9) -1/396 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+(10,3,9) -1/396 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(10,3,9) -1/396 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+(10,3,9) -1/396 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+(10,3,9) -1/2700 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(10,3,9) -1/2700 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+20 13 skip ValueError
+(10,3,9) -1/2700 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+20 19 skip ValueError
+(10,3,9) -1/2700 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+21 7 skip ValueError
+(10,3,9) -1/24300 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+21 13 skip ValueError
+(10,3,9) -1/24300 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(10,3,9) -1/24300 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) -1/24300 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(10,3,9) -1/1123596 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(10,3,9) -1/1123596 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(10,3,9) -1/1123596 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+22 17 skip ValueError
+(10,3,9) -1/1123596 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+22 23 skip AssertionError
+(10,3,9) -1/12 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(10,3,9) -1/12 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(10,3,9) -1/12 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(10,3,9) -1/12 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(10,3,9) -1/12 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) -1/12 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(10,3,9) 1/54 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(10,3,9) 1/54 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(10,3,9) 1/54 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(10,3,9) 1/54 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(10,3,9) 1/54 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(10,3,9) 1/54 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+25 7 skip AssertionError
+25 11 skip ValueError
+L5 (11,3,-1) 1/147 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/147 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/147 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/147 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) -1/828 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) -1/828 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) -1/828 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) -1/828 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+26 19 skip ValueError
+26 23 skip AssertionError
+L5 (11,3,-1) -1/15228 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+27 11 skip ValueError
+L5 (11,3,-1) -1/15228 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) -1/15228 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) -1/15228 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) -1/15228 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/72 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/72 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/72 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/72 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/72 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+L5 (11,3,-1) 1/72 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/64 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/64 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/64 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/64 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/64 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/64 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/160 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/160 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/160 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/160 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/160 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/160 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+31 7 skip ValueError
+L8 (12,4,32) 1/800 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/800 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/800 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/800 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/800 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+32 7 skip ValueError
+32 11 skip ValueError
+L8 (12,4,32) 1/1600 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/1600 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/1600 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/1600 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+33 7 skip ValueError
+33 11 skip ValueError
+33 13 skip AssertionError
+L8 (12,4,32) 1/156832 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/156832 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) 1/156832 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/128 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/128 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/128 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/128 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/128 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/128 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+35 7 skip ValueError
+L8 (12,4,32) -1/768 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/768 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/768 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/768 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/768 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+36 7 skip AssertionError
+36 11 skip ValueError
+L8 (12,4,32) -1/1568 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/1568 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/1568 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/1568 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+37 7 skip AssertionError
+37 11 skip ValueError
+37 13 skip ValueError
+L8 (12,4,32) -1/156800 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/156800 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/156800 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/32 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/32 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/32 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/32 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/32 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+L8 (12,4,32) -1/32 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+39 7 skip ValueError
+(17,6,72) 1/81 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(17,6,72) 1/81 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(17,6,72) 1/81 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(17,6,72) 1/81 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(17,6,72) 1/81 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+40 7 skip ValueError
+(17,6,72) 1/144 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(17,6,72) 1/144 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(17,6,72) 1/144 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+(17,6,72) 1/144 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+(17,6,72) 1/144 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(17,6,72) 1/432 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+41 11 skip ValueError
+(17,6,72) 1/432 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(17,6,72) 1/432 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(17,6,72) 1/432 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(17,6,72) 1/432 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(17,6,72) 1/2736 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(17,6,72) 1/2736 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+42 13 skip ValueError
+(17,6,72) 1/2736 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+42 19 skip AssertionError
+(17,6,72) 1/2736 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+43 7 skip ValueError
+(17,6,72) 1/24336 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+43 13 skip AssertionError
+(17,6,72) 1/24336 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+(17,6,72) 1/24336 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+(17,6,72) 1/24336 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(17,6,72) 1/1123632 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(17,6,72) 1/1123632 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(17,6,72) 1/1123632 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+44 17 skip AssertionError
+(17,6,72) 1/1123632 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+44 23 skip ValueError
+(17,6,72) -1/64 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(17,6,72) -1/64 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(17,6,72) -1/64 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(17,6,72) -1/64 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(17,6,72) -1/64 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(17,6,72) -1/64 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(17,6,72) -1/288 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(17,6,72) -1/288 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+(17,6,72) -1/288 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+(17,6,72) -1/288 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(17,6,72) -1/288 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+(17,6,72) -1/288 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+47 7 skip ValueError
+(17,6,72) -1/864 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+(17,6,72) -1/864 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+(17,6,72) -1/864 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+(17,6,72) -1/864 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(17,6,72) -1/864 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+(17,6,72) -1/10368 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+(17,6,72) -1/10368 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+48 13 skip ValueError
+48 17 skip ValueError
+(17,6,72) -1/10368 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(17,6,72) -1/10368 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+49 7 skip ValueError
+49 11 skip ValueError
+(17,6,72) -1/39168 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+49 17 skip AssertionError
+(17,6,72) -1/39168 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+(17,6,72) -1/39168 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+50 7 skip AssertionError
+50 11 skip AssertionError
+L9 (9,3,27) 1/640332 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L9 (9,3,27) 1/640332 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+50 19 skip ValueError
+L9 (9,3,27) 1/640332 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+51 7 skip ValueError
+L9 (9,3,27) -1/54 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+L9 (9,3,27) -1/54 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L9 (9,3,27) -1/54 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+L9 (9,3,27) -1/54 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+L9 (9,3,27) -1/54 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+52 7 skip ValueError
+L9 (9,3,27) -1/243 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+L9 (9,3,27) -1/243 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+L9 (9,3,27) -1/243 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+52 19 skip ValueError
+L9 (9,3,27) -1/243 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/192 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/192 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/192 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/192 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/192 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/192 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+Leg (32,12,256) 1/576 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+Leg (32,12,256) 1/576 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+Leg (32,12,256) 1/576 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+Leg (32,12,256) 1/576 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+Leg (32,12,256) 1/576 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+Leg (32,12,256) 1/576 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+55 7 skip AssertionError
+Leg (32,12,256) -1/4032 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/4032 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/4032 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/4032 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+Leg (32,12,256) -1/4032 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/108 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/108 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/108 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/108 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/108 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/108 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/300 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/300 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/300 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/300 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/300 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/300 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/1350 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/1350 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/1350 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/1350 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/1350 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/1350 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/1836 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/1836 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/1836 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+59 17 skip AssertionError
+Leg (54,21,729) 1/1836 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/1836 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/3267 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+60 11 skip AssertionError
+Leg (54,21,729) -1/3267 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/3267 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/3267 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) -1/3267 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/8748 p 7 formula holds with lambda = 7  chi_D(p)p = 7  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/8748 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/8748 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/8748 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/8748 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/8748 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/110700 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/110700 p 11 formula holds with lambda = 11  chi_D(p)p = 11  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/110700 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/110700 p 17 formula holds with lambda = 17  chi_D(p)p = 17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/110700 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/110700 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+63 7 skip ValueError
+63 11 skip AssertionError
+Leg (54,21,729) 1/326700 p 13 formula holds with lambda = 13  chi_D(p)p = 13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/326700 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/326700 p 19 formula holds with lambda = 19  chi_D(p)p = 19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/326700 p 23 formula holds with lambda = -23  chi_D(p)p = -23  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/27000108 p 7 formula holds with lambda = -7  chi_D(p)p = -7  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/27000108 p 11 formula holds with lambda = -11  chi_D(p)p = -11  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/27000108 p 13 formula holds with lambda = -13  chi_D(p)p = -13  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/27000108 p 17 formula holds with lambda = -17  chi_D(p)p = -17  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/27000108 p 19 formula holds with lambda = -19  chi_D(p)p = -19  c0-identity residual 0  columns divisible True
+Leg (54,21,729) 1/27000108 p 23 formula holds with lambda = 23  chi_D(p)p = 23  c0-identity residual 0  columns divisible True

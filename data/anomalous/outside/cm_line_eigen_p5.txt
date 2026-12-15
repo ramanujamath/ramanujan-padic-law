@@ -1,0 +1,78 @@
+== series 0 p 11
+6A (7,2,-8) 1/96 p 11 lambda= 11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 129349 v_p(S_p-lam A)= 2
+== series 0 p 13
+6A (7,2,-8) 1/96 p 13 lambda= -13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 77909 v_p(S_p-lam A)= 2
+== series 0 p 17
+6A (7,2,-8) 1/96 p 17 lambda= 17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 910928 v_p(S_p-lam A)= 2
+== series 5 p 11
+6A (7,2,-8) -1/49 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 96195 v_p(S_p-lam A)= 2
+== series 5 p 13
+6A (7,2,-8) -1/49 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 279864 v_p(S_p-lam A)= 2
+== series 5 p 17
+6A (7,2,-8) -1/49 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 283220 v_p(S_p-lam A)= 2
+== series 7 p 11
+    Pz[r][s]=val*pow(am_z,-1,mod)%mod
+                 ~~~^^^^^^^^^^^^^
+ValueError: base is not invertible for the given modulus
+== series 7 p 13
+6A (7,2,-8) -1/400 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 262964 v_p(S_p-lam A)= 2
+== series 7 p 17
+    lam=w[0]*pow(A,-1,mod)%mod
+             ~~~^^^^^^^^^^
+ValueError: base is not invertible for the given modulus
+== series 11 p 11
+6A (7,2,-8) 1/50 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 7018 v_p(S_p-lam A)= 2
+== series 11 p 13
+6A (7,2,-8) 1/50 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 260767 v_p(S_p-lam A)= 2
+== series 11 p 17
+6A (7,2,-8) 1/50 p 17 lambda= 17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 581468 v_p(S_p-lam A)= 2
+== series 12 p 11
+(10,3,9) 1/100 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 126082 v_p(S_p-lam A)= 2
+== series 12 p 13
+(10,3,9) 1/100 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 268879 v_p(S_p-lam A)= 2
+== series 12 p 17
+(10,3,9) 1/100 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 1273334 v_p(S_p-lam A)= 2
+== series 19 p 11
+    x=Fr(x); assert x.denominator % P != 0, ('non-integral', x)
+                    ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('non-integral', Fraction(400, 363))
+== series 19 p 13
+(10,3,9) -1/396 p 13 lambda= -13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 91260 v_p(S_p-lam A)= 2
+== series 19 p 17
+(10,3,9) -1/396 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 510374 v_p(S_p-lam A)= 2
+== series 26 p 11
+L5 (11,3,-1) -1/828 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 67276 v_p(S_p-lam A)= 2
+== series 26 p 13
+L5 (11,3,-1) -1/828 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 189449 v_p(S_p-lam A)= 2
+== series 26 p 17
+L5 (11,3,-1) -1/828 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 866133 v_p(S_p-lam A)= 2
+== series 29 p 11
+L8 (12,4,32) 1/64 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 55176 v_p(S_p-lam A)= 2
+== series 29 p 13
+L8 (12,4,32) 1/64 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 243360 v_p(S_p-lam A)= 2
+== series 29 p 17
+L8 (12,4,32) 1/64 p 17 lambda= 17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 1101668 v_p(S_p-lam A)= 2
+== series 39 p 11
+(17,6,72) 1/81 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 35937 v_p(S_p-lam A)= 3
+== series 39 p 13
+(17,6,72) 1/81 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 296764 v_p(S_p-lam A)= 2
+== series 39 p 17
+(17,6,72) 1/81 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 450551 v_p(S_p-lam A)= 2
+== series 51 p 11
+L9 (9,3,27) -1/54 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 22022 v_p(S_p-lam A)= 2
+== series 51 p 13
+L9 (9,3,27) -1/54 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 191646 v_p(S_p-lam A)= 2
+== series 51 p 17
+L9 (9,3,27) -1/54 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 1293275 v_p(S_p-lam A)= 2
+== series 53 p 11
+Leg (32,12,256) -1/192 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 95106 v_p(S_p-lam A)= 2
+== series 53 p 13
+Leg (32,12,256) -1/192 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 344422 v_p(S_p-lam A)= 2
+== series 53 p 17
+Leg (32,12,256) -1/192 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 812668 v_p(S_p-lam A)= 2
+== series 57 p 11
+Leg (54,21,729) 1/300 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 160930 v_p(S_p-lam A)= 2
+== series 57 p 13
+Leg (54,21,729) 1/300 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 106470 v_p(S_p-lam A)= 2
+== series 57 p 17
+Leg (54,21,729) 1/300 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 819893 v_p(S_p-lam A)= 2
