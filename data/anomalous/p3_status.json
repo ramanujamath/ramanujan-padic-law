@@ -186,6 +186,15 @@
   "src": "fit_p3dilog.json"
  },
  {
+  "i": 22,
+  "kind": "quadratic m=177, S={2,3,23,59}, full S-unit equation",
+  "heldout": "746/746",
+  "height": 179,
+  "fam": "(10,3,9)",
+  "z": "-1/1123596",
+  "src": "outside/fit_p3_sunit_22.json"
+ },
+ {
   "i": 23,
   "kind": "rational",
   "heldout": "182/182",
@@ -511,6 +520,15 @@
   "heldout": "181/181",
   "height": 1155,
   "src": "fit_p3dilog.json"
+ },
+ {
+  "i": 64,
+  "kind": "quadratic m=89, S={2,3,53,89}, full S-unit equation",
+  "heldout": "586/586",
+  "height": 1869,
+  "fam": "Leg (54,21,729)",
+  "z": "1/27000108",
+  "src": "outside/fit_p3_sunit_64.json"
  },
  {
   "i": 65,

@@ -100,6 +100,10 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
     for tok in [t for t in os.environ.get('EXTRA_LOGS', '').split(';') if t]:
         mm_, e_ = tok.split(':'); u_, v_ = (int(c) for c in e_.split(','))
         xlogs.append((int(mm_), pari(f'{u_}+{v_}*x')))
+    cubtab = {}
+    if os.environ.get('CUBTAB'):          # traced finite dilogs in a cubic field: lines "p v1 v2 ..." ('x' = undefined)
+        for l_ in open(os.environ['CUBTAB']):
+            a_ = l_.split(); cubtab[int(a_[0])] = [None if t == 'x' else int(t) for t in a_[1:]]
     base_q = [int(x) for x in os.environ['QBASE'].split(',')] if os.environ.get('QBASE') else S   # first-order rational logs
     rows = []; F = {}
     def add(name, val): F.setdefault(name, []).append(val % p)
@@ -147,6 +151,10 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
         for j, e in enumerate(quads):
             v = qtab[p][j]; aa, bb = v if v else (0, 0)
             feats[f'Li2a{e}'] = aa; feats[f'Li2b{e}'] = bb
+        if cubtab:
+            if p not in cubtab: rows.pop(); continue
+            for j, v in enumerate(cubtab[p]):
+                feats[f'Cub{j}'] = v or 0; feats[f'chCub{j}'] = ch * (v or 0)
         if LEAN:
             for k, v in feats.items():
                 if k.startswith('Li2b'): add('tw*' + k, tw * v)
