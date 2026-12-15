@@ -1,0 +1,50 @@
+[
+ {
+  "fam": "franel4",
+  "z": "1/1296",
+  "l": 3,
+  "factor": "16*t^4 + 5184*t^3 + 3896*t^2 - 1296*t + 1",
+  "D_tau": -520,
+  "deg_h": 2,
+  "w_l": "2",
+  "tr_constant": true,
+  "tr_sq": "40/13",
+  "constant": true,
+  "c_star_sqrt_m": "1",
+  "fitted": "3/2",
+  "ratio": "2/3",
+  "e": 2
+ },
+ {
+  "fam": "franel4",
+  "z": "1/1296",
+  "l": 3,
+  "factor": "16*t^4 + 5184*t^3 + 3896*t^2 - 1296*t + 1",
+  "D_tau": -520,
+  "deg_h": 2,
+  "w_l": "2",
+  "tr_constant": true,
+  "tr_sq": "40/13",
+  "constant": true,
+  "c_star_sqrt_m": "1",
+  "fitted": "3/2",
+  "ratio": "2/3",
+  "e": 2
+ },
+ {
+  "fam": "cooper7",
+  "z": "1/125",
+  "l": 5,
+  "factor": "49*t^2 - 112*t + 1",
+  "D_tau": -112,
+  "deg_h": 2,
+  "w_l": "3",
+  "tr_constant": true,
+  "tr_sq": "7/3",
+  "constant": true,
+  "c_star_sqrt_m": "9/4",
+  "fitted": "3/2",
+  "ratio": "3/2",
+  "e": 3
+ }
+]
