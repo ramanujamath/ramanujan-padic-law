@@ -675,3 +675,7 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - New Thm. thm:A1 (draft): with p_0 fixed by V(i/sqrt6) = 0, V(tau) = -(1/3) G^eps(tau,u_+) = -(2/3)(G_2(tau,u_+) - G_2(tau,u_-)) for ALL tau. So G^eps = -3V is now exact, not numerical.
 - Proof: closed forms x = t/(1+9t)^2, F = E(1+9t), (theta_q t)^2 = t^2E^2(1+14t+81t^2) (t, E eta quotients); residue a_-2 = 1/(6 pi^2); the real part of the period cocycle is a parabolic eps-cocycle, zero since S_4(Gamma_0(6))^eps = 0, and the coboundary constant is killed by V(tau_0)=0. Script scripts/a1_exact_green.py (mpmath).
 - Consequence: Obs. obs:arch for (10,3,9) is equivalent to a single-pair AL-twisted Gross-Zagier formula at (D_z, -3) on X_0(6). That arithmetic half (Li's method at level 6) is not done; (Mot_z) and y = 0 stay open.
+
+## agent-Q (2026-12-15, Gross–Zagier at (D_z, −3))
+- For the journal manuscript (draft labels): prop:Gepsinput (explicit integral f = A/h in M^!_{-2}(Γ0(6)), f|W_Q = ε_Q f; AL graphs = special cycles Z(1/Q, A_Q)), rem:Gepsbly (G^ε as a Bruinier–Li–Yang Green function, sketch; BLY Thm 1.4 then gives algebraicity at the single point), prop:A2prime (given (Mot_z), algebraicity with denominator κ < ~10^150 forces y = 0; no factorization or descent needed, via Capelli).
+- Still open: an explicit bound on BLY's κ at the five CM cycles; the regularization/constant in rem:Gepsbly is not written out. Script: scripts/a2_input_form.py.
