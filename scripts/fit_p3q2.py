@@ -119,6 +119,7 @@ def fit(rec, TW=True, PMIN=200, PMAX=int(os.environ.get('PMAX', 4000)), NFIT=Non
             bl, b1 = imlog_lift(g, m, p); first[f'I{j}'] = bl % p
             X += c.numerator * pow(c.denominator, -1, p * p) * bl
         X %= p * p
+        if os.environ.get('NOX'): X = 0          # target already has its p^2 term removed
         w_ = (Sp - A * ch * p - ch * p * p * X) % p ** 4
         if w_ % p ** 3: return dict(i=i, status=f'lift fails at {p}')
         rows.append((p, ch * (w_ // p ** 3) % p))

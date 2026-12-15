@@ -3,36 +3,36 @@
 \contentsline {subsection}{\tocsubsection {}{1.2}{Summary}}{2}{subsection.1.2}%
 \contentsline {section}{\tocsection {}{2}{Notation}}{3}{section.2}%
 \contentsline {section}{\tocsection {}{3}{The conjectures}}{3}{section.3}%
-\contentsline {section}{\tocsection {}{4}{Proved results}}{7}{section.4}%
-\contentsline {subsection}{\tocsubsection {}{4.1}{A Clausen-type identity}}{7}{subsection.4.1}%
+\contentsline {section}{\tocsection {}{4}{Proved results}}{8}{section.4}%
+\contentsline {subsection}{\tocsubsection {}{4.1}{A Clausen-type identity}}{8}{subsection.4.1}%
 \contentsline {subsection}{\tocsubsection {}{4.2}{Pull-backs from good families}}{8}{subsection.4.2}%
-\contentsline {subsection}{\tocsubsection {}{4.3}{The Frobenius twist}}{9}{subsection.4.3}%
-\contentsline {subsection}{\tocsubsection {}{4.4}{Finite dilogarithms}}{9}{subsection.4.4}%
+\contentsline {subsection}{\tocsubsection {}{4.3}{The Frobenius twist}}{10}{subsection.4.3}%
+\contentsline {subsection}{\tocsubsection {}{4.4}{Finite dilogarithms}}{10}{subsection.4.4}%
 \contentsline {subsection}{\tocsubsection {}{4.5}{Dwork's Frobenius matrix of a symmetric square}}{10}{subsection.4.5}%
-\contentsline {subsection}{\tocsubsection {}{4.6}{The corrected Dwork congruence for Hadamard products}}{10}{subsection.4.6}%
-\contentsline {subsection}{\tocsubsection {}{4.7}{The three families outside the C-families}}{10}{subsection.4.7}%
+\contentsline {subsection}{\tocsubsection {}{4.6}{The corrected Dwork congruence for Hadamard products}}{11}{subsection.4.6}%
+\contentsline {subsection}{\tocsubsection {}{4.7}{The three families outside the C-families}}{11}{subsection.4.7}%
 \contentsline {section}{\tocsection {}{5}{Numerical structure}}{12}{section.5}%
-\contentsline {subsection}{\tocsubsection {}{}{Proof of (L1) from binomial sums}}{14}{section*.2}%
-\contentsline {subsection}{\tocsubsection {}{}{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}}{16}{section*.3}%
-\contentsline {subsection}{\tocsubsection {}{5.1}{(G2) at split primes}}{25}{subsection.5.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The family $(\eta )$: Beukers' argument with a character}}{26}{section*.5}%
-\contentsline {subsection}{\tocsubsection {}{5.2}{(G2) at ordinary primes, split or inert in $k$}}{32}{subsection.5.2}%
-\contentsline {subsection}{\tocsubsection {}{5.3}{(G2) at all good primes: supersingular primes and the involution}}{34}{subsection.5.3}%
-\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{41}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{42}{section*.6}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{43}{section*.7}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{45}{section*.8}%
-\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{46}{section*.9}%
-\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{47}{section*.10}%
-\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{50}{section*.11}%
-\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{52}{section*.12}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{58}{section*.13}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{63}{section*.14}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{93}{section*.17}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{105}{section*.18}%
-\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{113}{section*.19}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{119}{subsection.6.1}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{127}{section*.20}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{128}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{129}{section*.21}%
-\contentsline {section}{\tocsection {}{}{References}}{130}{section*.22}%
+\contentsline {subsection}{\tocsubsection {}{}{Proof of (L1) from binomial sums}}{16}{section*.2}%
+\contentsline {subsection}{\tocsubsection {}{}{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}}{18}{section*.3}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{(G2) at split primes}}{27}{subsection.5.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The family $(\eta )$: Beukers' argument with a character}}{28}{section*.5}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{(G2) at ordinary primes, split or inert in $k$}}{34}{subsection.5.2}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{(G2) at all good primes: supersingular primes and the involution}}{36}{subsection.5.3}%
+\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{43}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{43}{section*.6}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{45}{section*.7}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{46}{section*.8}%
+\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{48}{section*.9}%
+\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{49}{section*.10}%
+\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{52}{section*.11}%
+\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{53}{section*.12}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{59}{section*.13}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{65}{section*.14}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{95}{section*.17}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{107}{section*.18}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{114}{section*.19}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{121}{subsection.6.1}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{128}{section*.20}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{130}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{131}{section*.21}%
+\contentsline {section}{\tocsection {}{}{References}}{131}{section*.22}%
