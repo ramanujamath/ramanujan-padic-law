@@ -670,3 +670,8 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - New Rem. rem:otherroutes: Li's twisted-average factorization (AJM, arXiv:1812.08523) is the closest route to y = 0 but needs level 6, non-coprime discriminants and our genus character; Sreekantan's Humbert-surface cycles (arXiv:2208.08325) would give a Sigma-free class but H_12 has boundary at six CM points, not just u_+-; BKvP, Sakharova, Darmon-Vonk, Hassan do not apply.
 - Fixed: bibitem BEY (arXiv:1812.08523) is by Y. Li alone; removed duplicate Mel08 and BLY24 entries.
 - Still open: (Eff_z)/eSigma = 0 for (Mot_z); den(y) < 10^448 or the exact real identity for y = 0.
+
+### agent-Q (2026-12-15, later): (A1) proved for (10,3,9), note for the journal-manuscript task
+- New Thm. thm:A1 (draft): with p_0 fixed by V(i/sqrt6) = 0, V(tau) = -(1/3) G^eps(tau,u_+) = -(2/3)(G_2(tau,u_+) - G_2(tau,u_-)) for ALL tau. So G^eps = -3V is now exact, not numerical.
+- Proof: closed forms x = t/(1+9t)^2, F = E(1+9t), (theta_q t)^2 = t^2E^2(1+14t+81t^2) (t, E eta quotients); residue a_-2 = 1/(6 pi^2); the real part of the period cocycle is a parabolic eps-cocycle, zero since S_4(Gamma_0(6))^eps = 0, and the coboundary constant is killed by V(tau_0)=0. Script scripts/a1_exact_green.py (mpmath).
+- Consequence: Obs. obs:arch for (10,3,9) is equivalent to a single-pair AL-twisted Gross-Zagier formula at (D_z, -3) on X_0(6). That arithmetic half (Li's method at level 6) is not done; (Mot_z) and y = 0 stay open.
