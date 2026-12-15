@@ -1,0 +1,28 @@
+(7, 2, -8) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 100 
+(7, 2, -8) 11 mismatches (recursion, B_m, explicit): (0, 0, 0) of 152 
+(7, 2, -8) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 178 
+(10, 3, 9) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 100 
+(10, 3, 9) 11 mismatches (recursion, B_m, explicit): (0, 0, 0) of 152 
+(10, 3, 9) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 178 
+(11, 3, -1) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 100 
+(11, 3, -1) 11 mismatches (recursion, B_m, explicit): (0, 0, 0) of 152 
+(11, 3, -1) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 178 
+(12, 4, 32) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 100 
+(12, 4, 32) 11 mismatches (recursion, B_m, explicit): (0, 0, 0) of 152 
+(12, 4, 32) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 178 
+(9, 3, 27) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 100 
+(9, 3, 27) 11 mismatches (recursion, B_m, explicit): (0, 0, 0) of 152 
+(9, 3, 27) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 178 
+(17, 6, 72) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 100 
+(17, 6, 72) 11 mismatches (recursion, B_m, explicit): (0, 0, 0) of 152 
+(17, 6, 72) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 178 
+(1, 0, -16) 7 skipped: some A_m not p-integral
+(1, 0, -16) 11 skipped: some A_m not p-integral
+(1, 0, -16) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 126 (explicit formulas not applicable: (L0) fails)
+(2, 1, 1) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 100 
+(2, 1, 1) 11 mismatches (recursion, B_m, explicit): (0, 0, 0) of 152 
+(2, 1, 1) 13 mismatches (recursion, B_m, explicit): (0, 0, 0) of 178 
+(6, 2, -16) 7 mismatches (recursion, B_m, explicit): (0, 0, 0) of 72 (explicit formulas not applicable: (L0) fails)
+(6, 2, -16) 11 skipped: some A_m not p-integral
+(6, 2, -16) 13 skipped: some A_m not p-integral
+total checks 3208 mismatches 0
