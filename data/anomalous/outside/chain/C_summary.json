@@ -1,5 +1,5 @@
 {
- "rows": 238,
+ "rows": 234,
  "deg_violations": [],
  "series": {
   "franel4 z=-1/20": {
@@ -11,11 +11,11 @@
    "fail_X_eq_r": []
   },
   "franel4 z=1/36": {
-   "pairs": 30,
+   "pairs": 29,
    "lambda": -6,
    "fail_lambdaC_eq_etaX": [],
    "eta_minus_one": 15,
-   "pairs_with_r_p": 30,
+   "pairs_with_r_p": 29,
    "fail_X_eq_r": []
   },
   "franel4 z=1/196": {
@@ -27,19 +27,19 @@
    "fail_X_eq_r": []
   },
   "franel4 z=1/1296": {
-   "pairs": 28,
+   "pairs": 27,
    "lambda": -6,
    "fail_lambdaC_eq_etaX": [],
-   "eta_minus_one": 15,
-   "pairs_with_r_p": 28,
+   "eta_minus_one": 14,
+   "pairs_with_r_p": 27,
    "fail_X_eq_r": []
   },
   "franel4 z=1/5776": {
-   "pairs": 24,
+   "pairs": 23,
    "lambda": -6,
    "fail_lambdaC_eq_etaX": [],
    "eta_minus_one": 12,
-   "pairs_with_r_p": 0,
+   "pairs_with_r_p": 23,
    "fail_X_eq_r": []
   },
   "cooper7 z=1/125": {
@@ -67,14 +67,14 @@
    "fail_X_eq_r": []
   },
   "AZ(14,6,192,-12) z=1/2916": {
-   "pairs": 23,
+   "pairs": 22,
    "lambda": 18,
    "fail_lambdaC_eq_etaX": [],
    "eta_minus_one": 0,
-   "pairs_with_r_p": 23,
+   "pairs_with_r_p": 22,
    "fail_X_eq_r": []
   }
  },
- "total_pairs": 238,
+ "total_pairs": 234,
  "total_failures": 0
 }

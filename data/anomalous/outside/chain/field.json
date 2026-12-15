@@ -1,0 +1,147 @@
+{
+ "series": [
+  {
+   "family": "franel4",
+   "z": "-1/20",
+   "P_sqclass": 1,
+   "d_tau": -4,
+   "m_z": -1,
+   "field_of_W": -1,
+   "match": true,
+   "old_m": -1,
+   "W": "(2+1sqrt(-1))/1",
+   "support": [
+    5
+   ],
+   "support_split": true
+  },
+  {
+   "family": "franel4",
+   "z": "1/36",
+   "P_sqclass": 2,
+   "d_tau": -120,
+   "m_z": -15,
+   "field_of_W": -15,
+   "match": true,
+   "old_m": -30,
+   "W": "(1+1sqrt(-15))/2",
+   "support": [
+    2
+   ],
+   "support_split": true
+  },
+  {
+   "family": "franel4",
+   "z": "1/196",
+   "P_sqclass": 10,
+   "d_tau": -280,
+   "m_z": -7,
+   "field_of_W": -7,
+   "match": true,
+   "old_m": -70,
+   "W": "(1+1sqrt(-7))/2",
+   "support": [
+    2
+   ],
+   "support_split": true
+  },
+  {
+   "family": "franel4",
+   "z": "1/1296",
+   "P_sqclass": 65,
+   "d_tau": -520,
+   "m_z": -2,
+   "field_of_W": -2,
+   "match": true,
+   "old_m": -130,
+   "W": "(1+1sqrt(-2))/1",
+   "support": [
+    3
+   ],
+   "support_split": true
+  },
+  {
+   "family": "franel4",
+   "z": "1/5776",
+   "P_sqclass": 2,
+   "d_tau": -760,
+   "m_z": -95,
+   "field_of_W": -95,
+   "match": true,
+   "old_m": -190,
+   "W": "(7787-261sqrt(-95))/1",
+   "support": [
+    2
+   ],
+   "support_split": true
+  },
+  {
+   "family": "cooper7",
+   "z": "1/125",
+   "P_sqclass": 7,
+   "d_tau": -112,
+   "m_z": -1,
+   "field_of_W": -1,
+   "match": true,
+   "old_m": -7,
+   "W": "(2+1sqrt(-1))/1",
+   "support": [
+    5
+   ],
+   "support_split": true
+  },
+  {
+   "family": "AZ",
+   "z": "1/36",
+   "P_sqclass": 30,
+   "d_tau": -360,
+   "m_z": 1,
+   "field_of_W": 1,
+   "match": true,
+   "old_m": 30,
+   "W": null,
+   "support": [
+    2,
+    3
+   ],
+   "support_split": "Q"
+  },
+  {
+   "family": "AZ",
+   "z": "1/144",
+   "P_sqclass": 66,
+   "d_tau": -792,
+   "m_z": 1,
+   "field_of_W": 1,
+   "match": true,
+   "old_m": 66,
+   "W": null,
+   "support": [
+    2,
+    3
+   ],
+   "support_split": "Q"
+  },
+  {
+   "family": "AZ",
+   "z": "1/2916",
+   "P_sqclass": 174,
+   "d_tau": -2088,
+   "m_z": 1,
+   "field_of_W": 1,
+   "match": true,
+   "old_m": 174,
+   "W": null,
+   "support": [
+    2,
+    3
+   ],
+   "support_split": "Q"
+  }
+ ],
+ "all_match": true,
+ "x5776": {
+  "pairs": 23,
+  "X_eq_bW": 23
+ }
+}

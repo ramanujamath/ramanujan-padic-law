@@ -47,7 +47,7 @@ for k in range(1, 10):
             failC.append(p)
         if eta == -1:
             neg += 1
-        if R >= 0 and k != 5:  # 1/5776 has no validated fit (r_p = 0 placeholder)
+        if R >= 0:  # r_p from fit_cm.json; for 1/5776 from p2_quadsub_summary.json (W = 7787 - 261 sqrt(-95))
             nXr += 1
             if (X - R) % p:
                 failX.append(p)
