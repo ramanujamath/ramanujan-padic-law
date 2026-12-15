@@ -13,7 +13,12 @@
   "c_star_sqrt_m": "1",
   "fitted": "3/2",
   "ratio": "2/3",
-  "e": 2
+  "e": 2,
+  "r_u_sq": "-64",
+  "lam": -6,
+  "m": 4,
+  "c_sqrt_m": "3/2",
+  "match": true
  },
  {
   "fam": "franel4",
@@ -29,7 +34,12 @@
   "c_star_sqrt_m": "1",
   "fitted": "3/2",
   "ratio": "2/3",
-  "e": 2
+  "e": 2,
+  "r_u_sq": "-64",
+  "lam": -6,
+  "m": 4,
+  "c_sqrt_m": "3/2",
+  "match": true
  },
  {
   "fam": "cooper7",
@@ -45,6 +55,11 @@
   "c_star_sqrt_m": "9/4",
   "fitted": "3/2",
   "ratio": "3/2",
-  "e": 3
+  "e": 3,
+  "r_u_sq": "-27",
+  "lam": -3,
+  "m": 3,
+  "c_sqrt_m": "3/2",
+  "match": true
  }
 ]

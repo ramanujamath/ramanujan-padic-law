@@ -22,6 +22,14 @@ gives, with no root of s,
 in the coordinate t, is the expression of Proposition prop:Blocfam read on the coarse curve.  The script prints
 c^(*) (times sqrt(m) where the twist field is imaginary quadratic) next to the fitted value (1/2)(v_l - v_lbar)(W_z).
 
+The correct local term (prop:Bellout) is
+
+    c = -kappa (m^2 / r_u) (w_l / e) tr(J_u J_tau),   kappa = lambda B z / s(tau),
+
+with m the order of the pole of x in tau (4 for Franel^4, 3 for Cooper 7; outside_elliptic_residue.py), w_l/e the
+valuation of the fine coordinate w, and lambda = -6, -3 the constant of obs:G3out (lambda C_p = eta_p X_p).  For a
+C-family (kappa = 2cBz/s, m = 2, e = 1, r_u^2 = 16c) this is prop:Blocfam.  Since r_u^2 = c_fam, c = c^(*) 2 lambda m^2/(r_u^2 e).
+
 Usage: python3 scripts/outside_g1z_elliptic.py   -> data/anomalous/outside/chain/elliptic_local.json
 """
 import os, json
@@ -36,10 +44,10 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 FAM = {
     'franel4': dict(eta={2: 1, 10: 3, 1: -3, 5: -1}, mob=(1, 0, 4, 1),       # t = h/(1+4h)
                     P2='t*(1+t)^2*(4*t-1)^2*(4*t^2+1)^2', P0='1/2+7/4*t+20*t^2+35*t^3-80*t^4+28*t^5-32*t^6',
-                    xnum='t*(1-3*t-4*t^2)', xden='(1+4*t^2)^2', snum='(1+2*t-4*t^2)*(1-8*t-4*t^2)', poles='4*t^2+1', e=2),
+                    xnum='t*(1-3*t-4*t^2)', xden='(1+4*t^2)^2', snum='(1+2*t-4*t^2)*(1-8*t-4*t^2)', poles='4*t^2+1', e=2, lam=-6, m=4),
     'cooper7': dict(eta={7: 4, 1: -4}, mob=(1, 0, 0, 1),
                     P2='t*(1+13*t+49*t^2)^2', P0='-2-32*t-98*t^2',
-                    xnum='t', xden='(1+13*t+49*t^2)', snum='(1-49*t^2)', poles='49*t^2+13*t+1', e=3),
+                    xnum='t', xden='(1+13*t+49*t^2)', snum='(1-49*t^2)', poles='49*t^2+13*t+1', e=3, lam=-3, m=3),
 }
 SER = [('franel4', Fr(1, 1296), 65, 3, -2, (1, 1, 1), 1, Fr(3)),     # fam, z, B, l, m, alpha=(u,v,w) of norm l^e', e', coef
        ('cooper7', Fr(1, 125), 21, 5, -1, (2, 1, 1), 1, Fr(3))]
@@ -145,7 +153,7 @@ def local_solutions(fam, tu, N):
 SOLS = {}
 
 
-def main(prec=40, N=int(os.environ.get('ELL_N', 260))):
+def main(prec=int(os.environ.get('ELL_PREC', 40)), N=int(os.environ.get('ELL_N', 260))):
     res = []
     for fam, z, Bser, l, m, alpha, ealpha, coef in SER:
         f = FAM[fam]; e = f['e']
@@ -210,6 +218,10 @@ def main(prec=40, N=int(os.environ.get('ELL_N', 260))):
                            tr_constant=bool(okt), tr_sq=str(pari.bestappr(tr0 ** 2 + pari(f'O({l}^{prec - 8})'))),
                            constant=bool(okc), c_star_sqrt_m=str(q), fitted=str(coef * ealpha / 2),
                            ratio=str(Fr(str(q)) / (coef * ealpha / 2)) if str(pari.type(q)) in ('t_INT', 't_FRAC') else None, e=e)
+                ru2 = Fr(str(pari.bestappr(pari.polcoef(pari.lift(ru ** 2), 0, 'y') + pari(f'O({l}^{prec - 8})'))))  # = c_fam
+                if str(pari.type(q)) in ('t_INT', 't_FRAC'):
+                    cnew = Fr(str(q)) * 2 * f['lam'] * f['m'] ** 2 / (ru2 * e)
+                    ent.update(r_u_sq=str(ru2), lam=f['lam'], m=f['m'], c_sqrt_m=str(cnew), match=cnew == coef * ealpha / 2)
                 print(ent, flush=True); res.append(ent)
     os.makedirs(os.path.join(ROOT, 'data', 'anomalous', 'outside', 'chain'), exist_ok=True)
     json.dump(res, open(os.path.join(ROOT, 'data', 'anomalous', 'outside', 'chain', 'elliptic_local.json'), 'w'), indent=1)
