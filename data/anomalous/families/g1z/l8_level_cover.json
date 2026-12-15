@@ -1,0 +1,72 @@
+{
+ "factor_degrees_over_Q(sqrt2)": [
+  4,
+  8
+ ],
+ "ord_mu1": "1/4",
+ "ord_mu1^3-1": "0",
+ "mu_side_taylor_ords": [
+  "3",
+  "7/2",
+  "13/4",
+  "3",
+  "2",
+  "5/2",
+  "9/4",
+  "2",
+  "1",
+  "3/2",
+  "5/4",
+  "1",
+  "0",
+  "1/2",
+  "1/4",
+  "0"
+ ],
+ "t_side_taylor_ords_in_t_minus_tu": [
+  "3",
+  "6",
+  "8",
+  "25/2",
+  "13",
+  "16",
+  "18",
+  "47/2",
+  "23",
+  "26",
+  "28",
+  "65/2"
+ ],
+ "distance_polynomial_coeff_ords": [
+  "7/2",
+  "13/4",
+  "3",
+  "2",
+  "17/4",
+  "3",
+  "17/4",
+  "1",
+  "11/4",
+  "3/2",
+  "9/4",
+  "0"
+ ],
+ "distances_from_mu1": [
+  [
+   "1/2",
+   3
+  ],
+  [
+   "1/4",
+   8
+  ]
+ ],
+ "t_injective_rel_gt": "1/2",
+ "mu_injective_ord_gt": "1/2",
+ "t_image_radius": "4",
+ "mu_image_radius": "4",
+ "t_local_degree_at_rel_1/2": 2,
+ "ord_Q": "0",
+ "ord_Q_minus_1": "3/4",
+ "conclusion": "V constant on rel > 1/2 (contains both poles and all points of Z_z); decomposition group V_4 at ord(j-j_u)=4, C_2 at the Gauss point rel = 1/2 of the t-line; V^{C_2} = axis of an element of order 4 of Aut(E~) (a square root of -1 in B_{2,inf})"
+}
