@@ -662,3 +662,9 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Lucas congruences for s7 and s18: covered by Malik–Straub [MalS16, Thm 3.1] (Tables 1–2; s18 in their §4) and independently by Gorodetsky, arXiv:2102.11839, Cor. 2.4 (new bibitem Gor21). The softened wording is gone.
 - Status of lambda = -e'd/2: same footing as 2c, plus one checked hypothesis v_{k0} != 0 mod p (p<700), not proved.
 - NOTE for the journal-manuscript thread: please replace the AZ part of prop:lambdaout(a) with the proof, replace the "whether [MalS16] covers s7/s18 remains to be checked" sentence by the MalS16 Thm 3.1 + Gor21 citation, and in the open list say that the normalizing constant is proved apart from v_{k0} != 0 mod p.
+
+### agent-Q (2026-12-15, afternoon): fresh approach to (Mot_z) and y = 0, note for the journal-manuscript task
+- New Prop. prop:greenident (draft): under a period condition (P) (all periods of Phi in iR[tau]_{<=2}), V equals an absolute constant times the signed Green function G^eps, for all tau. Proof: Laplacian eigenvalue -2 plus L^2 positivity. So (A1) of rem:archroute reduces to (P); kappa = -1/3 is numerical and drops out once one rational series is exact. (P) is unchecked for (10,3,9); it must fail for 6A and L5.
+- New Rem. rem:otherroutes: Li's twisted-average factorization (AJM, arXiv:1812.08523) is the closest route to y = 0 but needs level 6, non-coprime discriminants and our genus character; Sreekantan's Humbert-surface cycles (arXiv:2208.08325) would give a Sigma-free class but H_12 has boundary at six CM points, not just u_+-; BKvP, Sakharova, Darmon-Vonk, Hassan do not apply.
+- Fixed: bibitem BEY (arXiv:1812.08523) is by Y. Li alone; removed duplicate Mel08 and BLY24 entries.
+- Still open: (Eff_z)/eSigma = 0 for (Mot_z); den(y) < 10^448 or the exact real identity for y = 0.
