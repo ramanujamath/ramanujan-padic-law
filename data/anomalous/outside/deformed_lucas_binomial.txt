@@ -1,0 +1,3 @@
+(a) certificates: {'6A': True, '1039': True, 'L5': True}
+(b) interpolation failures, n <= 30 : {'6A': 0, '1039': 0, 'L5': 0}
+(c),(d) digit congruences: checks 234 failures 0
