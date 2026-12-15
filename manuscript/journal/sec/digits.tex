@@ -1,6 +1,6 @@
 \section{The Frobenius matrix and the anomaly}\label{sec:digits}\label{sec:numerics}
 
-This section compares the Frobenius matrix $\Phi$ of the differential operator $\mathcal D$ of a C-family with its truncations, in the notation of \S\ref{sec:structure}. The defect is described exactly in degrees below $2p$ (Proposition~\ref{prop:defect}) and, under two congruences (L0), (L1) for the sequence $u_n$, in all degrees (Theorem~\ref{thm:alldigits}); (L0) and (L1) are then proved for seven of the eight C-families. The link between the defect and the truncated series $S_p$ is Hypothesis~\ref{hyp:T}.
+This section compares the Frobenius matrix $\Phi$ of the differential operator $\mathcal D$ of a C-family with its truncations, in the notation of \S\ref{sec:structure}. The defect is described exactly in degrees below $2p$ (Proposition~\ref{prop:defect}) and, under two congruences (L0), (L1) for the sequence $u_n$, in all degrees (Theorem~\ref{thm:alldigits}); (L0) and (L1) are then proved for seven of the eight C-families. The link between the defect and the truncated series $S_p$ is Hypothesis~\ref{hyp:T}, which \S\ref{subsec:passage} derives from two structural statements about $\Phi$.
 
 \begin{observation}[Frobenius matrix versus truncation]\label{obs:dichotomy}
 Put $G_j=\sum_{n<p}[v^j]r_n(pv)\,x^n$. The first row of $\Phi$ agrees with $(G_0,G_1,G_2)$ as follows.
@@ -49,7 +49,7 @@ Let $z$ be a series of a C-family with triple $(a,b,c)$, and let $p\ge5$ be a pr
 \]
 \end{hypothesis}
 
-Equivalently $S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\bigl(\sum_{k<p}(A+Bk)s_kz^k\bigr)p^2\pmod{p^3}$. This is the congruence \eqref{eq:T} of the introduction. Proposition~\ref{prop:defect} and Theorem~\ref{thm:alldigits} below determine the defect $\rho_p$ of the Frobenius matrix; what is missing is Observation~\ref{obs:rho}, the passage from $\Phi$ to $S_p$.
+Equivalently $S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\bigl(\sum_{k<p}(A+Bk)s_kz^k\bigr)p^2\pmod{p^3}$. This is the congruence \eqref{eq:T} of the introduction. Proposition~\ref{prop:defect} and Theorem~\ref{thm:alldigits} below determine the defect $\rho_p$ of the Frobenius matrix; what is missing is Observation~\ref{obs:rho}, the passage from $\Phi$ to $S_p$. Proposition~\ref{prop:passage} in \S\ref{subsec:passage} derives that passage modulo $p^4$, and with it Hypothesis~(T), from two structural statements about $\Phi$, (Frob$_C$) and (CM$_z$), which are checked numerically but not proved (Corollary~\ref{cor:p2term}, Remark~\ref{rem:passageinputs}).
 
 Part (2) gives an exact finite-sum formula for the anomaly. Its origin is elementary: running the recurrence for $v_{p+k}$ across $n=p$, the term $v_{p-1}$ is divisible by $p$ and its coefficient supplies another factor $p$. Proposition~\ref{prop:defect} makes this precise.
 
@@ -76,7 +76,49 @@ First, $(p+1)^3\sigma_1=-4c\,p(4p^2-1)$, so $\sigma_1\equiv4cp\pmod{p^2}$. For $
 Finally, $\binom{2p}p\equiv2\pmod{p^3}$ gives $v_p-v_1\equiv2(u_p-b)\pmod{p^3}$. This is divisible by $p^2$ by assumption, and $r_k(p)\equiv v_k\pmod p$. Combining these gives the claim.
 \end{proof}
 
-The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation holds in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54, L9 and $(17,6,72)$, for all $p\ge5$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is Hypothesis~\ref{hyp:T}.
+The same computation, carried one power of $p$ further, gives the defect in degrees below $2p$ modulo $p^4$. Let $\varsigma_k(w)$ be the solution of the recurrence with $n$ replaced by $n+w$, normalized by $\varsigma_{-1}=1$, $\varsigma_0=0$. The coefficient of $v_{n-2}$ contains the factor $m=n-1$, which becomes $w$ at $n=1$; so $\varsigma_k(w)=w\,\psi_k(w)$ with $\psi_k$ rational in $w$, for instance $\psi_1(w)=-4c(4w^2-1)/(1+w)^3$. For $k<p$ the denominators of $\psi_k$ are products of $(j+w)^3$ with $1\le j\le k$, so the Taylor coefficients of $\psi_k$ at $w=0$ are $p$-integral. At $w=0$ the recurrence for $\psi_k$ is the unshifted one, so $\psi_k(0)=4c\,s^{\Q}_k$, where $s^{\Q}_k\in\Q$ is the rational solution with $s^{\Q}_0=0$, $s^{\Q}_1=1$; it reduces to $s_k$ modulo $p$. Put $s'_k=\psi_k'(0)/(4c)$.
+
+\begin{proposition}[the defect to the next order]\label{prop:defectnext}
+Let $p\ge5$, $p\nmid c$, assume $u_p\equiv b\pmod{p^2}$, and put $\delta_p=(u_p-b)/p^2$. Then for $0\le k<p$
+\begin{align*}
+[x^{p+k}](\Phi_{00}-G_0)\equiv{}&p^2\bigl(2\delta_p\,v_k-4c\,u_{p-1}\,s^{\Q}_k\bigr)\\
+&+p^3\Bigl(2\delta_p\,F_1[k]-4c\,u_{p-1}\bigl(s'_k+2s^{\Q}_k\bigr)-\tfrac43\,b\,B_{p-3}\,v_k+2b\,F_3[k]\Bigr)\pmod{p^4},
+\end{align*}
+where $B_{p-3}$ is a Bernoulli number.
+\end{proposition}
+\begin{proof}
+As in the proof of Proposition~\ref{prop:defect}, $[x^{p+k}]\Phi_{00}=v_{p+k}-v_1\bigl(F_0[k]+pF_1[k]+p^2F_2[k]\bigr)$ exactly for $k<p$, and $v_{p+k}=v_p\,r_k(p)+v_{p-1}\,\sigma_k$ with $\sigma_k=\varsigma_k(p)=p\,\psi_k(p)$. Since $F_i[k]$ is $p$-integral, $r_k(p)\equiv\sum_{i\le3}p^iF_i[k]\pmod{p^4}$, and $\psi_k(p)\equiv\psi_k(0)+p\,\psi'_k(0)\pmod{p^2}$.
+
+By Glaisher's congruence $\binom{2p-1}{p-1}\equiv1-\frac23p^3B_{p-3}\pmod{p^4}$ (see \cite{SunZH}), $\binom{2p}p\equiv2-\frac43p^3B_{p-3}\pmod{p^4}$. With $u_p=b+p^2\delta_p$ and $v_1=2b$ this gives
+\[
+v_p\,r_k(p)-v_1\sum_{i\le2}p^iF_i[k]\equiv p^2\,2\delta_p\,v_k+p^3\bigl(2\delta_pF_1[k]-\tfrac43bB_{p-3}v_k+2bF_3[k]\bigr)\pmod{p^4},
+\]
+using $F_0[k]=v_k$. Next, $\binom{2p-2}{p-1}=\frac p{2(2p-1)}\binom{2p}p\equiv-p(1+2p)\pmod{p^3}$, so $v_{p-1}\equiv-p(1+2p)\,u_{p-1}\pmod{p^3}$, and
+\[
+v_{p-1}\sigma_k\equiv-p^2(1+2p)\,u_{p-1}\bigl(4c\,s^{\Q}_k+4c\,p\,s'_k\bigr)\equiv-4c\,u_{p-1}\bigl(p^2s^{\Q}_k+p^3(s'_k+2s^{\Q}_k)\bigr)\pmod{p^4}.
+\]
+Adding the two displays proves the claim.
+\end{proof}
+
+The good families have the same structure one order higher. Let $(a,b,c,d)$ be an Almkvist--Zudilin family, $n^3u_n=(2n-1)(am^2+am+b)u_{n-1}-m(cm^2+d)u_{n-2}$ with $m=n-1$, and define $r_n(v)$, $F_i[k]$, $\Phi$ and $G_0$ for this recurrence as above, with $u_n$ in place of $v_n$. Let $\tilde s_k\in\Q$ be its rational solution with $\tilde s_0=0$, $\tilde s_1=1$ (for Apéry's family this is the companion sequence with $\tilde s_k/u_k\to\zeta(3)/6$ up to normalization).
+
+\begin{proposition}[the defect of a good family]\label{prop:gooddefect}
+Let $d=0$, $p\ge5$, $p\nmid c$, assume $u_p\equiv u_1=b\pmod{p^3}$, and put $\gamma_p=(u_p-b)/p^3$. Then $[x^k](\Phi_{00}-G_0)=0$ for $k<p$, and for $0\le k<p$
+\[
+[x^{p+k}](\Phi_{00}-G_0)\equiv p^3\bigl(\gamma_p\,u_k-c\,u_{p-1}\,\tilde s_k+b\,F_3[k]\bigr)\pmod{p^4}.
+\]
+\end{proposition}
+\begin{proof}
+The argument is that of Proposition~\ref{prop:defectnext}, with no binomial factor. Now $[x^{p+k}]\Phi_{00}=u_{p+k}-u_1\sum_{i\le2}p^iF_i[k]$ and $u_{p+k}=u_p\,r_k(p)+u_{p-1}\sigma_k$, where $\sigma$ is the shifted solution with $\sigma_{-1}=1$, $\sigma_0=0$. Here $(1+p)^3\sigma_1=-p\,(cp^2+d)=-cp^3$, so $\sigma_1\equiv-cp^3\pmod{p^4}$; for $2\le k<p$ the recurrence for $\sigma_k/p^3$ reduces modulo $p$ to the unshifted one, so $\sigma_k\equiv-c\,p^3\tilde s_k\pmod{p^4}$. Finally $u_p\,r_k(p)-u_1\sum_{i\le2}p^iF_i[k]\equiv p^3(\gamma_pu_k+bF_3[k])\pmod{p^4}$.
+\end{proof}
+
+The hypothesis $u_p\equiv u_1\pmod{p^3}$ holds for Apéry's family $(17,5,1,0)$ by Gessel's congruence, and was checked for Domb $(10,4,64,0)$ and $(12,4,16,0)$ at all $5\le p<108$; at the same primes $u_{p-1}\equiv1\pmod p$ for all three. Both propositions were checked against the exact Frobenius matrix $\Phi$ (computed to $x$-degree $2p$) at $p=7,11,13$: modulo $p^4$ for 6A, $(10,3,9)$, L5, L8, Apéry, Domb and $(12,4,16,0)$, and modulo $p^2$ for the anomalous family $(14,6,192,-12)$, where $d\ne0$; there was no mismatch (\repofile{scripts/next_order_defect.py}, \repofile{data/anomalous/outside/next_order_defect.txt}).
+
+\begin{remark}[where the dichotomy comes from]\label{rem:dichotomy}
+The two propositions locate the difference between C-families and good families in one place. For a C-family $v_{p-1}$ is divisible by $p$ exactly once and the coefficient $4c\,m(4m^2-1)$ of $v_{n-2}$ at $n=p+1$ supplies one more factor $p$, so the defect starts at $p^2$. For an Almkvist--Zudilin family with $d=0$ the coefficient $m(cm^2+d)$ at $n=p+1$ is $cp^3$, and the defect starts at $p^3$. This is the elementary reason why the good families reach $p^3$ in degrees below $2p$ while the C-families stop at $p^2$. It also shows what the $p^3$ term of the good side is made of: the rational companion $\tilde s_k$ enters with the factor $c\,u_{p-1}$, exactly as $s_k$ enters the $p^2$ term of a C-family (Observation~\ref{obs:closed}(2)).
+\end{remark}
+
+The hypothesis $u_p\equiv b\pmod{p^2}$ was checked for all nine triples at $13\le p\le79$. The numerical value of $\alpha_p$ in Observation~\ref{obs:closed} agrees with $2(u_p-b)/p^2$ ($153$ of $153$). It vanishes exactly when $u_p\equiv u_1\pmod{p^3}$, as for the toy triple, 6A and L5. So part~(1) of the observation holds in degrees below $2p$. In all degrees it is proved for 6A, $(10,3,9)$, L5, L8, Leg32, Leg54, L9 and $(17,6,72)$, for all $p\ge5$ (Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}). Part~(2), the passage from $\rho_p$ to $S_p$, is Hypothesis~\ref{hyp:T}; it follows from Proposition~\ref{prop:passage} under two stated inputs on $\Phi$ (Corollary~\ref{cor:p2term}).
 
 \begin{theorem}[all digits]\label{thm:alldigits}
 Let $p\ge5$ with $p\nmid c$. Assume:
@@ -1142,3 +1184,61 @@ As for Corollary~\ref{cor:G2ord}, with $1/w_0$ replaced by $1/(cw_0)$, $v_p^2=P(
 
 \emph{What the proof uses.} The identities of Lemma~\ref{lem:G2ssid} are exact. (Fr1) is the input already used at split primes (Proposition~\ref{prop:G2split}); for $(\eta)$ it is Beukers' theorem for the $\eta$-product branch, as in Lemma~\ref{lem:L5char}. (Fr2), the comparison with crystalline Frobenius, is proved in Proposition~\ref{prop:G2I2}: the $w$-line is $X_0(N)/W_N$ for $N=6,8,9$ and $X_0(5)$ for $(\eta)$, the quotient of the fine moduli space $Y_1(N)$ by a group of order prime to $p$ acting through isomorphisms and isogenies (Lemma~\ref{lem:G2modular}, whose eta-product identities are proved exactly by a valence-bound check in \repofile{scripts/g2_modular_data.gp}), and the proof uses only Katz--Mazur moduli, Kodaira--Spencer, the $q$-expansion principle, Katz's description of the Tate curve and Berthelot--Ogus. The integrality and mirror-map facts that Proposition~\ref{prop:G2ssPhi} takes from the family ($q(w)\in w+w^2\Z[[w]]$, $y_j=F(\log q)^j/j!$) are Lemma~\ref{lem:G2modular}(5). (Fr3) is the derivation of the series, $A'+B'\delta(\alpha)=0$ (Lemma~\ref{lem:Bdelta}, Corollary~\ref{cor:G2apery}), turned into a statement about de Rham classes; this is written out for the four good families in Lemma~\ref{lem:G2CMline}. No case of the argument uses the ordinary locus, canonical lifts or Katz's $p$-adic $E_2$: the sign $(\frac{D_K}p)$ comes from whether Frobenius preserves or exchanges the two Hodge-isotropic lines, read off through Lemma~\ref{lem:G2sssign}, and the involution enters only through the identities (3), (4). The same argument gives the sign $\lambda_p=\chi(p)p$ \cite[Lemma~4.1]{Jha} at every good prime, with $\det\Phi$ in place of the external input used there.
 
+\subsection{The passage from $\Phi$ to $S_p$}\label{subsec:passage}
+Observation~\ref{obs:rho} was found by comparing the truncation with the first row of $\Phi$. Its source is the argument of \cite[Lemma~4.1, Proposition~4.2]{Jha} (the CM line and the weighted truncation), run on the C-family's own Frobenius matrix at the series point $z$ rather than on a hypergeometric one. We state the inputs that argument needs and then derive the passage modulo $p^4$ from them.
+
+Fix a C-family with triple $(a,b,c)$, $a(x)=1-4ax+16cx^2$, and a series $\sum_n(A+Bn)v_nz^n$ of it. Write $\theta y=My$ for the first-order system of the operator, with $M=\left(\begin{smallmatrix}0&1&0\\0&0&1\\m_0&m_1&m_2\end{smallmatrix}\right)$; then $m_0(x)=(2b\,x-12c\,x^2)/a(x)$. Let $p\ge5$ be a prime at which $z$, $a(z)$, $A$ and $B$ are units, let $q_p=(z^{p-1}-1)/p\bmod p$, $\Delta_p=\log(z^p/z)=pq_p+O(p^2)$, and let $\mathsf T(z^p,z)=I+\Delta_pM+\tfrac12\Delta_p^2(M^2+\theta M)+O(\Delta_p^3)$ be the parallel transport of the system, all evaluated at $z$. Put $\mathbf b_0=(A,B,0)$, so that $\mathbf b_0\cdot(y,\theta y,\theta^2y)^{\mathsf T}=(A+B\theta)y$.
+
+\begin{itemize}
+\item[(Frob$_C$)] The entries of $\Phi=U(x)\Delta U(x^p)^{-1}$ lie in the $p$-adic completion of $\Z_{(p)}[x,a(x)^{-1}]$, and column $j$ of $\Phi$ is divisible by $p^j$.
+\item[(CM$_z$)] $\mathbf b_0\,\Phi(z)\,\mathsf T(z^p,z)=\lambda_p\,\mathbf b_0$ for some $\lambda_p\in p\Z_p$.
+\end{itemize}
+
+\begin{proposition}[the passage modulo $p^4$]\label{prop:passage}
+Assume (Frob$_C$) and (CM$_z$). Put $D_{00}=\Phi_{00}-G_0$ and $\mathbf c=(c_0,c_1,c_2)=\mathbf b_0\Phi(z)$. Then $c_0\equiv c_1\equiv0\pmod p$, $c_2\equiv0\pmod{p^2}$, and
+\[
+S_p\equiv\lambda_pA-\bigl((A+B\theta)D_{00}\bigr)(z)-p\,B\,m_0(z^p)\,\Phi_{02}(z)-p^3m_0(z)\Bigl(\tfrac{q_p^2}2\,\tfrac{c_1}p+q_p\,\tfrac{c_2}{p^2}\Bigr)\pmod{p^4}.
+\]
+In particular $S_p\equiv\lambda_pA-p^2\,((A+B\theta)\rho_p)(z)\pmod{p^3}$, which is Observation~\ref{obs:rho} once $\lambda_p=\chi(p)p$.
+\end{proposition}
+
+\begin{proof}
+The row relation $\Phi_{1,*}=\theta\Phi_{0,*}+p\,\Phi_{0,*}M(x^p)$ is formal (it follows from $\theta U=MU$ and $\theta(U(x^p))=p\,M(x^p)U(x^p)$), so
+\[
+\mathbf c=\bigl((A+B\theta)\Phi_{0,*}\bigr)(z)+p\,B\,\Phi_{0,*}(z)M(z^p).
+\]
+The first column of $M$ is $(0,0,m_0)^{\mathsf T}$, hence $c_0=((A+B\theta)\Phi_{00})(z)+pB\,m_0(z^p)\Phi_{02}(z)$. Since $G_0=\sum_{n<p}v_nx^n$, $((A+B\theta)G_0)(z)=S_p$, and so
+\[
+c_0=S_p+\bigl((A+B\theta)D_{00}\bigr)(z)+pB\,m_0(z^p)\Phi_{02}(z).
+\]
+By (Frob$_C$), $c_1\in p\Z_p$ and $c_2\in p^2\Z_p$. The first column of $\mathsf T=\mathsf T(z^p,z)$ is $\mathsf T_{00}=1+O(p^3)$, $\mathsf T_{10}=\frac12\Delta_p^2m_0(z)+O(p^3)$, $\mathsf T_{20}=\Delta_pm_0(z)+O(p^2)$, because the first column of $M^2$ is $(0,m_0,m_2m_0)^{\mathsf T}$ and that of $\theta M$ is $(0,0,\theta m_0)^{\mathsf T}$. The first component of (CM$_z$) is $c_0\mathsf T_{00}+c_1\mathsf T_{10}+c_2\mathsf T_{20}=\lambda_pA$. Modulo $p$ it gives $c_0\equiv0$, so $c_0\mathsf T_{00}\equiv c_0\pmod{p^4}$; and $c_1\mathsf T_{10}+c_2\mathsf T_{20}\equiv p^3m_0(z)\bigl(\frac{q_p^2}2\frac{c_1}p+q_p\frac{c_2}{p^2}\bigr)\pmod{p^4}$. Substituting $c_0$ proves the congruence. Modulo $p^3$ the last term vanishes; $\Phi_{02}\equiv G_2\equiv0\pmod{p^2}$ by Observation~\ref{obs:dichotomy}, so the third term vanishes too; and $D_{00}\equiv p^2\rho_p\pmod{p^3}$.
+\end{proof}
+
+\begin{corollary}[the $p^2$ term]\label{cor:p2term}
+For the eight families of Theorem~\ref{thm:alldigits} (6A, $(10,3,9)$, L5, L8, Leg32, Leg54, L9 and $(17,6,72)$), assume (Frob$_C$) and (CM$_z$) with $\lambda_p=\chi(p)p$. Then Observation~\ref{obs:closed}(2) holds:
+\[
+S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\Bigl(\sum_{k<p}(A+Bk)s_kz^k\Bigr)p^2\pmod{p^3}.
+\]
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:alldigits} and Corollary~\ref{cor:L1}, $\rho_p\equiv x^p(\alpha_pP_p+\beta_ps_p)\pmod p$ with $\beta_p=-4c\,\varepsilon_p$. For a polynomial $f$, $\theta(x^pf)=x^p(pf+\theta f)\equiv x^p\theta f\pmod p$, and $z^p\equiv z\pmod p$. Proposition~\ref{prop:passage} modulo $p^2$ gives $S_p\equiv0\pmod p$, that is $((A+B\theta)P_p)(z)\equiv0\pmod p$, so the term $\alpha_p$ drops out, and $-p^2((A+B\theta)\rho_p)(z)\equiv4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)s_kz^kp^2\pmod{p^3}$.
+\end{proof}
+
+\emph{Checks.} The equation (CM$_z$) holds modulo $p^5$, with residual exactly $0$ and $\lambda_p=\chi(p)p$, at all $33$ admissible pairs among twelve series (6A at $1/96$, $-1/49$, $-1/400$, $1/50$; $(10,3,9)$ at $1/100$, $-1/396$; L5 at $-1/828$; L8 at $1/64$; $(17,6,72)$ at $1/81$; L9 at $-1/54$; Leg32 at $-1/192$; Leg54 at $1/300$) and $p=11,13,17$; $S_p-\lambda_pA$ has valuation exactly $2$ there except for $(17,6,72)$ at $1/81$, $p=11$, where the anomaly vanishes and the valuation is $3$ (\repofile{scripts/cm_line_cfamily.py}, \repofile{data/anomalous/outside/cm_line_eigen_p5.txt}). The congruence of Proposition~\ref{prop:passage} holds modulo $p^4$, the column divisibility of (Frob$_C$) holds, and the value of $\lambda_p$ for which it holds is $\chi(p)p$, at every admissible pair tested: all $65$ C-family series of the catalogue (\repofile{scripts/anomalous_catalogue.py}) at $7\le p\le23$ (\repofile{scripts/cm_line_passage.py}, \repofile{data/anomalous/outside/cm_line_passage_p4.txt}). Here $\Phi$ is computed exactly from its definition, reduced modulo $p^K$ to $N(x)/a(x)^m$ and evaluated at $z$.
+
+\begin{remark}[status of the inputs]\label{rem:passageinputs}
+(Frob$_C$) and (CM$_z$) are the C-family versions of \cite[Propositions~3.3, 3.5 and Lemma~4.1]{Jha}. The proofs there do not transfer verbatim: \cite[Proposition~3.3]{Jha} is proved through the operator identity of \cite[Lemma~3.1]{Jha}, which fails modulo $p^3$ for the C-families (Observation~\ref{obs:dichotomy}); that failure is the anomaly. The route that should work goes through the good family. Each C-family is an explicit algebraic pull-back of a good family (Theorem~\ref{thm:pullbacks}), up to an algebraic multiplier, so near $z$ the two differential modules are isomorphic after a rank-one twist. The good family's Frobenius structure is the crystalline one (Proposition~\ref{prop:G2I2}), and its CM line is Frobenius-stable (Lemma~\ref{lem:G2CMline}, with the sign of Lemma~\ref{lem:G2sssign}). A Frobenius structure on an irreducible module is unique up to a scalar, and changing the lift of Frobenius from $w\mapsto w^p$ to $x\mapsto x^p$ multiplies it by the parallel transport. So the pulled-back structure, transported to the lift $x\mapsto x^p$ and normalized at $x=0$, should be $\Phi$; this gives (Frob$_C$). The rank-one twist acts on the fibre at $z$ by a scalar, so it does not move eigenlines, and (CM$_z$) follows from the good side because $(A+B\theta_x)$ and the good series' operator $(A'+B'\theta_w)$ define the same line in the fibre (the series derivation). The value $\lambda_p=\pm p$ then follows from $\Phi^{\mathsf T}J(x)\Phi=p^2J(x^p)$ as in \cite[Lemma~4.1]{Jha}. The uniqueness and normalization step for the pull-back, and the sign of the twist at $z$, are not written out here, so we keep (Frob$_C$), (CM$_z$) and $\lambda_p=\chi(p)p$ as hypotheses; all three are checked numerically as above.
+\end{remark}
+
+\begin{observation}[the defect modulo $p^4$ is a polynomial over $a(x^p)$]\label{obs:defectshape}
+For 6A, $(10,3,9)$, L5, L8, $(17,6,72)$ and L9 at $p=7,11,13$,
+\[
+\Phi_{00}-G_0\equiv\frac{Q_p(x)}{a(x^p)}\pmod{p^4},
+\]
+with $Q_p$ a polynomial supported in degrees $p,\dots,3p+\frac{p-1}2$ (the top degree is reached or missed by one). Modulo $p^5$ the denominator $a(x^p)^2$ is needed (\repofile{scripts/defect_denominator_shape.py}, \repofile{data/anomalous/outside/defect_denominator_shape.txt}). Modulo $p$ this is Observation~\ref{obs:closed}(1), since $a(x^p)\equiv a(x)^p$.
+\end{observation}
+
+So, under (Frob$_C$) and (CM$_z$), the $p^3$ term of $S_p$ is an explicit finite expression: Proposition~\ref{prop:passage} with $D_{00}=Q_p/a(x^p)$, where the coefficients of $Q_p$ in degrees below $2p$ are those of Proposition~\ref{prop:defectnext} (multiplied out by $a(x^p)$), and the remaining ones, in degrees $2p,\dots,3p+\frac{p-1}2$, are the next case of the crossing argument of Theorem~\ref{thm:alldigits}, at $n=2p$ instead of $n=p$. Not carried out here are that crossing modulo $p^4$, and the identification of the resulting residue with the $L$-value, logarithm and dilogarithm terms of Conjecture~\ref{conj:B}.
+
+\emph{Literature.} We know of no published supercongruence modulo $p^4$ with an $L$-value term for a non-hypergeometric (Apéry-like) sum. Babei, Roy, Swisher, Tobin and Tu reach $p^2$, and $p^3$ in special cases; Beukers' modular approach \cite{Beu} reaches $p^3$; Vlasenko's lectures on Dwork crystals treat the Frobenius structure but stop before $p^3$; recent work of Sun and of Sun and Zhou on such series states conjectures and real identities only. $q$-analogues with creative microscoping and WZ pairs are known for hypergeometric sums, where the term $c\,p^3L(3-p,\chi)$ already comes from the Frobenius structure; we know of no WZ pair for a C-family sum. So the Frobenius-matrix route of Proposition~\ref{prop:passage} is the closest available tool.
