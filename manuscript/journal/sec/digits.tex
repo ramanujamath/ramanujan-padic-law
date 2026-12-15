@@ -30,9 +30,11 @@ For all eight C-families and the toy triple $(2,1,1)$, at the six primes $13\le 
 \item $\rho_p(x)\equiv x^p\bigl(\alpha_pP_p(x)+\beta_p\,s_p(x)\bigr)\pmod p$, where $\alpha_p\in\F_p$, $\beta_p=-4c\,\varepsilon_p$ and $c$ is the third entry of the triple. In particular $\rho_p$ is a polynomial supported in degrees $p,\dots,p+\frac{p-1}2$. For the toy triple, $s_k\equiv\frac12\binom{2k}kH^{(2)}_k$ and $\alpha_p=0$; also $\alpha_p=0$ for 6A and L5.
 \item Since $((A+B\theta)P_p)(z)\equiv0\pmod p$, the term $\alpha_p$ does not reach $S_p$. Hence
 \[
-S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\Bigl(\sum_{k<p}(A+Bk)\,s_kz^k\Bigr)p^2\pmod{p^3},
-\qquad\text{i.e.}\qquad
+\begin{gathered}
+S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\Bigl(\sum_{k<p}(A+Bk)\,s_kz^k\Bigr)p^2\pmod{p^3},\\
+\text{i.e.}\qquad
 \chi(p)X_p\equiv4c\,\varepsilon_p\,z\sum_{k<p}(A+Bk)s_kz^k\pmod p .
+\end{gathered}
 \]
 This was checked directly from the series, without the Frobenius matrix: $65$ series, $1147$ of $1147$ prime checks with $11\le p<80$ (\repofile{scripts/anomaly_second_solution.py}).
 \end{enumerate}
@@ -409,8 +411,11 @@ A_p-\beta_p\equiv-\sum_s\frac{t_sD_s}s+\frac13\sum_s\frac{t_s}{s^2}+\frac32q^2-Y
 \]
 \emph{$B_p\equiv0$.} By Lemma~\ref{lem:L1AB},
 \[
-B_p\equiv\frac92q^2+\sum_s\Bigl(-\frac{t_s}s\Bigr)\Bigl(-3D_s+\frac1s+3q\Bigr)+3Y
-=\frac92q^2+3\sum_s\frac{t_sD_s}s+2H_M^2+6qH_M+3Y\equiv q^2\Bigl(\frac92+\frac92-9\Bigr)=0 .
+\begin{aligned}
+B_p&\equiv\frac92q^2+\sum_s\Bigl(-\frac{t_s}s\Bigr)\Bigl(-3D_s+\frac1s+3q\Bigr)+3Y
+=\frac92q^2+3\sum_s\frac{t_sD_s}s+2H_M^2+6qH_M+3Y\\
+&\equiv q^2\Bigl(\frac92+\frac92-9\Bigr)=0 .
+\end{aligned}
 \]
 Lemma~\ref{lem:L1AB} now gives (L1) for all $m$.
 \end{proof}
@@ -725,7 +730,10 @@ and $T_{p,p-1}$ carries the extra factor $p^2$. So $T_{p,s}\in p^3\Z[[q]]$ for $
 
 \emph{Polynomials in $t$.} By Lemma~\ref{lem:L5orbit}, each $T_{p,s}$ is invariant under $\Gamma_0(5)$, being a symmetric function of the $1/x_j$. By Lemma~\ref{lem:L5eta}(b) it is holomorphic on $\mathfrak H$, and by the above it is holomorphic at $\infty$. At the cusp $0$ we use $\tau=Wu=-1/5u$ and let $\Im u\to\infty$. By Lemma~\ref{lem:L5eta}(b),
 \[
-\Theta(Wu)\sim-25\sqrt5\,u^2q_u,\qquad\rho_\infty(Wu)=p^2\,\Theta\Bigl(W\frac up\Bigr)=O\bigl(|u|^2|q_u|^{1/p}\bigr),\qquad\rho_0(Wu)=\chi(p)\,\Theta\bigl(W(pu)\bigr)=O\bigl(|u|^2|q_u|^{p}\bigr).
+\begin{gathered}
+\Theta(Wu)\sim-25\sqrt5\,u^2q_u,\qquad\rho_\infty(Wu)=p^2\,\Theta\Bigl(W\frac up\Bigr)=O\bigl(|u|^2|q_u|^{1/p}\bigr),\\
+\rho_0(Wu)=\chi(p)\,\Theta\bigl(W(pu)\bigr)=O\bigl(|u|^2|q_u|^{p}\bigr).
+\end{gathered}
 \]
 For $1\le j\le p-1$ we have $\frac{Wu+j}p=Wv$ with $v=Mu$ and $M=\bigl(\begin{smallmatrix}-p&0\\5j&-1\end{smallmatrix}\bigr)$. Since $\gcd(p,5j)=1$, there is $\gamma=\bigl(\begin{smallmatrix}-p&\beta\\5j&\delta\end{smallmatrix}\bigr)\in\Gamma_0(5)$, and then $\gamma^{-1}M=\bigl(\begin{smallmatrix}1&i\\0&p\end{smallmatrix}\bigr)$ with $i\in\Z$, so $v=\gamma w$ with $w=\frac{u+i}p$. Now $W\gamma W^{-1}=\bigl(\begin{smallmatrix}\delta&-j\\-5\beta&-p\end{smallmatrix}\bigr)\in\Gamma_0(5)$, and \eqref{eq:L5char} with (b) gives
 \[
@@ -874,9 +882,11 @@ Hence, if $A'(w_0)+B'(w_0)\delta(\alpha)=0$, then $A'(1/w_0)+B'(1/w_0)\,\delta(W
 with the right sides at $\tau$. Since $\frac{2\bar j}{j(\tau-\bar\tau)}+\frac{12}j=\frac2{\tau-\bar\tau}$, we get $\delta(\tau_1)=-\frac w{w'}\bigl(\frac2{\tau-\bar\tau}+\frac{\Theta'}\Theta+\frac{w'}w\bigr)=-\delta(\tau)-1$.
 (3) With $L=wQ'/Q$, $A'=A+B\frac{L/2}{1-L}$ and $B'=\frac B{1-L}$:
 \[
+\begin{gathered}
 \frac{A'}{B'}=\frac{A(1+w)-Bw}{B(1-w)}\ \ (6\mathrm A),\qquad
-\frac{A(1-w)+Bw}{B(1+w)}\ \ ((10,3,9)),\qquad
+\frac{A(1-w)+Bw}{B(1+w)}\ \ ((10,3,9)),\\
 \frac{A(1-w^2)+Bw(w-17)}{B(1-34w+w^2)}\ \ ((17,6,72)),
+\end{gathered}
 \]
 and $B'=B\frac{1-w}{1+w}$, $B\frac{1+w}{1-w}$, $B\frac{1-34w+w^2}{1-w^2}$. Both identities follow by substituting $1/w$. Finally $A'(1/w_0)/B'(1/w_0)=1-A'(w_0)/B'(w_0)=1+\delta(\alpha)=-\delta(W_2\alpha)$.
 \end{proof}
@@ -907,7 +917,10 @@ Indeed $\theta\log U=e-\varphi(e)\,\theta\log t^\sigma$, and $D\log t^\sigma=p\,
 
 \emph{Step 3.} Evaluate at $w_0$, which (F3) allows. By Step~1,
 \[
-T_p=A'(w_0)F_p(w_0)+B'(w_0)(\theta F_p)(w_0)\equiv U(w_0)\bigl(A'(w_0)+B'(w_0)e(w_0)\bigr)-p\,B'(w_0)\,v(w_0)\,e(\mathrm{Fr}\,w_0)\pmod{p^3}.
+\begin{aligned}
+T_p&=A'(w_0)F_p(w_0)+B'(w_0)(\theta F_p)(w_0)\\
+&\equiv U(w_0)\bigl(A'(w_0)+B'(w_0)e(w_0)\bigr)-p\,B'(w_0)\,v(w_0)\,e(\mathrm{Fr}\,w_0)\pmod{p^3}.
+\end{aligned}
 \]
 By (F4) and Corollary~\ref{cor:G2apery} (with Proposition~\ref{prop:G2split} for 6A and the other $(10,3,9)$ series), $A'(w_0)+B'(w_0)e(w_0)=A'(w_0)+B'(w_0)\delta(\alpha)=0$. If $p$ splits in $k$, $e(\mathrm{Fr}\,w_0)=e(w_0)=-\frac{A'}{B'}(w_0)$. If $p$ is inert in $k$, $e(\mathrm{Fr}\,w_0)=\delta(W_2\alpha)=-\frac{A'}{B'}(1/w_0)$ by (F4) and Lemma~\ref{lem:W2}. Finally $v_p:=v(w_0)=h(\mathrm{Fr}\,w_0)/h(w_0)$ has the stated square and residue.
 \end{proof}
