@@ -164,7 +164,7 @@ The data of the six families are as follows; the last column says where (G1$_z$)
 \text{L5}&1&\text{conjugate over }\Q(\sqrt{-1})&\iota=\langle2\rangle,\ W_-=W_5&\text{proved, all 4 series}\\
 \text{L8}&\chi_{-4}&\text{conjugate over }\Q(\sqrt{8})&\iota=m,\ W_-=W_8&\text{open: (B) at $\ell=2$}\\
 (17,6,72)&\chi_{-3}&\text{conjugate over }\Q(\sqrt{8})&\iota=W_6,\ W_-=W_2&\text{proved, 6 validated series}\\
-\text{L9}&\chi_{-3}&\text{conjugate over }\Q(\sqrt{12})&\iota=W_9,\ W_-=A&\text{open: (B) at $\ell=3$}
+\text{L9}&\chi_{-3}&\text{conjugate over }\Q(\sqrt{12})&\iota=W_9,\ W_-=A&\text{(B) at $\ell=3$ under (H$_9$)}
 \end{array}
 \]
 In every row the rest of the chain is proved: Propositions~\ref{prop:asdfam}, \ref{prop:Lnorm}, \ref{prop:fident}, Lemmas~\ref{lem:greenfam}, \ref{lem:tatechar}, \ref{lem:froblift}, \ref{lem:hodgelift} and the reduction of (G3) to (G1$_z$) in Theorem~\ref{thm:G3fam}. Two inputs are computer-assisted: the identification of the modular involutions' action on $t$ (60 digits, then exact) and the Atkin--Lehner eigenvalues of the cusp forms.
@@ -295,9 +295,45 @@ $(17,6,72)$. Here $m$ is a square and $E_z$ is untwisted, so Lemma~\ref{lem:kumm
 \emph{Summary.} Proved: (C) and (A) for every series (Proposition~\ref{prop:Cfam}); (B) at every prime for 6A, L5 and $(17,6,72)$ (Propositions~\ref{prop:Bsuppfam}, \ref{prop:Blocfam}, \ref{prop:Bl23fam}), hence (G1$_z$) for those $22$ series (Corollary~\ref{cor:G1zfam}); for L8 and L9, (B) at every prime except the one below. Open, and exactly what is missing:
 \begin{itemize}
 \item[(a)] L8 at $\ell=2$, for all five series ($\mathrm{ord}_2W_z=-1,3,2,-1,\frac{10}3$ for $\frac1{64},\frac1{1600},-\frac1{128},-\frac1{768},-\frac1{156800}$).
-\item[(b)] L9 at $\ell=3$, for all three series ($\mathrm{ord}_3W_z=0,0,2$ for $\frac1{640332},-\frac1{54},-\frac1{243}$).
+\item[(b)] L9 at $\ell=3$, for all three series ($\mathrm{ord}_3W_z=0,0,2$ for $\frac1{640332},-\frac1{54},-\frac1{243}$). This is reduced below to one statement about the stable model, Hypothesis~(H$_9$).
 \end{itemize}
-In both cases $\ell^2\mid N_X$, so $X_0(8)$ at $2$ and $X_0(9)$ at $3$ are not semistable over $\Z_\ell$, and the Deligne--Rapoport picture used in Lemma~\ref{lem:annulusN} (two ordinary components crossing at the supersingular points) is not available; the local term needs the stable model of $X_0(\ell^2)$ or $X_0(\ell^3)$ over a ramified extension \cite{Edi90} and the monodromy of $V$ on its supersingular part. This is not carried out here.
+In both cases $\ell^2\mid N_X$, so $X_0(8)$ at $2$ and $X_0(9)$ at $3$ are not semistable over $\Z_\ell$, and the Deligne--Rapoport picture used in Lemma~\ref{lem:annulusN} (two ordinary components crossing at the supersingular points) is not available; the local term needs the stable model of $X_0(\ell^2)$ or $X_0(\ell^3)$ over a ramified extension \cite{Edi90} and the monodromy of $V$ on its supersingular part. For L9 this local term is reduced below to one hypothesis on the stable model; for L8 it is open.
+
+
+\emph{Where the points lie.} For $P\in Z_z\cup\{u_\pm\}$ put $\mathrm{rel}(P,u)=\mathrm{ord}_\ell(t_P/t_u-1)$. At the level prime every point of $Z_z$ and both poles lie on one circle: $\mathrm{ord}_2t=-\frac52$ for L8 and $\mathrm{ord}_3t=-\frac32$ for L9, and $\mathrm{rel}(u_+,u_-)=\mathrm{ord}_\ell2=1$ (L8), $0$ (L9). The power series of the horizontal sections at $u$ (Proposition~\ref{prop:Blocfam}) converge exactly on the disc
+\[
+\Delta_u=\{\mathrm{rel}(\,\cdot\,,u)>R_\ell\},\qquad R_2=1\ \text{(L8)},\qquad R_3=\tfrac34\ \text{(L9)},
+\]
+as read off numerically from $\mathrm{ord}_\ell$ of the first $600$ Taylor coefficients (slopes $0.99$ and $0.745$). If this is the exact radius, $\Delta_u$ is the largest disc around $u$ on which $V$ is constant, and its boundary point $\zeta_u$ (the Gauss point of $\{\mathrm{rel}\ge R_\ell\}$) is a vertex of the stable model. The positions are
+\[
+\begin{array}{l|ccccc}
+\text{L8},\ \ell=2:\ z&\frac1{64}&\frac1{1600}&-\frac1{128}&-\frac1{768}&-\frac1{156800}\\
+\mathrm{rel}(\tau,u_\pm)&\frac34,\frac34&\frac34,\frac34&1,1&\frac32,1&1,1\\\hline
+\text{L9},\ \ell=3:\ z&\frac1{640332}&-\frac1{54}&-\frac1{243}\\
+\mathrm{rel}(\tau,u_\pm)&\frac34,0&\frac34,0&\frac74,0
+\end{array}
+\]
+(for L9 the other half of $Z_z$ is the image under $u_+\leftrightarrow u_-$). For L9 the poles are in different residue classes of the circle, and the points of $Z_z$ lie on $\zeta_u$ or inside $\Delta_u$. For L8 the two pole discs $\Delta_{u_\pm}$ are two residue classes of one vertex $\zeta=\zeta_{u_+}=\zeta_{u_-}$, which is joined to the circle $\mathrm{ord}_2t=-\frac52$ by the annulus $\{0<\mathrm{rel}<1\}$; four of the five series have their points on that annulus or on $\zeta$, outside both pole discs.
+
+\begin{proposition}[(B) for L9 at $\ell=3$, under (H$_9$)]\label{prop:BL9three}
+Assume
+\begin{itemize}
+\item[(H$_9$)] the horizontal sections of $V$ at $u$ converge exactly on $\Delta_u$, with $R_3=\frac34$, and the component $Y_u$ of the stable model of $X_0(9)$ over a finite extension of $\Q_3$ whose generic point is $\zeta_u$ satisfies $H^0(Y_u,V)=0$, for $u=u_\pm$.
+\end{itemize}
+Then for each of the three series of L9 and every $\tau\in Z_z$,
+\[
+c_3=-\frac{Bz}{2s(\tau)}\sum_{u\in\{u_+,u_-\}}r_u\,\max\bigl(0,\mathrm{rel}(\tau,u)-\tfrac34\bigr)\,\mathrm{tr}(J_uJ_\tau),
+\]
+with the transport through $\Delta_u$ given by the power series at $u$, and $c_3=0,0,2=\mathrm{ord}_3W_z$ for $\frac1{640332},-\frac1{54},-\frac1{243}$. Consequently, under (H$_9$), (G1$_z$) holds for the three series of L9, as $\kappa\mathcal L(\tau_z)=\log_pW_z$.
+\end{proposition}
+\begin{proof}
+Steps (1)--(3) of Lemma~\ref{lem:annulusN} use only a semistable model on which $Z_z$, $u_\pm$ and the cusps are disjoint sections through smooth points, the Picard--Lefschetz formula at its double points, and the vanishing of the toric part in the $\varepsilon$-isotypic component; the last holds for L9 because $X_0(9)$ has no cusp forms of weight $4$ with the relevant signs (Lemma~\ref{lem:signfam}). Take such a model refining the stable model. Every path in its dual graph from the leaf of $\tau$ to the leaf of $u$ either stays in the tree over $\Delta_u$ or passes through the vertex $Y_u$, where $\mathcal F=H^0(Y_u,V)=0$ by (H$_9$); the latter paths contribute nothing, as the end components do in Lemma~\ref{lem:annulusN}. Over $\Delta_u$ the sheaf $V$ is constant, so the tree over $\Delta_u$ carries $\mathcal F=V$, the vertex $Y_u$ is absorbing, and the harmonic chains of $\tau$ and $u$ share exactly the segment from $Y_u$ to the point where $\tau$ and $u$ separate, of length $\mathrm{rel}(\tau,u)-\frac34$ when $\tau\in\Delta_u$ and $0$ otherwise. This is the recipe of Proposition~\ref{prop:Bl511}(b) with $m_3=\max(0,\mathrm{rel}(\tau,u)-\frac34)$, and the residue is computed as in Proposition~\ref{prop:Blocfam}. Evaluation: for $\frac1{640332}$ and $-\frac1{54}$ every $\tau$ lies on $\zeta_u$ or in the residue class of the other pole, so $c_3=0$; for $-\frac1{243}$ the points with $\mathrm{rel}(\tau,u)=\frac74$ give $m_3=1$ and $-\frac{Bz}{2s(\tau)}r_u\mathrm{tr}(J_uJ_\tau)=2$ at both $3$-adic factors, so $c_3=2$. The last sentence follows as in Corollary~\ref{cor:G1zfam}: $m$ is a square, $E_z$ is untwisted, (B) holds away from $3$ by Propositions~\ref{prop:Bsuppfam} and~\ref{prop:Blocfam}, and at $3$ by the above.
+\end{proof}
+Without (H$_9$) the same evaluation still shows what a counterexample would need: an invariant line of $V$ on $Y_u$ would add a Green term $G(\tau,u)\,\overline{\mathrm{tr}}$ for every $\tau$ on $\zeta_u$, and the series $\frac1{640332}$ and $-\frac1{54}$, whose points all lie on $\zeta_u$, have $c_3=0$. The weight $\mathrm{ord}_3(t_\tau-t_u)=\frac14$ in the coordinate $t$ (the residue-disc formula of Proposition~\ref{prop:Blocfam} without this correction) gives $\frac12$ for $-\frac1{243}$, not $2$; the branch has to be measured from $\zeta_u$. To prove (H$_9$) one needs the exact radius and the monodromy of $V$ on $Y_u$; one expects from \cite{Edi90} that $Y_u$ is one of the components of the stable model of $X_0(9)$ lying over a supersingular point, on which the automorphism group of the supersingular curve acts, and (H$_9$) says that this action has no invariants on $\mathrm{Sym}^2$.
+
+\emph{L8 at $\ell=2$.} The $2$-adic supersingular region of the $s=1/t$ line is the tree of $\{\mathrm{ord}_2j>0\}$: the segment $0<\mathrm{ord}_2s<5$ (with $\mathrm{ord}_2j=r$, $2r-2$, $10-2r$ on $(0,2)$, $(2,3)$, $(3,5)$), a branch of length $2$ towards the cusp $s=4$ at $r=2$, and a branch of length $2$ towards the cusp $s=8$ at $r=3$, on which the four points with $j=0$ split off at $\mathrm{ord}_2(s-8)=4$. Its four ends are ordinary, as the four components of $X_0(8)_{\F_2}$ require. All of $Z_z$ and both poles hang off the point $r=\frac52$, at the vertex $\zeta$ or on the annulus $0<\mathrm{rel}<1$ below it. The recipe of Proposition~\ref{prop:BL9three}, with $\zeta$ absorbing and $R_2=1$, gives $c_2=0,0,0,-\frac13,0$ against $-1,3,2,-1,\frac{10}3$. So $\zeta$ and the annulus carry invariants of $V$, and the transport across the annulus is needed. On that annulus the equation has no solution of Kummer type $w^aL(w)$, $w=t-t_u$, for $a\in\{\frac12,\frac13,\frac23,\frac14,\frac34\}$: after killing the two dominant backward directions numerically the remaining solution diverges at one end. This indicates that the monodromy there is not tame, in which case the method of Lemma~\ref{lem:annulusN}, which trivializes $V$ by a Kummer cover, does not apply. So (a) is open.
+
+\emph{Method} (\repofile{scripts/families_l8_l9_level.py}, output \repofile{data/anomalous/families/g1z/level_l8_l9.json}). The script computes the positions $\mathrm{rel}(\tau,u)$ at every $\ell$-adic factor of $\Q(t_\tau,\sqrt c)$, the radius $R_\ell$ from $600$ Taylor coefficients at $u$, the transported residues $X_u$ where $\tau\in\Delta_u$, the values of the formula of Proposition~\ref{prop:BL9three} for both families, and the Kummer test on the L8 annulus. The $j$-functions used for the supersingular tree are $j=(4096t^4-2048t^3-640t^2+224t+1)^3/\bigl(t(4t-1)(8t-1)^8\bigr)$ for L8 and $j=-(9t-1)^3(6561t^3-2187t^2+243t-1)^3/\bigl(t(27t^2-9t+1)\bigr)$ for L9, found from the $q$-expansions.
 
 \subsection{The chain for Franel$^4$, Cooper~7 and $(14,6,192,-12)$}\label{subsec:outsidechain}
 This subsection runs the chain of the preceding subsections for the nine series of \S\ref{sec:outside}. It cannot be transported from L5, L9 or the hypergeometric families through Theorem~\ref{thm:outside}. The identities there match the periods and the canonical coordinates, but not the forms $g=2F\theta_qx$: for Franel$^4$ over L5, with $x=t(1-t)/4$,
