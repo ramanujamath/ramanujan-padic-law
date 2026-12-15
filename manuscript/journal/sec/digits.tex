@@ -49,7 +49,7 @@ Let $z$ be a series of a C-family with triple $(a,b,c)$, and let $p\ge5$ be a pr
 \]
 \end{hypothesis}
 
-Equivalently $S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\bigl(\sum_{k<p}(A+Bk)s_kz^k\bigr)p^2\pmod{p^3}$. This is the congruence \eqref{eq:T} of the introduction. Proposition~\ref{prop:defect} and Theorem~\ref{thm:alldigits} below determine the defect $\rho_p$ of the Frobenius matrix; what is missing is Observation~\ref{obs:rho}, the passage from $\Phi$ to $S_p$. Proposition~\ref{prop:passage} in \S\ref{subsec:passage} derives that passage modulo $p^4$, and with it Hypothesis~(T), from two structural statements about $\Phi$, (Frob$_C$) and (CM$_z$), which Theorem~\ref{thm:FrobC} proves for $61$ series, together with the congruence ($\rho$) for $\Phi_{00}$ in degrees $\ge2p$, which is checked numerically and proved in degrees below $p^2$ under a deformed Lucas congruence (Corollary~\ref{cor:p2term}, Proposition~\ref{prop:rhored}).
+Equivalently $S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\bigl(\sum_{k<p}(A+Bk)s_kz^k\bigr)p^2\pmod{p^3}$. This is the congruence \eqref{eq:T} of the introduction. Proposition~\ref{prop:defect} and Theorem~\ref{thm:alldigits} below determine the defect $\rho_p$ of the Frobenius matrix; what is missing is Observation~\ref{obs:rho}, the passage from $\Phi$ to $S_p$. Proposition~\ref{prop:passage} in \S\ref{subsec:passage} derives that passage modulo $p^4$, and with it Hypothesis~(T), from two structural statements about $\Phi$, (Frob$_C$) and (CM$_z$), which Theorem~\ref{thm:FrobC} proves for $61$ series, together with the congruence ($\rho$) for $\Phi_{00}$ in degrees $\ge2p$, which is checked numerically and, for 6A and $(10,3,9)$, proved in degrees below $p^2$ (Corollary~\ref{cor:p2term}, Propositions~\ref{prop:rhored} and~\ref{prop:L1v}).
 
 Part (2) gives an exact finite-sum formula for the anomaly. Its origin is elementary: running the recurrence for $v_{p+k}$ across $n=p$, the term $v_{p-1}$ is divisible by $p$ and its coefficient supplies another factor $p$. Proposition~\ref{prop:defect} makes this precise.
 
@@ -1271,7 +1271,87 @@ For the first row, compare coefficients of $x^N$, $N=mp+k<p^2$, in (1). The term
 a triangular system; all $r_i(v)$ here have $i<p$. In degrees below $p$, $\Phi_{0j}=G_j$, and $\sum_jG_j[k](i+v)^j=\sum_jp^jF_j[k](i+v)^j\equiv r_k(p(i+v))\pmod{p^3}$. Assume the claim in degrees below $mp$. Then $\Phi_{0j}[N-ip]\equiv0$ for $i\le m-2$, the term $i=m-1$ is $p^2R_k\sum_jc_j(m-1+v)^jr_{m-1}(v)=p^2R_k(m+v)(2m+2v-1)r_{m-1}(v)$, and the term $i=m$ is $r_m(v)r_k(p(m+v))$ modulo $p^3$. By the congruence just proved the right side is $\equiv0$ for $m\ge2$ and $\equiv p^2R_k(1+v)(1+2v)$ for $m=1$; its coefficients of $v^0,v^1,v^2$ are the claim in degree $N$.
 \end{proof}
 
-The coefficient of $v^0$ in (L1$_v$) is (L1), proved for all nine triples (Corollary~\ref{cor:L1}); what is open is the coefficients of $v$ and $v^2$. (L1$_v$), the deformed Jacobsthal congruence, the claim on $r_{mp-1}(pv)$ and the conclusion for every $k<p$ were checked for all nine triples at $5\le p<48$ ($p\nmid c$, (L0)) and $m\le4$: $1456$ of $1456$ (\repofile{scripts/rho_deformed_lucas.py}). Two limits remain. A proof of (L1$_v$) along the lines of Proposition~\ref{prop:L1sym} would need a binomial-sum formula for the deformation $\varrho_n(v)$ modulo $v^3$; the naive one, $\sum_{k\le n}\binom{n+v}k^3$ for 6A, agrees with $\varrho_n(v)$ in the coefficient of $v$ but not in that of $v^2$ ($n\le12$). And for $m\ge p$ the Taylor coefficients of $r_m(v)$ are no longer $p$-integral, so degrees $\ge p^2$ need a digit-by-digit version of the argument, as in Dwork's proof of integrality of the mirror map. Numerically ($\rho$) holds in every case computed (Observation~\ref{obs:dichotomy}, and Observation~\ref{obs:defectshape} modulo $p^4$).
+The coefficient of $v^0$ in (L1$_v$) is (L1), proved for all nine triples (Corollary~\ref{cor:L1}). (L1$_v$), the deformed Jacobsthal congruence, the claim on $r_{mp-1}(pv)$ and the conclusion for every $k<p$ were checked for all nine triples at $5\le p<48$ ($p\nmid c$, (L0)) and $m\le4$: $1456$ of $1456$ (\repofile{scripts/rho_deformed_lucas.py}). Below, (L1$_v$) is proved for 6A and $(10,3,9)$, and its coefficients of $v^0$ and $v$ for L5 (Proposition~\ref{prop:L1v}). For $m\ge p$ the Taylor coefficients of $r_m(v)$ are no longer $p$-integral, so degrees $\ge p^2$ need a digit-by-digit version of the argument, as in Dwork's proof of integrality of the mirror map. Numerically ($\rho$) holds in every case computed (Observation~\ref{obs:dichotomy}, and Observation~\ref{obs:defectshape} modulo $p^4$).
+
+\subsubsection*{Proof of (L1$_v$) for 6A and $(10,3,9)$}
+The proof of (L1) in Proposition~\ref{prop:L1sym} splits a binomial sum by the base-$p$ digits of the summation index. We deform the binomial sums, with the summation index shifted by a multiple of $v$, so that the same digit argument runs with $v$ carried along. For an integer $n\ge0$ and $c\in\Z_{(p)}$ put
+\[
+\Gamma_c(n)=\Gamma_c(n;v)=\frac{\Gamma(1+n+cv)}{\Gamma(1+cv)}=\prod_{i=1}^n(i+cv),
+\]
+and for integers $0\le k\le n$ and $c,c'\in\Z_{(p)}$ write $\binom{n+cv}{k+c'v}^{\!\circ}=\Gamma_c(n)/(\Gamma_{c'}(k)\Gamma_{c-c'}(n-k))$; this is the Gamma binomial $\binom{n+cv}{k+c'v}$ divided by $\binom{cv}{c'v}$, a polynomial in $v$ over $\Z_{(p)}$ when $n<p$. All congruences below are between power series in $v$ with $p$-integral coefficients, coefficient by coefficient.
+
+\begin{lemma}[deformed Jacobsthal, digit form]\label{lem:defjac}
+Let $p\ge5$, $c\in\Z_{(p)}$, and $n=Mp+s$ with $0\le s<p$. Then
+\[
+\Gamma_c(n;pv)=p^M\,\Gamma_c(M;v)\,E,\qquad E=\prod_{t\le n,\ p\nmid t}(t+pcv),
+\]
+with $E\equiv(-1)^Ms!\pmod p$. If $s=0$, then $E\equiv((p-1)!)^M\pmod{p^3}$. Consequently, for a finite product $\prod_i\Gamma_{c_i}(n_i)^{e_i}$ with $e_i\in\Z$ and $\sum_ie_in_i=0$,
+\[
+\prod_i\Gamma_{c_i}(pn_i;pv)^{e_i}\equiv\prod_i\Gamma_{c_i}(n_i;v)^{e_i}\pmod{p^3},
+\]
+whenever the right side has $p$-integral coefficients.
+\end{lemma}
+\begin{proof}
+The factors $t=pj$ give $p(j+cv)$, $j\le M$. Modulo $p$, $E\equiv\prod_{p\nmid t\le n}t\equiv(-1)^Ms!$. For $s=0$, $\log\bigl(E/((p-1)!)^M\bigr)=\sum_{b<M}\sum_{r<p}\log(1+bp/r)+\sum_{i\ge1}\frac{(-1)^{i-1}(pcv)^i}{i}\sum_{p\nmid t\le Mp}t^{-i}$. Over complete blocks of residues $\sum t^{-1}\equiv0\pmod{p^2}$ and $\sum t^{-2}\equiv0\pmod p$ for $p\ge5$, and $v_p(p^i/i)\ge3$ for $i\ge3$; so the logarithm is $\equiv0\pmod{p^3}$, and so is the exponential minus $1$. In the product the powers of $p$ cancel because $\sum e_in_i=0$, and the factors $((p-1)!)^{e_in_i}$ cancel for the same reason.
+\end{proof}
+
+\begin{lemma}[binomial interpolations of $\varrho_n(v)$]\label{lem:interp}
+Let $\tilde s$ be the companion solution of Zagier's recurrence, $\tilde s_0=0$, $\tilde s_1=1$. Modulo $v^3$, for all $n\ge0$:
+\begin{enumerate}
+\item $(10,3,9)$: $\displaystyle\varrho_n(v)\equiv T_n(v):=\sum_{k=0}^n\binom{n+v}{k+v}^{\!\circ\,2}\frac{\Gamma_2(2k)}{\Gamma_1(k)^2}$.
+\item 6A: for $\lambda\in\Z_{(p)}$ put $T^{(\lambda)}_n(v)=\sum_{k=0}^n\binom{n+v}{k+\lambda v}^{\!\circ\,3}$. Then $T^{(\lambda)}_n\equiv\varrho_n+\bigl(4-12\lambda(1-\lambda)\bigr)v^2\tilde s_n$; in particular $\varrho_n\equiv\frac13\bigl(4T^{(1/2)}_n-T^{(0)}_n\bigr)$.
+\item L5: $\displaystyle T_n(v):=\sum_{k=0}^n\binom{n+v}{k+v}^{\!\circ\,2}\frac{\Gamma_2(n+k)}{\Gamma_1(k)\Gamma_1(n)}\equiv\varrho_n(v)+2v^2\tilde s_n$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Let $F(n,k)$ be $\binom nk^2\binom{2k}k$, $\binom nk^3$, $\binom nk^2\binom{n+k}k$ and
+\[
+R(n,k)=\frac{k^3(3k-4n-4)}{(k-n-1)^2},\quad -\frac{k^3(4k^3-18k^2n-12k^2+27kn^2+39kn+12k-14n^3-32n^2-22n-4)}{n\,(k-n-1)^3},\quad\frac{k^3(k^2+6kn+k-11n^2-15n-4)}{(k+n)(k-n-1)^2}
+\]
+respectively. Then (Zeilberger certificates)
+\[
+(n+1)^2F(n+1,k)-\bigl(a(n+1)^2-a(n+1)+b\bigr)F(n,k)+c\,n^2F(n-1,k)=R(n,k+1)F(n,k+1)-R(n,k)F(n,k);
+\]
+divided by $F(n,k)$ this is an identity of rational functions (\repofile{scripts/deformed_lucas_binomial.py} checks it symbolically). It therefore holds for the Gamma quotients $F(N,K)$ at all $(N,K)$ where both sides are finite. Put $N=n+v$, $K=k+\lambda v$ ($\lambda=1$ for $(10,3,9)$ and L5), and divide by the normalization $F(v,\lambda v)$, which does not depend on $n,k$.
+
+For $\lambda=1$, $F(N+i,k+v)=0$ exactly for $k>n+i$, since $1/\Gamma(1+n+i-k)^2=0$. Summing over $0\le k\le n+1$ telescopes to $G(N,n+2+v)-G(N,v)$, $G=RF$. The first term is $0$ (double zero of $F$, no pole of $R$); the second is $O(v^3)$ because $R(N,v)$ has the factor $v^3$, except for L5 at $n=0$, where $K+N=2v$ leaves $O(v^2)$. For 6A and any $\lambda$, every term with $k<0$ or $k>n$ is $O(v^3)$ (a cube of $O(v)$), and summing over $-2\le k\le n+2$ telescopes to two terms that are $O(v^3)$ for $n\ge1$ ($R$ is finite there; its factor $1/N$ is the only pole, at $n=0$). So in each case $D_n=T_n-\varrho_n$ satisfies the deformed recurrence $(n+v)^2D_n=(a(n+v)^2-a(n+v)+b)D_{n-1}-c(n-1+v)^2D_{n-2}$ modulo $v^3$ for $n\ge2$ (for $(10,3,9)$ also for $n=1$, with $D_{-1}=0$), with $D_0=0$. Hence $D_n\equiv D_1\,\tilde s_n$, as $D_1=O(v^2)$. Finally $D_1$: for $(10,3,9)$, $T_1=(1+v)^2+2(1+2v)/(1+v)$ and $\varrho_1=(3+10v+10v^2)/(1+v)^2$ agree modulo $v^3$; for 6A, $T^{(\lambda)}_1=(1+v)^3\bigl((1+(1-\lambda)v)^{-3}+(1+\lambda v)^{-3}\bigr)\equiv2+3v+(3-12\lambda(1-\lambda))v^2$ against $\varrho_1\equiv2+3v-v^2$; for L5, $T_1\equiv3+5v$ against $\varrho_1\equiv3+5v-2v^2$.
+\end{proof}
+
+\begin{proposition}\label{prop:L1v}
+Let $p\ge5$ and $1\le m<p$.
+\begin{enumerate}
+\item For 6A and $(10,3,9)$, \textup{(L1$_v$)} holds.
+\item For L5, the coefficients of $v^0$ and $v$ in \textup{(L1$_v$)} hold, and the coefficient of $v^2$ holds if and only if $p^2\tilde s_{mp}\equiv\tilde s_m\pmod{p^3}$.
+\end{enumerate}
+Consequently, for 6A and $(10,3,9)$ and every $p\ge5$, the first row of $\Phi$ satisfies $(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(G_0,G_1,G_2)+p^2x^pR\,(1,3,2)\pmod{p^3}$ in all degrees below $p^2$; in particular \textup{($\rho$)} holds in degrees below $p^2$.
+\end{proposition}
+\begin{proof}
+Let $T$ be one of the sums of Lemma~\ref{lem:interp}. We show, for all coefficients in $v$,
+\[
+T_{mp}(pv)\equiv T_m(v)+(m+v)^2(u_p-u_1)\,T_{m-1}(v)\pmod{p^3}.\tag{$\ast$}
+\]
+Split $T_{mp}(pv)$ by $k=jp+r$, $0\le r<p$.
+
+\emph{Terms with $r=0$.} Each factor is a quotient of $\Gamma_c(pn_i;pv)$ with balanced arguments: $\binom{p(m+v)}{p(j+\lambda v)}^\circ$ has arguments $m$, $j$, $m-j$, and $\Gamma_2(2pj)/\Gamma_1(pj)^2$, $\Gamma_2(p(m+j))/(\Gamma_1(pj)\Gamma_1(pm))$ are balanced too. By Lemma~\ref{lem:defjac} these terms sum to $T_m(v)$ modulo $p^3$. The right side has $p$-integral coefficients since $m<p$ (the factor $\Gamma_2(m+j)$ may contain $p+2v$, which is harmless).
+
+\emph{Terms with $r\ne0$.} By Lemma~\ref{lem:defjac} with $mp$, $jp+r$ and $(m-j)p-r=(m-j-1)p+(p-r)$,
+\[
+\binom{mp+pv}{jp+r+\lambda pv}^{\!\circ}=p\,(m+v)\binom{m-1+v}{j+\lambda v}^{\!\circ}U,\qquad U\equiv\frac{(-1)^m}{(-1)^jr!\,(-1)^{m-j-1}(p-r)!}\equiv\frac{(-1)^{r-1}}r\pmod p,
+\]
+using $\Gamma_1(m)=(m+v)\Gamma_1(m-1)$. For 6A the cube is $\equiv0\pmod{p^3}$. For $(10,3,9)$ and L5 the square is $p^2(m+v)^2\binom{m-1+v}{j+v}^{\circ\,2}r^{-2}$ modulo $p^3$, and the third factor is needed modulo $p$ only. By Lemma~\ref{lem:defjac}, $\Gamma_2(2jp+2r)/\Gamma_1(jp+r)^2\equiv\frac{\Gamma_2(2j)}{\Gamma_1(j)^2}\binom{2r}r\pmod p$ (if $2r\ge p$ both sides are $\equiv0$), and $\Gamma_2((m+j)p+r)/(\Gamma_1(jp+r)\Gamma_1(mp))\equiv\Gamma_2(m+j)/(\Gamma_1(j)\Gamma_1(m))\pmod p$. Summing over $j\le m-1$, the terms with $r\ne0$ give $p^2(m+v)^2T_{m-1}(v)\sum_{r=1}^{p-1}\binom{2r}r/r^2$ for $(10,3,9)$ and $p^2(m+v)^2(\cdots)\sum_rr^{-2}\equiv0$ for L5. By the proof of Proposition~\ref{prop:L1sym}, $p^2\sum_r\binom{2r}r/r^2\equiv u_p-u_1$ for $(10,3,9)$, and $u_p\equiv u_1\pmod{p^3}$ for 6A and L5. This proves $(\ast)$.
+
+Now substitute Lemma~\ref{lem:interp}. Its congruences are identities of the coefficients of $v^0,v^1,v^2$, so they survive $v\mapsto pv$. For $(10,3,9)$, $(\ast)$ is (L1$_v$). For 6A, $(\ast)$ holds for $T^{(1/2)}$ and $T^{(0)}$, hence for $\varrho=\frac13(4T^{(1/2)}-T^{(0)})$, and $u_p\equiv u_1\pmod{p^3}$. For L5, $\varrho_n(v)\equiv T_n(v)-2v^2\tilde s_n$, so (L1$_v$) is $(\ast)$ minus $2v^2(p^2\tilde s_{mp}-\tilde s_m)$. The last statement is Proposition~\ref{prop:rhored}(3), whose hypothesis (L0) holds by Proposition~\ref{prop:L1sym}.
+\end{proof}
+
+\begin{remark}\label{rem:L1vrest}
+(1) The coefficient of $v$ in (L1$_v$) reads $p\varrho'_{mp}\equiv\varrho'_m+(u_p-u_1)\bigl(2mu_{m-1}+m^2\varrho'_{m-1}\bigr)\pmod{p^3}$, with $\varrho'_n=\partial_v\varrho_n|_{v=0}$; this is the ``formal derivative'' of Malik and Straub \cite{MS23}, who use it for Gessel--Lucas congruences modulo $p^2$. By (1) of the proposition it is proved for 6A, $(10,3,9)$ and L5; it was checked for all nine triples ($p<40$, $m\le4$, $280$ of $280$).
+
+(2) For L5 the remaining congruence $p^2\tilde s_{mp}\equiv\tilde s_m\pmod{p^3}$ holds for $5\le p\le43$, $m\le3$ (\repofile{scripts/deformed_lucas_binomial.py}). For 6A the same congruence follows from the proposition, and also directly: the certificate of 6A at integer $n$ and $K=k+v$ shows that the coefficient of $v^2$ in $\sum_k\binom n{k+v}^3$ (Gamma binomials, $k\in\Z$) satisfies Zagier's recurrence from $n=1$ on; comparing $n=0,1$ gives $12\tilde s_n-3\zeta(2)u_n$, that is, $\tilde s_n=\frac18\sum_k\binom nk^3\bigl(H^{(2)}_k+H^{(2)}_{n-k}+3(H_k-H_{n-k})^2\bigr)$; Wolstenholme blocks then give $p^2\tilde s_{mp}\equiv\tilde s_m$. For L5 a harmonic formula of the same kind fits $n\le18$, but the Gamma-binomial sum behind it has terms with $k>n$ of order $v^2$, which is not proved here.
+
+(3) For L8 the sum $\sum_k\binom{n+v}{k+v}^\circ\frac{\Gamma_2(2k)}{\Gamma_1(k)^2}\binom{2n-2k}{n-k}$ interpolates $\varrho_n(v)$ modulo $v^2$, not modulo $v^3$, and its defect is not a multiple of $\tilde s$. The families with a geometric weight (Proposition~\ref{prop:L1red}) would need a deformed version of that reduction.
+
+(4) Beukers and Vlasenko \cite{BV-III} prove congruences for the first row of the Frobenius matrix modulo $p^2$ only (their Proposition~7.7 and Lemma~7.13), and state the corresponding truncation statements modulo higher powers as conjectures, except for the hypercubic family with the excellent lift. Proposition~\ref{prop:L1v} gives the first row modulo $p^3$ in degrees below $p^2$ for two non-hypergeometric families.
+\end{remark}
 
 \emph{Checks.} The equation (CM$_z$) holds modulo $p^5$, with residual exactly $0$ and $\lambda_p=\chi(p)p$, at all $33$ admissible pairs among twelve series (6A at $1/96$, $-1/49$, $-1/400$, $1/50$; $(10,3,9)$ at $1/100$, $-1/396$; L5 at $-1/828$; L8 at $1/64$; $(17,6,72)$ at $1/81$; L9 at $-1/54$; Leg32 at $-1/192$; Leg54 at $1/300$) and $p=11,13,17$; $S_p-\lambda_pA$ has valuation exactly $2$ there except for $(17,6,72)$ at $1/81$, $p=11$, where the anomaly vanishes and the valuation is $3$ (\repofile{scripts/cm_line_cfamily.py}, \repofile{data/anomalous/outside/cm_line_eigen_p5.txt}). The congruence of Proposition~\ref{prop:passage} holds modulo $p^4$, the column divisibility of (Frob$_C$) holds, and the value of $\lambda_p$ for which it holds is $\chi(p)p$, at every admissible pair tested: all $65$ C-family series of the catalogue (\repofile{scripts/anomalous_catalogue.py}) at $7\le p\le23$ (\repofile{scripts/cm_line_passage.py}, \repofile{data/anomalous/outside/cm_line_passage_p4.txt}). Here $\Phi$ is computed exactly from its definition, reduced modulo $p^K$ to $N(x)/a(x)^m$ and evaluated at $z$.
 
