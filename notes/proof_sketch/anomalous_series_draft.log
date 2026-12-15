@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.14)  15 DEC 2026 00:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.15)  15 DEC 2026 00:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -808,29 +808,35 @@ amilies_level_primes.py\T1/cmr/m/n/10.95 , out-put \T1/cmtt/m/n/10.95 data/anom
 alous/families/g1z/level_primes.json\T1/cmr/m/n/10.95 ).
  []
 
-[105]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3310.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 3310.
+[105] [106]
+Overfull \hbox (52.05692pt too wide) in paragraph at lines 3342--3343
+[]\T1/cmr/m/it/10.95 Method \T1/cmr/m/n/10.95 (\T1/cmtt/m/n/10.95 scripts/famil
+ies_l8_l9_level.py\T1/cmr/m/n/10.95 , out-put \T1/cmtt/m/n/10.95 data/anomalous
+/families/g1z/level_l8_l9.json\T1/cmr/m/n/10.95 ;
+ []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3310.
+(hyperref)                removing `math shift' on input line 3345.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3310.
+(hyperref)                removing `superscript' on input line 3345.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 3310.
+(hyperref)                removing `math shift' on input line 3345.
 
-[106] [107] [108] [109] [110] (./anomalous_table.tex [111] [112])
-Underfull \hbox (badness 1571) in paragraph at lines 3456--3457
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 3345.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 3345.
+
+[107] [108] [109] [110] [111] [112] (./anomalous_table.tex [113])
+Underfull \hbox (badness 1571) in paragraph at lines 3491--3492
 \T1/cmtt/m/n/10.95 fit_p3q2.py \T1/cmr/m/n/10.95 (\T1/cmtt/m/n/10.95 LEAN=1\T1/
 cmr/m/n/10.95 ), \T1/cmtt/m/n/10.95 p3_status.py\T1/cmr/m/n/10.95 . Proofs: \T1
 /cmtt/m/n/10.95 prove_clausen.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 prove_pu
@@ -838,30 +844,33 @@ llbacks.py\T1/cmr/m/n/10.95 ,
  []
 
 
-Underfull \hbox (badness 1024) in paragraph at lines 3456--3457
+Underfull \hbox (badness 1024) in paragraph at lines 3491--3492
 \T1/cmtt/m/n/10.95 verify_lemmas.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 ballo
 t_identity_check.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 l1_geometric_proof.py
 \T1/cmr/m/n/10.95 . Nu-mer-ics of Ÿ[][]5[][]:
  []
 
 
-Underfull \hbox (badness 2012) in paragraph at lines 3460--3461
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [114]
+Underfull \hbox (badness 2012) in paragraph at lines 3495--3496
 []\T1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \T1/c
 mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
 7--1768;
  []
 
-[113]
+[115]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [114]
+ [116
 pdfTeX warning (ext4): destination with the same identifier (name{cite.Mel08}) 
 has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.3519 \bibitem{Mel08}
-                       A.~Mellit, Higher Green's functions for modular forms...
-[115] (./anomalous_series_draft.aux)
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.3568 \bibitem{Bes02}
+                       A.~Besser, Coleman integration using the Tannakian fo...
+] [117] (./anomalous_series_draft.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -875,10 +884,10 @@ Package rerunfilecheck Info: File `anomalous_series_draft.out' has not changed.
 (rerunfilecheck)             Checksum: 02858549430DA1898CCE9E858DECCF00;7695.
  ) 
 Here is how much of TeX's memory you used:
- 12440 strings out of 476106
- 184490 string characters out of 5793932
- 2008975 words of memory out of 5000000
- 33698 multiletter control sequences out of 15000+600000
+ 12444 strings out of 476106
+ 184534 string characters out of 5793932
+ 2013975 words of memory out of 5000000
+ 33699 multiletter control sequences out of 15000+600000
  585443 words of font info for 113 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
  75i,13n,79p,3236b,699s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -920,10 +929,10 @@ nts/euler/eufm7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
 symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/s
 ymbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
 mbols/msbm7.pfb>
-Output written on anomalous_series_draft.pdf (115 pages, 1309514 bytes).
+Output written on anomalous_series_draft.pdf (117 pages, 1322228 bytes).
 PDF statistics:
- 3069 PDF objects out of 3580 (max. 8388607)
- 2278 compressed objects within 23 object streams
- 411 named destinations out of 1000 (max. 500000)
+ 3094 PDF objects out of 3580 (max. 8388607)
+ 2300 compressed objects within 23 object streams
+ 414 named destinations out of 1000 (max. 500000)
  265 words of extra memory for PDF output out of 10000 (max. 10000000)
 
