@@ -1,0 +1,14 @@
+[0;31m  ***   Warning: new stack size = 6000000000 (5722.046 Mbytes).[0m
+local solutions done
+== z=1/36 B=20 target c3 = -6
+ place deg 8 ord(w_tau-w_u) 3/4 gram-const 143/4 trJJ(a)=2 trJJ(b)=2 X=-24 (nonconst val 61) weight 1/4 contrib -6
+ place deg 8: tau not in the residue disc of u (ord 1/2), weight 0
+ average over tau of sum over poles: -6   target -6
+== z=1/144 B=88 target c3 = 6
+ place deg 8 ord(w_tau-w_u) 3/4 gram-const 143/4 trJJ(a)=2 trJJ(b)=2 X=24 (nonconst val 61) weight 1/4 contrib 6
+ place deg 8: tau not in the residue disc of u (ord 1/2), weight 0
+ average over tau of sum over poles: 6   target 6
+== z=1/2916 B=6380 target c3 = -30
+ place deg 8 ord(w_tau-w_u) 7/4 gram-const 191/2 trJJ(a)=2 trJJ(b)=2 X=-24 (nonconst val 173) weight 5/4 contrib -30
+ place deg 8: tau not in the residue disc of u (ord 1/2), weight 0
+ average over tau of sum over poles: -30   target -30

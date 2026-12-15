@@ -1,0 +1,22 @@
+[0;31m  ***   Warning: new stack size = 6000000000 (5722.046 Mbytes).[0m
+dim 3
+== z=1/36 B=20
+  gram det val 35 prec sample +oo
+ factor deg 8 ord a -1/2 ord b -1/2 rel 0 gram-const 45 trJJ(a)=2 trJJ(b)=2 tr(JuJt)=0 tr^2*DuDt=5184 X=12 (X nonconst val 38) weight 1/4 contrib 3
+  gram det val 35 prec sample +oo
+ factor deg 8 ord a -1/2 ord b -1/2 rel 0 gram-const 45 trJJ(a)=2 trJJ(b)=2 tr(JuJt)=0 tr^2*DuDt=5184 X=12 (X nonconst val 36) weight 1/4 contrib 3
+ average over tau of sum over poles: 6
+== z=1/144 B=88
+  gram det val 35 prec sample +oo
+ factor deg 4 ord a -1/2 ord b -1/2 rel 1/4 gram-const 191/4 trJJ(a)=2 trJJ(b)=2 tr(JuJt)=0 tr^2*DuDt=20736 X=-12 (X nonconst val 37) weight 1/2 contrib -6
+  gram det val 35 prec sample +oo
+ factor deg 4 ord a -1/2 ord b -1/2 rel 1/4 gram-const 191/4 trJJ(a)=2 trJJ(b)=2 tr(JuJt)=0 tr^2*DuDt=20736 X=-12 (X nonconst val 37) weight 1/2 contrib -6
+  gram det val 35 prec sample +oo
+ factor deg 8 ord a -1/2 ord b -1/2 rel 1/4 gram-const 191/4 trJJ(a)=2 trJJ(b)=2 tr(JuJt)=0 tr^2*DuDt=20736 X=-12 (X nonconst val 36) weight 1/2 contrib -6
+ average over tau of sum over poles: -12
+== z=1/2916 B=6380
+  gram det val 35 prec sample +oo
+ factor deg 8 ord a -1/2 ord b -1/2 rel 0 gram-const 45 trJJ(a)=2 trJJ(b)=2 tr(JuJt)=0 tr^2*DuDt=59456/1057 X=84 (X nonconst val 39) weight 1/4 contrib 21
+  gram det val 35 prec sample +oo
+ factor deg 8 ord a -1/2 ord b -1/2 rel 0 gram-const 45 trJJ(a)=2 trJJ(b)=2 tr(JuJt)=0 tr^2*DuDt=59456/1057 X=84 (X nonconst val 36) weight 1/4 contrib 21
+ average over tau of sum over poles: 42

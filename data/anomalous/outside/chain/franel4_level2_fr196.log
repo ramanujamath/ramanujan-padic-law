@@ -1,0 +1,5 @@
+[0;31m  ***   Warning: new stack size = 8000000000 (7629.395 Mbytes).[0m
+dim 3
+== z=1/196 B=60 vpol v^8 + 196*v^7 + 592*v^6 - 1372*v^5 - 1170*v^4 + 1372*v^3 + 592*v^2 - 196*v + 1
+ factor deg 16 ord eps a 1/2 b 1/2 rel 0 gram-const 55 trJJ(a)=2 trJJ(b)=2 X=724/5459 X^2=-144/7 X(2-adic)=2^2 + 2^3 + 2^4 + 2^6 + 2^8 + 2^9 + 2^13 + 2^17 + 2^19 + O(2^20) (X nonconst val 37) weight 1/4 contrib 181/5459
+ average over tau of sum over poles: c2 = 2 + 2^2 + 2^3 + 2^5 + 2^7 + 2^8 + 2^12 + 2^16 + 2^18 + 2^19 + O(2^20);  c2*sqrt(-7) = -6 with sqrt(-7) = 1 + 2 + 2^3 + 2^6 + 2^8 + 2^9 + O(2^10);  fitted (1/2)(v_l - v_lbar)(W) at that place = -6

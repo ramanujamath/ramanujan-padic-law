@@ -1,0 +1,10 @@
+e+0;
+read("jw_out.gp");
+K=nfinit(2*r^2-2*r-1); U=Mod(r,2*r^2-2*r-1); P3=idealprimedec(K,3)[1];
+NT=60;
+Pd=subst(jP,w,U+e); Qd=subst(jQ,w,U+e);
+js=Pd/Qd+O(e^(NT+1));
+ordK(z)=if(z==0,10^9,idealval(K,lift(z),P3)/2);
+bo=vector(NT,n,ordK(polcoef(js,n,e))); print("ord_3 b_n, n=1..24: ",bo[1..24]);
+s0=vecmax(vector(NT-1,n,(bo[1]-bo[n+1])/n)); print("s0 = ",s0,"  attained at n = ",[n+1|n<-[1..NT-1],(bo[1]-bo[n+1])/n==s0]," image radius ",bo[1]+s0);
+ju=subst(jP,w,U)/subst(jQ,w,U); print("j_u = ",ju);
