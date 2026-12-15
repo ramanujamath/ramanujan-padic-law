@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.14)  15 DEC 2026 00:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.14)  15 DEC 2026 00:16
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -806,7 +806,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 3359.
 
-[108] [109] [110] [111] [112] [113] (./anomalous_table.tex [114])
+[108] [109] [110] [111] [112] [113] (./anomalous_table.tex [114] [115])
 Underfull \hbox (badness 1571) in paragraph at lines 3505--3506
 \T1/cmtt/m/n/10.95 fit_p3q2.py \T1/cmr/m/n/10.95 (\T1/cmtt/m/n/10.95 LEAN=1\T1/
 cmr/m/n/10.95 ), \T1/cmtt/m/n/10.95 p3_status.py\T1/cmr/m/n/10.95 . Proofs: \T1
@@ -822,9 +822,6 @@ t_identity_check.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 l1_geometric_proof.py
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [115]
 Underfull \hbox (badness 2012) in paragraph at lines 3509--3510
 []\T1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \T1/c
 mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
@@ -839,8 +836,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{cite.Mel08})
 has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.3582 \bibitem{Bes02}
-                       A.~Besser, Coleman integration using the Tannakian fo...
+l.3574 \bibitem{HMR17}
+                       ($p$-adic dynamics of Hecke operators on modular curv...
 ] [118] (./anomalous_series_draft.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
@@ -857,7 +854,7 @@ Package rerunfilecheck Info: File `anomalous_series_draft.out' has not changed.
 Here is how much of TeX's memory you used:
  12447 strings out of 476182
  184571 string characters out of 5795594
- 2013975 words of memory out of 5000000
+ 2015975 words of memory out of 5000000
  33691 multiletter control sequences out of 15000+600000
  585443 words of font info for 113 fonts, out of 8000000 for 9000
  175 hyphenation exceptions out of 8191
@@ -900,10 +897,10 @@ nts/euler/eufm7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
 symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/s
 ymbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
 mbols/msbm7.pfb>
-Output written on anomalous_series_draft.pdf (118 pages, 1334328 bytes).
+Output written on anomalous_series_draft.pdf (118 pages, 1336081 bytes).
 PDF statistics:
- 3114 PDF objects out of 3580 (max. 8388607)
- 2314 compressed objects within 24 object streams
+ 3116 PDF objects out of 3580 (max. 8388607)
+ 2316 compressed objects within 24 object streams
  416 named destinations out of 1000 (max. 500000)
  265 words of extra memory for PDF output out of 10000 (max. 10000000)
 
