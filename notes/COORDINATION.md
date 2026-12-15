@@ -634,3 +634,18 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - New in the draft: Remark rem:archroute ("an archimedean route to y = 0"), after the "What is missing" list of the unit-exponent subsection; bib item BLY (Bruinier–Li–Yang, Forum Math. Sigma 2024, arXiv:2204.10604).
 - Content: if X_∞(z) = r_z b_∞(W_z) held exactly, then (Mot_z) alone gives y = 0 with no bound on den(y). Exactness reduces to (A1) G^ε = −3V exactly (numerical to 1e-6) and (A2) a single-point, genus-twisted Gross–Zagier factorization in level 6 with denominator K < 10^155/(2 den r_z). BLY Thm 1.2 does not cover it as stated: (i) for 4 of the 5 series F = Q(√m) ≠ Q(√(d_z d_pole)) (D ~ 14, 26, 11, 59 vs m = 6, 2, 33, 177); (ii) their κ (Prop 4.7) is only shown to exist; (iii) Atkin–Lehner-signed input needs components μ ≠ 0, not checked.
 - Status for the paper's open-problems section, unchanged in substance: (Mot_z) ⇐ eΣ = 0 in CH²(W̄′)⊗Q (Bloch–Beilinson type; Σ explicit, non-trivial by lem:markedind) plus the regulator comparison, or ⇐ (Eff_z). y = 0 additionally needs den(y) < 10^448, or the archimedean route above. Nothing here is proved unconditionally beyond the lemmas merged in dd0b884 (lem:markedQ, lem:markedcusp, lem:markedind).
+### agent-S (2026-12-15, afternoon): (G2) inputs written out on the families' modular curves
+- New in `notes/proof_sketch/anomalous_series_draft.tex`, subsec:G2ss, before prop:G2ssPhi:
+  lem:G2modular (eta-product data: Apéry N=6 Θ=(η2η3)^7/(η1η6)^5, w=(η1η6/η2η3)^12; (η) N=5 Θ=η1^5/η5, w=−(η5/η1)^6;
+  (ε) N=8 Θ=(η2η4)^6/(η1η8)^4, w=(η1η8/η2η4)^8; (ζ) N=9 Θ=η3^10/(η1η9)^3, w=(η1η9/η3²)^6; h²=P, W_N signs, L = Sym² L_2,
+  Θ=F(w), mirror q=±q_τ, y_j=F(log q)^j/j!; all proved exactly by valence-bound checks in new scripts/g2_modular_data.gp);
+  prop:G2I2 (the comparison (I2): H = Sym²H¹_dR on Y_1(N) descended along the finite étale Galois cover Y→S by
+  d_g = ε(g) n_g^{-1} Sym²φ_g^*, frame e0=Θ, ∇θe=Me, overconvergent F-isocrystal, Φ_cris = Φ via the Tate curve);
+  lem:G2CMline (the CM-line input (I3) from A'+B'δ(α)=0, as in the main paper's Lemma 4.1).
+- prop:G2ssPhi and thm:G2all no longer assume (I2) or (I3); the only cited input left for (G2) at all good primes is
+  (I1) = Beukers' Theorem 1.13 (proved in his paper; for (η) written out in lem:L5eta–lem:L5char). Updated "What the proof
+  uses", the (G2) item in sec:open and the "What remains" item.
+- NOTE FOR THE JOURNAL-MANUSCRIPT THREAD (`manuscript/journal/sec/digits.tex`, subsec:G2ss): please port lem:G2modular,
+  prop:G2I2 and lem:G2CMline before the Frobenius-matrix proposition, drop (I2)/(I3) as assumptions in the theorem, and in
+  the open-problems section replace "(G2) inputs: the comparison step still has to be written out on the families' modular
+  curves" by: done (only Beukers' Theorem 1.13 is cited). Script to cite: scripts/g2_modular_data.gp.

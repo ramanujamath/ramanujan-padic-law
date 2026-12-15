@@ -18,21 +18,21 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The family $(\eta )$: Beukers' argument with a character}}{26}{section*.5}%
 \contentsline {subsection}{\tocsubsection {}{5.2}{(G2) at ordinary primes, split or inert in $k$}}{32}{subsection.5.2}%
 \contentsline {subsection}{\tocsubsection {}{5.3}{(G2) at all good primes: supersingular primes and the involution}}{34}{subsection.5.3}%
-\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{37}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{38}{section*.6}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{39}{section*.7}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{41}{section*.8}%
-\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{42}{section*.9}%
-\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{43}{section*.10}%
-\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{46}{section*.11}%
-\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{48}{section*.12}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{54}{section*.13}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{59}{section*.14}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{89}{section*.17}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{100}{section*.18}%
-\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{108}{section*.19}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{114}{subsection.6.1}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{122}{section*.20}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{123}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{124}{section*.21}%
-\contentsline {section}{\tocsection {}{}{References}}{125}{section*.22}%
+\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{41}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{42}{section*.6}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{43}{section*.7}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{45}{section*.8}%
+\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{46}{section*.9}%
+\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{47}{section*.10}%
+\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{50}{section*.11}%
+\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{52}{section*.12}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{58}{section*.13}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{63}{section*.14}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{93}{section*.17}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{105}{section*.18}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{113}{section*.19}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{119}{subsection.6.1}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{127}{section*.20}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{128}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{129}{section*.21}%
+\contentsline {section}{\tocsection {}{}{References}}{130}{section*.22}%
