@@ -1,0 +1,2 @@
+# scripts/rho_deformed_lucas.py 48 4 (nine triples, 5<=p<48, m<=4; J_v, L1_v, B_v and rho' for all k<p)
+checks 1456 failures 0

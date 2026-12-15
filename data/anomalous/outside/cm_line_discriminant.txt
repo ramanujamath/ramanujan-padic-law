@@ -1,0 +1,54 @@
+0 6A (7,2,-8) 1/96 tau= 0 +i sqrt( 1/2 ) sqf(-s)= -2  sqf(D a(z))= -2 OK
+1 6A (7,2,-8) 1/320 tau= 0 +i sqrt( 5/6 ) sqf(-s)= -30  sqf(D a(z))= -30 OK
+2 6A (7,2,-8) 1/896 tau= 0 +i sqrt( 7/6 ) sqf(-s)= -42  sqf(D a(z))= -42 OK
+3 6A (7,2,-8) 1/10400 tau= 0 +i sqrt( 13/6 ) sqf(-s)= -78  sqf(D a(z))= -78 OK
+4 6A (7,2,-8) 1/39200 tau= 0 +i sqrt( 17/6 ) sqf(-s)= -102  sqf(D a(z))= -102 OK
+5 6A (7,2,-8) -1/49 tau= 1/2 +i sqrt( 5/12 ) sqf(-s)= -15  sqf(D a(z))= -15 OK
+6 6A (7,2,-8) -1/112 tau= 1/2 +i sqrt( 7/12 ) sqf(-s)= -21  sqf(D a(z))= -21 OK
+7 6A (7,2,-8) -1/400 tau= 1/2 +i sqrt( 11/12 ) sqf(-s)= -33  sqf(D a(z))= -33 OK
+8 6A (7,2,-8) -1/2704 tau= 1/2 +i sqrt( 19/12 ) sqf(-s)= -57  sqf(D a(z))= -57 OK
+9 6A (7,2,-8) -1/24304 tau= 1/2 +i sqrt( 31/12 ) sqf(-s)= -93  sqf(D a(z))= -93 OK
+10 6A (7,2,-8) -1/1123600 tau= 1/2 +i sqrt( 59/12 ) sqf(-s)= -177  sqf(D a(z))= -177 OK
+11 6A (7,2,-8) 1/50 tau= 0 +i sqrt( 1/3 ) sqf(-s)= -3  sqf(D a(z))= -3 OK
+12 (10,3,9) 1/100 tau= 0 +i sqrt( 1/2 ) sqf(-s)= -2  sqf(D a(z))= -2 OK
+13 (10,3,9) 1/324 tau= 0 +i sqrt( 5/6 ) sqf(-s)= -30  sqf(D a(z))= -30 OK
+14 (10,3,9) 1/900 tau= 0 +i sqrt( 7/6 ) sqf(-s)= -42  sqf(D a(z))= -42 OK
+15 (10,3,9) 1/10404 tau= 0 +i sqrt( 13/6 ) sqf(-s)= -78  sqf(D a(z))= -78 OK
+16 (10,3,9) 1/39204 tau= 0 +i sqrt( 17/6 ) sqf(-s)= -102  sqf(D a(z))= -102 OK
+17 (10,3,9) -1/45 tau= 1/2 +i sqrt( 5/12 ) sqf(-s)= -15  sqf(D a(z))= -15 OK
+18 (10,3,9) -1/108 tau= 1/2 +i sqrt( 7/12 ) sqf(-s)= -21  sqf(D a(z))= -21 OK
+19 (10,3,9) -1/396 tau= 1/2 +i sqrt( 11/12 ) sqf(-s)= -33  sqf(D a(z))= -33 OK
+20 (10,3,9) -1/2700 tau= 1/2 +i sqrt( 19/12 ) sqf(-s)= -57  sqf(D a(z))= -57 OK
+21 (10,3,9) -1/24300 tau= 1/2 +i sqrt( 31/12 ) sqf(-s)= -93  sqf(D a(z))= -93 OK
+22 (10,3,9) -1/1123596 tau= 1/2 +i sqrt( 59/12 ) sqf(-s)= -177  sqf(D a(z))= -177 OK
+23 (10,3,9) -1/12 no id (0.5 - 0.141740039595136535044545981606j)
+24 (10,3,9) 1/54 tau= 0 +i sqrt( 1/3 ) sqf(-s)= -3  sqf(D a(z))= -3 OK
+25 L5 (11,3,-1) 1/147 tau= 1/2 +i sqrt( 3/5 ) sqf(-s)= -15  sqf(D a(z))= -15 OK
+26 L5 (11,3,-1) -1/828 tau= 0 +i sqrt( 23/20 ) sqf(-s)= -115  sqf(D a(z))= -115 OK
+27 L5 (11,3,-1) -1/15228 tau= 0 +i sqrt( 47/20 ) sqf(-s)= -235  sqf(D a(z))= -235 OK
+28 L5 (11,3,-1) 1/72 tau= 1/2 +i sqrt( 2/5 ) sqf(-s)= -10  sqf(D a(z))= -10 OK
+29 L8 (12,4,32) 1/64 tau= 0 +i sqrt( 3/8 ) sqf(-s)= -6  sqf(D a(z))= -6 OK
+30 L8 (12,4,32) 1/160 tau= 0 +i sqrt( 5/8 ) sqf(-s)= -10  sqf(D a(z))= -10 OK
+31 L8 (12,4,32) 1/800 tau= 0 +i sqrt( 9/8 ) sqf(-s)= -2  sqf(D a(z))= -2 OK
+32 L8 (12,4,32) 1/1600 tau= 0 +i sqrt( 11/8 ) sqf(-s)= -22  sqf(D a(z))= -22 OK
+33 L8 (12,4,32) 1/156832 tau= 0 +i sqrt( 29/8 ) sqf(-s)= -58  sqf(D a(z))= -58 OK
+34 L8 (12,4,32) -1/128 tau= 1/2 +i sqrt( 5/8 ) sqf(-s)= -10  sqf(D a(z))= -10 OK
+35 L8 (12,4,32) -1/768 tau= 1/2 +i sqrt( 9/8 ) sqf(-s)= -2  sqf(D a(z))= -2 OK
+36 L8 (12,4,32) -1/1568 tau= 1/2 +i sqrt( 11/8 ) sqf(-s)= -22  sqf(D a(z))= -22 OK
+37 L8 (12,4,32) -1/156800 tau= 1/2 +i sqrt( 29/8 ) sqf(-s)= -58  sqf(D a(z))= -58 OK
+38 L8 (12,4,32) -1/32 tau= 1/2 +i sqrt( 3/8 ) sqf(-s)= -6  sqf(D a(z))= -6 OK
+39 (17,6,72) 1/81 tau= 1/2 +i sqrt( 5/12 ) sqf(-s)= -15  sqf(D a(z))= -15 OK
+40 (17,6,72) 1/144 tau= 1/2 +i sqrt( 7/12 ) sqf(-s)= -21  sqf(D a(z))= -21 OK
+41 (17,6,72) 1/432 tau= 1/2 +i sqrt( 11/12 ) sqf(-s)= -33  sqf(D a(z))= -33 OK
+42 (17,6,72) 1/2736 tau= 1/2 +i sqrt( 19/12 ) sqf(-s)= -57  sqf(D a(z))= -57 OK
+43 (17,6,72) 1/24336 tau= 1/2 +i sqrt( 31/12 ) sqf(-s)= -93  sqf(D a(z))= -93 OK
+44 (17,6,72) 1/1123632 tau= 1/2 +i sqrt( 59/12 ) sqf(-s)= -177  sqf(D a(z))= -177 OK
+45 (17,6,72) -1/64 tau= 0 +i sqrt( 1/2 ) sqf(-s)= -2  sqf(D a(z))= -2 OK
+46 (17,6,72) -1/288 tau= 0 +i sqrt( 5/6 ) sqf(-s)= -30  sqf(D a(z))= -30 OK
+47 (17,6,72) -1/864 tau= 0 +i sqrt( 7/6 ) sqf(-s)= -42  sqf(D a(z))= -42 OK
+48 (17,6,72) -1/10368 tau= 0 +i sqrt( 13/6 ) sqf(-s)= -78  sqf(D a(z))= -78 OK
+49 (17,6,72) -1/39168 tau= 0 +i sqrt( 17/6 ) sqf(-s)= -102  sqf(D a(z))= -102 OK
+50 L9 (9,3,27) 1/640332 tau= 1/2 +i sqrt( 163/36 ) sqf(-s)= -163  sqf(D a(z))= -163 OK
+51 L9 (9,3,27) -1/54 tau= 0 +i sqrt( 4/9 ) sqf(-s)= -1  sqf(D a(z))= -1 OK
+52 L9 (9,3,27) -1/243 tau= 0 +i sqrt( 7/9 ) sqf(-s)= -7  sqf(D a(z))= -7 OK
+ok 52 bad 0 skip 1

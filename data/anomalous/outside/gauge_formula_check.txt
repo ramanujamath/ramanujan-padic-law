@@ -1,0 +1,8 @@
+# scripts/gauge_formula_check.py, exact comparison in Q[[w]] (2026-12-15)
+1039 p 7 N 16 mismatches 0 []
+17672 p 7 N 16 mismatches 0 []
+6A p 7 N 16 mismatches 0 []
+L5 p 7 N 16 mismatches 0 []
+L8 p 7 N 16 mismatches 0 []
+L9 p 7 N 16 mismatches 0 []
+6A p 5 N 12 mismatches 0 []
