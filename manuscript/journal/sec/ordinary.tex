@@ -719,6 +719,31 @@ One direction is clear. Conversely, $e$ kills $CH^0$ and $CH^1$ of $\bar W'_K$ f
 So the remaining hurdle is not a gap in the Nori formalism that a cancellation theorem could fill. It is the Bloch--Beilinson vanishing of Proposition~\ref{prop:Nepscrit} for the phantom motive $N_\varepsilon$, or one explicit instance of it, the vanishing of $e\Sigma$ in Remark~\ref{rem:markedred}.
 \end{remark}
 
+\emph{One cycle suffices.} Write $\Delta_u\in CH^1(D_1)\otimes\Q$ for the sum over the two poles of the cycles $\Gamma_\psi-\Gamma_{-\psi}$, with $\psi$ the isomorphism of Proposition~\ref{prop:markedcycle}(e) at that pole, defined over $\Q(\sqrt{-3})$; the marked family has boundary $\Gamma_\psi$ there, and $\Pi\Gamma_{-\psi}=-\Pi\Gamma_\psi$, and $i\colon D_1\to\bar W'$ for the inclusion.
+
+\begin{proposition}[(Mot$_z$) from the CM cycle at the poles]\label{prop:polecycle}
+\begin{itemize}
+\item[(a)] If $e\,i_*\Delta_u=0$ in $CH^2(\bar W'_{\Q(\sqrt{-3})})\otimes\Q$, there is $Z\in CH^2(\bar W'_{\Q(\sqrt{-3})}\smallsetminus D_1,1)\otimes\Q$ with $eZ=Z$ and boundary $e\Delta_u$, and its Tate projection at the points of $Z_z$ satisfies Definition~\ref{hyp:Motz} for all thirteen series, granted the compatibility of the regulators with the localization sequence used in Remark~\ref{rem:markedred}.
+\item[(b)] $e\,i_*\Delta_u$ is a nonzero rational multiple of $e\Sigma$ in $CH^2(\bar W'_{\Q(\sqrt{-3})})\otimes\Q$. So the route of Remark~\ref{rem:markedred} and the route through (a) are the same statement.
+\item[(c)] $e\,i_*\Delta_u$ is homologically trivial with zero Abel--Jacobi image, and it vanishes if $N_\varepsilon=0$.
+\item[(d)] On the twisted fibre products $E_v\times_XE'^{(d)}_V$ with $d=v+3$ or $d=(v-6)/(v+2)$, the Scholl projection of the corresponding CM cycle at the pole $u_+$, respectively $u_-$, is rationally equivalent to zero, up to cycles over the cusps.
+\end{itemize}
+\end{proposition}
+\begin{proof}
+(a) Bloch's localization sequence $CH^2(\bar W',1)\to CH^2(\bar W'\smallsetminus D_1,1)\xrightarrow{\partial}CH^1(D_1)\xrightarrow{i_*}CH^2(\bar W')$ is exact, and $e$ acts on it because its correspondences preserve $D_1$. So $e\Delta_u$ lifts to some $Z'$, and $Z=eZ'$ has boundary $e\Delta_u$, whose $\varepsilon$-Tate component is a nonzero multiple of $v_u$ (Proposition~\ref{prop:markedcycle}(e)). The class $Z$ plays the role of the completed marked family in Remark~\ref{rem:markedred}, and the rest is as there. (b) The marked family, with its $2$-torsion corrections, is a $K_1$-chain on $\bar W'$ whose divisor is the boundary at the poles plus the defect plus cycles over the cusps; after $e$, the cusp cycles vanish (Lemma~\ref{lem:markedcusp}) and the defect is $e\Sigma$, so $e\,i_*\Delta_u=\pm2c^{-1}e\Sigma$ in $CH^2\otimes\Q$, with $c=1$ the order of $f$ along $\Gamma_\psi$ (Proposition~\ref{prop:markedcycle}(e)) and $\Pi\Gamma_{-\psi}=-\Pi\Gamma_\psi$. (c) $e$ kills $H^4(\bar W')$ and $H^3(\bar W')$; the last statement is Proposition~\ref{prop:Nepscrit}. (d) Proposition~\ref{prop:level12mellit}: there the defect is torsion, so the same $K_1$-chain shows that the boundary at the pole is rationally trivial after the projector, by Lemma~\ref{lem:scalingtwist}.
+\end{proof}
+
+\begin{proposition}[Murre's Conjecture C would suffice]\label{prop:murreC}
+Let $2\bar E$ be the elliptic modular threefold of a level $N$ over which $(\bar W',e)$ becomes a direct summand of the Scholl motive $2W$ \cite{GM96} (through the fine-level cover of Proposition~\ref{prop:Cholds} and the isogeny $1\times\hat\varphi_3$). If the filtration $F^\bullet CH^j(2\bar E)\otimes\Q$ defined by Chow--K\"unneth projectors is independent of their choice for $j=2,3$ (Murre's Conjecture C), over every finitely generated field $K\supset\Q(\zeta_N)$, then $N_\varepsilon=0$, and (Mot$_z$) holds.
+\end{proposition}
+\begin{proof}
+Let $\pi_\bullet$ be the Chow--K\"unneth decomposition of \cite[Thm.~5.1]{GM96}. The idempotent $e$ lies in the $2W$-summand and commutes with $\pi_3$, so $e=e\pi_3=\pi_3e$, and it acts as $0$ on cohomology. Then $\pi'_3=\pi_3-e$, $\pi'_4=\pi_4+e$, $\pi'_i=\pi_i$ otherwise, is again a Chow--K\"unneth decomposition, and so is the one with $\pi''_6=\pi_6+e$ in place of $\pi'_4$. For $z=ew\in CH^2$: $\pi_4z=\pi_4\pi_3ew=0$, so $z\in F^1_\pi=\ker\pi_4$, while $\pi'_4z=ez=z$; Conjecture~C gives $F^1_\pi=F^1_{\pi'}$, so $z=0$. The same argument with $\pi''$ and $F^1CH^3=\ker\pi_6$ kills $e\,CH^3$. With Proposition~\ref{prop:Nepscrit} (whose other inputs hold) this gives $N_\varepsilon=0$.
+\end{proof}
+
+\begin{remark}[what is known, from the survey in \repofile{notes/mot\_z\_survey.md}]\label{rem:BBsurvey}
+Gordon and Murre \cite{GM96} prove Murre's Conjectures B and D for elliptic modular threefolds, but only part of~C: $F^2CH^2\subseteq CH^2_{\rm AJ}$ and $F^2CH^3=CH^3_{\rm Alb}$. For the Scholl motive they find $CH^0(2W)=CH^1(2W)=0$, $CH^2(2W)=CH^2_{\rm hom}$ and $CH^3(2W)=F^3$, and they show that $F^2CH^2=CH^2_{\rm AJ}$ if and only if the Abel--Jacobi map is injective on $CH^2(2W)$, which they leave open \cite[Prop.~6.5.6]{GM96}. So $e\,CH_1=0$, and with it the vanishing of $e\,i_*\Delta_u$, would follow from that injectivity, and $e\,CH_0\subseteq F^3$ is Bloch's conjecture for the phantom part. The canonicity they leave open is exactly what Proposition~\ref{prop:murreC} needs. Chow-valued modularity of Heegner cycles, if available at level $6$, would not reach $\Delta_u$: the poles are fixed points of $W_3$, $u_+=\frac{3+\sqrt{-3}}6$ is a root of $3\tau^2-3\tau+1$ with $6\nmid3$, and the curves $E$ and $E/C_6$ have different endomorphism rings, so they are not Heegner points of level $6$ in the sense of Gross, Kohnen and Zagier. Beilinson's Eisenstein symbol gives motivic classes with boundary at the cusps, not at CM points.
+\end{remark}
+
 
 \begin{proposition}[(Mot$_z$) from (Eff$_z$)]\label{prop:effmot}
 Assume (Eff$_z$). Then (Mot$_z$) holds, and by Proposition~\ref{prop:archprime} so does (Arch$'$) at $z$.
