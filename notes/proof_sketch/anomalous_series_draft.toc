@@ -34,12 +34,12 @@
 \contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{72}{section*.19}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{78}{section*.20}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{84}{section*.21}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{123}{section*.24}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{124}{section*.24}%
 \contentsline {subsection}{\tocsubsection {}{}{The other five families}}{135}{section*.25}%
-\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{142}{section*.26}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{143}{section*.26}%
 \contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{151}{subsection.6.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{157}{section*.27}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{167}{section*.28}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{169}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{170}{section*.29}%
-\contentsline {section}{\tocsection {}{}{References}}{171}{section*.30}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{158}{section*.27}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{169}{section*.28}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{171}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{172}{section*.29}%
+\contentsline {section}{\tocsection {}{}{References}}{172}{section*.30}%
