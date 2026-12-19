@@ -1,0 +1,3 @@
+(17,6,72) : primes 7 .. 997 (165 primes), m<=6, coefficients v^0,v^1,v^2; failures: []
+L9 : primes 7 .. 997 (165 primes), m<=6, coefficients v^0,v^1,v^2; failures: []
+checks 5940 failures 0

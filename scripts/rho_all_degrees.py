@@ -3,8 +3,8 @@
 (a) Shape: modulo p^m (m = 3, 4) every entry of the first row of Phi = U(x) Delta U(x^p)^{-1}
     times a(x)^{(m-1)p+1}, a(x) = 1 - 4ax + 16cx^2, is a polynomial of degree <= 2((m-1)p+1) + (3p-1)/2.
     Checked by computing Phi exactly to degree 11p and testing that the product vanishes above the bound.
-(b) p = 5 for 6A, (10,3,9) and L8: Phi_0j - G_j == 0 mod p^3 in all degrees 2p <= n <= 6p+1
-    (the degrees below 2p are Proposition prop:defect), which with (a) gives (rho) in all degrees at p = 5.
+(b) p = 5 for 6A, (10,3,9), L8, (17,6,72) and L9: Phi_0j - G_j == 0 mod p^3 in degrees 0 <= n <= 6p+1 outside p..2p-1,
+    and (Phi_01 - G_1, Phi_02 - G_2) == (3, 2)(Phi_00 - G_0) in degrees p..2p-1 (Phi_00 - G_0 there is Proposition prop:defect),
 Usage: python3 scripts/rho_all_degrees.py
 """
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -47,11 +47,13 @@ def main():
                 tot += 1; bad += not r[4]
             print(name, p, 'shape ok' if all(r[4] for r in sh) else 'SHAPE FAIL',
                   [(r[0], r[2], r[3]) for r in sh if r[1] == 0], flush=True)
-            if p == 5 and name in ('6A', '(10,3,9)', 'L8'):
+            if p == 5 and name != 'L5':
                 P = p**3
-                z = all(md(Phi[0][j][n] - G[j][n], P) == 0 for j in range(3) for n in range(2 * p, 6 * p + 2))
+                dd = [[Phi[0][j][n] - G[j][n] for n in range(6 * p + 2)] for j in range(3)]
+                z = all(md(dd[j][n], P) == 0 for j in range(3) for n in range(6 * p + 2) if not p <= n < 2 * p)
+                z = z and all(md(dd[1][n] - 3 * dd[0][n], P) == 0 and md(dd[2][n] - 2 * dd[0][n], P) == 0 for n in range(p, 2 * p))
                 tot += 1; bad += not z
-                print('  p=5 (rho) in degrees 2p..6p+1 mod p^3:', z)
+                print('  p=5 first row == G_j + p^2 x^p R c_j in degrees 0..6p+1 mod p^3:', z)
     print('checks', tot, 'failures', bad)
 
 if __name__ == '__main__':
