@@ -197,3 +197,28 @@ a level-6, AL-twisted BEY Thm 7.11 for Δ = −8, −24 (and a twisted lift for 
 - Also fixed in `rem:litilde`: Li's F there is the real subfield Q(√(3|D_z|)) = Q(√14), Q(√26), Q(√11), Q(√59) of E,
   which the text had called Q(√m) although m (the field of W_z) is 6, 2, 33, 177.
 - The level-6 twisted Theorem 7.11 was not proved.
+
+## Eighth pass (2026-12-19): BEYinv read in full from the arXiv source (arxiv.org allowed by the user)
+
+- Read: §7 entire (Defs 7.1, 7.5, Lemmas 7.2–7.3, twisted Siegel/Millson thetas, Thm 7.9 = thm:PhiMlift, Thm 7.10
+  = Millson/Zagier lift with integrality (3), Thm 7.11, §7.4: Lemma 7.12, Thm 7.13 (CM value: odd j uses the weight
+  3/2 unary theta θ̃_{P_Δ} and G⁺_{N_Δ}), Cor 7.15, Lemma 7.16, Cor 7.18 (class group of exponent 2)), and §9
+  (Thm 9.1 = preimages of binary thetas).
+- Cor 7.15: |d1 d2 Δ|^{j/2} G_{j+1,f}(Z_Δ(m1,h), z_U) = −(1/t) log|α|, α ∈ H_{d2}(√Δ), t = t'·m depending only on
+  d2, Δ; m ≤ [H_{d2Δ²} : H_{d2}]; t' = denominator of the preimage coefficients (Thm 9.1), built from 12, a bound B
+  for denominators of finitely many weight-1 weakly holomorphic forms for ρ_{N_Δ} (Lemma 9.2, Prop 9.4), and the
+  Howard–Madapusi integer A_0 (Cor 9.5; HM20 §"sufficient divisibility": the exponent killing the multipliers of
+  Borcherds products, finite by Borcherds' GKZ correction, reached in general through auxiliary lattices of rank
+  ≥ 6). So t is existential as written.
+- Field check: H_{−12}(√Δ) = Q(√−3, √Δ) has real subfield Q(√(3|Δ|)) = Q(√6), Q(√2), Q(√33), Q(√177) = the field of
+  W_z for all four series. The shape of Cor 7.15 matches the observed W_z.
+- Alfes–Ehlen (JNT 2013, arXiv:1108.3961, read §3): level-N generalized genus character needs Δ ≡ r² mod 4N, is
+  zero unless D/Δ ≡ □ mod 4N, and is invariant under all AL involutions; ψ_{Δ,r} intertwines only for Δ ≡ r² mod 4N.
+  Our d1 = D/Δ ≡ 21, 13, 12, 12 mod 24 are not squares (and Δ = −11, −59 ≡ 13 mod 24 are not either); our χ_Δ is odd
+  under W_2. So the level-6 twisted divisors vanish on our points: **the previous claim that the standard
+  construction carries over for Δ = −8, −24 was wrong** and is withdrawn in `rem:beyroute(c)`.
+- New `lem:alcancel` (scripts/a2_al_cancel.py): W_Q acts by the class p_Q, χ_Δ(p_2) = −1 = ε_2, χ_Δ(p_3) = +1 = ε_3 for
+  all four, so G^ε(τ_z,u_+) = χ_Δ(Q_z) Σ_Q χ_Δ(Q) G_2^{(6)}(τ_Q,u_+) (checked: ratio 4 to 1e-4).
+- Outcome: no level-6 twisted Thm 7.11 is available for our character; y = 0 for the four series stays open. What is
+  needed: a twisted theta lift for a genus character odd under W_2 (an intertwiner for Δ not a square mod 4N), plus an
+  explicit bound for the analogue of t.
