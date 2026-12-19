@@ -99,3 +99,18 @@ arXiv:1612.03351 (JEMS 2020), Theorem 4.5.
 - Possible route for κ̃: Li21's harmonic preimages are of the real-dihedral type, whose coefficients
   CL20 bounds explicitly; the other ingredient is the order of the multiplier system of the Borcherds
   products (Li21 Remark 4.12). Not checked.
+
+## Third pass (2026-12-19): the c_μ(f) denominator for z = −1/45 (`rem:cmubound`)
+
+Read: BLY §2.2–2.8 (V_a, K_ϱ, Hecke theta, deformed theta, Thm 2.7, Prop 2.8), §3.1 (V = V0 ⊕ V1,
+V0 = V00 ⊕ U_D), §4.1 (Prop 4.2, Lemmas 4.3, 4.4), and (2.35) (Z(W) uses both orientations; it is
+defined over F, and its Galois conjugate is Z(W_{α∨})). CL20 (2.1.1): L_{𝔞,M} = (M𝔞, Nm/(AM)),
+dual 𝔞𝔡⁻¹. ANS18 = Alfes-Neumann–Schwagenscheidt arXiv:1605.07054, Theorem 5.1 (Millson lift
+Fourier expansion: principal part (1/(2i√N d))(1/(4πid))^k t^c(F;−Nd²,h) q^{−Nd²}).
+
+For r = 1: r0 = 0, so 2^{2r0−r+1} = 1 and the Rankin–Cohen step is a product. Factors of den c_μ(f):
+vol(K_ϱ)⁻¹ ≤ 4 (twice); CL20 κ_L | 12·576³·φ(1152) = 2^28·3^9 for L = L_{O,576} (V1 part, after
+rescaling); [SL2(Z):Γ(1152)] = 2^22·3^5; matching-section coefficients ≤ 2^51·3^13. Product
+2^105·3^27 < 4·10^44. Not yet fixed: lcm over the finitely many d in the Millson principal part
+(BF04 Prop 4.7) and the archimedean normalizations (√2/4π, √D, √N). If these are < 10^40, y = 0
+follows from (Mot_z) for −1/45.
