@@ -1,0 +1,2 @@
+(a) L5 interpolation n<=30: True ; lambda-structure n<=12: True
+(b)-(d) checks 588 failures 0 (5 <= p <= 23 , m <= 4 )

@@ -1660,7 +1660,7 @@ For the first row, compare coefficients of $x^N$, $N=mp+k<p^2$, in (1). The term
 a triangular system; all $r_i(v)$ here have $i<p$. In degrees below $p$, $\Phi_{0j}=G_j$, and $\sum_jG_j[k](i+v)^j=\sum_jp^jF_j[k](i+v)^j\equiv r_k(p(i+v))\pmod{p^3}$. Assume the claim in degrees below $mp$. Then $\Phi_{0j}[N-ip]\equiv0$ for $i\le m-2$, the term $i=m-1$ is $p^2R_k\sum_jc_j(m-1+v)^jr_{m-1}(v)=p^2R_k(m+v)(2m+2v-1)r_{m-1}(v)$, and the term $i=m$ is $r_m(v)r_k(p(m+v))$ modulo $p^3$. By the congruence just proved the right side is $\equiv0$ for $m\ge2$ and $\equiv p^2R_k(1+v)(1+2v)$ for $m=1$; its coefficients of $v^0,v^1,v^2$ are the claim in degree $N$.
 \end{proof}
 
-The coefficient of $v^0$ in (L1$_v$) is (L1), proved for all nine triples (Corollary~\ref{cor:L1}). (L1$_v$), the deformed Jacobsthal congruence, the claim on $r_{mp-1}(pv)$ and the conclusion for every $k<p$ were checked for all nine triples at $5\le p<48$ ($p\nmid c$, (L0)) and $m\le4$: $1456$ of $1456$ (\texttt{scripts/rho\_deformed\_lucas.py}). Below, (L1$_v$) is proved for 6A and $(10,3,9)$, and its coefficients of $v^0$ and $v$ for L5 (Proposition~\ref{prop:L1v}). For $m\ge p$ the Taylor coefficients of $r_m(v)$ are no longer $p$-integral, so degrees $\ge p^2$ need a digit-by-digit version of the argument, as in Dwork's proof of integrality of the mirror map. Numerically ($\rho$) holds in every case computed (Observation~\ref{obs:dichotomy}, and Observation~\ref{obs:defectshape} modulo $p^4$).
+The coefficient of $v^0$ in (L1$_v$) is (L1), proved for all nine triples (Corollary~\ref{cor:L1}). (L1$_v$), the deformed Jacobsthal congruence, the claim on $r_{mp-1}(pv)$ and the conclusion for every $k<p$ were checked for all nine triples at $5\le p<48$ ($p\nmid c$, (L0)) and $m\le4$: $1456$ of $1456$ (\texttt{scripts/rho\_deformed\_lucas.py}). Below, (L1$_v$) is proved for 6A and $(10,3,9)$ (Proposition~\ref{prop:L1v}) and for L5 (Corollary~\ref{cor:L1vL5}). For $m\ge p$ the Taylor coefficients of $r_m(v)$ are no longer $p$-integral, so degrees $\ge p^2$ need a digit-by-digit version of the argument, as in Dwork's proof of integrality of the mirror map. Numerically ($\rho$) holds in every case computed (Observation~\ref{obs:dichotomy}, and Observation~\ref{obs:defectshape} modulo $p^4$).
 
 \subsubsection*{Proof of (L1$_v$) for 6A and $(10,3,9)$}
 The proof of (L1) in Proposition~\ref{prop:L1sym} splits a binomial sum by the base-$p$ digits of the summation index. We deform the binomial sums, with the summation index shifted by a multiple of $v$, so that the same digit argument runs with $v$ carried along. For an integer $n\ge0$ and $c\in\Z_{(p)}$ put
@@ -1710,7 +1710,7 @@ For $\lambda=1$, $F(N+i,k+v)=0$ exactly for $k>n+i$, since $1/\Gamma(1+n+i-k)^2=
 Let $p\ge5$ and $1\le m<p$.
 \begin{enumerate}
 \item For 6A and $(10,3,9)$, \textup{(L1$_v$)} holds.
-\item For L5, the coefficients of $v^0$ and $v$ in \textup{(L1$_v$)} hold, and the coefficient of $v^2$ holds if and only if $p^2\tilde s_{mp}\equiv\tilde s_m\pmod{p^3}$.
+\item For L5, the coefficients of $v^0$ and $v$ in \textup{(L1$_v$)} hold, and the coefficient of $v^2$ holds if and only if $p^2\tilde s_{mp}\equiv\tilde s_m\pmod{p^3}$. \textup{(}By Corollary~\ref{cor:L1vL5} both hold.\textup{)}
 \end{enumerate}
 Consequently, for 6A and $(10,3,9)$ and every $p\ge5$, the first row of $\Phi$ satisfies $(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(G_0,G_1,G_2)+p^2x^pR\,(1,3,2)\pmod{p^3}$ in all degrees below $p^2$; in particular \textup{($\rho$)} holds in degrees below $p^2$.
 \end{proposition}
@@ -1735,7 +1735,7 @@ Now substitute Lemma~\ref{lem:interp}. Its congruences are identities of the coe
 \begin{remark}\label{rem:L1vrest}
 (1) The coefficient of $v$ in (L1$_v$) reads $p\varrho'_{mp}\equiv\varrho'_m+(u_p-u_1)\bigl(2mu_{m-1}+m^2\varrho'_{m-1}\bigr)\pmod{p^3}$, with $\varrho'_n=\partial_v\varrho_n|_{v=0}$; this is the ``formal derivative'' of Malik and Straub \cite{MS23}, who use it for Gessel--Lucas congruences modulo $p^2$. By (1) of the proposition it is proved for 6A, $(10,3,9)$ and L5; it was checked for all nine triples ($p<40$, $m\le4$, $280$ of $280$).
 
-(2) For L5 the remaining congruence $p^2\tilde s_{mp}\equiv\tilde s_m\pmod{p^3}$ holds for $5\le p\le43$, $m\le3$ (\texttt{scripts/deformed\_lucas\_binomial.py}). For 6A the same congruence follows from the proposition, and also directly: the certificate of 6A at integer $n$ and $K=k+v$ shows that the coefficient of $v^2$ in $\sum_k\binom n{k+v}^3$ (Gamma binomials, $k\in\Z$) satisfies Zagier's recurrence from $n=1$ on; comparing $n=0,1$ gives $12\tilde s_n-3\zeta(2)u_n$, that is, $\tilde s_n=\frac18\sum_k\binom nk^3\bigl(H^{(2)}_k+H^{(2)}_{n-k}+3(H_k-H_{n-k})^2\bigr)$; Wolstenholme blocks then give $p^2\tilde s_{mp}\equiv\tilde s_m$. For L5 a harmonic formula of the same kind fits $n\le18$, but the Gamma-binomial sum behind it has terms with $k>n$ of order $v^2$, and we have not proved it.
+(2) For L5 the remaining congruence $p^2\tilde s_{mp}\equiv\tilde s_m\pmod{p^3}$ holds for $5\le p\le43$, $m\le3$ (\texttt{scripts/deformed\_lucas\_binomial.py}), and is proved in Corollary~\ref{cor:L1vL5} through a second interpolation (Lemma~\ref{lem:interpL5}). For 6A the same congruence follows from the proposition, and also directly: the certificate of 6A at integer $n$ and $K=k+v$ shows that the coefficient of $v^2$ in $\sum_k\binom n{k+v}^3$ (Gamma binomials, $k\in\Z$) satisfies Zagier's recurrence from $n=1$ on; comparing $n=0,1$ gives $12\tilde s_n-3\zeta(2)u_n$, that is, $\tilde s_n=\frac18\sum_k\binom nk^3\bigl(H^{(2)}_k+H^{(2)}_{n-k}+3(H_k-H_{n-k})^2\bigr)$; Wolstenholme blocks then give $p^2\tilde s_{mp}\equiv\tilde s_m$. For L5 a harmonic formula of the same kind fits $n\le18$, but the Gamma-binomial sum behind it has terms with $k>n$ of order $v^2$, and we have not proved it.
 
 (3) For L8 the sum $\sum_k\binom{n+v}{k+v}^\circ\frac{\Gamma_2(2k)}{\Gamma_1(k)^2}\binom{2n-2k}{n-k}$ interpolates $\varrho_n(v)$ modulo $v^2$, not modulo $v^3$, and its defect is not a multiple of $\tilde s$. The families with a geometric weight (Proposition~\ref{prop:L1red}) would need a deformed version of that reduction.
 
@@ -1858,7 +1858,7 @@ with $Q_p$ a polynomial supported in degrees $p,\dots,3p+\frac{p-1}2$ (the top d
 
 So, for the $61$ series of Theorem~\ref{thm:FrobC}, the $p^3$ term of $S_p$ is an explicit finite expression: Proposition~\ref{prop:passage} with $D_{00}=Q_p/a(x^p)$, where the coefficients of $Q_p$ in degrees below $2p$ are those of Proposition~\ref{prop:defectnext} (multiplied out by $a(x^p)$), and the remaining ones, in degrees $2p,\dots,3p+\frac{p-1}2$, are the next case of the crossing argument of Theorem~\ref{thm:alldigits}, at $n=2p$ instead of $n=p$.
 
-Proposition~\ref{prop:crossp4} carries out that crossing modulo $p^4$, in every degree below $4p$, and reduces it to three constants: the deformed Lucas values $r_{mp}(pv)$, $m=1,2,3$, modulo $(p^4,v^3)$. What is not done is the evaluation of these constants, and the identification of the resulting residue with the $L$-value, logarithm and dilogarithm terms of Conjecture~\ref{conj:B}.
+Proposition~\ref{prop:crossp4} carries out that crossing modulo $p^4$, in every degree below $4p$, and reduces it to three constants: the deformed Lucas values $r_{mp}(pv)$, $m=1,2,3$, modulo $(p^4,v^3)$. For 6A, $(10,3,9)$ and L5 these constants are evaluated in closed form below (Proposition~\ref{prop:L1v4}). What is not done is degrees $\ge p^2$, and the identification of the resulting residue with the $L$-value, logarithm and dilogarithm terms of Conjecture~\ref{conj:B}.
 
 \begin{proposition}[the crossings modulo $p^4$]\label{prop:crossp4}
 Let $p\ge5$, $p\nmid c$ and $1\le M<p$. Put $A_m(v)=r_{mp}(pv)$ and $B_m(v)=r_{mp-1}(pv)$, and assume that the coefficients of $v^0,v^1,v^2$ in $A_m$ are $p$-integral for $m\le M$; by Proposition~\ref{prop:rhored}(2) and Proposition~\ref{prop:L1v} this holds for 6A and $(10,3,9)$ for every $M<p$. For $N\ge0$ put $P_N(w)=\sum_{j=0}^2\Phi_{0j}[N]\,w^j$, and let $\varsigma_k(w)=w\,\psi_k(w)$ be as before Proposition~\ref{prop:defectnext}.
@@ -1893,9 +1893,116 @@ Shifting the recurrence by $mp$ gives exactly $r_{mp+k}(pv)=A_m(v)\,r_k(p(m+v))+
 \begin{remark}[the constants]\label{rem:crossp4}
 (1) Proposition~\ref{prop:crossp4} was checked against the exact Frobenius matrix for the nine triples at $p=7,11,13$ with $M=3$ (degrees below $4p$, all three entries of the first row), together with the recursion (1) for $B_m$ and the explicit formulas (3): $3208$ of $3208$ (\texttt{scripts/crossing\_p4.py}, \texttt{data/anomalous/outside/crossing\_p4.txt}). Skipped were the cases where some $A_m$ is not $p$-integral (the toy triple at $p=7,11$, and $(6,2,-16)$ at $p=11,13$), and part (3) where (L0) fails (the toy triple at $p=13$, $(6,2,-16)$ at $p=7$).
 
-(2) Modulo $p^3$ the constants are given by Proposition~\ref{prop:rhored}: $A_m\equiv r_m(v)+p^2\alpha_p(m+v)(2m+2v-1)r_{m-1}(v)$, and part (3) reduces to Proposition~\ref{prop:defect} and to ($\rho$). Modulo $p^4$ they carry new information. Numerically $\rho^{(1)}$ modulo $p^2$ is not a multiple of $(1+v)(1+2v)$, and $X_m=\varrho_{mp}(pv)-\varrho_m(v)-(m+v)^2(u_p-u_1)\varrho_{m-1}(v)$ is not $\equiv0\pmod{p^4}$ for $m=1,2,3$ (6A, $(10,3,9)$, L5, L8, $7\le p\le19$). So the next input is (L1$_v$) one order higher, with an explicit correction term, together with the deformed Jacobsthal congruence modulo $p^4$ (Glaisher's $B_{p-3}$ term). For 6A and $(10,3,9)$ the binomial interpolations of Lemma~\ref{lem:interp} are exact modulo $v^3$, so the digit argument of Proposition~\ref{prop:L1v} applies; it needs Lemma~\ref{lem:defjac} modulo $p^4$ and the factor $U$ to one more order.
+(2) Modulo $p^3$ the constants are given by Proposition~\ref{prop:rhored}: $A_m\equiv r_m(v)+p^2\alpha_p(m+v)(2m+2v-1)r_{m-1}(v)$, and part (3) reduces to Proposition~\ref{prop:defect} and to ($\rho$). Modulo $p^4$ they carry new information. Numerically $\rho^{(1)}$ modulo $p^2$ is not a multiple of $(1+v)(1+2v)$, and $X_m=\varrho_{mp}(pv)-\varrho_m(v)-(m+v)^2(u_p-u_1)\varrho_{m-1}(v)$ is not $\equiv0\pmod{p^4}$ for $m=1,2,3$ (6A, $(10,3,9)$, L5, L8, $7\le p\le19$). So the next input is (L1$_v$) one order higher, with an explicit correction term, together with the deformed Jacobsthal congruence modulo $p^4$ (Glaisher's $B_{p-3}$ term). Both are proved below for 6A, $(10,3,9)$ and L5 (Lemma~\ref{lem:defjac4}, Proposition~\ref{prop:L1v4}).
 
 (3) With these constants, Proposition~\ref{prop:passage} gives the $p^3$ term of $S_p$, for the series covered by Theorem~\ref{thm:FrobC}, as a finite expression in $A_1,A_2,A_3$ modulo $(p^4,v^3)$ and sums over $k<p$ of the data $F_j[k]$, $\psi_k$ against powers of $z$. Identifying that expression with the terms of Conjecture~\ref{conj:B} is the remaining step.
+\end{remark}
+
+\subsubsection*{The deformed Lucas values modulo $p^4$}
+We now compute the constants $A_m=r_{mp}(pv)$ of Proposition~\ref{prop:crossp4} modulo $(p^4,v^3)$ for 6A, $(10,3,9)$ and L5, for $1\le m<p$. Write $B=B_{p-3}$, which is $p$-integral for $p\ge5$, and for an integer $N\ge0$ and $x\in\Z_{(p)}[v]$ put
+\[
+S(N,x)=\sum_{b=0}^{N-1}(b+x)(b+x+1)=\tfrac13\bigl[(x+N-1)(x+N)(x+N+1)-(x-1)x(x+1)\bigr].
+\]
+We use four classical congruences, for $p\ge5$: $H_{p-1}\equiv-\frac13p^2B\pmod{p^3}$ and $H^{(2)}_{p-1}\equiv\frac23pB\pmod{p^2}$ (Glaisher; see \cite{SunZH}), $H^{(3)}_{p-1}\equiv0\pmod p$, $H^{(3)}_{(p-1)/2}\equiv-2B\pmod p$ \cite{Leh}, and $\sum_{1\le i<r\le p-1}\frac1{ir^2}\equiv B\pmod p$ \cite{Zhao08}. The last two give
+\[
+\sum_{r=1}^{p-1}\frac{(-1)^{r-1}}{r^3}=H^{(3)}_{p-1}-\tfrac14H^{(3)}_{(p-1)/2}\equiv\frac B2,\qquad\sum_{r=1}^{p-1}\frac{H_{r-1}}{r^2}\equiv B\pmod p.
+\]
+
+\begin{lemma}[deformed Jacobsthal modulo $p^4$]\label{lem:defjac4}
+Let $p\ge5$, $c\in\Z_{(p)}$ and $M\ge0$. In the notation of Lemma~\ref{lem:defjac},
+\[
+\Gamma_c(Mp;pv)=p^M\Gamma_c(M;v)E,\qquad E\equiv((p-1)!)^M\Bigl(1-\frac{p^3B}3S(M,cv)\Bigr)\pmod{p^4}.
+\]
+Consequently, if $\sum_ie_in_i=0$ and the right side has $p$-integral coefficients,
+\[
+\prod_i\Gamma_{c_i}(pn_i;pv)^{e_i}\equiv\prod_i\Gamma_{c_i}(n_i;v)^{e_i}\Bigl(1-\frac{p^3B}3\sum_ie_iS(n_i,c_iv)\Bigr)\pmod{p^4}.
+\]
+In particular $\beta_{mp}(pv)\equiv\beta_m(v)\bigl(1-\frac{p^3B}3[S(2m,2v)-2S(m,v)]\bigr)\pmod{p^4}$, with $\beta_n(v)=\Gamma_2(2n)/\Gamma_1(n)^2$ as in Proposition~\ref{prop:rhored}.
+\end{lemma}
+\begin{proof}
+With $x=cv$, $E=\prod_{b<M}\prod_{r=1}^{p-1}r\bigl(1+p(b+x)/r\bigr)$, so
+\[
+\log\frac E{((p-1)!)^M}=\sum_{b<M}\sum_{i\ge1}\frac{(-1)^{i-1}p^i(b+x)^i}iH^{(i)}_{p-1}.
+\]
+The term $i=1$ is $\equiv-\frac13p^3B(b+x)$, the term $i=2$ is $\equiv-\frac13p^3B(b+x)^2$, the term $i=3$ is $\equiv0$ because $H^{(3)}_{p-1}\equiv0\pmod p$, and $v_p(p^i/i)\ge4$ for $i\ge4$. So the logarithm is $\equiv-\frac13p^3BS(M,x)\pmod{p^4}$, and exponentiating changes nothing modulo $p^4$. In the product the powers of $p$ and of $(p-1)!$ cancel because $\sum e_in_i=0$.
+\end{proof}
+
+For the terms off the multiples of $p$ we need one more order of the factor $U$ in the proof of Proposition~\ref{prop:L1v}. Let $0\le j<m<p$, $1\le r\le p-1$ and $\lambda\in\Z_{(p)}$. By Lemma~\ref{lem:defjac} and $\prod_{t\le s}(Mp+t+pcv)\equiv s!\bigl(1+p(M+cv)H_s\bigr)\pmod{p^2}$,
+\[
+\binom{mp+pv}{jp+r+\lambda pv}^{\!\circ}=p\,(m+v)\binom{m-1+v}{j+\lambda v}^{\!\circ}U,\qquad U\equiv\frac{(-1)^{r-1}}r\Bigl(1-p(j+\lambda v)H_r-p\bigl(m-j+(1-\lambda)v\bigr)H_{r-1}\Bigr)\pmod{p^2},\tag{U}
+\]
+using $(p-1)!/(r!(p-r)!)=\binom{p-1}{r-1}/r\equiv(-1)^{r-1}(1-pH_{r-1})/r$ and $H_{p-r}\equiv H_{r-1}\pmod p$.
+
+\begin{lemma}[a second interpolation for L5]\label{lem:interpL5}
+For $\lambda\in\Z_{(p)}$ put
+\[
+L_\lambda(n,k)=\frac{\Gamma_1(n)\,\Gamma_{1+\lambda}(n+k)}{\Gamma_\lambda(k)^3\,\Gamma_{1-\lambda}(n-k)^2},\qquad T^{(\lambda)}_n(v)=\sum_{k=0}^nL_\lambda(n,k).
+\]
+For L5, modulo $v^3$ and for all $n\ge0$, $\varrho_n\equiv\frac15\bigl(9T^{(1/3)}_n-4T^{(0)}_n\bigr)$.
+\end{lemma}
+\begin{proof}
+$L_\lambda(n,k)$ is $F(N,K)/F(v,\lambda v)$ with $N=n+v$, $K=k+\lambda v$ and $F(N,K)=\Gamma(1+N)\Gamma(1+N+K)/(\Gamma(1+K)^3\Gamma(1+N-K)^2)$, so the L5 certificate of Lemma~\ref{lem:interp} holds for it. Sum it over $0\le k\le n+1$. The left side is the deformed recurrence applied to $T^{(\lambda)}$, plus the terms $F(N,n+1+\lambda v)$, $F(N-1,n+\lambda v)$, $F(N-1,n+1+\lambda v)$; the right side telescopes to $G(N,n+2+\lambda v)-G(N,\lambda v)$, $G=RF$. For $n\ge1$, $G(N,\lambda v)=O(v^3)$, since $R$ has the factor $K^3$ and its denominator $(K+N)(K-N-1)^2$ does not vanish at $v=0$. Each of the other four terms contains $1/\Gamma(1+N-K)^2$ at $N-K\in\Z_{<0}+(1-\lambda)v$, which is $(1-\lambda)^2v^2$ times a unit; the remaining factors, and $R$ at $K=n+2+\lambda v$, are finite at $v=0$ and their values there do not depend on $\lambda$. So for $n\ge1$ the deformed recurrence applied to $D^{(\lambda)}=T^{(\lambda)}-\varrho$ is $(1-\lambda)^2v^2b_n$ modulo $v^3$, with $b_n$ independent of $\lambda$. Since $9(1-\frac13)^2=4\cdot1^2$, the combination $D=\frac15(9D^{(1/3)}-4D^{(0)})$ satisfies the deformed recurrence modulo $v^3$ for $n\ge1$. Further $D_0=0$, and a direct computation gives $T^{(1/3)}_1\equiv3+5v+\frac23v^2$ and $T^{(0)}_1\equiv3+5v+4v^2$, so $\frac15(9T^{(1/3)}_1-4T^{(0)}_1)\equiv3+5v-2v^2\equiv\varrho_1$ and $D_1\equiv0$. Hence $D_n\equiv0$ for all $n$.
+\end{proof}
+
+\begin{proposition}[(L1$_v$) modulo $p^4$]\label{prop:L1v4}
+Let $p\ge5$, $1\le m<p$, and use the sums of Lemma~\ref{lem:interp} and Lemma~\ref{lem:interpL5}. Modulo $(p^4,v^3)$:
+\begin{enumerate}
+\item $(10,3,9)$, with $t(n,k)=\binom{n+v}{k+v}^{\circ\,2}\Gamma_2(2k)/\Gamma_1(k)^2$, so that $\varrho_n\equiv\sum_kt(n,k)$:
+\[
+\varrho_{mp}(pv)\equiv\sum_{j=0}^mt(m,j)\Bigl(1-\frac{p^3B}3\lambda_{m,j}\Bigr)+p^2(m+v)^2\sum_{j=0}^{m-1}t(m-1,j)\bigl(K_0+2(j+v)K_1-2(m-j)K_2\bigr),
+\]
+where $\lambda_{m,j}=2S(m,v)+S(2j,2v)-4S(j,v)-2S(m-j,0)$ and
+\[
+K_0=\sum_{r=1}^{p-1}\frac{\binom{2r}r}{r^2},\qquad K_1=p\sum_{r=1}^{p-1}\frac{\binom{2r}r}{r^2}\bigl(H_{2r}-2H_r\bigr),\qquad K_2=p\sum_{r=1}^{p-1}\frac{\binom{2r}r}{r^2}H_{r-1}.
+\]
+\item 6A, with $C_\lambda(n,k)=\binom{n+v}{k+\lambda v}^{\circ}$ and $\mu_\lambda(m,j)=S(m,v)-S(j,\lambda v)-S(m-j,(1-\lambda)v)$:
+\[
+\varrho_{mp}(pv)\equiv\varrho_m(v)+\frac{p^3B}2(m+v)^3\varrho_{m-1}(v)-\frac{p^3B}3\sum_{j=0}^m\bigl(4C_{1/2}(m,j)^3\mu_{1/2}(m,j)-C_0(m,j)^3\mu_0(m,j)\bigr).
+\]
+\item L5, with $L_\lambda(n,k)$ the summand of Lemma~\ref{lem:interpL5} and
+$\nu_\lambda(m,j)=S(m,v)+S(m+j,(1+\lambda)v)-3S(j,\lambda v)-2S(m-j,(1-\lambda)v)$:
+\[
+\varrho_{mp}(pv)\equiv\sum_{\lambda\in\{\frac13,0\}}w_\lambda\Bigl[\sum_{j=0}^mL_\lambda(m,j)\Bigl(1-\frac{p^3B}3\nu_\lambda(m,j)\Bigr)+p^3B\bigl(\tfrac23-m-v\bigr)(m+v)\sum_{j=0}^{m-1}\bigl(m+j+(1+\lambda)v\bigr)L_\lambda(m-1,j)\Bigr],
+\]
+with $w_{1/3}=\frac95$, $w_0=-\frac45$.
+\end{enumerate}
+With Lemma~\ref{lem:defjac4}, $A_m=\beta_{mp}(pv)\varrho_{mp}(pv)$ is then explicit modulo $(p^4,v^3)$. For 6A and L5 the only constant is $B_{p-3}$; for $(10,3,9)$ the constants are $B_{p-3}$, $K_0$, $K_1$, $K_2$, and $p^2K_0\equiv u_p-u_1\pmod{p^3}$.
+\end{proposition}
+\begin{proof}
+In each case split the sum over $k$ at $pv$, $mp$ by $k=jp+r$, as in the proof of Proposition~\ref{prop:L1v}; the congruences of the interpolation lemmas are identities of the coefficients of $v^0,v^1,v^2$ and survive $v\mapsto pv$.
+
+\emph{Terms with $r=0$.} Every summand is a balanced quotient of $\Gamma_c(pn;pv)$'s, so Lemma~\ref{lem:defjac4} gives the summand at $(m,j)$ times $1-\frac13p^3B\sum e_iS(n_i,c_iv)$. For $(10,3,9)$ the arguments are $\Gamma_1(m)^2\Gamma_2(2j)/(\Gamma_1(j)^4\Gamma_0(m-j)^2)$, which gives $\lambda_{m,j}$; for 6A the cube of $C_\lambda$ gives $3\mu_\lambda$; for L5, $\Gamma_1(m)\Gamma_{1+\lambda}(m+j)/(\Gamma_\lambda(j)^3\Gamma_{1-\lambda}(m-j)^2)$ gives $\nu_\lambda$.
+
+\emph{Terms with $r\ne0$, 6A.} By (U) the cube is $p^3(m+v)^3C_\lambda(m-1,j)^3(-1)^{r-1}r^{-3}$ modulo $p^4$. Summing over $r$ gives $\frac12p^3B(m+v)^3T^{(\lambda)}_{m-1}(v)$, and $\frac13(4T^{(1/2)}-T^{(0)})\equiv\varrho$ (Lemma~\ref{lem:interp}).
+
+\emph{Terms with $r\ne0$, $(10,3,9)$.} By (U) with $\lambda=1$ the square is $p^2(m+v)^2C_1(m-1,j)^2r^{-2}\bigl(1-2p(j+v)H_r-2p(m-j)H_{r-1}\bigr)$ modulo $p^4$. By Lemma~\ref{lem:defjac} and the expansion used for (U),
+\[
+\frac{\Gamma_2(2jp+2r;pv)}{\Gamma_1(jp+r;pv)^2}\equiv\frac{\Gamma_2(2j)}{\Gamma_1(j)^2}\binom{2r}r\Bigl(1+p(2j+2v)H_{2r}-2p(j+v)H_r\Bigr)\pmod{p^2},
+\]
+where for $2r>p$ the harmonic number $H_{2r}$ includes the term $1/p$; then $\binom{2r}r\equiv0\pmod p$ and the formula still holds, because $\Gamma_2(2jp+2r;pv)$ contains the factor $p(2j+1+2v)$ in place of $p$. Multiplying and summing over $r$ gives $p^2(m+v)^2t(m-1,j)\bigl(K_0+2(j+v)K_1-2(m-j)K_2\bigr)$.
+
+\emph{Terms with $r\ne0$, L5.} By (U) the square is $p^2(m+v)^2C_\lambda(m-1,j)^2r^{-2}\bigl(1-2p(j+\lambda v)H_r-2p(m-j+(1-\lambda)v)H_{r-1}\bigr)$, and as above
+\[
+\frac{\Gamma_{1+\lambda}((m+j)p+r;pv)}{\Gamma_\lambda(jp+r;pv)\Gamma_1(mp;pv)}\equiv\frac{\Gamma_{1+\lambda}(m+j)}{\Gamma_\lambda(j)\Gamma_1(m)}\bigl(1+p(m+v)H_r\bigr)\pmod{p^2}.
+\]
+With $H_r=H_{r-1}+1/r$ the product of the $r$-dependent factors is $r^{-2}\bigl(1+p(m+v-2j-2\lambda v)/r-p(m+v)H_{r-1}\bigr)$, and $\sum_rr^{-2}\equiv\frac23pB\pmod{p^2}$, $\sum_rr^{-3}\equiv0$, $\sum_rH_{r-1}r^{-2}\equiv B\pmod p$. The sum over $r$ is $\equiv pB(\frac23-m-v)\pmod{p^2}$, and $(m+v)^2C_\lambda(m-1,j)^2\Gamma_{1+\lambda}(m+j)/(\Gamma_\lambda(j)\Gamma_1(m))=(m+v)(m+j+(1+\lambda)v)L_\lambda(m-1,j)$.
+
+Finally $p^2K_0\equiv u_p-u_1\pmod{p^3}$ is the proof of Proposition~\ref{prop:L1sym}, and all terms are $p$-integral because $m<p$.
+\end{proof}
+
+\begin{corollary}\label{cor:L1vL5}
+For L5, \textup{(L1$_v$)} holds in full for $p\ge5$, $1\le m<p$; so does $p^2\tilde s_{mp}\equiv\tilde s_m\pmod{p^3}$, and \textup{($\rho$)} holds in degrees below $p^2$.
+\end{corollary}
+\begin{proof}
+Modulo $p^3$, Proposition~\ref{prop:L1v4}(3) reads $\varrho_{mp}(pv)\equiv\varrho_m(v)$, and $u_p\equiv u_1\pmod{p^3}$ for L5; this is (L1$_v$). (Directly: the terms with $r\ne0$ are $p^2$ times $\sum_rr^{-2}\equiv0\pmod p$.) The congruence for $\tilde s$ is then Proposition~\ref{prop:L1v}(2), and ($\rho$) follows as there.
+\end{proof}
+
+\begin{remark}\label{rem:L1v4}
+(1) The interpolations behind Lemma~\ref{lem:interpL5} have more structure: numerically $T^{(\lambda)}_n-\varrho_n\equiv v^2\bigl(\lambda(3\lambda-1)\tilde s_n+(1-\lambda)^2g_n\bigr)$ with $g_n$ independent of $\lambda$ ($\lambda=0,\frac13,\frac12,1,2,-1$, $n\le12$); $\lambda=1$ is Lemma~\ref{lem:interp}(3).
+
+(2) \texttt{scripts/deformed\_lucas\_p4.py} checks Lemma~\ref{lem:interpL5} exactly for $n\le30$, the structure in (1), Lemma~\ref{lem:defjac4} for $\beta$, the three formulas of Proposition~\ref{prop:L1v4}, and $A_m=\beta_{mp}(pv)\varrho_{mp}(pv)$ against $r_{mp}(pv)$ from the recurrence, for $5\le p\le23$ ($p\nmid c$) and $m\le4$: $588$ of $588$ (\texttt{data/anomalous/outside/deformed\_lucas\_p4.txt}).
+
+(3) With Proposition~\ref{prop:crossp4}, the first row of $\Phi$ modulo $p^4$ in degrees below $4p$ is now given in closed form for 6A, $(10,3,9)$ and L5. What remains for the $p^3$ term is degrees $\ge p^2$ (where the Taylor coefficients of $r_m(v)$, $m\ge p$, are no longer $p$-integral, so the digit argument must be run one digit at a time, as in Dwork's integrality proofs), and the identification with the terms of Conjecture~\ref{conj:B} (Remark~\ref{rem:crossp4}(3)).
 \end{remark}
 
 \emph{Literature.} We looked for a different route. We found no published supercongruence modulo $p^4$ with an $L$-value term for a non-hypergeometric (Apéry-like) sum. Babei, Roy, Swisher, Tobin and Tu reach $p^2$, and $p^3$ in special cases; Beukers' modular approach \cite{Beu} reaches $p^3$; Vlasenko's lectures on Dwork crystals treat the Frobenius structure but stop before $p^3$; recent work of Sun and of Sun and Zhou on such series states conjectures and real identities only. $q$-analogues with creative microscoping and WZ pairs are known for hypergeometric sums, where the main paper's term $c\,p^3L(3-p,\chi)$ already comes from the Frobenius structure; we know of no WZ pair for a C-family sum. So the Frobenius-matrix route of Proposition~\ref{prop:passage} is the closest available tool.
@@ -4450,7 +4557,7 @@ There is no unit exponent to fix, unlike for the five quadratic series of $(10,3
 
 \emph{What is now proved.} In degrees below $2p$ both inputs are proved modulo $p^4$: Proposition~\ref{prop:defectnext} gives the C-family defect to the next order, and Proposition~\ref{prop:gooddefect} gives the defect of a good family ($d=0$), which starts at $p^3$ and is carried by the rational companion $\tilde s_k$ (Remark~\ref{rem:dichotomy}). Observation~\ref{obs:goodsideall} supplies the good-side $p^3$ term numerically at all $25$ points, as two $L$-values, and Observation~\ref{obs:companionL} shows that the companion sum at the Apéry point is a twisted partner of it, with an explicit ratio. The finite dilogarithms should then come from syntomic regulators of Bloch-group elements (Lemma~\ref{lem:dilog}).
 
-\emph{What stays open.} (i) The defect in degrees $\ge2p$ modulo $p^4$. The degrees below $2p$ do not carry the $p^3$ term: for $Z_p=\sum_{k<p}(A+B(p+k))\,[x^{p+k}](\Phi_{00}-G_0)\,z^{p+k}$ one has $S_p+Z_p\equiv A\chi_D(p)p\pmod{p^3}$ at every prime, but $E_p=(S_p+Z_p-A\chi_D(p)p)/p^3$ satisfies no law of the shape of Conjecture~\ref{conj:B}: for 6A at $-1/400$ the $160$ features that fit $S_p$ at $304$ of $304$ held-out primes fit $E_p$ at $0$ of $184$ (\texttt{scripts/defect\_below\_2p\_p4.py}, \texttt{data/anomalous/outside/fit\_p3\_defect\_below\_2p\_7.json}). (ii) The passage from $\Phi$ to $S_p$ is now Proposition~\ref{prop:passage}, modulo $p^4$, with its inputs (Frob$_C$) and (CM$_z$) proved for $61$ series (Theorem~\ref{thm:FrobC}); with Observation~\ref{obs:defectshape} it makes the $p^3$ term an explicit finite residue. Proposition~\ref{prop:crossp4} gives $Q_p$ in degrees $2p,\dots,3p+\frac{p-1}2$ modulo $p^4$ in terms of the deformed Lucas values $r_{mp}(pv)$, $m\le3$, modulo $(p^4,v^3)$; what remains is to evaluate these and the identification of that residue with the terms of Conjecture~\ref{conj:B}, which in the main paper is where the Eisenstein normalization enters. (iii) A proof of Observations~\ref{obs:goodsideall} and~\ref{obs:companionL}, that is, of the good family's Frobenius structure modulo $p^4$ at $w_0$; Proposition~\ref{prop:gooddefect} reduces its low-degree part to the companion sum, but the $p^3$ coefficient of $T_p$ is not the combination of $C_p$ and the $F_3$-sum that the proposition suggests. Two direct routes to the defect do not work as they stand. By Corollary~\ref{cor:ballot}, $S_p=\sum_{k<p}a_kE_p(k)$ with $E_p(k)=\sum_{n=k}^{p-1}(A+Bn)(\mp1)^{n-k}\frac{2k+1}{n+k+1}\binom{2n}{n-k}z^n$, while the good-side truncation is $\sum_{k<p}a_k\frac A\alpha(\alpha+\beta k)w_0^k$; but $E_p(k)-\frac A\alpha(\alpha+\beta k)w_0^k$ is a $p$-adic unit for almost every $k$ (6A at $-1/400$, $p=43,53$; \texttt{scripts/defect\_termwise.py}), so the defect is not small term by term and only cancels in the sum. And the closed form of Observation~\ref{obs:closed}(2), with the second solution $s_k$ and $u_{p-1}$ lifted to $\Z/p^2$ through the same recurrence, gives $S_p$ modulo $p^3$ and not modulo $p^4$ (6A at $-1/400$, all $16$ primes $13\le p<80$ but one; \texttt{scripts/second\_solution\_lift.py}). This stays true when the lift is compared with the good side instead of with $A\chi_D(p)p$: $S_p-\frac A\alpha T_p$ minus the lifted $p^2$ term has valuation exactly $3$ for 6A at $-1/400$ and $1/96$ and for $(10,3,9)$ at $1/100$, at all split primes below $200$ but three (\texttt{scripts/second\_solution\_lift\_goodside.py}). So the $p^3$ term is not a higher-order shadow of that formula.
+\emph{What stays open.} (i) The defect in degrees $\ge2p$ modulo $p^4$. The degrees below $2p$ do not carry the $p^3$ term: for $Z_p=\sum_{k<p}(A+B(p+k))\,[x^{p+k}](\Phi_{00}-G_0)\,z^{p+k}$ one has $S_p+Z_p\equiv A\chi_D(p)p\pmod{p^3}$ at every prime, but $E_p=(S_p+Z_p-A\chi_D(p)p)/p^3$ satisfies no law of the shape of Conjecture~\ref{conj:B}: for 6A at $-1/400$ the $160$ features that fit $S_p$ at $304$ of $304$ held-out primes fit $E_p$ at $0$ of $184$ (\texttt{scripts/defect\_below\_2p\_p4.py}, \texttt{data/anomalous/outside/fit\_p3\_defect\_below\_2p\_7.json}). (ii) The passage from $\Phi$ to $S_p$ is now Proposition~\ref{prop:passage}, modulo $p^4$, with its inputs (Frob$_C$) and (CM$_z$) proved for $61$ series (Theorem~\ref{thm:FrobC}); with Observation~\ref{obs:defectshape} it makes the $p^3$ term an explicit finite residue. Proposition~\ref{prop:crossp4} gives $Q_p$ in degrees $2p,\dots,3p+\frac{p-1}2$ modulo $p^4$ in terms of the deformed Lucas values $r_{mp}(pv)$, $m\le3$, modulo $(p^4,v^3)$, and Proposition~\ref{prop:L1v4} evaluates these for 6A, $(10,3,9)$ and L5 (only $B_{p-3}$ enters for 6A and L5; for $(10,3,9)$ also three binomial-harmonic sums $K_0,K_1,K_2$); what remains is degrees $\ge p^2$ and the identification of that residue with the terms of Conjecture~\ref{conj:B}, which in the main paper is where the Eisenstein normalization enters. (iii) A proof of Observations~\ref{obs:goodsideall} and~\ref{obs:companionL}, that is, of the good family's Frobenius structure modulo $p^4$ at $w_0$; Proposition~\ref{prop:gooddefect} reduces its low-degree part to the companion sum, but the $p^3$ coefficient of $T_p$ is not the combination of $C_p$ and the $F_3$-sum that the proposition suggests. Two direct routes to the defect do not work as they stand. By Corollary~\ref{cor:ballot}, $S_p=\sum_{k<p}a_kE_p(k)$ with $E_p(k)=\sum_{n=k}^{p-1}(A+Bn)(\mp1)^{n-k}\frac{2k+1}{n+k+1}\binom{2n}{n-k}z^n$, while the good-side truncation is $\sum_{k<p}a_k\frac A\alpha(\alpha+\beta k)w_0^k$; but $E_p(k)-\frac A\alpha(\alpha+\beta k)w_0^k$ is a $p$-adic unit for almost every $k$ (6A at $-1/400$, $p=43,53$; \texttt{scripts/defect\_termwise.py}), so the defect is not small term by term and only cancels in the sum. And the closed form of Observation~\ref{obs:closed}(2), with the second solution $s_k$ and $u_{p-1}$ lifted to $\Z/p^2$ through the same recurrence, gives $S_p$ modulo $p^3$ and not modulo $p^4$ (6A at $-1/400$, all $16$ primes $13\le p<80$ but one; \texttt{scripts/second\_solution\_lift.py}). This stays true when the lift is compared with the good side instead of with $A\chi_D(p)p$: $S_p-\frac A\alpha T_p$ minus the lifted $p^2$ term has valuation exactly $3$ for 6A at $-1/400$ and $1/96$ and for $(10,3,9)$ at $1/100$, at all split primes below $200$ but three (\texttt{scripts/second\_solution\_lift\_goodside.py}). So the $p^3$ term is not a higher-order shadow of that formula.
 \item The four series that lacked a $p^4$ fit now have one (Observation~\ref{obs:gauss}): $S$ must be the primes of $2\,\mathrm{den}(z)$ and, in real $k$, the dilogarithms must run over all solutions of the $S$-unit equation, including those built from the large fundamental unit. What follows records the attempts made before that. Three of them share their Apéry point with another series (Observation~\ref{obs:fourpoints}); fits with the $S$-units and dilogarithms of these extra quadratic fields, larger $S$, twisted first-order terms and further $L$-values all fail, and so do fits for Leg54 that add the dilogarithms of $(1\pm\sqrt Q)/2$, $1-\sqrt Q$ and $\sqrt Q$ coming from the multiplier of Proposition~\ref{prop:legpull}(1), together with $L(3-p,\chi_{-3})$ and the $S$-units of $\Q(\sqrt{-3})$. At both shared Apéry points (of 6A at $-1/2704$ and at $-1/1123600$), and for Leg54 at the rational point $-1/300^3$ of $G_3$, the good-side truncation has an exact-looking $p^4$ law with a single $L$-combination (Observation~\ref{obs:aperyp4}); what is missing is the truncation defect $\Delta_p$ modulo $p^4$. The same good-side law holds at all $25$ series of 6A and $(10,3,9)$ (Observation~\ref{obs:goodsideall}).
 \end{itemize}
 
@@ -4477,6 +4584,7 @@ All scripts are in \texttt{scripts/} and all data in \texttt{data/anomalous}. Ex
 \bibitem{SunFr} Z.-W.~Sun, Congruences for Franel numbers, \emph{Adv. in Appl. Math.} \textbf{51} (2013), 524--535; arXiv:1112.1034.
 \bibitem{ZhangY} Y.~Zhang, Three supercongruences for Ap\'ery numbers or Franel numbers, arXiv:2103.05830.
 \bibitem{Leh} E.~Lehmer, On congruences involving Bernoulli numbers and the quotients of Fermat and Wilson, \emph{Ann. of Math. (2)} \textbf{39} (1938), 350--360.
+\bibitem{Zhao08} J.~Zhao, Wolstenholme type theorem for multiple harmonic sums, \emph{Int. J. Number Theory} \textbf{4} (2008), 73--106.
 \bibitem{SunZH} Z.-H.~Sun, Congruences concerning Bernoulli numbers and Bernoulli polynomials, \emph{Discrete Appl. Math.} \textbf{105} (2000), 193--223.
 \bibitem{OnoWeb} K.~Ono, \emph{The Web of Modularity: Arithmetic of the Coefficients of Modular Forms and $q$-series}, CBMS Regional Conference Series in Mathematics~102, Amer. Math. Soc., 2004.
 \bibitem{OSS} R.~Osburn, B.~Sahu and A.~Straub, Supercongruences for sporadic sequences, \emph{Proc. Edinb. Math. Soc.} (2016); arXiv:1312.2195.
