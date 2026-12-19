@@ -1114,3 +1114,9 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Pitfall worth knowing: PARI's period basis is fixed only up to units; normalize by the hypergeometric periods (orientB in the script),
   otherwise signs flip between CM points (and a factor 1/2 appears at the j=0 point 1/300).
 - Script scripts/leg54_hesse_cm.gp (exact; ~25 min, degree-23 case dominates), data/anomalous/outside/leg54_hesse_cm.txt.
+
+### L8 companion thread, round 14 (2026-12-19/20): T1 law, restart
+- T1 law still unproved. New: prop:L8archint (proved) reduces obs:L8arch to int_0^1 (3-v)(3+v)^(-3/2) K(v) dv = log 2 (numerical; companion integral with K' = pi/3).
+- obs:L8archV: for all 10 L8 series, the archimedean companion C(z) = r_z (cBz/sqrtP) V(z) with r_z rational, so obs:L8arch is the z=1/64 case of obs:arch (archimedean Conj A, W=1/2).
+- rem:L8T1proof (c) corrected: BFK needs class number one; Q(sqrt-6) has h=2; Katz76 only split p.
+- Finite analogue (sum over t<p of the alternating Gamma form) gives no clean split mod p^2 (not written up).
