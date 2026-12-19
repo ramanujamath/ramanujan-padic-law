@@ -1,0 +1,2 @@
+(1) exact identities n <= 12: True
+(2) at all 58 primes 11 <= p < 300; failures: []
