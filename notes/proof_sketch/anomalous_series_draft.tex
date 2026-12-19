@@ -3489,6 +3489,51 @@ In \cite{BLY}, $\kappa$ is produced in Proposition~4.7. The Fourier coefficients
 for $z=-\frac1{45},\frac1{900},\frac1{10404},-\frac1{396},-\frac1{1123596}$ ($D_z=-15,-168,-312,-132,-708$). Bounding $\kappa$ therefore means solving the matching equation explicitly at these primes: find a $(G\cdot T^\Delta)(\Z_p)$-invariant Schwartz function $\varphi_p$ on the six-dimensional space $V_p$ whose section $F_{\varphi_p,\varrho_p}$ is the prescribed multiple of $\lambda_{\alpha,v}(\phi_v)$, with $\phi_v$ the local component at $p$ of our lattice coset data. Both sides are right invariant under a congruence subgroup of $\mathrm{SL}_2(F_p)$, so this is a finite linear system over $\Q(\zeta_{p^\infty})$, and the denominators of a solution bound $c$. We have not carried this out, so no bound is claimed. Nothing in the argument suggests that $\kappa$ is large: the target sections are products of $1-p^{-2}$, local $L$-values and Weil-representation values.
 \end{remark}
 
+\begin{proposition}[local matching sections at the primes of $D_z$]\label{prop:kappaDz}
+\emph{This proposition rests on our reading of \cite{BLY}, which we could consult only in paraphrase: their local integral (3.38), the normalizations of their Theorem~3.10 (self-dual measure on $F_p$, $\mathrm{vol}\,H_1(\Z_p)=1$, $D_E$ the absolute discriminant of $E$, $\psi_v=\psi_p\circ\mathrm{tr}$), and their coordinates on $V$.} Let $z$ be one of the five quadratic series, $F=\Q(\sqrt{3|D_z|})$, $E=F(\sqrt{-3})$, and let $p\nmid6$ be the prime dividing $D_z$:
+\[
+\begin{array}{c|ccccc}
+z & -\frac1{45} & \frac1{900} & \frac1{10404} & -\frac1{396} & -\frac1{1123596}\\ \hline
+p & 5 & 7 & 13 & 11 & 59\\
+F & \Q(\sqrt5) & \Q(\sqrt{14}) & \Q(\sqrt{26}) & \Q(\sqrt{11}) & \Q(\sqrt{59})\\
+E/F \text{ at } p & \text{inert} & \text{split} & \text{split} & \text{inert} & \text{inert}
+\end{array}
+\]
+Write $V_p=\{(a,b,\nu,\mu)\}$ with $a,b\in\Q_p$, $\nu,\mu\in F_p$ and $Q=ab-\nu\nu'+\mu\mu'$, and put
+\[
+\mathcal V_p=\{(a,b,\nu,\mu):\ a,b\in\Z_p,\ \nu,\mu\in\mathfrak d_F^{-1}\otimes\Z_p,\ \nu-\mu\in\mathcal O_F\otimes\Z_p\}.
+\]
+Then $\varphi_p:=2\,\mathrm{Char}(\mathcal V_p)$ is a local matching section at $p$ in the sense of \cite[Theorem~3.10]{BLY}, for $\phi_v=\mathrm{Char}(L_p)$. Its partial Fourier transform $\mathcal F_1(\varphi_p)$ takes only the values $0$ and $2$, and the kernel of $\varrho_p$ has index $1$ or $2$ in $H_1(\Z_p)$. So the primes of $D_z$ contribute at most a power of $2$ to $\kappa$.
+\end{proposition}
+
+\begin{proof}
+(a) \emph{The integral.} As we read (3.38), with $V^+=\{(x,0,\lambda,\lambda)\}$ the maximal isotropic subspace,
+\[
+F_{\varphi,\varrho_p}(g)=\int_{H_1(\Q_p)}\varrho_p(h)\int_{\Q_p\times F_p}\varphi\big((g,h)^{-1}(x,0,\lambda,\lambda)\big)\,dx\,d\lambda\,dh ,
+\]
+where $g\in\mathrm{SL}_2(F_p)$ acts on $\Lambda=\left(\begin{smallmatrix}a&\nu\\ \nu'&b\end{smallmatrix}\right)$ by $\Lambda\mapsto g\Lambda g'^{t}$ and $h\in H_1=F^1$ acts on $\mu$ by multiplication. This reading reproduces \cite[Lemma~3.2]{BLY} at the unramified primes: for $p$ inert in $F$ it gives $1$, which is $(1-p^{-2})L(1,\chi_v)$ because $\chi_v$ is then trivial; for $p$ split, with $\eta=\chi_{v_1}(p)=\chi_{v_2}(p)$, the $\lambda$-volume at $h=(t,t^{-1})$ is $p^{-|\mathrm{ord}\,t|}$, and $\sum_k\eta^kp^{-|k|}=\frac{1+\eta/p}{1-\eta/p}=(1-p^{-2})L(1,\chi_{v_1})L(1,\chi_{v_2})$.
+
+(b) \emph{Invariance.} $\mathcal V_p$ is even unimodular: its $(\nu,\mu)$-part is the diagonal, a maximal isotropic subgroup of $(\mathfrak d^{-1}/\mathcal O)^2$ with the form $-\nu\nu'\oplus\mu\mu'$. So $\mathrm{Char}(\mathcal V_p)$ is fixed by the Weil representation of $\mathrm{SL}_2(\Z_p)$. It is stable under $n(\beta)$ ($\beta\in\mathcal O_F$), under $m(\alpha)$ ($\alpha\in\mathcal O_F^\times$, using $\alpha'/\alpha\in1+\mathfrak p$) and under $w$ (using $\nu+\nu'\in\mathcal O$ for $\nu\in\mathfrak d^{-1}$), hence under $\mathrm{SL}_2(\mathcal O_{F_p})$, so $F_{\varphi_p,\varrho_p}$ is right $\mathrm{SL}_2(\mathcal O_{F_p})$-invariant.
+
+(c) \emph{The character.} $\chi=\varrho\circ(a\mapsto a/a')$ is $\chi_{E/F}$, unramified at the prime $\mathfrak p=(\sqrt m)$ above $p$. Every $h\in F_p^1$ is $\equiv\pm1\bmod\mathfrak p$, so $F_p^1=K\sqcup(-K)$ with $K=F^1\cap(1+\mathfrak p)$; $\varrho_p$ is trivial on $K$, and $\varrho_p(-1)=\chi_v(\sqrt m)$ is $+1$ or $-1$ as $E/F$ splits or is inert at $\mathfrak p$. $K$ is the stabilizer of $\mathcal V_p$, and $-\mathcal V_p=\{\nu+\mu\in\mathcal O\}$.
+
+(d) \emph{The value at $1$.} On $V^+$ the conditions are $x\in\Z_p$, $\lambda\in\mathfrak d^{-1}$ for $\mathcal V_p$ and $x\in\Z_p$, $\lambda\in\mathcal O$ for $-\mathcal V_p$. With $\mathrm{vol}(\mathcal O_{F_p})=|D|_p^{1/2}=p^{-1/2}$,
+\[
+F_{\mathrm{Char}\,\mathcal V_p,\varrho_p}(1)=\tfrac12\big(p^{1/2}+\varrho_p(-1)\,p^{-1/2}\big)=\frac{p+\varrho_p(-1)}{2\sqrt p}.
+\]
+
+(e) \emph{The target.} The ring $\mathcal O_{K_1}\otimes\mathcal O_{K_2}$ ($K_1=\Q(\sqrt{D_z})$, $K_2=\Q(\sqrt{-3})$) acts on $L$ through the two CM points and is maximal at $p$, so $L_p$ is a free $\mathcal O_{E,p}$-module of rank one, self-dual for $\psi_F=\psi\circ\mathrm{tr}$. Hence $\phi_v=\mathrm{Char}(L_p)$ is fixed by $n(\mathcal O_F)$ and $m(\mathcal O_F^\times)$ and is an eigenvector of $w$; since $\mathrm{SL}_2(\mathcal O_{F_p})$ has no nontrivial characters ($p\ge5$), $\lambda_{\alpha,v}(\phi_v)$ is the spherical section with value $\phi_v(0)=1$ at $1$. Since $\mathrm{ord}_p D=1$ and $\mathrm{ord}_pD_E=2$, the right side of \cite[(3.52)]{BLY} at $1$ is
+\[
+(1-p^{-2})\,p^{1/2}\,(1-\varrho_p(-1)/p)^{-1}=\frac{p+\varrho_p(-1)}{\sqrt p}.
+\]
+Both sides are spherical in the unramified $I_p(\chi_p)$, so $F_{\varphi_p,\varrho_p}$ equals it for $\varphi_p=2\,\mathrm{Char}(\mathcal V_p)$. The values of $\mathcal F_1(\varphi_p)$ are $2$ times characteristic functions, and the index of $\ker\varrho_p$ is $[F^1:K]=2$ or $1$.
+\end{proof}
+
+\emph{Check} (\texttt{scripts/a2\_kappa\_local\_Dz.py}). A brute-force evaluation of the integral in (a), counting lattice points on a grid, gives $F(1)/\sqrt p=\frac25$ at $p=5$ in $\Q(\sqrt5)$ and $\frac47$ at $p=7$ in $\Q(\sqrt{14})$, ratio $2$ to the target in both cases, and the same value at $n(1+\sqrt5)$, $\bar n(2-\sqrt5)$, $w$, $m(2+\sqrt5)$ and a random element of $\mathrm{SL}_2(\mathcal O_{F_5})$.
+
+So, under our reading of \cite{BLY}, the primes of $D_z$ are settled and only $p=2$ and $p=3$ remain for $\kappa$. These are different in kind: at $3$ the ring $\mathcal O_{K_1}\otimes\mathcal O_{K_2}$ is not maximal (both discriminants are divisible by $3$) and $E/F$ is ramified, and at $2$ and $3$ the level-$6$ lattice is not maximal, so $\phi_v=\mathrm{Char}(L_p+\mu)$ runs over the cosets of $L'/L$ and the target sections are not spherical. There the matching is a finite linear system that we have not solved.
+
+
 \begin{proposition}[the unit exponent from algebraicity, without factorization]\label{prop:A2prime}
 Let $z$ be one of the five quadratic series of $(10,3,9)$, with $k=\Q(\sqrt m)$ and fundamental unit $\mathfrak u_m>1$. Assume (Mot$_z$), so that Proposition~\ref{prop:unitexp}(c) gives $X_\infty(z)=r_zb_\infty(W_z)+y\,b_\infty(\mathfrak u_m)$ with $y\in\Q$. Assume moreover
 \begin{itemize}
@@ -3501,7 +3546,7 @@ Then $\mathrm{den}(y)$ divides $2K\,\mathrm{den}(\varrho)\,\mathrm{den}(r_z)\cdo
 Multiply the identity by $\sqrt m$ and use $\sqrt m\,b_\infty(\beta)=\frac12\log|\beta/\beta'|$ and $\sqrt m\,b_\infty(\mathfrak u_m)=\log\mathfrak u_m$, since $|\mathfrak u_m'|=\mathfrak u_m^{-1}$. This gives $\mathfrak u_m^{\,y}=\beta:=|\alpha\bar\alpha|^{\varrho/2K}\,|W_z/W_z'|^{-r_z/2}$, a positive real algebraic number. Put $n=2K\,\mathrm{den}(\varrho)\,\mathrm{den}(r_z)$, so that $\beta^n\in M^\times$ and $\mathfrak u_m^{ny}\in M^\times$. Write $ny=a/b'$ in lowest terms. Since $\gcd(a,b')=1$, Bezout gives $\mathfrak u_m^{1/b'}\in M$. The unit $\mathfrak u_m$ is not a $p$-th power in $k$ for any prime $p$: a $p$-th root would be a unit, smaller than $\mathfrak u_m$ (for $p=2$ note $\mathfrak u_m>0$). It is not of the form $-4v^4$ either, being positive. So by Capelli's theorem $X^{b'}-\mathfrak u_m$ is irreducible over $k$, and $b'=[k(\mathfrak u_m^{1/b'}):k]\le[M:k]$. Hence $y=a/(nb')$ and $\mathrm{den}(y)\mid nb'$. Finally $|y|<10^{-155}$ by Proposition~\ref{prop:xinfcert}(a), so $y\ne0$ would force $nb'>10^{155}$.
 \end{proof}
 
-With Theorem~\ref{thm:A1} and Proposition~\ref{prop:Gepsbly}, (A2$'$) holds with $K=8\kappa$, $\alpha=\alpha_z$ and $\varrho$ an explicit rational number made from $2cB z$, $\sqrt{P(z)}$ and $\sqrt{3|D_z|}$; their product is in $\Q\sqrt m$, because $-3P(z)m$ and $D_z$ agree up to squares (Observation~\ref{obs:G1zhigh}(c)). It also holds with $M\subset H_z\cap\mathbb{R}$ adjoined to $k$. So, given (Mot$_z$), the arithmetic half of the archimedean route is now a single number: a bound $\kappa<10^{149}$, say, for the denominator of Bruinier--Li--Yang at the CM cycle of $(D_z,-3)$ in level $6$, which Remark~\ref{rem:kappa} reduces to local computations at the primes dividing $6D_z$. Neither the factorization nor the genus-character descent to $k$ of Remark~\ref{rem:archroute} is needed.
+With Theorem~\ref{thm:A1} and Proposition~\ref{prop:Gepsbly}, (A2$'$) holds with $K=8\kappa$, $\alpha=\alpha_z$ and $\varrho$ an explicit rational number made from $2cB z$, $\sqrt{P(z)}$ and $\sqrt{3|D_z|}$; their product is in $\Q\sqrt m$, because $-3P(z)m$ and $D_z$ agree up to squares (Observation~\ref{obs:G1zhigh}(c)). It also holds with $M\subset H_z\cap\mathbb{R}$ adjoined to $k$. So, given (Mot$_z$), the arithmetic half of the archimedean route is now a single number: a bound $\kappa<10^{149}$, say, for the denominator of Bruinier--Li--Yang at the CM cycle of $(D_z,-3)$ in level $6$, which Remark~\ref{rem:kappa} reduces to local computations at the primes dividing $6D_z$; Proposition~\ref{prop:kappaDz} does the primes of $D_z$, under our reading of \cite{BLY}, and leaves $2$ and $3$. Neither the factorization nor the genus-character descent to $k$ of Remark~\ref{rem:archroute} is needed.
 
 \begin{remark}[other routes to $y=0$ and to (Mot$_z$) in the literature]\label{rem:otherroutes}
 We record the routes we examined, since none of them closes either gap today.
