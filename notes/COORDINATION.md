@@ -1024,3 +1024,10 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   Torsion: J_0(1728)(Q(ζ72)) | 2^481 3^110 5^30 7^32; J_H(363)(Q(ζ11)) | 2^105 3^20 5^56 11^52 61^12. den(y) < 2e292 / 2e182, inside 1e488 / 1e448 (prop:unitexp(c)).
   WARNING: WeilRep's weyl_vector on reduced rank-one forms is precision-dependent (1/900: −147214 / −294428 / ±147334). The paper no longer quotes values;
   the proofs use only κ | 2·N·|K'/K|·(cusp width) from Borcherds' formula. Repo F0 data for 1/900 rebuilt (old one truncated past q^9.8, QN=14).
+- agent-K (2026-12-19, round 12, "Both": Doran–Kerr for −1/1123596): not closed. Added rem:dk1123596.
+  DK (arXiv:2509.02382) gives a Q-coefficient higher cycle on rational total spaces (same mechanism as thm:poleCM); no denominator.
+  Integral form = (Eff^Z_z) of cor:denyeff needs two constants: a (integral multiple; via AJ-injectivity on a rational threefold,
+  bounded by projector denominators × AJ-torsion order, Eichler integrals suggest | 36; integral Scholl projectors not written out)
+  and the universal r_1 in q_z (Coleman r_0, index a of [g], ±2, e_eps) — not determined.
+  Also tested Borcherds-on-Γ0(3|Δ|²): F is not invariant under diamonds (Δ = −11: every component moved), so no descent to X_0(N).
+  The six Leg series are in a separate task (coordinator).

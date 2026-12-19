@@ -37,11 +37,11 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{92}{section*.22}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{98}{section*.23}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{150}{section*.26}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{161}{section*.27}%
-\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{169}{section*.28}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{177}{subsection.6.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{184}{section*.29}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{162}{section*.27}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{170}{section*.28}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{178}{subsection.6.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{185}{section*.29}%
 \contentsline {subsection}{\tocsubsection {}{}{Other open points}}{197}{section*.30}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{198}{section.7}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{199}{section.7}%
 \contentsline {section}{\tocsection {}{}{Reproducibility}}{200}{section*.31}%
-\contentsline {section}{\tocsection {}{}{References}}{200}{section*.32}%
+\contentsline {section}{\tocsection {}{}{References}}{201}{section*.32}%
