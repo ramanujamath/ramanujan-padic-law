@@ -910,3 +910,8 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   congruence (C) of half-range alternating harmonic sums, plus identity (I) (exact,
   checked n ≤ 40) and two classical-type half-range evaluations. rem:p3L8(10),
   scripts/l8_Kp_reduction.py. Open: (C), (I), (8) at m = 2, 3, CM-point evaluation.
+
+- Conjecture B task, follow-up 7 (2026-12-19): prop:L1v4L8 proves T^(lam)_{mp}(pv) mod (p^4,v^3)
+  for L8, all m < p, with constants kappa (mod p^2), X1..X4 (mod p); cor:rhoall(2) now covers L8,
+  so L8's p^3 term is a proved explicit finite expression (p ≥ 11). Identity (I) and A2 = -B/4 proved
+  in rem:p3L8(10). Still open: (C) (only for the B-closed form of K_p), CM-point evaluation.

@@ -1,0 +1,12 @@
+p 11 done
+p 13 done
+p 17 done
+p 19 done
+p 23 done
+p 29 done
+p 31 done
+p 37 done
+p 41 done
+p 43 done
+p 47 done
+closed form for T^(lam)_{mp}(pv) mod (p^4,v^3): 88 of 88

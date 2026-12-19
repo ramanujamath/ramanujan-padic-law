@@ -215,3 +215,12 @@ expression). Identification with Conj B still = step (a). Script scripts/l8_defo
 - (C) is a level-4 weight-3 colored double harmonic sum; stuffle + reversal leave
   S(2,1;i,1)+S(2,1;-i,1) free, so it needs a half-range evaluation or a new argument.
   Not found in Hessami Pilehrood–Tauraso arXiv:1206.0407.
+
+## 18. L8 crossing constants proved (2026-12-19, round 8)
+
+- prop:L1v4L8: T^(lam)_{mp}(pv) mod (p^4,v^3) for all m < p, by the digit split with unit parts to
+  relative order p; constants kappa = sum_{h<r<p} b_r (mod p^2) and four b_r-weighted harmonic sums.
+  Checked exactly 88/88 (11 ≤ p < 48, m ≤ 4). So L8 joins 6A, (10,3,9), L5 in cor:rhoall(2).
+- Identity (I) proved (Chu–Vandermonde for V(n) = sum a_n(k)H_k/(n+k) = (-1)^n/n^2, then telescoping).
+- A2 ≡ -B/4 proved via B_{p-3}(1/4), B_{p-3}(1/2).
+- (C) still open; only needed for the closed form of K_p in B_{p-3}.
