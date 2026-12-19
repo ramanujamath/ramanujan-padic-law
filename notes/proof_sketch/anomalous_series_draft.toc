@@ -25,7 +25,7 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{($\rho $) in all degrees}}{56}{section*.11}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{64}{section*.12}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{70}{section*.13}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{73}{section*.14}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{74}{section*.14}%
 \contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{76}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{77}{section*.15}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{78}{section*.16}%

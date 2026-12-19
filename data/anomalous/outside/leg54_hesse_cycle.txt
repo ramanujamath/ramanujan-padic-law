@@ -1,0 +1,6 @@
+tau=(0.1+0.8j) t=0.13760+0.08874j  Z_tr conj(tau)/Im tau = 167.862365+0.002475j  8 pi^2 sqrt3 G3 = 167.864716  rel.diff = -1.4e-05
+tau=(-0.2+0.7j) t=0.14502-0.27574j  Z_tr conj(tau)/Im tau = 167.340577-0.010578j  8 pi^2 sqrt3 G3 = 167.342158  rel.diff = -9.4e-06
+tau=(0.3+1j) t=-0.01441+0.04877j  Z_tr conj(tau)/Im tau = 112.071659-0.002741j  8 pi^2 sqrt3 G3 = 112.076645  rel.diff = -4.4e-05
+tau=(0.05+0.6j) t=0.44726+0.10164j  Z_tr conj(tau)/Im tau = 335.333128+0.000663j  8 pi^2 sqrt3 G3 = 335.349451  rel.diff = -4.9e-05
+tau=(-0.4+0.9j) t=-0.07793-0.06046j  Z_tr conj(tau)/Im tau = 115.597057-0.000105j  8 pi^2 sqrt3 G3 = 115.601692  rel.diff = -4.0e-05
+tau=(0.45+0.75j) t=-0.25918+0.09718j  Z_tr conj(tau)/Im tau = 119.927301-0.008231j  8 pi^2 sqrt3 G3 = 119.930918  rel.diff = -3.0e-05

@@ -1099,3 +1099,8 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Asked to prove Xi_CM = -lambda_2/2 mod p^2 (with eta' and transport). Not proved.
 - Added rem:L8T1proof (digits.tex, after obs:L8cm): the three missing steps (a) Frobenius structure / eta' of the extension L3 S = x, (b) transport identity (analogue of prop:passage), (c) CM value via the p-adic Kronecker limit formula of Bannai-Furusho-Kobayashi [BFK] at Q(sqrt(-6)); archimedean identity obs:L8arch also unproved.
 - Paper 262 pp, clean.
+
+### 2026-12-19 (thread: unit exponent for the six Leg series, continued) — explicit cycles
+- New in digits.tex (after prop:legprimes): thm:leg32cycle (Mellit's cycle {x1+x2=1}, y1-iy2 on the Legendre family; exact CM values at -1/192, 1/576, -1/4032), cor:leg4032 (y=-1/8 exactly given (Mot_z) + Mellit's two local inputs), rem:leg54cycle (Hesse-pencil cycle for Leg54, numerically = G^{(3)}; CM values not computed; 2-torsion matchings give twisted Green functions). rem:legden now covers Leg54 only; open.tex item 3 updated.
+- Scripts: leg32_mellit_cycle.gp, leg32_mellit_regulator.py, leg54_hesse_cycle.py; data in data/anomalous/outside/.
+- Possible follow-up for (10,3,9): the Hesse cycle gives G^{(3)}(., i/sqrt3) explicitly; the (10,3,9) poles lie over j=54000.
