@@ -1776,6 +1776,24 @@ This identity is a rearrangement of the definition of $K_p$ (it holds at all $74
 K_p\equiv-\frac{15}2B_{p-3}-\frac52\sum_{r=1}^{(p-1)/2}\frac{\binom{2r}r^2}{16^r}\,\frac{H_r}{r^2}-5\,\frac{u_p-u_1}{p^2}\,q_p(2)\pmod p.
 \]
 This was found by lattice reduction on $16$ primes, among ten candidate constants and all subsets of up to three of them, and holds at all $74$; it is not proved. The shape of (8) for $m=2,3$, with this one $K_p$, held at all $74$ primes in all nine coefficients. So, modulo two numerical statements, (8) for $m=2,3$ and the last display, the crossing constants of L8 are explicit modulo $(p^4,v^3)$ in terms of $B_{p-3}$, $u_p-u_1$, $q_p(2)$ and one binomial-harmonic sum, as for $(10,3,9)$ (whose constants $K_0,K_1,K_2$ in Proposition~\ref{prop:L1v4} are of the same kind). Through Proposition~\ref{prop:crossp4}, Corollary~\ref{cor:rhoall}(2) and Proposition~\ref{prop:passage}, the $p^3$ term of every L8 series is then an explicit finite expression. A proof of (8) for $m=2,3$ would follow the same route as at $m=1$: in digit form (Lemma~\ref{lem:defjac}), each term $k=jp+r$ with $0<r<p$ is $p^2$ times a Gamma quotient at $(m,j,v)$ that depends only on whether $2r<p$, times $\prod s_i!^{\pm1}\bigl(1+p\sum\pm(M_i+c_iv)H_{s_i}\bigr)$ modulo $p^2$. So the sum over $r$ reduces to finitely many half-range sums $\sum_re(r)$, $\sum_re(r)H_{s}$, and (8) becomes a finite list of congruences among them, which we have not written out. The CM-point evaluation, which matches the resulting expression with Conjecture~\ref{conj:B}, has not been started.
+
+(10) \emph{Reduction of the closed form for $K_p$.} Put $h=\frac{p-1}2$ and
+\[
+A_1=\sum_{r=1}^h\frac{(-1)^r}{r^2},\quad A_2=\sum_{r=1}^h\frac{(-1)^r}{r^3},\quad A_3=\sum_{r=1}^h\frac{(-1)^rH_r}{r^2},\quad A_4=\sum_{r=1}^h\frac{(-1)^rH_{2r}}{r^2}.
+\]
+Three steps are proved. (i) $c_r=c_{p-r}$, and for $1\le r\le h$ we have $c_r/p^2\equiv2(-1)^r/r^2\pmod p$. Indeed $\binom pr\equiv p(-1)^{r-1}/r\pmod{p^2}$, $\binom{2r}r$ is a unit, and $(2p-2r)!\equiv p\,(p-1)!\,(p-2r)!\pmod{p^2}$ together with Wilson's theorem in the form $a!\,(p-1-a)!\equiv(-1)^{a+1}$ gives $\binom{2p-2r}{p-r}/p\equiv-2/\bigl(r\binom{2r}r\bigr)\pmod p$. (ii) Pairing $r$ with $p-r$ in the exact formula of (9): for $r\le h$ the bracket is $-1+p(\cdots)$ and for $r>h$ it is $1+p(\cdots)$ (the term $1/p$ in $H_p$ and in $H_{2r}$), so the units cancel in pairs, and with $H_{p-1}\equiv0$, $H_{p-r}\equiv H_r-\frac1r$, $H_{2p-2r}-\frac1p\equiv H_{2r}-\frac1{2r}$ one gets
+\[
+K_p\equiv-3B_{p-3}-2\bigl(4A_4-6A_3+2A_2\bigr),\qquad\frac{u_p-u_1}{p^2}\equiv4A_1\pmod p,
+\]
+the second from $u_p-u_1=\sum_rc_r+2\binom{2p}p-4$. (iii) Since $\binom{2r}r^2/16^r\equiv(-1)^r\binom hr\binom{h+r}r\pmod p$, the sum $S_{2H}$ of (9) is congruent to $\sum_{k\le h}(-1)^k\binom hk\binom{h+k}kH_k/k^2$. So the closed form of (9) is equivalent, given the evaluations below, to the one congruence
+\[
+\sum_{r=1}^{(p-1)/2}(-1)^r\,\frac{4H_{2r}-H_r}{r^2}\equiv\frac{17}8\,B_{p-3}\pmod p.\tag{C}
+\]
+Three inputs are used and not proved here. First, the exact identity
+\[
+\sum_{k=1}^n(-1)^k\binom nk\binom{n+k}k\frac{H_k}{k^2}=-4H_n\bar a_2(n)-2\bar a_3(n)+4\sum_{k=1}^n\frac{(-1)^{k-1}H_k}{k^2},\qquad\bar a_s(n)=\sum_{k=1}^n\frac{(-1)^{k-1}}{k^s},\tag{I}
+\]
+found by fitting and checked exactly for $n\le40$; at $n=h$, with $H_h\equiv-2q_p(2)$, it gives $S_{2H}\equiv-8q_p(2)A_1+2A_2-4A_3$. Second, the half-range evaluations $A_1\equiv2\chi_{-4}(p)E_{p-3}$ and $A_2\equiv-\frac14B_{p-3}\pmod p$, which are of classical type (sums of $1/k^2$ and $1/k^3$ over $k<p/4$ and $k<p/2$) and are checked here. Third, (C) itself. All three hold at the $74$ primes $11\le p<400$ (\repofile{scripts/l8_Kp_reduction.py}, \repofile{data/anomalous/outside/l8_Kp_reduction.txt}). Writing $k=2r$, the left side of (C) is $\sum_{k<p}\operatorname{Re}(i^k)\bigl(12H_k-4\bar H_k\bigr)/k^2$ with $\bar H_k=\sum_{j\le k}(-1)^j/j$, a combination of finite colored double harmonic sums of weight $3$ and level $4$. The stuffle and reversal relations alone do not determine it (they leave $S(2,1;i,1)+S(2,1;-i,1)$ free), because the distribution relation between levels $2$ and $4$ only holds over half ranges. So (C) needs either a known evaluation of half-range alternating sums of $H_k/k^2$ and $H_{2k}/k^2$ or a separate argument. We did not find one in \cite{SakSeki,Seki16} or in the work of Hessami Pilehrood and Tauraso. With (C), (I) and the two evaluations, $K_p$ is proved, and the remaining numerical input for L8's $p^3$ term is (8) at $m=2,3$.
 \end{remark}
 
 \begin{proposition}[the Legendre anomaly on the good side]\label{prop:legtransport}

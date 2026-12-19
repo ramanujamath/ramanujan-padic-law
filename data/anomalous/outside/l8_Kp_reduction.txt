@@ -1,0 +1,6 @@
+primes 11 <= p < 400 : 74
+  a1 74 of 74
+  a2 74 of 74
+  b 74 of 74
+  c 74 of 74
+identity (I) exact for n <= 40: True

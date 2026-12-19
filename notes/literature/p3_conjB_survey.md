@@ -200,3 +200,18 @@ expression). Identification with Conj B still = step (a). Script scripts/l8_defo
 - (8) for m = 2, 3 with this K_p: 74/74 primes, 9/9 coefficients. Proof route: digit form -> half-range sums -> finite list of
   congruences (not written). With both, L8's p^3 term is an explicit finite expression (like 6A, (10,3,9), L5).
 - CM-point evaluation (match with Conjecture B) not started.
+
+## 17. K_p reduced to one congruence (2026-12-19, round 7)
+
+- Proved: c_r = c_{p-r}; c_r/p^2 ≡ 2(-1)^r/r^2 (mod p) for r ≤ h = (p-1)/2; hence
+  K_p ≡ -3B - 2(4A4 - 6A3 + 2A2) and (u_p - u_1)/p^2 ≡ 4A1 (mod p), with
+  A1..A4 the half-range alternating sums of 1/r^2, 1/r^3, H_r/r^2, H_{2r}/r^2.
+- S2H ≡ sum_{k≤h} (-1)^k C(h,k)C(h+k,k) H_k/k^2 (mod p); the exact identity (I)
+  (rem:p3L8(10), checked n ≤ 40) gives S2H ≡ -8 q2 A1 + 2A2 - 4A3.
+- The closed form of K_p is then equivalent to
+  (C)  sum_{r≤h} (-1)^r (4H_{2r} - H_r)/r^2 ≡ (17/8) B_{p-3} (mod p),
+  given A1 ≡ 2 chi_{-4}(p) E_{p-3} and A2 ≡ -B_{p-3}/4. All checked at 74/74 primes
+  (scripts/l8_Kp_reduction.py).
+- (C) is a level-4 weight-3 colored double harmonic sum; stuffle + reversal leave
+  S(2,1;i,1)+S(2,1;-i,1) free, so it needs a half-range evaluation or a new argument.
+  Not found in Hessami Pilehrood–Tauraso arXiv:1206.0407.
