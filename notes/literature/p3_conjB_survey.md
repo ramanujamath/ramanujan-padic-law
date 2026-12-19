@@ -86,3 +86,11 @@ w0 = -1/8640, alpha = 18, beta = 162, 1-108z = 80/81. S_p - (A/alpha)T_p: v_p = 
 at y = 108z to order p^3 (finite dilogs). Step (iii) not done.
 L8/L9: KLZ Eisenstein classes exist at all levels; the missing input is an explicit first row mod p^4 for the
 third-order good families.
+
+## 8. Round 19: Leg54 at 1/8748, the defect with the character
+
+- Splitting with the Legendre factor: d_p = S_p - (5/p)(A/alpha) T_p, (5/p) = ((1-108z)/p). v_p(d_p) >= 2 at all 231 primes 20 < p <= 1500 (229 exactly 2, 2 exactly 3).
+- p^2 law: d_p/p^2 = chi_{-3}(p)(-(2/5) q_p(2) - (4/5) q_p(3)) mod p; fit on 60 primes, 171/171 held out. Matches step (i): Fermat quotients only.
+- p^3 term: no fit with L(3-p,chi_{-3}), q-products over {2,3,5}, Li_{2,p} at {2,3,5}-units or at 1/81, 80/81, 1/9, 8/9, 1/3, 1/2, 1/4, with chi_{-3} and (5/p) twists. Next bases to try: {2,3,5,17}-units (17 = A) and the multiplier's quadratic irrationalities.
+- L8/L9 good families mod p^4: not attempted this round (needs K-T reduction and deformed Lucas values for third-order sequences; see rem:rhoall(3)).
+- Script and data: scripts/leg54_8748_delta_law.py, data/anomalous/outside/leg54_8748_delta_law.txt.

@@ -822,3 +822,11 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - (2): T = r mod v^2; boundary term k0 = floor((p-1)/3) gives F_1[p-1] = (4/3)(-3 eps) = -4 eps.
 - cor:lambdaAZ: (rho) in all degrees, passage with alpha_p, beta_p = -36 eps, lambda = 18. cor:G1zout9 and the open list now say (G1_z) holds for all nine series. rem:AZroutes retitled as routes that did not work.
 - NOTE for the journal-manuscript task: port prop:L1vAZ, cor:lambdaAZ, the rewritten AZ paragraph after cor:lambdaCo, lem:AZp3, prop:AZv0, lem:interpAZ; update cor:G1zout9, the open list and rem:rhoout (3)(b); the outside-families item is no longer open.
+
+### Round 19 (agent-M, 2026-12-19): Leg54 at 1/8748, step 3
+- The truncation defect needs the Legendre factor (5/p) = ((1-108z)/p): d_p = S_p - (5/p)(17/18)T_p is divisible by p^2 at all 231 primes 20 < p <= 1500.
+- Its p^2 coefficient is chi_{-3}(p)(-(2/5)q_p(2) - (4/5)q_p(3)) mod p (171/171 held out). Numerical, not proved.
+- p^3 coefficient: no fit with three bases (L-value, {2,3,5} q-products, Li_{2,p} at {2,3,5}-units or natural points, all twists). Open.
+- L8/L9 good families' first row mod p^4: not done; the missing input is still K-T plus deformed Lucas values for third-order sequences.
+- Files: rem:rhoall(3) in the draft, scripts/leg54_8748_delta_law.py, data/anomalous/outside/leg54_8748_delta_law.txt, survey section 8.
+- NOTE FOR THE JOURNAL-MANUSCRIPT TASK: in the Leg54 1/8748 paragraph, replace the "p^2 at exactly the primes where characters agree" sentence by the (5/p)-twisted defect and its p^2 law, labelled numerical. Nothing proved changes.
