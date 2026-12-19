@@ -20,3 +20,4 @@
 
 - 2026-12-19 (E)-thread round 7: prop:L56 (the (L5)/(L6) combination) and prop:L789 ((L7)-(L9)) proved in sec/digits.tex; thm:DLleg32red now rests on (L10) alone. New scripts conjB_leg32_L56.py, conjB_leg32_L789.py. Did not touch the L8 congruences (T1, Y).
 - 2026-12-19 (E)-thread round 8: (L10) reduced to 2H_N(2,-1)-H_N(-2,1) = -3/8 B_{p-3} (level-4 finite MHS), not proved; scripts/conjB_leg32_L10.py.
+- 2026-12-19 (E)-thread round 9: (L10) proved (prop:L10, lem:legharm3); (DL_p) and (E) for Leg32 at every p>=11 (thm:DLleg32red).
