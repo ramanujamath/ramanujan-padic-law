@@ -729,3 +729,9 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Numerical closed forms recorded after the lemma (Franel^4 both classes, Cooper 7 p = 1 mod 3); not used.
 - lambda's status: now only the passage shared with 2c (obs:closed(2) via (rho)), which is the p^3/(rho) task's item; nothing outside-specific remains.
 - NOTE for the journal-manuscript task: port lem:vk0 next to prop:lambdaout; drop "v_{k0} != 0 checked, not proved" everywhere (prop:lambdaout(b), its status paragraph, the open list).
+
+### agent-outside (2026-12-19, round 12): does the (rho) proof (thm:rhoall/cor:rhoall) cover Franel^4, Cooper 7, AZ? Partly — new rem:rhoout
+- Transfers: degrees < 2p (prop:defect with beta_p = e'd eps_p, from prop:lambdaout(a)); the Kedlaya-Tuitman pole bound, given overconvergence (same singular points; exponents 0,1/2,1 at zeros of P, 1-alpha,1,1+alpha at infinity; alpha_1(inf) = floor((1+alpha)p-(1-alpha)) <= (3p-1)/2), attained exactly at p = 7,11,13.
+- Gap: (a) (Frob) and (CM_z) for these families (C-families get them from thm:FrobC's pull-back; G3out uses the modular curve, not Phi); (b) degrees 2p..6p+1 need a deformed Lucas congruence (rhored(3) uses v_n = binom(2n,n)u_n, absent here).
+- Numerics (scripts/rho_outside.py, data/anomalous/outside/rho_outside.txt): Phi first row p-integral, column j divisible by p^j; Phi_0j = G_j mod p^3 below p and in 2p..11p (p = 7..17); in p..2p-1, (Phi_00-G_0)/p^2 = alpha v_k + beta s_k with beta = e'd eps_p exactly (p <= 23). So (rho) holds in all tested degrees.
+- NOTE for the journal-manuscript task: port rem:rhoout after the status of lambda; the open list for the nine series should say lambda's passage needs (Frob), (CM_z) and a deformed Lucas congruence (rho numerically true), not that (rho) is covered by cor:rhoall.

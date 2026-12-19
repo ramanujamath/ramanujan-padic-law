@@ -1,0 +1,36 @@
+Franel4 7 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+Franel4 11 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+Franel4 13 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+Franel4 17 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+Cooper7 11 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+Cooper7 13 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+Cooper7 17 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+AZ 7 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+AZ 11 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+AZ 13 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+AZ 17 p-integral, deg<p, deg p..2p (shape p^2 R (1,3,2)), deg 2p..11p: (True, True, False, True)
+Franel4 7 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=0'), (2, True, 'B/(e*d*eps)=6')]
+Franel4 11 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=6'), (2, True, 'B/(e*d*eps)=5')]
+Franel4 13 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=11'), (2, True, 'B/(e*d*eps)=10')]
+Franel4 17 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=8'), (2, True, 'B/(e*d*eps)=7')]
+Franel4 19 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=15'), (2, True, 'B/(e*d*eps)=14')]
+Franel4 23 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=10'), (2, True, 'B/(e*d*eps)=9')]
+Cooper7 11 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=8'), (2, True, 'B/(e*d*eps)=7')]
+Cooper7 13 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=9'), (2, True, 'B/(e*d*eps)=8')]
+Cooper7 17 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=11'), (2, True, 'B/(e*d*eps)=10')]
+Cooper7 19 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=12'), (2, True, 'B/(e*d*eps)=11')]
+Cooper7 23 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=14'), (2, True, 'B/(e*d*eps)=13')]
+AZ 7 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=0'), (2, True, 'B/(e*d*eps)=6')]
+AZ 11 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=6'), (2, True, 'B/(e*d*eps)=5')]
+AZ 13 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=11'), (2, True, 'B/(e*d*eps)=10')]
+AZ 17 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=8'), (2, True, 'B/(e*d*eps)=7')]
+AZ 19 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=15'), (2, True, 'B/(e*d*eps)=14')]
+AZ 23 [(0, True, 'B/(e*d*eps)=1'), (1, True, 'B/(e*d*eps)=10'), (2, True, 'B/(e*d*eps)=9')]
+Franel4 7 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 30, [38, 36, 38], [8, 6, 8])]   (1+alpha)p= 8.75
+Franel4 11 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 46, [59, 59, 59], [13, 13, 13])]   (1+alpha)p= 13.75
+Franel4 13 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 54, [69, 69, 69], [15, 15, 15])]   (1+alpha)p= 16.25
+Cooper7 11 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 46, [60, 60, 60], [14, 14, 14])]   (1+alpha)p= 14.666666666666666
+Cooper7 13 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 54, [70, 70, 70], [16, 16, 16])]   (1+alpha)p= 17.333333333333332
+AZ 7 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 30, [38, 36, 38], [8, 6, 8])]   (1+alpha)p= 8.75
+AZ 11 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 46, [59, 59, 59], [13, 13, 13])]   (1+alpha)p= 13.75
+AZ 13 col div [True, True, True] (m, 2K, top degrees, excess over 2K): [(3, 54, [69, 69, 69], [15, 15, 15])]   (1+alpha)p= 16.25
