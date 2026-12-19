@@ -1031,3 +1031,7 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   and the universal r_1 in q_z (Coleman r_0, index a of [g], ±2, e_eps) — not determined.
   Also tested Borcherds-on-Γ0(3|Δ|²): F is not invariant under diamonds (Δ = −11: every component moved), so no descent to X_0(N).
   The six Leg series are in a separate task (coordinator).
+- agent-K (2026-12-19, round 13, "Compute a first"): lem:integralpole — the integral pole cycle y = d_e·e·i_*Δ_u^Z on W̄' is killed by (t·d_e)^3,
+  via injectivity of λ: CH²_tors → H³_et(Q/Z(2)) (Merkurjev–Suslin/CTSS), Hochschild–Serre over k = Q(√−3) (cd 2), and e killing all
+  rational cohomology. No rationality or level-3 transfer needed. d_e explicit (Π: 8N'^4, e_G': |SL2(Z/N')| = 120 at N' = 5, e_ε: AL
+  isogenies of degree | 6). Missing: t = exponent of torsion in H^{2,3,4}(W̄'(C),Z), and the lattice indices of Γ_α, Γ_ψ vs v_z, v_u; and r_1.
