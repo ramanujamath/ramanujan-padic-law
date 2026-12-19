@@ -904,3 +904,4 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - agent-K (2026-12-19, round 5): level-3 BEY written out (thm:level3BEY, rem:level3t, obs:level3num in sec/ordinary.tex and the
   draft); open.tex unit-exponent item updated. y = 0 for the four series now needs only an explicit Howard–Madapusi exponent A_0 for
   the anisotropic lattice Z ⊕ N_Δ (and possibly den(f)). Paper 208 pp, draft 189 pp, clean.
+- Conjecture B thread, follow-up 5 (user: "Go after K_p"): rem:p3L8(9). K_p == -(15/2)B_{p-3} - (5/2) sum_{r<=(p-1)/2} C(2r,r)^2 16^-r H_r/r^2 - 5((u_p-u_1)/p^2) q_p(2) mod p (numerical, 74/74 primes < 400), plus the exact single-sum form from m = 1. (8) for m = 2,3 numerical (74/74). Not proved: the K_p identity and (8) for m = 2,3 (proof route via digit form sketched). CM-point evaluation not started.

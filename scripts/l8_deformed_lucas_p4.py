@@ -7,7 +7,9 @@ deformed-Jacobsthal exponent of t_lam(m,j) (S(M,w) = sum_{b<M}(b+w)(b+w+1), Lemm
       N_m = sum_j (2 t_{1/2}(m,j) nu_{1/2}(m,j) - t_0(m,j) nu_0(m,j)),  Th^(lam)_m = (m+v)^2 sum_j t_lam(m-1,j),
       Psi_m = (m+v)^2 [ -4 sum_j t_{1/2}(m-1,j)(j+v/2) + (m-1+v) sum_j t_0(m-1,j) ],
       with one constant K_p in F_p per prime (solved from one coefficient, checked on the other eight).
-Prints per prime: (i) ok, K_p, number of the nine coefficients that agree.  Run: python3 -I scripts/l8_deformed_lucas_p4.py"""
+ (iii) K_p == -3 B - X_p, X_p = p^-3 sum_{r=1}^{p-1} C(p,r)C(2r,r)C(2p-2r,p-r)(p(H_p - 3H_r + 2H_{2r}) - 2)   (the m = 1, v^1 coefficient);
+ (iv)  K_p == -(15/2) B - (5/2) S2H - 5 K0 q_p(2),  S2H = sum_{r<=(p-1)/2} C(2r,r)^2 16^-r H_r / r^2,  K0 = (u_p - u_1)/p^2   (fitted).
+Prints per prime: (i) ok, K_p, number of the nine coefficients that agree.  Run: python3 -I scripts/l8_deformed_lucas_p4.py [PMAX]"""
 
 import sympy as sp, sys
 # truncated power series in v mod v^3 with Fraction coefficients
@@ -52,9 +54,10 @@ def zag_u(p):
     u=[1,4]
     for n in range(1,p+1): u.append(((12*n*n+12*n+4)*u[n]-32*n*n*u[n-1])//(n+1)**2)
     return u
-if __name__=='__main__':
-    tot_ok=0; tot=0
-    for p in sp.primerange(11,110):
+if __name__=="__main__":
+    PMAX=int(sys.argv[1]) if len(sys.argv)>1 else 110
+    tot_ok=0; tot=0; cf1=0; cf2=0
+    for p in sp.primerange(11,PMAX):
         M4=p**4; Bq=sp.bernoulli(p-3); B=Bq.p*pow(Bq.q,-1,p)%p
         u=zag_u(p); K0=Fr(u[p]-u[1],p**2)
         R=rho_seq(3*p,p); Rm=rho_seq(3,1)
@@ -81,5 +84,15 @@ if __name__=='__main__':
         Kp=(e[i0]-base[i0])*pow(psi[i0],-1,p)%p
         agree=sum(1 for i in range(9) if (base[i]+Kp*psi[i]-e[i])%p==0)
         tot+=1; tot_ok+=(agree==9 and ok3)
-        print(p,'(i) ok' if ok3 else '(i) FAILS','K_p =',Kp,'agree',agree,'/ 9')
-    print('all nine coefficients at',tot_ok,'of',tot,'primes')
+        # closed forms for K_p
+        Hh=[Fr(0)]
+        for i in range(1,2*p+1): Hh.append(Hh[-1]+Fr(1,i))
+        X=sum(Fr(math.comb(p,r)*math.comb(2*r,r)*math.comb(2*p-2*r,p-r))*(p*(Hh[p]-3*Hh[r]+2*Hh[2*r])-2) for r in range(1,p))/p**3
+        f1=(-3*Fr(Bq.p,Bq.q)-X); f1=f1.numerator*pow(f1.denominator,-1,p)%p
+        h=(p-1)//2
+        S2H=sum(Fr(math.comb(2*r,r)**2,16**r)/r**2*Hh[r] for r in range(1,h+1))
+        q2=((pow(2,p-1,p*p)-1)//p)%p; k0=((u[p]-u[1])//p**2)%p
+        f2=(Fr(-15,2)*B-Fr(5,2)*S2H-5*k0*q2); f2=f2.numerator*pow(f2.denominator,-1,p)%p
+        cf1+=(f1==Kp); cf2+=(f2==Kp)
+        print(p,'(i) ok' if ok3 else '(i) FAILS','K_p =',Kp,'agree',agree,'/ 9','| -3B-X_p:',f1==Kp,'| -15B/2-5S2H/2-5K0q2:',f2==Kp)
+    print('all nine coefficients at',tot_ok,'of',tot,'primes; K_p = -3B - X_p at',cf1,'; K_p = -(15/2)B - (5/2)S2H - 5 K0 q2 at',cf2)

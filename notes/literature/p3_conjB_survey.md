@@ -191,3 +191,12 @@ rho_{mp}(pv) mod (p^4,v^3), m <= 3, numerically at 25 primes 11 <= p < 110: = su
 Mod p^3 this is the (L1_v) shape for L8, checked in all three v-coefficients. K_p not a small combination of B, q2, K0 and
 simple binomial-harmonic sums; it comes from the r != 0 terms (order p^2). Given K_p: L8 joins 6A/(10,3,9)/L5 (explicit p^3 finite
 expression). Identification with Conj B still = step (a). Script scripts/l8_deformed_lucas_p4.py.
+
+## 16. K_p identified (numerically), rem:p3L8(9)
+- m = 1, v^1 coefficient: K_p == -3B - p^-3 sum_{r=1}^{p-1} C(p,r)C(2r,r)C(2p-2r,p-r)(p(H_p - 3H_r + 2H_{2r}) - 2) (mod p)
+  (a rearrangement of K_p's definition; 74/74 primes < 400).
+- In standard constants: K_p == -(15/2)B - (5/2) sum_{r<=(p-1)/2} C(2r,r)^2 16^-r H_r/r^2 - 5 ((u_p-u_1)/p^2) q_p(2) (mod p),
+  LLL on 16 primes among 10 candidates (subsets <= 3), holds at all 74 primes 11 <= p < 400. Not proved.
+- (8) for m = 2, 3 with this K_p: 74/74 primes, 9/9 coefficients. Proof route: digit form -> half-range sums -> finite list of
+  congruences (not written). With both, L8's p^3 term is an explicit finite expression (like 6A, (10,3,9), L5).
+- CM-point evaluation (match with Conjecture B) not started.
