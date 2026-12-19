@@ -1,0 +1,4 @@
+L32 theta x = x F (1-lam x): 702
+L32 two-term congruence checks: 525 failures: 0
+L54 theta x = x F (1-lam x): 702
+L54 two-term congruence checks: 525 failures: 0

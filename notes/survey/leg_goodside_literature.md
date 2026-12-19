@@ -100,3 +100,29 @@ weight-four form with a pole at a CM point, as in the paper's (G1_z) machinery f
 (sec:families, which proves T_s == -p^{-1} log_p W for 30 series). Carrying that machinery over (Propositions
 Cholds, Bsupport, Bl511 and lem:lamexact for Leg32/Leg54) is the natural way to prove the remaining ten series; we
 did not do it in this round. thm:leg192 gives a test case: W = 2+sqrt3 for z = -1/192.
+
+## Round 27 (2026-12-19): the Coleman chain for Leg32 and Leg54
+
+The families-section argument carries over (journal `sec/digits.tex`, Lemma `lem:leggeom`, Theorem `thm:legchain`,
+Proposition `prop:Bleg`, Corollary `cor:legremain`, Remark `rem:legremain`).
+
+- Curves: Leg32 on X_0(4) with t = lambda(2 tau), Leg54 on X_0(3) with the cubic t (elliptic point at t = infinity).
+  x = -t(1-t)/(K(1-2t)^2), single double pole at t = 1/2 (tau_u = i/2, D = -16; i/sqrt3, D = -12), fibres = orbits of the
+  Fricke involution t -> 1-t. s = 1 - lam x = (1-2t)^{-2} is rational, r_u = -lam. S_4 = 0 on both curves, so no sign
+  projector and no cusp-form part.
+- Checked: theta_q x = x F (1 - lam x) to q^700; two-term congruence of g = 2 F theta_q x, 1050 checks, no failure
+  (`scripts/leg_asd_check.py`).
+- Local terms at the good primes dividing den(z) (`scripts/leg_g1z_local.py`; Leg54 at 2 on X_0(9) with
+  1 - t = ((1-y)/(1+2y))^3, `scripts/leg54_g1z_at2.py`): all eleven rational values equal the fitted exponents
+  (1/576: c_3 = -1/2; 1/300: 6, -12; -1/1350: 3, 3/2; 1/8748: c_2 = -2/5; 1/326700: 30/7, 12/7, -24/7); zero at every
+  prime ramified in F (the -1/192 check: c_3 = 0).
+- Twisted series: the prime exponents of W_z are |e_l| = 2|c_l sqrt m|, and with these generators the unit exponent is
+  fitted by lattice reduction (`scripts/leg_twisted_fits.py`): y = 1 (-1/192), -1/8 (-1/4032), 3 (-1/108),
+  -24 (1/1836), 84/25 (-1/3267), 12 (1/110700), -24 (1/27000108); 115-117 primes each, all pass.
+- What remains: (a) the local term at the level prime (2 for Leg32, 3 for Leg54) for the five rational series; it is a
+  p-independent rational number, so a height bound from the semistable model at the level prime would finish them;
+  (b) the unit exponent of the seven real-quadratic series (Selmer line, as for the five quadratic (10,3,9) series);
+  (c) primes inert in K_z.
+- Dead end noted: pushing E_z to X(1) by a trace and computing at the level prime on a curve with good reduction does
+  not work, because the trace brings in the Tate classes at the other preimages of j(tau_z), so it is a different
+  extension.

@@ -1928,7 +1928,108 @@ The steps were checked prime by prime for $5\le p<500$ ($93$ primes, no exceptio
 \begin{remark}[the other Legendre-type series: WZ, $q$-analogues, Coleman integration]\label{rem:legroutes}
 (1) The proof of Theorem~\ref{thm:leg192} needs a WZ pair whose kernel terminates in $k$ (a factor $1/(n-k)!$), so that the partial sums of the good-side series become finite sums whose certificate cancels the inverse binomial. For the other five series whose good side has a known WZ evaluation (Leg32 at $\frac1{576}$, $-\frac1{4032}$; Leg54 at $-\frac1{108}$, $\frac1{300}$, $-\frac1{1350}$) we did not find such a pair: Guillera's pairs \cite{GuilleraWZ} shift a parameter and give infinite sums in $k$, and a solver search over kernels $(\frac12)_n(a)_{n+sk}(b)_{n+tk}/((1)_n(1)_{n+uk}(1)_{n+vk})$ with $k$-only Pochhammer factors and certificates of degree $\le2$ found none (\repofile{notes/survey/leg_goodside_literature.md}). The six Leg54 series at $108w_0=-\frac1{16},\frac4{125},-\frac1{80},-\frac1{1024},-\frac1{3024},-\frac1{250000}$ have no known WZ evaluation.
 (2) Guo and Zudilin have a $q$-analogue of the WZ pair used in Theorem~\ref{thm:leg192}, so that theorem should have a $q$-version; this gives nothing for the other ten series, whose good sides have no known $q$-WZ pair.
-(3) For Leg32 and Leg54, $x=-w/(1-\lambda w)$ has its only pole at $w=1/\lambda$, which is a CM point (Legendre parameter $\frac12$, $j=1728$, resp.\ cubic parameter $\frac12$, $j=54000$). So $g=2x\,h$ is a meromorphic weight-four form with a pole at a CM point, as for the five families of Section~\ref{sec:families}, where the identification of the Coleman primitive with $\log_pW$ is proved for $30$ series. Carrying that argument over to Leg32 and Leg54 would prove the remaining ten series, since Hypothesis~\ref{hyp:T} holds for them (Corollary~\ref{cor:rholeg}); we have not done this. Theorem~\ref{thm:leg192} is a test case, with $W=2+\sqrt3$.
+(3) For Leg32 and Leg54, $x=-w/(1-\lambda w)$ has its only pole at $w=1/\lambda$, which is a CM point (Legendre parameter $\frac12$, $j=1728$, resp.\ cubic parameter $\frac12$, $j=54000$). So $g=2x\,h$ is a meromorphic weight-four form with a pole at a CM point, as for the five families of Section~\ref{sec:families}, where the identification of the Coleman primitive with $\log_pW$ is proved for $30$ series. That argument is carried over to Leg32 and Leg54 below (Theorem~\ref{thm:legchain}): it computes every local term except the one at the level prime, and Corollary~\ref{cor:legremain} states what remains. Theorem~\ref{thm:leg192} is a test case, with $W=2+\sqrt3$.
+\end{remark}
+
+\subsubsection*{The Coleman chain for Leg32 and Leg54}
+The argument of Section~\ref{sec:families} carries over to Leg32 and Leg54, with simplifications: the modular curves have no weight-four cusp forms and $x$ has a single pole. It reduces Conjecture~\ref{conj:A} for the twelve Legendre-type series (numbers $53$--$64$ of Table~\ref{tab:main} and Observation~\ref{obs:gauss}), at the ordinary primes, to one local invariant at the level prime ($2$ for Leg32, $3$ for Leg54) for the five series with rational $W_z$, and to the exponent of a fundamental unit for the seven with quadratic $W_z$. The local invariants at all other primes are computed exactly, and they agree with the fitted $W_z$.
+
+\begin{lemma}[the modular curves of Leg32 and Leg54]\label{lem:leggeom}
+Put $K=\lambda/4$ ($16$, resp.\ $27$) and $a=\frac12$, resp.\ $\frac13$.
+\begin{itemize}
+\item[(a)] For Leg32 let $X=X_0(4)$, $u=16\eta(4\tau)^8/\eta(\tau)^8$ and $t=u/(1+u)=\lambda(2\tau)$, the Legendre parameter; the cusps are $t=0,1,\infty$ and there are no elliptic points. For Leg54 let $X=X_0(3)$, $u=27\eta(3\tau)^{12}/\eta(\tau)^{12}$ and $t=u/(1+u)=c(q)^3/a(q)^3$, the cubic parameter; the cusps are $t=0,1$ and $t=\infty$ is the elliptic point (of order $3$). In both cases $f_0={}_2F_1(a,1-a;1;t)$ is a weight-one form with $\theta_qt=t(1-t)f_0^2$, the good family is $\sum_kg_kw^k=f_0^2$ with $w=t(1-t)/K$, and $\iota:t\mapsto1-t$ is the Fricke involution $W_4$, resp.\ $W_3$.
+\item[(b)] $x=-w/(1-\lambda w)=-t(1-t)/(K(1-2t)^2)$. Its fibres are the $\iota$-orbits, and its only pole is the double pole at $t_u=\frac12$, the fixed point $\tau_u=\frac i2$, resp.\ $\frac i{\sqrt3}$, of $\iota$ in the upper half plane; $\tau_u$ is a CM point of discriminant $D_u=-16$, resp.\ $-12$.
+\item[(c)] $F=(1-2t)f_0^2$ and $\theta_qx=xF\,(1-\lambda x)$, so $s=1-\lambda x=(1-2t)^{-2}$ is a rational function on $X$ with $s^2=P(x)$, $s\sim-\lambda x$ at $u$, and $s(\tau)=1-\lambda z$ on $Z_z=x^{-1}(z)$. The form $g=2F\theta_qx$ and $s$ are $\iota$-invariant.
+\item[(d)] $S_4(\Gamma_0(4))=S_4(\Gamma_0(3))=0$. So $H^1_{\rm par}(X,V)=0$, $[g]$ is determined by its residue at $u$, this residue lies in the Tate line, and $F[g]=\chi_{D_u}(p)p^2[g]$ for $p\ge5$.
+\item[(e)] For $p\ge5$, $s\ge1$ and $p\nmid m$, $g(mp^s)\equiv\chi_{D_u}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}}$, with $\chi_{D_u}=\chi_{-4}$, resp.\ $\chi_{-3}$.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+(a) is classical (Jacobi's and the Borweins' theories of signature $2$ and $3$); the identities for $f_0$ and $g_k$ are Clausen's formula, and they were checked on $q$-expansions to $q^{120}$ (\repofile{scripts/leg_g1z_local.py}). (b) is immediate, and $\tau_u$ is the fixed point of $W_4$, resp.\ $W_3$. (c) By the proof of Proposition~\ref{prop:legtransport}(1), $F(x)=(1-\lambda x)^{-1/2}G(w)=(1-\lambda w)^{1/2}G(w)$ and $1-\lambda w=(1-2t)^2$; the identity $\theta_qx=xF(1-\lambda x)$ holds to $q^{700}$ in both families (same script), and it is an identity of meromorphic modular forms of weight two, so it holds. (d) $\dim S_4(\Gamma_0(N))=0$ for $N\le4$. The pole part is the proof of Lemma~\ref{lem:signfam} with $\mathcal A=\{1,\iota\}$: $\iota$ fixes the non-elliptic point $u$, acts on its tangent line by $-1$, and so on $\omega^2,\omega\eta,\eta^2$ by $-1,+1,-1$; the invariants are the Tate line. The eigenvalue is Lemma~\ref{lem:eigfam} with a single rational pole, so $\chi_c=1$. (e) is the proof of Proposition~\ref{prop:asdfam}, with the whole of $H^1(X,\Omega^\bullet_u)$, which is one-dimensional by (d), in place of $V_\varepsilon$, the coordinate $w=1-2t$ at the pole, and the fine level $\Gamma\cap\Gamma(N')$, $N'\in\{5,7\}$ prime to $6p$, which removes the elliptic point of $X_0(3)$. Numerically there is no failure in $1050$ checks ($p\le23$, $s\le3$, $mp^s\le700$; \repofile{scripts/leg_asd_check.py}, \repofile{data/anomalous/outside/leg_asd_check.txt}).
+\end{proof}
+
+\begin{theorem}[the chain for Leg32 and Leg54]\label{thm:legchain}
+Let $z$ be one of the twelve Legendre-type series, $\tau_z\in Z_z$, $D_z$ the discriminant of $\tau_z$, $m=D_uD_z$ modulo squares and $F=\Q(\sqrt m)$. Let $p\ge7$ split in $K_z$, prime to $\lambda$, to the numerators and denominators of $z$, $1-\lambda z$ and $B$, and unramified in $\Q(\sqrt{D_z})$. Put $\kappa=2cBz/(1-\lambda z)$ and let $\mathcal L$ be normalized by its $q$-expansion, as in Proposition~\ref{prop:Lnorm}. Then:
+\begin{itemize}
+\item[(a)] if Proposition~\ref{prop:legtransport}(3) holds at $p$ (by Corollary~\ref{cor:rholeg} it does for the eleven series of Proposition~\ref{prop:legpull}(1)), then $\chi(p)X_p\equiv-\varepsilon_p\,\chi_m(p)\,\kappa\mathcal L(\tau_z)/p=-\kappa\mathcal L(\tau_z)/p\pmod p$, with $\varepsilon_p=\chi_{D_u}(p)$ as in Proposition~\ref{prop:legtransport} and $\chi_m(p)=\chi_{D_u}(p)$ at ordinary $p$;
+\item[(b)] (C) and (A) hold: the extension $E_z$ of Lemma~\ref{lem:tatechar} is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$ of $G_{\Q,S}$-modules, crystalline at $p$, with Bloch--Kato logarithm $\rho_z\kappa\mathcal L(\tau_z)$, $\rho_z\in\Q^\times\sqrt m$ independent of $p$, where $S$ is the set of primes dividing $\lambda p\,\mathrm{den}(z)\,\mathrm{num}(1-\lambda z)$ and those ramified in $\Q(\sqrt{D_z})$;
+\item[(c)] (B) away from $\lambda\,\mathrm{den}(z)$: $e_\ell=0$ for every $\ell\ne p$ with $\ell\nmid\lambda\,\mathrm{den}(z)$, and for every $\ell$ inert or ramified in $F$.
+\end{itemize}
+So, if $m$ is a square, $\kappa\mathcal L(\tau_z)=\sum_{\ell\mid\lambda\,\mathrm{den}(z)}c_\ell\log_p\ell$ with $c_\ell=e_\ell/\rho_z\in\Q$ independent of $p$; otherwise $\kappa\mathcal L(\tau_z)=b_p(\beta)$ for an element $\beta\in(\mathcal O_{F,S}^\times\otimes\Q_p)^-$ whose valuations at the split primes $\ell\mid\lambda\,\mathrm{den}(z)$ are $\rho_zc_{\mathfrak l}$, and which is determined by them up to a power $\mathfrak u_m^{y_p}$ of the fundamental unit.
+\end{theorem}
+\begin{proof}
+The proofs of Theorem~\ref{thm:G3fam} and Propositions~\ref{prop:Cfam} and~\ref{prop:Bsuppfam} apply with $\mathcal A=\{1,\iota\}$, $\varepsilon$ trivial and $e_\varepsilon=\frac12(1+\iota)$, with the following changes.
+
+(a) Theorem~\ref{thm:wronskian} holds for Leg32 and Leg54: its inputs are (i) the symmetric-square structure, here $F=(1-2t)f_0^2$ and $\theta_qx=xF\sqrt P$ by Lemma~\ref{lem:leggeom}(c); (ii) integrality of $x(q)$; (iii) the Lucas congruences for $v_n$, which hold because $v_n=\binom{2n}n\sum_k\binom nk(-1)^k\binom{2k}k^2\,16^{n-k}$ (Leg32), resp.\ $\binom{2n}n\sum_k\binom nk(-1)^k\frac{(3k)!}{k!^3}27^{n-k}$ (Leg54), by the expansion in the proof of Proposition~\ref{prop:legtransport}(2), and both factors have the Lucas property. The vanishing of $s_k$ for $\frac{p+1}2\le k\le p-1$ uses only the shape of the recurrence. The hypothesis of Theorem~\ref{thm:wronskian}(c), $S_p\equiv0\pmod p$, and Hypothesis~\ref{hyp:T} are Proposition~\ref{prop:legtransport}(3) with Corollary~\ref{cor:rholeg}. So $\chi(p)X_p\equiv\varepsilon_pC$. Propositions~\ref{prop:Lnorm} and~\ref{prop:fident} hold by Lemma~\ref{lem:leggeom}(d),(e). In Lemma~\ref{lem:ALfrob}, Frobenius maps $\tau_z$ to $\tau_z$ or $\iota\tau_z$, and $s\circ\iota=s$, so the sign there is $1$ and $\eta_p=\chi_{D_u}(p)=\chi_m(p)$ at ordinary $p$. Theorem~\ref{thm:G3all} then gives $C\equiv-\eta_p\kappa\mathcal L(\tau_z)/p$.
+
+(b) In Lemma~\ref{lem:tatechar}, $\iota$ acts trivially, so $\sigma v_z=\chi_{D_z}(\sigma)v_z$ and $\sigma v_u=\chi_{D_u}(\sigma)v_u$, which gives the twist $\chi_m$. In Lemma~\ref{lem:hodgelift} the section $s$ can be written down: $(1-t)f_0^2/(1-2t)$ is a meromorphic weight-two form whose only pole is a simple pole at $u$ (at the elliptic point of $X_0(3)$, $f_0^2$ vanishes and $(1-t)/(1-2t)\to\frac12$), so sections of $\omega^{\otimes2}(u)$ with any leading coefficient exist. In step (e) of Proposition~\ref{prop:Cfam} the polynomial is $F_z(t)=\mathrm{den}(z)\,t(1-t)+K\,\mathrm{num}(z)(1-2t)^2$: its values at the cusps $t=0,1$ are $K\,\mathrm{num}(z)$, at the pole $\frac14\mathrm{den}(z)$, and its leading coefficient is $-\mathrm{den}(z)(1-\lambda z)$. All twelve series have $\mathrm{num}(z)=\pm1$. So outside $S$ the points of $Z_z$ stay apart from each other, from the cusps, from the pole and from the elliptic point $t=\infty$ of $X_0(3)$.
+
+(c) For $\ell\notin S$ this is the first paragraph of the proof of Proposition~\ref{prop:Bsupport}. For $\ell\in S$ with $\ell\nmid\lambda\,\mathrm{den}(z)$ the second paragraph applies. The one new case is $\ell\mid\mathrm{num}(1-\lambda z)$ with $\ell\nmid6\,\mathrm{den}(z)$, which happens for $\ell=5$ at $-\frac1{3267},\frac1{8748},\frac1{27000108}$ and $\ell=7$ at $\frac1{326700}$ (all Leg54): there a point of $Z_z$ meets $t=\infty$ modulo $\ell$, the elliptic point of $X_0(3)$. On the fine cover it is an ordinary point, away from the poles and the cusps, so the disc contains only points of $Z_z$ and the monodromy pairing between $\tau$ and $u$ is $0$. The rest is Lemma~\ref{lem:kummerQ}, resp.\ Lemma~\ref{lem:kummertw}.
+\end{proof}
+
+\begin{proposition}[(B) at the good primes dividing $\mathrm{den}(z)$]\label{prop:Bleg}
+Let $\ell\mid\mathrm{den}(z)$, $\ell\ne2$ for Leg32 and $\ell\ne3$ for Leg54. Then every point of $Z_z$ lies in the residue disc of a pole, and
+\[
+c_\ell=\frac{\lambda Bz}{2(1-\lambda z)}\sum_u\mathrm{ord}_\ell(\xi_\tau-\xi_u)\,\mathrm{tr}(J_uJ_\tau),
+\]
+summed over the poles in the disc, where for $\ell\ge3$ the coordinate is $\xi=t$ and the pole is $t_u=\frac12$, and for Leg54 at $\ell=2$ the computation is on $X_0(9)$, with $\xi=1/y$, $1-t=\bigl(\frac{1-y}{1+2y}\bigr)^3$, and the three poles $\xi^3-12\xi^2-6\xi-10=0$. The values are
+\[
+\begin{array}{lll}
+&z&\text{local terms}\\\hline
+\text{Leg32}&\frac1{576}&c_3=-\frac12\\
+&-\frac1{192}&c_3=0\quad(3\text{ ramified in }\Q(\sqrt3))\\
+&-\frac1{4032}&c_3\sqrt7=\pm\frac14,\ c_7=0\\
+\text{Leg54}&\frac1{300}&c_2=6,\ c_5=-12\\
+&-\frac1{1350}&c_2=3,\ c_5=\frac32\\
+&\frac1{8748}&c_2=-\frac25\\
+&\frac1{326700}&c_2=\frac{30}7,\ c_5=\frac{12}7,\ c_{11}=-\frac{24}7\\
+&-\frac1{108}&c_2=0\\
+&\frac1{1836}&c_2\sqrt{17}=\pm18,\ c_{17}=0\\
+&-\frac1{3267}&c_{11}\sqrt5=\pm\frac{18}{25}\\
+&\frac1{110700}&c_2\sqrt{41}=\pm18,\ c_5\sqrt{41}=\pm36,\ c_{41}=0\\
+&\frac1{27000108}&c_2\sqrt{89}=\pm54,\ c_{53}\sqrt{89}=\pm36,\ c_{89}=0
+\end{array}
+\]
+The rational values agree, sign included, with the fitted coefficients of $W_z$ in \repofile{data/anomalous/fit_p2.json}, and the values at the primes ramified in $F$ are $0$, as Lemma~\ref{lem:kummertw}(b) requires.
+\end{proposition}
+\begin{proof}
+For $\ell\ge3$ (resp.\ $\ell\ge5$ for Leg54) this is Proposition~\ref{prop:Blocfam}, whose only family input is the leading coefficient $r_u=-\lambda$ of $s$ at $u$ (Lemma~\ref{lem:leggeom}(c)); $t=\frac12$ is an ordinary point of the Picard--Fuchs equation $t(1-t)f''+(1-2t)f'-a(1-a)f=0$, and the residue disc contains no cusp and no elliptic point. For Leg54 at $\ell=2$ the pole reduces to $t=\infty$, the elliptic point, so the disc of the pole on $X_0(3)$ contains a singular point of the equation. We pull $E_z$ back along $X_0(9)\to X_0(3)$, with $y=c(q^3)/a(q^3)$ and the Borweins' relation $1-t=\bigl(\frac{1-y}{1+2y}\bigr)^3$; this multiplies $e_\ell$ and $\rho_z$ by the same factor, so it does not change $c_\ell$. $X_0(9)$ has no elliptic points, its cusps $y=0,1,\zeta_3,\zeta_3^2$ are distinct modulo $2$, the preimage $y=-\frac12$ of the elliptic point is an ordinary point, and the three poles (an Eisenstein cubic at $2$, so $\mathrm{ord}_2\xi_u=\frac13$) and the six points of $Z_z$ lie in the disc $|\xi|_2<1$, which contains no cusp. In the frame of the weight-one form $c(q^3)$, which has no zero in the upper half plane, the equation is $(\xi^3-1)f''+3\xi^2f'+\xi f=0$, regular on the disc (checked on $q$-expansions). This is the shared-disc case of Proposition~\ref{prop:Blocfam}, as for L5 and L9 at $2$. Exactness is as there: $\sqrt{D_uD_\tau}\,\mathrm{tr}(J_uJ_\tau)$ is an integer of absolute value at most $2\sqrt{|D_uD_\tau|}$, so $c_\ell$, resp.\ $c_\ell\sqrt m$, is a rational number with bounded denominator, and the $\ell$-adic value, to precision $\ell^{32}$ ($\ell\ge3$) or $2^{50}$, determines it.
+\end{proof}
+\emph{Evaluation} (\repofile{scripts/leg_g1z_local.py}, \repofile{scripts/leg54_g1z_at2.py}; output \repofile{data/anomalous/outside/leg_g1z_local.json}, \repofile{data/anomalous/outside/leg54_g1z_at2.json}). $\lambda_u=0$ at $t=\frac12$ for both families, and $\lambda_\tau$ is recognised in $\Q(t_\tau)$ by \texttt{lindep} at $300$ digits. The value is the same at every $\ell$-adic place where it was computed; on $X_0(9)$ some places of the degree-$36$ composita are too badly conditioned for the precision used, and there at least one place per series was computed. For $-\frac1{192}$ the value $0$ at $\ell=3$ is the check asked for: $W=2+\sqrt3$ is a unit, so every local term must vanish, and at $\ell=3$ the computation gives $0$ exactly, while $2$ is ramified in $\Q(\sqrt3)$.
+
+\begin{corollary}[what remains for the Legendre-type series]\label{cor:legremain}
+Let $p$ be as in Theorem~\ref{thm:legchain}.
+\begin{itemize}
+\item[(a)] For the five series with $m$ a square, $\frac1{576}$ (Leg32) and $\frac1{300},-\frac1{1350},\frac1{8748},\frac1{326700}$ (Leg54), $\chi(p)X_p\equiv\sum_\ell c_\ell\,q_p(\ell)\pmod p$, where all $c_\ell$ except the local term $c_{\ell_0}\in\Q$ at the level prime $\ell_0$ ($2$ for Leg32, $3$ for Leg54) are the exponents of $W_z$. So Conjecture~\ref{conj:A} holds at every such $p$ if $c_{\ell_0}$ is $0$, $0$, $0$, $-\frac45$, $0$ respectively, and at a given $p$ with $q_p(\ell_0)\not\equiv0$ it is equivalent to $c_{\ell_0}$ being congruent to that value modulo $p$.
+\item[(b)] For the seven series with $m$ not a square, $\ell_0$ is ramified or inert in $F$ ($2$ in $\Q(\sqrt3),\Q(\sqrt7)$; $3$ in $\Q(\sqrt2),\Q(\sqrt{17}),\Q(\sqrt5),\Q(\sqrt{41}),\Q(\sqrt{89})$), so all local terms are known, and
+\[
+\chi(p)X_p\equiv\sum_\ell e_\ell\,\beta_p(\pi_\ell)+y_p\,\beta_p(\mathfrak u_m)\pmod p,\qquad \alpha^{p^2-1}\equiv1+p\bigl(a+\beta_p(\alpha)\sqrt m\bigr)\pmod{p^2},
+\]
+with the generators $\pi_\ell$ and exponents $e_\ell$ of the table below ($|e_\ell|=2|c_\ell\sqrt m|$) and $y_p\in\Q_p$. Conjecture~\ref{conj:A} holds at $(z,p)$ if and only if $y_p\equiv y\pmod p$ for the unit exponent $y$ of the table.
+\end{itemize}
+\[
+\begin{array}{llll}
+z&\mathfrak u_m&\prod\pi_\ell^{e_\ell}&y\\\hline
+-\frac1{192}&2+\sqrt3&1&1\\
+-\frac1{4032}&8+3\sqrt7&(2+\sqrt7)^{1/2}&-\frac18\\
+-\frac1{108}&1+\sqrt2&1&3\\
+\frac1{1836}&4+\sqrt{17}&(\frac{3+\sqrt{17}}2)^{36}&-24\\
+-\frac1{3267}&\frac{1+\sqrt5}2&(4+\sqrt5)^{-36/25}&\frac{84}{25}\\
+\frac1{110700}&32+5\sqrt{41}&(\frac{7+\sqrt{41}}2)^{36}(6+\sqrt{41})^{-72}&12\\
+\frac1{27000108}&500+53\sqrt{89}&(\frac{9+\sqrt{89}}2)^{108}(6+\sqrt{89})^{-72}&-24
+\end{array}
+\]
+For $-\frac1{192}$, Theorem~\ref{thm:leg192} proves $y_p=1$ at every $p$.
+\end{corollary}
+\begin{proof}
+(a) By Theorem~\ref{thm:legchain}(a),(c), $\chi(p)X_p\equiv-\kappa\mathcal L(\tau_z)/p=-\sum_\ell c_\ell\log_p\ell/p\equiv\sum_\ell c_\ell q_p(\ell)$, over $\ell\mid\lambda\,\mathrm{den}(z)$, since $\log_p\ell\equiv-p\,q_p(\ell)\pmod{p^2}$. By Proposition~\ref{prop:Bleg} every $c_\ell$ with $\ell\ne\ell_0$ is the exponent of $\ell$ in $W_z$, and $\ell_0$ does not divide $W_z$ for four of the series. (b) By Lemma~\ref{lem:kummertw}(b) the local terms at $\ell_0$ vanish, Proposition~\ref{prop:Bleg} gives the others, and Lemma~\ref{lem:kummertw}(d) leaves only the unit; $\beta_p(\alpha)$ is minus the coefficient of $\sqrt m$ in $p^{-1}\log_p\alpha$ modulo $p$, and $\chi(p)X_p\equiv-\kappa\mathcal L(\tau_z)/p$ by Theorem~\ref{thm:legchain}(a).
+\end{proof}
+The table is the $W_z$ of Table~\ref{tab:main} and Observation~\ref{obs:gauss}, written with the generators that the local terms single out: the exponents of the $\pi_\ell$ are now explained by Proposition~\ref{prop:Bleg}, and only $y$ is fitted. For each of the seven series the congruence $\chi(p)X_p\equiv\sum e_\ell b_p(\pi_\ell)+y\,b_p(\mathfrak u_m)$, with $X_p$ computed exactly from the good-side sum of Remark~\ref{rem:legclassical}, holds at every prime $23\le p<700$ prime to $mz$ and to the primes of the table ($115$ to $117$ primes, all of them, inert and split; \repofile{scripts/leg_twisted_fits.py}, \repofile{data/anomalous/outside/leg_twisted_fits.json}), and the exponents of the $\pi_\ell$, solved for by lattice reduction, have the absolute values that the local terms give.
+
+\begin{remark}[the two remaining inputs]\label{rem:legremain}
+(1) \emph{The level prime.} $c_{\ell_0}$ is a rational number independent of $p$: it is computed by the Picard--Lefschetz formula on a semistable model of $X$ at $\ell_0$, from intersection numbers of the specializations of the CM cycles at $\tau_z$ and $u$, which all reduce to the supersingular point. The fits of Corollary~\ref{cor:legremain}(a) hold at all $526$ primes tested ($525$ for $\frac1{326700}$), so at every ordinary one with $\ell_0^{p-1}\not\equiv1\pmod{p^2}$ Theorem~\ref{thm:legchain} gives $c_{\ell_0}\equiv0$, resp.\ $-\frac45$, modulo $p$; a different value would need a numerator divisible by the product of these primes. A height bound for $c_{\ell_0}$, which the structure of Lemma~\ref{lem:annulusN} would give, therefore finishes (a). It needs the semistable model of $X_0(3)$ at $3$ and of $X_0(4)$ at $2$ with the transports across the supersingular annulus, as in Lemma~\ref{lem:annulusN} for $X_0(6)$; we have not carried it out ($X_0(4)$ at $2$ is not of Deligne--Rapoport type). The pole $j=1728$, resp.\ $54000$, is supersingular at $\ell_0$, so it lies on the annulus.
+(2) \emph{The unit.} As for the five quadratic series of $(10,3,9)$ (Corollary~\ref{cor:G1ztwist}), $y_p$ is the coordinate of $[E_z]$ along the Selmer line $\Q_p\kappa(\mathfrak u_m)$, which no local condition sees. Proposition~\ref{prop:unitexp} and Hypothesis~\ref{hyp:Motz} describe what fixes it: under (Mot$_z$), $y_p=y$ is a rational number independent of $p$, and the checks above make $y$ equal to the value of the table unless its numerator is divisible by more than $100$ primes. For $-\frac1{192}$ the WZ proof supplies it.
+(3) \emph{Inert primes.} At primes inert in $K_z$, where $\tau_z$ is supersingular, the chain says nothing; Theorem~\ref{thm:leg192} covers them for $-\frac1{192}$ only.
 \end{remark}
 
 \subsubsection*{(L1$_v$) for L9 and $(17,6,72)$}

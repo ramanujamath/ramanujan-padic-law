@@ -1,0 +1,105 @@
+{
+ "53": {
+  "z": "-1/192",
+  "m": 3,
+  "unit": "2+1*sqrt(3)",
+  "unit_exponent_y": "1",
+  "primes": {},
+  "checked": "117/117",
+  "prime_exponents_match_local_terms": true
+ },
+ "55": {
+  "z": "-1/4032",
+  "m": 7,
+  "unit": "8+3*sqrt(7)",
+  "unit_exponent_y": "-1/8",
+  "primes": {
+   "3": {
+    "generator": "2+1*sqrt(7)",
+    "exponent": "1/2",
+    "abs_exponent_from_local_term": "1/2"
+   }
+  },
+  "checked": "117/117",
+  "prime_exponents_match_local_terms": true
+ },
+ "56": {
+  "z": "-1/108",
+  "m": 2,
+  "unit": "1+1*sqrt(2)",
+  "unit_exponent_y": "3",
+  "primes": {},
+  "checked": "117/117",
+  "prime_exponents_match_local_terms": true
+ },
+ "59": {
+  "z": "1/1836",
+  "m": 17,
+  "unit": "4+1*sqrt(17)",
+  "unit_exponent_y": "-24",
+  "primes": {
+   "2": {
+    "generator": "3/2+1/2*sqrt(17)",
+    "exponent": "36",
+    "abs_exponent_from_local_term": "36"
+   }
+  },
+  "checked": "117/117",
+  "prime_exponents_match_local_terms": true
+ },
+ "60": {
+  "z": "-1/3267",
+  "m": 5,
+  "unit": "1/2+1/2*sqrt(5)",
+  "unit_exponent_y": "84/25",
+  "primes": {
+   "11": {
+    "generator": "4+1*sqrt(5)",
+    "exponent": "-36/25",
+    "abs_exponent_from_local_term": "36/25"
+   }
+  },
+  "checked": "117/117",
+  "prime_exponents_match_local_terms": true
+ },
+ "62": {
+  "z": "1/110700",
+  "m": 41,
+  "unit": "32+5*sqrt(41)",
+  "unit_exponent_y": "12",
+  "primes": {
+   "2": {
+    "generator": "7/2+1/2*sqrt(41)",
+    "exponent": "36",
+    "abs_exponent_from_local_term": "36"
+   },
+   "5": {
+    "generator": "6+1*sqrt(41)",
+    "exponent": "-72",
+    "abs_exponent_from_local_term": "72"
+   }
+  },
+  "checked": "116/116",
+  "prime_exponents_match_local_terms": true
+ },
+ "64": {
+  "z": "1/27000108",
+  "m": 89,
+  "unit": "500+53*sqrt(89)",
+  "unit_exponent_y": "-24",
+  "primes": {
+   "2": {
+    "generator": "9/2+1/2*sqrt(89)",
+    "exponent": "108",
+    "abs_exponent_from_local_term": "108"
+   },
+   "53": {
+    "generator": "6+1*sqrt(89)",
+    "exponent": "-72",
+    "abs_exponent_from_local_term": "72"
+   }
+  },
+  "checked": "115/115",
+  "prime_exponents_match_local_terms": true
+ }
+}
