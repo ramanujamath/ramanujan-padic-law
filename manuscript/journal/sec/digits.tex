@@ -2234,7 +2234,7 @@ with $T_1$ needed modulo $p^2$ and $Y$ modulo $p$. Write $\lambda_\ell=\frac1p\l
 (10,3,9)\text{ at }\tfrac1{54}: & T_1\equiv\tfrac34\lambda_{3/4}-\tfrac{7p}{16}\chi(p)L, & Y\equiv-\tfrac34\Li_{2,p}(-2)+\tfrac38q_3^2-\tfrac32q_2q_3+3q_2-\tfrac32q_3-\tfrac18\chi(p)L,
 \end{array}
 \]
-with $\lambda_{3/4}=\lambda_3-2\lambda_2$ and $q_\ell=q_p(\ell)\bmod p$; and for L8, $u_{p-1}\equiv\chi_{-4}(p)(1+5p\,q_2)\pmod{p^2}$, so that $v_{p-1}/p\equiv-\chi_{-4}(p)\bigl(1+p(2+5q_2)\bigr)$. For L8 at $\frac1{64}$ these three laws give the law of Corollary~\ref{cor:conjBd2} by direct substitution ($4cz=2$, $z^{p-1}\equiv1-6pq_2$):
+with $\lambda_{3/4}=\lambda_3-2\lambda_2$ and $q_\ell=q_p(\ell)\bmod p$; and for L8, $u_{p-1}\equiv\chi_{-4}(p)(1+5p\,q_2)\pmod{p^2}$ (proved below, Lemma~\ref{lem:up1L8}), so that $v_{p-1}/p\equiv-\chi_{-4}(p)\bigl(1+p(2+5q_2)\bigr)$. For L8 at $\frac1{64}$ these three laws give the law of Corollary~\ref{cor:conjBd2} by direct substitution ($4cz=2$, $z^{p-1}\equiv1-6pq_2$):
 \[
 \frac{d_2}{p^2}\equiv-\chi\bigl(1+p(2-q_2)\bigr)\bigl(-\tilde q_2+p(2q_2-\chi L)\bigr)\equiv\chi\tilde q_2-p\chi q_2^2+pL\pmod{p^2},
 \]
@@ -2242,6 +2242,23 @@ which is $\chi p(1-2^{1-p})+p^3L$ divided by $p^2$ ($\tilde q_2$ the Fermat quot
 
 So the companion sum $T_1$ is, to second order, the exact $p$-adic logarithm $\frac1p\log_p(\ell^{p-1})$ of an $S$-unit (here $\frac12$, resp.\ $\frac34$) plus an $L$-value; its second digit carries the square terms of the Frobenius twist and nothing else. The finite dilogarithm of Conjecture~\ref{conj:B} (for these two $(10,3,9)$ series the single value $\Li_{2,p}(-2)$) and the cross terms of the quadratic form come only from $Y$, the sum of the first $w$-derivative of the deformed second solution. In the first-order theory, $T_1\bmod p$ is the sum that Hypothesis~\ref{hyp:T} and (G1$_z$) evaluate as a Coleman logarithm; the laws above say that the second $p$-adic digit of the same sum is the continuation of that logarithm, and that the dilogarithms enter one step later, through the deformation in $w$.
 \end{observation}
+
+\begin{lemma}[the third L8 law]\label{lem:up1L8}
+For L8 and every prime $p\ge5$, $u_{p-1}\equiv\chi_{-4}(p)\,2^{5(p-1)}\equiv\chi_{-4}(p)(1+5p\,q_p(2))\pmod{p^2}$. Hence $v_{p-1}/p\equiv-\chi_{-4}(p)\bigl(1+p(2+5q_p(2))\bigr)\pmod{p^2}$.
+\end{lemma}
+\begin{proof}
+By Remark~\ref{rem:p3L8}(1), $\sum u_nt^n={}_2F_1(\frac12,\frac12;1;16t(1-4t))=\sum_k\binom{2k}k^2(t-4t^2)^k$, so $u_{p-1}=\sum_k\binom{2k}k^2\binom k{p-1-k}(-4)^{p-1-k}$. The terms with $k<h=\frac{p-1}2$ vanish, and for $h<k\le p-1$, $p\mid\binom{2k}k$, so they vanish modulo $p^2$. The term $k=h$ is $(-4)^h\binom{2h}h^2$, and Morley's congruence $\binom{p-1}{h}\equiv(-1)^h4^{p-1}\pmod{p^3}$ gives $\binom{2h}h^2\equiv16^{p-1}$; so $u_{p-1}\equiv(-1)^h2^{p-1}\cdot2^{4(p-1)}$. Finally $\binom{2p-2}{p-1}=\frac p{2(2p-1)}\binom{2p}p\equiv-p(1+2p)\pmod{p^3}$.
+\end{proof}
+
+\begin{remark}[the other two L8 laws]\label{rem:L8laws}
+(1) The first digit of the companion law, $T_1\equiv-\frac12q_p(2)\pmod p$, is equivalent (by Corollary~\ref{cor:p2term}, with $4cz=2$ and $\varepsilon_p=\chi_{-4}(p)$) to the $p^2$ law $S_p\equiv\chi_{-4}(p)p(1-p\,q_p(2))\pmod{p^3}$ for L8 at $\frac1{64}$, which is proved through (G1$_z$) (Corollary~\ref{cor:G1zL8L9}) wherever Conjecture~\ref{conj:A} is proved for this series. The second digit of $T_1$ and the law for $Y$ are not proved. Only their combination $T_1+pY$ enters $d_2$, so for L8 at $\frac1{64}$ Conjecture~\ref{conj:B} is equivalent, given (E), to the single congruence
+\[
+T_1+p\,Y\equiv-\tfrac12\,\lambda_2+p\bigl(q_2-\tfrac14q_2^2\bigr)-\tfrac p2\,\chi_{-4}(p)\,L(3-p,\chi_{-4})\pmod{p^2},
+\]
+with $\lambda_2=\frac1p\log_p(2^{p-1})$, by Lemma~\ref{lem:up1L8} and the computation in Observation~\ref{obs:companion}.
+(2) \emph{Closed forms.} For L8 the Casoratian of Remark~\ref{rem:companion}(1) is $W_j=2^{5j-6}\binom{2j}j\binom{2j-2}{j-1}/j^2$, so $s_k=v_k\sum_{j=1}^k\frac{32^j}{64\,j^2u_ju_{j-1}}$: the weights are inverse products of the non-hypergeometric $u_j$, which is what blocks the classical route through Glaisher--Lehmer and Mattarei--Tauraso type congruences. A creative-telescoping certificate $(1+6n)(s_n-\kappa v_n)z^n=\Delta\bigl(R_1(n)s_n+R_2(n)s_{n-1}+R_3(n)v_n\bigr)z^n$ with polynomials $R_i$ of degree $\le5$ and a constant $\kappa$ does not exist (exact linear algebra on $n\le40$, \repofile{scripts/conjB_companion_telescoping.py}). So $T_1$ is not a boundary term plus a multiple of $S_p$.
+(3) \emph{The Coleman route.} The generating function $S=\sum_ks_kx^k$ solves $L_3S=x$ (the recurrence fails only at $n=1$, where it would force $s_1=2bs_0=0$). So $S$ is the analogue of $Y_3$ with source $x$ instead of $1$, i.e.\ $F$ times a triple Eichler integral of the meromorphic form $x\,h$, and $\varsigma_k(w)$ is its deformation in $w$. The first-order law ($T_1\bmod p$) is the CM value of the Coleman integral of $x\,h$ (Section~\ref{sec:families}). The laws of Observation~\ref{obs:companion} say that the next digit of $T_1$ is the square of that logarithm plus an $L$-value (the Eisenstein term of $h$ entering through the $v^3$ normalization), and that $Y$, the $w$-derivative, is a Coleman dilogarithm at the CM point. Making this precise needs the syntomic regulator of the class attached to $x\,h$ (a Gross--Zagier class, not an Eisenstein class) at second order, i.e.\ a $p$-adic Gross--Zagier formula for iterated integrals of length two; we know of no such result.
+\end{remark}
 
 \begin{remark}[routes for the companion block]\label{rem:companion}
 (1) By the Casoratian, $s_k=v_k\sum_{j=1}^kW_j/(v_jv_{j-1})$ with $W_1=1$ and $W_j/W_{j-1}=4c(j-1)(2j-3)(2j-1)/j^3$ (for L8, $128(j-1)(2j-3)(2j-1)/j^3$, Remark~\ref{rem:p3L8}(7)). So $T_1=\sum_{j<p}\frac{W_j}{v_jv_{j-1}}\sum_{k=j}^{p-1}(A+Bk)v_kz^k$ is a sum of tails of the truncated series weighted by $W_j/(v_jv_{j-1})$, and $T'_1$ has the same shape with the derivative of the Casoratian recurrence. A proof of the laws of Observation~\ref{obs:companion} along \cite{MT11} would need the tails $\sum_{k\ge j}(A+Bk)v_kz^k$ modulo $p^2$ as functions of $j$; for L8 the hypergeometric pull-back of Remark~\ref{rem:p3L8}(1) writes $v_k$ as a single binomial sum, but the weights $1/(v_jv_{j-1})$ are not binomial, and we have not found such a formula.

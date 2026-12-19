@@ -1044,3 +1044,5 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   u_{p-1} == chi(1+5pq2); (10,3,9) 1/324, 1/54: T1 == k lambda_{3/4} + p k' chi L, Y contains Li2(-2) + quadratic + linear + L.
   So the dilog lives in Y (w-derivative sums); T1 is the exact log at second order. scripts conjB_jet_row.py, conjB_lucas_interp.py,
   conjB_xi_uniqueness.py, conjB_companion_sums.py. OPEN: (E) for all p; proofs of the companion laws (route: second-order Coleman integral).
+
+- 2026-12-19 (p^3 anomaly thread, round 3): lem:up1L8 proves u_{p-1} ≡ χ_{-4}(p)2^{5(p-1)} mod p^2 for L8 (Morley). rem:L8laws: the companion second digit and the derivative sum Y for L8 at 1/64 stay numerical (11≤p<700); Casoratian closed form for s_k checked; no telescoping certificate of degree ≤5; Coleman route needs a second-order p-adic Gross–Zagier. Uniform proof of (E) still open.
