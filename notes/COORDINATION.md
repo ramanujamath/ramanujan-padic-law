@@ -999,3 +999,18 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Search over F_p / F_{p^2} for congruences among £3 of the 36 S-units of {0,1,∞,−1,x}, £1·£2 products, B, q^3 with x^p coefficients: (D1) ζ_p(2,1;x,−1) reduces to £3 (22 terms); the same functions satisfy 394 congruences, (D2) is one (54 terms).
 - Exact Q(i) certificate, both classes mod 4: (D1),(D2) at x=i + (11),(12) relations ⇒ (C) (94 relations; data/anomalous/outside/l8_C_depth_reduction.txt, scripts/l8_C/cert_C2.py).
 - (D1),(D2) checked as identities in F_p(x) for p=43,47,59 (all of F_{p^2}) and on F_p for 8 primes ≈1000; not proved for all p. That is the remaining gap.
+### Thread "Connect the Eisenstein L-term to S_p's p^3 congruence and explain the dilogarithms" (2026-12-19)
+- NEW subsubsection "The natural truncation and the anomaly" in journal sec/digits.tex, right after rem:eisLstatus: lem:natsplit, obs:natshape,
+  thm:natural, obs:natural, lem:Sr, cor:conjBd2, rem:nat. Added the heading "\subsubsection*{The Legendre anomaly on the good side}" before
+  prop:legtransport (it was sitting under the L-value subsubsection). open.tex p^3 item: one paragraph appended at the end.
+- (E) [obs:natshape]: Phi00 - G0 - a(x^p)m0(x^p) p^3 xi_0 == x^p( beta_p sum_{k<p} r_k(p)x^k + v_{p-1} sum_{k<p} vs_k(p)x^k ) mod p^4,
+  beta_p == v_p - v_1 mod p^3. PROVED in degrees < 2p (prop:crossp4(3)); exact-Phi check through degree 17p for L8 p=11..19,
+  (10,3,9) p=11,13, (17,6,72), L9, Leg32, Leg54 at p=11 (scripts/conjB_anomaly_split.py, data/anomalous/outside/conjB_defect_shape.txt).
+- thm:natural (proved given (Frob_C),(CM_z), xi integral, (E)): S_nat := S_{2p} - v_1 z^p Sr satisfies S_nat == chi p A - a(z)m0(z) p^3 Res,
+  hence with thm:eisL S_nat == chi p A + c_z(1 - 6cz/b) p^3 L(3-p,chi_D). No twist/Q/dilogs. Numerically all 49 series p<200
+  (Leg54 -1/3267 with c = 7/2), L8 1/64 to p<600 (scripts/conjB_natural_truncation.py, data/.../conjB_natural_truncation.txt).
+- lem:Sr (proved): Sr == chi p (A+B) mod p^2, so d1 = (v_p - v_1) z^p Sr == alpha_p chi (A+B) z p^3; alpha_p = 32 chi_{-4} L_{-4} for L8 (proved);
+  9, 90, 27 times chi_{-3}L_{-3} for (10,3,9), (17,6,72), L9 (numerical); Leg32/Leg54: no single-character fit.
+- So Conj B <=> evaluation of d2 = v_{p-1} z^p Ss (companion block; second digit of sum (A+Bk)s_k z^k + first digits of sum s_k z^k,
+  sum (A+Bk)s'_k z^k). L8 1/64: d2 == chi p(1-2^{1-p}) + p^3 L (105 primes). 6A/L5: no consistent single-character c except 6A -1/2704 (c=28).
+- OPEN: (E) in degrees >= 2p (needs r_{mp}(pv), r_{mp-1}(pv) mod (p^4,v^4) or an analytic interpolation as H_p in [Jha]); evaluation of d2.

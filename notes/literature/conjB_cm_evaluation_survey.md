@@ -156,3 +156,12 @@ data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). S
 - 6A and L5 need no characters: h = -E4/40 - E4(2t)/10 + 9E4(3t)/40 + 9E4(6t)/10 (6A, eta data at level 6) and (25E4(5t)-E4)/24 (L5, t = r^5, f = E_1^psi on Gamma_1(5)). All 16 series genus-split; c_z from the Eisenstein formula; xi test 70/70. Theorem now covers 8 families.
 - (Gen_z) <=> Galois law D_h(sigma x_z) = chi_real(sigma) D_h(x_z) on the orbit of the CM point; implies W rational via genus-character L-functions of orders (Kaneko-Mizuno). Law checked on the whole orbit for all 65 series (scripts/conjB_galois_Dh.py, 38 digits).
 - Proof of the law via Atkin-Lehner/translation symmetries B (h|gamma = chi(gamma) h, h -> D_h equivariant) works when the orbit is inside B x_z (scripts/conjB_orbit_B.py): (10,3,9), L8, two Leg32, (17,6,72) at 1/81 — all genus-split already. For the 16 others the orbit also contains points over t = 1/(c t_0), and t -> 1/(ct) preserves x but is not modular (no small GL2+(Q) element). Remaining gap: descent of the Eisenstein class of h to the C-family over the x-line.
+## 2026-12-19: truncation defects at second order (thread "Connect the Eisenstein L-term to S_p's p^3 congruence")
+- Beukers–Vlasenko, Dwork crystals III (arXiv:2105.14841): change of Frobenius lift, Cor. 6.4 / Rem. 7.8: correction
+  log(t^sigma/t^p) theta(1/f)^sigma, exact mod p^2 F_2; no second-order formula. Useful as the model for "change of lift" only.
+- Asakura, p-adic hypergeometric functions of logarithmic type (arXiv:1811.03770) and Nemoto's generalization (arXiv:2509.07895):
+  Dwork-type congruences for ratios of truncations and syntomic regulators of curves (K_2 / dilogarithm level), not second-order
+  truncation defects of a third-order operator.
+- Mattarei–Tauraso (arXiv:1012.1308), Sakugawa–Seki, Seki: finite polylog evaluations of binomial-harmonic sums; our remaining sums
+  are sums of the second solution s_k of a non-hypergeometric recurrence, not covered.
+- Outcome used in the paper: the Jha comparison (first row of Phi vs p^3 xi_0 through a m_0) is the right split; see thm:natural.

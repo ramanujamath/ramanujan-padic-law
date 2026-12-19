@@ -1,0 +1,26 @@
+== 12 4 32 1/64 1 6 -4 11 13 17 19
+11 lam -11 split-check 0 Anom [0, 0, 5, 5] Res 9 Vxi 8
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 8, delta - v_{p-1} = 0
+13 lam 13 split-check 0 Anom [0, 0, 10, 10] Res 6 Vxi 1
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 10, delta - v_{p-1} = 0
+17 lam 17 split-check 0 Anom [0, 0, 4, 10] Res 5 Vxi 2
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 8, delta - v_{p-1} = 0
+19 lam -19 split-check 0 Anom [0, 0, 3, 14] Res 16 Vxi 4
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 11, delta - v_{p-1} = 0
+== 10 3 9 1/54 1 5 -3 11 13
+11 lam -11 split-check 0 Anom [0, 0, 5, 2] Res 0 Vxi 5
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 3, delta - v_{p-1} = 0
+13 lam 13 split-check 0 Anom [0, 0, 1, 11] Res 11 Vxi 1
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 5, delta - v_{p-1} = 0
+== 17 6 72 1/81 4 35 -3 11
+11 lam -11 split-check 0 Anom [0, 0, 0, 5] Res 0 Vxi 2
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 10, delta - v_{p-1} = 0
+== 9 3 27 -1/54 2 7 -3 11
+11 lam -11 split-check 0 Anom [0, 0, 6, 5] Res 0 Vxi 8
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 7, delta - v_{p-1} = 0
+== 32 12 256 -1/192 1 4 -3 11
+11 lam -11 split-check 0 Anom [0, 0, 5, 8] Res 9 Vxi 8
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 8, delta - v_{p-1} = 0
+== 54 21 729 1/8748 17 160 -3 11
+11 lam -11 split-check 0 Anom [0, 0, 2, 1] Res 9 Vxi 6
+   (E): support in [p,2p) True, form True, (beta-(v_p-v_1))/p^3 = 6, delta - v_{p-1} = 0
