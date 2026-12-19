@@ -1,0 +1,24 @@
+(10,3,9) M=6
+    W2 : t -> (T - 1)/(9*T - 1)  x invariant: True  sqrtP sign: -1
+    W3 : t -> 1/(9*T)  x invariant: True  sqrtP sign: 1
+    W6 : t -> (T - 1/9)/(T - 1)  x invariant: True  sqrtP sign: -1
+L8 M=8
+    W8 : t -> (8*T - 1)/(8*(4*T - 1))  x invariant: True  sqrtP sign: -1
+    T1/2.W8.T1/2 : t -> 1/(32*T)  x invariant: True  sqrtP sign: 1
+    W8.T1/2.W8.T1/2 : t -> (4*T - 1)/(4*(8*T - 1))  x invariant: True  sqrtP sign: -1
+Leg32 M=4
+    W4.T1/2.W4 : t -> 1/(256*T)  x invariant: True  sqrtP sign: 1
+6A M=6
+    W2 : t -> -1/(8*T)  x invariant: True  sqrtP sign: 1
+    W3 : t -> (T + 1)/(8*T - 1)  x invariant: True  sqrtP sign: -1
+    W6 : t -> (1/8 - T)/(T + 1)  x invariant: True  sqrtP sign: -1
+(17,6,72) M=6
+    W2 : t -> (-8*T - 1)/(8*(9*T + 1))  x invariant: True  sqrtP sign: -1
+    W3 : t -> (-9*T - 1)/(9*(8*T + 1))  x invariant: True  sqrtP sign: -1
+    W6 : t -> 1/(72*T)  x invariant: True  sqrtP sign: 1
+L9 M=9
+    W9 : t -> 1/(27*T)  x invariant: True  sqrtP sign: 1
+    T1/3.W9.T2/3 : t -> (-3*sqrt(3)*T - 9*I*T - sqrt(3) - I)/(3*(9*sqrt(3)*T + 9*I*T + sqrt(3) + 3*I))  x invariant: True  sqrtP sign: -1
+    T2/3.W9.T1/3 : t -> (-3*sqrt(3)*T + 9*I*T - sqrt(3) + I)/(3*(9*sqrt(3)*T - 9*I*T + sqrt(3) - 3*I))  x invariant: True  sqrtP sign: -1
+Leg54 M=3
+    W3 : t -> 1/(729*T)  x invariant: True  sqrtP sign: 1

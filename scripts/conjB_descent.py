@@ -57,6 +57,28 @@ def eta(tau):
         if abs(qn)<1e-18: break
     return cmath.exp(2j*math.pi*tau/24)*p
 random.seed(1)
+FAM2={(10,3,9):(6,{1:'-1/30',2:'2/15',3:'-3/10',6:'6/5'},{1:4,2:-8,3:-4,6:8},['W2','W3','W6']),
+      (12,4,32):(8,{1:'-1/30',2:'11/30',4:'-22/15',8:'32/15'},{1:4,2:-10,4:2,8:4},['W8','T1/2.W8.T1/2','W8.T1/2.W8.T1/2']),
+      (32,12,256):(4,{1:'-1/15',2:'16/15'},{1:8,2:-24,4:16},['W4.T1/2.W4']),
+      (7,2,-8):(6,{1:'-1/40',2:'-1/10',3:'9/40',6:'9/10'},{1:3,2:-3,3:-9,6:9},['W2','W3','W6']),
+      (11,3,-1):(5,{1:'-1/24',5:'25/24'},None,['W5'])}
+def word(w,M):
+    g=(F(1),F(0),F(0),F(1))
+    for x in w.split('.'):
+        if x.startswith('W'): y=AL(int(x[1:]),M)
+        else:
+            j,k=map(int,x[1:].split('/')); y=(F(1),F(j,k),F(0),F(1))
+        g=mul(g,y)
+    return g
+for fam,(M,gam,tr,words) in FAM2.items():
+    base=[(F(v)/d**2,(F(d),F(0),F(0),F(1))) for d,v in gam.items()]
+    res=[]
+    for w in words:
+        g=word(w,M); terms=[(co,mul(gd,g)) for co,gd in base]
+        cts=[(CT(terms,a_,c_),CT(base,a_,c_)) for a_,c_ in cusps(M)]
+        ratios=set(x/y for x,y in cts if y!=0); zeros=all(x==0 for x,y in cts if y==0)
+        res.append((w,list(ratios)[0] if len(ratios)==1 and zeros else 'FAIL'))
+    print(fam,'(unshifted, level %d) constant terms: h|eta = chi h with'%M,res)
 for fam,(M,gam,tr) in FAM.items():
     a,b,c=fam
     h=[sum(F(v)*E4c(d)[n] for d,v in gam.items()) for n in range(NQ)]

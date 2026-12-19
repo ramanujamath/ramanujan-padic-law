@@ -1,3 +1,8 @@
+(10, 3, 9) (unshifted, level 6) constant terms: h|eta = chi h with [('W2', Fraction(-1, 1)), ('W3', Fraction(1, 1)), ('W6', Fraction(-1, 1))]
+(12, 4, 32) (unshifted, level 8) constant terms: h|eta = chi h with [('W8', Fraction(-1, 1)), ('T1/2.W8.T1/2', Fraction(1, 1)), ('W8.T1/2.W8.T1/2', Fraction(-1, 1))]
+(32, 12, 256) (unshifted, level 4) constant terms: h|eta = chi h with [('W4.T1/2.W4', Fraction(1, 1))]
+(7, 2, -8) (unshifted, level 6) constant terms: h|eta = chi h with [('W2', Fraction(1, 1)), ('W3', Fraction(-1, 1)), ('W6', Fraction(-1, 1))]
+(11, 3, -1) (unshifted, level 5) constant terms: h|eta = chi h with [('W5', Fraction(-1, 1))]
 (17, 6, 72) (1) h(tau+1/2) = 1/24 E4(1tau) + -1/6 E4(2tau) + -3/8 E4(3tau) + 3/2 E4(6tau) (exact to q^79; Sturm bound for Gamma_0(24) is 16)
     id (3) constant terms: h~|eta = chi h~ with chi = 1  (4) x-invariance err 1.8e-17 sqrtP sign {1}
     W2 (3) constant terms: h~|eta = chi h~ with chi = -1  (4) x-invariance err 7.8e-13 sqrtP sign {-1}
