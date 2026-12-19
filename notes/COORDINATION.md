@@ -854,3 +854,4 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Consequence: cor:p2term and prop:legtransport(3) are unconditional for the eleven Leg series. Conjecture A for them now rests only on the mod-p good-side evaluation stated after prop:legtransport.
 - Checks: scripts/leg_rho_proof.py, data/anomalous/outside/leg_rho_proof.txt.
 - NOTE FOR THE JOURNAL-MANUSCRIPT TASK: port cor:rholeg; update the open list ((rho) for Leg32/Leg54 is no longer open).
+- Round 22, evaluation of the good-side sum: not done. Y (D_g Y = -w(1-108w)^{-3/2}) has no closed form P(w)(1-108w)^e + const with deg P <= 3, e in {-1/2, 1/2, -3/2}; it is a variation-of-parameters (Clausen symmetric-square) object, so the mod-p evaluation needs a real identity. The rational W of the Leg series show no simple pattern in alpha, w0 or 1-lam z. The p^3 law was not attempted.
