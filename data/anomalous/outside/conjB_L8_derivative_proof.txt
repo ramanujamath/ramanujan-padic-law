@@ -1,0 +1,5 @@
+(1) lem:L8vprime, n<60: True
+(2) prop:L8deriv, n<60: True
+(3) sigma_n = 0, n<60: True
+(4) Phi'(n) evaluation, n<=4: ['1.9722e-30', '2.2088e-29', '4.5438e-28', '4.4429e-27', '1.3248e-25']
+(5) partial fractions, n<5: True
