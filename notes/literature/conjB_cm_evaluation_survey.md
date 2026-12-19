@@ -137,3 +137,10 @@ data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). S
   The link with S_p is the anomaly (first row of Phi is not the truncation mod p^4).
 - GZ test (rem:eiscmethod(6)): R_p = ((S_p - T_p)/p^3 - cL) mod p is not a fixed multiple of (p log_p Y)/p^3: (10,3,9) 1/54 ratios 5,4,59 at
   p = 7,13,61; at -1/12, p = 13, v_p(p log_p Y) >= 4 but R_p = 10. scripts/conjB_gz_dilog_test.py.
+
+## H. Follow-up 4: Theorem thm:eisL (L8 and (10,3,9))
+- lem:hform (proved): theta_q t = t f^2 (1-at+ct^2) (Wronskian of L_2), theta_q x = x F sqrt(P) (Wronskian of L_3), h = F^2 sqrt(P) =
+  f^4 (1-2at+6ct^2-2act^3+c^2t^4); eta quotients for f, t (N = 6, 8); h in M_4(Gamma_0(N)) (Gordon-Hughes, Ligozat); Sturm bound 4, checked to q^59.
+- lem:genusW: class groups of all forms of d tau_z elementary 2-groups (23 series); W rational (table). scripts/conjB_genus_W.py.
+- thm:eisL: unique overconvergent xi (via Bannai-Kings + uniqueness), residue congruence == -c L(3-p,chi)/(2bz). Proof carries [Jha] Secs 5-6
+  over; normalizations checked numerically (52/52). rem:eisLstatus: Conj B for these 23 series <=> anomaly congruence at order p^3.
