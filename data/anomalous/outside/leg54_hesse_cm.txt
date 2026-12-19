@@ -1,0 +1,85 @@
+# leg54_hesse_cm.txt: output of scripts/leg54_hesse_cm.gp (thm:leg54cycle (c)).
+# 'exact: (beta*conj(beta))^d * target^d = 1' is an exact identity in K_z; target = W^(4e) (rational W) or (W/W')^(4e) (quadratic W),
+# e = rho_z (rational) or rho_z/2 (quadratic); beta is the norm to K_z of the pairing over L = K_z(sqrt f(x_T)).
+   realprecision = 154 significant digits (150 digits displayed)
+   period normalization: orders of the units divided out 1 1
+   T over K(sqrt): 4
+   norm check: 0.E-153
+-1/1350: t = -5/18*a^3 + 5/9*a + 1/2  D = -48  deg psi = 4
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = -1.4916681462400413487 E-154
+   X_inf - b_inf(W_tab) = 5.966672584960165395 E-154
+   e = 4
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 1.4 s
+   period normalization: orders of the units divided out 1 2
+   T over K(sqrt): 6
+   norm check: -1.2980708692323871102 E-119
+-1/108: t = -1/8*a^3 + 1/2  D = -24  deg psi = 2
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = -1.2797833394967963474 E-138
+   X_inf - b_inf(W_tab) = 4.475004438720124046 E-154
+   e = 4
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 0.3 s
+   period normalization: orders of the units divided out 3 1
+   T over K(sqrt): 3
+   norm check: 0.E-153
+1/300: t = -1/8  D = -3  deg psi = 3
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = -3.729170365600103372 E-154
+   X_inf - b_inf(W_tab) = -4.773338067968132316 E-153
+   e = -1/3
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 0.2 s
+   period normalization: orders of the units divided out 2 2
+   T over K(sqrt): 3
+   norm check: -2.4850009371066704475 E-126
+-1/3267: t = -11/50*a^3 + 3/50  D = -60  deg psi = 5
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = 6.773351221278183242 E-142
+   X_inf - b_inf(W_tab) = 3.729170365600103372 E-155
+   e = 25/2
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 1.1 s
+   period normalization: orders of the units divided out 1 1
+   T over K(sqrt): -6
+   norm check: 0.E-153
+1/8748: t = -9/40*a^3 + 1/20  D = -75  deg psi = 7
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = -2.983336292480082697 E-154
+   X_inf - b_inf(W_tab) = -4.475004438720124046 E-154
+   e = -15
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 3.4 s
+   period normalization: orders of the units divided out 1 1
+   T over K(sqrt): 3
+   norm check: -5.746931444865019967 E-127
+1/1836: t = -1/40*a^3 + 3/10*a + 1/2  D = -51  deg psi = 5
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = -1.4244444971093621003 E-141
+   X_inf - b_inf(W_tab) = -2.386669033984066158 E-153
+   e = -1/2
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 1.0 s
+   period normalization: orders of the units divided out 1 1
+   T over K(sqrt): 3
+   norm check: -2.8891956809746612352 E-126
+1/110700: t = -5/704*a^3 + 75/352*a + 1/2  D = -123  deg psi = 11
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = -2.727220358775466912 E-140
+   X_inf - b_inf(W_tab) = 3.013169655404883524 E-152
+   e = -1/2
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 22.8 s
+   period normalization: orders of the units divided out 1 1
+   T over K(sqrt): 3
+   norm check: 0.E-153
+1/326700: t = 55/504*a^3 - 55/504*a^2 - 55/168*a + 197/504  D = -147  deg psi = 13
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = -4.475004438720124046 E-154
+   X_inf - b_inf(W_tab) = -8.950008877440248092 E-154
+   e = -7
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 44.2 s
+   period normalization: orders of the units divided out 1 1
+   T over K(sqrt): 3
+   norm check: -1.1001852387198589361 E-125
+1/27000108: t = -53/23000*a^3 + 1749/11500*a + 1/2  D = -267  deg psi = 23
+   log|beta| / (-2 sqrt3 sqrt|D| G3) - 1 = 6.409241579984947551 E-142
+   X_inf - b_inf(W_tab) = 7.442976549293934317 E-150
+   e = -1/2
+   exact: (beta*conj(beta))^1 * target^1 = 1
+   time 840.1 s

@@ -1104,3 +1104,13 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - New in digits.tex (after prop:legprimes): thm:leg32cycle (Mellit's cycle {x1+x2=1}, y1-iy2 on the Legendre family; exact CM values at -1/192, 1/576, -1/4032), cor:leg4032 (y=-1/8 exactly given (Mot_z) + Mellit's two local inputs), rem:leg54cycle (Hesse-pencil cycle for Leg54, numerically = G^{(3)}; CM values not computed; 2-torsion matchings give twisted Green functions). rem:legden now covers Leg54 only; open.tex item 3 updated.
 - Scripts: leg32_mellit_cycle.gp, leg32_mellit_regulator.py, leg54_hesse_cycle.py; data in data/anomalous/outside/.
 - Possible follow-up for (10,3,9): the Hesse cycle gives G^{(3)}(., i/sqrt3) explicitly; the (10,3,9) poles lie over j=54000.
+
+### 2026-12-19 (thread: unit exponent for the six Leg series, round 3) — Leg54 CM values, Mellit's local inputs
+- New in digits.tex (after cor:leg4032): thm:leg54cycle (Hesse cycle ({u=u'}, w-w') on E_t x E_{1-t} over Q(t), with torsion corrections;
+  (b) R = -2 sqrt3 G^(3)(., i/sqrt3); (c) exact CM values at all nine Leg54 points, isogenies of degree 2..23), lem:mellitlocal (principal part
+  at tau_u and O(y log y) growth at cusps, for Leg32 and Leg54), cor:legunitexact (table's y for all six real-quadratic Leg series, given
+  (Mot_z) and Mellit's criterion; replaces the den(y) < 10^3400 bound). rem:leg54cycle is now the history remark; rem:legden retitled
+  "other routes"; thm:leg32cycle(b) now cites lem:mellitlocal; open.tex item 3 updated.
+- Pitfall worth knowing: PARI's period basis is fixed only up to units; normalize by the hypergeometric periods (orientB in the script),
+  otherwise signs flip between CM points (and a factor 1/2 appears at the j=0 point 1/300).
+- Script scripts/leg54_hesse_cm.gp (exact; ~25 min, degree-23 case dominates), data/anomalous/outside/leg54_hesse_cm.txt.
