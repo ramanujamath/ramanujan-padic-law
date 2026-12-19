@@ -24,13 +24,13 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The deformed Lucas values modulo $p^4$}}{53}{section*.9}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{($\rho $) in all degrees}}{56}{section*.11}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{60}{section*.12}%
-\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{61}{section.6}%
+\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{62}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{62}{section*.13}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{63}{section*.14}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{64}{section*.14}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{65}{section*.15}%
 \contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{66}{section*.16}%
 \contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{68}{section*.17}%
-\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{70}{section*.18}%
+\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{71}{section*.18}%
 \contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{72}{section*.19}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{78}{section*.20}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{84}{section*.21}%
@@ -42,4 +42,4 @@
 \contentsline {subsection}{\tocsubsection {}{}{Other open points}}{169}{section*.28}%
 \contentsline {section}{\tocsection {}{7}{The seventy series}}{171}{section.7}%
 \contentsline {section}{\tocsection {}{}{Reproducibility}}{172}{section*.29}%
-\contentsline {section}{\tocsection {}{}{References}}{172}{section*.30}%
+\contentsline {section}{\tocsection {}{}{References}}{173}{section*.30}%

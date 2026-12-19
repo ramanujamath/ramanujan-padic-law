@@ -76,3 +76,13 @@ S_p/A == T_p/alpha + Delta_p/A (T_p good-side truncation at w_0, Delta_p truncat
   Leg54 at 1/8748 (one dilog). Not carried out.
 - L8 1/64, L9 -1/54: good families (12,4,16,0), (9,3,-27,0) not hypergeometric; good-side p^4 law would need the
   main paper's Eisenstein-class (KLZ) argument on their modular curves.
+
+## 7. Round 18: Leg54 at 1/8748
+w0 = -1/8640, alpha = 18, beta = 162, 1-108z = 80/81. S_p - (A/alpha)T_p: v_p = 2 at 204, v_p = 1 at 217 of 422 primes
+23 <= p < 3000 (the characters of the two truncations agree / differ). Proof plan (draft rem:rhoall(3)):
+(i) FrobC in the Moebius case (gauge (1-108x)^{-1/2}, transport to the lift): Fermat quotients of 2,3,5;
+(ii) main paper first row mod p^4 + weighted truncation for the good side: the L-value;
+(iii) truncation defect of (1-108x)^{-1/2} G(-x/(1-108x)): zero mod p, harmonic-weighted truncated binomial series
+at y = 108z to order p^3 (finite dilogs). Step (iii) not done.
+L8/L9: KLZ Eisenstein classes exist at all levels; the missing input is an explicit first row mod p^4 for the
+third-order good families.
