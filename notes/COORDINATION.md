@@ -855,3 +855,8 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Checks: scripts/leg_rho_proof.py, data/anomalous/outside/leg_rho_proof.txt.
 - NOTE FOR THE JOURNAL-MANUSCRIPT TASK: port cor:rholeg; update the open list ((rho) for Leg32/Leg54 is no longer open).
 - Round 22, evaluation of the good-side sum: not done. Y (D_g Y = -w(1-108w)^{-3/2}) has no closed form P(w)(1-108w)^e + const with deg P <= 3, e in {-1/2, 1/2, -3/2}; it is a variation-of-parameters (Clausen symmetric-square) object, so the mod-p evaluation needs a real identity. The rational W of the Leg series show no simple pattern in alpha, w0 or 1-lam z. The p^3 law was not attempted.
+
+### Round 23 (agent-M, 2026-12-19): the good-side identity, attempts
+- Adjoint pairing mod p: for any polynomial P with D_g P == f on [1,(p-1)/2], L(P) := [(alpha+beta theta)P](w0) == sum_j f_j tau_j/(j^3 g_j), tau_k the partial tails of the Ramanujan sum. This uses only L(G_{<k3}) == 0 (main paper) and is the Abel-summed form of the sum in prop:legtransport; no new evaluation follows.
+- Gosper test: tau_k is not R(k) g_k w0^k mod p with R of degree <= 2/2 (scripts/leg_goodside_gosper_test.py). No elementary closed form for Y either (round 22). A WZ pair for these level-3 points, or a direct Frobenius-transport argument (lift change sigma'(w) = w(x^p) vs w^p, as in thm:FrobC), are the remaining routes; neither was carried out. p^3 law not attempted.
+- NOTE FOR THE JOURNAL-MANUSCRIPT TASK: nothing new to port this round.
