@@ -969,3 +969,5 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 
 - agent-K (2026-12-19, round 7): the level-3 input f is computed for d1 = 21, 13, 12 (scripts/a2_level3_input.py), integral through q^11.
   Weight-one denominators on X_0(24) etc. need vector-valued Weil-representation software (Sage/weilrep); not installed; asked Sumit.
+- Follow-up 2: rem:eiscmethod(4) p-adic Theorem c (Katz Eisenstein theta^{-2}h^flat at ordinary CM points gives c L mod p, 33/33 cases);
+  prop:passage split does not isolate the L-term; rem:eiscmethod(5) conjectures dilogs = conductor-p GZ term (untested). Journal 220 pp, clean.

@@ -117,3 +117,13 @@ The published fit (fit_p3q2_lean_extra.json, 199 features) also uses finite dilo
 primes and held out at 188/188, so the fit does not determine the L-coefficient. The equivalent fit with coefficient 7/2 (the
 Eisenstein prediction) holds at all 384 primes < 3000 (scripts/leg54_3267_Lcoef_check.py,
 data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). So obs:eisc holds for 49/49 series.
+
+## F. Follow-up: the p-adic counterpart, the split of prop:passage, the dilogarithms
+- p-adic Theorem c: theta^{-2}h^flat (Katz's p-adic Eisenstein series of h) is sqrt(P) R0(x)/H_F(x)^((p-1)/2) mod p (R0 a polynomial;
+  degree 6 at p=7, 24 at p=11 for L8), and -2b z B theta^{-2}h^flat(z)/sqrt(P(z)) == c L(3-p,chi_D) mod p at all 33 ordinary cases tested
+  (L8: 5 series, p = 11,13,19,29,31; (10,3,9): 6 series, p = 11..37). scripts/conjB_katz_eisenstein_modp.py,
+  data/anomalous/outside/conjB_katz_eisenstein_modp.txt. Paper: rem:eiscmethod(4).
+- The Frobenius-matrix terms of prop:passage (pBm0(z^p)Phi02 + p^3 m0(q^2/2 c1/p + q c2/p^2)) are NOT the L-term for L8 at 1/64
+  (no small fit with L, q2^2, B_{p-3} at 10 primes): the split defect/Frobenius is not the motivic split.
+- Conjectural source of the dilogarithms (rem:eiscmethod(5)): the conductor-p Gross-Zagier term log_p Y of notes/p3_padic_gross_zagier.md,
+  which has v_p(p log_p Y) = 3, i.e. sits exactly at p^3. Not tested.
