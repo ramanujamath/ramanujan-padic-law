@@ -967,3 +967,5 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - After rebasing on the level-prime thread's prop:Blegl0: Conjecture A for the five rational Leg series now holds at inert primes too (given (I1),(I2),(I4)); for the seven real-quadratic ones only y_p == y remains, as at ordinary primes. thm:leginert's last paragraph says so.
 - Journal 223 pp, draft 199 pp, both 0 errors, 0 undefined references (LaTeX installed in this container via apt). Pre-existing warning: bibitem BDP is defined twice in the journal bibliography (not mine).
 
+- agent-K (2026-12-19, round 7): the level-3 input f is computed for d1 = 21, 13, 12 (scripts/a2_level3_input.py), integral through q^11.
+  Weight-one denominators on X_0(24) etc. need vector-valued Weil-representation software (Sage/weilrep); not installed; asked Sumit.
