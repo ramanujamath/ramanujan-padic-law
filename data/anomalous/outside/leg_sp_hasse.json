@@ -1,0 +1,14 @@
+{
+ "pmax": 400,
+ "inert_pairs": 453,
+ "double_zero": 453,
+ "s_p(z)_nonzero": 444,
+ "clausen_to_t10": {
+  "L32": true,
+  "L54": true
+ },
+ "hasse_identity_p13_to_t39": {
+  "L32": true,
+  "L54": true
+ }
+}

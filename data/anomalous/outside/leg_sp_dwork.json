@@ -1,0 +1,2972 @@
+{
+ "records": [
+  {
+   "fam": "L32",
+   "p": 7,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 4,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 10,
+   "deg_w_mod_p3": 16,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 35,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 21,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 0.2
+  },
+  {
+   "fam": "L54",
+   "p": 7,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 5,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 9,
+   "deg_w_mod_p3": 24,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 35,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 28,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 42,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 21,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 35,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 35,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 14,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 0.9
+  },
+  {
+   "fam": "L32",
+   "p": 11,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 3,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 16,
+   "deg_w_mod_p3": 48,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 55,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 88,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 0.5
+  },
+  {
+   "fam": "L54",
+   "p": 11,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 1,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 16,
+   "deg_w_mod_p3": 48,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 44,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 110,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 22,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 22,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 33,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 0.7
+  },
+  {
+   "fam": "L32",
+   "p": 13,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 9,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 18,
+   "deg_w_mod_p3": 84,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 39,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 52,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 0.7
+  },
+  {
+   "fam": "L54",
+   "p": 13,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 4,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 18,
+   "deg_w_mod_p3": 84,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 91,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 39,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 143,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 65,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 104,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 39,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 1.2
+  },
+  {
+   "fam": "L32",
+   "p": 17,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 2,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 24,
+   "deg_w_mod_p3": 144,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 119,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 85,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 1.6
+  },
+  {
+   "fam": "L54",
+   "p": 17,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 9,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 25,
+   "deg_w_mod_p3": 126,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 136,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 255,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 187,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 17,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 136,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 119,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 2.0
+  },
+  {
+   "fam": "L32",
+   "p": 19,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 3,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 28,
+   "deg_w_mod_p3": 160,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 114,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 171,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 76,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 2.2
+  },
+  {
+   "fam": "L54",
+   "p": 19,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 6,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 27,
+   "deg_w_mod_p3": 180,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 114,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 228,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 209,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 228,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 266,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 152,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 95,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 114,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 114,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 3.0
+  },
+  {
+   "fam": "L32",
+   "p": 23,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 6,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 34,
+   "deg_w_mod_p3": 240,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 506,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 460,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 69,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 4.5
+  },
+  {
+   "fam": "L54",
+   "p": 23,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 21,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 34,
+   "deg_w_mod_p3": 240,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 414,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 460,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 460,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 391,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 184,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 46,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 207,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 138,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 253,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 5.2
+  },
+  {
+   "fam": "L32",
+   "p": 29,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 21,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 42,
+   "deg_w_mod_p3": 420,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 261,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 638,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 580,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 11.0
+  },
+  {
+   "fam": "L54",
+   "p": 29,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 18,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 43,
+   "deg_w_mod_p3": 390,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 464,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 638,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 232,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 754,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 406,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 696,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 406,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 725,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 203,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 12.1
+  },
+  {
+   "fam": "L32",
+   "p": 31,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 10,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 46,
+   "deg_w_mod_p3": 448,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 465,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 744,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 589,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 14.6
+  },
+  {
+   "fam": "L54",
+   "p": 31,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 26,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 45,
+   "deg_w_mod_p3": 480,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 310,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 465,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 248,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 465,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 496,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 248,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 496,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 15.5
+  },
+  {
+   "fam": "L32",
+   "p": 37,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 36,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 54,
+   "deg_w_mod_p3": 684,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 925,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 333,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1332,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 31.0
+  },
+  {
+   "fam": "L54",
+   "p": 37,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 32,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 54,
+   "deg_w_mod_p3": 684,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 851,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 814,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 444,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 74,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1147,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 962,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 629,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 111,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 33.3
+  },
+  {
+   "fam": "L32",
+   "p": 41,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 40,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 60,
+   "deg_w_mod_p3": 840,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1025,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1271,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1558,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 50.0
+  },
+  {
+   "fam": "L54",
+   "p": 41,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 18,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 61,
+   "deg_w_mod_p3": 798,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 41,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1230,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1353,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 82,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 41,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1066,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 779,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 902,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 51.6
+  },
+  {
+   "fam": "L32",
+   "p": 43,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 42,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 64,
+   "deg_w_mod_p3": 880,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1247,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 43,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1075,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 62.6
+  },
+  {
+   "fam": "L54",
+   "p": 43,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 29,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 63,
+   "deg_w_mod_p3": 924,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 172,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 430,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1462,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1462,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1591,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 129,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1075,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1419,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 344,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 65.0
+  },
+  {
+   "fam": "L32",
+   "p": 47,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 20,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 70,
+   "deg_w_mod_p3": 1056,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1128,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1363,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 799,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 95.0
+  },
+  {
+   "fam": "L54",
+   "p": 47,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 39,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 70,
+   "deg_w_mod_p3": 1056,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 2021,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 282,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1598,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 282,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 940,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 799,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 282,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1269,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 64,
+     "z": "1/27000108",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1739,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 99.8
+  },
+  {
+   "fam": "L32",
+   "p": 53,
+   "chi": 1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 15,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 78,
+   "deg_w_mod_p3": 1404,
+   "series": [
+    {
+     "i": 53,
+     "z": "-1/192",
+     "type": "inert",
+     "eta": -1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1696,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 54,
+     "z": "1/576",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 2014,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 55,
+     "z": "-1/4032",
+     "type": "split",
+     "eta": 1,
+     "eps": 1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 1325,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 170.4
+  },
+  {
+   "fam": "L54",
+   "p": 53,
+   "chi": -1,
+   "w_div_p2": true,
+   "minus_lambda_fails": true,
+   "gamma": 35,
+   "W_ok": true,
+   "Phi_mod_p_ok": true,
+   "deg_Phi_mod_p3": 79,
+   "deg_w_mod_p3": 1350,
+   "series": [
+    {
+     "i": 56,
+     "z": "-1/108",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 477,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 57,
+     "z": "1/300",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1378,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 58,
+     "z": "-1/1350",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 1802,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 59,
+     "z": "1/1836",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 477,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 60,
+     "z": "-1/3267",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 689,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 61,
+     "z": "1/8748",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 53,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 62,
+     "z": "1/110700",
+     "type": "split",
+     "eta": -1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      1
+     ],
+     "nu_pred": 1,
+     "T_ok": true,
+     "LD_mod_p2": 106,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    },
+    {
+     "i": 63,
+     "z": "1/326700",
+     "type": "inert",
+     "eta": 1,
+     "eps": -1,
+     "eps_is_chi": true,
+     "nu": [
+      -1
+     ],
+     "nu_pred": -1,
+     "T_ok": true,
+     "LD_mod_p2": 0,
+     "Sp_ok": true,
+     "X_ok": true,
+     "HypT_ok": true,
+     "fit_ok": true
+    }
+   ],
+   "sec": 179.6
+  }
+ ],
+ "summary": {
+  "pmax": 54,
+  "records": 26,
+  "W_ok": 26,
+  "w_div_p2": 26,
+  "Phi_mod_p_ok": 26,
+  "minus_lambda_fails": 26,
+  "pairs": 142,
+  "inert_pairs": 76,
+  "T_ok": 142,
+  "T_ok_inert": 76,
+  "Sp_ok": 142,
+  "Sp_ok_inert": 76,
+  "X_ok": 142,
+  "X_ok_inert": 76,
+  "HypT_ok": 142,
+  "eps_is_chi": 142,
+  "fit_ok": 142,
+  "fit_ok_inert": 76,
+  "fit_tested": 142,
+  "fit_tested_inert": 76
+ }
+}
