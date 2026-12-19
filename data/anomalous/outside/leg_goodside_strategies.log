@@ -1,0 +1,11 @@
+# scripts/leg_goodside_strategies.py, round 25 (2026-12-19). All four tests negative.
+# --frob 54: best LLL vector (height ~1e61, i.e. no small relation):
+(21104433645579488486682840183727715973600373704306826301016850, [-21104433645579488486682840183727715973600373704306826301016850, 7441572653796959003
+# --apery: no companion found (only 'done' lines):
+---- companion test
+y 1/4 done
+y -1/8 done
+y 1/64 done
+# --clos: number of 'no solution' ansatz runs out of 18:
+18
+# --tau and --harm: see script; nullity 0 at every degree <= 8, LLL heights ~1e22.

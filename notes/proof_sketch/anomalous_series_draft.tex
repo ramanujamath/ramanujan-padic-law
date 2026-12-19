@@ -2128,6 +2128,31 @@ So for the eleven Legendre-type series of Proposition~\ref{prop:legpull}(1) Conj
 \]
 Part (3) was checked against the series directly for all twelve Leg32 and Leg54 series and all admissible $23\le p<400$ ($836$ of $836$; \texttt{data/anomalous/outside/leg\_anomaly\_transport.txt}). We have not proved this evaluation; it is the only step left for Conjecture~\ref{conj:A} for these series.
 
+\begin{remark}[the good-side sum: classical form, and routes that do not work]\label{rem:legclassical}
+Put $a=\frac12$, $r=16$, $h_j=\binom{2j}j^2$ for Leg32 and $a=\frac13$, $r=27$, $h_j=\frac{(3j)!}{j!^3}$ for Leg54. Then $\lambda=4r$, $g_k=\binom{2k}kh_k$, and $c_j=-\frac2\lambda e_j$ with $e_j=\frac{r^j}{j^2h_j}=B(j,a)\,B(j,1-a)$ (Beta values), since $f_j=-\frac{2j}\lambda\binom{2j}j\bigl(\frac\lambda4\bigr)^j$.
+\begin{enumerate}
+\item \emph{Hadamard factorization} (proved). $Y_k=-\frac2\lambda\binom{2k}kK_k$ with $K_k=h_k\sum_{j\le k}e_j$, and $K=\sum_kK_ku^k$ solves the second-order inhomogeneous equation $\bigl(\theta^2-ru(\theta+a)(\theta+1-a)\bigr)K=\frac{ru}{1-ru}$: from $K_k/h_k-K_{k-1}/h_{k-1}=e_k$ and $h_k/h_{k-1}=r(k-1+a)(k-a)/k^2$ one gets $k^2K_k=r(k-1+a)(k-a)K_{k-1}+r^k$. So $Y$ is the Hadamard product of $(1-4w)^{-1/2}$ with an inhomogeneous solution of the Legendre (resp.\ cubic) equation with rational right side.
+\item \emph{Ap\'ery form modulo $p$} (proved). Let $n=\frac{p-1}2$, and $N=n$ for Leg32, $N=\lfloor\frac p3\rfloor$ for Leg54. For $0\le k,j\le N$,
+\[
+g_k\equiv\binom nk\binom Nk\binom{N+k}k\lambda^k,\qquad e_j\equiv\frac{(-1)^j}{j^2\binom Nj\binom{N+j}j}\pmod p,
+\]
+by $(c)_k/k!\equiv(-1)^k\binom{\langle-c\rangle}k$ and $\langle-a\rangle+\langle a-1\rangle=p-1$. Hence, for Leg32,
+\[
+\sum_{k\le n}(\alpha+\beta k)Y_kw_0^k\equiv\frac2\lambda\sum_{k\le n}(\alpha+\beta k)\binom nk^2\binom{n+k}k(64w_0)^k\sum_{m=1}^k\frac{(-1)^{m-1}}{m^2\binom nm\binom{n+m}m}\pmod p,
+\]
+so the inner sums are exactly Ap\'ery's for $\zeta(2)$, at $n=\frac{p-1}2$. For Leg54 the terms $k\le N$ have the same shape, and for $N<k\le n$ the sequence $Y$ is the same recurrence restarted at $N+1$, because $(k-\frac13)(k-\frac23)\equiv0\pmod p$ at $k=N+1$.
+\item \emph{Classical form} (numerical). Let $(a_0,b_0)$ be the primitive integer pair proportional to $(\alpha,\beta)=\mu(a_0,b_0)$. The evaluation after Proposition~\ref{prop:legtransport} is equivalent to $\sum_{k\le n}(a_0+b_0k)g_kw_0^k\sum_{j\le k}e_j\equiv-\frac{\lambda}{8cz\mu}\,\varepsilon_p\bigl(\frac{1-\lambda z}p\bigr)\chi(p)\,r_p\pmod p$, where $r_p$ is the fitted $p^2$ coefficient and $\varepsilon_p=\chi_{-4}(p)$ for Leg32, $\chi_{-3}(p)$ for Leg54. For $z=\frac1{576},-\frac1{192},\frac1{8748},\frac1{300}$ this reads, modulo $p$,
+\begin{align*}
+\sum_{k\le n}\frac{(6k+1)\binom{2k}k^3}{(-512)^k}\sum_{j=1}^k\frac{16^j}{j^2\binom{2j}j^2}&\equiv6\Bigl(\frac2p\Bigr)q_p(3),\\
+\sum_{k\le n}\frac{(6k+1)\binom{2k}k^3}{256^k}\sum_{j=1}^k\frac{16^j}{j^2\binom{2j}j^2}&\equiv12\,b_3(p),\\
+\sum_{k\le n}\frac{(9k+1)\binom{2k}k^2\binom{3k}k}{(-8640)^k}\sum_{j=1}^k\frac{27^j\,j!^3}{j^2(3j)!}&\equiv\frac{18}5\Bigl(\frac5p\Bigr)\bigl(q_p(2)+2q_p(3)\bigr),\\
+\sum_{k\le n}\frac{(5k+1)\binom{2k}k^2\binom{3k}k}{(-192)^k}\sum_{j=1}^k\frac{27^j\,j!^3}{j^2(3j)!}&\equiv-\frac{10}3\bigl(q_p(2)-2q_p(5)\bigr),
+\end{align*}
+where $(2+\sqrt3)^{p^2-1}\equiv1+p\,(a+b_3(p)\sqrt3)\pmod{p^2}$. All twelve statements (the other eight with Fermat quotients or $S$-units of $\Q(\sqrt{1-\lambda z})$) hold at every admissible prime $23\le p<200$, $446$ of $446$, with the left side computed from the definition (\texttt{scripts/leg\_goodside\_classical.py}, \texttt{data/anomalous/outside/leg\_goodside\_classical.txt}).
+\item \emph{What does not work} (\texttt{notes/survey/leg\_goodside\_literature.md}, \texttt{scripts/leg\_goodside\_strategies.py}). We found no evaluation in the literature of truncated Ramanujan-type sums weighted by partial sums of inverse central binomials; Z.-W.~Sun's harmonic-weighted sums are the closest family. The weight is not reducible to what the hypergeometric Frobenius matrix controls: on about $140$ primes, $\sum_{k\le n}(\alpha+\beta k)Y_kw_0^k$ is not a small rational combination of the truncations weighted by the first two Frobenius-log columns $\partial_v\log g_k(v)$, $\partial_v^2g_k(v)/g_k$ and of Fermat quotients times $\sum g_kw_0^k$, $\sum kg_kw_0^k$, nor of harmonic-weighted truncations (LLL). There is no closed form of $Y$ in the Clausen variable as a combination of $K^2,K\theta K,(\theta K)^2,1$ with algebraic coefficients and logarithms of $1-2t$, $1-t$, no Ap\'ery-type companion recurrence in the index $N$ at $64w_0=\frac14,-\frac18,\frac1{64}$, and the partial sums of the Ramanujan series are not hypergeometric modulo $p$. WZ pairs are known only for some of the good sides, and the $C$-side truncation has no known $q$-analogue, so creative microscoping does not apply directly. The right sides are $p$-adic logarithms of $S$-units of $\Q(\sqrt{1-\lambda z})$, the field of the Clausen point $t_0=\frac12(1-\sqrt{1-\lambda w_0})$. This suggests a proof through the extension of motives defined by the inhomogeneous equation: the truncation of $Y$ as a new entry of a $4\times4$ Frobenius matrix (an extended ($\rho$)), evaluated at $w_0$ by a Coleman integral of a logarithmic form. We have not carried this out.
+\end{enumerate}
+\end{remark}
+
 \subsubsection*{(L1$_v$) for L9 and $(17,6,72)$}
 For the families with a geometric weight the deformed congruence follows from the proofs of (L1) themselves: in those proofs the upper digit $j$ enters only polynomially, and the deformation replaces it by $j+v$.
 
