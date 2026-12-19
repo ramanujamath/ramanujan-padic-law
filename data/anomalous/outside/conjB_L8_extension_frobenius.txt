@@ -1,0 +1,12 @@
+# obs:L8extfrob, 2026-12-19 (scripts/conjB_L8_extension_frobenius.py logic; runs below from the development scripts)
+# K=3, mu = chi(p) p^2: unique eta, overconvergent (degree of N after subtraction / truncation M), eta' = eta/(mu-1):
+p=17 chi=+1 consistent deg 143/238  eta' = 0 mod p^2, eta'/p^2 = 16 mod p   (-chi L/4 = 16)
+p=19 chi=-1 consistent deg 160/266  eta' = 0 mod p^2, eta'/p^2 =  8 mod p   (-chi L/4 =  8)
+p=23 chi=-1 consistent deg 195/322  eta' = 0 mod p^2, eta'/p^2 = 20 mod p   (-chi L/4 = 20)
+p=29 chi=+1 consistent deg 246/406  eta' = 0 mod p^2, eta'/p^2 =  4 mod p   (-chi L/4 =  4)
+p=31 chi=-1 consistent deg 263/434  eta' = 0 mod p^2, eta'/p^2 = 26 mod p   (-chi L/4 = 26)
+p=37 chi=+1 consistent deg 314/518  eta' = 0 mod p^2, eta'/p^2 = 19 mod p   (-chi L/4 = 19)
+p=41 chi=+1 consistent deg 347/574  eta' = 0 mod p^2, eta'/p^2 = 21 mod p   (-chi L/4 = 21)
+# with mu = +p^2 instead, no consistent eta at p = 19, 23 (chi = -1).
+# Xi = ((1+6 theta)(xi - eta F))(1/64): Xi == chi(p) p^2 T1 mod p^3 at p = 17,19,23,29,31 (K=3) and 19,23,29,31,37 (K=4).
+# K=4: (Xi - chi p^2 T1)/p^3 mod p = 17,4,4,1,10 at p = 19,23,29,31,37; no fit with <= 2 terms among L, chi L, q2, chi q2, q2^2, chi q2^2, Y, chi Y, 1, chi.
