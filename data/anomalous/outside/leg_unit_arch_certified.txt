@@ -1,0 +1,9 @@
+certify: interval arithmetic at 360 digits, 900 terms
+ Leg54: c in 1 + [-1.74e-359, 1.63e-359], p0 = d/c, width 2.19e-359
+   series 56: y - y_table in [-4.37e-359, 4.23e-359]
+   series 59: y - y_table in [-1.67e-358, 1.34e-358]
+   series 60: y - y_table in [-2.23e-359, 2.28e-359]
+   series 62: y - y_table in [-4.76e-358, 3.92e-358]
+   series 64: y - y_table in [-1.65e-355, 4.17e-356]
+ Leg32: c in 1 + [-1.39e-359, 1.39e-359], p0 = d/c, width 2.17e-359
+   series 55: y - y_table in [-1.07e-360, 1.09e-360]

@@ -1048,3 +1048,21 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - 2026-12-19 (p^3 anomaly thread, round 3): lem:up1L8 proves u_{p-1} ≡ χ_{-4}(p)2^{5(p-1)} mod p^2 for L8 (Morley). rem:L8laws: the companion second digit and the derivative sum Y for L8 at 1/64 stay numerical (11≤p<700); Casoratian closed form for s_k checked; no telescoping certificate of degree ≤5; Coleman route needs a second-order p-adic Gross–Zagier. Uniform proof of (E) still open.
 - 2026-12-19 (p^3 anomaly thread, round 4): harmonic-sum / level-4 finite-MZV route for the L8 companion sums tried; it does not start (rem:L8laws (4),(5)). Combined law simplifies to T1+pY ≡ -(1/2)(1-2p)q2~ - (p/2)χL mod p^2; s_n/v_n -> G/4 (Catalan); no weight-≤2 binomial-harmonic form of s_n; no mod-p £1/£2 congruence for the truncated second solution. Needs a closed second solution (Zudilin-type double sum) first.
 - 2026-12-19 (p^3 anomaly thread, round 5): prop:L8second proves a closed form for L8's companion: 4 s_n = Σ_k t(n,k)(E_k + F_k(H_k − H_{n−k} + O_{n−k} − O_k)), with 4G v_n − 16 s_n = c_n Σ_{t≥0}(−1)^t (t+1)_n/(t+1/2)_{n+1}^2 (Zudilin-type, Catalan G). rem:L8second: next steps (double-sum reduction of T1 mod p^2; deformed linear form X_k(w) for Y), not yet done.
+
+### 2026-12-19 — thread "Prove the unit exponent for the six real-quadratic Leg32/Leg54 series"
+- NEW subsubsection "The unit exponent of the Legendre-type series" in journal sec/digits.tex, right after rem:leginertroutes:
+  prop:leggreen, obs:legarch, thm:legmot, prop:legarch, prop:legprimes, rem:legden. rem:legremain(2) and open.tex item 3 updated;
+  draft gets a pointer remark (rem:legunitdraft). I did not touch sec/ordinary.tex (y = 0 thread's sections).
+- Green identity (proved, as thm:A1 / prop:greenident; no period condition since S_4 = 0): G^(3)_2(tau, i/sqrt3) = -(27/2) V (Leg54),
+  G^(4)_2(tau, i/2) = -8 V (Leg32), V = E2 + (E3 - p0)/(2 pi y) from t-series; p0 = 8pi^2/(3K) E_N(tau_u,2) = L(chi,2)/2 (numerically).
+- X_inf(z) = 2cBz V/(1 - lam z) equals log W (rational) / b_inf(W) (quadratic) for all 12 Leg series to 1e-345, incl. unit exponents.
+  Single-pair GZ shape sqrt(D_z D_u) G = rho_z log|W| or rho_z/2 log|W/W'| with rho_z simple rationals (lattice sums, 8 digits).
+- (Mot_z) for all 12 (thm:legmot): Leg54 via the level-3 phantom of thm:poleCM steps (1)-(2) (tau_u ordinary on X_1(3));
+  Leg32 via a rational level-2 threefold (Y^2 = X^3 + a2 X^2 + a4 X) and degeneracy maps pi_1, pi_2: X_0(4) -> X_0(2)
+  (pi_1^{-1}(elliptic pt) = {(1+i)/2}, pi_2^{-1}(i) = {i/2, (1+i)/2}).
+- prop:legarch: (Arch') with (c, p0) fitted from 1/300, -1/1350 (Leg54) and 1/576, -1/192 (Leg32); interval arithmetic (mpmath.iv,
+  360 digits, 900 terms, majorant tail): |y - y_table| < 1e-354 for all six. c = 1 and p0 = L(chi,2)/2 to 1e-350.
+- prop:legprimes: congruence holds at all primes 23 <= p < 15000 (0 failures); split primes with beta_p(u) != 0 give product > 1e3110.
+  So given (Mot_z), y = y_table unless den(y) > 1e3400. OPEN: an effective denominator (BEY level 3 with d1 = 1, d2 = -12: cover level
+  ~ 12 Delta^2; or BLY kappa at primes of N D_z D_u; or a Mellit-type explicit cycle on E x E/C_N).
+- Scripts: leg_unit_arch.py (--certify), leg_unit_primes.py, leg_green_lattice.py. Journal 253 pp, draft 204 pp, both clean.
