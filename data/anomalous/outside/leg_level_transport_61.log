@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+L32 PF True {'tau_u': '(0.0 + 0.5j)', 'D_u': -16, 'lambda_u': '0'}
+L54 PF True {'tau_u': '(4.27572704527779310572622e-693 + 0.5773502691896257645091488j)', 'D_u': -12, 'lambda_u': '0'}
+61 L54 1/8748 l = 3 D_tau -75 {'factor': '320*t^2 - 320*t - 1', 'deg_h': 2, 'w': '2', 'constant': True, 'c_l^2': '256/25', 'K*tr': '-8/5', 'c_l': '-16/5', 'pred': '-4/5', 'match': False}

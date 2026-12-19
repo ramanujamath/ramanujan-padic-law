@@ -126,3 +126,6 @@ Proposition `prop:Bleg`, Corollary `cor:legremain`, Remark `rem:legremain`).
 - Dead end noted: pushing E_z to X(1) by a trace and computing at the level prime on a curve with good reduction does
   not work, because the trace brings in the Tate classes at the other preimages of j(tau_z), so it is a different
   extension.
+
+## Round 28 (2026-12-19): the level prime
+The level-prime local terms (2 for Leg32, 3 for Leg54) are computed by the families-section method (Picard-Lefschetz with finite monodromy on the Legendre and Hesse covers), not by an explicit semistable model of X_0(4) at 2 or X_0(3) at 3. Values: 0 for all series except 1/8748, where c_3 = -4/5, matching the fits. See prop:Blegl0 in the journal and notes/COORDINATION.md round 28.
