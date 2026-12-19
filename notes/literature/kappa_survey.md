@@ -270,3 +270,9 @@ written); (ii) explicit t for d2 = −3, N_Δ at P_{−3} (Howard–Madapusi exp
 - Still not computed: the Weyl-vector denominator κ and the weight-1 coefficient denominators for ρ_{N_Δ(−1)}; possibly den(f).
 - Leg series: the route needs a Leg analogue of thm:A1/prop:A2prime and a level-3 (D_u = −12) or level-4 (D_u = −16) theorem;
   recorded in rem:legremain(2).
+
+## Twelfth pass (agent K, 2026-12-19): y = 0 for 1/900 given (Mot_z)
+- Done in thm:y900. Inputs: Borcherds Thm 13.3 (finite-order character, as stated in Ehlen 2017 Thm 2.8), Shimura 1971 §6 (F_N, reciprocity),
+  Bruinier–Funke Prop 3.5 / BEY Thm 5.2 for CT⟨h,G^+⟩ (one power of 2 left unpinned; only den(c) | 8 matters).
+- Field of definition of the divisor: from the q-expansion principle over Q(ζ192), not from Kudla's canonical models.
+- Remaining three quadratic series: need their own L0 = Zλ ⊕ N_Δ, discriminant kernel, F0, Weyl vectors, Jacobian torsion.

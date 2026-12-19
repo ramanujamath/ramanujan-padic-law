@@ -986,3 +986,10 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - 2026-12-19 same thread, round 2 (user asked to continue): quarter-range / p-adic route tried and negative. Built a mod p³ system (reversal with p-expansion, exact stuffle, (1+x)^p identities at x = 1, ±i, Wolstenholme, H_{(p-1)/2}, H_{⌊p/4⌋} mod p³ and H^{(2)} mod p² from Lehmer / Z.-H. Sun, checked 13 ≤ p < 90): no new level-4 relation, not even the weight-2 one. The weight-2 one actually comes from the two-variable congruences (rem:p3L8 (12)) plus MT11 (6) or (8). Λ is independent of all Bernoulli/Euler/Fermat digit constants. The weight-3 analogue would need a finite functional equation for Σ x^k y^j/(k j²); none found among 55 candidate functions. rem:p3L8 (12) updated; scripts in scripts/l8_C. (C) still open. Paper 230 pp, clean.
 - agent-K (2026-12-19, round 9b): Weyl vectors at all 24 cusps of X_0(192) = ±147214 (integral), via F_K reduction (Borcherds 13.3) + WeilRep.
   For 1/900: K in prop:A2prime explicitly bounded (≈ 12^8·2^78·κ·deg), far below 1e155, modulo 3 checks listed in rem:level3ehlen.
+- agent-K (2026-12-19, round 10): the three checks for 1/900 are done, and y = 0 for 1/900 given (Mot_z) is proved (thm:y900).
+  Constants: X_∞ = χ(Q_z)(√21/288)·S exactly; √504·S = c·Φ_N(F0), c ∈ {±3/8, ±3/4} (a factor 2^e from z_U^± not fixed from the sources);
+  numerics Φ_N(F0) = 48 log|W/W'| to 10 digits give c = 3/4 and log|Ψ(z_U)| = −12^9 log|W/W'| (scripts/a2_phiN_check.py).
+  Field: q-expansion principle (Shimura F_192) puts Ψ^n/C in Q(ζ192)(X0(192)), so div Ψ is defined over Q(ζ192) (no canonical model needed);
+  #J_0(192)(Q(ζ192))_tors | 2^102 (six p ≡ 1 mod 192; scripts/a2_jacobian_torsion192.py). z_U = (15+√−3)/48 is not on div Ψ (F0_0 = O(q^30)).
+  Value in ray class field mod 4608 of Q(√−3) (degree 1769472), [M:k] ≤ 884736. den(y) < 6·10^54 < 10^155. lem:const900, obs:phiN900, thm:y900.
+  Next: same computation for 1/10404 (Δ = −24), −1/396 (Δ = −11), −1/1123596 (Δ = −59).
