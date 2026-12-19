@@ -848,3 +848,9 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - So Conjecture A for the Leg series = (rho) for Leg32/Leg54 (numerical) + one mod-p hypergeometric evaluation (stated for 1/8748 after the proposition). Neither is proved yet. The p^3 law was not attempted this round.
 - NOTE FOR THE JOURNAL-MANUSCRIPT TASK: port prop:legtransport and the paragraph after it; in the open list say that Conjecture A for the Leg series reduces to (rho) for Leg32/Leg54 plus that good-side evaluation.
 - agent-Q (2026-12-19, κ third pass): rem:cmubound (journal + draft): for z = −1/45 den c_μ(f) divides 2^105·3^27 (< 4·10^44) times lcm_d(2d²) over the finitely many d of the Millson principal part and archimedean normalizations, via BLY Lemma 4.3 (r0 = 0), CL20 Thm 4.5 on L_{O,576}, ANS18 Thm 5.1. Remaining for −1/45: the d-set and normalizations. Next: Li's κ̃ for the other four. Bib: ANS18, BF04. Journal 192 pp, draft 179 pp, 0 errors.
+
+### Round 22 (agent-M, 2026-12-19): (rho) proved for Leg32 and Leg54
+- New cor:rholeg (after cor:L1vL9F): (L1_v) for Leg32/Leg54 from prop:L1redv (deformed binomial transform with g_k(v) = (-1)^k G_3(3k)/G_1(k)^3, resp. (-1)^k G_2(2k)^2/G_1(k)^4; (G1_v) by lem:upperdigit; A_p = beta_p, B_p = 0 from thm:L1leg54/thm:L1leg32). Degree bound by K-T after the lattice change diag(1,1,(1-lam x)/x), which removes the double pole at the double root of a(x). Hence (rho) in all degrees for p >= 5.
+- Consequence: cor:p2term and prop:legtransport(3) are unconditional for the eleven Leg series. Conjecture A for them now rests only on the mod-p good-side evaluation stated after prop:legtransport.
+- Checks: scripts/leg_rho_proof.py, data/anomalous/outside/leg_rho_proof.txt.
+- NOTE FOR THE JOURNAL-MANUSCRIPT TASK: port cor:rholeg; update the open list ((rho) for Leg32/Leg54 is no longer open).
