@@ -1224,6 +1224,15 @@ With the $W_z$ of Observation~\ref{obs:G1zhigh}(b) and $d_2=-3$,
 to within $10^{-5}$, the accuracy of the lattice sums (\repofile{scripts/a2\_level3\_identity.py}, output in \repofile{data/anomalous/a2\_level3\_identity.txt}). This is the shape of Remark~\ref{rem:level3t} with $\alpha\bar\alpha=(W_z/W_z')^{\pm72t}$ or $(W_z/W_z')^{\pm18t}$, up to a root of unity, and with $y=0$. The small coefficients $36$ and $-9$ suggest that the true $t$ is small, but they prove nothing about it.
 \end{observation}
 
+\begin{remark}[an explicit replacement for $A_0$]\label{rem:level3ehlen}
+\cite[Appendix~A]{BEYinv} allows any lattice $L'$ of signature $(1,2)$ with a primitive isometry $N_\Delta\hookrightarrow L'$ in place of $\Z\oplus N_\Delta$. Ehlen \cite{Eh17} shows that on a lattice of $\Gamma_0(M)$-type the constant becomes explicit: the multiplier order of a Borcherds product with integral principal part and integral Weyl vectors divides the order of the torsion of the Jacobian of $X_0(M)$ over the field of definition of the cusps, because the divisor of the product is then a degree-zero sum of Heegner divisors and cusps, both defined over that field. Our $N_\Delta$ embeds primitively in such a lattice. Let $L_M=\{(a,b,c)\in\Z^3\}$ with $Q=ac-Mb^2$, the lattice of $X_0(M)$, and take $M=-3\Delta=24,72,33,177$ for the four series. Then $\lambda=(-38,-5,-16)$, $(-114,-5,-16)$, $(-38,-5,-22)$, $(-118,-5,-38)$ has $Q(\lambda)=|\Delta|$ and $\lambda^\perp\cong N_\Delta$ (the reduced forms of $\lambda^\perp(-1)$ and $N_\Delta(-1)$ are both $|\Delta|(x^2+xy+y^2)$; \repofile{scripts/a2\_ehlen\_embed.py}). The cusps of $X_0(M)$ are rational for $M=24,33,177$ and defined over $\Q(\sqrt{-3})$ for $M=72$. Taking the gcd of $\#J_0(M)(\F_p)=\det(p+1-T_p\mid S_2(\Gamma_0(M)))$ over six good primes (with $p\equiv1\bmod3$ for $M=72$) gives
+\[
+\#J_0(24)(\Q)_{\rm tors}\mid 2^3,\qquad \#J_0(72)(\Q(\sqrt{-3}))_{\rm tors}\mid 2^{13}3^2,\qquad \#J_0(33)(\Q)_{\rm tors}\mid 2^3 5^2,\qquad \#J_0(177)(\Q)_{\rm tors}\mid 2^3\cdot5\cdot29^2
+\]
+(\repofile{scripts/a2\_jacobian\_torsion.py}). With this lattice, Ehlen's argument replaces $A_0$ in Remark~\ref{rem:level3t} by a product of four integers. They are the torsion bound above; the factor $12^{|\Delta|}$ (or a smaller value at $z=0$ of a weak Jacobi form of weight $0$ and index $|\Delta|$) from the see-saw step of \cite{Eh17}, which needs an extra push-forward from $\Z\lambda\oplus N_\Delta$ to $L_M$ because that sublattice has index $|\Delta|$; a common denominator $\kappa$ of the Weyl vectors at the cusps; and a common denominator of finitely many weakly holomorphic forms of weight $1$ for $\rho_{N_\Delta(-1)}$. The last two are finite computations (by \cite[Theorems~4.5, 5.1]{BS17} in Ehlen's proof, and by McGraw's integral bases) that we have not carried out, so $t$ is still not a number. But it no longer depends on the existence statement of \cite{HM20}: every factor is a computable invariant of $X_0(-3\Delta)$ and of one discriminant form.
+\end{remark}
+
+
 
 
 \begin{proposition}[the unit exponent from algebraicity, without factorization]\label{prop:A2prime}

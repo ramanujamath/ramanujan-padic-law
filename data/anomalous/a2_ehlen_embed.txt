@@ -1,0 +1,4 @@
+Delta=-8: M=24, lambda=(-38, -5, -16), Q(lambda)=8, perp(-1) reduced=(8, 8, 8), target=(8, 8, 8), match=True
+Delta=-24: M=72, lambda=(-114, -5, -16), Q(lambda)=24, perp(-1) reduced=(24, 24, 24), target=(24, 24, 24), match=True
+Delta=-11: M=33, lambda=(-38, -5, -22), Q(lambda)=11, perp(-1) reduced=(11, 11, 11), target=(11, 11, 11), match=True
+Delta=-59: M=177, lambda=(-118, -5, -38), Q(lambda)=59, perp(-1) reduced=(59, 59, 59), target=(59, 59, 59), match=True

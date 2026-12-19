@@ -1,0 +1,4 @@
+M=24: last p, factor(gcd), time: 19 Mat([2, 3]) 0.0
+M=72: last p, factor(gcd), time: 43 [2, 13; 3, 2] 0.0
+M=33: last p, factor(gcd), time: 23 [2, 3; 5, 2] 0.0
+M=177: last p, factor(gcd), time: 19 [2, 3; 5, 1; 29, 2] 0.2

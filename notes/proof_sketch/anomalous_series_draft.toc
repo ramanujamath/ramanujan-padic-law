@@ -28,7 +28,7 @@
 \contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{72}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{73}{section*.14}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{74}{section*.15}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{75}{section*.16}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{76}{section*.16}%
 \contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{77}{section*.17}%
 \contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{78}{section*.18}%
 \contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{81}{section*.19}%
@@ -36,11 +36,11 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{89}{section*.21}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{94}{section*.22}%
 \contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{142}{section*.25}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{153}{section*.26}%
-\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{161}{section*.27}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{169}{subsection.6.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{176}{section*.28}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{154}{section*.26}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{162}{section*.27}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{170}{subsection.6.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{177}{section*.28}%
 \contentsline {subsection}{\tocsubsection {}{}{Other open points}}{189}{section*.29}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{190}{section.7}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{191}{section.7}%
 \contentsline {section}{\tocsection {}{}{Reproducibility}}{192}{section*.30}%
-\contentsline {section}{\tocsection {}{}{References}}{192}{section*.31}%
+\contentsline {section}{\tocsection {}{}{References}}{193}{section*.31}%

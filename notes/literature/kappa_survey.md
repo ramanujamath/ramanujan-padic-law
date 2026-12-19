@@ -259,3 +259,14 @@ written); (ii) explicit t for d2 = −3, N_Δ at P_{−3} (Howard–Madapusi exp
 - den(f) matters only if G_{N_Δ}^+ has a principal part (forced by M_{1,ρ_{N_Δ}}); otherwise only f's integral principal part enters.
 - Numerics (scripts/a2_level3_identity.py): √|d1·3·Δ|·S(P_{-3}) = 36 log|W/W'| (1/900, 1/10404), −9 log|W/W'| (−1/396, −1/1123596).
 - Remaining gap: an explicit A_0 (Howard–Madapusi multiplier exponent plus B), and whether M_{1,ρ_{N_Δ}} forces a principal part.
+
+## Eleventh pass (agent K, 2026-12-19): explicit replacement for A_0
+- Ehlen, Duke 2017 (arXiv 1701.03662), Prop. "independence of r": on a Γ0(N) lattice the constant r is explicit. It is built from
+  the torsion of J_0(N) over the field of the cusps, the Weyl-vector denominators (Bruinier–Schwagenscheidt 1607.02701, Thms 4.5/5.1),
+  coefficient denominators (McGraw) and 12^A from the see-saw.
+- Embedding: N_Δ ≅ λ^⊥ in L_M = {(a,b,c)}, Q = ac − M b², M = −3Δ (24, 72, 33, 177), Q(λ) = |Δ|, index |Δ|
+  (scripts/a2_ehlen_embed.py).
+- Torsion bounds from gcd #J_0(M)(F_p): 2^3 | 2^13·3^2 (over Q(√−3)) | 2^3·5^2 | 2^3·5·29^2 (scripts/a2_jacobian_torsion.py).
+- Still not computed: the Weyl-vector denominator κ and the weight-1 coefficient denominators for ρ_{N_Δ(−1)}; possibly den(f).
+- Leg series: the route needs a Leg analogue of thm:A1/prop:A2prime and a level-3 (D_u = −12) or level-4 (D_u = −16) theorem;
+  recorded in rem:legremain(2).

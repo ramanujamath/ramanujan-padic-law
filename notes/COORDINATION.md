@@ -952,3 +952,5 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - NOTE FOR NEXT: test the split of prop:passage (Frobenius-matrix terms vs D00) against obs:eisc numerically; extend obs:eisc to 6A/L5 with the
   dilog relations in imaginary k; check the Leg54 -1/3267 fit with the L-coefficient fixed at 7/2.
 - The proof_sketch draft was not updated this round (journal only).
+- agent-K (2026-12-19, round 6): rem:level3ehlen added (A_0 → explicit invariants of X_0(−3Δ) via Ehlen; Jacobian torsion bounds
+  computed). rem:legremain(2) now says what the Leg series would need to use the same route. open.tex updated. Paper 216 pp, draft 194 pp, clean.
