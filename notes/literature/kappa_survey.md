@@ -222,3 +222,28 @@ a level-6, AL-twisted BEY Thm 7.11 for Δ = −8, −24 (and a twisted lift for 
 - Outcome: no level-6 twisted Thm 7.11 is available for our character; y = 0 for the four series stays open. What is
   needed: a twisted theta lift for a genus character odd under W_2 (an intertwiner for Δ not a square mod 4N), plus an
   explicit bound for the analogue of t.
+
+## Ninth pass (2026-12-19): fresh look, and a reduction to level 3 (`lem:level3red`, `rem:level3`)
+
+Fresh survey (beyond BLY / Li / BEY), what each gives for a single explicit denominator:
+- Doran–Kerr, *A note on higher Green's functions*, arXiv:2509.02382 (read in full): weight-4 Gross–Zagier for the
+  groups of 23 mirror K3 families (incl. Γ0(6)^{+3}, Γ0(6)^{+6+3}, Γ0(3)^{+3}) by a higher cycle W built from the
+  rationality of the total space and H³ = 0 (CM cycle zero in CH², lift through localization). Values are
+  Σ γ_j log|f_i(p)|. Gives Q̄ log Q̄, no denominator bound stated; but for a rational threefold obtained from a toric
+  variety by blowing up rational curves, CH²(Y) ≅ H⁴(Y,Z) is torsion-free, so the CM cycle vanishes integrally, which
+  is a possible integral route to (Eff^Z_z) / cor:denyeff (not pursued; q_z and the matching of our (10,3,9) family
+  with their groups are needed).
+- Brown–Fonseca (already cited as BF25): motivic GZ in weight 4, level 1 only.
+- T. Du, arXiv:2412.00688: arithmetic inner product formula / Kudla program on modular curves; no single-point
+  denominators. Not relevant to κ.
+- HIPS arXiv:2405.01219 (hyperbolic 3-space): not relevant.
+- Not found: any twisted lift or Borcherds product for a genus character odd under W_2; any p-adic route bounding
+  den(y) without an integral motivic class.
+
+New reduction (the "move to a level the lifts accept" option): `lem:level3red`, scripts/a2_level3_reduction.py.
+G^ε(τ_z,u_+) = −(χ_Δ(Q_z)/3) Σ_Q χ_Δ(Q) G_2^{(3)}(τ_Q, P_{−3}), using W_2 u_− = u_+, χ_Δ(p_2) = −1, and that u_− = P_{−3}
+is the elliptic point of X_0(3) (stabilizer [[2,−1],[3,−1]] ∉ Γ0(6)), so G^{(3)}(τ,u_−) = 3 G^{(6)}(τ,u_−). Checked to
+1e-5 for all four series. In level 3 (4N = 12): Δ ≡ 4,0,1,1 and d1 ≡ 9,1,0,0 are squares mod 12, χ_Δ(p_3) = +1, so the
+Alfes–Ehlen character and intertwiner exist; S_4(Γ0(3)) = 0, so the input is weakly holomorphic and the L-value
+condition of Cor 7.15 is empty. Remaining: (i) level-3 versions of BEY Thms 7.9, 7.11, 7.13, Cor 7.15 (proofs not
+written); (ii) explicit t for d2 = −3, N_Δ at P_{−3} (Howard–Madapusi exponent + weight-1 denominators + degree m).
