@@ -135,7 +135,7 @@ def lemma6a(Nmax=8):
             rhs=[(x-2*y)/3 for x,y in zip(mul(N3,T(m,lam)),mul(N3,T(m-1,lam)))]; rhs[3]-=(lam**3+(1-lam)**3)/3
             ok2&= mul(N,U(m,lam))==rhs
     return ok1,ok2
-if __name__=="__main__" and "--1039" not in sys.argv:
+if __name__=="__main__" and "--1039" not in sys.argv and "--legid" not in sys.argv:
     args=sys.argv[1:]; jet='--jet' in args; six='--6a' in args; args=[x for x in args if not x.startswith('--')]
     fams=list(FAM) if args[0]=='all' else [args[0]]
     if six: print('lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8:',lemma6a())
@@ -206,3 +206,31 @@ def check1039(primes,lamprimes=(11,13)):
 if __name__=='__main__' and '--1039' in sys.argv:
     from sympy import primerange
     check1039(list(primerange(11,200)))
+
+# ---- Leg32, Leg54: the identification condition (Id'_p) of prop:EfromDLleg -------------------------------------------
+def idleg(a,b,c,p,M):
+    """(Id'_p): Psi'(y)=(2by-12cy^2)(1-lam y)^3 G_0(y), lam=2a (a(x)=(1-lam x)^2): some Psi'_j != 0 mod p, 6<=j<=M"""
+    rp=seq(a,b,c,p,p); G0=[md(rp[n][0],p) for n in range(p)]
+    def pm(P,Q):
+        R_=[0]*(len(P)+len(Q)-1)
+        for i_,x in enumerate(P):
+            for j_,y in enumerate(Q): R_[i_+j_]=(R_[i_+j_]+x*y)%p
+        return R_
+    s=[1,(-2*a)%p]; Psi=pm(pm(pm(pm([0,(2*b)%p,(-12*c)%p],s),s),s),G0)
+    return any(Psi[j]%p for j in range(6,min(M,len(Psi)-1)+1))
+if __name__=='__main__' and '--legid' in sys.argv:
+    import sympy as sp
+    from sympy import primerange
+    x,T,u=sp.symbols('x T u')
+    for nm in ('Leg32','Leg54'):   # exponents of the extended connection in the lattice D=diag(1,1,(1-lam x)/x,1/x)
+        a,b,c=FAM[nm]; lam=2*a
+        P=sp.Poly(sp.expand(T**3-2*x*(2*T+1)*(a*T**2+a*T+b)+4*c*x**2*(T+1)*(2*T+1)*(2*T+3)),T); A=P.coeff_monomial(T**3)
+        m=[sp.cancel(-P.coeff_monomial(T**j)/A) for j in range(3)]
+        Mh=sp.zeros(4,4); Mh[0,1]=1; Mh[1,2]=1; Mh[2,0],Mh[2,1],Mh[2,2]=m; Mh[2,3]=1/A
+        D=sp.diag(1,1,(1-lam*x)/x,1/x); Mp=(D*Mh*D.inv()+x*sp.diff(D,x)*D.inv()).applyfunc(sp.cancel)
+        r=sp.Rational(1,lam); R=((x-r)*Mp/x).applyfunc(lambda e: sp.limit(sp.cancel(e),x,r))
+        simple=all(sp.limit(sp.cancel((x-r)**2*e/x),x,r)==0 for e in Mp)
+        Minf=Mp.applyfunc(lambda e: sp.limit(e,x,sp.oo))
+        print(nm,'extended connection: simple pole at 1/lam:',simple,' residue eigenvalues at 1/lam:',R.eigenvals(),' at infinity (theta_x):',Minf.eigenvals(),' at 0:',Mp.subs(x,0).eigenvals())
+        a,b,c=FAM[nm]; res=[p for p in primerange(11,200) if not idleg(a,b,c,p,min(p-1,12))]
+        print(nm,"(Id'_p) fails at:",res)

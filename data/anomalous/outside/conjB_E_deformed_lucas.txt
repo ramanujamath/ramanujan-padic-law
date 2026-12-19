@@ -407,3 +407,9 @@ prop:L1v4lam p=13, lambda in {0,1/2,1,3/2}, m<=3: min valuation of error 4
 (10,3,9) p=193: lem:K12 True  thm:DL1039 closed form (m<=6) min vp 4
 (10,3,9) p=197: lem:K12 True  thm:DL1039 closed form (m<=6) min vp 4
 (10,3,9) p=199: lem:K12 True  thm:DL1039 closed form (m<=6) min vp 4
+
+# --legid (2026-12-19): extended connection exponents for Leg32/Leg54 and (Id'_p), primes 11..199
+Leg32 extended connection: simple pole at 1/lam: True  residue eigenvalues at 1/lam: {0: 2, -1: 2}  at infinity (theta_x): {-1: 2, -1/2: 1, -3/2: 1}  at 0: {0: 2, -1: 2}
+Leg32 (Id'_p) fails at: []
+Leg54 extended connection: simple pole at 1/lam: True  residue eigenvalues at 1/lam: {0: 2, -5/6: 1, -7/6: 1}  at infinity (theta_x): {-1: 2, -1/2: 1, -3/2: 1}  at 0: {0: 2, -1: 2}
+Leg54 (Id'_p) fails at: []

@@ -11,3 +11,5 @@
 - Open: (DL_p) uniformly for (10,3,9), L5, L8, L9, (17,6,72); for Leg32/Leg54 also the KT degree bounds (a^2=4c).
 - Script scripts/conjB_E_deformed_lucas.py, output data/anomalous/outside/conjB_E_deformed_lucas.txt.
 - (E) round 2 (same thread): thm:DL1039 proves (DL_p) for (10,3,9) at every p (four-term interpolation lem:interp1039v4 with lambda in {0,1/2,1,3/2}, prop:L1v4lam, lem:K12: sum binom(2r,r)(H_2r-H_r-1/r)/r^2 == B_{p-3}, proved by lambda-independence). (E) now proved for 6A and (10,3,9) at all p>=11. Open: L5, L8, L9, (17,6,72) uniform; Leg32/54 degree bounds.
+
+- 2026-12-19 (E-thread, round 3): digits.tex: new (Id'_p) and prop:EfromDLleg after prop:EfromDL (Leg32/Leg54 degree bounds for xi and the jet row via lattice diag(1,1,(1-lam x)/x,1/x) + KT; (E) at 11<=p<200 for both Leg families); M_p now any 10<=M_p<=p-1 (proofs use p-1, checks min(p-1,12)), fixing the (Id_p) range remark; cor:Efinite, rem:Eremain, open.tex p^3 item updated. Script option --legid.
