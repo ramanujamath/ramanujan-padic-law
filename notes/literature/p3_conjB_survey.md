@@ -1,0 +1,66 @@
+# Literature survey: the p^3 term and Conjecture B (2026-12-19, agent-M round 16)
+
+Goal: identify the proved finite formula for the p^3 coefficient of S_p (draft: Prop. passage, Prop. crossp4,
+Prop. L1v4, Thm rhoall, Cor rhoall(2)) with the right side of Conjecture B:
+  c L(3-p,chi) + Q(Fermat quotients, logs of S-units) + sum d_x Li_{2,p}(x) + sum (d_a Re + d'_a Im) Li_{2,p}(a)  (mod p),
+where Li_{2,p}(x) = sum_{j<p} x^j/j^2 is the FINITE dilogarithm (draft, line ~99).
+So the match is an identity in F_p (or F_{p^2}) between finite sums.
+
+## 1. Finite and p-adic polylogarithms (the bridge)
+- Besser, "Finite and p-adic polylogarithms", Compositio Math. 130 (2002), arXiv:math/0006051 (answering Elbaz-Vincent-Gangl and Kontsevich).
+  Prop. 2.1: for z in W with |z| = |z-1| = 1, Coleman's modified polylog Li_n^{(p)}(z) = Li_n(z) - p^{-n} Li_n(z^p)
+  is in W and reduces mod p to (1 - z^p)^{-1} li_n(z), li_n(z) = sum_{k<p} z^k/k^n.
+  So the finite dilogarithms of Conjecture B are reductions of Coleman p-adic dilogarithms of S-units.
+  Thm 1.1: derivatives of the Bloch-Wigner-type combinations F_n reduce to li_{n-1}; functional equations transfer.
+- Mattarei, Tauraso, "Congruences for central binomial sums and finite polylogarithms", arXiv:1012.1308;
+  "From generating series to polynomial congruences", arXiv:1703.02322.
+  Method: polynomial identities in characteristic 0 for partial sums (Lucas/Dickson sequences), specialised at n = p,
+  give truncated binomial sums mod p^2, p^3 in terms of li_d(alpha), alpha + 1/alpha = 2 - t, Fermat/Lucas quotients
+  and Bernoulli numbers. This is the only systematic route found from truncated sums to finite polylogarithms;
+  it is worked out for C(2k,k)-weighted single sums, not for Apery-like sequences.
+
+## 2. p-adic hypergeometric functions and regulators
+- Asakura, "New p-adic hypergeometric functions and syntomic regulators", arXiv:1811.03770.
+  Defines functions of logarithmic type F^{(sigma)}_a(t) = G_a(t)/F_a(t), G_a = sum psi_p(a_i) + ... + int (F_a(t) - F_a'(t^sigma)) dt/t,
+  proves Dwork-type congruences F^{(sigma)}_a == [G_a]_{<p^n}/[F_a]_{<p^n} mod p^n (ratios of truncations), and shows their
+  special values are syntomic regulators of K_2 of hypergeometric/Fermat curves. This is the first-order (log) level;
+  in our setting it explains the Fermat-quotient and log_p(S-unit) terms, not the dilogarithms.
+- "On the syntomic regulator of the Hesse cubic curves and p-adic hypergeometric functions", arXiv:2609.10340: same level (K_2).
+- Kedlaya, Tuitman, "Effective convergence bounds for Frobenius structures on connections", arXiv:1111.0136
+  (used in Thm rhoall): pole bounds of Frobenius matrices mod p^m. Gives finiteness of the p^3 formula, not its value.
+- Coleman, de Shalit, Besser (p-adic iterated / Coleman integration, syntomic regulators): the conceptual home of the
+  dilogarithm terms. For a weight-4 CM form, the p-adic value of a double Eichler integral at a CM point should be a
+  p-adic regulator (p-adic Beilinson, Perrin-Riou) and, by a p-adic Zagier-type identity, a combination of Coleman Li_2
+  of S-units. We found no proof of such an evaluation, even for a single CM point.
+
+## 3. Supercongruences for Apery-like and Ramanujan-Sato sums
+- Liu, "Supercongruences involving Apery-like numbers and Bernoulli numbers", arXiv:2403.19503: Lucas-type
+  u_{np} == u_n + p^3 B_{p-3}(...) mod p^4 (Domb-type) and mod p^3 with B_{p-2}(1/3) for C*_n = (10,3,9). Same B_{p-3}
+  mechanism as our Prop L1v4; no truncated Ramanujan sums.
+- Babei, Roy, Swisher, Tobin, Tu, "Supercongruences arising from Ramanujan-Sato series", arXiv:2408.08844:
+  truncations mod p^2 via CM elliptic families and Katz's Frobenius lifting; mod p^3 only conjectured; L-values only
+  conjecturally (weight-4 forms).
+- Gomez Blanco, "Integral Frobenius structures and supercongruences for seven sporadic Apery-like sequences" (Zenodo 2026):
+  Frobenius structure in the summation variable; Lucas-type congruences mod p^3 (p^4 for Franel); no Ramanujan sums.
+- Zheng, "A two-step supercongruence for an Apery-like sequence", arXiv:2609.23355: p-adic Gamma / Gross-Koblitz.
+- Gorodetsky, "New representations for all sporadic Apery-like sequences", arXiv:2102.11839: binomial representations
+  (relevant to the interpolations used for (L1_v)).
+- Long, Ramakrishna; Beukers; Beukers-Vlasenko (Dwork crystals I-III): hypergeometric supercongruences and Frobenius
+  first rows mod p^2 (p^3 with excellent lifts). None reaches a p^4 term with dilogarithms.
+
+## 4. What this means for the match
+1. The p^3 coefficient of S_p mod p is, by the proved formula, B_{p-3} (for (10,3,9) also K_0, K_1, K_2) plus truncated
+   sums at z of the coefficients v_k, s_k and of the second logarithmic solution F_2[k], k < p, weighted by (A+Bk), q_p.
+2. Conjecture B asks for this to equal L-value + quadratic form in logs + finite dilogs of S-units, mod p.
+3. A proof needs either (a) Mattarei-Tauraso type polynomial identities for the Apery-like truncations at the CM point z
+   (turning F_2-truncations into li_2 of S-units), or (b) a syntomic interpretation of the F_2-truncation at z
+   (Asakura-type ratio of truncations at second order) plus a p-adic Zagier/Beilinson evaluation at the CM point.
+   Neither exists in the literature we found. (a) is the more concrete: for the hypergeometric good families the
+   truncations are Legendre-type polynomials mod p, and the Lucas/Dickson mechanism might extend.
+
+## 5. First attack (special series)
+L8 at 1/64 (p^3 term -6 L(3-p,chi) + q_2^2/2) and L9 at -1/54 ((33/8) L - q_2^2/2) have no dilogarithms.
+Test: are the truncations T_j = sum_{k<p}(A+Bk)k^e F_j[k] z^k (j = 1, 2; e = 0, 1) individually of Conjecture-B shape?
+No (scripts/p3_pieces_fit.py, data/anomalous/outside/p3_pieces_fit.txt): no low-height fit, 0 held-out primes,
+also with B_{p-3} and finite dilogs allowed. The law comes only from the combination in Prop. passage, so a proof must
+handle the whole combination (consistent with the earlier finding that the truncation defect is not small termwise).

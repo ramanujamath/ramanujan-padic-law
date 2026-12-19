@@ -1,0 +1,7 @@
+Round 16 (2026-12-19). Targets T1, T2, T1k, T2k = sum_{k<p} (A+Bk) k^e F_j[k] z^k mod p, j = 1, 2, e = 0, 1.
+Features: chi L(3-p,chi), L, B_{p-3}, chi B_{p-3}, 1, chi, q_l q_m and chi q_l q_m (l, m in S); dilog variant adds q_l, chi q_l,
+Li_{2,p}(x), chi Li_{2,p}(x) for S-units x (S = {2,3}).
+Series 29 (L8, z = 1/64): T1, T2, T1k, T2k: lattice solutions of height ~1e13-1e14, 0/38 held-out primes; with dilogs 0/12.
+Series 51 (L9, z = -1/54): same, heights ~2e9, 0/38 held-out primes.
+Conclusion: the truncations of the logarithmic solutions at z are not individually of the shape of Conjecture B;
+the p^3 law (here -6 L + q_2^2/2 for L8 at 1/64) arises only from the combination given by Prop. passage.
