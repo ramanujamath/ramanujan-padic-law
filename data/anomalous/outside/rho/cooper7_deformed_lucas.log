@@ -1,0 +1,5 @@
+interp r=(10T^{1/2}-3T^0)/7, n<=30: True
+certificate identity: True
+(1) r_{mp}(pv)=r_m(v) mod p^3, m<=6, p=11,13,17: True
+(2) r_{p-1}(pv)=-p(2+3v) mod p^2: True
+(3) main congruence with 6 p^2 s_k gamma, gamma=(y+1)(3y+2)/2: True
