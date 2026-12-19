@@ -202,7 +202,7 @@ a level-6, AL-twisted BEY Thm 7.11 for Δ = −8, −24 (and a twisted lift for 
 
 - Read: §7 entire (Defs 7.1, 7.5, Lemmas 7.2–7.3, twisted Siegel/Millson thetas, Thm 7.9 = thm:PhiMlift, Thm 7.10
   = Millson/Zagier lift with integrality (3), Thm 7.11, §7.4: Lemma 7.12, Thm 7.13 (CM value: odd j uses the weight
-  3/2 unary theta θ̃_{P_Δ} and G⁺_{N_Δ}), Cor 7.15, Lemma 7.16, Cor 7.18 (class group of exponent 2)), and §9
+  3/2 unary theta θ̃_{P_Δ} and G⁺_{N_Δ}), Cor 7.15, Lemma 7.16, Cor 7.18 (class group of exponent 2)), and Appendix A (numbered §9 in earlier notes)
   (Thm 9.1 = preimages of binary thetas).
 - Cor 7.15: |d1 d2 Δ|^{j/2} G_{j+1,f}(Z_Δ(m1,h), z_U) = −(1/t) log|α|, α ∈ H_{d2}(√Δ), t = t'·m depending only on
   d2, Δ; m ≤ [H_{d2Δ²} : H_{d2}]; t' = denominator of the preimage coefficients (Thm 9.1), built from 12, a bound B
@@ -247,3 +247,15 @@ is the elliptic point of X_0(3) (stabilizer [[2,−1],[3,−1]] ∉ Γ0(6)), so 
 Alfes–Ehlen character and intertwiner exist; S_4(Γ0(3)) = 0, so the input is weakly holomorphic and the L-value
 condition of Cor 7.15 is empty. Remaining: (i) level-3 versions of BEY Thms 7.9, 7.11, 7.13, Cor 7.15 (proofs not
 written); (ii) explicit t for d2 = −3, N_Δ at P_{−3} (Howard–Madapusi exponent + weight-1 denominators + degree m).
+
+## Tenth pass (agent K, 2026-12-19): level-3 BEY written out
+
+- thm:level3BEY (ordinary.tex) states and proves the level-3 versions of BEY Thms 7.9, 7.11, 7.13 and Cor 7.15 for our four
+  values at P_{-3}. No Millson lift is needed: the weight −1/2 input f is weakly holomorphic because S_4(Γ0(3)) = 0.
+  The intertwiner is AE13 Prop 3.2 (Δ ≡ r² mod 12 holds), and Thm 7.13 runs through BEY Thm 5.2 (general lattices).
+- rem:level3t: t | 96·m·A_0·den(f). The BEY appendix numbering is A (Lemma A.2 bound, Lemma A.3 G_N, Thm A.4 = Thm 3.9,
+  Prop A.5 see-saw, Cor A.6 A_0); earlier notes called it §9.
+- Z ⊕ N_Δ is anisotropic for Δ = −8, −24, −11, −59, so A_0 lives on a compact Shimura curve.
+- den(f) matters only if G_{N_Δ}^+ has a principal part (forced by M_{1,ρ_{N_Δ}}); otherwise only f's integral principal part enters.
+- Numerics (scripts/a2_level3_identity.py): √|d1·3·Δ|·S(P_{-3}) = 36 log|W/W'| (1/900, 1/10404), −9 log|W/W'| (−1/396, −1/1123596).
+- Remaining gap: an explicit A_0 (Howard–Madapusi multiplier exponent plus B), and whether M_{1,ρ_{N_Δ}} forces a principal part.

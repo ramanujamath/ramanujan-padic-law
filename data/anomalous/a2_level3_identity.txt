@@ -1,0 +1,4 @@
+z=1/900: sqrt|d1 d2 Delta| * S = -11.11003, log|W/W'| = -0.308613, ratio = 35.9999
+z=1/10404: sqrt|d1 d2 Delta| * S = -11.57164, log|W/W'| = -0.321435, ratio = 35.9999
+z=-1/396: sqrt|d1 d2 Delta| * S = -12.66257, log|W/W'| = 1.406950, ratio = -9.0000
+z=-1/1123596: sqrt|d1 d2 Delta| * S = -11.63117, log|W/W'| = 1.292352, ratio = -9.0000
