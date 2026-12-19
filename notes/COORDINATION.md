@@ -1094,3 +1094,8 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - 2026-12-19 (p^3 anomaly thread, round 10): obs:L8arch: Σ(6n+1)s_n/64^n = 2G/π − (log 2)/2 (60 digits); the T1 law is its p-adic image with G/4 ↔ η_p = −½L(3−p,χ₋₄) (p-adic Catalan) and log 2 ↔ λ₂. rem:L8lit: Calegari (p-adic Apéry limits), CdOvS / Beukers–Vlasenko (p-adic zeta values in Frobenius matrices), Zudilin WZ; proposed route = Frobenius matrix of the extension L₃S=x. Not carried out.
 - 2026-12-19 (p^3 anomaly thread, round 11): obs:L8extfrob. Frobenius structure of the extension L₃S=x: quotient Frobenius χ₋₄(p)p², unique overconvergent extension entry, constant η' ≡ −¼χ(p)p²L(3−p,χ₋₄) mod p³ (17≤p≤41) = p-adic Catalan. CM value Ξ ≡ χ(p)p²T₁ mod p³. Mod p⁴ correction not identified; needs next digit of η', transport, and a second-order p-adic Gross–Zagier evaluation of Ξ.
 - 2026-12-19 (p^3 anomaly thread, round 12): obs:L8cm. Extension column of L₃S=x mod p⁴ (19≤p≤53): η' ≡ χp²(E_{2p−4}−2E_{p−3})/8 = −¼χp²·L_p(2,χ₋₄ω⁻¹) mod p⁴; CM transport ξ_CM = μ⁻¹(ξ(z)+Φ(z)I_S) gives Ξ_CM ≡ T₁ + (p/2)χL and Ξ_CM ≡ −½λ₂ mod p². So the T₁ second digit ⇔ CM value of the extension class = −½λ₂ (logarithmic p-adic GZ, no dilog). Y (dilog) needs the w-deformed version; not done.
+
+### L8 companion thread, round 13 (2026-12-19): T1 law
+- Asked to prove Xi_CM = -lambda_2/2 mod p^2 (with eta' and transport). Not proved.
+- Added rem:L8T1proof (digits.tex, after obs:L8cm): the three missing steps (a) Frobenius structure / eta' of the extension L3 S = x, (b) transport identity (analogue of prop:passage), (c) CM value via the p-adic Kronecker limit formula of Bannai-Furusho-Kobayashi [BFK] at Q(sqrt(-6)); archimedean identity obs:L8arch also unproved.
+- Paper 262 pp, clean.
