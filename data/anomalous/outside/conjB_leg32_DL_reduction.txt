@@ -1,0 +1,3 @@
+(A) mod (p^4,v^3): all conditions vanish under (L1)-(L10): True | h'/p^3 = 10*B/3  (SH, SHD, SHH eliminated: True )
+(B) w1 = 0 mod p^3: True | 4w2+w1 = 0 mod p^4: True | w0+p^3 C = 0 mod p^4: True | v^3 coefficient consistent with h': True
+(B) block formula for p^3 phi_{jp} mod p^4, p = 11..43, j = 1..3: min valuation of the error 4

@@ -1,0 +1,1 @@
+(L1)-(L9) for Leg32 at all 164 primes 11 <= p < 1000; failures: []
