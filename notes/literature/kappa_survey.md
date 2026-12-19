@@ -114,3 +114,14 @@ rescaling); [SL2(Z):Γ(1152)] = 2^22·3^5; matching-section coefficients ≤ 2^5
 2^105·3^27 < 4·10^44. Not yet fixed: lcm over the finitely many d in the Millson principal part
 (BF04 Prop 4.7) and the archimedean normalizations (√2/4π, √D, √N). If these are < 10^40, y = 0
 follows from (Mot_z) for −1/45.
+
+## Fourth pass (2026-12-19): the Millson principal part, closing −1/45
+
+- Read ANS18 §5.3–5.4 (arXiv 1605.07054v2, pp. 19–20) and BLY v3 pp. 24–25, 56–58.
+- ANS18: for X with Q(X)=−Nd², σ_ℓX^{-1}X = d(1,−2r;0,−1); the q^{−Nd²} coefficient is (2i√N d)^{-1}(4πid)^{-k} t^c with t^c built from a⁺_ℓ(w)(4πw)^k e(rw). So π and i cancel; √N is their scaling of Q. BLY Prop 4.9 is already in this normalized form.
+- New Lemma lem:millsond: translating x by Y = σ_ℓ(0,N;0,0)σ_ℓ^{-1} ∈ N L_00 fixes det, cusp and ψ and shifts r_x by −N/(2d). So S_ℓ(d,w) = e(−Nw/2d) S_ℓ(d,w), and only d with Nw/(2d) ∈ Z occur; then 1/(2d²) ∈ (Nw)^{-2}Z.
+- BLY (3.2): V_00 = V_0 ∩ M_2(Q) with det, U_D = √D Q(0,−1;1,0) ≅ (Q, Dx²), D = 5 for −1/45.
+- BLY Prop 2.8: √v Θ̃⁺_{a,C} holomorphic with coefficients in Q(φ_f). The limits (2.84) vanish for m<0, so no principal part. Also θ_D^{(1)} has zero constant term. So only the Millson principal part enters the CT in Prop 4.11.
+- BLY Prop 4.11: c_μ(f) = √D^{−r}(π/3)[SL2:Γ(N)]^{-1}∫^{reg} v^r f_μ R̃C_r Ĩ_f dμ; f_μ are the components of f (in τ). The proof ends with −vol(K_ϱ)Σ_j CT(√v Θ̃⁺ G_{μ,j}) ∈ Q.
+- Count for (iii): N²·36·10N·5² = 2^24·3^8·5^3 ≈ 1.4·10^13. So den c_μ | 2^129·3^35·5^3 < 5·10^57, and den(y) < ~10^84 × (C′, Λ(0,χ)). So y = 0 for −1/45, given (Mot_z), on our reading of BLY.
+- Still open: Li's κ̃ for 1/900, 1/10404, −1/396, −1/1123596.
