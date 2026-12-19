@@ -993,3 +993,9 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   #J_0(192)(Q(ζ192))_tors | 2^102 (six p ≡ 1 mod 192; scripts/a2_jacobian_torsion192.py). z_U = (15+√−3)/48 is not on div Ψ (F0_0 = O(q^30)).
   Value in ray class field mod 4608 of Q(√−3) (degree 1769472), [M:k] ≤ 884736. den(y) < 6·10^54 < 10^155. lem:const900, obs:phiN900, thm:y900.
   Next: same computation for 1/10404 (Δ = −24), −1/396 (Δ = −11), −1/1123596 (Δ = −59).
+
+### 2026-12-19 — L8 K_p (C), round 3: finite depth reduction (rem:p3L8 (13))
+- (12)'s congruence iterated with reversal closes {±1,±i}^2 into 40 colour pairs (11 colours): 100 relations, nothing new.
+- Search over F_p / F_{p^2} for congruences among £3 of the 36 S-units of {0,1,∞,−1,x}, £1·£2 products, B, q^3 with x^p coefficients: (D1) ζ_p(2,1;x,−1) reduces to £3 (22 terms); the same functions satisfy 394 congruences, (D2) is one (54 terms).
+- Exact Q(i) certificate, both classes mod 4: (D1),(D2) at x=i + (11),(12) relations ⇒ (C) (94 relations; data/anomalous/outside/l8_C_depth_reduction.txt, scripts/l8_C/cert_C2.py).
+- (D1),(D2) checked as identities in F_p(x) for p=43,47,59 (all of F_{p^2}) and on F_p for 8 primes ≈1000; not proved for all p. That is the remaining gap.

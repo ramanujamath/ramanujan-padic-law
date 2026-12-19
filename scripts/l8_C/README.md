@@ -14,3 +14,13 @@ Second round (p-adic and two-variable routes, rem:p3L8 (12)):
 - `padic.py`, `padic_check.py`, `padic_solve.py`: the mod p³ system (p of weight −1); `padic_check.py` checks every relation at p = 11, 13, 17, 19; `padic_solve.py` shows the level-4 quotient does not drop and (C) is not implied.
 - `w2orbit.py`, `w2test.py`: the weight-2 missing relation follows from the two-variable congruences with MT11 (6) or (8), and not without them.
 - `phi12_search.py` (with `phi.py`, `phi12.py`, `phi12b.py`, `fp.py`): no closed form for Σ x^k y^j/(k j²), y ∈ {−1, ±i}, among 55 candidate functions.
+
+## Round 3: finite depth reduction (rem:p3L8 (13))
+- `sys3.py`, `run3.py`: the integrated two-variable congruence of (12) and reversal on the closed orbit of 40 colour pairs (11 colours); all 100 relations check numerically, no new level-4 relation.
+- `sunits.py`, `fsearch.py`, `fs3.py`, `fs4.py`, `fs6.py`, `fs7.py`: search over F_p (p ~ 1000) for congruences among finite trilogarithms of the 36 S-units of {0,1,inf,-1,x}, their L1*L2 products and constants, with coefficients in x^p; rational reconstruction; pruning to the 22-term formula (D1) (`formula_min_Zxm1.pkl`).
+- `fp2.py`, `fp2check2.py`: check (D1) and (D2) at every point of F_{p^2}, p = 43, 47, 59 (x^p = Frobenius).
+- `ker.py`, `ker2.py` (argument 4): the 394 congruences among those functions (`kernel_full_4.pkl`); relation 138 is (D2).
+- `run4.py`, `run6.py`, `ker_min.py`, `final_inputs.py`: span tests modulo a large prime.
+- `cert_C2.py`: exact Q(i) certificate, both classes mod 4: (C) from (D1), (D2) at x = i and proved relations (94 used). `write_cert.py` writes `data/anomalous/outside/l8_C_depth_reduction.txt`.
+- `dist.py`, `dist_test.py`: finite distribution relations x -> x^2 with x^p twist; nothing new.
+Run from this directory; needs python-flint for lattice reduction and rank computations.
