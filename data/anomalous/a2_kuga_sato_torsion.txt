@@ -1,0 +1,10 @@
+index in SL2(Z): 1440
+genus 37 cusps 48 is_odd True
+free rank expected 121
+number of generators 121
+cusp widths [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
+q = 0 | H^1 torsion [] | H_0 free rank 1 torsion []
+q = 1 | H^1 torsion [5, 5, 10, 10] | H_0 free rank 0 torsion [5, 5, 10, 10]
+q = 2 | H^1 torsion [5, 5, 30] | H_0 free rank 3 torsion [5, 5, 30]
+q = 3 | H^1 torsion [5, 5, 10, 10] | H_0 free rank 0 torsion [5, 5, 10, 10]
+q = 4 | H^1 torsion [] | H_0 free rank 1 torsion []

@@ -276,3 +276,9 @@ written); (ii) explicit t for d2 = −3, N_Δ at P_{−3} (Howard–Madapusi exp
   Bruinier–Funke Prop 3.5 / BEY Thm 5.2 for CT⟨h,G^+⟩ (one power of 2 left unpinned; only den(c) | 8 matters).
 - Field of definition of the divisor: from the q-expansion principle over Q(ζ192), not from Kudla's canonical models.
 - Remaining three quadratic series: need their own L0 = Zλ ⊕ N_Δ, discriminant kernel, F0, Weyl vectors, Jacobian torsion.
+
+## 2026-12-19 round 14: torsion of the Kuga–Sato threefold (−1/1123596, cycle route)
+- Nekovář, Kolyvagin's method for Chow groups of Kuga–Sato varieties, Invent. Math. 107 (1992) 99–126, §2: Scholl's theorem
+  Π H^*(W̄, Z/ℓ^M) = H^1_par(j_*Sym^w)[−w−1] holds with finite coefficients for ℓ ∤ 2N·w!, and H^1_par is torsion-free.
+  Used in lem:torsW(a): only the {2,3,5}-torsion of H^{2,3,4}(W̄') matters. No result found on the 2-, 3-torsion of the
+  integral cohomology of the compactified Kuga–Sato threefold; computed here except the cusp specialization step (rem:t30).

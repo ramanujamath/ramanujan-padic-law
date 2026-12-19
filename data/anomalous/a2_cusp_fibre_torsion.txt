@@ -1,0 +1,16 @@
+removed pivots 9 remaining rows 6 live cols 2 total remaining cols 3
+w = 2 free rank of coker 2  torsion [2]
+removed pivots 24 remaining rows 12 live cols 2 total remaining cols 3
+w = 3 free rank of coker 2  torsion [3]
+removed pivots 45 remaining rows 18 live cols 2 total remaining cols 3
+w = 4 free rank of coker 2  torsion [4]
+removed pivots 72 remaining rows 24 live cols 2 total remaining cols 3
+w = 5 free rank of coker 2  torsion [5]
+removed pivots 105 remaining rows 30 live cols 2 total remaining cols 3
+w = 6 free rank of coker 2  torsion [6]
+removed pivots 297 remaining rows 54 live cols 2 total remaining cols 3
+w = 10 free rank of coker 2  torsion [10]
+removed pivots 672 remaining rows 84 live cols 2 total remaining cols 3
+w = 15 free rank of coker 2  torsion [15]
+removed pivots 2697 remaining rows 174 live cols 2 total remaining cols 3
+w = 30 free rank of coker 2  torsion [30]

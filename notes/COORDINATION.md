@@ -1035,6 +1035,15 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   via injectivity of λ: CH²_tors → H³_et(Q/Z(2)) (Merkurjev–Suslin/CTSS), Hochschild–Serre over k = Q(√−3) (cd 2), and e killing all
   rational cohomology. No rationality or level-3 transfer needed. d_e explicit (Π: 8N'^4, e_G': |SL2(Z/N')| = 120 at N' = 5, e_ε: AL
   isogenies of degree | 6). Missing: t = exponent of torsion in H^{2,3,4}(W̄'(C),Z), and the lattice indices of Γ_α, Γ_ψ vs v_z, v_u; and r_1.
+- agent-K (2026-12-19, round 14, "Work on t"): lem:torsW, rem:t30, rem:afactors after lem:integralpole.
+  (a) For ℓ ∤ 30, e kills H^*(W̄', Z_ℓ) (Scholl with finite coefficients [Nek92 §2], H^1(j_*Sym²Z_ℓ) torsion-free since Γ' ↠ SL2(F_ℓ));
+  so only the {2,3,5}-part t_30 of t enters. d_e = 2^9·3^2·5^5 (Π 8·5^4, e_G' 120, e_ε 24).
+  (b) Leray: exp(H^n_tors) | ∏_p exp(E_2^{p,n-p} tors) (rational degeneration over a curve).
+  (c) Γ' = Γ(5)∩Γ0(6) free rank 121, 48 cusps (widths 5,10,15,30): H^1(Γ',Λ^qV) and H_0 torsion: 0; 5²·10²; 5²·30; 5²·10²; 0
+      (scripts/a2_kuga_sato_torsion.py, data/anomalous/a2_kuga_sato_torsion.txt).
+  (d) standard cusp fibre of width w: H^3(F_c) = Z² ⊕ Z/w, rest torsion-free (scripts/a2_cusp_fibre_torsion.py, exact Smith form for w | 30).
+  => t_30 | 2^3·3^2·5^3 if the integral specialization maps H^q(F_c) → L_q^{Γ_c} are surjective (local check NOT done).
+  rem:afactors: a | 2^2·3^2·|D_τ| f_τ·(t_30 d_e)^3 d_e; N' = 7 too ⇒ gcd ⇒ no 5,7 beyond D_τ f_τ. Still open for −1/1123596: the sp check, r_1.
 - Follow-up 1 (coordinator: prove (E) beyond 2p, evaluate d2 for L8 1/64, then a (10,3,9) dilog series):
   obs:jetrow: (E) is the first entry of: the first row of the Frobenius matrix of the Eisenstein extension in the jet basis of theta o L_3,
   (Phi_0j - a m_j(x^p) p^3 xi_0, a(x^p) p^3 xi_0), is == polynomials of degree < 2p mod p^4 (numerical). Interpolation route (h,b,d analytic
