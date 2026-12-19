@@ -77,3 +77,26 @@ rank-one motive; the truncation of Y should be the new entry of a 4x4 Frobenius 
 at the CM point that entry should be a Coleman integral of a logarithmic form, i.e. log_p of an S-unit. The two
 missing pieces are (i) the extended (rho) (truncation vs Frobenius for the inhomogeneous solution) and (ii) the
 identification of the extension class at w0 with an explicit unit. Neither is in the literature we found.
+
+## Round 26 (2026-12-19): the three untried routes
+**WZ (done for one series, thm:leg192).** For z = -1/192 the Zudilin-type WZ pair
+F = (6n-2k+1)H, G = 16n^2 H/(2n+2k-1), H = (1/2)_n(1/2)_{n+k}(1/2)_{n-k}/(4^n n!^2 (n-k)! (1/2)_k)
+(found by our solver from the shape in Zudilin, JNT 2009) gives the exact finite identity P_{m-1} = sum_{k<=m} G(m,k)
+for the partial sums. The certificate carries (1/2)_j/j!^2, which cancels the inverse binomial e_j; modulo p the
+double sum becomes 8[y^n](1-y/4)^n log(1-y)/(2-y), then 4 sum_{m<=(p-1)/2}((-1)^m-3^m)/m, then 12 b_3(p).
+For the other five series with a known WZ evaluation (Leg32 at 1/576, -1/4032; Leg54 at -1/108, 1/300, -1/1350) we
+did not find a WZ pair of terminating shape (kernel with 1/(n-k)!): Guillera's pairs (arXiv:1104.0396) shift a
+parameter a and give infinite k-sums; the pairs listed by Zudilin (arXiv:0805.2788) for (-1)^n(6n+1)/8^n and
+(42n+5)/64^n are damaged in the available text, and the reconstructions we tested are not WZ; a solver search over
+kernels (1/2)_n(a)_{n+sk}(b)_{n+tk}/((1)_n(1)_{n+uk}(1)_{n+vk}) with k-only Pochhammer factors, 36 values of y,
+certificates of degree <= 2 over 1 or 2n+2k-1, found none in about an hour. The six Leg54 series at
+-1/16, 4/125, -1/80, -1/1024, -1/3024, -1/250000 have no known WZ evaluation at all.
+**q-analogue.** Guo–Zudilin have a q-analogue of exactly the WZ pair used for -1/192, so thm:leg192 should have a
+q-version; but that adds nothing for the other ten series, whose good sides have no known q-WZ pair, and the C-side
+truncation S_p has no known q-analogue.
+**Extended (rho) + Coleman.** For the Leg families x = -w/(1-lam w) has its only pole at w = 1/lam, the point
+t = 1/2 of the Clausen parameter, a CM point (Legendre lambda = 1/2, j = 1728, for Leg32; the cubic parameter 1/2, j = 54000 = j(sqrt-3), for Leg54). So g = 2xh is a meromorphic
+weight-four form with a pole at a CM point, as in the paper's (G1_z) machinery for the other five families
+(sec:families, which proves T_s == -p^{-1} log_p W for 30 series). Carrying that machinery over (Propositions
+Cholds, Bsupport, Bl511 and lem:lamexact for Leg32/Leg54) is the natural way to prove the remaining ten series; we
+did not do it in this round. thm:leg192 gives a test case: W = 2+sqrt3 for z = -1/192.
