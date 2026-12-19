@@ -657,6 +657,40 @@ Use the sum of \cite{MalS16}, $v_n=\sum_{k\le n/3}(-1)^k\binom nk\binom{2k}k\bin
 \end{proof}
 At $v=0$ the needed congruence, $v_{mp}-v_m\equiv\frac{m(4m-1)}3(v_p-v_1)v_{m-1}\pmod{p^3}$, holds for $m\le5$ and $5\le p<200$, and its structure is visible. In the sum of \cite{MalS16} at $n=mp$ the terms with $k=jp$ give $v_m$ modulo $p^3$ (Jacobsthal, with $\binom{Ap+p-1}{Bp}=\frac{A+1-B}{A+1}\binom{(A+1)p}{Bp}$). Grouped by $j$, the terms with $k=jp+r$, $1\le r<p$, are rational multiples of $4p^2H^{(2)}_{\lfloor p/3\rfloor}$. For instance they are $28$ for $m=2$, $594$ for $m=3$, $12000$ and $-720$ for $m=4$, and $232750$ and $-30400$ for $m=5$, and they sum to $\frac{m(4m-1)}3v_{m-1}$. This comes from the partial sums $\sum_{r<p/2}r^{-2}\equiv0$ and $\sum_{r<2p/3}r^{-2}\equiv-H^{(2)}_{\lfloor p/3\rfloor}\pmod p$. A proof of the case $v=0$ for $m\le6$ along these lines needs the block factors in closed form. The $v$-deformed statement needs more. The index-perturbed sum of \cite{PM26} (with $k$ fixed and Gamma germs at the poles) agrees with $r_n(v)$ modulo $v^2$ but not modulo $v^3$, in line with \cite{PM26} proving only the first logarithmic column for this row. (Survey and data: \repofile{notes/survey/az_deformed_lucas_literature.md}, \repofile{scripts/az_s18_p3.py}.)
 
+\begin{proposition}[the undeformed congruence for $(14,6,192,-12)$]\label{prop:AZv0}
+Let $p\ge5$ and $1\le m\le\min(6,p-1)$. Then $v_{mp}\equiv v_m+\frac{m(4m-1)}3\,(v_p-v_1)\,v_{m-1}\pmod{p^3}$.
+\end{proposition}
+\begin{proof}
+For $p=5,7,11$ this is a finite check. Let $p\ge13$ and use the sum of \cite{MalS16} at $n=mp$, with $k=jp+r\le mp/3$. The terms with $r=0$ sum to $v_m$ modulo $p^3$, by Jacobsthal's congruence for each binomial and $\binom{Ap+p-1}{Bp}=\frac{A+1-B}{A+1}\binom{(A+1)p}{Bp}$. For $r\ne0$ use Lucas' theorem with one carry: for $0\le a<b<p$,
+\[
+\binom{Ap+a}{Bp+b}\Big/p\equiv(-1)^{b-a+1}(A-B)\binom AB\frac{a!\,(b-a-1)!}{b!}\pmod p,
+\]
+which follows from $\prod_{p\nmid t\le Np+c}t\equiv(-1)^Nc!$ and $(p-j)!\equiv(-1)^j/(j-1)!$. Exactly one of $\binom{2k}k$, $\binom{2n-2k}{n-k}$ carries (according as $2r>p$ or $2r<p$), and $\binom{mp}k$ always carries. Both terms of the bracket are $\equiv\binom{2m-3j-c}m$ with $c=\lceil3r/p\rceil$, and $c\le m-3j$ on the range of summation. Put $K_j=\binom mj\binom{2j}j\binom{2m-2j}{m-j}(m-j)^2$. Collecting the factors gives
+\[
+\frac{t(mp,jp+r)}{p^2}\equiv\frac{2(-1)^jK_j}{r^2}\binom{2m-3j-c}m\times\begin{cases}1,&2r<p,\\-\frac{2j+1}{2m-2j-1},&2r>p,\end{cases}\pmod p.
+\]
+Now sum over $r$ in each range. With $S=H^{(2)}_{\lfloor p/3\rfloor}$ we have $\sum_{r<p/2}r^{-2}\equiv0$, $\sum_{p/3<r<p/2}\equiv\sum_{p/2<r<2p/3}\equiv-S$ and $\sum_{r>2p/3}\equiv S$. So the terms with $r\ne0$ are $\equiv4p^2S\sum_jb_{m,j}$, where $b_{m,j}$ is an explicit rational number. The identity $\sum_jb_{m,j}=\frac{m(4m-1)}3v_{m-1}$ holds for $m\le30$ (exact arithmetic). With Lemma~\ref{lem:AZp3} this is the claim. (The per-term formula was checked for $13\le p\le31$, \repofile{scripts/az_s18/blocks.py}.)
+\end{proof}
+
+\begin{lemma}[interpolation for $(14,6,192,-12)$]\label{lem:interpAZ}
+Let $t(N,K)=(-1)^k\,3(N-2K)\frac{\Gamma(2K+1)\Gamma(2N-2K+1)\Gamma(2N-3K)}{\Gamma(K+1)^3\Gamma(N-K+1)^3\Gamma(N-3K+1)}$, with finite-product normalisation. Here $k$ is the integer part of $K$, and at integers $t(n,k)$ is the summand of \cite{MalS16}. Put
+\[
+T_n(v)=\sum_{k\le n/3}t\bigl(n+v,k+\tfrac v3\bigr),\qquad S_n(v)=\tfrac23\sum_{k=0}^nt(n+v,k),
+\]
+the second evaluated through Gamma germs at the poles, as in \cite{PM26}. Then $r_n\equiv\frac32T_n-\frac12S_n\pmod{v^3}$ for $n\ge1$.
+\end{lemma}
+\begin{proof}
+With $\mathcal L_n$ the operator of the recurrence, $\mathcal L_nt=G(n,k+1)-G(n,k)$, $G=Rt$, where
+\[
+R(n,k)=\frac{2k^2(3k-2n)\,Q(n,k)}{(n+1-k)^2(n-2k)(n-3k+1)},
+\]
+\[
+Q=6k^2n^2-9k^2n-6k^2-14kn^3-5kn^2+14kn+5k+8n^4+15n^3+5n^2-3n-1
+\]
+(an identity of rational functions, checked symbolically). For $T$ the shift $K=k+\frac v3$ keeps $N-3K=n-3k$ integral. So every term with $k>n/3$ vanishes identically, $G$ vanishes identically at the top of the range, and the bottom contributes $-G(N,\frac v3)\equiv\frac49\,\frac{Q(n,0)\,t(n,0)}{(n+1)^3}\,v^2$, through the factor $k^2$ of $R$. So $\mathcal L_nT\equiv\frac49\frac{Q(n,0)t(n,0)}{(n+1)^3}v^2$. For $S$ ($K=k$), $G(N,0)=0$. The defect comes from the terms $t(N,n+1)$, $t(N-1,n)$, $t(N-1,n+1)$ and $G(N,n+2)$. Each is $O(v^2)$, with a leading coefficient that is a closed-form hypergeometric term in $n$. Their combination equals $\frac43\frac{Q(n,0)t(n,0)}{(n+1)^3}v^2$, which is an identity of rational multiples of $\binom{2n}n^2$, checked symbolically. Hence $\mathcal L_n(\frac32T-\frac12S)\equiv0$ for $n\ge1$. Both sides agree for $n=1,2$, and for $n\le11$ as a check, so they agree for all $n\ge1$.
+\end{proof}
+At $n=mp$ and scale $pv$ the terms with $p\mid k$ of $T$ and of $S$ give $T_m(v)$ and $S_m(v)$ modulo $p^3$, by the same Jacobsthal argument and \cite[Lemma~5.6]{PM26}. The terms with $p\nmid k$ are each divisible by $p^2$, and their combination is $\equiv p^2\alpha_p\gamma(m-1+v)\,r_{m-1}(v)\pmod{p^3}$ (checked for $p=13,17$ and $m\le3$, \repofile{scripts/az_s18/padic.py}). For the terms of $T$, and of $S$ with $k\le n/3$, the unit parts are those of the proof of Proposition~\ref{prop:AZv0}, and the $v$-dependence sits in the block factors. The terms of $S$ with $n/3<k\le n$ come from Gamma germs. They also contribute modulo $p^3$, and their unit parts are not written in closed form here. That one computation, together with a finite identity in $v$ for each $m\le6$, is what remains for the deformed congruence.
+
 \begin{remark}[three further routes for $(14,6,192,-12)$]\label{rem:AZroutes}
 (1) \emph{Transfer from L9.} The second identity of Theorem~\ref{thm:outside} lifts to the deformed solutions. The canonical coordinate $q$ is shared, with $q_{\rm L9}=-q$, so $\sum_nr_n(v)x^n=F(x)(q/x)^v$ for both families gives, modulo $v^3$ and with $x=\frac{t(1-t)}4$, $w=-\frac{t(1-t)^2}{4(1-3t)^2}$,
 \[
