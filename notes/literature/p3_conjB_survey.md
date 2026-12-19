@@ -167,3 +167,13 @@ Target: S_p == 2^{1-p} T_p - 4 p^3 L(3-p,chi_-4) mod p^4 (T_p the 256 series, Ma
 - What a proof needs: Jha's method at the degree-4 point y(t0) in Q(sqrt2, sqrt3) of the (1/2,1/2,1/2) line, with the
   hypergeometric Frobenius matrix mod p^4 transported to x. Sakugawa-Seki identities were not reached: the obstruction is the
   CM-point evaluation, not a finite-sum identity.
+
+## 13. L8 at 1/64: the hypergeometric side at the quartic point (same day, rem:p3L8(6))
+S(x) = alpha(t)H(y) + beta(t) theta H(y) on the t-line (exact). At t0 (x = 1/64, t0 in Q(sqrt2,sqrt3)):
+sum (alpha+beta k) C(2k,k)^3 y0^k = 8/pi. Truncation T_p^(4) at split primes p == +-1 mod 24, every root t0 in Z_p:
+T/alpha == chi_-4(p) p + (p^3/46) sum_D kappa_D(t0) L(3-p,chi_D), D in {-4,-8,-3,-24}, kappa_D cubic polynomials (see the
+paper); no p^2 term at 171/171 (p < 1200); p^3 fit on 47 primes, 80/80 roots held out (1300 < p < 2000).
+Non-split primes: p^2 term present (47/47, p < 300) -> needs the Frobenius-twisted statement.
+So at split primes the anomaly of L8 at 1/64 is the x-vs-y truncation defect. Open: (a) the quartic good-side law
+(Jha's Eisenstein argument over Q(sqrt2,sqrt3)), (b) its twisted form at other primes, (c) the defect mod p^4 via
+prop:passage with the transported hypergeometric Frobenius matrix. Script scripts/l8_64_quartic_good_side.py.

@@ -1,0 +1,5 @@
+(a) pi * sum (alpha+beta k) C(2k,k)^3 y0^k = 8.0
+(b) split primes < 1200, all roots: no p^2 term at 171 of 171
+(c) fit on 47 primes: {'t^0 L-4': '-192/23', 't^1 L-4': '2736/23', 't^2 L-4': '-10368/23', 't^3 L-4': '7680/23', 't^0 L-8': '180/23', 't^1 L-8': '-2496/23', 't^2 L-8': '8064/23', 't^3 L-8': '-2048/23', 't^0 L-3': '-585/46', 't^1 L-3': '6525/46', 't^2 L-3': '-6480/23', 't^3 L-3': '-720/23', 't^0 L-24': '114/23', 't^1 L-24': '-1452/23', 't^2 L-24': '4224/23', 't^3 L-24': '-3456/23'}
+(c) held out, all roots of split primes 1300 < p < 2000: 80 / 80
+(d) non-split primes 11 <= p < 300: T_p/alpha divisible by p with a p^2 term at 47 of 47

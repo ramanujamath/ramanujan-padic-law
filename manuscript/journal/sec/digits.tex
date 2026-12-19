@@ -1742,6 +1742,22 @@ which holds at all $75$ primes $7\le p<400$ in a direct check. So the archimedea
 \item \emph{The source of $2^{1-p}$.} At the point $t_0$ over $x=\frac1{64}$ the algebraic factors of (1) are $2$-units: $N(t_0)=2^{-10}$, $N(1-4t_0)=2^{-2}$, $N(1-32t_0^2)=2^6$, and $1-8t_0$ is a unit. This fits the mechanism of the anomaly (the $p^2$ term is the $p$-adic logarithm of the algebraic factor at the CM point): only the prime $2$ enters, so no dilogarithm can appear (Conjecture~\ref{conj:B} for $S=\{2\}$ has none), and the law is a twist of a law of the shape of \cite[Theorem~1.1]{Jha} at the quartic point $y(t_0)$.
 \end{itemize}
 What a proof needs is therefore the method of \cite{Jha} at an algebraic point: the hypergeometric Frobenius matrix modulo $p^4$, transported to $x$ through (1), and its value at $y(t_0)$, a point of degree $4$ (of $\Q(\sqrt2,\sqrt3)$), with the Eisenstein-class argument carried out over that field.
+
+(6) \emph{The hypergeometric side at the quartic point (numerical).} The first piece of that programme can be tested directly. By (1), $\sum(1+6n)\binom{2n}nu_nx^n=(1+6\theta_x)\bigl[(1-32t^2)H(y)\bigr]=\alpha(t)H(y)+\beta(t)\,\theta_yH(y)$ identically on the $t$-line, with $H=\sum\binom{2k}k^3y^k$, $y=t(1-4t)(1-8t)^2$ and
+\[
+\alpha=\frac{(32t^2-1)(11264t^4-3840t^3+192t^2+24t-1)}{(32t^2-16t+1)(32t^2-8t+1)},\qquad\beta=\frac{6(32t^2-1)^2(128t^2-32t+1)}{(32t^2-16t+1)(32t^2-8t+1)}.
+\]
+At the roots $t_0$ of $1024t^4-2048t^3+704t^2-64t+1$ (where $x=\frac1{64}$; $t_0\in\Q(\sqrt2,\sqrt3)$, the real root near $0.0196$ being $\frac12+\frac{\sqrt6}8-\frac{\sqrt2+\sqrt3}4$), this is a Ramanujan series at an algebraic point: $\sum_k(\alpha+\beta k)\binom{2k}k^3y_0^k=\frac8\pi$ with $y_0=\frac18(-2359+1668\sqrt2+1362\sqrt3-963\sqrt6)$ and $\alpha=292-208\sqrt2-168\sqrt3+120\sqrt6$. Its truncation $T_p^{(4)}=\sum_{k<p}(\alpha+\beta k)\binom{2k}k^3y_0^k$ behaves at the primes that split completely in $\Q(\sqrt2,\sqrt3)$, $p\equiv\pm1\pmod{24}$, like a good side:
+\[
+\frac{T_p^{(4)}}{\alpha}\equiv\chi_{-4}(p)\,p+\frac{p^3}{46}\sum_{D\in\{-4,-8,-3,-24\}}\kappa_D(t_0)\,L(3-p,\chi_D)\pmod{p^4},
+\]
+\[
+\begin{aligned}
+\kappa_{-4}&=-384+5472t-20736t^2+15360t^3, &\kappa_{-8}&=360-4992t+16128t^2-4096t^3,\\
+\kappa_{-3}&=-585+6525t-12960t^2-1440t^3, &\kappa_{-24}&=228-2904t+8448t^2-6912t^3,
+\end{aligned}
+\]
+for each of the four roots $t_0\in\Z_p$. There is no $p^2$ term at any root of any split prime below $1200$ ($171$ cases). The $p^3$ term was fitted on one root at each of the $47$ split primes below $1300$ and holds at all $80$ roots of the split primes $1300<p<2000$ (\repofile{scripts/l8_64_quartic_good_side.py}, \repofile{data/anomalous/outside/l8_64_quartic_good_side.txt}). The four characters are the odd genus characters of $\Q(i,\sqrt2,\sqrt3)$, as in Observation~\ref{obs:goodsideall}, where the second character at a quadratic point is $\chi_D\chi_m$. At the other primes, computed in $(\Z/p^4)[t]$ modulo the quartic, $T_p^{(4)}/\alpha$ is divisible by $p$ but has a $p^2$ term (all $47$ such primes $11\le p<300$): there Frobenius moves $y_0$ to a conjugate, and the statement has to be the Frobenius-twisted one. So at split primes the whole anomaly of L8 at $\frac1{64}$, the $p^2$ term $-\chi_{-4}(p)q_p(2)$ and the $p^3$ term, is the truncation defect $S_p-T_p^{(4)}/\alpha$ between the truncations in $x$ and in $y$. The defect has to cancel the irrational part of $\sum_D\kappa_D(t_0)L(3-p,\chi_D)$, since $S_p$ is rational. A proof along \cite{Jha} would need: (a) the displayed law, from the Eisenstein-class argument over $\Q(\sqrt2,\sqrt3)$ at split primes (\cite[Theorem~1.1]{Jha} is the case of a rational point, where only one $L$-value occurs); (b) its Frobenius-twisted form at the other primes; and (c) the truncation defect modulo $p^4$, by Proposition~\ref{prop:passage} with the Frobenius matrix of the L8 family obtained from the hypergeometric one through (1). None of (a)--(c) is carried out here.
 \end{remark}
 
 \begin{proposition}[the Legendre anomaly on the good side]\label{prop:legtransport}
