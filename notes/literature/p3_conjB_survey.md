@@ -224,3 +224,12 @@ expression). Identification with Conj B still = step (a). Script scripts/l8_defo
 - Identity (I) proved (Chu–Vandermonde for V(n) = sum a_n(k)H_k/(n+k) = (-1)^n/n^2, then telescoping).
 - A2 ≡ -B/4 proved via B_{p-3}(1/4), B_{p-3}(1/2).
 - (C) still open; only needed for the closed form of K_p in B_{p-3}.
+
+## 19. Congruence (C): status (2026-12-19, round 9)
+
+- A3 ≡ 65/24 B − 4χEq + 2/3 q³ − 32Λ, A4 ≡ 29/24 B − χEq + 1/6 q³ − 8Λ, Λ = Re £3((1+i)/2) (74/74).
+- Proved: P(x) = Σ x^k H_k/k² ≡ £3(x) + B + T12(1−x) (integrate MT11 (10)); with reversals, the orbit
+  {±i, 1±i, (1±i)/2} leaves one free value for A4.
+- Numerical: Σ_{j<k} x^k(−1)^j/(jk) ≡ £2(1−x) − 2£2((1−x)/2) + 2q£1(−x) − 4q£1((1+x)/2) + c_p (42/42).
+- Not checked: Mattarei–Tauraso arXiv:1703.02322 (only binomial-weighted weight-3 results), Tauraso
+  arXiv:1608.06864 (could not be fetched).

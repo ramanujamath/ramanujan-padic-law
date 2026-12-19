@@ -1,0 +1,1 @@
+primes 11<=p< 400 : 74   A3 formula: 74   A4 formula: 74   duality (p<200): 42

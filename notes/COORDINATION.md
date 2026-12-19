@@ -915,3 +915,8 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   for L8, all m < p, with constants kappa (mod p^2), X1..X4 (mod p); cor:rhoall(2) now covers L8,
   so L8's p^3 term is a proved explicit finite expression (p ≥ 11). Identity (I) and A2 = -B/4 proved
   in rem:p3L8(10). Still open: (C) (only for the B-closed form of K_p), CM-point evaluation.
+
+- Conjecture B task, follow-up 8 (2026-12-19): (C) still open. Numerically A3, A4 are individually
+  B, chi E q2, q2^3 and Lambda = Re Li3_p((1+i)/2); Lambda cancels in 4A4 - A3. Proved
+  P(x) ≡ Li3(x) + B + T12(1-x); orbit relations leave one free value; a two-variable duality at
+  w = -1 found numerically. rem:p3L8(10), scripts/l8_Kp_C_trilog.py.
