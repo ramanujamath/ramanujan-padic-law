@@ -1,0 +1,5 @@
+(a) good side law: 231/231
+(b) defect law mod p^4: 231/231   (primes 20 < p <= 1500)
+(c) p=5: first row == G_j + p^2 x^p R (1,3,2) mod p^3 in degrees < 50: True
+(c) p=7: first row == G_j + p^2 x^p R (1,3,2) mod p^3 in degrees < 70: True
+(c) p=11: first row == G_j + p^2 x^p R (1,3,2) mod p^3 in degrees < 110: True

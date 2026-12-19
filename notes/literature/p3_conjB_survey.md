@@ -94,3 +94,10 @@ third-order good families.
 - p^3 term: no fit with L(3-p,chi_{-3}), q-products over {2,3,5}, Li_{2,p} at {2,3,5}-units or at 1/81, 80/81, 1/9, 8/9, 1/3, 1/2, 1/4, with chi_{-3} and (5/p) twists. Next bases to try: {2,3,5,17}-units (17 = A) and the multiplier's quadratic irrationalities.
 - L8/L9 good families mod p^4: not attempted this round (needs K-T reduction and deformed Lucas values for third-order sequences; see rem:rhoall(3)).
 - Script and data: scripts/leg54_8748_delta_law.py, data/anomalous/outside/leg54_8748_delta_law.txt.
+
+## 9. Round 20: the defect modulo p^4, and the p^2 proof status
+
+- Good side: T_p == 18 chi_{-15}(p) p + (18/4) p^3 L(3-p,chi_{-15}) mod p^4 (231/231). The round-19 p^3 fits failed because L(3-p,chi_{-15}) was missing.
+- Defect: d_p == chi p^2 X + p^3[-(147/5)L(3-p,chi_{-3}) - (5/p)(17/4)L(3-p,chi_{-15}) + chi((2/5)Li2_p(-2) + (8/5)q2q3 + (2/5)q3^2)] mod p^4, chi = chi_{-3}(p), 231/231 for 20 < p <= 1500. This is S_p's fitted law (fit_p3dilog.json) minus (5/p)(17/18) times the good-side law.
+- p^2 proof: the p^2 coefficient of d_p equals that of S_p (T_p mod p^3 is the main paper), so it is Conjecture A for this series, unproved for the Legendre families. cor:p2term would give a finite sum once (rho) is known for Leg54; (rho) holds numerically (degrees < 10p at p = 5, 7, 11; pole order at x = 1/108 at most (m-1)p-2 at p = 5..13). Identifying that finite sum with X is the remaining gap.
+- Script and data: scripts/leg54_8748_defect_p4.py, data/anomalous/outside/leg54_8748_defect_p4.txt.
