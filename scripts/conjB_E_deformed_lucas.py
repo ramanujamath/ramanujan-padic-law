@@ -8,6 +8,7 @@ For a C-family (a,b,c) and a prime p, r_n(v) is the deformation of the recurrenc
  --jet   also computes the first row of the jet Frobenius matrix from (*) of prop:EfromDL in degrees < (M+1)p and checks that it
          vanishes mod p^4 in degrees >= 2p, and that Phi_00 = Lambda_0 + m_0(x^p) Lambda_3 exactly.
  --6a    checks the closed form of thm:DL6A and the identities of lem:interp6A4.
+ --1039  checks lem:interp1039v4, prop:L1v4lam, lem:K12 and thm:DL1039 for (10,3,9), all primes 11<=p<200.
 Usage: python3 conjB_E_deformed_lucas.py [--jet] [--6a] FAMILY p1 p2 ...   (FAMILY in 6A,(10,3,9),L5,L8,L9,(17,6,72),Leg32,Leg54,all)"""
 import sys
 from fractions import Fraction as Fr
@@ -134,7 +135,7 @@ def lemma6a(Nmax=8):
             rhs=[(x-2*y)/3 for x,y in zip(mul(N3,T(m,lam)),mul(N3,T(m-1,lam)))]; rhs[3]-=(lam**3+(1-lam)**3)/3
             ok2&= mul(N,U(m,lam))==rhs
     return ok1,ok2
-if __name__=='__main__':
+if __name__=="__main__" and "--1039" not in sys.argv:
     args=sys.argv[1:]; jet='--jet' in args; six='--6a' in args; args=[x for x in args if not x.startswith('--')]
     fams=list(FAM) if args[0]=='all' else [args[0]]
     if six: print('lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8:',lemma6a())
@@ -145,3 +146,63 @@ if __name__=='__main__':
             M=min(p-1,12); res=check(a,b,c,p,M,jet)
             if six and nm=='6A': res['thm:DL6A_min_vp']=check6a(p)
             print(nm,p,res,flush=True)
+
+# ---- (10,3,9): lem:interp1039v4, prop:L1v4lam, lem:K12, thm:DL1039 -------------------------------------------------
+def _Gs(n,cc,s):
+    P=[Fr(1)]+[Fr(0)]*(K-1)
+    for i in range(1,n+1): P=mul(P,lin(i,cc*s))
+    return P
+def t1039(n,k,lam,s=1):
+    b=mul(_Gs(n,1,s),inv(mul(_Gs(k,lam,s),_Gs(n-k,1-lam,s))))
+    return mul(mul(b,b),mul(_Gs(2*k,2*lam,s),inv(mul(_Gs(k,lam,s),_Gs(k,lam,s)))))
+def T1039(n,lam,s=1):
+    S=[Fr(0)]*K
+    for k in range(n+1): S=[x+y for x,y in zip(S,t1039(n,k,lam,s))]
+    return S
+W1039=[(Fr(0),Fr(-1,9)),(Fr(1,2),Fr(2,3)),(Fr(1),Fr(2,3)),(Fr(3,2),Fr(-2,9))]
+def Kconst(p):
+    H=[Fr(0)]
+    for i in range(1,2*p): H.append(H[-1]+Fr(1,i))
+    K0=sum(Fr(comb(2*q,q),q*q) for q in range(1,p))
+    K1=p*sum(Fr(comb(2*q,q),q*q)*(H[2*q]-2*H[q]) for q in range(1,p))
+    K2=p*sum(Fr(comb(2*q,q),q*q)*H[q-1] for q in range(1,p))
+    return K0,K1,K2
+def check1039(primes,lamprimes=(11,13)):
+    a,b,c=FAM['(10,3,9)']; r=seq(a,b,c,14,1)
+    beta=lambda n: mul(Gam(2*n,2),inv(mul(Gam(n,1),Gam(n,1))))
+    rho=[mul(r[n],inv(beta(n))) for n in range(9)]
+    print('lem:interp1039v4 (2) exact mod v^4, n<=8:',all([sum(w*T1039(n,l)[i] for l,w in W1039) for i in range(K)]==rho[n] for n in range(9)))
+    print('lem:interp1039v4 (1) mod v^2, n<=7, 5 values of lambda:',all(T1039(n,l)[i]==rho[n][i] for n in range(8) for l in (Fr(0),Fr(1,2),Fr(1),Fr(3,2),Fr(2,7)) for i in (0,1)))
+    def S(Nn,x):
+        def cub(y): yy=mul(mul(y,y),y); return [yy[i]-y[i] for i in range(K)]
+        y1=list(x); y1[0]+=Nn
+        return [(s_-t_)/3 for s_,t_ in zip(cub(y1),cub(x))]
+    def sc(cc): return [Fr(0),Fr(cc)]+[Fr(0)]*(K-2)
+    for p in lamprimes:
+        K0,K1,K2=Kconst(p); B=Bp3(p); worst=99
+        for lam,_ in W1039:
+            for m in range(1,4):
+                pred=[Fr(0)]*K; N=lin(m,1)
+                for j in range(m+1):
+                    lmj=[2*x-4*y-2*z+u for x,y,z,u in zip(S(m,sc(1)),S(j,sc(lam)),S(m-j,sc(1-lam)),S(2*j,sc(2*lam)))]
+                    pred=[x+y for x,y in zip(pred,mul(t1039(m,j,lam),[(1 if i==0 else 0)-p**3*B/3*lmj[i] for i in range(K)]))]
+                for j in range(m):
+                    Kk=lin(j,lam); NK=lin(m-j,1-lam)
+                    br=[K0*(1 if i==0 else 0)+2*K1*Kk[i]-2*K2*NK[i] for i in range(K)]
+                    pred=[x+p*p*y for x,y in zip(pred,mul(mul(mul(N,N),t1039(m-1,j,lam)),br))]
+                worst=min(worst,min(vp(x-y,p) for x,y in zip(T1039(m*p,lam,p),pred)))
+        print('prop:L1v4lam p=%d, lambda in {0,1/2,1,3/2}, m<=3: min valuation of error'%p,worst)
+    for p in primes:
+        K0,K1,K2=Kconst(p); B=Bp3(p)
+        k12=vp((K1+K2)/p-B,p)>=1
+        M=min(p-1,6); rp=seq(a,b,c,M*p+1,p); worst=99
+        for m in range(1,M+1):
+            N=lin(m,1); N2=mul(N,N); N3=mul(N2,N)
+            f=[(1 if i==0 else 0)-Fr(8,9)*p**3*B*(N3[i]-(1 if i==3 else 0)) for i in range(K)]
+            g=[p*p*K0*(1 if i==0 else 0)-2*p*p*K2*N[i]-Fr(2,9)*p**3*B*(4*(1 if i==0 else 0)-N[i]) for i in range(K)]
+            al=mul(mul([2*x for x in lin(2*m-1,2)],N),g)
+            worst=min(worst,min(vp(x-y-z,p) for x,y,z in zip(rp[m*p],mul(f,r[m]),mul(al,r[m-1]))))
+        print('(10,3,9) p=%d: lem:K12'%p,k12,' thm:DL1039 closed form (m<=%d) min vp'%M,worst,flush=True)
+if __name__=='__main__' and '--1039' in sys.argv:
+    from sympy import primerange
+    check1039(list(primerange(11,200)))

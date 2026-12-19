@@ -10,3 +10,4 @@
 - Edited: end of obs:jetrow, end of obs:natshape, rem:nat(3)(a), open.tex item on the p^3 term.
 - Open: (DL_p) uniformly for (10,3,9), L5, L8, L9, (17,6,72); for Leg32/Leg54 also the KT degree bounds (a^2=4c).
 - Script scripts/conjB_E_deformed_lucas.py, output data/anomalous/outside/conjB_E_deformed_lucas.txt.
+- (E) round 2 (same thread): thm:DL1039 proves (DL_p) for (10,3,9) at every p (four-term interpolation lem:interp1039v4 with lambda in {0,1/2,1,3/2}, prop:L1v4lam, lem:K12: sum binom(2r,r)(H_2r-H_r-1/r)/r^2 == B_{p-3}, proved by lambda-independence). (E) now proved for 6A and (10,3,9) at all p>=11. Open: L5, L8, L9, (17,6,72) uniform; Leg32/54 degree bounds.
