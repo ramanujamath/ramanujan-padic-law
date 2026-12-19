@@ -1824,6 +1824,44 @@ where $(2+\sqrt3)^{p^2-1}\equiv1+p\,(a+b_3(p)\sqrt3)\pmod{p^2}$. All twelve stat
 \end{enumerate}
 \end{remark}
 
+\begin{theorem}[Conjecture~\ref{conj:A} for the Leg32 series at $z=-\frac1{192}$]\label{thm:leg192}
+Let $p\ge5$ be prime, $n=\frac{p-1}2$, and define $b_3(p)\in\F_p$ by $(2+\sqrt3)^{p^2-1}\equiv1+p\,(a+b_3(p)\sqrt3)\pmod{p^2}$ in $\Z_{(p)}[\sqrt3]$. Then
+\[
+\sum_{k\le n}\frac{(6k+1)\binom{2k}k^3}{256^k}\sum_{j=1}^k\frac{16^j}{j^2\binom{2j}j^2}\equiv4\sum_{m=1}^n\frac{(-1)^m-3^m}m\equiv12\,b_3(p)\pmod p .
+\]
+Consequently, at the primes of Theorem~\ref{thm:FrobC}, the Leg32 series $\sum_n(4n+1)v_n(-\frac1{192})^n$ satisfies
+\[
+S_p\equiv\chi_{-3}(p)\bigl(p+p^2\,b_3(p)\bigr)\pmod{p^3},
+\]
+which is Conjecture~\ref{conj:A} for this series, with $k=\Q(\sqrt3)$ and $W=2+\sqrt3$.
+\end{theorem}
+\begin{proof}
+Write $a_k=\frac{(6k+1)(\frac12)_k^3}{k!^3\,4^k}=\frac{(6k+1)\binom{2k}k^3}{256^k}$, $e_j=\frac{16^j}{j^2\binom{2j}j^2}=\bigl(\frac{(j-1)!}{(\frac12)_j}\bigr)^2$, $E_k=\sum_{j\le k}e_j$, $P_m=\sum_{k\le m}a_k$, and $\Sigma_p=\sum_{k\le n}a_kE_k$. Summation by parts gives $\Sigma_p=P_nE_n-\sum_{j=1}^ne_jP_{j-1}$.
+
+\emph{Step 1 (a WZ pair).} Put $H(n,k)=\frac{(\frac12)_n(\frac12)_{n+k}(\frac12)_{n-k}}{4^n\,n!^2\,(n-k)!\,(\frac12)_k}$ for $0\le k\le n$ and $H(n,k)=0$ for $k>n$, and $F=(6n-2k+1)H$, $G=\frac{16n^2}{2n+2k-1}H$. Then $F(n,k-1)-F(n,k)=G(n+1,k)-G(n,k)$ (divided by $H(n,k)$ this is a polynomial identity, checked exactly), $F(n,0)=a_n$ and $G(0,k)=0$. Summing over $n<m$ and then over $1\le k\le m$, and using $F(n,m)=0$ for $n<m$, gives the exact identity $P_{m-1}=\sum_{k=1}^mG(m,k)$.
+
+\emph{Step 2 (reduction modulo $p$).} For $1\le k\le n+1$, $G(n+1,k)=\frac{8(n+1)^2(\frac12)_{n+1}(\frac12)_{n+k}(\frac12)_{n+1-k}}{4^{n+1}(n+1)!^2(n+1-k)!(\frac12)_k}$; for $k\le n$ the factor $(\frac12)_{n+1}$ is divisible by $\frac p2$ and the denominator is a unit, and for $k=n+1$ the quotient $(\frac12)_{n+1}/(\frac12)_k=1$ leaves $(\frac12)_{2n+1}$, again divisible by $\frac p2$; so $P_n\equiv0$, while $E_n$ is $p$-integral. A direct computation gives
+\[
+e_jG(j,k)=\frac{8\,(\frac12)_{j+k-1}(\frac12)_{j-k}}{4^j\,(\frac12)_j\,(j-k)!\,(\frac12)_k},
+\]
+which is $\equiv0$ when $j+k-1\ge n+1$. For $0\le x\le n$, $(\frac12)_x\equiv(-1)^xx!\binom nx$, and $4^k\binom nk\equiv(-1)^k\binom{2k}k$; with $j=k+m$ this gives
+\[
+\Sigma_p\equiv8\sum_{k\ge1}\frac{(-1)^k}{k\binom{2k}k}\sum_{0\le m\le n+1-2k}\binom nm\Bigl(-\frac14\Bigr)^m\binom{n-k-m}{k-1}
+=8\sum_{k\ge1}\frac{(-1)^k}{k\binom{2k}k}\,[y^{n+1-2k}]\,(1-y)^{-k}(1-\tfrac y4)^n\pmod p .
+\]
+
+\emph{Step 3 (a generating function).} From $\sum_{k\ge1}\frac{(-1)^k(4s^2)^k}{k\binom{2k}k}=-\frac{2s\,\mathrm{arcsinh}\,s}{\sqrt{1+s^2}}$ with $s=\frac y{2\sqrt{1-y}}$, so that $4s^2=\frac{y^2}{1-y}$, $\mathrm{arcsinh}\,s=-\frac12\log(1-y)$ and $\sqrt{1+s^2}=\frac{2-y}{2\sqrt{1-y}}$, we get the identity of power series $\sum_{k\ge1}\frac{(-1)^k}{k\binom{2k}k}\bigl(\frac{y^2}{1-y}\bigr)^k=\frac{y\log(1-y)}{2-y}$. All coefficients involved in degrees $\le n+1$ are $p$-integral, so
+\[
+\Sigma_p\equiv8\,[y^n]\,(1-\tfrac y4)^n\,\frac{\log(1-y)}{2-y}\pmod p .
+\]
+The substitution $v=y/(1-\frac y4)$ in the residue $\operatorname{Res}_{y=0}(1-\frac y4)^n\frac{\log(1-y)}{(2-y)y^{n+1}}dy$ (so $y=\frac{4v}{4+v}$, $1-y=\frac{4-3v}{4+v}$, $2-y=\frac{8-2v}{4+v}$) turns this into $16\,[v^n]\frac{\log(1-\frac34v)-\log(1+\frac14v)}{4-v}=4^{1-n}\sum_{m=1}^n\frac{(-1)^m-3^m}m$, and $4^{-n}\equiv1$.
+
+\emph{Step 4 (Fermat and Lucas quotients).} For a unit $x$ with a square root $\xi$, applying $\sum_{j=1}^{p-1}\frac{t^j}j\equiv\frac{1-t^p-(1-t)^p}p$ to $t=\pm\xi$ gives $\sum_{m=1}^n\frac{x^m}m\equiv\frac{2-(1+\xi)^p-(1-\xi)^p}p\pmod p$. For $x=-1$ this is $\frac{2-2^{n+1}(\frac2p)}p\equiv-q_p(2)$. For $x=3$ let $\mathsf F$ be the Frobenius of $\Z_p[\sqrt3]$ and $\ell(u)=\frac1p\bigl(u^p/\mathsf F(u)-1\bigr)\bmod p$, which is additive on units, with $\ell(2)=q_p(2)$ and $u^{p^2-1}\equiv1+p\,\mathsf F(\ell(u))$. For $\varepsilon=2+\sqrt3$ this gives $\ell(\varepsilon)=\mathsf F(a+b_3\sqrt3)$, and $a\equiv0$ because $\varepsilon\bar\varepsilon=1$; so $\ell(\varepsilon)=\delta b_3\sqrt3$ with $\delta=(\frac3p)$. With $\xi_\pm=1\pm\sqrt3$, $\xi_\pm^2=2\varepsilon^{\pm1}$, $\mathsf F(\xi_\pm)=1\pm\delta\sqrt3$ and $(1+\sqrt3)^p+(1-\sqrt3)^p=2+p\sum_\pm\mathsf F(\xi_\pm)\ell(\xi_\pm)$, one finds $\sum_{m\le n}\frac{3^m}m\equiv-q_p(2)-3b_3(p)$. Hence $\Sigma_p\equiv4\bigl(-q_p(2)+q_p(2)+3b_3(p)\bigr)=12\,b_3(p)$.
+
+\emph{The series.} By Remark~\ref{rem:legclassical}(3) with $(a_0,b_0)=(1,6)$, $-\frac{\lambda}{8cz\mu}=12$ and $\varepsilon_p\bigl(\frac{1-\lambda z}p\bigr)\chi_{-3}(p)=\chi_{-4}(p)\bigl(\frac3p\bigr)\chi_{-3}(p)=1$, Proposition~\ref{prop:legtransport}(3) and Corollary~\ref{cor:rholeg} give $S_p\equiv\chi_{-3}(p)p+\chi_{-3}(p)p^2\Sigma_p/12$.
+\end{proof}
+The steps were checked prime by prime for $5\le p<500$ ($93$ primes, no exception), and the WZ identity, the formula for $e_jG(j,k)$ and the generating function exactly (\repofile{scripts/leg32_192_wz_proof.py}, \repofile{data/anomalous/outside/leg32_192_wz_proof.txt}). The mechanism is that the WZ certificate $G$ carries the factor $(\frac12)_j/j!^2$ that cancels the inverse binomial $e_j$, after which the double sum is a single coefficient of an elementary function. It needs a WZ pair whose kernel terminates in $k$; for the other five series with a known WZ pair we have not yet found one of that shape.
+
 \subsubsection*{(L1$_v$) for L9 and $(17,6,72)$}
 For the families with a geometric weight the deformed congruence follows from the proofs of (L1) themselves: in those proofs the upper digit $j$ enters only polynomially, and the deformation replaces it by $j+v$.
 

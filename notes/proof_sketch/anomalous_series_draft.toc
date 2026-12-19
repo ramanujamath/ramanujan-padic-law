@@ -23,23 +23,23 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the pull-back families}}{48}{section*.8}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The deformed Lucas values modulo $p^4$}}{53}{section*.9}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{($\rho $) in all degrees}}{56}{section*.11}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{63}{section*.12}%
-\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{65}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{66}{section*.13}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{67}{section*.14}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{69}{section*.15}%
-\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{70}{section*.16}%
-\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{72}{section*.17}%
-\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{74}{section*.18}%
-\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{76}{section*.19}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{82}{section*.20}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{88}{section*.21}%
-\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{133}{section*.24}%
-\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{144}{section*.25}%
-\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{152}{section*.26}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{160}{subsection.6.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{167}{section*.27}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{180}{section*.28}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{181}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{183}{section*.29}%
-\contentsline {section}{\tocsection {}{}{References}}{183}{section*.30}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{64}{section*.12}%
+\contentsline {section}{\tocsection {}{6}{The proof strategy and the open step}}{66}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{}{What is known about (G3)}}{67}{section*.13}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The archimedean identity}}{68}{section*.14}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The cusp-form obstruction}}{70}{section*.15}%
+\contentsline {subsection}{\tocsubsection {}{}{Toward a $p$-adic proof of (G3)}}{71}{section*.16}%
+\contentsline {subsection}{\tocsubsection {}{}{(P3): the motivic framework and a first $p$-adic computation}}{73}{section*.17}%
+\contentsline {subsection}{\tocsubsection {}{}{A proof plan for Conjecture\nonbreakingspace \ref {conj:P3} via $p$-adic heights}}{76}{section*.18}%
+\contentsline {subsection}{\tocsubsection {}{}{Proof of Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$, assuming the Green normalization}}{77}{section*.19}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Gross--Zagier step in rational form}}{83}{section*.20}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at every ordinary prime}}{89}{section*.21}%
+\contentsline {subsection}{\tocsubsection {}{}{(G3) for $(10,3,9)$ at primes inert in $K_z$}}{134}{section*.24}%
+\contentsline {subsection}{\tocsubsection {}{}{The other five families}}{145}{section*.25}%
+\contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{153}{section*.26}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{161}{subsection.6.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{168}{section*.27}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{181}{section*.28}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{182}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{184}{section*.29}%
+\contentsline {section}{\tocsection {}{}{References}}{184}{section*.30}%

@@ -1,0 +1,5 @@
+(1) WZ identity on 0<k<=n<=40: True
+    F(n,0) = a_n for n<20: True ; P_{m-1} = sum_k G(m,k) for m<=30: True
+(3) e_j G(j,k) formula: True
+(5) generating function identity to y^60: True
+(2),(4),(6),(7) mismatches for 5 <= p < 500 (93 primes): {2: 0, 4: 0, 6: 0, 7: 0}
