@@ -1,0 +1,11 @@
+# obs:L8cm (2026-12-19), from scripts/conjB_L8_extension_cm.py, K=4
+# p chi | all three jet entries overconvergent | eta' law (mod p^4) | Xcm == T1 + (p/2) chi L (mod p^2) | Xcm == -lambda_2/2 (mod p^2)
+19 -1 | True | True | True | True
+23 -1 | True | True | True | True
+29 +1 | True | True | True | True
+31 -1 | True | True | True | True
+37 +1 | True | True | True | True
+41 +1 | True | True | True | True
+43 -1 | True | True | True | True
+47 -1 | True | True | True | True
+53 +1 | True | True | True | True

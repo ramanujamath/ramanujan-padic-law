@@ -2391,6 +2391,28 @@ This is the $p$-adic counterpart of $s_n\approx\frac G4v_n$: by the Kummer congr
 Modulo $p^4$ (computed at $19\le p\le37$), $(\Xi-\chi_{-4}(p)p^2T_1)/p^3$ is not a rational combination of at most two of $L(3-p,\chi_{-4})$, $q_p(2)$, $q_p(2)^2$, $Y$, $1$ and their products with $\chi_{-4}(p)$. So the second digit of $T_1$ is the second digit of the CM value $\Xi$ together with correction terms from $\eta$ and the transport, which we have not identified. To finish the route of Remark~\ref{rem:L8lit}(4) one needs: (a) the next digit of $\eta'$, (b) the transport of the whole extension column to the CM point as in Theorem~\ref{thm:eisL}, and (c) an evaluation of the CM value $\Xi$ modulo $p^4$, which is a second-order $p$-adic Gross--Zagier statement for this extension class. Steps (a) and (b) are computations of the kind done here; step (c) is the same missing ingredient as in Remark~\ref{rem:L8laws}(3).
 \end{observation}
 
+\begin{observation}[the extension column at the CM point]\label{obs:L8cm}
+Continue Observation~\ref{obs:L8extfrob} modulo $p^4$, at all primes $19\le p\le53$ (\repofile{scripts/conjB_L8_extension_cm.py}, \repofile{data/anomalous/outside/conjB_L8_extension_cm.txt}).
+\begin{enumerate}
+\item \emph{The whole column.} With $\mu=\chi_{-4}(p)p^2$ one constant $\eta$ makes all three entries $\xi_r=\mu\,\theta^rS-[\Phi(x)\mathbf S(x^p)]_r-\eta\,\theta^rF$, $r=0,1,2$, overconvergent; so $(\xi_0,\xi_1,\xi_2)^{\mathsf T}$ is the extension column of the Frobenius matrix of $L_3S=x$.
+\item \emph{The next digit of the constant.} The extension constant $\eta'=\eta/(\mu-1)$ satisfies
+\[
+\eta'\equiv\frac{\chi_{-4}(p)\,p^2}8\bigl(E_{2p-4}-2E_{p-3}\bigr)\pmod{p^4},
+\]
+where $E_k$ are the Euler numbers. Since $L(1-m,\chi_{-4})=\frac12E_{m-1}$, the bracket is $-2$ times the two-term Kummer extrapolation $2L(3-p,\chi_{-4})-L(4-2p,\chi_{-4})$ of $L(1-m,\chi_{-4})$ from $m=p-2$ and $m=2p-3$ to $m\equiv-1$, which is the $p$-adic Catalan constant $L_p(2,\chi_{-4}\omega^{-1})$ modulo $p^2$. So $\eta'\equiv-\frac14\chi_{-4}(p)p^2L_p(2,\chi_{-4}\omega^{-1})\pmod{p^4}$, the counterpart of $s_n\approx\frac14L(2,\chi_{-4})v_n$, and the first digit agrees with Observation~\ref{obs:L8extfrob}(2).
+\item \emph{Transport to the CM point.} As in Theorem~\ref{thm:eisL}, let $\mathbf S_z$ be the solution of the inhomogeneous jet equation $\theta\mathbf Y=M\mathbf Y+(0,0,x/a(x))^{\mathsf T}$ on the residue disc of $z=\frac1{64}$ with $\mathbf S_z(z)=0$, $I_S=\mathbf S_z(z^p)$ (Taylor series in $\Delta=\log_p(z^{p-1})$), and
+\[
+\xi_{\rm CM}=\mu^{-1}\bigl(\xi(z)+\Phi(z)\,I_S\bigr),\qquad \Xi_{\rm CM}=(\xi_{\rm CM})_0+6(\xi_{\rm CM})_1 .
+\]
+Then $\xi(z)+\Phi(z)I_S$ is horizontal on the residue disc (the difference of two particular solutions), and
+\[
+\Xi_{\rm CM}\equiv T_1+\tfrac p2\,\chi_{-4}(p)\,L(3-p,\chi_{-4})\pmod{p^2},\qquad \Xi_{\rm CM}\equiv-\tfrac12\lambda_2=-\frac1{2p}\log_p\bigl(2^{p-1}\bigr)\pmod{p^2}.
+\]
+\end{enumerate}
+The first congruence of (3) is the transport: it expresses $T_1$ to second order through the CM value of the extension class, the term $\frac p2\chi_{-4}(p)L(3-p,\chi_{-4})$ being the contribution of $\eta'$. The second is the companion law of Observation~\ref{obs:companion} rewritten through the first, and it is the archimedean identity $\sum_n(6n+1)(s_n-\frac G4v_n)64^{-n}=-\frac12\log2$ of Observation~\ref{obs:L8arch} with $\log2$ replaced by $\lambda_2$. So, for L8 at $\frac1{64}$, the second digit of the companion law is equivalent to the statement that the CM value of the extension class of $L_3S=x$ is the normalized $p$-adic logarithm $-\frac12\lambda_2$ of the $S$-unit $2$. This is a first-order (logarithmic) $p$-adic Gross--Zagier statement for this class, not a dilogarithm: the dilogarithm of Conjecture~\ref{conj:B} enters only through $Y$, which needs the same construction for the deformation in $w$ and which we have not done. Neither (2) nor (3) is proved; both are computed modulo $p^4$ (exact rational arithmetic for the series, $p$-adic evaluation of the overconvergent functions) and checked at the nine primes.
+\end{observation}
+
+
 
 
 
