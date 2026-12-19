@@ -127,3 +127,13 @@ data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). S
   (no small fit with L, q2^2, B_{p-3} at 10 primes): the split defect/Frobenius is not the motivic split.
 - Conjectural source of the dilogarithms (rem:eiscmethod(5)): the conductor-p Gross-Zagier term log_p Y of notes/p3_padic_gross_zagier.md,
   which has v_p(p log_p Y) = 3, i.e. sits exactly at p^3. Not tested.
+
+## G. Follow-up 3: the Eisenstein residue xi of the C-family; the GZ test
+- [Jha] Lemma 5.1 run with the C-family's own Phi: xi solves theta xi - M xi = f2/a(x) - p^-2 Phi f2/a(x^p) (overconvergent; free multiple
+  of y0 fixed by rationality mod p, the same for all series of a family at given p), xi_CM = xi(z) + p^-3 Phi(z) I ([Jha] Lemma 5.5).
+  Then (A xi_CM,0 + B xi_CM,1)(z) == -c L(3-p,chi)/(2bz) mod p in 52/52 cases (L8 5 series, (10,3,9) 6 series, p = 11..29, ordinary and
+  supersingular). Without the I-correction it fails. scripts/conjB_eisenstein_residue_xi.py, data/anomalous/outside/conjB_eisenstein_residue_xi.txt.
+  = [Jha] eq. (4.1) for L_3 with gamma = 2b. Remaining for the L-term: carry [Jha] Lemma 5.1, Prop 5.3, Lemma 5.5, Section 6 over to L_3.
+  The link with S_p is the anomaly (first row of Phi is not the truncation mod p^4).
+- GZ test (rem:eiscmethod(6)): R_p = ((S_p - T_p)/p^3 - cL) mod p is not a fixed multiple of (p log_p Y)/p^3: (10,3,9) 1/54 ratios 5,4,59 at
+  p = 7,13,61; at -1/12, p = 13, v_p(p log_p Y) >= 4 but R_p = 10. scripts/conjB_gz_dilog_test.py.

@@ -974,3 +974,6 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - agent-K (2026-12-19, round 8): with SageMath+WeilRep, built the weight-one input F0 for 1/900 (integral, verified modular).
   CORRECTION to round 6: pushing Ehlen's see-saw input to X_0(24) is invalid; the Borcherds product lives on the curve of
   Zλ ⊕ N_Δ (a cover of X_0(24)), so Jacobian torsion of X_0(−3Δ) is not the right invariant. rem:level3ehlen and open.tex fixed.
+- Follow-up 3: rem:eiscmethod(5) Eisenstein residue xi of the C-family = L-term (52/52, incl. supersingular): item (i) reduced to porting
+  [Jha] Lemma 5.1 / Prop 5.3 / Lemma 5.5 / Sec 6 to L_3. rem:eiscmethod(6): conductor-p GZ term is NOT a fixed multiple of the residual R_p.
+  Journal 225 pp, clean.

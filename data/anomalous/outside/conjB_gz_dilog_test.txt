@@ -1,0 +1,4 @@
+7 chi 1 S-T divisible by p^3: True R_p= 1  v_p(p log Y)= 3  (p logY)/p^3= 3  ratio R/gz= 5
+13 chi 1 S-T divisible by p^3: True R_p= 8  v_p(p log Y)= 3  (p logY)/p^3= 2  ratio R/gz= 4
+61 chi 1 S-T divisible by p^3: True R_p= 34  v_p(p log Y)= 3  (p logY)/p^3= 44  ratio R/gz= 59
+-1/12 13 R_p= 10  (p log_p Y) mod p^4 = 0  (so v_p >= 4)
