@@ -1,0 +1,12 @@
+#N_Delta discr group 192
+nonzero components 72
+exponent mismatches (e = -Q_NDelta(nu) mod 1 expected): 0
+constant terms: []
+coefficient denominators: {1}
+--- membership check (check_F0.py):
+basis size 159; F0 is in the span: yes; residual zero: True
+--- lift (lift_M.py):
+isometry found [-1, -2, 2, 5]
+phi01^A(tau,0) = 429981696
+constant terms: F0 x g1 -> 0 ; theta x g2 -> 12870
+correction factor x = 0  denominators of F: {1}

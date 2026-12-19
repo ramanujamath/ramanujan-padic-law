@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 09:52
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 10:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1263,7 +1263,7 @@ Underfull \hbox (badness 4872) in paragraph at lines 4685--4687
 $\T1/cmr/m/it/10.95 , taken from
  []
 
-[157] [158] [159] [160] [161]
+[157] [158] [159] [160] [161] [162]
 Underfull \hbox (badness 1371) in paragraph at lines 4842--4843
 []\T1/cmr/m/it/10.95 Checks of The-o-rem [][]6.120[][]. \T1/cmr/m/n/10.95 For L
 8, $\OT1/cmr/m/n/10.95 (17\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 6\OML/cmm/m/
@@ -1280,12 +1280,15 @@ OT1/cmr/m/n/10.95 6\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 72)$ \T1/cmr/m/n/10
 .95 and the three of L9 in
  []
 
-[162]
+
 Overfull \hbox (32.2482pt too wide) detected at line 4859
 []
  []
 
-[163] [164]
+[163]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [164]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 4893.
@@ -1379,7 +1382,7 @@ hese fam-i-lies reads $\OML/cmm/m/it/10.95 ^^_\OT1/cmr/m/n/10.95 (\OML/cmm/m/it
 /10.95 p\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 X[] \OMS/cmsy/m/n/10.95 ^^Q
  []
 
-[178] [179] [180] [181] [182] [183]
+[178] [179] [180] [181] [182] [183] [184]
 Underfull \hbox (badness 5771) in paragraph at lines 5385--5386
 []\T1/cmr/m/n/10.95 For $\OML/cmm/m/it/10.95 p \OT1/cmr/m/n/10.95 = 5\OML/cmm/m
 /it/10.95 ; \OT1/cmr/m/n/10.95 7\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 11$ \T
@@ -1395,7 +1398,7 @@ Underfull \hbox (badness 1019) in paragraph at lines 5385--5386
 T1/cmr/m/n/10.95 ).
  []
 
-[184]
+
 Underfull \hbox (badness 10000) in paragraph at lines 5397--5398
 [][]\T1/cmr/bx/n/10.95 Lemma 6.157 \T1/cmr/m/n/10.95 (in-ter-po-la-tion for $\O
 T1/cmr/m/n/10.95 (14\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 6\OML/cmm/m/it/10.
@@ -1413,14 +1416,14 @@ Underfull \hbox (badness 1990) in paragraph at lines 5397--5398
 mr/m/it/10.95 is the in-te-ger
  []
 
-
+[185]
 Underfull \hbox (badness 1400) in paragraph at lines 5417--5419
 \T1/cmr/m/it/10.95 the con-gru-ence hold-ing for ev-ery co-ef-fi-cient in $\OML
 /cmm/m/it/10.95 v$\T1/cmr/m/it/10.95 . Con-se-quently, if $[][] \OML/cmm/m/it/1
 0.95 e[]N[] \OT1/cmr/m/n/10.95 = 0$\T1/cmr/m/it/10.95 , then
  []
 
-[185]
+
 Underfull \hbox (badness 4543) in paragraph at lines 5438--5439
 []\T1/cmr/m/n/10.95 For $\OML/cmm/m/it/10.95 p \OT1/cmr/m/n/10.95 = 7\OML/cmm/m
 /it/10.95 ; \OT1/cmr/m/n/10.95 11$ \T1/cmr/m/n/10.95 all three parts are a fi-n
@@ -1448,20 +1451,21 @@ OT1/cmr/m/n/10.95 13\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 17\OML/cmm/m/it/10
 
  []
 
-[186] [187] [188] [189] [190]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+[186] [187] [188] [189]
+Underfull \vbox (badness 1622) has occurred while \output is active []
 
- [191]
+ [190]
+[191]
 Overfull \hbox (24.74623pt too wide) in paragraph at lines 5552--5553
 []\T1/cmr/m/n/10.95 (a) Ex-act com-pu-ta-tion in the com-posi-tum (\T1/cmtt/m/n
 /10.95 scripts/outside_level_az3/positions.gp\T1/cmr/m/n/10.95 ). 
  []
 
-[192] [193] (./anomalous_table.tex
+[192] [193]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [194]
-[195])
+(./anomalous_table.tex [195])
 Underfull \hbox (badness 1571) in paragraph at lines 5591--5592
 \T1/cmtt/m/n/10.95 fit_p3q2.py \T1/cmr/m/n/10.95 (\T1/cmtt/m/n/10.95 LEAN=1\T1/
 cmr/m/n/10.95 ), \T1/cmtt/m/n/10.95 p3_status.py\T1/cmr/m/n/10.95 . Proofs: \T1
@@ -1477,13 +1481,16 @@ t_identity_check.py\T1/cmr/m/n/10.95 , \T1/cmtt/m/n/10.95 l1_geometric_proof.py
  []
 
 
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [196]
 Underfull \hbox (badness 2012) in paragraph at lines 5595--5596
 []\T1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \T1/c
 mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
 7--1768;
  []
 
-[196]
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [197]
@@ -1508,11 +1515,11 @@ Package rerunfilecheck Info: File `anomalous_series_draft.out' has not changed.
 Here is how much of TeX's memory you used:
  12897 strings out of 476106
  189409 string characters out of 5793932
- 2010975 words of memory out of 5000000
+ 2011975 words of memory out of 5000000
  33850 multiletter control sequences out of 15000+600000
  585443 words of font info for 113 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,13n,79p,3362b,760s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,13n,79p,3362b,788s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1000.600pk> </
 root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecit1095.600pk> </root/
 .texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1095.600pk> </root/.texl
@@ -1552,10 +1559,10 @@ s/euler/eufm7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
 mbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sym
 bols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symb
 ols/msbm7.pfb>
-Output written on anomalous_series_draft.pdf (199 pages, 2015701 bytes).
+Output written on anomalous_series_draft.pdf (199 pages, 2016579 bytes).
 PDF statistics:
- 4787 PDF objects out of 5155 (max. 8388607)
- 3881 compressed objects within 39 object streams
+ 4786 PDF objects out of 5155 (max. 8388607)
+ 3879 compressed objects within 39 object streams
  716 named destinations out of 1000 (max. 500000)
  281 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -971,3 +971,6 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   Weight-one denominators on X_0(24) etc. need vector-valued Weil-representation software (Sage/weilrep); not installed; asked Sumit.
 - Follow-up 2: rem:eiscmethod(4) p-adic Theorem c (Katz Eisenstein theta^{-2}h^flat at ordinary CM points gives c L mod p, 33/33 cases);
   prop:passage split does not isolate the L-term; rem:eiscmethod(5) conjectures dilogs = conductor-p GZ term (untested). Journal 220 pp, clean.
+- agent-K (2026-12-19, round 8): with SageMath+WeilRep, built the weight-one input F0 for 1/900 (integral, verified modular).
+  CORRECTION to round 6: pushing Ehlen's see-saw input to X_0(24) is invalid; the Borcherds product lives on the curve of
+  Zλ ⊕ N_Δ (a cover of X_0(24)), so Jacobian torsion of X_0(−3Δ) is not the right invariant. rem:level3ehlen and open.tex fixed.
