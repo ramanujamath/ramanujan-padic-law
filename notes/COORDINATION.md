@@ -954,3 +954,5 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - The proof_sketch draft was not updated this round (journal only).
 - agent-K (2026-12-19, round 6): rem:level3ehlen added (A_0 → explicit invariants of X_0(−3Δ) via Ehlen; Jacobian torsion bounds
   computed). rem:legremain(2) now says what the Leg series would need to use the same route. open.tex updated. Paper 216 pp, draft 194 pp, clean.
+- Follow-up (coordinator relay): Leg54 -1/3267 resolved: L-15 lies in the span of the fit's Q(sqrt-15) dilog features (188/188 held out);
+  the fit with L = 7/2 holds at 384/384 primes. obs:eisc now 49/49 (scripts/leg54_3267_Lcoef_check.py).

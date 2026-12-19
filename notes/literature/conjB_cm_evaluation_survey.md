@@ -110,3 +110,10 @@ Remaining gap (precise):
      the square of the first-order twist; for the other series dilogarithms occur (the "pure twist" fails, rem:p3L8(2)), and no
      method is known for them: they are the second-order (Coleman Li_2) part of the p-adic Gross-Zagier extension of form.tex;
  (iii) genus identities for D_h(tau_z) at the C-family CM points (as Lemma genus of [Jha]); numerically every c above is rational.
+
+## E. Follow-up (same day): the Leg54 -1/3267 exception is not an exception
+The published fit (fit_p3q2_lean_extra.json, 199 features) also uses finite dilogarithms of elements of Q(sqrt-15) and Q(sqrt-3)
+(EXTRA_ALL). L(3-p,chi_-15) is a rational combination of 49 of its other features (26 dilogs in Q(sqrt-15)), found by LLL on 199
+primes and held out at 188/188, so the fit does not determine the L-coefficient. The equivalent fit with coefficient 7/2 (the
+Eisenstein prediction) holds at all 384 primes < 3000 (scripts/leg54_3267_Lcoef_check.py,
+data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). So obs:eisc holds for 49/49 series.
