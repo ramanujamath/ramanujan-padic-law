@@ -1050,6 +1050,13 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   Real side (prop:archprime normalizations) gives the same 6 independently of r_0 (π² cancels).
   |q_z| = 2,1,1,1/5,1/7,1/19,1/31,2/17 (rational), 3/5,16/7,48/13,1/11,3/59 (quadratic). For −1/1123596: q r = ∓1/59,
   den(y) | 354|a|; y = 0 iff-enough |a| < 10^450, i.e. t_30 < 10^138. Remaining: write out lem:integralpole ⇒ (Eff^Z_z) (sketched only).
+- agent-K (2026-12-19, round 16, coordinator relay of "Please continue": chain, then cusp check):
+  lem:intchain: Z ∈ CH²(U,1) integral with ∂Z = N·PΔ (N = (t_30 d_e)^3), pair PZ|_τ with T = Γ_α − Γ_{−α} (t² = −2|D|),
+  norm to F and minus part ⇒ β_mot^λ = x ∈ F^×, λ = 2[L:F] N d_e² m_u |D_z|; for −1/1123596 |a| < 2^27 N d_e² (bookkeeping of
+  [L:F] ≤ 3840, |num m_u| ≤ 24). Assumes the regulator/localization compatibility with integral coefficients.
+  lem:spsurj: sp_c integrally surjective for any semistable cusp model (Clemens contraction on H¹, cup products, NS classes
+  {o}×E, E×{o}, Δ for S ⊂ H², [X_t] ↦ Σ[S_v] on H⁴). So t_30 | 2^3·3^2·5^3 (standard cusp model for lem:torsW(d)).
+  cor:den1123596: den(y) < 10^59 ⇒ y = 0 for −1/1123596 given (Mot_z) + integral compatibility + standard cusp model. Margin ~10^394.
 - Follow-up 1 (coordinator: prove (E) beyond 2p, evaluate d2 for L8 1/64, then a (10,3,9) dilog series):
   obs:jetrow: (E) is the first entry of: the first row of the Frobenius matrix of the Eisenstein extension in the jet basis of theta o L_3,
   (Phi_0j - a m_j(x^p) p^3 xi_0, a(x^p) p^3 xi_0), is == polynomials of degree < 2p mod p^4 (numerical). Interpolation route (h,b,d analytic
