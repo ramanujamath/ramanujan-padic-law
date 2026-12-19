@@ -1,0 +1,20 @@
+(1) L8 ODE identity: True
+(1) L9 ODE identity: True
+(2) L8: F_C(x(t)) = (1-32t^2) R(t)^2 H(y(t)) to O(t^25): True
+(2) L9: F_C(x(t)) = (1-27t^2) R(t)^2 H(y(t)) to O(t^25): True
+(2) L8 good family (12,4,16,0): F_good(w(t)) = (1-4t) H(y(t)) to O(t^22): True
+(3) L8 z=1/64: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=1/160: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=1/800: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=1/1600: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=1/156832: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=-1/128: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=-1/768: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=-1/1568: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=-1/156800: degrees of the factors of the minimal polynomial of y: [4]
+(3) L8 z=-1/32: degrees of the factors of the minimal polynomial of y: [4]
+(3) L9 z=-1/54: degrees of the factors of the minimal polynomial of y: [4]
+(3) L9 z=-1/243: degrees of the factors of the minimal polynomial of y: [4]
+(3) L9 z=1/640332: degrees of the factors of the minimal polynomial of y: [4]
+(4) L8 at 1/64: S_p == 2^(1-p) T_p - 4p^3 L(3-p,chi_-4) mod p^4 at 75 of 75 primes 7 <= p < 400
+(4) archimedean: pi * sum (6n+1)C(2n,n)u_n/64^n = 8.0

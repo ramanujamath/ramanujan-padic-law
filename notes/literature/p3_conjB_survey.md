@@ -110,3 +110,46 @@ third-order good families.
 - With cor:p2term (needs (rho) for Leg32/Leg54, numerical so far), Conjecture A for the 12 Leg series is a mod-p evaluation on the hypergeometric side. Checked against S_p for all 12 series, 836/836 (23 <= p < 400).
 - Not done: the mod-p evaluation itself, (rho) for Leg32/Leg54, and any proof of the p^3 law.
 - Script and data: scripts/leg_anomaly_transport.py, data/anomalous/outside/leg_anomaly_transport.txt.
+
+## 11. Conjecture B task, fresh attempt (, 2026-12-19): literature added, L8 at 1/64, hypergeometric pull-backs
+
+Literature not in sections 1-3:
+- Mao, Wen, "Proof of two supercongruences conjectured by Z.-W. Sun", arXiv:1910.00779: WZ proof of
+  sum_{k<p}(6k+1)C(2k,k)^3/256^k == (-1)^{(p-1)/2} p - p^3 E_{p-3} (mod p^4) (and a (4k)!/k!^4 analogue).
+  This is the only elementary (WZ) proof of a p^4 law with an L-value that we found; it needs a single hypergeometric summand.
+- Sakugawa, Seki, "On functional equations of finite multiple polylogarithms", arXiv:1509.07653; Seki, "The p-adic duality
+  for the finite star-multiple polylogarithms", arXiv:1605.06739: finite multiple polylogarithms and their boldface-p-adic
+  (A-hat, all p^n at once) versions with functional equations. This is the right framework for the harmonic-weighted
+  truncated binomial sums of step (iii) (Leg54) and for turning their values into Li_{2,p} of S-units.
+- Nemoto, arXiv:2509.07895 (generalized Asakura functions of logarithmic type): special values are p-adic digamma values;
+  regulators of K_2 of hypergeometric curves. Still first order (no dilogarithm level). Wang, arXiv:2001.08117: transformation
+  formula for these functions. Neither reaches p^3.
+- Bertolini, Darmon, Prasanna, "Generalized Heegner cycles and p-adic Rankin L-series", Duke 162 (2013): the proved instance of
+  "Coleman integral at a CM point = p-adic L-value" (p-adic Abel-Jacobi of generalized Heegner cycles). Weight-k Coleman
+  integration of cusp forms, giving p-adic L-values, not finite dilogarithms; Besser's comparison (section 1) would still be needed.
+- Kedlaya-Tuitman, Long-Ramakrishna, Liu, Babei et al., Mattarei-Tauraso, Coleman/de Shalit/Besser: see sections 1-3; nothing new beyond them.
+
+New results (draft of the journal paper: rem:p3L8 after rem:rhoall in manuscript/journal/sec/digits.tex):
+1. PROVED (ODE identities, scripts/l8_l9_hypergeometric_pullback.py): Zagier (12,4,32) f(t) = 2F1(1/2,1/2;1;16t(1-4t)),
+   i.e. u_n = sum_k C(2k,k)^2 C(k,n-k)(-4)^{n-k}; Zagier (9,3,27) f(t) = (1-3t)^{-1} 2F1(1/3,2/3;1;-27t^3/(1-3t)^3).
+   With Clausen and F_C(x) = (1-ct^2) f(t)^2: F_C(x(t)) = (1-ct^2) R^2 H(y(t)), H = sum C(2k,k)^3 y^k, y = t(1-4t)(1-8t)^2 (L8),
+   H = sum C(2k,k)^2 C(3k,k) y^k, y = s(1-27s), s = -t^3/(1-3t)^3 (L9). L8 good family: F_good(w(t)) = (1-4t)H(y(t)),
+   w = t(1-8t)/(1-4t). So L8, L9 (and L8's good family) are pull-backs of hypergeometric families: the "explicit first row
+   mod p^4" obstacle of rem:rhoall(3) can in principle be met by transport (not written out). The real obstacle: all 10 L8 and
+   3 L9 CM points lie over points y of degree 4, outside Jha Thm 1.1 (rational points).
+2. NUMERICAL: L8 at 1/64 is the only one of the 30 rational-W series with a "pure twist" law
+   S_p == chi p 2^{1-p} - 6 p^3 L(3-p,chi_-4) (mod p^4), 530/530 primes 30<p<4000 (scripts/p3_pure_twist.py,
+   data/anomalous/outside/p3_pure_twist.json). Archimedean: sum(6n+1)C(2n,n)u_n/64^n = 8/pi = 2 * (4/pi).
+   With Mao-Wen: Conjecture B for L8 1/64 <=> S_p == 2^{1-p} T_p - 4p^3 L(3-p,chi_-4) (mod p^4), T_p the 256 series
+   (75/75, p<400). y = 1/256 is not on the same t-line as x = 1/64 (x over y=1/256 has degree 4). No proof: the summand of S_p
+   is a double sum and the inner sums are not hypergeometric (checked numerically: no closed form for
+   sum_n (6n+1)C(2n,n)C(n,k)C(2n-2k,n-k)/64^n or sum_j C(k,j)(-1/16)^j (6k+6j+1) C(2k+2j,k+j)).
+3. NEGATIVE: "twisted Rogers form" (Li2_p(x) + 1/2 lambda(x) lambda(1-x), no free quadratic form) and plain Li2_p after the
+   Frobenius twist both fit 28-29 of 30 series: the dilogs of S-units span the q_l q_m by functional equations, so this test has
+   no content (scripts/p3_rogers_form.py, data/anomalous/outside/p3_{rogers,plain}_form.json). Exceptions with S={2,3}:
+   Leg32 1/576 (both), (10,3,9) -1/12 (Rogers).
+4. Leg54 at 1/8748: exact single-sum form S_p = sum_{k<p} (-1/27)^k a_k sum_{n=k}^{p-1}(17+160n)C(2n,n)C(n,k)324^{-n},
+   a_k = (3k)!/k!^3 (checked as rationals, p = 7, 11, 13); complete inner sums C(2k,k)320^{-k}(9/(4 sqrt5))(18+162k).
+   Its p^3 law presupposes the open p^2 evaluation (cor:rholeg), so L8 at 1/64 is the simplest case, not Leg54 at 1/8748.
+Still open: any proof of Conjecture B. Next concrete target: S_p - 2^{1-p} T_p mod p^4 for L8 at 1/64, i.e. a comparison of
+truncations across the degree-2 correspondence between the level-8 and level-4 parametrizations at the CM point of disc -4.
