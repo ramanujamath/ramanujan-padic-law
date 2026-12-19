@@ -1,0 +1,12 @@
+(1) 4 s_n closed form, n<60: True
+(1) s'_n closed form, n<60: True
+(2) p=11: T1 half-range True, Y half-range False
+(2) p=13: T1 half-range True, Y half-range False
+(2) p=17: T1 half-range True, Y half-range False
+(2) p=19: T1 half-range True, Y half-range False
+(2) p=23: T1 half-range True, Y half-range False
+(2) p=29: T1 half-range True, Y half-range False
+(2) p=31: T1 half-range True, Y half-range False
+(2) p=37: T1 half-range True, Y half-range False
+(2) p=41: T1 half-range True, Y half-range False
+(2) p=43: T1 half-range True, Y half-range False

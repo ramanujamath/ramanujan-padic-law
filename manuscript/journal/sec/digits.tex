@@ -2290,6 +2290,37 @@ after division by $t(n,k)$, resp.\ $c_nR_n(t)$, both are identities of rational 
 (1) Proposition~\ref{prop:L8second} is the analogue for L8 of Zudilin's construction for his recurrence for $G$ \cite{ZudCat} and of Beukers' form of Ap\'ery's second sequence. It explains Remark~\ref{rem:L8laws}(5)(ii): the correction terms are the partial sums $E_k$, $F_k$ of the $L$-series of $\chi_{-4}$, not harmonic numbers of the summand. With it, $T_1=\frac14\sum_{n<p}(A+Bn)z^n\sum_kt(n,k)\bigl(E_k+F_k(H_k-H_{n-k}+O_{n-k}-O_k)\bigr)$ is an explicit double sum of binomial products against finite $\chi_{-4}$-twisted harmonic sums, which is the shape the methods of Remark~\ref{rem:p3L8}(10)--(13) work with. We have not yet carried that reduction out. (2) The construction deforms. The two certificates are rational in $n$, so $X_k(w)=c_{k+w}\sum_{t\ge0}(-1)^tR_{k+w}(t)$, with Gamma functions in place of the Pochhammer symbols, solves the deformed recurrence of $\varsigma_k(w)$ for $k\ge2$; $\psi_k(w)$, and so $Y$, is a combination of $X_k(w)$ and $r_k(w)$ with coefficients fixed by the initial values. Writing that combination out modulo $p$ is the next step towards $Y$. (3) \repofile{scripts/conjB_L8_second_solution.py} verifies both certificates symbolically and the closed form exactly for $n<40$.
 \end{remark}
 
+\begin{observation}[a closed form for the derivative sequence]\label{obs:L8deriv}
+With the notation of Proposition~\ref{prop:L8second}, put $\delta=H_k-H_{n-k}+O_{n-k}-O_k$, $O^{(2)}_m=\sum_{l=1}^m(2l-1)^{-2}$, and, for $m$ running over $0\le m<k$,
+\[
+N_0=\sum\frac{(-1)^mH_m}{(2m+1)^2},\ N_1=\sum\frac{(-1)^mO_m}{(2m+1)^2},\ N_2=\sum\frac{(-1)^mH_m}{2m+1},\ N_3=\sum\frac{(-1)^mO_m}{2m+1},
+\]
+\[
+N_4=\sum\frac{(-1)^mH^{(2)}_m}{2m+1},\ N_5=\sum\frac{(-1)^mO^{(2)}_m}{2m+1},\ N_7=\sum\frac{E_m}{2m+1}.
+\]
+Then, for all $n<60$ (exact arithmetic), the $w$-derivative $s'_n=\psi'_n(0)/(4c)$ of the deformed companion satisfies
+\[
+s'_n+2s_n=\sum_{k=0}^nt(n,k)\Bigl(E_k\bigl(\tfrac12O_n+\tfrac32O_{n-k}-\tfrac12H_{n-k}\bigr)+F_k\bigl(Q_{n,k}+\tfrac12O_n\delta-\tfrac14H^{(2)}_k-\tfrac12O^{(2)}_k-O^{(2)}_{n-k}\bigr)
++\tfrac12N_0-\tfrac32N_1+\tfrac14N_4-\tfrac12N_5-N_7+\tfrac12(N_2-N_3)\delta\Bigr),
+\]
+where, with $(a,b,c,d)=(H_k,H_{n-k},O_k,O_{n-k})$, $Q_{n,k}=-\frac12a^2+\frac12ab+\frac12ad+\frac12bc-bd+\frac12c^2-\frac32cd+d^2$. The formula was found by linear algebra over a $201$-function space on $n<320$ modulo a large prime and reduced to these $32$ terms (\repofile{scripts/conjB_L8_derivative_closedform.py}). We have not proved it; a proof would be a creative-telescoping certificate for the recurrence obtained by differentiating the deformed recurrence in $w$, with nested sums in the summand. So $Y=6\sum_{n<p}s_nz^n+\sum_{n<p}(1+6n)s'_nz^n$ is an explicit double sum of weight~$3$ in $\chi_{-4}$-twisted nested harmonic sums.
+\end{observation}
+
+\begin{lemma}[$T_1$ modulo $p$ is a half-range sum]\label{lem:T1half}
+For L8 at $z=\frac1{64}$ and $p\ge5$, with $h=\frac{p-1}2$ and $g_0(n,k)=E_k+F_k\delta$,
+\[
+T_1\equiv\tfrac14\sum_{n=0}^{h}(1+6n)z^n\sum_{k=0}^nt(n,k)\,g_0(n,k)\equiv\tfrac14\sum_{n=0}^h(1+6n)4^{-n}\binom hn\sum_{k=0}^n\binom nk\binom hk\binom h{n-k}\,g_0(n,k)\pmod p.
+\]
+\end{lemma}
+\begin{proof}
+For $m<p$, $v_p\binom{2m}m=1$ if $m>h$ and $0$ otherwise, so $v_p(t(n,k))=[n>h]+[k>h]+[n-k>h]$ for $n<p$. Among the sums in $g_0$, $E_k$ has the pole $(-1)^h/p^2$ and $F_k$, $O_k$ the poles $(-1)^h/p$, $1/p$ exactly when $k>h$, $O_{n-k}$ the pole $1/p$ exactly when $n-k>h$, and $H_k,H_{n-k}$ are $p$-integral. If $n>h$ and $k>h$, then $n-k<h$, $t(n,k)\equiv0\pmod{p^2}$, and the $p^{-2}$-parts of $E_k$ and $-F_kO_k$ cancel, so $t\,g_0\equiv0\pmod p$. If $n>h$, $k\le h<n-k$, then $t\equiv0\pmod{p^2}$ and $g_0$ has a pole of order at most $1$. If $n>h$ and $k,n-k\le h$, then $t\equiv0\pmod p$ and $g_0$ is $p$-integral. This gives the first congruence, by Proposition~\ref{prop:L8second}. The second follows from $\binom{2m}m\equiv(-4)^m\binom hm\pmod p$ for $m\le h$, which gives $t(n,k)z^n\equiv4^{-n}\binom hn\binom nk\binom hk\binom h{n-k}$ for $k\le n\le h$.
+\end{proof}
+
+\begin{remark}[status of the two L8 congruences after the closed forms]\label{rem:L8status}
+(1) By Lemma~\ref{lem:T1half} and Remark~\ref{rem:L8laws}(1), the proved first digit of the companion law, $T_1\equiv-\frac12q_p(2)\pmod p$, becomes the finite identity $\sum_{n\le h}(1+6n)4^{-n}\binom hn\sum_k\binom nk\binom hk\binom h{n-k}g_0(n,k)\equiv-2q_p(2)$. Swapping the sums, the coefficient of $E_k$ is $\binom hk^2\sum_m(1+6k+6m)4^{-k-m}\binom{h-k}m\binom hm$, a terminating ${}_2F_1$ at $\frac14$ times $\binom hk^2$, with no closed form in $k$; so even this first digit does not reduce directly to single sums of the kind treated in Remark~\ref{rem:p3L8}(10)--(13). (2) The analogous half-range congruence fails for $Y$ (all primes $11\le p\le43$, \repofile{scripts/conjB_L8_derivative_closedform.py}): the weight-$3$ sums $N_i$ and $E_kF_k$-type products have poles of order up to $3$ at $k>h$, and the range $n>h$ contributes modulo $p$. Neither the half-range part nor the rest of $Y$ is a rational combination of $1$, $q_p(2)$, $q_p(2)^2$, $\chi_{-4}(p)L(3-p,\chi_{-4})$, $B_{p-3}$, $\chi_{-4}(p)$, $\chi_{-4}(p)q_p(2)$ (lattice reduction on $37\le p<260$), so the split is not a natural one; the cancellation between the two ranges presumably involves level-$4$ finite multiple zeta values of weight $3$, as in (C). (3) So the two remaining L8 congruences are now explicit statements about finite double sums of $\chi_{-4}$-twisted harmonic sums: $T_1\bmod p^2$ of weight $2$ (Proposition~\ref{prop:L8second}) and $Y\bmod p$ of weight $3$ (Observation~\ref{obs:L8deriv}). Evaluating them needs the inner sums over $n$ for fixed $k$, which are terminating ${}_2F_1$-values at $\frac14$ (respectively their harmonic deformations) and have no closed form; we have not found a way round that.
+\end{remark}
+
+
 
 \begin{remark}[routes for the companion block]\label{rem:companion}
 (1) By the Casoratian, $s_k=v_k\sum_{j=1}^kW_j/(v_jv_{j-1})$ with $W_1=1$ and $W_j/W_{j-1}=4c(j-1)(2j-3)(2j-1)/j^3$ (for L8, $128(j-1)(2j-3)(2j-1)/j^3$, Remark~\ref{rem:p3L8}(7)). So $T_1=\sum_{j<p}\frac{W_j}{v_jv_{j-1}}\sum_{k=j}^{p-1}(A+Bk)v_kz^k$ is a sum of tails of the truncated series weighted by $W_j/(v_jv_{j-1})$, and $T'_1$ has the same shape with the derivative of the Casoratian recurrence. A proof of the laws of Observation~\ref{obs:companion} along \cite{MT11} would need the tails $\sum_{k\ge j}(A+Bk)v_kz^k$ modulo $p^2$ as functions of $j$; for L8 the hypergeometric pull-back of Remark~\ref{rem:p3L8}(1) writes $v_k$ as a single binomial sum, but the weights $1/(v_jv_{j-1})$ are not binomial, and we have not found such a formula.

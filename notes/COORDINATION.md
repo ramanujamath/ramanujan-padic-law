@@ -1075,3 +1075,4 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   So given (Mot_z), y = y_table unless den(y) > 1e3400. OPEN: an effective denominator (BEY level 3 with d1 = 1, d2 = -12: cover level
   ~ 12 Delta^2; or BLY kappa at primes of N D_z D_u; or a Mellit-type explicit cycle on E x E/C_N).
 - Scripts: leg_unit_arch.py (--certify), leg_unit_primes.py, leg_green_lattice.py. Journal 253 pp, draft 204 pp, both clean.
+- 2026-12-19 (p^3 anomaly thread, round 6): obs:L8deriv (closed form of s'_n, weight-3 χ₋₄-twisted nested sums, exact n<60, not proved), lem:T1half (T1 mod p = half-range double sum, proved), rem:L8status (Y has no half-range reduction; inner n-sums are terminating 2F1 at 1/4 with no closed form; the two L8 congruences remain open).
