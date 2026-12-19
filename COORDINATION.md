@@ -19,3 +19,4 @@
 - 2026-12-19 (E-thread, round 5): digits.tex: thm:DLleg32red before obs:DLall: (DL_p) and hence (E) for Leg32 reduced to ten congruences (L1)-(L10) for Sun-type truncated sums; (L1)-(L3) = Z.-W. Sun JNT 2014 Thm 1.1 (new bibitem SunMot), (L4) = Sun's Conj 1.1(ii) given his (2.14), (L5)-(L10) new, checked p<1000. h_p=(8/3)p^3B. rem:Eremain, open.tex updated. Scripts conjB_leg32_DL_constants.py, conjB_leg32_DL_reduction.py.
 
 - 2026-12-19 (E)-thread round 7: prop:L56 (the (L5)/(L6) combination) and prop:L789 ((L7)-(L9)) proved in sec/digits.tex; thm:DLleg32red now rests on (L10) alone. New scripts conjB_leg32_L56.py, conjB_leg32_L789.py. Did not touch the L8 congruences (T1, Y).
+- 2026-12-19 (E)-thread round 8: (L10) reduced to 2H_N(2,-1)-H_N(-2,1) = -3/8 B_{p-3} (level-4 finite MHS), not proved; scripts/conjB_leg32_L10.py.
