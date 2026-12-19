@@ -75,3 +75,27 @@ Small additions found, now in `cor:kappabound`:
 Compute c_μ(f) for the integral input F of `prop:Gepsinput`: Millson lift of the
 principal part (terms `e(−d²τ)/(2d^{1+r})`), paired with the unary theta functions of the
 CM lattice. That is a finite computation and would give its denominator explicitly.
+
+## Second pass (2026-12-19): c_μ(f) and the single-point step
+
+Read as written: BLY Propositions 4.9, 4.11 with proof, Proposition 2.8, the proof of Theorem 5.1
+and Corollary 5.2; Charollois–Li, *Harmonic Maass forms associated to real quadratic fields*,
+arXiv:1612.03351 (JEMS 2020), Theorem 4.5.
+
+- **c_μ(f)** (proof of BLY Prop 4.11): `c_μ = −2^{2r0−r+1} vol(K_ϱ) Σ_j CT(√v Θ̃⁺_{1,C}(φ⁻_{1,μ,j}) G_{μ,j})`.
+  Θ̃⁺ is the holomorphic part of a harmonic preimage of a binary theta function on V1; BLY Prop 2.8
+  deduces its rationality from CL20 Theorem 4.5, which says Θ̃⁺(τ,L) ∈ (1/κ_L) Z[L*/L]((q)) with
+  κ_L = 12A³(N')³φ(N), dividing 12(AM)³φ(2AM), for L = L_{𝔞,M}. G_{μ,j} is weight −1, built from the
+  Millson lift I^M(τ,f_μ,φ_{00}) (BLY Prop 4.9: principal part with factors e(−d²τ)/(2d^{1+r}), times
+  1/[SL2(Z):Γ(N)]) and a Rankin–Cohen bracket with θ_D. So den(c_μ) is an explicit product once the
+  matching sections are decomposed along V = V00 ⊕ U_D ⊕ V1. Not carried out.
+- **Which gap matters where** (new `prop:cyclesplit`, script `scripts/a2_cycle_orbits.py`): u_+ is a
+  rational point, Z(W) is a union of Gal(Q̄/E)-orbits of (τ_z,u_+) and its complex conjugate, and
+  G^ε(στ_z,u_+) = χ_{P(z)}(σ) G^ε(τ_z,u_+).
+  - z = −1/45: P(z) = (7/5)², so G^ε is constant on Z(W). Li's κ̃ is not needed; only c_μ(f) matters.
+  - the other four: Q(√P(z)) = Q(√21), Q(√13), Q(√3), Q(√3) ⊄ E, each Gal(Q̄/E)-orbit is {τ, Wτ} with
+    ε_W = −1, and the cycle sum Φ(Z(W)) = 0. The single-point value is entirely Li's difference term,
+    so only Li's κ̃ matters; c_μ(f) drops out.
+- Possible route for κ̃: Li21's harmonic preimages are of the real-dihedral type, whose coefficients
+  CL20 bounds explicitly; the other ingredient is the order of the multiplier system of the Borcherds
+  products (Li21 Remark 4.12). Not checked.
