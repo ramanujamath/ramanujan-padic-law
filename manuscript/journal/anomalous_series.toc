@@ -37,7 +37,7 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The $L$-value term for the C-families}}{78}{section*.19}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The natural truncation and the anomaly}}{85}{section*.22}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(E) from a deformed Lucas congruence}}{89}{section*.23}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{105}{section*.26}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{106}{section*.26}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{110}{section*.27}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{115}{section*.28}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{119}{section*.29}%
@@ -66,5 +66,5 @@
 \contentsline {section}{\tocsection {}{11}{Open problems}}{260}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{265}{appendix.A}%
 \contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{268}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{269}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{269}{section*.34}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{270}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{270}{section*.34}%

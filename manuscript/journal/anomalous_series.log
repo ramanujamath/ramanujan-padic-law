@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 14:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 14:36
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -958,7 +958,7 @@ it/10.95 ;  J[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 j\OT1/cmr/m/n/10.95 ) =
 ][][]\OML/cmm/m/it/10.95 ;
  []
 
-
+[101]
 Overfull \hbox (31.97604pt too wide) detected at line 2545
 \OML/cmm/m/it/10.95 T[] \OMS/cmsy/m/n/10.95 ^^Q [] []\OT1/cmr/m/n/10.95 (1 + 6\
 OML/cmm/m/it/10.95 n\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 z[] [] t\OT1/cmr/m/
@@ -970,14 +970,22 @@ n; k\OT1/cmr/m/n/10.95 )([]\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 )\OML/cmm/m/
 it/10.95 :
  []
 
-[101] [102] [103] [104] [105] [106]
+
+Underfull \vbox (badness 1248) has occurred while \output is active []
+
+ [102]
+[103] [104]
+Underfull \vbox (badness 3780) has occurred while \output is active []
+
+ [105]
+[106] [107]
 Underfull \hbox (badness 2644) in paragraph at lines 2676--2677
 []\T1/cmr/m/it/10.95 What does not work \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.9
 5 notes / survey / leg _ goodside _ literature . md$[]\T1/cmr/m/n/10.95 , []$\T
 1/cmtt/m/n/10.95 scripts / leg _
  []
 
-[107]
+
 Overfull \hbox (53.08429pt too wide) detected at line 2704
 \OT1/cmr/m/n/10.95 ^^F[] \OMS/cmsy/m/n/10.95 ^^Q \OT1/cmr/m/n/10.95 8 [] [] [] 
 [][]\OMS/cmsy/m/n/10.95 ^^@[][][][] \OT1/cmr/m/n/10.95 = 8 [] [] [\OML/cmm/m/it
@@ -996,10 +1004,7 @@ m/m/it/10.95 ^^_[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 )
 \OML/cmm/m/it/10.95 p \OT1/cmr/m/n/10.95 +
  []
 
-[109] [110]
-Underfull \vbox (badness 1215) has occurred while \output is active []
-
- [111]
+[109] [110] [111]
 Underfull \hbox (badness 10000) in paragraph at lines 2788--2789
 []\T1/cmr/m/it/10.95 Evaluation \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.95 script
 s / leg _ g1z _ local . py$[]\T1/cmr/m/n/10.95 , []$\T1/cmtt/m/n/10.95 scripts 
@@ -1423,7 +1428,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [264])
-(./sec/app_numerics.tex [265]
+(./sec/app_numerics.tex [265] [266]
 Overfull \hbox (2.0936pt too wide) detected at line 34
 []\OT1/cmr/m/n/10.95 (87662 + 1500006 \OML/cmm/m/it/10.95 n\OT1/cmr/m/n/10.95 )
 [][][][][][] \OMS/cmsy/m/n/10.95 ^^Q \OT1/cmr/m/n/10.95 87662[]\OML/cmm/m/it/10
@@ -1433,7 +1438,11 @@ Overfull \hbox (2.0936pt too wide) detected at line 34
 ([]\OML/cmm/m/it/10.95 p[]\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 ;
  []
 
-[266] [267]) (./sec/app_table.tex (./sec/anomalous_table.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [267])
+(./sec/app_table.tex (./sec/anomalous_table.tex
 Overfull \hbox (3.21713pt too wide) in alignment at lines 3--7
  [] [] [] [] [] [] [] [] [] 
  []
@@ -1448,7 +1457,11 @@ Overfull \hbox (3.21713pt too wide) in alignment at lines 10--82
  [] [] [] [] [] [] [] [] [] 
  []
 
-[268])) (./sec/app_repro.tex) (./sec/biblio.tex [269]
+[268])) (./sec/app_repro.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [269]
+(./sec/biblio.tex
 Underfull \hbox (badness 1237) in paragraph at lines 18--19
 []\T1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \T1/c
 mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
@@ -1461,10 +1474,7 @@ Underfull \hbox (badness 3525) in paragraph at lines 21--22
 o-log-i-cal ap-proach to con-gru-ences of mero-mor-phic mod-u-lar forms,
  []
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [270]
+[270]
 Underfull \hbox (badness 1655) in paragraph at lines 52--53
 []\T1/cmr/m/n/9 S. K. Jha, Ra-tio-nal Ra-manu-jan se-ries for $\OT1/cmr/m/n/9 1
 \OML/cmm/m/it/9 =^^Y$ \T1/cmr/m/n/9 mod-ulo fourth pow-ers of primes, preprint 
@@ -1490,7 +1500,11 @@ s been already used, duplicate ignored
                    \relax 
 l.130 \bibitem{BDP}
                     M.~Bertolini, H.~Darmon and K.~Prasanna, Generalized Hee...
-) [273] (./anomalous_series.aux)
+)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [273]
+[274] (./anomalous_series.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -1503,13 +1517,13 @@ Package rerunfilecheck Info: File `anomalous_series.out' has not changed.
 (rerunfilecheck)             Checksum: 936B7739E80AC833511BBCA969099915;12364.
  ) 
 Here is how much of TeX's memory you used:
- 13403 strings out of 476106
- 195362 string characters out of 5793932
- 2021975 words of memory out of 5000000
+ 13404 strings out of 476106
+ 195370 string characters out of 5793932
+ 2031975 words of memory out of 5000000
  34050 multiletter control sequences out of 15000+600000
  588504 words of font info for 123 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,13n,79p,12012b,712s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,13n,79p,12012b,710s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt0900.600pk> </
 root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk> </root/
 .texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1000.600pk> </root/.texl
@@ -1552,10 +1566,10 @@ fm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7
 pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.p
 fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb
 >
-Output written on anomalous_series.pdf (273 pages, 2631692 bytes).
+Output written on anomalous_series.pdf (274 pages, 2632595 bytes).
 PDF statistics:
- 7150 PDF objects out of 7423 (max. 8388607)
- 6075 compressed objects within 61 object streams
- 973 named destinations out of 1000 (max. 500000)
+ 7158 PDF objects out of 7423 (max. 8388607)
+ 6082 compressed objects within 61 object streams
+ 974 named destinations out of 1000 (max. 500000)
  409 words of extra memory for PDF output out of 10000 (max. 10000000)
 
