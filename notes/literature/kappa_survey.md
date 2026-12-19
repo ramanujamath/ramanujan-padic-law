@@ -178,3 +178,22 @@ Findings:
 
 Outcome: y = 0 for 1/900, 1/10404, −1/396, −1/1123596 stays open given (Mot_z). The sharpest open target is now
 a level-6, AL-twisted BEY Thm 7.11 for Δ = −8, −24 (and a twisted lift for Δ = −11, −59).
+
+## Seventh pass (2026-12-19): §7.4 / Cor 7.15 of BEYinv, and a correction to `rem:beyroute(c)`
+
+- Could not read BEYinv §7.4 to the end. arXiv (pdf v1/v3, ar5iv HTML), Bruinier's homepage PDF, the Springer HTML
+  and the tuprints copy all stop at about 120 000 characters in the fetch tool (homepage PDF: mid-§7.4, at the
+  lattices N_Δ = ΔL ∩ U, P_Δ = ΔL ∩ U^⊥; arXiv: §6/start of §7; Springer: §5). Direct download from arxiv.org and
+  www.mathematik.tu-darmstadt.de is refused by this environment's network settings. Reading Cor 7.15 needs one of
+  those hosts allowed, or a copy of the paper in the project folder.
+- Correction: the previous pass said the denominator on the BEY route would be explicit because N(−1) = 2·(norm form
+  of Z[ω]) has class number one, so G_N is an incoherent Eisenstein derivative. That cannot be the whole twisted
+  formula: k = Q(√m) = Q(√(Δ d2)), d2 = −12 (Q(√6), Q(√2) for 1/900, 1/10404), and W_z = √6 − 16 (norm −2·5³, 5
+  split) and 71 − 8√2 (norm 17³, 17 split) have non-Galois-invariant W/W' ideals, so log|W/W'| is not a rational
+  combination of log u_m and logs of rational primes. The twisted formula must involve logs of non-rational elements
+  of k, as for harmonic preimages of weight-one forms attached to the real quadratic field k (Charollois–Li 2020,
+  explicit denominators for L_{a,M} by their Thm 4.5). Whether BEY's twisted level-6 formula has this shape is in
+  the unread part of §7.4. `rem:beyroute(c)` and open.tex now say this; no claim of an explicit denominator remains.
+- Also fixed in `rem:litilde`: Li's F there is the real subfield Q(√(3|D_z|)) = Q(√14), Q(√26), Q(√11), Q(√59) of E,
+  which the text had called Q(√m) although m (the field of W_z) is 6, 2, 33, 177.
+- The level-6 twisted Theorem 7.11 was not proved.
