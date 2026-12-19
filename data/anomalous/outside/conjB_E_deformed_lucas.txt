@@ -1,0 +1,362 @@
+# scripts/conjB_E_deformed_lucas.py --6a FAMILY <primes 11..199>  and  --jet all 11 13  (2026-12-19)
+# DL = (DL_p) for 1<=m<=min(p-1,12); Id = (Id_p); h_over_p3B = h_p/(p^3 B_{p-3}) mod p; thm:DL6A_min_vp = min valuation of the error in the closed form of thm:DL6A
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+6A 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 10, 'thm:DL6A_min_vp': 4}
+6A 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 12, 'thm:DL6A_min_vp': 4}
+6A 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 16, 'thm:DL6A_min_vp': 4}
+6A 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 18, 'thm:DL6A_min_vp': 4}
+6A 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 22, 'thm:DL6A_min_vp': 4}
+6A 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 28, 'thm:DL6A_min_vp': 4}
+6A 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 30, 'thm:DL6A_min_vp': 4}
+6A 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 36, 'thm:DL6A_min_vp': 4}
+6A 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 40, 'thm:DL6A_min_vp': 4}
+6A 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 42, 'thm:DL6A_min_vp': 4}
+6A 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 46, 'thm:DL6A_min_vp': 4}
+6A 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 52, 'thm:DL6A_min_vp': 4}
+6A 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 58, 'thm:DL6A_min_vp': 4}
+6A 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 60, 'thm:DL6A_min_vp': 4}
+6A 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 66, 'thm:DL6A_min_vp': 4}
+6A 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 70, 'thm:DL6A_min_vp': 4}
+6A 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 72, 'thm:DL6A_min_vp': 4}
+6A 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 78, 'thm:DL6A_min_vp': 4}
+6A 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 82, 'thm:DL6A_min_vp': 4}
+6A 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 88, 'thm:DL6A_min_vp': 4}
+6A 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 96, 'thm:DL6A_min_vp': 4}
+6A 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 100, 'thm:DL6A_min_vp': 4}
+6A 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 102, 'thm:DL6A_min_vp': 4}
+6A 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 106, 'thm:DL6A_min_vp': 4}
+6A 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 108, 'thm:DL6A_min_vp': 4}
+6A 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 112, 'thm:DL6A_min_vp': 4}
+6A 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 126, 'thm:DL6A_min_vp': 4}
+6A 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 130, 'thm:DL6A_min_vp': 4}
+6A 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 136, 'thm:DL6A_min_vp': 4}
+6A 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 138, 'thm:DL6A_min_vp': 4}
+6A 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 148, 'thm:DL6A_min_vp': 4}
+6A 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 150, 'thm:DL6A_min_vp': 4}
+6A 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 156, 'thm:DL6A_min_vp': 4}
+6A 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 162, 'thm:DL6A_min_vp': 4}
+6A 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 166, 'thm:DL6A_min_vp': 4}
+6A 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 172, 'thm:DL6A_min_vp': 4}
+6A 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 178, 'thm:DL6A_min_vp': 4}
+6A 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 180, 'thm:DL6A_min_vp': 4}
+6A 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 190, 'thm:DL6A_min_vp': 4}
+6A 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 192, 'thm:DL6A_min_vp': 4}
+6A 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 196, 'thm:DL6A_min_vp': 4}
+6A 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 198, 'thm:DL6A_min_vp': 4}
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+(10,3,9) 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 4}
+(10,3,9) 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 2}
+(10,3,9) 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 1}
+(10,3,9) 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 16}
+(10,3,9) 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 17}
+(10,3,9) 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 12}
+(10,3,9) 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 6}
+(10,3,9) 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 32}
+(10,3,9) 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 31}
+(10,3,9) 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 23}
+(10,3,9) 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 20}
+(10,3,9) 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 5}
+(10,3,9) 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 45}
+(10,3,9) 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 33}
+(10,3,9) 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 14}
+(10,3,9) 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 7}
+(10,3,9) 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 64}
+(10,3,9) 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 43}
+(10,3,9) 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 36}
+(10,3,9) 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 9}
+(10,3,9) 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 53}
+(10,3,9) 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 44}
+(10,3,9) 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 22}
+(10,3,9) 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 11}
+(10,3,9) 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 96}
+(10,3,9) 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 87}
+(10,3,9) 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 112}
+(10,3,9) 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 101}
+(10,3,9) 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 60}
+(10,3,9) 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 30}
+(10,3,9) 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 115}
+(10,3,9) 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 83}
+(10,3,9) 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 34}
+(10,3,9) 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 144}
+(10,3,9) 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 129}
+(10,3,9) 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 76}
+(10,3,9) 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 19}
+(10,3,9) 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 160}
+(10,3,9) 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 84}
+(10,3,9) 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 42}
+(10,3,9) 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 21}
+(10,3,9) 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 176}
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+L5 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 6}
+L5 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 3}
+L5 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 10}
+L5 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 5}
+L5 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 14}
+L5 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 18}
+L5 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 9}
+L5 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 6, 'h_over_p3B': 11}
+L5 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 26}
+L5 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 13}
+L5 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 30}
+L5 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 34}
+L5 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 38}
+L5 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 19}
+L5 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 21}
+L5 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 46}
+L5 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 23}
+L5 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 25}
+L5 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 54}
+L5 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 58}
+L5 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 31}
+L5 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 66}
+L5 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 33}
+L5 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 70}
+L5 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 35}
+L5 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 74}
+L5 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 41}
+L5 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 86}
+L5 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 90}
+L5 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 45}
+L5 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 98}
+L5 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 49}
+L5 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 51}
+L5 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 53}
+L5 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 110}
+L5 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 114}
+L5 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 118}
+L5 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 59}
+L5 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 126}
+L5 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 63}
+L5 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 130}
+L5 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 65}
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+L8 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 8}
+L8 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 3}
+L8 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 4}
+L8 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 14}
+L8 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 17}
+L8 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 7}
+L8 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 23}
+L8 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 9}
+L8 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 10}
+L8 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 32}
+L8 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 35}
+L8 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 13}
+L8 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 44}
+L8 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 15}
+L8 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 50}
+L8 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 53}
+L8 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 18}
+L8 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 59}
+L8 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 62}
+L8 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 22}
+L8 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 24}
+L8 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 25}
+L8 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 77}
+L8 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 80}
+L8 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 27}
+L8 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 28}
+L8 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 95}
+L8 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 98}
+L8 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 34}
+L8 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 104}
+L8 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 37}
+L8 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 113}
+L8 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 39}
+L8 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 122}
+L8 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 125}
+L8 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 43}
+L8 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 134}
+L8 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 45}
+L8 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 143}
+L8 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 48}
+L8 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 49}
+L8 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 149}
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+L9 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 2}
+L9 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 1}
+L9 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 9}
+L9 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 8}
+L9 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 20}
+L9 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 6}
+L9 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 3}
+L9 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 16}
+L9 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 36}
+L9 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 33}
+L9 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 10}
+L9 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 29}
+L9 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 52}
+L9 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 47}
+L9 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 7}
+L9 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 39}
+L9 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 32}
+L9 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 61}
+L9 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 18}
+L9 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 49}
+L9 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 75}
+L9 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 22}
+L9 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 11}
+L9 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 59}
+L9 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 48}
+L9 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 100}
+L9 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 56}
+L9 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 116}
+L9 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 30}
+L9 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 15}
+L9 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 132}
+L9 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 117}
+L9 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 17}
+L9 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 72}
+L9 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 148}
+L9 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 38}
+L9 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 99}
+L9 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 80}
+L9 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 42}
+L9 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 21}
+L9 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 109}
+L9 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 88}
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+(17,6,72) 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 3}
+(17,6,72) 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 2}
+(17,6,72) 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 10}
+(17,6,72) 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 9}
+(17,6,72) 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 21}
+(17,6,72) 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 7}
+(17,6,72) 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 4}
+(17,6,72) 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 17}
+(17,6,72) 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 37}
+(17,6,72) 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 34}
+(17,6,72) 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 11}
+(17,6,72) 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 30}
+(17,6,72) 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 53}
+(17,6,72) 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 48}
+(17,6,72) 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 8}
+(17,6,72) 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 40}
+(17,6,72) 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 33}
+(17,6,72) 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 62}
+(17,6,72) 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 19}
+(17,6,72) 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 50}
+(17,6,72) 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 76}
+(17,6,72) 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 23}
+(17,6,72) 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 12}
+(17,6,72) 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 60}
+(17,6,72) 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 49}
+(17,6,72) 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 101}
+(17,6,72) 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 57}
+(17,6,72) 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 117}
+(17,6,72) 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 31}
+(17,6,72) 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 16}
+(17,6,72) 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 133}
+(17,6,72) 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 118}
+(17,6,72) 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 18}
+(17,6,72) 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 73}
+(17,6,72) 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 149}
+(17,6,72) 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 39}
+(17,6,72) 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 100}
+(17,6,72) 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 81}
+(17,6,72) 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 43}
+(17,6,72) 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 22}
+(17,6,72) 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 110}
+(17,6,72) 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 89}
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+Leg32 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 10}
+Leg32 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 7}
+Leg32 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 14}
+Leg32 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 9}
+Leg32 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 18}
+Leg32 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 22}
+Leg32 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 13}
+Leg32 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 15}
+Leg32 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 30}
+Leg32 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 17}
+Leg32 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 34}
+Leg32 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 38}
+Leg32 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 42}
+Leg32 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 23}
+Leg32 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 25}
+Leg32 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 50}
+Leg32 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 27}
+Leg32 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 29}
+Leg32 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 58}
+Leg32 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 62}
+Leg32 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 35}
+Leg32 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 70}
+Leg32 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 37}
+Leg32 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 74}
+Leg32 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 39}
+Leg32 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 78}
+Leg32 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 45}
+Leg32 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 90}
+Leg32 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 94}
+Leg32 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 49}
+Leg32 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 102}
+Leg32 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 53}
+Leg32 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 55}
+Leg32 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 57}
+Leg32 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 114}
+Leg32 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 118}
+Leg32 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 122}
+Leg32 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 63}
+Leg32 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 130}
+Leg32 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 67}
+Leg32 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 134}
+Leg32 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 69}
+lem:interp6A4 (1),(2) exact mod v^4 for n,m<=8: (True, True)
+Leg54 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 9}
+Leg54 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 1}
+Leg54 17 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 11}
+Leg54 19 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 18}
+Leg54 23 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 13}
+Leg54 29 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 15}
+Leg54 31 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 26}
+Leg54 37 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 30}
+Leg54 41 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 19}
+Leg54 43 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 34}
+Leg54 47 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 21}
+Leg54 53 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 23}
+Leg54 59 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 25}
+Leg54 61 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 46}
+Leg54 67 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 50}
+Leg54 71 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 29}
+Leg54 73 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 54}
+Leg54 79 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 58}
+Leg54 83 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 33}
+Leg54 89 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 35}
+Leg54 97 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 70}
+Leg54 101 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 39}
+Leg54 103 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 74}
+Leg54 107 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 41}
+Leg54 109 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 78}
+Leg54 113 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 43}
+Leg54 127 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 90}
+Leg54 131 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 49}
+Leg54 137 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 51}
+Leg54 139 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 98}
+Leg54 149 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 55}
+Leg54 151 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 106}
+Leg54 157 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 110}
+Leg54 163 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 114}
+Leg54 167 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 61}
+Leg54 173 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 63}
+Leg54 179 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 65}
+Leg54 181 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 126}
+Leg54 191 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 69}
+Leg54 193 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 134}
+Leg54 197 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 71}
+Leg54 199 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 138}
+6A 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 10, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+6A 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 12, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+(10,3,9) 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 4, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+(10,3,9) 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 2, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+L5 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 6, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+L5 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 5, 'h_over_p3B': 3, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+L8 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 8, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+L8 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 3, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+L9 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 2, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+L9 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 1, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+(17,6,72) 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 3, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+(17,6,72) 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 2, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+Leg32 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 10, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+Leg32 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 7, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+Leg54 11 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 9, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}
+Leg54 13 {'DL': True, 'Id': True, 'vp_h': 3, 'min_vp_resid': 4, 'h_over_p3B': 1, 'jet_row_nonzero_in_deg_ge_2p': 0, 'Phi00_frame_identity': True}

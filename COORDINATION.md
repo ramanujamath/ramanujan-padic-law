@@ -4,3 +4,9 @@
 - New cor:G2apery: (G2) at split primes via Beukers 1.22/1.24 holds for all 11 (17,6,72) series and (10,3,9) at 1/54 (convergence and monotonicity checked). (10,3,9) at -1/12 is conditional: its series diverges and w0 lies outside Apery's disc, so Lemma Bdelta's hypothesis must be read for the modular (continued) value.
 - Numerics: scripts/g2_apery_extra.gp -> data/anomalous/g2/apery_extra.txt. delta(alpha) = -A'/B' to ~60 digits for all 13 (incl. -1/12); 424/424 tests on 212 split primes 7<=p<400; every prime is 1.22 (sign +) or 1.24 (sign -), no exceptions.
 - Updated sec:open (G1), (G2) and the Other-open-points bullet. Still open: (G2) at inert primes; L5 sign (owned by another task).
+
+### (E) uniform proof task (2026-12-19, thread "Prove the defect shape (E) uniformly for all primes")
+- New in digits.tex before cor:Efinite: lem:svanish (s_k == 0 mod p for (p+1)/2<=k<p; r_{mp-1}(pv) only needed mod p^3), prop:EfromDL ((E) <= one deformed Lucas congruence (DL_p) mod (p^4,v^4) + (Id_p)), lem:interp6A4, thm:DL6A ((DL_p) for 6A, h=-p^3B_{p-3}), obs:DLall (all 8 families, 11<=p<200, 336/336), rem:Eremain (gap). cor:Efinite rewritten: (E) for 6A all p>=11, others 11<=p<200.
+- Edited: end of obs:jetrow, end of obs:natshape, rem:nat(3)(a), open.tex item on the p^3 term.
+- Open: (DL_p) uniformly for (10,3,9), L5, L8, L9, (17,6,72); for Leg32/Leg54 also the KT degree bounds (a^2=4c).
+- Script scripts/conjB_E_deformed_lucas.py, output data/anomalous/outside/conjB_E_deformed_lucas.txt.
