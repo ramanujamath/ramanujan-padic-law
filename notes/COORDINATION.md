@@ -1044,6 +1044,12 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   (d) standard cusp fibre of width w: H^3(F_c) = Z² ⊕ Z/w, rest torsion-free (scripts/a2_cusp_fibre_torsion.py, exact Smith form for w | 30).
   => t_30 | 2^3·3^2·5^3 if the integral specialization maps H^q(F_c) → L_q^{Γ_c} are surjective (local check NOT done).
   rem:afactors: a | 2^2·3^2·|D_τ| f_τ·(t_30 d_e)^3 d_e; N' = 7 too ⇒ gcd ⇒ no 5,7 beyond D_τ f_τ. Still open for −1/1123596: the sp check, r_1.
+- agent-K (2026-12-19, round 15, "Work on r₁"): prop:r1, cor:den1123596 after rem:dk1123596.
+  r_0 = −2 (Katz frame: F# = θ²F ω² − 2θF ωη + 2F η²); index of [g]: a = ±2/9, from g(dq/q)² = 2dx²/(x√P(x)) ~ ±(2/3)(dw/w)² at u±
+  (symbolic + numeric, scripts/a2_r1_constant.py); e_ε components 1/4 at τ_z, 1/2 at u_+ ⇒ |r_1| = |2r_0/3a| = 6.
+  Real side (prop:archprime normalizations) gives the same 6 independently of r_0 (π² cancels).
+  |q_z| = 2,1,1,1/5,1/7,1/19,1/31,2/17 (rational), 3/5,16/7,48/13,1/11,3/59 (quadratic). For −1/1123596: q r = ∓1/59,
+  den(y) | 354|a|; y = 0 iff-enough |a| < 10^450, i.e. t_30 < 10^138. Remaining: write out lem:integralpole ⇒ (Eff^Z_z) (sketched only).
 - Follow-up 1 (coordinator: prove (E) beyond 2p, evaluate d2 for L8 1/64, then a (10,3,9) dilog series):
   obs:jetrow: (E) is the first entry of: the first row of the Frobenius matrix of the Eisenstein extension in the jet basis of theta o L_3,
   (Phi_0j - a m_j(x^p) p^3 xi_0, a(x^p) p^3 xi_0), is == polynomials of degree < 2p mod p^4 (numerical). Interpolation route (h,b,d analytic

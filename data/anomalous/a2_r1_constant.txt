@@ -1,0 +1,19 @@
+u_+ : g (dq/q)^2 = 2dx^2/(x sqrt P) ~ ( 2/3 ) (dw/w)^2  [sign = branch of sqrt P]
+u_- : g (dq/q)^2 = 2dx^2/(x sqrt P) ~ ( 2/3 ) (dw/w)^2  [sign = branch of sqrt P]
+u_+ : (2 pi i)^2 (tau-u)^2 g(tau) at |tau-u| = 1.4e-6: (0.6666620478 + 4.618775303e-6j)
+u_- : (2 pi i)^2 (tau-u)^2 g(tau) at |tau-u| = 1.4e-6: (-0.6666643573 - 2.309378502e-6j)
+(2) Coleman/Katz: F# = theta^2F omega^2 - 2 theta F omega eta + 2F eta^2, so r_0 = -2
+(3) a = 2/9 (up to sign), r_1 = 2 r_0/(3a) up to sign: 6
+   z =         1/54   |q_z| = 2
+   z =        1/100   |q_z| = 1
+   z =        -1/12   |q_z| = 1
+   z =        1/324   |q_z| = 1/5
+   z =       -1/108   |q_z| = 1/7
+   z =      -1/2700   |q_z| = 1/19
+   z =     -1/24300   |q_z| = 1/31
+   z =      1/39204   |q_z| = 2/17
+   z =        -1/45   |q_z| = 3/5
+   z =        1/900   |q_z| = 16/7
+   z =      1/10404   |q_z| = 48/13
+   z =       -1/396   |q_z| = 1/11
+   z =   -1/1123596   |q_z| = 3/59
