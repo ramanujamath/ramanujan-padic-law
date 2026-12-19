@@ -127,7 +127,7 @@ for (mu,y),comp in F.items():
 Fup={g:{e:c for e,c in d.items() if c} for g,d in Fup.items()}
 print('L_M components hit:',len(Fup))
 # exponents check: should be = -Q(gamma) or +Q mod 1 with Q(gamma) = -M b^2
-mis=[(g,e) for g,d in Fup.items() for e in d if (e - M*g*g)%1!=0 and (e+M*g*g)%1!=0]
+mis=[(g,e) for g,d in Fup.items() for e in d if (e - M*g*g) not in ZZ and (e+M*g*g) not in ZZ]
 print('exponent mismatches',len(mis))
 print('principal part of F_up:',sorted([(e,g,c) for g,d in Fup.items() for e,c in d.items() if e<0]))
 print('constant term at 0:',Fup.get(0,{}).get(0))

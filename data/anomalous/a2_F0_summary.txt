@@ -3,10 +3,6 @@ nonzero components 72
 exponent mismatches (e = -Q_NDelta(nu) mod 1 expected): 0
 constant terms: []
 coefficient denominators: {1}
---- membership check (check_F0.py):
-basis size 159; F0 is in the span: yes; residual zero: True
---- lift (lift_M.py):
-isometry found [-1, -2, 2, 5]
-phi01^A(tau,0) = 429981696
-constant terms: F0 x g1 -> 0 ; theta x g2 -> 12870
-correction factor x = 0  denominators of F: {1}
+--- membership (check_F0.py): basis size 159; F0 in span: yes; residual zero; all F0 coefficients with exponent <= 2 matched: 0 missing
+--- cover (cover_group.py 24): index 384, genus 21, 24 cusps, level 192; Gamma0(192) generators all in the kernel => kernel = Gamma0(192)
+--- J_0(192) torsion over Q(zeta8): gcd of #J(F_p), p = 17,41,73,89,97,113 (p = 1 mod 8): 2^78

@@ -38,4 +38,6 @@ try:
     x=M.solve_right(v); print('F0 is in the span: yes'); print('residual zero:', (M*x-v).is_zero())
 except ValueError as e:
     print('F0 NOT in span',e)
-print('sample keys',keys[:5])
+kset=set((tuple(QQ(A*x)-A*floor(QQ(x)) for x in k[:-1]),QQ(k[-1])) for k in keys)
+missing=[(y,e) for y,comp in F0.items() for e in comp if e<=2 and (y,e) not in kset]
+print('F0 coefficients (exp<=2) not matched to basis keys:',len(missing), missing[:5])

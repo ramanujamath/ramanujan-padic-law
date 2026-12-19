@@ -47,7 +47,7 @@ def psi_comp(v):
     QD=Qf(v)/A
     res={}
     for mu in range(6):
-        if (r*mu-mu_v)%6==0 and (QD+Qh(mu))%1==0:
+        if (r*mu-mu_v)%6==0 and (QD+Qh(mu)) in ZZ:
             for D in range(-21,ZZ(12*PREC)+1):
                 c=fcoef(mu,QQ(D)/12)
                 if c: res[QQ(D)/12]=res.get(QQ(D)/12,0)+ch*c
@@ -87,7 +87,7 @@ for y,comp in F0.items():
     yv=vector(QQ,y)
     qn=(yv*GN*yv)/2/A    # Q_{N_Delta}(nu) where nu as element of V: Q(nu)/A
     for e in comp:
-        if (e+qn)%1!=0: bad+=1
+        if (e+qn) not in ZZ: bad+=1
 print('exponent mismatches (e = -Q_NDelta(nu) mod 1 expected):',bad)
 prin=sorted([(e,y,c) for y,comp in F0.items() for e,c in comp.items() if e<0])
 print('principal part:',prin[:40])
