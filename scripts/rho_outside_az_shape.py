@@ -34,7 +34,7 @@ def deform_shift(N,shift,sc):
 okA=okB=okC=True
 for p in (7,11,13,17,19):
     eps=1 if p%3==1 else -1
-    rv=deform(a,b,c,d,7,1); rp=deform(a,b,c,d,6*p,p)
+    rv=deform(a,b,c,d,8,1); rp=deform(a,b,c,d,7*p,p)
     vs=[r_[0] for r_ in deform(a,b,c,d,p+1,1)]
     alpha=md((vs[p]-vs[1])/p**2,p)
     s=[0,1]; vv=[1,6]
@@ -42,7 +42,7 @@ for p in (7,11,13,17,19):
     vk=[md(x,p) for x in vs[:p]]
     t=rp[p-1]
     if md(t[0]+3*eps*p,p*p) or md(t[1]+4*eps*p,p*p) or md(t[2],p*p): okB=False
-    for m in range(1,6):
+    for m in range(1,7):
         y=[Fr(m-1),Fr(1),Fr(0)]; gam=vmul([y[0]+1,1,0],[4*y[0]+3,4,0]); gam=[x/3 for x in gam]
         corr=[p*p*alpha*x for x in vmul(gam,rv[m-1])]
         if any(md(x-y-z,p**3) for x,y,z in zip(rp[m*p],rv[m],corr)): okA=False; print('A fail',p,m)

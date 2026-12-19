@@ -39,7 +39,7 @@
 \contentsline {subsection}{\tocsubsection {}{}{(G$1_z$) in the five families}}{143}{section*.26}%
 \contentsline {subsection}{\tocsubsection {}{6.1}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{151}{subsection.6.1}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{158}{section*.27}%
-\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{169}{section*.28}%
-\contentsline {section}{\tocsection {}{7}{The seventy series}}{171}{section.7}%
-\contentsline {section}{\tocsection {}{}{Reproducibility}}{172}{section*.29}%
+\contentsline {subsection}{\tocsubsection {}{}{Other open points}}{170}{section*.28}%
+\contentsline {section}{\tocsection {}{7}{The seventy series}}{172}{section.7}%
+\contentsline {section}{\tocsection {}{}{Reproducibility}}{173}{section*.29}%
 \contentsline {section}{\tocsection {}{}{References}}{173}{section*.30}%
