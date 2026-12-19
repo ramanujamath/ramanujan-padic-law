@@ -1,0 +1,12 @@
+(a) Leg32 operator identity: True
+(a) Leg54 operator identity: True
+(a) L9 operator identity: True
+(a) (17,6,72) operator identity: True
+(b) Leg32: rho = T mod v^3: True; v^3 term solves the forced recurrence (n<=12): True; closed form via phi_k: True
+(b) Leg54: rho = T mod v^3: True; v^3 term solves the forced recurrence (n<=12): True; closed form via phi_k: True
+(b) L9: rho = T mod v^3: True; v^3 term solves the forced recurrence (n<=12): True
+(b) (17,6,72): rho = T mod v^3: True; v^3 term solves the forced recurrence (n<=12): True
+(c) Leg32 p=11: digit expansion of T_mp(pv), 1<=m<p, min valuation of the error: 4
+(c) Leg32 p=13: digit expansion of T_mp(pv), 1<=m<p, min valuation of the error: 4
+(c) Leg54 p=11: digit expansion of T_mp(pv), 1<=m<p, min valuation of the error: 4
+(c) Leg54 p=13: digit expansion of T_mp(pv), 1<=m<p, min valuation of the error: 4
