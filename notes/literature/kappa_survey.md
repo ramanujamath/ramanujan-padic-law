@@ -125,3 +125,12 @@ follows from (Mot_z) for −1/45.
 - BLY Prop 4.11: c_μ(f) = √D^{−r}(π/3)[SL2:Γ(N)]^{-1}∫^{reg} v^r f_μ R̃C_r Ĩ_f dμ; f_μ are the components of f (in τ). The proof ends with −vol(K_ϱ)Σ_j CT(√v Θ̃⁺ G_{μ,j}) ∈ Q.
 - Count for (iii): N²·36·10N·5² = 2^24·3^8·5^3 ≈ 1.4·10^13. So den c_μ | 2^129·3^35·5^3 < 5·10^57, and den(y) < ~10^84 × (C′, Λ(0,χ)). So y = 0 for −1/45, given (Mot_z), on our reading of BLY.
 - Still open: Li's κ̃ for 1/900, 1/10404, −1/396, −1/1123596.
+
+## Fifth pass (2026-12-19): Li's κ̃ for 1/900, 1/10404, −1/396, −1/1123596
+
+- Read Li21 (arXiv 2106.13653v2) §4.4 (pp. 34–38) and §5.1 (pp. 38–39).
+- Thm 1.3: Φ(z0,h1,f) − Φ(z0,h2,f) = Σ λ_j log|σ_{h1}(α_j)/σ_{h2}(α_j)|, λ1 = D^{r/2}/κ for F real quadratic.
+- Proof: Φ(z0,1,f) − Φ(z0,h,f) = −{g_r, E_P δ̂⁺}, then Thm 4.10, whose λ = −2/(c_{K_Û}·#S_W) and the Borcherds products Ψ_{L_i}(z,h,f) of (4.4.7) with multiplier order M ((4.4.8)). Remark 4.11: the denominators depend on f via M.
+- κ̃ factors: (i) c_{K_Û}·#S_W/2, explicit; (ii) M, finite and plausibly ≤ 2 if the L_i split 2U (not checked); (iii) denominators of g_r (a duality argument in Hilbert–Whittaker forms over Q(√m)) and of g_r = Σλ_i f_i; (iv) ℓ ≥ ℓ0 (Thm 4.3) and the lattices P̃, P1, P2 (Prop 3.4).
+- (iii) and (iv) are existential. Making them effective needs Hilbert modular form software (Magma-level), so not done here. Recorded as rem:litilde.
+- Alternative: a χ_{P(z)}-twisted BLY cycle formula would give deg Z(W)·G^ε(τ_z,u_+) directly; none exists in level 6 for the non-coprime pair (D_z,−3).
