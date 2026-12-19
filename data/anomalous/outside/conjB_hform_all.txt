@@ -1,0 +1,25 @@
+(12, 4, 32) N= 8 t=eta True g=eta/theta True h==Eis to q^69: True gamma_d= {1: '-1/30', 2: '11/30', 4: '-22/15', 8: '32/15'} sum gamma= 1 sum gamma/d^2= 0 all d|N: True
+   GH t: (True, True, True, Fraction(64, 1))  Ligozat t: {1: '0', 2: '-1', 4: '0', 8: '1'}
+   GH g: (True, True, True, Fraction(4, 1))  Ligozat g: {1: '0', 2: '1', 4: '0', 8: '0'}
+   index 12 Sturm bound weight 4: 4
+(10, 3, 9) N= 6 t=eta True g=eta/theta True h==Eis to q^69: True gamma_d= {1: '-1/30', 2: '2/15', 3: '-3/10', 6: '6/5'} sum gamma= 1 sum gamma/d^2= 0 all d|N: True
+   GH t: (True, True, True, Fraction(81, 1))  Ligozat t: {1: '0', 2: '-1', 3: '0', 6: '1'}
+   GH g: (True, True, True, Fraction(16, 3))  Ligozat g: {1: '0', 2: '1', 3: '0', 6: '0'}
+   index 12 Sturm bound weight 4: 4
+(17, 6, 72) N= 12 t=eta True g=eta/theta True h==Eis to q^69: True gamma_d= {1: '-1/24', 2: '7/12', 3: '3/8', 4: '-2/3', 6: '-21/4', 12: '6'} sum gamma= 1 sum gamma/d^2= 0 all d|N: True
+   GH t: (True, True, True, Fraction(81, 1))  Ligozat t: {1: '0', 2: '-2', 3: '1', 4: '0', 6: '0', 12: '1'}
+   GH g: (True, True, True, Fraction(4, 3))  Ligozat g: {1: '0', 2: '2', 3: '0', 4: '0', 6: '0', 12: '0'}
+   index 24 Sturm bound weight 4: 8
+(9, 3, 27) N= 36 t=eta True g=eta/theta True h==Eis to q^69: True gamma_d= {1: '-1/40', 2: '9/20', 3: '21/20', 4: '-2/5', 6: '-189/10', 9: '-81/40', 12: '84/5', 18: '729/20', 36: '-162/5'} sum gamma= 1 sum gamma/d^2= -1/6 all d|N: True
+   GH t: (True, True, True, Fraction(729, 1))  Ligozat t: {1: '-1', 2: '-4', 3: '0', 4: '-1', 6: '0', 9: '1', 12: '0', 18: '4', 36: '1'}
+   GH g: (True, True, True, Fraction(4, 3))  Ligozat g: {1: '1', 2: '4', 3: '0', 4: '1', 6: '0', 9: '0', 12: '0', 18: '0', 36: '0'}
+   index 72 Sturm bound weight 4: 24
+(32, 12, 256) N= 4 t=eta True g=eta/theta True h==Eis to q^69: True gamma_d= {1: '-1/15', 2: '16/15'} sum gamma= 1 sum gamma/d^2= 1/5 all d|N: True
+   poly == (1-rho t)^4: True  so h = g^4
+   GH t: (True, True, True, Fraction(256, 1))  Ligozat t: {1: '0', 2: '-1', 4: '1'}
+   GH g: (True, True, False, Fraction(1, 4))  Ligozat g: {1: '1/2', 2: '0', 4: '0'}
+   index 6 Sturm bound weight 4: 2
+(54, 21, 729) N= 12 t=eta True g=eta/theta True h==Eis to q^69: True gamma_d= {1: '-1/10', 2: '9/5', 3: '-9/10', 4: '-8/5', 6: '81/5', 12: '-72/5'} sum gamma= 1 sum gamma/d^2= 1/2 all d|N: True
+   poly == (1-rho t)^4: True  so h = g^4
+   GH t: (True, True, True, Fraction(531441, 1))  Ligozat t: {1: '-1', 2: '-4', 3: '1', 4: '-1', 6: '4', 12: '1'}
+   index 24 Sturm bound weight 4: 8

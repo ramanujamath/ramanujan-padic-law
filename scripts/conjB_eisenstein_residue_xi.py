@@ -5,7 +5,7 @@ of the holomorphic solution is fixed by requiring a(x)^m (A+B theta)xi_0-part to
 then xi_CM = xi(z) + p^-3 Phi(z) I with I = (Delta^3/6, Delta^2/2, Delta)/a(z), Delta = log(z^p/z) ([Jha] Lemma 5.5, "lem:spec").
 Test:  (A xi_CM,0 + B xi_CM,1)(z) == -c L(3-p,chi_D)/(2b z)  (mod p),  c the coefficient of obs:eisc  ([Jha] (eq:target) with gamma = 2b).
 Output per series: (ratio with the correction I, ratio without it, k = the free constant, degree). Ratio 1 = identity holds.
-Usage: python3 scripts/conjB_eisenstein_residue_xi.py L8|1039 p1 p2 ...   (uses conjB_eis_series.py for the series data)"""
+Usage: python3 scripts/conjB_eisenstein_residue_xi.py L8|1039|17672|L9|Leg32|Leg54 p1 p2 ...   (uses conjB_eis_series.py for the series data)"""
 import sys, os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import cm_line_cfamily as C
 from fractions import Fraction as Fr
@@ -67,8 +67,10 @@ def run(p):
         if x.denominator%p==0: return None
         return x.numerator*pow(x.denominator,-1,p)%p
     out=[]
-    L=Lval(D,p)
-    for zs,A,B,cc in series:
+    for ent in series:
+        zs,A,B,cc=ent[:4]; Dser=ent[4] if len(ent)>4 else D
+        if Dser%p==0: out.append(None); continue
+        Ls=Lval(Dser,p)
         z=Fr(zs)
         if z.denominator%p==0 or (A*B)%p==0: out.append(None); continue
         S0=[A*X[n]+B*(n*X[n]-r0[n]) for n in range(M)]
@@ -100,7 +102,7 @@ def run(p):
         inv6=pow(6,-1,p); inv2=pow(2,-1,p)
         corr=sum((A if i==0 else B)*(Ph[i][0]*q**3*inv6+Ph[i][1]*q*q*inv2+Ph[i][2]*q) for i in range(2))*pow(az,-1,p)%p
         val0=val; val=(val+corr)%p
-        cl=Fr(cc).numerator*pow(Fr(cc).denominator,-1,p)*L%p
+        cl=Fr(cc).numerator*pow(Fr(cc).denominator,-1,p)*Ls%p
         pred=(-cl*pow(2*b*zp,-1,p))%p
         r=val*pow(pred,-1,p)%p if pred else None
         r0_=val0*pow(pred,-1,p)%p if pred else None

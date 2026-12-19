@@ -144,3 +144,10 @@ data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). S
 - lem:genusW: class groups of all forms of d tau_z elementary 2-groups (23 series); W rational (table). scripts/conjB_genus_W.py.
 - thm:eisL: unique overconvergent xi (via Bannai-Kings + uniqueness), residue congruence == -c L(3-p,chi)/(2bz). Proof carries [Jha] Secs 5-6
   over; normalizations checked numerically (52/52). rem:eisLstatus: Conj B for these 23 series <=> anomaly congruence at order p^3.
+
+## I. thm:eisL extended to all six E4-type C-families (2026-12-19, later)
+- lem:hform for (17,6,72) (N=12), L9 (N=36), Leg32 (N=4), Leg54 (N=12): eta quotients for g=(1-rho t)f and t; for Leg h=g^4 with g=theta_4^2, resp. a(-q)=2a(q^4)-a(q). Holomorphy by Ligozat, Sturm bounds 8, 24, 2, 8; identity to q^69 (scripts/conjB_hform_all.py).
+- t has degree 2, 6, 6 on X_0(N) for (17,6,72), L9, Leg54 (not a Hauptmodul there).
+- lem:genusW: 33 of 49 series genus-split (class groups elementary 2-groups); for the other 16 some Q_d have class groups with elements of order 3,4,6,12, W rational to 40 digits (hypothesis Gen_z) but the cancellation of non-genus ring class characters is not proved (scripts/conjB_genus_W_all.py).
+- xi residue test: 67/67 for the four new families, including non-genus-split series.
+- thm:eisL now covers the 48 series also covered by thm:FrobC (Leg54 at 1/27000108 = Row 25 of [Jha] is not listed there); unconditional for the 33 genus-split ones, under Gen_z for 15.
