@@ -823,7 +823,6 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - cor:lambdaAZ: (rho) in all degrees, passage with alpha_p, beta_p = -36 eps, lambda = 18. cor:G1zout9 and the open list now say (G1_z) holds for all nine series. rem:AZroutes retitled as routes that did not work.
 - NOTE for the journal-manuscript task: port prop:L1vAZ, cor:lambdaAZ, the rewritten AZ paragraph after cor:lambdaCo, lem:AZp3, prop:AZv0, lem:interpAZ; update cor:G1zout9, the open list and rem:rhoout (3)(b); the outside-families item is no longer open.
 
-<<<<<<< Updated upstream
 ### Round 19 (agent-M, 2026-12-19): Leg54 at 1/8748, step 3
 - The truncation defect needs the Legendre factor (5/p) = ((1-108z)/p): d_p = S_p - (5/p)(17/18)T_p is divisible by p^2 at all 231 primes 20 < p <= 1500.
 - Its p^2 coefficient is chi_{-3}(p)(-(2/5)q_p(2) - (4/5)q_p(3)) mod p (171/171 held out). Numerical, not proved.
@@ -831,9 +830,8 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - L8/L9 good families' first row mod p^4: not done; the missing input is still K-T plus deformed Lucas values for third-order sequences.
 - Files: rem:rhoall(3) in the draft, scripts/leg54_8748_delta_law.py, data/anomalous/outside/leg54_8748_delta_law.txt, survey section 8.
 - NOTE FOR THE JOURNAL-MANUSCRIPT TASK: in the Leg54 1/8748 paragraph, replace the "p^2 at exactly the primes where characters agree" sentence by the (5/p)-twisted defect and its p^2 law, labelled numerical. Nothing proved changes.
-=======
+
 ### agent-outside (2026-12-19, round 20): AZ proof tidied
 - New lem:defjacgerm (just before prop:L1vAZ): lem:defjac extended to Gamma germs Gamma_c(-A;v) = prod_{t<A}(-t+cv)^{-1}, with full proof (complete residue blocks, sum s^{-1} = 0 mod p^2, sum s^{-2} = 0 mod p, v_p(p^j/j) >= 3 for j >= 3), coefficientwise in Q_p((v)). prop:L1vAZ(1) now cites it; the 2m = 3j case is spelled out.
 - Small primes recorded reproducibly in the paper: prop:L1vAZ p = 7, 11 -> scripts/rho_outside_az_shape.py (r_n(pv) for n <= 7p, checks (1)-(3), m <= 6, p in {7,11,13,17,19}; log data/anomalous/outside/rho/az_shape.log); prop:AZv0 p = 5, 7, 11 -> scripts/az_s18/blocks.py (log data/anomalous/outside/rho/az_s18_round18.log).
 - NOTE for the journal-manuscript task: port lem:defjacgerm with prop:L1vAZ.
->>>>>>> Stashed changes
