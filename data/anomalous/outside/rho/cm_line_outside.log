@@ -1,0 +1,27 @@
+franel4 -1/20 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 11011 v_p(S_p-lam A)= 2
+franel4 1/36 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 3751 v_p(S_p-lam A)= 2
+ValueError: base is not invertible for the given modulus
+franel4 1/1296 p 11 lambda= 11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 11253 v_p(S_p-lam A)= 2
+franel4 1/5776 p 11 lambda= 11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 5324 v_p(S_p-lam A)= 3
+cooper7 1/125 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 8712 v_p(S_p-lam A)= 2
+AZ(14,6,192,-12) 1/36 p 11 lambda= -11 (p= 11 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 11011 v_p(S_p-lam A)= 2
+ValueError: base is not invertible for the given modulus
+ValueError: base is not invertible for the given modulus
+franel4 -1/20 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 7943 v_p(S_p-lam A)= 2
+franel4 1/36 p 13 lambda= -13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 17069 v_p(S_p-lam A)= 2
+franel4 1/196 p 13 lambda= -13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 18928 v_p(S_p-lam A)= 2
+ValueError: base is not invertible for the given modulus
+franel4 1/5776 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 22477 v_p(S_p-lam A)= 2
+cooper7 1/125 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 11492 v_p(S_p-lam A)= 2
+AZ(14,6,192,-12) 1/36 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 1521 v_p(S_p-lam A)= 2
+AZ(14,6,192,-12) 1/144 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 4225 v_p(S_p-lam A)= 2
+AZ(14,6,192,-12) 1/2916 p 13 lambda= 13 (p= 13 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 507 v_p(S_p-lam A)= 2
+franel4 -1/20 p 17 lambda= 17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 10404 v_p(S_p-lam A)= 2
+franel4 1/36 p 17 lambda= 17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 17051 v_p(S_p-lam A)= 2
+franel4 1/196 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 5491 v_p(S_p-lam A)= 2
+franel4 1/1296 p 17 lambda= 17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 52887 v_p(S_p-lam A)= 2
+ValueError: base is not invertible for the given modulus
+cooper7 1/125 p 17 lambda= 17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 50286 v_p(S_p-lam A)= 2
+AZ(14,6,192,-12) 1/36 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 24276 v_p(S_p-lam A)= 2
+AZ(14,6,192,-12) 1/144 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 8092 v_p(S_p-lam A)= 2
+AZ(14,6,192,-12) 1/2916 p 17 lambda= -17 (p= 17 ) residual [0, 0, 0]  S_p - lambda A mod p^K: 12427 v_p(S_p-lam A)= 2
