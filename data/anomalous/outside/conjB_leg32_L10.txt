@@ -1,2 +1,2 @@
-(1) exact identities n <= 12: True
-(2) at all 58 primes 11 <= p < 300; failures: []
+(1) exact identities of lem:legharm3 and the proof, n <= 14: True
+(2),(3) at all 58 primes 11 <= p < 300; failures: []
