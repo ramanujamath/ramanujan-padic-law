@@ -1,0 +1,8 @@
+(4) combined law: 58/58 primes 11<=p<300
+(4) block identity p=11: True
+(4) block identity p=13: True
+(4) block identity p=17: True
+(5i) s_n/v_n - G/4 at n=199: 0.0
+(5ii) 34 functions, rank 34, consistent: False
+(5iii) p=211: 60 functions, rank 27, consistent: False
+(5iii) p=223: 60 functions, rank 27, consistent: False
