@@ -1,0 +1,3 @@
+certificates (L8, L9): [True, True]
+L8 interpolation n<=25: True ; lambda-structure n<=12: True
+L9 interpolation n<=25: True
