@@ -1,0 +1,20 @@
+11 a(x^p) xi0 mod p support 0 21
+11 j 0 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 0 21 M 187
+11 j 1 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 1 15 M 187
+11 j 2 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 2 21 M 187
+13 a(x^p) xi0 mod p support 0 25
+13 j 0 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 0 25 M 221
+13 j 1 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 1 25 M 221
+13 j 2 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 2 25 M 221
+13 a(x^p) xi0 mod p support 0 25
+13 j 0 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 0 25 M 221
+13 j 1 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 1 25 M 221
+13 j 2 support of Phi0j - a m_j(x^p) p^3 xi0 mod p^4: 2 25 M 221
+(12, 4, 32) 11 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True
+(12, 4, 32) 13 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True
+(12, 4, 32) 17 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True
+(12, 4, 32) 19 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True
+(10, 3, 9) 11 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True
+(10, 3, 9) 13 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True
+(17, 6, 72) 11 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True
+(9, 3, 27) 11 a^{3p+1}(A+B theta)F mod p has nonzero coefficients in [14p+2,17p): True

@@ -1035,3 +1035,12 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
   via injectivity of λ: CH²_tors → H³_et(Q/Z(2)) (Merkurjev–Suslin/CTSS), Hochschild–Serre over k = Q(√−3) (cd 2), and e killing all
   rational cohomology. No rationality or level-3 transfer needed. d_e explicit (Π: 8N'^4, e_G': |SL2(Z/N')| = 120 at N' = 5, e_ε: AL
   isogenies of degree | 6). Missing: t = exponent of torsion in H^{2,3,4}(W̄'(C),Z), and the lattice indices of Γ_α, Γ_ψ vs v_z, v_u; and r_1.
+- Follow-up 1 (coordinator: prove (E) beyond 2p, evaluate d2 for L8 1/64, then a (10,3,9) dilog series):
+  obs:jetrow: (E) is the first entry of: the first row of the Frobenius matrix of the Eisenstein extension in the jet basis of theta o L_3,
+  (Phi_0j - a m_j(x^p) p^3 xi_0, a(x^p) p^3 xi_0), is == polynomials of degree < 2p mod p^4 (numerical). Interpolation route (h,b,d analytic
+  as H_p in [Jha]) tested: d is not a small-degree p-integral polynomial mod p^4 (L8, p=11). prop:extbound (KT12 for the 4x4 extension,
+  assuming xi integral): (E) in all degrees <= (E) below (19p+3)/2; cor:Efinite: (E) holds at L8 p=11..19, (10,3,9) 11,13, (17,6,72), L9 at 11.
+  obs:companion: d2 == (v_{p-1}/p) z^p 4c p^2 (T1 + pY). Laws (p<700): L8 1/64: T1 == -lambda_2/2 - (p/2)chi L, Y == q2 - q2^2/4,
+  u_{p-1} == chi(1+5pq2); (10,3,9) 1/324, 1/54: T1 == k lambda_{3/4} + p k' chi L, Y contains Li2(-2) + quadratic + linear + L.
+  So the dilog lives in Y (w-derivative sums); T1 is the exact log at second order. scripts conjB_jet_row.py, conjB_lucas_interp.py,
+  conjB_xi_uniqueness.py, conjB_companion_sums.py. OPEN: (E) for all p; proofs of the companion laws (route: second-order Coleman integral).

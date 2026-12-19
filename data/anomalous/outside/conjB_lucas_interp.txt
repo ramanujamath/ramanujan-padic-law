@@ -1,0 +1,5 @@
+dd: nodes 0..0 -> predict w=1: valuations of error [3, 3, 3, 3]
+dd: nodes 0..1 -> predict w=2: valuations of error [3, 3, 3, 3]
+dd: nodes 0..2 -> predict w=3: valuations of error [3, 3, 3, 3]
+dd: nodes 0..3 -> predict w=4: valuations of error [3, 4, 3, 3]
+dd: nodes 0..4 -> predict w=5: valuations of error [4, 3, 3, 3]
