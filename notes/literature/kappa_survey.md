@@ -134,3 +134,47 @@ follows from (Mot_z) for −1/45.
 - κ̃ factors: (i) c_{K_Û}·#S_W/2, explicit; (ii) M, finite and plausibly ≤ 2 if the L_i split 2U (not checked); (iii) denominators of g_r (a duality argument in Hilbert–Whittaker forms over Q(√m)) and of g_r = Σλ_i f_i; (iv) ℓ ≥ ℓ0 (Thm 4.3) and the lattices P̃, P1, P2 (Prop 3.4).
 - (iii) and (iv) are existential. Making them effective needs Hilbert modular form software (Magma-level), so not done here. Recorded as rem:litilde.
 - Alternative: a χ_{P(z)}-twisted BLY cycle formula would give deg Z(W)·G^ε(τ_z,u_+) directly; none exists in level 6 for the non-coprime pair (D_z,−3).
+
+## Sixth pass (2026-12-19): an explicit κ̃, or a way around it (`prop:twistedavg`, `lem:nolevelone`, `rem:beyroute`)
+
+Sources read this pass (open access; arXiv/HTML renderings, partly through a summarizing fetcher, so
+quotations below are of statements, not of proofs):
+- **[Li21]** arXiv:2106.13653v2: abstract, Thms 1.1, 1.3, 1.8, Rem 1.6, Rem 4.12. κ in Thm 1.1 "depends on
+  d1, d2, r and f"; Thm 1.3 gives λ1 = D^{r/2}/κ with κ not made explicit; Thm 1.8 (λ1 = 1, explicit) needs r
+  even, n = 4, F of odd class number, so it does not cover our r = 1. Nothing on genus characters or twisted
+  averages. So no explicit κ̃ in the source itself.
+- **[BLY]** v3: Thms 1.2, 1.4, §1.2, §2.4. Thm 1.4 is the single-point statement, κ existential. Their
+  character ϱ is not a free twist: ϱ ∘ Nm⁻ = χ_{E/F} (Rem 2.1, 3.5), so BLY has no genus-twisted cycle formula.
+- **[BEYinv]** Bruinier–Ehlen–Yang, *CM values of higher automorphic Green functions for orthogonal groups*,
+  Invent. Math. 225 (2021), arXiv:1912.12084. Read: abstract, Thm 1.2, Rem 1.3, Cor 1.4, Thm 1.6 (intro, via the
+  Springer HTML); §7 up to the set-up of §7.4 (Bruinier's homepage PDF): Def 7.1 (generalized genus character
+  χ_Δ, local at p | Δ only), Def 7.5 (twisted divisor Z_Δ(m,h), needs Δ ≡ r² mod 4), Thm 7.9, Thm 7.10 (twisted
+  Zagier lift Za^j_d), **Thm 7.11**: for fundamental d1, Δ with (−1)^j d1 < 0 < (−1)^j Δ,
+  G_{j+1,f}(Z_Δ(|d1|/4), (z,h)) = −2^{j−1} Φ̃^j_Δ(z, h, Za^j_{d1}(f)). §7 is level 1 only ("for simplicity").
+  §7.4 allows any discriminant d2 < 0 at the second point. Cor 7.15 itself was NOT read (the fetcher stops at
+  120 000 characters); its content is taken from the introduction. The denominator r: "r only depends on L"
+  for integral input (Thm 3.9), coming from a nice preimage G_N of θ_N (Duke–Li, Ehlen).
+- Not read this pass: Viazovska's CM values of higher Green functions, Ehlen–Li–Schwagenscheidt, Alfes–Ehlen's
+  twisted traces, Gritsenko–Hulek–Sankaran on abelianizations (for factor (ii) of κ̃).
+
+Findings:
+1. **The four values are twisted partial averages** (new `prop:twistedavg`, script
+   `scripts/a2_twisted_divisor.py`). D = Δ d1 with (Δ, d1) = (−8, 21), (−24, 13), (−11, 12), (−59, 12); Δ < 0 < d1
+   coprime fundamental; Cl(O_D) = (Z/2)²; the four Heegner points of disc D on X_0(6) are exactly Z_z, and
+   G^ε(τ_Q, u_+) χ_Δ(Q) is constant (sign(s) = −χ_Δ(Q) at all 16 points). So
+   G^ε(τ_z,u_+) = (χ_Δ(Q_z)/4) Σ_Q χ_Δ(Q) G^ε(τ_Q,u_+): exactly BEY's Thm 7.11 / Cor 7.15 shape, with j = 1
+   (signs OK) and second point u_+ of disc −12.
+2. **No reduction to level 1** (new `lem:nolevelone`): the Atkin–Lehner kernel Σ ε_Q W_Q is not a combination of
+   pull-backs of level-one Hecke correspondences under (az1, bz2), a, b | 6. Proof: the Steinberg-type character
+   χ(T_s) = χ(T_{s'}) = −1, χ(T_ω) = ∓1 of the Iwahori–Hecke algebra at 2 (or 3) kills e_K H + e_{K'} H but not
+   T_1 ∓ T_ω. So BEY §7 cannot be applied as it stands.
+3. **What a level-6 BEY would need** (`rem:beyroute`): (a) the twisted theta kernel needs r² ≡ Δ mod 24 on the
+   level-24 lattice: true for Δ = −8 (r = 4), −24 (r = 0), false for Δ = −11, −59 (≡ 13 mod 24). (b) the analogue
+   of Thm 7.11 for the AL-twisted input. (c) the denominator is explicit: N = L ∩ U at u_+ has N(−1) =
+   2(x² − 3xy + 3y²), class number one in its genus (also after rescaling by Δ), so G_N is the incoherent
+   Eisenstein derivative (BEYinv Thm 5.10, as in BLY Cor 5.2), and the rest are denominators of finitely many
+   coefficients of Za^1_{d1}(f).
+4. κ̃ itself: still existential (factors (iii), (iv)); no source makes it explicit.
+
+Outcome: y = 0 for 1/900, 1/10404, −1/396, −1/1123596 stays open given (Mot_z). The sharpest open target is now
+a level-6, AL-twisted BEY Thm 7.11 for Δ = −8, −24 (and a twisted lift for Δ = −11, −59).

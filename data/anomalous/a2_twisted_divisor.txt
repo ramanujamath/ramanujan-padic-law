@@ -1,0 +1,22 @@
+z=1/900 D=-168 Delta=-8 d1=21 Cl=[2, 2] #points=4 sqrt(Delta) mod 24: [4, 8, 16, 20]
+   Q=[6,0,7]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[42,0,1]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+   Q=[102,-96,23]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[138,-96,17]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+z=1/10404 D=-312 Delta=-24 d1=13 Cl=[2, 2] #points=4 sqrt(Delta) mod 24: [0, 12]
+   Q=[6,0,13]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[78,0,1]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+   Q=[174,-168,41]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[246,-168,29]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+z=-1/396 D=-132 Delta=-11 d1=12 Cl=[2, 2] #points=4 sqrt(Delta) mod 24: []
+   Q=[6,6,7]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[42,-6,1]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+   Q=[66,66,17]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[102,-66,11]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+z=-1/1123596 D=-708 Delta=-59 d1=12 Cl=[2, 2] #points=4 sqrt(Delta) mod 24: []
+   Q=[6,6,31]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[186,-6,1]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+   Q=[354,354,89]  on Z_z: True  sign(s)=+1  chi_Delta(Q)=-1
+   Q=[534,-354,59]  on Z_z: True  sign(s)=-1  chi_Delta(Q)=+1
+all checks passed: True
+N: Q(x e1 + y e2) = -2 x^2 + 6 xy + -6 y^2 -> N(-1) = 2*(x^2 - 3xy + 3y^2), twice the norm form of Z[omega]; class number of its genus: 1
