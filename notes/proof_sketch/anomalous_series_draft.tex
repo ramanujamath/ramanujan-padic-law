@@ -4876,7 +4876,7 @@ At $v=0$ the needed congruence, $v_{mp}-v_m\equiv\frac{m(4m-1)}3(v_p-v_1)v_{m-1}
 Let $p\ge5$ and $1\le m\le\min(6,p-1)$. Then $v_{mp}\equiv v_m+\frac{m(4m-1)}3\,(v_p-v_1)\,v_{m-1}\pmod{p^3}$.
 \end{proposition}
 \begin{proof}
-For $p=5,7,11$ this is a finite check. Let $p\ge13$ and use the sum of \cite{MalS16} at $n=mp$, with $k=jp+r\le mp/3$. The terms with $r=0$ sum to $v_m$ modulo $p^3$, by Jacobsthal's congruence for each binomial and $\binom{Ap+p-1}{Bp}=\frac{A+1-B}{A+1}\binom{(A+1)p}{Bp}$. For $r\ne0$ use Lucas' theorem with one carry: for $0\le a<b<p$,
+For $p=5,7,11$ this is a finite exact computation of $v_n$ for $n\le6p$ (\texttt{scripts/az\_s18/blocks.py}, output in \texttt{data/anomalous/outside/rho/az\_s18\_round18.log}). Let $p\ge13$ and use the sum of \cite{MalS16} at $n=mp$, with $k=jp+r\le mp/3$. The terms with $r=0$ sum to $v_m$ modulo $p^3$, by Jacobsthal's congruence for each binomial and $\binom{Ap+p-1}{Bp}=\frac{A+1-B}{A+1}\binom{(A+1)p}{Bp}$. For $r\ne0$ use Lucas' theorem with one carry: for $0\le a<b<p$,
 \[
 \binom{Ap+a}{Bp+b}\Big/p\equiv(-1)^{b-a+1}(A-B)\binom AB\frac{a!\,(b-a-1)!}{b!}\pmod p,
 \]
@@ -4904,6 +4904,21 @@ Q=6k^2n^2-9k^2n-6k^2-14kn^3-5kn^2+14kn+5k+8n^4+15n^3+5n^2-3n-1
 \]
 (an identity of rational functions, checked symbolically). For $T$ the shift $K=k+\frac v3$ keeps $N-3K=n-3k$ integral. So every term with $k>n/3$ vanishes identically, $G$ vanishes identically at the top of the range, and the bottom contributes $-G(N,\frac v3)\equiv\frac49\,\frac{Q(n,0)\,t(n,0)}{(n+1)^3}\,v^2$, through the factor $k^2$ of $R$. So $\mathcal L_nT\equiv\frac49\frac{Q(n,0)t(n,0)}{(n+1)^3}v^2$. For $S$ ($K=k$), $G(N,0)=0$. The defect comes from the terms $t(N,n+1)$, $t(N-1,n)$, $t(N-1,n+1)$ and $G(N,n+2)$. Each is $O(v^2)$, with a leading coefficient that is a closed-form hypergeometric term in $n$. Their combination equals $\frac43\frac{Q(n,0)t(n,0)}{(n+1)^3}v^2$, which is an identity of rational multiples of $\binom{2n}n^2$, checked symbolically. Hence $\mathcal L_n(\frac32T-\frac12S)\equiv0$ for $n\ge1$. Both sides agree for $n=1,2$, and for $n\le11$ as a check, so they agree for all $n\ge1$.
 \end{proof}
+\begin{lemma}[Lemma~\ref{lem:defjac} for Gamma germs]\label{lem:defjacgerm}
+For $c\in\Z_{(p)}$ and an integer $N$ put $\Gamma_c(N;v)=\prod_{i=1}^N(i+cv)$ if $N\ge0$, and $\Gamma_c(N;v)=\prod_{t=0}^{-N-1}(-t+cv)^{-1}$ if $N<0$ and $c\ne0$. This is $\Gamma(N+1+cv)/\Gamma(1+cv)$ in both cases, a Laurent series in $v$ with a pole of order $1$ when $N<0$. Let $p\ge5$. Then for every integer $N$ (with $c\ne0$ if $N<0$)
+\[
+\Gamma_c(Np;pv)=p^N\,\Gamma_c(N;v)\,\tilde e_N,\qquad\tilde e_N\in\Z_{(p)}[[v]],\quad\tilde e_N\equiv((p-1)!)^N\pmod{p^3},
+\]
+the congruence holding for every coefficient in $v$. Consequently, if $\sum_ie_iN_i=0$, then $\prod_i\Gamma_{c_i}(pN_i;pv)^{e_i}\equiv\prod_i\Gamma_{c_i}(N_i;v)^{e_i}\pmod{p^3}$, coefficientwise in $\Q_p((v))$, whenever the right side has $p$-integral coefficients.
+\end{lemma}
+\begin{proof}
+For $N\ge0$ this is Lemma~\ref{lem:defjac}, except for the claim about all coefficients. Let $N=-A<0$. Then $\Gamma_c(-Ap;pv)^{-1}=\prod_{i=-Ap+1}^{0}(i+cpv)$. The factors with $p\mid i$ are $i=-tp$, $0\le t\le A-1$. They give $\prod_tp(-t+cv)=p^A\Gamma_c(-A;v)^{-1}$; the factor $t=0$ is $pcv$. The other factors are $i=-(tp+s)$ with $0\le t\le A-1$ and $1\le s\le p-1$, and their product is
+\[
+E=\prod_{t,s}\bigl(-(tp+s)\bigr)\cdot\exp\Bigl(-\sum_{j\ge1}\frac{(cpv)^j}{j}\sum_{t,s}(tp+s)^{-j}\Bigr).
+\]
+First, $\prod_s(tp+s)=(p-1)!\exp\bigl(\sum_{j\ge1}\frac{(-1)^{j-1}(tp)^j}j\sum_ss^{-j}\bigr)\equiv(p-1)!\pmod{p^3}$, since $\sum_ss^{-1}\equiv0\pmod{p^2}$ and $\sum_ss^{-2}\equiv0\pmod p$ for $p\ge5$, and $v_p(p^j/j)\ge3$ for $j\ge3$. The sign is $(-1)^{A(p-1)}=1$, so the first product is $\equiv((p-1)!)^A$. Second, in the exponent, the coefficient of $v^j$ is $\frac{(cp)^j}j\sum_{t,s}(tp+s)^{-j}$. For $j=1$ it is $\equiv cp\sum_t\bigl(\sum_ss^{-1}-tp\sum_ss^{-2}\bigr)\equiv0\pmod{p^3}$. For $j=2$ it is $\equiv\frac{c^2p^2}2\sum_t\sum_ss^{-2}\equiv0\pmod{p^3}$. For $j\ge3$ it is $\equiv0$ because $v_p(p^j/j)\ge3$. So $E\equiv((p-1)!)^A\pmod{p^3}$ coefficientwise, and $\Gamma_c(-Ap;pv)=p^{-A}\Gamma_c(-A;v)E^{-1}$, which is the claim with $\tilde e_{-A}=E^{-1}$. For $N\ge0$ the same expansion, applied to the factors $i=tp+s$ of $\Gamma_c(Np;pv)$, shows that $\tilde e_N\equiv((p-1)!)^N$ for every coefficient, and not only modulo $v^3$. For the consequence, the powers of $p$ and the constants $((p-1)!)^{e_iN_i}$ cancel because $\sum_ie_iN_i=0$. The remaining factor $\prod_i\tilde e_{N_i}^{e_i}/((p-1)!)^{e_iN_i}$ is a power series $\equiv1\pmod{p^3}$ in every coefficient. Multiplying a Laurent series with $p$-integral coefficients by it changes each coefficient by a multiple of $p^3$, because only finitely many negative powers occur.
+\end{proof}
+
 \begin{proposition}[the deformed Lucas congruence for $(14,6,192,-12)$]\label{prop:L1vAZ}
 Let $p\ge7$, $1\le m\le6$, $0\le k<p$. Modulo $(p^3,v^3)$:
 \begin{enumerate}
@@ -4914,11 +4929,11 @@ Let $p\ge7$, $1\le m\le6$, $0\le k<p$. Modulo $(p^3,v^3)$:
 Consequently, in degrees below $p^2$, $(\Phi_{00},\Phi_{01},\Phi_{02})\equiv(G_0,G_1,G_2)+p^2x^pR\,(1,\frac73,\frac43)\pmod{p^3}$ with $R=\sum_{k<p}(\alpha_pv_k-36\varepsilon_ps_k)x^k$.
 \end{proposition}
 \begin{proof}
-For $p=7,11$ all three parts are a finite check (\texttt{scripts/rho\_outside\_az\_shape.py}, $m\le6$). Let $p\ge13$.
+For $p=7,11$ all three parts are a finite exact computation in $\Q[v]/(v^3)$. \texttt{scripts/rho\_outside\_az\_shape.py} computes $r_n(pv)$ from the recurrence for $n\le7p$ and checks (1)--(3) for $m\le6$, all $k<p$ and $p\in\{7,11,13,17,19\}$ (output in \texttt{data/anomalous/outside/rho/az\_shape.log}). Let $p\ge13$.
 
 (1) By Lemma~\ref{lem:interpAZ}, $r_n=U_n:=\frac32T_n-\frac12S_n$ modulo $v^3$. Take $n=mp$, scale $pv$, and $k=jp+r$.
 
-\emph{Terms with $r=0$.} Write $3(N-2K)\Gamma(2N-3K)=\frac{3(N-2K)}{2N-3K}\Gamma(2N-3K+1)$. Then all six Gamma arguments are $p$ times their values at $(m,j)$, the prefactor is unchanged by the scaling, and $\sum_ie_in_i=0$. Lemma~\ref{lem:defjac} therefore gives the term at $(m,j,v)$ modulo $p^3$. This also holds for the germs at negative arguments ($S$ with $j>m/3$), with the convention $\Gamma_c(-A;v)=\prod_{t=0}^{A-1}(-t+cv)^{-1}$. Its proof applies verbatim: the factors $i=-tp$ give $p^{-A}\Gamma_c(-A;v)$, and the other factors form $A$ complete blocks of residues, on which $\sum i^{-1}\equiv0\pmod{p^2}$ and $\sum i^{-2}\equiv0\pmod p$. So these terms give $U_m(v)$.
+\emph{Terms with $r=0$.} Write $3(N-2K)\Gamma(2N-3K)=\frac{3(N-2K)}{2N-3K}\Gamma(2N-3K+1)$. Then all six Gamma arguments are $p$ times their values at $(m,j)$, the prefactor is unchanged by the scaling, and $\sum_ie_in_i=0$. Lemma~\ref{lem:defjacgerm} (which includes Lemma~\ref{lem:defjac}) therefore gives the term at $(m,j,v)$ modulo $p^3$. This covers the germs at negative arguments in $S$ with $j>m/3$, where the relevant shifts are $\varepsilon=2$ and $1$, both nonzero. If $2m=3j$, the prefactor is $\frac{3(m-2j+v)}{2v}$ at both scales and $\Gamma(2N-3K+1)=\Gamma(1+2pv)$ is normalised to $1$. So these terms give $U_m(v)$.
 
 \emph{Terms with $r\ne0$.} Each Gamma factor $\Gamma(M+1+\varepsilon pv)$ of $t$ has $M=Qp+\rho$ with $0\le\rho<p$ and $Q,\rho$ determined by $j$, $b=\lfloor2r/p\rfloor$ and $c=\lceil3r/p\rceil$. Namely,
 \[
