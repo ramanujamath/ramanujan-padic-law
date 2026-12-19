@@ -1,0 +1,6 @@
+primes 5<=p<200: 44 | s18(p)=6+4p^2 H2 mod p^3: True | v=0 refinement m<=5: True
+m=1 block coefficients (times 4 H2): [Fraction(1, 1)]  sum = 1  expected 1
+m=2 block coefficients (times 4 H2): [Fraction(28, 1), Fraction(0, 1)]  sum = 28  expected 28
+m=3 block coefficients (times 4 H2): [Fraction(594, 1), Fraction(0, 1), Fraction(0, 1)]  sum = 594  expected 594
+m=4 block coefficients (times 4 H2): [Fraction(12000, 1), Fraction(-720, 1), Fraction(0, 1), Fraction(0, 1)]  sum = 11280  expected 11280
+m=5 block coefficients (times 4 H2): [Fraction(232750, 1), Fraction(-30400, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]  sum = 202350  expected 202350
