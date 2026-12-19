@@ -1,0 +1,10 @@
+j = (h+256)^3/h^2: 1
+h+64 = Mat([8*w^6 - 96*w^5 + 48*w^4 - 92*w^3 - 24*w^2 - 24*w - 1, 2]) / [w, 1; w + 1, 9; w^2 - w + 1, 1]
+NP of cusp factor w at w_u: [0, 0]
+NP of cusp factor w + 1 at w_u: [1/2, 0]
+NP of cusp factor 2*w - 1 at w_u: [1/2, 0]
+NP of cusp factor w^2 - w + 1 at w_u: [1, 1/2, 0]
+NP of cusp factor 4*w^2 + 2*w + 1 at w_u: [1, 1/2, 0]
+ord j_u = 3/2;  on Delta_u: ord(j - j_u) >= 3/2
+val_zeta(j) = 3/2  (reduction at zeta supersingular, j = 0)
+f = w(w+1)(w^2-w+1): Gauss val 3/2, degrees in x=w+1 attaining it: [1, 3]
