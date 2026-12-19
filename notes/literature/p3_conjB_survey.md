@@ -64,3 +64,15 @@ Test: are the truncations T_j = sum_{k<p}(A+Bk)k^e F_j[k] z^k (j = 1, 2; e = 0, 
 No (scripts/p3_pieces_fit.py, data/anomalous/outside/p3_pieces_fit.txt): no low-height fit, 0 held-out primes,
 also with B_{p-3} and finite dilogs allowed. The law comes only from the combination in Prop. passage, so a proof must
 handle the whole combination (consistent with the earlier finding that the truncation defect is not small termwise).
+
+## 6. Round 17: splitting through the good side
+S_p/A == T_p/alpha + Delta_p/A (T_p good-side truncation at w_0, Delta_p truncation defect).
+- Leg32, Leg54 (11 series): good family hypergeometric, T_p is a main-paper series, so T_p's p^4 law is the main
+  paper's Thm 1.1. Conjecture B for them <=> a law for Delta_p alone. Exact Moebius transform (checked):
+  Leg54: v_n = sum_k (-1)^k 108^{n-k} binom(n-1/2, n-k) g_k, g_k = C(2k,k)(3k)!/k!^3;
+  Leg32: same with 64 and g_k = C(2k,k)^3.
+  So S_p = sum_{k<p} (-1)^k g_k E_p(k), E_p(k) = sum_{n=k}^{p-1} (A+Bn) 108^{n-k} binom(n-1/2,n-k) z^n, and Delta_p is
+  a double finite sum of truncated binomial series -> Mattarei-Tauraso-type route to finite dilogs. Simplest case:
+  Leg54 at 1/8748 (one dilog). Not carried out.
+- L8 1/64, L9 -1/54: good families (12,4,16,0), (9,3,-27,0) not hypergeometric; good-side p^4 law would need the
+  main paper's Eisenstein-class (KLZ) argument on their modular curves.
