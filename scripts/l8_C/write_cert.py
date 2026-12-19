@@ -13,7 +13,7 @@ def key(k):
         return str(k)
     return "zeta("+",".join(str(s) for s,e in k)+";"+",".join(['1','i','-1','-i'][e] for s,e in k)+")"
 A,out,cst=pickle.load(open('formula_min_Zxm1.pkl','rb'))
-_,K=pickle.load(open('kernel_full_4.pkl','rb'))
+_,K=pickle.load(open('kernel_reg_4.pkl','rb'))
 L=[]
 L.append("L8 K_p, congruence (C): finite depth reduction and exact certificate (rem:p3L8 (13)).")
 L.append("Notation: L_s(f)=sum_{k<p} f^k/k^s, q=q_p(2), B=B_{p-3}, X=x^p, zeta(2,1;a,b)=sum_{0<j<k<p} a^k b^j/(k^2 j).")
@@ -22,12 +22,12 @@ L.append("(D1)  zeta(2,1;x,-1) == sum of the following terms (coefficient, X-pow
 for (j,k),v in out.items(): L.append(f"   {v}  X^{j}  {k}")
 L.append(f"   constants: {cst}  (B,q^3 coefficients per X-power)")
 L.append("")
-L.append("(D2)  0 == sum of the following terms (kernel relation 138 of scripts/l8_C/ker2.py, NM=4):")
-for k,v in sorted(K[138].items(),key=str): L.append(f"   {v}  {k}")
+L.append("(D2)  0 == sum of the following terms (relation 50 of scripts/l8_C/ker_reg.py, NM=4; arguments regular at x=0,1):")
+for k,v in sorted(K[50].items(),key=str): L.append(f"   {v}  {k}")
 L.append("   ('const',j):(a,b) means X^j (a B + b q^3); (j,('L1L2',g,f)) means X^j L_1(g) L_2(f), g=q meaning q itself.")
 L.append("")
 for pm in (1,3):
-    rels,tag,lam=pickle.load(open(f'cert_C_{pm}.pkl','rb'))
+    rels,tag,lam=pickle.load(open(f'cert_C3_{pm}.pkl','rb'))
     L.append(f"Certificate, p == {pm} mod 4: (C)-target = sum lambda_k * relation_k, {len(lam)} relations, exact over Q(i):")
     for k in sorted(lam):
         L.append(f" [{tag[k]}] lambda = {g(lam[k])}")

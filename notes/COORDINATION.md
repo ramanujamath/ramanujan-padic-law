@@ -1014,3 +1014,7 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - So Conj B <=> evaluation of d2 = v_{p-1} z^p Ss (companion block; second digit of sum (A+Bk)s_k z^k + first digits of sum s_k z^k,
   sum (A+Bk)s'_k z^k). L8 1/64: d2 == chi p(1-2^{1-p}) + p^3 L (105 primes). 6A/L5: no consistent single-character c except 6A -1/2704 (c=28).
 - OPEN: (E) in degrees >= 2p (needs r_{mp}(pv), r_{mp-1}(pv) mod (p^4,v^4) or an analytic interpolation as H_p in [Jha]); evaluation of d2.
+
+### 2026-12-19 — L8 K_p (C) PROVED (rem:p3L8 (13))
+- (D1) and (D2) (now relation 50 of scripts/l8_C/kernel_reg_4.pkl, arguments regular at x=0,1) proved for all p>=11: x d/dx twice (formal), pole/degree bounds, boundary values at 0, 1, infinity, Cartier operator for the weight-2 constants. scripts/l8_C/pf/prove_all.py.
+- Exact Q(i) certificate (cert_C3.py): (D1),(D2) at x=i + (11),(12) relations ⇒ (C). So (C), the A_3 formula and the closed form of K_p (rem:p3L8 (9)) are theorems.

@@ -24,3 +24,9 @@ Second round (p-adic and two-variable routes, rem:p3L8 (12)):
 - `cert_C2.py`: exact Q(i) certificate, both classes mod 4: (C) from (D1), (D2) at x = i and proved relations (94 used). `write_cert.py` writes `data/anomalous/outside/l8_C_depth_reduction.txt`.
 - `dist.py`, `dist_test.py`: finite distribution relations x -> x^2 with x^p twist; nothing new.
 Run from this directory; needs python-flint for lattice reduction and rank computations.
+
+## Round 4: proof of (D1), (D2) and of (C) (rem:p3L8 (13))
+- `pf/psym.py`: formal calculus in F_p(x) (D = x d/dx, X = x^p, lambda-normal form of L_1, known constants).
+- `pf/prove_all.py`: for (D1) and for relations 50, 55 of `kernel_reg_4.pkl` ((D2) is relation 50): DF = G1 + G2/(x-1) + G3/(x+1), DG_j = 0 formally, pole/degree/boundary checks, Cartier step, top-level boundary values. Prints RESULT.
+- `ker_reg.py`: the 144 congruences among arguments regular at x = 0 and 1.
+- `cert_C3.py`: exact Q(i) certificate, both classes: (C) from (D1), (D2) at x = i and proved relations.
