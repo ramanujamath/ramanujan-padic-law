@@ -1,10 +1,11 @@
-# Usage: python3 scripts/a2_phiN_check.py  (needs passagemath/SageMath and mpmath; about 3 minutes)
+# Usage: python3 scripts/a2_phiN_check.py A data/anomalous/F0_<Delta>_<d1>.sobj "W=...; Wp=..." [nx ny]   (SageMath + mpmath)
+# e.g. 8 data/anomalous/F0_-8_21.sobj "W=mp.sqrt(6)-16; Wp=-mp.sqrt(6)-16"
 # Numerically evaluate Phi_{N_Delta}(F0) = reg int_F <F0, theta_N> dmu  (theta_N = v * sum e(Q(x) taubar)), compare with 36 log|W/W'|
 from sage.all import *
 import mpmath as mp
 mp.mp.dps=30
-A=8
-F0=load(__import__('os').path.join(__import__('os').path.dirname(__file__),'..','data','anomalous','F0_-8_21.sobj'))
+import sys
+A=int(sys.argv[1]); F0=load(sys.argv[2]); WW=sys.argv[3]
 GN=matrix(QQ,[[-2,-3],[-3,-6]])
 def QNd(y): y=vector(QQ,y); return (y*GN*y)/2/A
 def fm(x): x=QQ(x); return x-A*floor(x/A)
@@ -34,7 +35,7 @@ def gl(n):
     import numpy
     xx,ww=numpy.polynomial.legendre.leggauss(n)
     return [mp.mpf(float(v)) for v in xx],[mp.mpf(float(v)) for v in ww]
-nx,ny=48,32
+nx,ny=int(sys.argv[4]) if len(sys.argv)>4 else 48, int(sys.argv[5]) if len(sys.argv)>5 else 32
 X,WX=gl(nx); Y,WY=gl(ny)
 I1=mp.mpc(0)
 for xi,wxi in zip(X,WX):
@@ -50,7 +51,7 @@ for ykey,comp in F0.items():
         if e>0 and e in rcount[ykey]:
             I2+=int(c)*rcount[ykey][e]*mp.e1(4*mp.pi*mp.mpf(e.numerator())/e.denominator())
 I=I1+I2
-W=mp.sqrt(6)-16; Wp=-mp.sqrt(6)-16
+exec(WW)
 L=mp.log(abs(W/Wp))
 print('I1=',I1); print('I2=',I2); print('Phi_N(F0)=',I)
 print('36 log|W/W\'| =',36*L,'  ratio Phi/(log|W/W\'|)=',I.real/L)

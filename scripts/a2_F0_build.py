@@ -26,17 +26,16 @@ def inLprime(v): return v[0] in ZZ and v[2] in ZZ and (6*v[1]) in ZZ
 def fm(x): x=QQ(x); return x-A*floor(x/A)
 def mod8L(v):   # canonical rep of v mod A*L : a,c mod A, b mod A
     return (fm(v[0]),fm(v[1]),fm(v[2]))
-def chi(v):   # genus character chi_Delta on form [3c, 6b, a]
+def chi(v):   # generalized genus character chi_Delta of Alfes-Ehlen (3.1), N=3: AE form (A,B,C)=(c,6b,a); n represented by [N1 A, B, N2 C], N1 N2 = 3
     a,b,c=v[0],6*v[1],v[2]; a=ZZ(a); b=ZZ(b); c=ZZ(c)
-    Aq,Bq,Cq=3*c,b,a
-    disc=Bq**2-4*Aq*Cq
+    disc=b**2-12*a*c
     if disc % Dl !=0: return 0
     if not is_square(Mod(ZZ(disc//Dl),12)): return 0
-    if gcd([Aq,Bq,Cq,Dl])>1: return 0
-    # find n represented coprime to Delta
-    for x,y in itertools.product(range(-25,26),repeat=2):
-        nn=Aq*x*x+Bq*x*y+Cq*y*y
-        if nn!=0 and gcd(nn,Dl)==1: return kronecker_symbol(Dl,abs(nn))*(1 if nn>0 else kronecker_symbol(Dl,-1))
+    if gcd([a,b,c,Dl])>1: return 0
+    for (Aq,Bq,Cq) in ((3*c,b,a),(c,b,3*a)):
+        for x,y in itertools.product(range(-25,26),repeat=2):
+            nn=Aq*x*x+Bq*x*y+Cq*y*y
+            if nn!=0 and gcd(nn,Dl)==1: return kronecker_symbol(Dl,abs(nn))*(1 if nn>0 else kronecker_symbol(Dl,-1))
     raise ValueError('no rep')
 def Qh(mu): return -QQ(mu*mu)/12
 # psi(f)_v as dict exponent->coef

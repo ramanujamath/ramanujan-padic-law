@@ -1,7 +1,7 @@
 # weak Jacobi forms of weight 0, index 3, with q^{-1} allowed: find f with polar part only at D=12n-r^2=-21 (r=±3 mod 6)
 from fractions import Fraction as Fr
 from collections import defaultdict
-QN=14  # q-precision (exponents < QN)
+QN=70  # q-precision (exponents < QN); 70 is enough for F0 to q^62
 def mul(A,B):
     C=defaultdict(Fr)
     for (n1,r1),a in A.items():

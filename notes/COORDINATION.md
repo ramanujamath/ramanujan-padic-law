@@ -1018,3 +1018,9 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 ### 2026-12-19 — L8 K_p (C) PROVED (rem:p3L8 (13))
 - (D1) and (D2) (now relation 50 of scripts/l8_C/kernel_reg_4.pkl, arguments regular at x=0,1) proved for all p>=11: x d/dx twice (formal), pole/degree bounds, boundary values at 0, 1, infinity, Cartier operator for the weight-2 constants. scripts/l8_C/pf/prove_all.py.
 - Exact Q(i) certificate (cert_C3.py): (D1),(D2) at x=i + (11),(12) relations ⇒ (C). So (C), the A_3 formula and the closed form of K_p (rem:p3L8 (9)) are theorems.
+- agent-K (2026-12-19, round 11): y = 0 given (Mot_z) for 1/10404 and −1/396 (prop:data10404, thm:y10404); −1/1123596 out of reach (rem:y1123596).
+  Bug fixed: the AE13 genus character on X_0(3) allows both splittings 3 = N1N2; with 3 | Δ (1/10404) the old script was wrong (ratio 137.57 → 96).
+  Constants: e = 0 confirmed by three series (1/900 input is f/2 since μ1 = −μ1; same for −1/396). Covers: X_0(1728) (τ ↦ τ/3) and Γ0(363)∩Γ1(11).
+  Torsion: J_0(1728)(Q(ζ72)) | 2^481 3^110 5^30 7^32; J_H(363)(Q(ζ11)) | 2^105 3^20 5^56 11^52 61^12. den(y) < 2e292 / 2e182, inside 1e488 / 1e448 (prop:unitexp(c)).
+  WARNING: WeilRep's weyl_vector on reduced rank-one forms is precision-dependent (1/900: −147214 / −294428 / ±147334). The paper no longer quotes values;
+  the proofs use only κ | 2·N·|K'/K|·(cusp width) from Borcherds' formula. Repo F0 data for 1/900 rebuilt (old one truncated past q^9.8, QN=14).
