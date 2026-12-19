@@ -184,3 +184,10 @@ prop:passage with the transported hypergeometric Frobenius matrix. Script script
 - Lift-change test: D_p/p^2 (root-independent, = -chi q2) is not a degree<=5 polynomial in t0 times (t1-t0^p)/p or
   (y(t1)-y0^p)/p (0/64, 0/68). The prefactor logs (1-32t^2, alpha, beta) must enter, to second order: this is prop:passage with
   the transported hypergeometric Frobenius matrix mod p^4. Not done. Step (a) not attempted beyond the numerical law.
+
+## 15. L8 crossing constants mod p^4 (same day, rem:p3L8(8))
+rho_{mp}(pv) mod (p^4,v^3), m <= 3, numerically at 25 primes 11 <= p < 110: = sum_j (2t_{1/2} - t_0)(m,j) + (u_p-u_1)(m+v)^2 rho_{m-1}(v)
++ p^3[-(5/6)B N_m + (40/3)B Th^(1/2)_m - (20/3)B Th^(0)_m + K_p Psi_m], one unidentified constant K_p (9/9 coefficients).
+Mod p^3 this is the (L1_v) shape for L8, checked in all three v-coefficients. K_p not a small combination of B, q2, K0 and
+simple binomial-harmonic sums; it comes from the r != 0 terms (order p^2). Given K_p: L8 joins 6A/(10,3,9)/L5 (explicit p^3 finite
+expression). Identification with Conj B still = step (a). Script scripts/l8_deformed_lucas_p4.py.

@@ -1,0 +1,26 @@
+11 (i) ok K_p = 9 agree 9 / 9
+13 (i) ok K_p = 10 agree 9 / 9
+17 (i) ok K_p = 2 agree 9 / 9
+19 (i) ok K_p = 4 agree 9 / 9
+23 (i) ok K_p = 0 agree 9 / 9
+29 (i) ok K_p = 26 agree 9 / 9
+31 (i) ok K_p = 30 agree 9 / 9
+37 (i) ok K_p = 20 agree 9 / 9
+41 (i) ok K_p = 29 agree 9 / 9
+43 (i) ok K_p = 31 agree 9 / 9
+47 (i) ok K_p = 1 agree 9 / 9
+53 (i) ok K_p = 51 agree 9 / 9
+59 (i) ok K_p = 25 agree 9 / 9
+61 (i) ok K_p = 38 agree 9 / 9
+67 (i) ok K_p = 45 agree 9 / 9
+71 (i) ok K_p = 23 agree 9 / 9
+73 (i) ok K_p = 25 agree 9 / 9
+79 (i) ok K_p = 40 agree 9 / 9
+83 (i) ok K_p = 30 agree 9 / 9
+89 (i) ok K_p = 43 agree 9 / 9
+97 (i) ok K_p = 17 agree 9 / 9
+101 (i) ok K_p = 9 agree 9 / 9
+103 (i) ok K_p = 9 agree 9 / 9
+107 (i) ok K_p = 2 agree 9 / 9
+109 (i) ok K_p = 28 agree 9 / 9
+all nine coefficients at 25 of 25 primes
