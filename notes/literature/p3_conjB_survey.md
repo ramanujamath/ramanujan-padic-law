@@ -177,3 +177,10 @@ Non-split primes: p^2 term present (47/47, p < 300) -> needs the Frobenius-twist
 So at split primes the anomaly of L8 at 1/64 is the x-vs-y truncation defect. Open: (a) the quartic good-side law
 (Jha's Eisenstein argument over Q(sqrt2,sqrt3)), (b) its twisted form at other primes, (c) the defect mod p^4 via
 prop:passage with the transported hypergeometric Frobenius matrix. Script scripts/l8_64_quartic_good_side.py.
+
+## 14. L8 at 1/64, step (c) (same day, rem:p3L8(7))
+- Order p^2 of the x-vs-y defect is covered at primes split in the CM field (Hyp. (T) via cor:p2term, thm:G3fam, cor:G1zL8L9), since T^(4)/alpha has no p^2 term.
+- Second solution in closed form (Casoratian): s_k = v_k sum_{j<=k} W_j/(v_j v_{j-1}), W_1 = 1, W_j = 128 (j-1)(2j-3)(2j-1)/j^3 W_{j-1}.
+- Lift-change test: D_p/p^2 (root-independent, = -chi q2) is not a degree<=5 polynomial in t0 times (t1-t0^p)/p or
+  (y(t1)-y0^p)/p (0/64, 0/68). The prefactor logs (1-32t^2, alpha, beta) must enter, to second order: this is prop:passage with
+  the transported hypergeometric Frobenius matrix mod p^4. Not done. Step (a) not attempted beyond the numerical law.
