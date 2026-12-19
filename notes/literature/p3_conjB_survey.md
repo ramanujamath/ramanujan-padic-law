@@ -153,3 +153,17 @@ New results (draft of the journal paper: rem:p3L8 after rem:rhoall in manuscript
    Its p^3 law presupposes the open p^2 evaluation (cor:rholeg), so L8 at 1/64 is the simplest case, not Leg54 at 1/8748.
 Still open: any proof of Conjecture B. Next concrete target: S_p - 2^{1-p} T_p mod p^4 for L8 at 1/64, i.e. a comparison of
 truncations across the degree-2 correspondence between the level-8 and level-4 parametrizations at the CM point of disc -4.
+
+## 12. L8 at 1/64: attempt on the one congruence (same day)
+Target: S_p == 2^{1-p} T_p - 4 p^3 L(3-p,chi_-4) mod p^4 (T_p the 256 series, Mao-Wen). Not proved. Findings (rem:p3L8(5)):
+- Common nome on the t-line (lambda/16 = t(1-4t)): x = 1/64 sits at tau = i sqrt(3/2) (Q(sqrt-6)), y = 1/256 at tau = i sqrt3
+  (Q(sqrt-3)), 40 digits (scripts/l8_64_cm_points.py). Different CM fields: no modular correspondence links the two series,
+  so 8/pi = 2*(4/pi) is a coincidence and the equivalence with Mao-Wen is a restatement, not a reduction. Rationality tests for
+  y(c q_x^2) in x and x(c q_y^2) in y (c = +-1,4,16,64,1/4,1/16,1/64) all negative.
+- Creative telescoping: S = sum_k A_k with terminating inner sum (Jacobi-type 2F1(-k,k+1/2;k+1;1/4)); no certificate
+  E(K) = sum_j A0(K,j) P/Q + B0(K) sigma(K) with deg <= 3 and six linear denominators (scripts/l8_64_certificate_search.py).
+- At t0: N(t0) = 2^-10, N(1-4t0) = 2^-2, N(1-32t0^2) = 2^6, 1-8t0 a unit: the algebraic factors are 2-units, which explains
+  2^{1-p} and the absence of dilogarithms (S = {2}).
+- What a proof needs: Jha's method at the degree-4 point y(t0) in Q(sqrt2, sqrt3) of the (1/2,1/2,1/2) line, with the
+  hypergeometric Frobenius matrix mod p^4 transported to x. Sakugawa-Seki identities were not reached: the obstruction is the
+  CM-point evaluation, not a finite-sum identity.
