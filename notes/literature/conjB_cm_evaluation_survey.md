@@ -165,3 +165,11 @@ data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). S
 - Mattarei–Tauraso (arXiv:1012.1308), Sakugawa–Seki, Seki: finite polylog evaluations of binomial-harmonic sums; our remaining sums
   are sums of the second solution s_k of a non-hypergeometric recurrence, not covered.
 - Outcome used in the paper: the Jha comparison (first row of Phi vs p^3 xi_0 through a m_0) is the right split; see thm:natural.
+
+## K. The descent (2026-12-19, later): (Gen_z) proved for all 65 series
+- Shift tau -> tau - 1/2 (q -> -q): h(tau+1/2) has level M = 6, 9, 3 for (17,6,72), L9, Leg54, and -t(tau+1/2) is the classical Hauptmodul of Gamma_0(M).
+- x~ = x(-t~) is the quotient of X_0(M) by H = AL(6); {1, W9, T1/3 W9 T2/3, T2/3 W9 T1/3}; {1, W3} (|H| = deg x~; invariance numerical at 20 points, classical).
+- h~|eta = chi(eta) h~ exactly (constant terms at cusps), chi = sign of sqrt P.
+- Lemma (h -> D_h is GL2+(Q)-equivariant: both Eisenstein maps are injective on the same induced representation).
+- Galois: pi: X_0(N) -> X_0(M) over Q; sigma pi(x_z) in fibre of x~ over z = H-orbit => D_h(sigma x_z) = chi_real(sigma) D_h(x_z) => W rational (genus characters, Kaneko-Mizuno).
+- Numerical inputs left: H-invariance of x~ (classical Hauptmodul facts) and the routine genus bookkeeping (values of W to 40 digits).

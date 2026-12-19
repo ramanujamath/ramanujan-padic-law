@@ -1,0 +1,13 @@
+(17, 6, 72) (1) h(tau+1/2) = 1/24 E4(1tau) + -1/6 E4(2tau) + -3/8 E4(3tau) + 3/2 E4(6tau) (exact to q^79; Sturm bound for Gamma_0(24) is 16)
+    id (3) constant terms: h~|eta = chi h~ with chi = 1  (4) x-invariance err 1.8e-17 sqrtP sign {1}
+    W2 (3) constant terms: h~|eta = chi h~ with chi = -1  (4) x-invariance err 7.8e-13 sqrtP sign {-1}
+    W3 (3) constant terms: h~|eta = chi h~ with chi = -1  (4) x-invariance err 8.9e-13 sqrtP sign {-1}
+    W6 (3) constant terms: h~|eta = chi h~ with chi = 1  (4) x-invariance err 1.6e-14 sqrtP sign {1}
+(9, 3, 27) (1) h(tau+1/2) = 1/40 E4(1tau) + -21/20 E4(3tau) + 81/40 E4(9tau) (exact to q^79; Sturm bound for Gamma_0(36) is 24)
+    id (3) constant terms: h~|eta = chi h~ with chi = 1  (4) x-invariance err 2.3e-17 sqrtP sign {1}
+    W9 (3) constant terms: h~|eta = chi h~ with chi = 1  (4) x-invariance err 9.4e-15 sqrtP sign {1}
+    T1/3W9T2/3 (3) constant terms: h~|eta = chi h~ with chi = -1  (4) x-invariance err 3.9e-14 sqrtP sign {-1}
+    T2/3W9T1/3 (3) constant terms: h~|eta = chi h~ with chi = -1  (4) x-invariance err 3.9e-14 sqrtP sign {-1}
+(54, 21, 729) (1) h(tau+1/2) = 1/10 E4(1tau) + 9/10 E4(3tau) (exact to q^79; Sturm bound for Gamma_0(12) is 8)
+    id (3) constant terms: h~|eta = chi h~ with chi = 1  (4) x-invariance err 2.9e-17 sqrtP sign {1}
+    W3 (3) constant terms: h~|eta = chi h~ with chi = 1  (4) x-invariance err 2.1e-14 sqrtP sign {1}

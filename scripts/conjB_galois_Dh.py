@@ -40,11 +40,11 @@ def reduceH(t):
     return t
 st=json.load(open(os.path.join(HERE,'..','data','anomalous','p3_status.json')))
 only=set(x for x in os.environ.get('ONLY','').split(',') if x)
-for e0 in st:
-    if 'src' not in e0: continue
+def galois_orbit(e0):
+    if 'src' not in e0: return None
     d=json.load(open(os.path.join(HERE,'..','data','anomalous',e0['src']))); r=[x for x in (d if isinstance(d,list) else d.values()) if x.get('i')==e0['i']][0]
     key=key_of(r['fam'])
-    if not key or (only and str(e0['i']) not in only): continue
+    if not key or (only and str(e0['i']) not in only): return None
     a,b,c=key; N=LEV[key]; z=Fr(r['z']); zz=mpf(z.numerator)/z.denominator
     t0,q0,tau=tau_z(a,b,c,zz)
     x0=Q(float(re(tau))).limit_denominator(60); y2=Q(float(im(tau)**2)).limit_denominator(100000)
@@ -98,4 +98,9 @@ for e0 in st:
         frontier=nf
         if len(orbit)>200: break
     err=max(abs(Dh(T)-ch*D0)/abs(D0) for _,ch,T in orbit.values())
-    print(e0['i'],r['fam'],r['z'],'orbit',len(orbit),'max rel. error of (*)',mp.nstr(err,3),flush=True)
+    return dict(r=r,orbit=orbit,tau=tau,divs=divs,err=err,Dh=Dh,taus=taus)
+
+if __name__=='__main__':
+    for e0 in st:
+        res=galois_orbit(e0)
+        if res: print(e0['i'],res['r']['fam'],res['r']['z'],'orbit',len(res['orbit']),'max rel. error of (*)',mp.nstr(res['err'],3),flush=True)
