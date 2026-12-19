@@ -101,3 +101,12 @@ third-order good families.
 - Defect: d_p == chi p^2 X + p^3[-(147/5)L(3-p,chi_{-3}) - (5/p)(17/4)L(3-p,chi_{-15}) + chi((2/5)Li2_p(-2) + (8/5)q2q3 + (2/5)q3^2)] mod p^4, chi = chi_{-3}(p), 231/231 for 20 < p <= 1500. This is S_p's fitted law (fit_p3dilog.json) minus (5/p)(17/18) times the good-side law.
 - p^2 proof: the p^2 coefficient of d_p equals that of S_p (T_p mod p^3 is the main paper), so it is Conjecture A for this series, unproved for the Legendre families. cor:p2term would give a finite sum once (rho) is known for Leg54; (rho) holds numerically (degrees < 10p at p = 5, 7, 11; pole order at x = 1/108 at most (m-1)p-2 at p = 5..13). Identifying that finite sum with X is the remaining gap.
 - Script and data: scripts/leg54_8748_defect_p4.py, data/anomalous/outside/leg54_8748_defect_p4.txt.
+
+## 10. Round 21: the Legendre anomaly moved to the good side
+
+- Gauge identity (proved, sympy): D_C[(1-lam x)^{-1/2} Y(w)] = (1-lam x)^{-1/2} (D_g Y)(w), for Leg54 (lam = 108) and Leg32 (lam = 64).
+- So the inhomogeneous solution s of obs:closed is s = (1-lam x)^{-1/2} Y(w), with Y_k = g_k sum_{j<=k} c_j, c_j = -27^j j!^3/(54 j^2 (3j)!) (Leg54) or -16^j/(32 j^2 C(2j,j)^2) (Leg32).
+- Mod p the anomaly sum transports exactly: sum_{n<p}(A+Bn)s_n z^n == ((1-lam z)/p) sum_{k<=(p-1)/2}(alpha+beta k) Y_k w0^k (prop:legtransport, proved).
+- With cor:p2term (needs (rho) for Leg32/Leg54, numerical so far), Conjecture A for the 12 Leg series is a mod-p evaluation on the hypergeometric side. Checked against S_p for all 12 series, 836/836 (23 <= p < 400).
+- Not done: the mod-p evaluation itself, (rho) for Leg32/Leg54, and any proof of the p^3 law.
+- Script and data: scripts/leg_anomaly_transport.py, data/anomalous/outside/leg_anomaly_transport.txt.
