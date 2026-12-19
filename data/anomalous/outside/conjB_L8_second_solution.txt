@@ -1,0 +1,6 @@
+(1) v_n closed form, n<40: True
+(1) s_n closed form, n<40: True
+(2) certificate for v: True
+    ratios ok: True
+(2) certificate for the linear form: True
+(3) linear form = 4G v - 16 s, n<=6: ['0.0', '-1.58e-30', '-2.52e-29', '2.02e-28', '1.62e-27', '-4.65e-25', '-4.34e-24']
