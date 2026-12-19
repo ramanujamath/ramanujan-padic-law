@@ -1,0 +1,65 @@
+0 6A (7,2,-8) 1/96 orbit 2 max rel. error of (*) 3.23e-41
+1 6A (7,2,-8) 1/320 orbit 4 max rel. error of (*) 3.56e-41
+2 6A (7,2,-8) 1/896 orbit 4 max rel. error of (*) 2.48e-41
+3 6A (7,2,-8) 1/10400 orbit 4 max rel. error of (*) 2.61e-41
+4 6A (7,2,-8) 1/39200 orbit 4 max rel. error of (*) 0.0
+5 6A (7,2,-8) -1/49 orbit 2 max rel. error of (*) 0.0
+6 6A (7,2,-8) -1/112 orbit 4 max rel. error of (*) 2.63e-41
+7 6A (7,2,-8) -1/400 orbit 4 max rel. error of (*) 0.0
+8 6A (7,2,-8) -1/2704 orbit 4 max rel. error of (*) 1.8e-41
+9 6A (7,2,-8) -1/24304 orbit 4 max rel. error of (*) 2.18e-41
+10 6A (7,2,-8) -1/1123600 orbit 4 max rel. error of (*) 2.28e-41
+11 6A (7,2,-8) 1/50 orbit 2 max rel. error of (*) 5.79e-41
+12 (10,3,9) 1/100 orbit 2 max rel. error of (*) 6.4e-41
+13 (10,3,9) 1/324 orbit 4 max rel. error of (*) 1.77e-41
+14 (10,3,9) 1/900 orbit 4 max rel. error of (*) 1.24e-41
+15 (10,3,9) 1/10404 orbit 4 max rel. error of (*) 1.3e-41
+16 (10,3,9) 1/39204 orbit 4 max rel. error of (*) 0.0
+17 (10,3,9) -1/45 orbit 2 max rel. error of (*) 1.89e-41
+18 (10,3,9) -1/108 orbit 4 max rel. error of (*) 5.18e-41
+19 (10,3,9) -1/396 orbit 4 max rel. error of (*) 1.59e-41
+20 (10,3,9) -1/2700 orbit 4 max rel. error of (*) 1.8e-41
+21 (10,3,9) -1/24300 orbit 4 max rel. error of (*) 0.0
+22 (10,3,9) -1/1123596 orbit 4 max rel. error of (*) 2.28e-41
+23 (10,3,9) -1/12 orbit 2 max rel. error of (*) 1.7e-41
+24 (10,3,9) 1/54 orbit 2 max rel. error of (*) 4.27e-41
+25 L5 (11,3,-1) 1/147 orbit 2 max rel. error of (*) 4.04e-41
+26 L5 (11,3,-1) -1/828 orbit 2 max rel. error of (*) 2.55e-41
+27 L5 (11,3,-1) -1/15228 orbit 2 max rel. error of (*) 2.41e-41
+28 L5 (11,3,-1) 1/72 orbit 2 max rel. error of (*) 4.82e-41
+29 L8 (12,4,32) 1/64 orbit 4 max rel. error of (*) 6.14e-41
+30 L8 (12,4,32) 1/160 orbit 4 max rel. error of (*) 2.3e-41
+31 L8 (12,4,32) 1/800 orbit 4 max rel. error of (*) 2.51e-41
+32 L8 (12,4,32) 1/1600 orbit 4 max rel. error of (*) 4.09e-41
+33 L8 (12,4,32) 1/156832 orbit 4 max rel. error of (*) 4.63e-41
+34 L8 (12,4,32) -1/128 orbit 4 max rel. error of (*) 9.06e-41
+35 L8 (12,4,32) -1/768 orbit 4 max rel. error of (*) 2.5e-41
+36 L8 (12,4,32) -1/1568 orbit 4 max rel. error of (*) 2.04e-41
+37 L8 (12,4,32) -1/156800 orbit 4 max rel. error of (*) 3.09e-41
+38 L8 (12,4,32) -1/32 orbit 4 max rel. error of (*) 3.73e-41
+39 (17,6,72) 1/81 orbit 4 max rel. error of (*) 2.23e-40
+40 (17,6,72) 1/144 orbit 8 max rel. error of (*) 9.19e-41
+41 (17,6,72) 1/432 orbit 8 max rel. error of (*) 1.04e-40
+42 (17,6,72) 1/2736 orbit 8 max rel. error of (*) 5.23e-41
+43 (17,6,72) 1/24336 orbit 8 max rel. error of (*) 1.72e-40
+44 (17,6,72) 1/1123632 orbit 8 max rel. error of (*) 1.36e-40
+45 (17,6,72) -1/64 orbit 4 max rel. error of (*) 2.05e-40
+46 (17,6,72) -1/288 orbit 8 max rel. error of (*) 3.56e-40
+47 (17,6,72) -1/864 orbit 8 max rel. error of (*) 9.38e-41
+48 (17,6,72) -1/10368 orbit 8 max rel. error of (*) 3.96e-40
+49 (17,6,72) -1/39168 orbit 8 max rel. error of (*) 1.37e-40
+50 L9 (9,3,27) 1/640332 orbit 24 max rel. error of (*) 5.93e-40
+51 L9 (9,3,27) -1/54 orbit 16 max rel. error of (*) 8.72e-40
+52 L9 (9,3,27) -1/243 orbit 16 max rel. error of (*) 1.49e-39
+53 Leg (32,12,256) -1/192 orbit 8 max rel. error of (*) 3.13e-41
+54 Leg (32,12,256) 1/576 orbit 2 max rel. error of (*) 0.0
+55 Leg (32,12,256) -1/4032 orbit 2 max rel. error of (*) 0.0
+56 Leg (54,21,729) -1/108 orbit 8 max rel. error of (*) 5.5e-40
+57 Leg (54,21,729) 1/300 orbit 6 max rel. error of (*) 2.35e-40
+58 Leg (54,21,729) -1/1350 orbit 8 max rel. error of (*) 1.82e-40
+59 Leg (54,21,729) 1/1836 orbit 12 max rel. error of (*) 4.16e-40
+60 Leg (54,21,729) -1/3267 orbit 8 max rel. error of (*) 4.99e-40
+61 Leg (54,21,729) 1/8748 orbit 12 max rel. error of (*) 3.61e-40
+62 Leg (54,21,729) 1/110700 orbit 12 max rel. error of (*) 4.26e-40
+63 Leg (54,21,729) 1/326700 orbit 12 max rel. error of (*) 4.92e-40
+64 Leg (54,21,729) 1/27000108 orbit 12 max rel. error of (*) 3.27e-40

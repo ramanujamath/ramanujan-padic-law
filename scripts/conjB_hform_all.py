@@ -3,10 +3,10 @@ and h = F^2 sqrt P = g^4 * poly(t)/... compared with the Eisenstein combination 
 import sys, math
 sys.argv=[sys.argv[0]]
 from fractions import Fraction as Fr
-src=open('/home/claude/ramanujan-padic-law/scripts/conjB_eisenstein_c.py').read().split("import os\nROOT=")[0]
+src=open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'conjB_eisenstein_c.py')).read().split("import os\nROOT=")[0]
 exec(src)
 import sympy as sp
-sys.path.insert(0,'/home/claude/ramanujan-padic-law/scripts')
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from eta_families import qexp_eta
 NQ2=70
 # family: (N, g eta (weight 1), rho with f = g/rho(t), t eta, Eisenstein dict from obs:eisc)

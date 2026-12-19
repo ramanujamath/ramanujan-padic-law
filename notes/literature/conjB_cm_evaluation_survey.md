@@ -151,3 +151,8 @@ data/anomalous/outside/leg54_3267_L15_relation.json, leg54_3267_fit_L72.json). S
 - lem:genusW: 33 of 49 series genus-split (class groups elementary 2-groups); for the other 16 some Q_d have class groups with elements of order 3,4,6,12, W rational to 40 digits (hypothesis Gen_z) but the cancellation of non-genus ring class characters is not proved (scripts/conjB_genus_W_all.py).
 - xi residue test: 67/67 for the four new families, including non-genus-split series.
 - thm:eisL now covers the 48 series also covered by thm:FrobC (Leg54 at 1/27000108 = Row 25 of [Jha] is not listed there); unconditional for the 33 genus-split ones, under Gen_z for 15.
+
+## J. 6A, L5 and the Galois law (2026-12-19, later)
+- 6A and L5 need no characters: h = -E4/40 - E4(2t)/10 + 9E4(3t)/40 + 9E4(6t)/10 (6A, eta data at level 6) and (25E4(5t)-E4)/24 (L5, t = r^5, f = E_1^psi on Gamma_1(5)). All 16 series genus-split; c_z from the Eisenstein formula; xi test 70/70. Theorem now covers 8 families.
+- (Gen_z) <=> Galois law D_h(sigma x_z) = chi_real(sigma) D_h(x_z) on the orbit of the CM point; implies W rational via genus-character L-functions of orders (Kaneko-Mizuno). Law checked on the whole orbit for all 65 series (scripts/conjB_galois_Dh.py, 38 digits).
+- Proof of the law via Atkin-Lehner/translation symmetries B (h|gamma = chi(gamma) h, h -> D_h equivariant) works when the orbit is inside B x_z (scripts/conjB_orbit_B.py): (10,3,9), L8, two Leg32, (17,6,72) at 1/81 — all genus-split already. For the 16 others the orbit also contains points over t = 1/(c t_0), and t -> 1/(ct) preserves x but is not modular (no small GL2+(Q) element). Remaining gap: descent of the Eisenstein class of h to the C-family over the x-line.
