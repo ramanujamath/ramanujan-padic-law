@@ -1,0 +1,2 @@
+(1),(2) exact identities, n <= 14: True
+(3) congruences mod p at all 74 primes 11 <= p < 400; failures: []
