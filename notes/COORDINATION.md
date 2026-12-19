@@ -937,3 +937,18 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - Leg32 at 2: j = 16(t^2+14t+1)^3/(t(1-t)^4) injective on rel > 0 with ord(j - 287496) = 3 + rel; Hesse root of mu^4-22mu^3+8mu+22: s0 = 1/2 (only n = 4), image radius 4, so Delta_u = {rel > 1} with Klein-group stabilizer, F = 0.
 - Result (prop:Blegl0): c_{l0} = K max(0, rel - r0) tr, r0 = 1 (Leg32), 3/2 (Leg54). rel = -ord(1 - lam z)/2: only 1/8748 has rel > r0 (rel 2, K tr = -8/5, c_3 = -4/5); all others 0, twisted ones included. So Conjecture A holds at the ordinary primes for the five rational-W Leg series (cor:legremain(a) now unconditional there). Remaining for the seven quadratic ones: the unit exponent y; inert primes.
 - Scripts: scripts/leg_level_prime.py (discs, projection), scripts/leg_level_transport.py (K tr at the level prime); data/anomalous/outside/leg_level_prime.json, leg_level_transport_61.json. Journal 217 pp, draft 194 pp, 0 errors, 0 undefined references.
+### Conjecture B CM-point evaluation task (2026-12-19, thread "Find a method for the CM-point evaluation in Conjecture B")
+- Survey + routes: notes/literature/conjB_cm_evaluation_survey.md (new).
+- NEW obs:eisc (journal digits.tex, after rem:p3L8): the L-value coefficient of Conjecture B is [Jha] Theorem 1.2 for the C-family's own
+  Eisenstein form h = F^2 sqrt(P): c L(2,chi_D) = -2b z B D_h(tau_z)/sqrt(P(z)), D_h = 240 sum beta_gamma G(gamma tau). Matches 48/49 series with
+  a well-defined L-coefficient (29 rational-W, 19/20 quadratic-W with k real), 25 digits. Exception: Leg54 -1/3267 (pred 7/2, fit 1/5; fit basis
+  not checked). Script scripts/conjB_eisenstein_c.py, data/anomalous/conjB_eisenstein_c.txt.
+- NEW rem:eiscmethod: (1) the quartic good-side law of rem:p3L8(6) = Theorem 1.2 of [Jha] at the four conjugate CM points (disc -96), 28 digits;
+  kappa_D are the genus components (scripts/l8_64_quartic_eisenstein.py). (2) method: KLZ Eisenstein class of h + [Jha] Sections 5-6.
+  (3) open: (i) identify the Frobenius-matrix part of prop:passage with the Eisenstein residue for L_3; (ii) quadratic form + dilogs from the
+  defect D00 at second order (no method); (iii) genus identities for D_h(tau_z).
+- L8 at 1/64: S_p == chi p 2^{1-p} + c p^3 L with c from obs:eisc; the anomaly there is only the Frobenius twist.
+- open.tex p^3 item updated. Bib: BKT, BFK, BBdJR, AH23, BVzeta. Journal 218 pp (after rebase onto prop:Blegl0), 0 errors, 0 undefined refs.
+- NOTE FOR NEXT: test the split of prop:passage (Frobenius-matrix terms vs D00) against obs:eisc numerically; extend obs:eisc to 6A/L5 with the
+  dilog relations in imaginary k; check the Leg54 -1/3267 fit with the L-coefficient fixed at 7/2.
+- The proof_sketch draft was not updated this round (journal only).

@@ -233,3 +233,7 @@ expression). Identification with Conj B still = step (a). Script scripts/l8_defo
 - Numerical: Σ_{j<k} x^k(−1)^j/(jk) ≡ £2(1−x) − 2£2((1−x)/2) + 2q£1(−x) − 4q£1((1+x)/2) + c_p (42/42).
 - Not checked: Mattarei–Tauraso arXiv:1703.02322 (only binomial-weighted weight-3 results), Tauraso
   arXiv:1608.06864 (could not be fetched).
+
+## 20. CM-point evaluation task (2026-12-19): see notes/literature/conjB_cm_evaluation_survey.md
+- The L-value coefficient of Conjecture B = [Jha] Theorem 1.2 for the C-family's Eisenstein form h = F^2 sqrt(P) (48/49 series), obs:eisc.
+- The quartic good-side law of section 13 = the same formula at the four conjugate CM points; kappa_D = genus components. rem:eiscmethod.
