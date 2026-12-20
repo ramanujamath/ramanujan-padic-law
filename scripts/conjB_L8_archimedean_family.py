@@ -34,26 +34,42 @@ for N, a, b, z, e, cf in CASES:
     print(line)
 print('ALL OK' if ok else 'SOME CHECK FAILED')
 if '--green' in sys.argv:
+    # obs:L8archgreen: Y_+ + Y_- = sqrt(N) S_B(N), Y_- - Y_+ = sqrt(N) S_C(N), with
+    # S_chi(N) = sum_{gamma in Gamma0(2)/+-1} chi(gamma) Q_1(cosh d(i sqrt(N/2), gamma i/sqrt2)),
+    # chi_B = (-1)^(c/2), chi_C = (-1)^b; also S_1 (trivial character) for rem:L8archGZ.
     import numpy as np
-    t0 = 1j*math.sqrt(1.5); te = 1j/math.sqrt(2)
+    te = 1j/math.sqrt(2)
     Q1 = lambda t: 0.5*t*np.log((t+1)/(t-1))-1
-    def S(T):
+    def Ssum(T, t0, chi):
         y0 = t0.imag; tot = 0.0
-        def orbit(w):
+        def orbit(w, s0, alt):
             yw, xw = w.imag, w.real
             val = (T-1)*2*y0*yw-(y0-yw)**2
             if val < 0: return 0.0
             R = math.sqrt(val); n = np.arange(math.floor(-xw-R), math.ceil(-xw+R)+1)
-            ch = 1+((xw+n)**2+(y0-yw)**2)/(2*y0*yw); ch = ch[(ch <= T) & (ch > 1+1e-12)]
-            return Q1(ch).sum()
-        tot += orbit(te); cc = 2; ye = te.imag
+            ch = 1+((xw+n)**2+(y0-yw)**2)/(2*y0*yw); m = (ch <= T) & (ch > 1+1e-12)
+            sg = np.where(n[m] % 2 == 0, 1.0, -1.0) if alt else 1.0
+            return s0*(Q1(ch[m])*sg).sum()
+        alt = chi == 'C'   # translation by n multiplies chi_C by (-1)^n (d odd); chi_B, trivial: no change
+        tot += orbit(te, 1, alt); cc = 2; ye = te.imag
         while y0*cc*cc*ye/2 <= 2*T:
             dmax = int(math.sqrt(4*T*ye/y0)+2)
             for d in range(-dmax, dmax+1):
-                if math.gcd(cc, d) == 1:
-                    tot += orbit(pow(d, -1, cc)/cc-1/(cc*(cc*te+d)))
+                if math.gcd(cc, d) != 1: continue
+                a = pow(d, -1, cc); b = (a*d-1)//cc
+                s0 = {'1': 1, 'B': (-1)**((cc//2) % 2), 'C': (-1)**(b % 2)}[chi]
+                tot += orbit((a*te+b)/(cc*te+d), s0, alt)
             cc += 2
         return tot
-    r = [S(T) for T in (2000, 8000, 32000)]
-    R1, R2 = (4*r[1]-r[0])/3, (4*r[2]-r[1])/3
-    print('S(T) =', r, ' extrapolated S =', (16*R2-R1)/15, ' G_2 = -4S')
+    TT = (2000, 8000, 32000) if '--long' in sys.argv else (1000, 4000)
+    Yv = {}
+    for N, a, b, z, e, cf in CASES:
+        s = sqrt(z); c = pi*sum((a+b*n)*A(n)*z**n for n in range(int(200/abs(log(z)))+10))
+        Yv[(N, e)] = float(quad(lambda v: (a+(a-mpf(b)/4)*e*s*v)*(1+e*s*v)**mpf(-1.5)*K(v), [0, 1])/c)
+    for N in (3, 5, 9, 11, 29):
+        t0 = 1j*math.sqrt(N/2)
+        SB = Ssum(TT[-1], t0, 'B'); SC = Ssum(TT[-1], t0, 'C')
+        r = [Ssum(T, t0, '1') for T in TT]
+        S1 = r[-1]+(r[-1]-r[-2])/3   # tail ~ 2/(3T) for the trivial character only
+        print(f'N={N:2d}  Y++Y- = {Yv[(N,1)]+Yv[(N,-1)]:.9f}  sqrt(N) S_B = {math.sqrt(N)*SB:.9f}   '
+              f'Y--Y+ = {Yv[(N,-1)]-Yv[(N,1)]:.9f}  sqrt(N) S_C = {math.sqrt(N)*SC:.9f}   S_1 = {S1:.7f}')
