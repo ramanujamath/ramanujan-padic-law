@@ -1,0 +1,5 @@
+z=0.015625: |A+B e(tau_z)| = 3.11e-61, |series - B/(2 pi y sqrt P)| = 9.33e-61
+z=0.000625: |A+B e(tau_z)| = 9.96e-60, |series - B/(2 pi y sqrt P)| = 1.49e-59
+z=-0.0078125: |A+B e(tau_z)| = 1.24e-60, |series - B/(2 pi y sqrt P)| = 0.0
+z=-0.0013020833: |A+B e(tau_z)| = 2.49e-60, |series - B/(2 pi y sqrt P)| = 0.0
+z=-6.377551e-6: |A+B e(tau_z)| = 3.19e-58, |series - B/(2 pi y sqrt P)| = 3.19e-58
