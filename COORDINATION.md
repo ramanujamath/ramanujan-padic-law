@@ -29,3 +29,4 @@
 
 ## (E)-thread round 11 (2026-12-20)
 - thm:DLleg54red: (DL_p) for Leg54 (h_p = 16/3 p^3 B) reduced to (M1)-(M5) (Sun-type sums of (3r)!/(27^r r!^3 r), harmonic weights) and (V1)-(V3) (reciprocal sums of the v^3 term). All eight checked 11<=p<200, not proved. scripts/conjB_leg54_DL_reduction.py. Next: interpolation in a (Taylor input (a) of thm:L1leg54) for (M1)-(M5).
+- 2026-12-20 (E) thread, L9 round 2: lem:L9toLeg54 (before rem:L9status). L9's (W),(C1)-(C3) are exact combinations of Leg54's (M1)-(M5) sums plus Z=Q*Y1-Y2+(2/3)Y3 (Y_i = sum G_r/r^2, sum G_r(H_{3r}-H_r)/r^2, sum G_r/r^3); (Y1),(Y3) proved (sum t(n,r)/r^2=-2H_n^2, sum t(n,r)/r^3=-(4/3)H_n^3-(2/3)H^(3)_n). So L9 scalar part = (M2)-(M5) (shared with Leg54) + (Y2): Y2==(8/3)B mod p (checked 13<=p<200). Leg54 thread: proving (M2)-(M5) also settles L9's sum part. Also removed a duplicated rem:Eremain paragraph left by a concurrent merge (a6b067d). scripts/conjB_L9_DL/l9_to_leg54.py.
