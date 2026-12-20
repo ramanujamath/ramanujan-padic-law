@@ -95,7 +95,7 @@ $1/54$ & $61$ & $1+16\cdot61$ & $1+16\cdot61$
 \end{center}
 
 The chance of agreement is about $10^{-4}$. So, to second $p$-adic order, the value of the depleted meromorphic Eichler derivative at an ordinary CM point is the $p$-adic logarithm of the Gross--Zagier number of the Hecke-translated pole divisor $(1-VU)w$. This is the meromorphic analogue of the Bertolini--Darmon--Prasanna formula, i.e.\ a $p$-adic Gross--Zagier statement for higher Green functions at ordinary CM points.
-\item The other measured pairs ($z=1/100$, $p=19$; $z=1/324$, $p=31$; three series at $p=37$) cannot be checked by this method. Either a Hecke translate reduces below the pole height, where the $q$-series diverges, or the Gross--Zagier primes run to several thousand.
+\item The other measured pairs ($z=1/100$, $p=19$; $z=1/324$, $p=31$; three series at $p=37$) cannot be checked by this method. Either a Hecke translate reduces below the pole height, where the $q$-series diverges, or the Gross--Zagier primes run to several thousand. Observation~\ref{obs:P3support} removes the second obstacle: the Gross--Zagier primes are the primes of the denominators of the polynomial $\Phi_{z,p}$ of the $x$-values of the translates, and with them $z=1/100$ at $p=19$ and $z=1/324$ at $p=31$, and five further pairs, are checked modulo $p^2$.
 \end{itemize}
 The data are in \repofile{data/anomalous/p3_cm_values.json}.
 
@@ -121,6 +121,7 @@ where $\theta\Psi^\flat=\sum_{p\nmid n}a_nn^{-2}q^n$ is evaluated at the canonic
 \item Beyond: nine independent $p$-adic digits (with $p=7$ below), namely second and third digits at $p=13$ for $z=1/54$ and $z=-1/12$, and the second digit at $p=61$ for $z=1/54$. The real-place numbers $Y$ were identified by \texttt{lindep}, independently of all $p$-adic data.
 \item Modulo $13^3$ the measured values are $1+10\cdot13+3\cdot13^2$ ($z=1/54$) and $1+12\cdot13+1\cdot13^2$ ($z=-1/12$), equal to the predictions.
 \item $z=1/54$ at $p=7$. The CM points lie in the unramified quadratic extension of $\Q_7$; the value $C/T_0$ comes out in $\Q_7$, as it must. Here $7\log Y=30\log2+11\log3+10\log5-16\log11$ (residual $10^{-84}$). The prediction $1+3\cdot7+3\cdot7^2+1\cdot7^3+4\cdot7^4+\cdots$ agrees with the measurement modulo $7^5$, i.e.\ through the term $4\cdot7^4$: four more digits.
+\item Seven more pairs modulo $p^2$, with $p$ up to $61$ and among them the two class-number-four points, in the form $(\mathrm P3_{z,p})$ of \S\ref{subsec:P3kummer} (Observation~\ref{obs:P3support}).
 \item Technically, modulo $p^K$ the denominator needed is $H(t)^{2p^{K-1}}(1-ct^2)^{K(p-1)}$, the Katz-type growth.
 \end{itemize}
 
@@ -354,3 +355,111 @@ g(mp^s)\equiv\chi_{-3}(p)\,p\,g(mp^{s-1})\pmod{p^{3s}}\qquad(p\nmid m,\ s\ge1).
 \]
 The minimum valuation is exactly $3s$ for $5\le p\le43$ and $s=1,2,3$ (all $m$ with $mp^s<14000$). This is the shape of \cite[Cor.~1.2]{ALS25}: for a form with CM poles and $\dim S_k(X)=0$, the pole part splits into lines with two-term relations modulo $p^{(k-1)s}$. On the line of pole order $i+1$ the eigenvalue has valuation $k-2-i$; for $k=4$, $i=1$ (the Tate line) it is $p$ times a character. (This is the ratio of consecutive coefficients. The crystalline eigenvalue in the normalization $F=p^3V$ is $p^2$ times the character; see Lemma~\ref{lem:ALSbook} and Remark~\ref{rem:asdcorr}.) Their $\Gamma_0(2)$ example, taken from Bönisch--Duhr--Maggio, is the exact analogue: a weight-four form with CM poles satisfying $c(mp^s)\equiv(\frac{-1}p)\,p\,c(mp^{s-1})\pmod{p^{3s}}$. Here the pole has discriminant $-3$ and the character is $\chi_{-3}$.
 
+
+\subsection{\texorpdfstring{Conjecture~\ref{conj:P3} at every ordinary point, and its Kummer half}{Conjecture P3 at every ordinary point, and its Kummer half}}\label{subsec:P3kummer}
+We work in the setting of \S\ref{sec:ordinary}: $z$ is a series of $(10,3,9)$, $\kappa=2cBz/s(\tau_z)$, $\chi=\chi_{-3}(p)$, the signs $\varepsilon_p$ and $\eta_p=\chi\varepsilon_p$ are those of Lemma~\ref{lem:ALfrob}, and $\mathcal L=\theta\mathcal F$ and $h$ are as in Proposition~\ref{prop:Lnorm}. The prime $p\ge5$ is ordinary for $\tau_z$ and prime to the numerators and denominators of $z$, $P(z)$ and $B$. We do \emph{not} assume that $\tau_z$ is Frobenius-fixed, nor that $p\equiv1\pmod3$. Since (G1$_z$) is now a theorem for the eight series with rational $W_z$ (Corollary~\ref{cor:G1zeight}), what Conjecture~\ref{conj:P3} adds is a statement about the conductor-$p$ translates alone. This subsection isolates that statement at every ordinary prime and proves its Kummer half: the $p$-adic side is the logarithm of a rational number supported on an explicit finite set of primes.
+
+Let $E=E_{\tau_z}$. Of the $p+1$ subgroups $C\subset E[p]$ of order $p$, exactly two are $\mathcal O_{D_z}$-stable: the canonical subgroup $E[\mathfrak p]$ and $E[\bar{\mathfrak p}]$. The other $p-1$ quotients $E/C$ have CM by the order of conductor $p$; write $T_p(\tau_z)^{(p)}$ for these points of $X_0(6)$.
+
+\begin{lemma}[the conductor-$p$ translates]\label{lem:condp}
+\begin{enumerate}
+\item[(a)] $E/E[\bar{\mathfrak p}]$ is the point $\varphi(\tau_z)=W\tau_z$ of Lemma~\ref{lem:ALfrob}.
+\item[(b)] For every $\zeta\in T_p(\tau_z)^{(p)}$, $\varphi(\zeta)=\tau_z$, and $\zeta$ lies in the residue disc of $W\tau_z$. In particular all $p+1$ points $E/C$ lie in $\mathcal W$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) As in the proof of Lemma~\ref{lem:ALfrob}, $E/E[\mathfrak p]=\sigma(\tau_z)=W\tau_z$ with $\sigma$ the Artin symbol of $\mathfrak p^{\pm1}$, and $E/E[\bar{\mathfrak p}]=\sigma^{-1}(\tau_z)$ because $\mathfrak p\bar{\mathfrak p}=(p)$ and $E/E[p]\simeq E$ by $[p]$, which preserves the $\Gamma_0(6)$-structure as $p\nmid6$. Since $\sigma$ commutes with $W$, $\tau_z=\sigma^{-1}(W\tau_z)=W\sigma^{-1}(\tau_z)$, so $\sigma^{-1}(\tau_z)=W\tau_z$.
+(b) For $C\ne E[\mathfrak p]$ the subgroup $E[p]/C$ of $E/C$ is the image of the canonical subgroup, so it reduces to the kernel of Frobenius and is the canonical subgroup of $E/C$. Hence $\varphi(E/C)=E/E[p]\simeq E$, again by $[p]$. Over $\overline{\mathbb F}_p$, $\bar E[p]\simeq\mu_p\times\Z/p$ has exactly one \'etale subgroup of order $p$, and every $C\ne E[\mathfrak p]$ reduces to it; so all these $E/C$ have the reduction of $E/E[\bar{\mathfrak p}]=W\tau_z$. That residue disc contains no pole, since $\tau_z$ is ordinary and outside the pole discs and the Atkin--Lehner group permutes the pole discs.
+\end{proof}
+
+\begin{proposition}[unfolding at every ordinary point]\label{prop:unfoldall}
+Let $f=\theta\Psi^\flat$ and let $\zeta$ run over $T_p(\tau_z)^{(p)}$. Then
+\begin{enumerate}
+\item[(i)] $f(\tau_z)=\bigl(1-\frac1p\bigr)\mathcal L(\tau_z)-\frac{\varepsilon_p}{p}\sum_\zeta\mathcal L(\zeta)$;
+\item[(ii)] $\sum_\zeta\mathcal L(\zeta)=p^2(\theta Uh)(\tau_z)+(\chi-\varepsilon_p)\,\mathcal L(\tau_z)$;
+\item[(iii)] $\sum_{C\subset E[p]}\mathcal L(E/C)=p^2(\theta Uh)(\tau_z)+(\chi+\varepsilon_p)\,\mathcal L(\tau_z)$.
+\end{enumerate}
+If $\eta_p=1$, in particular for the eight series with rational $W_z$, then $\kappa\sum_\zeta\mathcal L(\zeta)=p^2\kappa(\theta Uh)(\tau_z)\in p^2\Z_p$.
+\end{proposition}
+\begin{proof}
+We use $\theta h=\mathcal L-\frac\chi pV\mathcal L$ and $f=\theta h-pV(\theta Uh)$ (Proposition~\ref{prop:fident}), $U\theta=p\,\theta U$, $(VF)(E')=F(\varphi(E'))$ and $(UF)(E')=\frac1p\sum_{C'}F(E'/C')$ over the non-canonical $C'$, and $\mathcal L\circ W=\varepsilon_W\mathcal L$ (Proposition~\ref{prop:Lnorm}(c)), hence also $\theta h\circ W=\varepsilon_W\theta h$. By Lemma~\ref{lem:condp}, $\theta h(\tau_z)=(1-\frac{\eta_p}p)\mathcal L(\tau_z)$, $\theta h(W\tau_z)=\varepsilon_p\theta h(\tau_z)$ and $\theta h(\zeta)=\mathcal L(\zeta)-\frac\chi p\mathcal L(\tau_z)$. So
+\[
+p\,(U\theta h)(\tau_z)=\varepsilon_p\Bigl(1-\frac{\eta_p}p\Bigr)\mathcal L(\tau_z)+\sum_\zeta\mathcal L(\zeta)-\frac{\chi(p-1)}p\mathcal L(\tau_z).
+\]
+Since $\varepsilon_p\eta_p=\chi$ and $U\theta h=p\,\theta Uh$, this is (ii). For (i), $f(\tau_z)=\theta h(\tau_z)-p\,(\theta Uh)(W\tau_z)=\theta h(\tau_z)-p\varepsilon_p(\theta Uh)(\tau_z)$; insert (ii) and use $\varepsilon_p\chi=\eta_p$. (iii) is (ii) plus the two conductor-one quotients, both equal to $W\tau_z$ by Lemma~\ref{lem:condp}(a). The integrality is Remark~\ref{rem:classfour}: $\kappa(\theta Uh)(\tau_z)=2cBz\,\frac{\theta Uh}{s}(z)\in\Z_p$.
+\end{proof}
+
+Three consequences.
+\begin{itemize}
+\item (i) is steps (a)--(c) of the heuristic derivation of Conjecture~\ref{conj:P3} without the Frobenius-fixed hypothesis of Lemma~\ref{lem:unfold}; only the sign $\varepsilon_p$ is new. (ii) is the identity of Theorem~\ref{thm:R3} at every ordinary prime, of either residue modulo $3$, and at the two class-number-four points. For $\eta_p=1$ the bound $v_p\ge2$ of Theorem~\ref{thm:R3} therefore holds for the $p$-adic side at every ordinary $p$, unconditionally.
+\item So for every series and every ordinary $p$ the conjecture is naturally the statement
+\[
+(\mathrm P3_{z,p})\qquad\kappa\sum_{\zeta\in T_p(\tau_z)^{(p)}}\mathcal L(\zeta)=\log_pY_{z,p},\qquad\log Y_{z,p}:=\kappa\sum_{\zeta\in T_p(\tau_z)^{(p)}}V(\zeta),
+\]
+with $V$ the signed regularized Green value of Observation~\ref{obs:arch}, the same base point $\tau_z$ and the same $\kappa$ on both sides. Given (G1$_z$), $(\mathrm P3_{z,p})$ is equivalent to $C=(1-\frac1p)\log_pW_z-\frac{\varepsilon_p}p\log_pY_{z,p}$, i.e.\ $C/T_0=1-p+\varepsilon_p\log_pY_{z,p}/\log_pW_z$. For Frobenius-fixed $\tau_z$ ($W=1$, $\varepsilon_p=1$) this is Conjecture~\ref{conj:P3}. For the eight series it is, by (ii), one equation for one explicit $p$-adic modular function: $\kappa(\theta Uh)(\tau_z)=p^{-2}\log_pY_{z,p}$.
+\item \emph{Hecke form.} By (iii), given (G1$_z$), $(\mathrm P3_{z,p})$ says $\kappa\sum_C\mathcal L(E/C)=\log_p(W_z^{2\varepsilon_p}Y_{z,p})$: the Gross--Zagier statement (G1) for the divisor $T_p(\tau_z)$ in place of the point $\tau_z$. At the real place $\sum_CG(E/C,w)=G(\tau_z,T_pw)$, so this is equally (G1) at $\tau_z$ for the Hecke-translated pole. The proof below uses the first reading, because it keeps the poles, and hence the quotient of $(*)$, exactly as in \S\ref{sec:ordinary}.
+\end{itemize}
+
+\emph{The relative cohomology of the translates.} Let $Z_{z,p}=T_p(Z_z)$ as a reduced divisor: the four points of $Z_z$ together with the conductor-$p$ part $Z^{(p)}_{z,p}$, the union of the $T_p(\tau)^{(p)}$ for $\tau\in Z_z$. It is stable under $G_\Q$ and the Atkin--Lehner group, because $T_p$ is defined over $\Q$, commutes with the $W_Q$ ($p\nmid6$), and $G_\Q$ preserves conductors. Each point of $Z^{(p)}_{z,p}$ has $x$-value a root of
+\[
+\Phi_{z,p}(X)=\prod_{\zeta\in T_p(\tau_z)^{(p)}}\bigl(X-x(\zeta)\bigr),
+\]
+because $x$ is Atkin--Lehner invariant and $T_p(W\tau_z)=W\,T_p(\tau_z)$. As $\Phi_{z,p}^4$ is the polynomial of the $G_\Q$-stable set $Z^{(p)}_{z,p}$, it has rational coefficients, and so does its monic fourth root $\Phi_{z,p}$. Put
+\[
+M_{z,p}=e_\varepsilon H^1(U,Z_{z,p};j_*V),\qquad 0\to e_\varepsilon\Bigl(\bigoplus_{\tau\in Z_{z,p}}V_\tau\Bigr)\to M_{z,p}\to e_\varepsilon H^1(U,j_*V)\to0 .\tag{$*_p$}
+\]
+The quotient is the one of $(*)$, spanned in de Rham cohomology by $[g]$; only the marked points have changed. Let $\Theta:\bigoplus_{\tau\in Z_{z,p}}V_\tau\to\bigoplus_{\tau'\in Z_z}V_{\tau'}$ be the transpose of the Hecke correspondence, $(\Theta a)_{\tau'}=\sum_{C\subset E_{\tau'}[p]}\pi_C^*\,a_{E_{\tau'}/C}$ with $\pi_C:E_{\tau'}\to E_{\tau'}/C$. Let $\lambda=\mathrm{pr}_z\circ\Theta$, where $\mathrm{pr}_z$ is the projection onto $\Q_pv_z(-1)$ along the $K$-eigenlines used in Lemma~\ref{lem:tatechar}.
+
+\begin{hypothesis}[(C$_p$)]\label{hyp:Cp}
+The extension $E_{z,p}$ obtained from $(*_p)$ by push-out along $\lambda$ and the pull-back and twist of Lemma~\ref{lem:tatechar} is crystalline at $p$, and its Bloch--Kato logarithm is the Tate coordinate, under $\lambda$, of the difference between the $\Phi$-equivariant lift and the $\mathrm{Fil}^2$-lift of $[g]$, computed in the de Rham cohomology of the pair $(\mathcal W_L,Z_{z,p})$ over a finite extension $L/\Q_p$ over which $Z_{z,p}$ is defined, with $\Phi=\mathrm{Fr}\circ\varphi^*$.
+\end{hypothesis}
+This is (C) of Theorem~\ref{thm:Afromcomp} for the new marked points. It is not covered by Proposition~\ref{prop:Cholds}, because the pair no longer has good reduction: by Lemma~\ref{lem:condp}(b) the $p-1$ points of $T_p(\tau)^{(p)}$ meet $W\tau$ modulo $p$. What (C$_p$) needs is the semistable version of the comparison used there. Over $\mathcal O_L$, $L$ tamely ramified over $\Q_p^{\rm ur}$ (the conductor-$p$ points have Serre--Tate coordinates $\zeta_p^i$ relative to the canonical lift in their disc, as in the proof of Proposition~\ref{prop:equivG3}, so they are defined over $\Q_p^{\rm ur}(\zeta_p)$), blowing up the special fibre at the reductions of $Z_z$ (repeatedly if needed) separates the marked points, and the poles and the cusps stay on the original component, away from the blown-up points. Then \cite{NN16,Bei13} identify $D_{\rm pst}$ with Hyodo--Kato cohomology, and by Coleman--Iovita \cite{CI10} the Hyodo--Kato Frobenius on the de Rham cohomology of the generic fibre is computed on the wide open $\mathcal W_L$ with any Frobenius lift, here $\varphi$, while the monodromy is given by residues along the annuli of the blow-up. Each such annulus bounds a disc inside a residue disc of $Z_z$, on which $g$ is holomorphic, so these residues vanish and $N=0$ on $M_{z,p}$. A potentially crystalline extension of $\Q_p$ by $\Q_p(1)$ is crystalline (its class restricted to $G_L$ has valuation $0$). We have not written out \cite{CI10} with the coefficient system $V$; this is the same kind of input as Steps~1 and~4 of Proposition~\ref{prop:G1}, which is why we keep (C$_p$) as a named hypothesis.
+
+\begin{theorem}[the Kummer half of $(\mathrm P3_{z,p})$]\label{thm:P3kummer}
+Let $z$ be one of the eight series with rational $W_z$ and $p$ as above. Let $S_{z,p}$ be the set of primes $\ell\ne p$ that divide $6\,\mathrm{den}(z)$ or the denominator of a coefficient of $\Phi_{z,p}$; these are the primes modulo which a point of $Z_{z,p}$ meets a pole. Assume (C$_p$). Then there are $e_\ell\in\Q_p$, $\ell\in S_{z,p}$, with
+\[
+\kappa\sum_{\zeta\in T_p(\tau_z)^{(p)}}\mathcal L(\zeta)=\sum_{\ell\in S_{z,p}}e_\ell\log_p\ell .
+\]
+Consequently $(\mathrm P3_{z,p})$, and with it Conjecture~\ref{conj:P3} at $(z,p)$ when $\tau_z$ is Frobenius-fixed, follows from the local statement
+\[
+(\mathrm B_{z,p})\qquad e_\ell=\mathrm{ord}_\ell\,Y_{z,p}\qquad(\ell\in S_{z,p}).
+\]
+\end{theorem}
+\begin{proof}
+\emph{Galois character.} $\Theta$ is $G_\Q$-equivariant, because the universal family of $p$-isogenies is defined over $\Q$, and it commutes with $e_\varepsilon$. It maps the $K$-eigenlines $L_1^2,L_2^2$ at $E_{\tau'}/C$ to those at $\tau'$, because $\pi_C$ intertwines the CM actions. So $\lambda$ is $G_\Q$-equivariant with the character of $v_z$ in Lemma~\ref{lem:tatechar}, and for the eight series $E_{z,p}$ is an extension of $\Q_p$ by the untwisted $\Q_p(1)$, unramified outside a finite set of primes.
+
+\emph{The two lifts.} The proof of Lemma~\ref{lem:froblift} applies to $(\mathcal W_L,Z_{z,p})$: $\varphi$ maps $Z_{z,p}$ into itself, since $\varphi(Z_z)=Z_z$ and $\varphi(Z^{(p)}_{z,p})\subset Z_z$ by Lemma~\ref{lem:condp}(b), and all points lie in $\mathcal W$. So $(g,\mathcal F^\sharp|_{Z_{z,p}})$ satisfies $\Phi\tilde g=\mu\tilde g$. It is the unique such lift: ordering $Z_z$ first, $\Phi$ on $\bigoplus_{\tau\in Z_{z,p}}V_\tau$ is block triangular with diagonal blocks $\Phi|_{Z_z}$, whose eigenvalues are Weil numbers of weight two, and $0$ (since $(\Phi a)_\zeta$ depends only on $a_{\varphi(\zeta)}$); neither contains $\mu=\chi p^2$. The $\mathrm{Fil}^2$-lift is $(g,s|_{Z_{z,p}})$ as in Lemma~\ref{lem:hodgelift}, and $\lambda$ kills $s|_{Z_{z,p}}$, because $s$ takes values in $L_1^2$ and $\pi_C^*$ preserves $\mathrm{Fil}^1$.
+
+\emph{The period.} By Lemma~\ref{lem:split}, which holds at canonical and quasi-canonical lifts, and Coleman's dictionary as in the proof of Theorem~\ref{thm:Afromcomp}, the Tate component of $\mathcal F^\sharp(\tau)$ is $r_0\,\mathcal L(\tau)\,\omega_\tau\eta_\tau$ at every $\tau\in Z_{z,p}$, with $\langle\omega_\tau,\eta_\tau\rangle=1$ and $\omega_\tau\in L_1$. Now $\pi_C^*(\omega\eta)=p\,\omega'\eta'$: $\pi_C^*$ preserves $L_1$ and $L_2$ and multiplies the pairing by $\deg\pi_C=p$. Hence the Tate component of $(\Theta\mathcal F^\sharp)(\tau_z)$ is $p\,r_0\sum_C\mathcal L(E/C)\,\omega\eta$, and the components at the other points of $Z_z$ are its $\varepsilon$-translates. The normalizations are those of Theorem~\ref{thm:Afromcomp}, so by (C$_p$) the Bloch--Kato logarithm of $E_{z,p}$ is $p\rho_z\kappa\sum_C\mathcal L(E/C)$, with the same $\rho_z\in\Q^\times$.
+
+\emph{Kummer theory.} By Lemma~\ref{lem:kummerQ}, $p\rho_z\kappa\sum_C\mathcal L(E/C)=\sum_{\ell\ne p}e'_\ell\log_p\ell$, where $e'_\ell$ is the valuation of $E_{z,p}$ at $\ell$. If $\ell\notin S_{z,p}\cup\{p\}$, then $\ell\nmid6$ and no point of $Z_{z,p}$ meets $u_\pm$ modulo a prime above $\ell$: such a meeting means $v_\lambda(x(\tau))<0$, and the $x$-values of $Z_{z,p}$ are $z$ and the roots of $\Phi_{z,p}$. No point of $Z_{z,p}$ meets a cusp, since CM points have potentially good reduction. So the argument of Proposition~\ref{prop:Bsupport} (base change to a field of definition, blowing up where marked points meet, vanishing cycles that bound discs without poles or cusps) shows that $M_{z,p}$ becomes unramified over a finite extension of $\Q_\ell$, and $e'_\ell=0$. Finally subtract the two conductor-one terms, $2\varepsilon_p\kappa\mathcal L(\tau_z)=2\varepsilon_p\log_pW_z$ (Proposition~\ref{prop:unfoldall}(iii) and Corollary~\ref{cor:G1zeight}); $W_z$ is supported on the primes of $6\,\mathrm{den}(z)$, which lie in $S_{z,p}$. This gives the display with $e_\ell=e'_\ell/(p\rho_z)-2\varepsilon_p\,\mathrm{ord}_\ell W_z$.
+\end{proof}
+So, given (C$_p$), Conjecture~\ref{conj:P3} for the eight series is reduced to the local statements $(\mathrm B_{z,p})$, exactly as (G1$_z$) was reduced to (B) in Proposition~\ref{prop:G1zkummer}. At the primes of $6\,\mathrm{den}(z)$ these are the computations of Propositions~\ref{prop:Bl511} and~\ref{prop:Bl23} with the marked points $Z_{z,p}$. The new primes are those dividing the denominators of $\Phi_{z,p}$, where a conductor-$p$ translate meets the pole: the Gross--Zagier primes of the pair. There the local term is again an intersection of CM cycles, now of an order of conductor $p$ in $K_z$ against $\mathcal O_{-3}$, of the type computed by Lemma~\ref{lem:annulusN}. Proposition~\ref{prop:unfoldall} itself is unconditional; Theorem~\ref{thm:P3kummer} uses (C$_p$) and nothing else.
+
+\begin{observation}[the support of $Y_{z,p}$, and seven more pairs]\label{obs:P3support}
+For the pairs in the table, $\Phi_{z,p}$ was computed at the real place from the eta quotient $x$ at the $p-1$ translates, each first moved to maximal height by $\Gamma_0(6)$ and the Atkin--Lehner group, and its coefficients were recognized as rational numbers and checked to $90\%$ of the working precision. Then $p\log Y_{z,p}$ was recognized by \texttt{lindep} against $\log\ell$, $\ell\in S_{z,p}$, at the precision to which the $q$-series of $V$ had converged.
+\begin{center}
+\small
+\begin{tabular}{lcccc}
+$(z,p)$ & $|S_{z,p}|$ & largest $\ell\in S_{z,p}$ & primes in $Y_{z,p}$, largest $|c_\ell|$ & $C/T_0\bmod p^2$\\\hline
+$(\frac1{54},7)$ & $4$ & $11$ & $4$, $30$ & (known)\\
+$(\frac1{54},13)$ & $6$ & $23$ & $6$, $80$ & (known)\\
+$(-\frac1{12},13)$ & $10$ & $503$ & $9$, $44$ & (known)\\
+$(\frac1{100},19)$ & $13$ & $2141$ & $12$, $50$ & $1+12\cdot19$\\
+$(-\frac1{108},19)$ & $10$ & $821$ & $10$, $112$ & $1+16\cdot19$\\
+$(\frac1{324},31)$ & $17$ & $3203$ & $17$, $300$ & $1+14\cdot31$\\
+$(-\frac1{2700},31)$ & $17$ & $6053$ & $17$, $1884$ & $1+15\cdot31$\\
+$(\frac1{100},43)$ & $23$ & $11093$ & $22$, $276$ & $1+14\cdot43$\\
+$(-\frac1{24300},43)$ & $22$ & $19073$ & $22$, $2048$ & $1+29\cdot43$\\
+$(-\frac1{12},61)$ & $30$ & $11159$ & $29$, $1320$ & $1+14\cdot61$
+\end{tabular}
+\end{center}
+\normalsize
+Here $p\log Y_{z,p}=\sum c_\ell\log\ell$; the full relations are in the data file. For instance $7\log Y_{1/54,7}=30\log2+11\log3+10\log5-16\log11$ and
+\begin{multline*}
+19\log Y_{1/100,19}=-36\ell_2+2\ell_5-50\ell_{23}-14\ell_{29}+29\ell_{53}-43\ell_{317}\\
+-37\ell_{797}+35\ell_{941}+23\ell_{1637}+17\ell_{1877}-13\ell_{1997}+5\ell_{2141},
+\end{multline*}
+with $\ell_q=\log q$. The relations were found with $125$ to $216$ correct digits; the coefficients need fewer than half of them.
+In every case the support of $Y_{z,p}$ lies in $S_{z,p}$, as Theorem~\ref{thm:P3kummer} predicts; it is all of $S_{z,p}$, except that $3$ does not occur for $-\frac1{12}$ and $\frac1{100}$. The first three rows reproduce the relations of \S\ref{subsec:P3}. The other seven are new. Two of them, $\frac1{100}$ at $19$ and $\frac1{324}$ at $31$, are pairs that \S\ref{subsec:P3} could not identify, because the candidate primes run to several thousand (up to $19073$ here). Knowing $S_{z,p}$ in advance removes that problem. For these seven, $C/T_0$ was computed modulo $p^2$ from the $q$-expansion of $f$ at the four points of $Z_z$, and it agrees with the prediction $1-p+\varepsilon_p\log_pY_{z,p}/\log_pW_z$ of $(\mathrm P3_{z,p})$ at each of them ($\varepsilon_p=1$ here). Throughout, $\kappa=2cBz/s(\tau)$ was taken with $s(t)=\sqrt{P(x(t))}\in\Q(t)$, and then all four points of $Z_z$ give the same value, as Remark~\ref{rem:classfour} requires. For $-\frac1{108}$, $-\frac1{2700}$ and $-\frac1{24300}$ these points are defined only over the unramified quadratic extension of $\Q_p$, and the value still lies in $\Q_p$. Two of the new pairs, $-\frac1{108}$ and $\frac1{324}$, are class-number-four points, where Conjecture~\ref{conj:P3} was not formulated; the agreement there tests Proposition~\ref{prop:unfoldall}(i) with its sign. Scripts: \repofile{scripts/p3_kummer_support.py} (real place) and \repofile{scripts/p3_kummer_padic_check.py} ($p$-adic side); data: \repofile{data/anomalous/p3_kummer_support.json}.
+\end{observation}
