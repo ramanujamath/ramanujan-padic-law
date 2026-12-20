@@ -1,0 +1,7 @@
+(F) exact identities of lem:L8oddsums (n<=13) and sum t_r/r=-2H_n: True | Phi2-4Phi1 = 4-4/a': True | omega_1 = -28*B*P**3/3 (mod p^4)
+(A) P_3 == 0 mod p^4: True | rho_m-conditions vanish: True | h'/p^3 = 5*B/12 (h_p/p^3 = -B/4 ) | rho_{m-1}-conditions solved by a cubic alpha: True | alpha in p^2, [w^3] in p^3: True
+(B) r-sum values used in (A), primes 11 .. 59 : all hold: True
+(E) odd block formula, its step (a)/(b)/base, (O0)-(O2), even half via the Leg32 block formula, primes 11 .. 89 : True
+(C/D) p=11: T_mp(pv) digit expansion error valuation 4 | rho_mp(pv) incl. -(7/12)p^3Bv^3u_m: 4
+(C/D) p=13: T_mp(pv) digit expansion error valuation 4 | rho_mp(pv) incl. -(7/12)p^3Bv^3u_m: 4
+(C/D) p=17: T_mp(pv) digit expansion error valuation - | rho_mp(pv) incl. -(7/12)p^3Bv^3u_m: 4
