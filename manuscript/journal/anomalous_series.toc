@@ -14,14 +14,14 @@
 \contentsline {subsection}{\tocsubsection {}{2.2}{The conjectures}}{8}{subsection.2.2}%
 \contentsline {section}{\tocsection {}{3}{Relations between the families}}{10}{section.3}%
 \contentsline {subsection}{\tocsubsection {}{3.1}{A Clausen-type identity}}{10}{subsection.3.1}%
-\contentsline {subsection}{\tocsubsection {}{3.2}{Pull-backs from good families}}{10}{subsection.3.2}%
+\contentsline {subsection}{\tocsubsection {}{3.2}{Pull-backs from good families}}{11}{subsection.3.2}%
 \contentsline {subsection}{\tocsubsection {}{3.3}{The Frobenius twist}}{12}{subsection.3.3}%
-\contentsline {subsection}{\tocsubsection {}{3.4}{Finite dilogarithms}}{12}{subsection.3.4}%
+\contentsline {subsection}{\tocsubsection {}{3.4}{Finite dilogarithms}}{13}{subsection.3.4}%
 \contentsline {subsection}{\tocsubsection {}{3.5}{Dwork's Frobenius matrix of a symmetric square}}{13}{subsection.3.5}%
 \contentsline {subsection}{\tocsubsection {}{3.6}{The corrected Dwork congruence for Hadamard products}}{13}{subsection.3.6}%
-\contentsline {subsection}{\tocsubsection {}{3.7}{The three families outside the C-families}}{13}{subsection.3.7}%
+\contentsline {subsection}{\tocsubsection {}{3.7}{The three families outside the C-families}}{14}{subsection.3.7}%
 \contentsline {section}{\tocsection {}{4}{The Frobenius matrix and the anomaly}}{15}{section.4}%
-\contentsline {subsection}{\tocsubsection {}{4.1}{Proof of (L1) from binomial sums}}{19}{subsection.4.1}%
+\contentsline {subsection}{\tocsubsection {}{4.1}{Proof of (L1) from binomial sums}}{20}{subsection.4.1}%
 \contentsline {subsection}{\tocsubsection {}{4.2}{Explicit $A_p$, $B_p$, and proofs for Leg32 and Leg54}}{21}{subsection.4.2}%
 \contentsline {subsection}{\tocsubsection {}{4.3}{The companion sequence}}{29}{subsection.4.3}%
 \contentsline {subsection}{\tocsubsection {}{4.4}{Further numerical structure}}{30}{subsection.4.4}%
