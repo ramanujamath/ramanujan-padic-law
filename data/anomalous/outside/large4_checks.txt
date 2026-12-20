@@ -1,0 +1,41 @@
+# Four large series (6A -1/2704, -1/1123600; (10,3,9) -1/1123596; Leg54 1/27000108), 2026-12-20
+## Theorem G2all's law at split primes 11<=p<400, both embeddings (scripts/large4_g2_check.py)
+6A -1/2704 ok 68 bad 0
+6A -1/1123600 ok 60 bad 0
+1039 -1/1123596 ok 60 bad 0
+## Eisenstein residue identity of thm:eisL(2) / rem:eiscmethod(5) with c_z of lem:genusW (scripts/large4_residue_check.py)
+## per prime: list over series (ratio with I-correction, ratio without, free constant k, degree); ratio 1 = identity holds; None = excluded prime; (None,None) = predicted value 0 mod p
+6A  (6A: [-1/2704, -1/1123600]; 1039: [-1/1123596]; Leg54: [1/27000108])
+11 [(1, -4, 'k=7 d=64'), (1, -1, 'k=7 d=64')]
+13 [None, (None, None, 'k=8 d=76')]
+17 [(1, -4, 'k=13 d=100'), None]
+19 [None, (1, -3, 'k=4 d=112')]
+23 [(1, -9, 'k=8 d=136'), None]
+29 [(1, 7, 'k=2 d=172'), (1, 4, 'k=2 d=172')]
+31 [(1, -3, 'k=17 d=184'), (1, 5, 'k=17 d=184')]
+37 [(1, -12, 'k=35 d=220'), (1, 9, 'k=35 d=220')]
+41 [(1, 3, 'k=10 d=244'), (1, 8, 'k=10 d=244')]
+43 [(1, 2, 'k=28 d=256'), (1, -2, 'k=28 d=256')]
+1039  (6A: [-1/2704, -1/1123600]; 1039: [-1/1123596]; Leg54: [1/27000108])
+11 [(None, None, 'k=5 d=65')]
+13 [None]
+17 [None]
+19 [(1, -6, 'k=12 d=113')]
+23 [None]
+29 [(1, 14, 'k=5 d=173')]
+31 [(1, 13, 'k=22 d=185')]
+37 [(1, 15, 'k=27 d=221')]
+41 [(1, 18, 'k=18 d=245')]
+43 [(1, -4, 'k=1 d=257')]
+Leg54  (6A: [-1/2704, -1/1123600]; 1039: [-1/1123596]; Leg54: [1/27000108])
+11 [None]
+13 [None]
+17 [(None, None, 'k=10 d=101')]
+19 [(1, -8, 'k=4 d=113')]
+23 [(1, -1, 'k=11 d=137')]
+29 [(1, -8, 'k=28 d=173')]
+31 [(1, 13, 'k=23 d=185')]
+37 [(1, 15, 'k=23 d=221')]
+41 [(1, -14, 'k=15 d=245')]
+43 [(1, 7, 'k=37 d=257')]
+## Counts: ratio 1 in all 28 cases with nonzero prediction (6A -1/2704: 8, 6A -1/1123600: 7, (10,3,9): 6, Leg54: 7). c_z: 28, 52, 118/9, -623/2.
