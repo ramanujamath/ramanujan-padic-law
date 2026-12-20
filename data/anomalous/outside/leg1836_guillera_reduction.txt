@@ -1,0 +1,49 @@
+(a) solving for y and the coefficients: [{c0: 90, c1: 24, c2: 28, c3: 96, c4: -48, c5: -32, y: 1}]
+(a) exact WZ identity n<=6, k<=14: True
+(a) G(n,0) = a_n (n<12), F(0,k) = 0: True
+(b) partial sums: True
+(b) e_j F(j,k) = T(j,k): True
+p=5 Sigma_p=2  X-Y=2  (X=4, Y=2) ok
+p=7 Sigma_p=2  X-Y=2  (X=4, Y=2) ok
+p=11 Sigma_p=7  X-Y=7  (X=10, Y=3) ok
+p=13 Sigma_p=12  X-Y=12  (X=7, Y=8) ok
+p=19 Sigma_p=14  X-Y=14  (X=15, Y=1) ok
+p=23 Sigma_p=13  X-Y=13  (X=3, Y=13) ok
+p=29 Sigma_p=7  X-Y=7  (X=1, Y=23) ok
+p=31 Sigma_p=12  X-Y=12  (X=7, Y=26) ok
+p=37 Sigma_p=34  X-Y=34  (X=28, Y=31) ok
+p=41 Sigma_p=34  X-Y=34  (X=19, Y=26) ok
+p=43 Sigma_p=19  X-Y=19  (X=41, Y=22) ok
+p=47 Sigma_p=8  X-Y=8  (X=26, Y=18) ok
+p=53 Sigma_p=47  X-Y=47  (X=43, Y=49) ok
+p=59 Sigma_p=19  X-Y=19  (X=30, Y=11) ok
+p=61 Sigma_p=54  X-Y=54  (X=21, Y=28) ok
+p=67 Sigma_p=35  X-Y=35  (X=42, Y=7) ok
+p=71 Sigma_p=26  X-Y=26  (X=14, Y=59) ok
+p=73 Sigma_p=40  X-Y=40  (X=69, Y=29) ok
+p=79 Sigma_p=21  X-Y=21  (X=65, Y=44) ok
+p=83 Sigma_p=10  X-Y=10  (X=54, Y=44) ok
+p=89 Sigma_p=8  X-Y=8  (X=61, Y=53) ok
+p=97 Sigma_p=1  X-Y=1  (X=47, Y=46) ok
+p=101 Sigma_p=61  X-Y=61  (X=14, Y=54) ok
+p=103 Sigma_p=91  X-Y=91  (X=46, Y=58) ok
+p=107 Sigma_p=10  X-Y=10  (X=39, Y=29) ok
+p=109 Sigma_p=30  X-Y=30  (X=64, Y=34) ok
+p=113 Sigma_p=15  X-Y=15  (X=82, Y=67) ok
+p=127 Sigma_p=50  X-Y=50  (X=69, Y=19) ok
+p=131 Sigma_p=21  X-Y=21  (X=50, Y=29) ok
+p=137 Sigma_p=87  X-Y=87  (X=43, Y=93) ok
+p=139 Sigma_p=44  X-Y=44  (X=3, Y=98) ok
+p=149 Sigma_p=92  X-Y=92  (X=112, Y=20) ok
+p=151 Sigma_p=32  X-Y=32  (X=149, Y=117) ok
+p=157 Sigma_p=35  X-Y=35  (X=14, Y=136) ok
+p=163 Sigma_p=66  X-Y=66  (X=153, Y=87) ok
+p=167 Sigma_p=143  X-Y=143  (X=28, Y=52) ok
+p=173 Sigma_p=124  X-Y=124  (X=106, Y=155) ok
+p=179 Sigma_p=111  X-Y=111  (X=169, Y=58) ok
+p=181 Sigma_p=81  X-Y=81  (X=98, Y=17) ok
+p=191 Sigma_p=10  X-Y=10  (X=92, Y=82) ok
+p=193 Sigma_p=156  X-Y=156  (X=111, Y=148) ok
+p=197 Sigma_p=132  X-Y=132  (X=67, Y=132) ok
+p=199 Sigma_p=194  X-Y=194  (X=180, Y=185) ok
+(c): 43 primes, 0 failures
