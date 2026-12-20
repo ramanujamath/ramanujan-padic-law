@@ -3183,7 +3183,7 @@ So for the eleven Legendre-type series of Proposition~\ref{prop:legpull}(1) Conj
 \[
 -54\,\varepsilon_p\,z\Bigl(\frac5p\Bigr)\sum_{k\le\frac{p-1}2}(18+162k)\,g_k\Bigl(\frac{-1}{8640}\Bigr)^k\sum_{j=1}^k\frac{27^j\,j!^3}{j^2\,(3j)!}\equiv\chi_{-3}(p)\Bigl(-\frac25q_p(2)-\frac45q_p(3)\Bigr)\pmod p .
 \]
-Part (3) was checked against the series directly for all twelve Leg32 and Leg54 series and all admissible $23\le p<400$ ($836$ of $836$; \repofile{data/anomalous/outside/leg_anomaly_transport.txt}). This evaluation is not proved here; it is the only step left for Conjecture~\ref{conj:A} for these series.
+Part (3) was checked against the series directly for all twelve Leg32 and Leg54 series and all admissible $23\le p<400$ ($836$ of $836$; \repofile{data/anomalous/outside/leg_anomaly_transport.txt}). This evaluation is the only step left for Conjecture~\ref{conj:A} for these series; it is proved for Leg32 at $-\frac1{192}$ and $\frac1{576}$ by WZ pairs (Theorems~\ref{thm:leg192} and~\ref{thm:leg576}).
 
 \begin{remark}[the good-side sum: classical form, and routes that do not work]\label{rem:legclassical}
 Put $a=\frac12$, $r=16$, $h_j=\binom{2j}j^2$ for Leg32 and $a=\frac13$, $r=27$, $h_j=\frac{(3j)!}{j!^3}$ for Leg54. Then $\lambda=4r$, $g_k=\binom{2k}kh_k$, and $c_j=-\frac2\lambda e_j$ with $e_j=\frac{r^j}{j^2h_j}=B(j,a)\,B(j,1-a)$ (Beta values), since $f_j=-\frac{2j}\lambda\binom{2j}j\bigl(\frac\lambda4\bigr)^j$.
@@ -3246,10 +3246,48 @@ The substitution $v=y/(1-\frac y4)$ in the residue $\operatorname{Res}_{y=0}(1-\
 
 \emph{The series.} By Remark~\ref{rem:legclassical}(3) with $(a_0,b_0)=(1,6)$, $-\frac{\lambda}{8cz\mu}=12$ and $\varepsilon_p\bigl(\frac{1-\lambda z}p\bigr)\chi_{-3}(p)=\chi_{-4}(p)\bigl(\frac3p\bigr)\chi_{-3}(p)=1$, Proposition~\ref{prop:legtransport}(3) and Corollary~\ref{cor:rholeg} give $S_p\equiv\chi_{-3}(p)p+\chi_{-3}(p)p^2\Sigma_p/12$.
 \end{proof}
-The steps were checked prime by prime for $5\le p<500$ ($93$ primes, no exception), and the WZ identity, the formula for $e_jG(j,k)$ and the generating function exactly (\repofile{scripts/leg32_192_wz_proof.py}, \repofile{data/anomalous/outside/leg32_192_wz_proof.txt}). The mechanism is that the WZ certificate $G$ carries the factor $(\frac12)_j/j!^2$ that cancels the inverse binomial $e_j$, after which the double sum is a single coefficient of an elementary function. Following \cite{Zud}, it needs a WZ pair whose kernel terminates in $k$; for the other five series with a known WZ pair we have not yet found one of that shape.
+The steps were checked prime by prime for $5\le p<500$ ($93$ primes, no exception), and the WZ identity, the formula for $e_jG(j,k)$ and the generating function exactly (\repofile{scripts/leg32_192_wz_proof.py}, \repofile{data/anomalous/outside/leg32_192_wz_proof.txt}). The mechanism is that the WZ certificate $G$ carries the factor $(\frac12)_j/j!^2$ that cancels the inverse binomial $e_j$, after which the double sum is a single coefficient of an elementary function. Following \cite{Zud}, it needs a WZ pair whose kernel terminates in $k$; for the other five series with a known WZ pair we have not yet found one of that shape. For Leg32 at $\frac1{576}$ such a pair exists; its kernel has $(\frac12)_{n-k}^2$ in place of $(\frac12)_n(\frac12)_{n-k}/(\frac12)_k$, and the same three steps give the next theorem.
+
+\begin{theorem}[Conjecture~\ref{conj:A} for the Leg32 series at $z=\frac1{576}$]\label{thm:leg576}
+Let $p\ge5$ be prime and $n=\frac{p-1}2$. Then
+\[
+\sum_{k\le n}\frac{(6k+1)\binom{2k}k^3}{(-512)^k}\sum_{j=1}^k\frac{16^j}{j^2\binom{2j}j^2}\equiv6\Bigl(\frac2p\Bigr)q_p(3)\pmod p .
+\]
+Consequently, at the primes of Theorem~\ref{thm:FrobC}, the Leg32 series $\sum_n(1+8n)v_n(\frac1{576})^n$ satisfies
+\[
+S_p\equiv\chi_{-4}(p)\bigl(p-\tfrac12p^2\,q_p(3)\bigr)\pmod{p^3},
+\]
+which is Conjecture~\ref{conj:A} for this series, with $X_p=-\frac12q_p(3)$ as in Table~\ref{tab:main}; no distinction between ordinary and supersingular primes is needed.
+\end{theorem}
+\begin{proof}
+Write $a_k=\frac{(6k+1)(\frac12)_k^3}{k!^3(-8)^k}=\frac{(6k+1)\binom{2k}k^3}{(-512)^k}$, and let $e_j$, $E_k$, $P_m$, $\Sigma_p$ be as in the proof of Theorem~\ref{thm:leg192}, so again $\Sigma_p=P_nE_n-\sum_{j=1}^ne_jP_{j-1}$.
+
+\emph{Step 1 (a WZ pair).} Put $H(n,k)=\bigl(-\frac18\bigr)^n(-2)^k\frac{(\frac12)_{n+k}(\frac12)_{n-k}^2}{n!^2\,(n-k)!}$ for $0\le k\le n$ and $H(n,k)=0$ for $k>n$, and $F=(6n-2k+1)H$, $G=\frac{16n^2}{2n+2k-1}H$. Then $F(n,k-1)-F(n,k)=G(n+1,k)-G(n,k)$ (divided by $H(n,k)$ a rational identity; checked exactly for $n\le30$, $k\le n+2$), $F(n,0)=a_n$ and $G(0,k)=0$, so as before $P_{m-1}=\sum_{k=1}^mG(m,k)$.
+
+\emph{Step 2 (reduction modulo $p$).} In $G(n+1,k)$, $1\le k\le n+1$, the factor $(\frac12)_{n+1+k}$ contains $\frac p2$ and $2n+2k+1=p+2k$ is a unit, so $P_n\equiv0$. Next
+\[
+e_jG(j,k)=8\Bigl(-\frac18\Bigr)^j(-2)^k\frac{(\frac12)_{j+k-1}(\frac12)_{j-k}^2}{(\frac12)_j^2\,(j-k)!},
+\]
+which is $\equiv0$ for $j+k-1\ge n+1$. For the other terms all Pochhammer indices are $\le n$, and $(\frac12)_x\equiv(-1)^xx!\binom nx$ gives, with $j=k+n-i$,
+\[
+\Sigma_p\equiv R(n):=8^{1-n}\sum_{i=0}^n\binom ni8^if(i),\qquad f(i)=\sum_{1\le k\le\frac{i+1}2}\frac{(i-k)!^2}{4^k\,i!\,(i-2k+1)!}\pmod p .
+\]
+\emph{Step 3 (a generating function).} Since $\frac{(i-k)!^2}{i!(i-2k+1)!}=\binom{i-k}{k-1}\frac{(k-1)!(i-k)!}{i!}=\binom{i-k}{k-1}\int_0^1t^{k-1}(1-t)^{i-k}\,dt$, summing the geometric series in $k$ gives, coefficientwise in $z$,
+\[
+\mathcal F(z)=\sum_if(i)z^i=\int_0^1\frac{z\,dt}{4(1-z+zt)-z^2t(1-t)} .
+\]
+As in Theorem~\ref{thm:leg192}, $\sum_i\binom ni8^if(i)=[s^n](1+s)^n\mathcal F(8s)=[v^n]\frac{\mathcal F(8v/(1-v))}{1-v}$ ($s=\frac v{1-v}$). With $v=u^2$ the denominator becomes $\frac4{(1-v)^2}\bigl(16v^2t^2+8v(1-3v)t+(1-v)(1-9v)\bigr)$, whose roots in $t$ are $t_\pm=\frac{(3u\mp1)(u\pm1)}{4u^2}$, with $t_+-t_-=\frac1u$, $1-t_+=\frac{(1-u)^2}{4u^2}$ and $1-t_-=\frac{(1+u)^2}{4u^2}$. So
+\[
+\frac{\mathcal F(8v/(1-v))}{1-v}=\frac1{8u}\Bigl(3\log\frac{1-u}{1+u}+\log\frac{1+3u}{1-3u}\Bigr)=\frac14\sum_{m\ge0}\frac{3^{2m+1}-3}{2m+1}\,v^m,
+\]
+and $R(n)=8^{1-n}\frac{3^{2n+1}-3}{4(2n+1)}$ exactly. For $n=\frac{p-1}2$ this is $6\cdot8^{-n}q_p(3)$, and $8^{-n}\equiv(\frac2p)^3=(\frac2p)$.
+
+\emph{The series.} Here $w_0=-\frac1{512}$, $(\alpha,\beta)=\frac32(1,6)$, and the coefficient of $p^2\Sigma_p$ in Proposition~\ref{prop:legtransport}(3) is $4c\,\varepsilon_pz(\frac{1-\lambda z}p)(-\frac2\lambda)\mu=-\frac1{12}\chi_{-4}(p)(\frac2p)$; with Corollary~\ref{cor:rholeg} this gives $S_p\equiv\chi_{-4}(p)p-\frac12\chi_{-4}(p)p^2q_p(3)$.
+\end{proof}
+All steps (the WZ identity, $P_{m-1}=\sum_kG(m,k)$, the formula for $e_jG(j,k)$, the reduced double sum, the exact value of $R(n)$, the generating function and its expansion) are checked exactly, and the theorem prime by prime for $5\le p<300$, in \repofile{scripts/leg32_576_wz_proof.py} (\repofile{data/anomalous/outside/leg32_576_wz_proof.txt}).
 
 \begin{remark}[the other Legendre-type series: WZ, $q$-analogues, Coleman integration]\label{rem:legroutes}
-(1) The proof of Theorem~\ref{thm:leg192} needs a WZ pair whose kernel terminates in $k$ (a factor $1/(n-k)!$), so that the partial sums of the good-side series become finite sums whose certificate cancels the inverse binomial. For the other five series whose good side has a known WZ evaluation (Leg32 at $\frac1{576}$, $-\frac1{4032}$; Leg54 at $-\frac1{108}$, $\frac1{300}$, $-\frac1{1350}$) we did not find such a pair: Guillera's pairs \cite{GuilleraWZ} shift a parameter and give infinite sums in $k$, and a solver search over kernels $(\frac12)_n(a)_{n+sk}(b)_{n+tk}/((1)_n(1)_{n+uk}(1)_{n+vk})$ with $k$-only Pochhammer factors and certificates of degree $\le2$ found none (\repofile{notes/survey/leg_goodside_literature.md}). The six Leg54 series at $108w_0=-\frac1{16},\frac4{125},-\frac1{80},-\frac1{1024},-\frac1{3024},-\frac1{250000}$ have no known WZ evaluation.
+(1) The proof of Theorem~\ref{thm:leg192} needs a WZ pair whose kernel terminates in $k$ (a factor $1/(n-k)!$), so that the partial sums of the good-side series become finite sums whose certificate cancels the inverse binomial. For the other five series whose good side has a known WZ evaluation (Leg32 at $\frac1{576}$, $-\frac1{4032}$; Leg54 at $-\frac1{108}$, $\frac1{300}$, $-\frac1{1350}$) a first search found no such pair: Guillera's pairs \cite{GuilleraWZ} shift a parameter and give infinite sums in $k$, and a solver search over kernels $(\frac12)_n(a)_{n+sk}(b)_{n+tk}/((1)_n(1)_{n+uk}(1)_{n+vk})$ with $k$-only Pochhammer factors and certificates of degree $\le2$ found none (\repofile{notes/survey/leg_goodside_literature.md}). Allowing squared factors and a factor $x^k$ gives one for Leg32 at $\frac1{576}$, the kernel $(-\frac18)^n(-2)^k(\frac12)_{n+k}(\frac12)_{n-k}^2/(n!^2(n-k)!)$ of Theorem~\ref{thm:leg576}. The six Leg54 series at $108w_0=-\frac1{16},\frac4{125},-\frac1{80},-\frac1{1024},-\frac1{3024},-\frac1{250000}$ have no known WZ evaluation.
 (2) Guo and Zudilin have a $q$-analogue of the WZ pair used in Theorem~\ref{thm:leg192}, so that theorem should have a $q$-version; this gives nothing for the other ten series, whose good sides have no known $q$-WZ pair.
 (3) For Leg32 and Leg54, $x=-w/(1-\lambda w)$ has its only pole at $w=1/\lambda$, which is a CM point (Legendre parameter $\frac12$, $j=1728$, resp.\ cubic parameter $\frac12$, $j=54000$). So $g=2x\,h$ is a meromorphic weight-four form with a pole at a CM point, as for the five families of Section~\ref{sec:families}, where the identification of the Coleman primitive with $\log_pW$ is proved for $30$ series. That argument is carried over to Leg32 and Leg54 below (Theorem~\ref{thm:legchain}): it computes every local term, the one at the level prime included (Proposition~\ref{prop:Blegl0}), which proves Conjecture~\ref{conj:A} at the ordinary primes for the five series with rational $W_z$, and Corollary~\ref{cor:legremain} states what remains for the other seven. Theorem~\ref{thm:leg192} is a test case, with $W=2+\sqrt3$.
 \end{remark}

@@ -1,0 +1,5 @@
+(1) WZ identity, F(n,0)=a_n, P_{m-1} = sum_k G(m,k): True
+(2) e_j G(j,k) formula: True
+(3a) R(n) = 8^(1-n)(3^(2n+1)-3)/(4(2n+1)): True
+(3b),(5) Sigma_p == reduced sum == R(n) == 6(2/p)q_p(3) mod p, 5<=p<300; failures: []
+(4) generating function and Psi series: True
