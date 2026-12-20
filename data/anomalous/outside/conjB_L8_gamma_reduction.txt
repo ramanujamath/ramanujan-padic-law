@@ -1,0 +1,20 @@
+(1) lem:L8Euler, four sums, primes 5 <= p < 1000: 166/166
+(2) prop:L8ep2, e_p == -chi p - p^3 E_(p-3) mod p^4: 166/166
+(3) s_(p-1)/p == -chi E_(p-3)/4 mod p: 166/166
+(4) p=5: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=7: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=11: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=13: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=17: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=19: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=23: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=29: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=31: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=37: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=41: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=43: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=47: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=53: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=59: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) p=61: U(hx^p)==xh mod p^2 True; U(hx^(p+1))==3chi p x^2h mod p^2 True; X==48chiE x^2h mod p True
+(4) all three, primes 5 <= p <= 61, 60 coefficients: 16/16

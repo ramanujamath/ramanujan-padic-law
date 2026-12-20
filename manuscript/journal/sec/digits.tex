@@ -3777,8 +3777,65 @@ which gives exactly the five fitted values $-\frac14,\frac{19}4,\frac74,\frac{25
 In Proposition~\ref{prop:L8wron2}, the first term is $2\chi z\kappa(\theta^{-2}h^\flat)(\tau_z)\equiv-8\chi zc_zE_{p-3}$. For the second, Observation~\ref{obs:L8Gamma} gives $\theta^{-2}\Gamma^\flat\equiv\frac{E_{p-3}}4\,\theta_q\bigl((1/F)^\flat\bigr)\equiv\frac{E_{p-3}}4\,\theta_q(1/F)\pmod p$, and $\theta_q(1/F)=-\sqrt P\,\theta F/F$, so $\kappa\,\theta_q(1/F)(\tau_z)=-2cBz\vartheta_z=2cAz$ by (E2$_z$); the second term is $-\chi\frac{E_{p-3}}4\,2cAz=-16\chi AzE_{p-3}$. Since $4c=128$, $\frac{8zc_z+16Az}{4cz}=\frac{c_z+2A}{16}$.
 \end{proof}
 
-So, at ordinary primes, the second digit of the $T_1$ law consists of three pieces: the factor $1-\frac1p$ of Proposition~\ref{prop:fident} (the squares of Fermat quotients), the Katz--Eisenstein value of $h$ at $\tau_z$ (the term $c_z/16$), and a universal term $\frac{2A}{16}\chi_{-4}(p)pE_{p-3}$ coming from the $U$-part of $\Theta$ through Observation~\ref{obs:L8Gamma}. What is not proved: (E2$_z$), which is the $p$-adic counterpart, through Katz's theorem that the $p$-adic $E_2$ at the canonical lift of an ordinary CM curve takes the value of $E_2^*$ \cite{Katz76}, of the classical derivation of the series $\sum(A+Bn)v_nz^n\in\pi^{-1}\overline\Q$ from $E_2^*$ (we have not written out the normalizations; it holds modulo $p^2$ at all ordinary pairs $p\le31$); the Katz--Eisenstein congruence of Remark~\ref{rem:eiscmethod}(4); and Observation~\ref{obs:L8Gamma}, a single $z$-independent congruence per prime, which needs $e_p$ to one more digit than Lemma~\ref{lem:L8ep} and the $U$-operator on $h\,x^p$ modulo $p^2$. Supersingular primes, where the law also holds numerically, are not covered by this route. Checked in \repofile{scripts/conjB_L8_companion/wronskian2.py} (\repofile{data/anomalous/outside/conjB_L8_wronskian2.txt}): Lemma~\ref{lem:L8ep} for $5\le p<1200$, Observation~\ref{obs:L8Gamma} for $5\le p\le61$, and (E2$_z$), the two terms of Proposition~\ref{prop:L8wron2} (the second also computed directly from $\Gamma$ at $p\le19$), the Katz--Eisenstein congruence and $\kappa_z=\frac{c_z+2A}{16}$ at all ordinary pairs $11\le p\le31$.
+So, at ordinary primes, the second digit of the $T_1$ law consists of three pieces: the factor $1-\frac1p$ of Proposition~\ref{prop:fident} (the squares of Fermat quotients), the Katz--Eisenstein value of $h$ at $\tau_z$ (the term $c_z/16$), and a universal term $\frac{2A}{16}\chi_{-4}(p)pE_{p-3}$ coming from the $U$-part of $\Theta$ through Observation~\ref{obs:L8Gamma}. What is not proved: (E2$_z$), which is the $p$-adic counterpart, through Katz's theorem that the $p$-adic $E_2$ at the canonical lift of an ordinary CM curve takes the value of $E_2^*$ \cite{Katz76}, of the classical derivation of the series $\sum(A+Bn)v_nz^n\in\pi^{-1}\overline\Q$ from $E_2^*$ (we have not written out the normalizations; it holds modulo $p^2$ at all ordinary pairs $p\le31$); the Katz--Eisenstein congruence of Remark~\ref{rem:eiscmethod}(4); and Observation~\ref{obs:L8Gamma}, a single $z$-independent congruence per prime, which Propositions~\ref{prop:L8ep2}--\ref{prop:L8Gred} below prove in degree $p$ and reduce, in the other degrees, to a scalar congruence for $s_{p-1}$ and a congruence for $U(h\,x^p)$ modulo $p^3$ (Remark~\ref{rem:L8sigma}). Supersingular primes, where the law also holds numerically, are not covered by this route. Checked in \repofile{scripts/conjB_L8_companion/wronskian2.py} (\repofile{data/anomalous/outside/conjB_L8_wronskian2.txt}): Lemma~\ref{lem:L8ep} for $5\le p<1200$, Observation~\ref{obs:L8Gamma} for $5\le p\le61$, and (E2$_z$), the two terms of Proposition~\ref{prop:L8wron2} (the second also computed directly from $\Gamma$ at $p\le19$), the Katz--Eisenstein congruence and $\kappa_z=\frac{c_z+2A}{16}$ at all ordinary pairs $11\le p\le31$.
 
+
+\medskip
+\noindent\emph{Observation~\ref{obs:L8Gamma} in degree $p$, and the rest reduced.} The closed form of Proposition~\ref{prop:L8second} gives $e_p$ two digits beyond Lemma~\ref{lem:L8ep}, which is the degree-$p$ part of Observation~\ref{obs:L8Gamma}; the rest of it reduces to one scalar congruence for $s_{p-1}$ and one congruence for $h$ and $x$ alone. In what follows $r=\frac{p-1}2$ and $\chi=\chi_{-4}(p)$, so $(-1)^r=\chi$.
+
+\begin{lemma}[four Euler-number sums]\label{lem:L8Euler}
+Let $p\ge5$ and let $E_k=\sum_{m<k}(-1)^m(2m+1)^{-2}$ be the partial sums of Proposition~\ref{prop:L8second}. Then, modulo $p$,
+\[
+\sum_{k=1}^{\lfloor p/4\rfloor}\frac1{k^2}\equiv4\chi E_{p-3},\qquad\sum_{i=1}^{r}\frac{(-1)^i}{i^2}\equiv2\chi E_{p-3},\qquad E_r\equiv\frac{E_{p-3}}2,\qquad E_p-\frac{\chi}{p^2}\equiv E_{p-3}.
+\]
+\end{lemma}
+\begin{proof}
+The Bernoulli polynomial $B_{p-2}(t)=\sum_{j\le p-2}\binom{p-2}jB_jt^{p-2-j}$ has $p$-integral coefficients, and $B_{p-2}=0$. By Fermat, $\sum_{k=1}^Mk^{-2}\equiv\sum_{k=1}^Mk^{p-3}=\bigl(B_{p-2}(M+1)-B_{p-2}\bigr)/(p-2)\equiv-\frac12B_{p-2}(t)$ for any $p$-integral $t\equiv M+1\pmod p$. For $M=r$ take $t=\frac12$: $B_{p-2}(\frac12)=0$, so $\sum_{k\le r}k^{-2}\equiv0$. For $M=\lfloor p/4\rfloor$ take $t=\frac34$ if $p\equiv1$ and $t=\frac14$ if $p\equiv3\pmod4$. By $B_n(1-t)=-B_n(t)$ and the classical $B_n(\frac14)=-n4^{-n}E_{n-1}$ for odd $n$, $B_{p-2}(\frac14)\equiv8E_{p-3}$, which gives the first congruence. For the second, $\sum_{i\le r}(-1)^ii^{-2}=\frac12\sum_{k\le\lfloor p/4\rfloor}k^{-2}-\sum_{i\le r}i^{-2}$. For the third, $j=p-i$ maps the even $i<p$ to the odd $j<p$, with $\chi_{-4}(p-i)=\chi\,(-1)^{i/2}$; so $E_r=\sum_{j<p\text{ odd}}\chi_{-4}(j)j^{-2}\equiv\frac\chi4\sum_{l\le r}(-1)^ll^{-2}\equiv\frac{E_{p-3}}2$. For the fourth, the term $m=r$ of $E_p$ is $\chi/p^2$, and the terms $m=r+l$, $1\le l\le r$, are $\chi(-1)^l(p+2l)^{-2}\equiv\frac\chi4(-1)^ll^{-2}$; so $E_p-\chi/p^2\equiv\frac{E_{p-3}}2+\frac\chi4\cdot2\chi E_{p-3}$.
+\end{proof}
+
+\begin{proposition}[the top coefficient two digits further]\label{prop:L8ep2}
+For L8 and every prime $p\ge5$, the $p$-th companion term $s_p=-e_p/p^3$ satisfies
+\[
+p^2s_p\equiv\chi_{-4}(p)+p^2E_{p-3}\pmod{p^3},\qquad\text{equivalently}\qquad e_p\equiv-\chi_{-4}(p)\,p-p^3E_{p-3}\pmod{p^4}.
+\]
+In particular $e_p\equiv-\chi_{-4}(p)\,p\pmod{p^3}$, which sharpens Lemma~\ref{lem:L8ep}.
+\end{proposition}
+\begin{proof}
+The coefficient of $x^p$ in $\mathcal Ds_p$ is $-P(p)s_{p-1}+Q(p)s_{p-2}=-p^3s_p$, so $e_p=-p^3s_p$. By Proposition~\ref{prop:L8second} at $n=p$, $4s_p=\sum_{k=0}^pt(p,k)g_k$ with $g_k=E_k+F_k\delta_k$, $\delta_k=H_k-H_{p-k}+O_{p-k}-O_k$; the term $k=0$ is $0$. Let $0<k<p$. Then $p\,\|\binom pk$, $\binom{2p}p\equiv2\pmod{p^3}$, and exactly one of $\binom{2k}k$, $\binom{2p-2k}{p-k}$ is divisible by $p$, exactly once ($k>r$, resp.\ $k\le r$); so $p^2\,\|\,t(p,k)$. If $k\le r$, only $O_{p-k}$ has a pole (the term $1/p$). If $k>r$, then $E_k$, $F_k$, $O_k$ have the poles $\chi/p^2$, $\chi/p$, $1/p$ and $O_{p-k}$ is $p$-integral, so $\delta_k=-1/p+(\text{integral})$ and the $p^{-2}$-parts of $E_k$ and $F_k\delta_k$ cancel. In both cases $pg_k$ is $p$-integral and $t(p,k)g_k\equiv0\pmod p$. For $k=p$: $t(p,p)=\binom{2p}p^2\equiv4\pmod{p^3}$ and $\delta_p=H_{p-1}-(O_p-\frac1p)$. Here $H_{p-1}\equiv0\pmod{p^2}$, and pairing $j$ with $2p-j$ gives $O_p-\frac1p=\sum_{j<p\text{ odd}}\frac{2p}{j(2p-j)}\equiv-2p\sum_{j<p\text{ odd}}j^{-2}\equiv0\pmod{p^2}$, since $\sum_{j<p\text{ odd}}j^{-2}=\sum_{i<p}i^{-2}-\frac14\sum_{i\le r}i^{-2}\equiv0$ (proof of Lemma~\ref{lem:L8Euler}). As $F_p=\chi/p+(\text{integral})$, $F_p\delta_p\equiv0\pmod p$. Hence $4s_p\equiv t(p,p)E_p\equiv4\chi/p^2+4\bigl(E_p-\chi/p^2\bigr)\equiv4\chi/p^2+4E_{p-3}\pmod p$ by Lemma~\ref{lem:L8Euler}. Multiply by $p^2/4$.
+\end{proof}
+
+\begin{proposition}[$U$ on $h\,x^p$ and $h\,x^{p+1}$]\label{prop:L8Ux}
+For L8 and every prime $p\ge5$, as $q$-series,
+\[
+U(h\,x^p)\equiv x\,h\pmod{p^2},\qquad U(h\,x^{p+1})\equiv3\chi_{-4}(p)\,p\,x^2h\pmod{p^2}.
+\]
+\end{proposition}
+\begin{proof}
+Let $H$ be the truncation of $F$ below degree $p$. Since $\mathcal DF=0$, $\mathcal DH=d_px^p+d_{p+1}x^{p+1}$ with $d_p=-p^3v_p$ and $d_{p+1}=Q(p+1)v_{p-1}$, and Bol's identity gives $h\,\mathcal DH=\theta_q^3(H/F)$. Apply $U$, using $U\theta_q=p\,\theta_qU$: $-p^3v_pU(hx^p)+d_{p+1}U(hx^{p+1})=p^3\theta_q^3U(H/F)$. Here $Q(p+1)=128p(4p^2-1)$ and $v_{p-1}\equiv-\chi p\pmod{p^2}$ (Lemma~\ref{lem:up1L8}), so $d_{p+1}\equiv128\chi p^2\pmod{p^3}$. Hence $U(hx^{p+1})\equiv0\pmod p$ and $U(hx^{p+1})/p\equiv\frac\chi{128}\bigl(\theta_q^3U(H/F)+v_pU(hx^p)\bigr)\pmod p$. By the Lucas congruences (proof of Theorem~\ref{thm:wronskian}, input (iii)) $F\equiv H\cdot F(x^p)\equiv H\cdot VF\pmod p$, so $U(H/F)\equiv U(1/VF)=1/F$, and $v_p\equiv v_1=8$; also $U(hx^p)\equiv U(h\cdot Vx)=x\,Uh\equiv xh$. So $U(hx^{p+1})/p\equiv\frac\chi{128}\bigl(\theta_q^3(1/F)+8xh\bigr)=\frac\chi{128}\,h\bigl(\mathcal D(1)+8x\bigr)=3\chi x^2h$. For the first congruence, $\Gamma$ is $p$-integral (Lemma~\ref{lem:L8ep}): $\chi pg+2e_pU(hx^p)+2e_{p+1}U(hx^{p+1})\equiv0\pmod{p^3}$. The last term is $\equiv0\pmod{p^3}$, since $e_{p+1}=Q(p+1)s_{p-1}\equiv0\pmod{p^2}$, and $e_p\equiv-\chi p\pmod{p^3}$ by Proposition~\ref{prop:L8ep2}. So $\chi p\bigl(g-2U(hx^p)\bigr)\equiv0\pmod{p^3}$, and $g=2xh$.
+\end{proof}
+
+\begin{proposition}[Observation~\ref{obs:L8Gamma} reduced to $h$ and $x$]\label{prop:L8Gred}
+For L8 and every prime $p\ge5$ put $X=\bigl(U(hx^p)-xh\bigr)/p^2$, which is $p$-integral by Proposition~\ref{prop:L8Ux}, and $\sigma=s_{p-1}/p$. Then
+\[
+\Gamma\equiv-2\chi X-2E_{p-3}\,xh-768\chi\sigma\,x^2h\pmod p .
+\]
+So Observation~\ref{obs:L8Gamma} at $p$ is equivalent to $X\equiv-384\bigl(\sigma+\frac\chi8E_{p-3}\bigr)x^2h\pmod p$.
+\end{proposition}
+\begin{proof}
+By Proposition~\ref{prop:L8ep2}, $2e_pU(hx^p)=2(-\chi p-p^3E_{p-3})(xh+p^2X)\equiv-\chi pg-p^3(2\chi X+2E_{p-3}xh)\pmod{p^4}$. Next $e_{p+1}=128p(4p^2-1)\,p\sigma\equiv-128p^2\sigma\pmod{p^3}$, and by Proposition~\ref{prop:L8Ux} $2e_{p+1}U(hx^{p+1})\equiv-768\chi p^3\sigma x^2h\pmod{p^4}$. Add $\chi pg$ and divide by $p^3$. The right side of Observation~\ref{obs:L8Gamma} is $\frac{E_{p-3}}4h(384x^2-8x)=96E_{p-3}x^2h-2E_{p-3}xh$.
+\end{proof}
+
+\begin{remark}[what is left of Observation~\ref{obs:L8Gamma}]\label{rem:L8sigma}
+(1) Numerically $\sigma\equiv-\frac\chi4E_{p-3}\pmod p$ (all $166$ primes $5\le p<1000$). With it, Observation~\ref{obs:L8Gamma} is equivalent to
+\[
+U(h\,x^p)\equiv x\,h+48\chi_{-4}(p)\,p^2E_{p-3}\,x^2h\pmod{p^3},
+\]
+equivalently $U(hw)\equiv48\chi_{-4}(p)\,p\,E_{p-3}\,x^2h\pmod{p^2}$ with $w=(x^p-Vx)/p$; this holds for $5\le p\le61$ (first $60$ coefficients). It involves neither the companion nor the series: it is a congruence for the weight-$4$ form $h$ and the Hauptmodul $x$ alone, one digit beyond Proposition~\ref{prop:L8Ux}. We have not proved it. (2) For $\sigma$, Proposition~\ref{prop:L8second} at $n=p-1$ gives an explicit form. There $\binom{2p-2}{p-1}\equiv-p\pmod{p^2}$; the term $k=r$ has $\delta_r=0$ and $t(p-1,r)\equiv-\chi p\pmod{p^2}$, so it contributes $-\chi pE_r\equiv-\frac\chi2pE_{p-3}$ by Lemma~\ref{lem:L8Euler}; for $k\ne r$, $t(p-1,k)/p^2\equiv(-1)^k/(2k+1)$ ($k<r$), resp.\ $(-1)^j/(2j+1)$ with $j=p-1-k$ ($k>r$), against the residues of $g_k$. This gives $4\sigma\equiv-\frac\chi2E_{p-3}+I$ with $a_j=(-1)^j/(2j+1)$ and
+\[
+I=-\tfrac12F_r^2-\chi O_rF_r+\chi\sum_{j<r}a_jO_j-\tfrac\chi2\sum_{j<r}a_jH_{\lfloor(r-1-j)/2\rfloor},\qquad F_r\equiv\tfrac\chi2q_p(2),\quad O_r\equiv q_p(2).
+\]
+So $\sigma\equiv-\frac\chi4E_{p-3}$ is the congruence $I\equiv-\frac\chi2E_{p-3}$ for finite double sums of weight $2$ and level $4$ (checked for $7\le p<200$); we have not proved it. (3) Checked in \repofile{scripts/conjB_L8_companion/gamma_reduction.py} (\repofile{data/anomalous/outside/conjB_L8_gamma_reduction.txt}): Lemma~\ref{lem:L8Euler}, Proposition~\ref{prop:L8ep2} and $\sigma$ for $5\le p<1000$; Proposition~\ref{prop:L8Ux} and the congruence of (1) for $5\le p\le61$.
+\end{remark}
 
 \begin{remark}[routes for the companion block]\label{rem:companion}
 (1) By the Casoratian, $s_k=v_k\sum_{j=1}^kW_j/(v_jv_{j-1})$ with $W_1=1$ and $W_j/W_{j-1}=4c(j-1)(2j-3)(2j-1)/j^3$ (for L8, $128(j-1)(2j-3)(2j-1)/j^3$, Remark~\ref{rem:p3L8}(7)). So $T_1=\sum_{j<p}\frac{W_j}{v_jv_{j-1}}\sum_{k=j}^{p-1}(A+Bk)v_kz^k$ is a sum of tails of the truncated series weighted by $W_j/(v_jv_{j-1})$, and $T'_1$ has the same shape with the derivative of the Casoratian recurrence. A proof of the laws of Observation~\ref{obs:companion} along \cite{MT11} would need the tails $\sum_{k\ge j}(A+Bk)v_kz^k$ modulo $p^2$ as functions of $j$; for L8 the hypergeometric pull-back of Remark~\ref{rem:p3L8}(1) writes $v_k$ as a single binomial sum, but the weights $1/(v_jv_{j-1})$ are not binomial, and we have not found such a formula.
