@@ -1,0 +1,4 @@
+# Round 7, four-large-series thread (2026-12-20): checks for thm:legalpha. python3 scripts/round7_legalpha.py 150
+identities (a)-(d) and sum (-1)^k C(n,k) H_k = -1/n, n <= 60: True
+Leg32 groups k=0,p / 1..m / m+1..p-1, assembly, alpha law: ['33/33', '33/33', '33/33', '33/33', '33/33']
+Leg54 groups k=0,p / 1..m / m+1..p-1, assembly, alpha law: ['33/33', '33/33', '33/33', '33/33', '33/33']
