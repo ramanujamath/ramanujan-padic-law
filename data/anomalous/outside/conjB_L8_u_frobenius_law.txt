@@ -1,0 +1,12 @@
+(1) x == T/(1+4T)^2: True ; h == Eisenstein combination: True ; x h in M_4(Gamma_0(8)): False
+p=5: (2) True  (3) True
+p=7: (2) True  (3) True
+p=11: (2) True  (3) True
+p=13: (2) True  (3) True
+p=17: (2) True  (3) True
+p=19: (2) True  (3) True
+p=23: (2) True  (3) True
+p=29: (2) True  (3) True
+p=31: (2) True  (3) True
+(2) law for 0<=j<=5, primes 5<=p<=31, 40 coefficients: 9/9;  (3) U(h w^2) == 64 chi E x^3 h: 9/9
+(4) a(pn,pm) == a(n,m) mod p^2, p in (5,7,11), pn < 90: 304/304

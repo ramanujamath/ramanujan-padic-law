@@ -3871,8 +3871,35 @@ Q_1=\sum_{0<a<b\le r}\frac{(-1)^a}{ab},\qquad Q_2=\sum_{a\le r}\frac{(-1)^aH_{\l
 \cite[Thm.~4.2 and \S4]{MT11}. Substituting (an exact computation in $\Q(i)[\chi]/(\chi^2-1)$) gives $Q_1\equiv\frac32q^2-\chi E_{p-3}$ and $Q_2\equiv q^2-\chi E_{p-3}$. Hence $I\equiv-\frac18q^2-\frac12q^2+\frac14(Q_1+Q_2)=-\frac\chi2E_{p-3}$ and $4\sigma\equiv-\chi E_{p-3}$. The last statement then follows from Proposition~\ref{prop:L8Gred}, since $-384(\sigma+\frac\chi8E_{p-3})=48\chi E_{p-3}$.
 \end{proof}
 
+\begin{corollary}[a Lucas congruence for $U$ on $h$ times a function of $x^p$]\label{cor:L8Lucas}
+For L8, every prime $p\ge5$ and every power series $G\in\Z_{(p)}[[x]]$, as $q$-series,
+\[
+U\bigl(h\,G(x^p)\bigr)\equiv G(x)\,h\pmod{p^2}.
+\]
+Equivalently, with $a(n,m)=[x^m]\,F\cdot(x/q)^n$, $a(pn,pm)\equiv a(n,m)\pmod{p^2}$ for all $0\le m\le n$.
+\end{corollary}
+\begin{proof}
+Put $w=(x^p-Vx)/p$, which is $p$-integral since $x\in\Z[[q]]$. Since $G^{(k)}(Vx)=V(G^{(k)})$ and $U(V(a)\,b)=a\,U(b)$,
+\[
+U\bigl(hG(x^p)\bigr)=U\bigl(hG(Vx+pw)\bigr)=\sum_{k\ge0}\frac{p^k}{k!}\,G^{(k)}(x)\,U(hw^k),
+\]
+and $v_p(p^k/k!)\ge2$ for $k\ge2$. Here $Uh\equiv h\pmod{p^3}$, and $pU(hw)=U(hx^p)-x\,Uh\equiv0\pmod{p^2}$ by Proposition~\ref{prop:L8Ux}. For the second form, $h\,dq/q=F\,dx/x$ (as $h=F\theta_qx/x$), so $[q^N](hx^j)=\operatorname{Res}_x Fx^{j-1}q^{-N}dx=a(N,N-j)$; take $G=x^j$, $N=pn$ and $N=n$.
+\end{proof}
+
+\begin{observation}[the $U$-law modulo $p^3$]\label{obs:L8Ulaw}
+For L8, all primes $5\le p\le31$ and $G=x^j$, $0\le j\le5$ (first $40$ coefficients),
+\[
+U\bigl(h\,G(x^p)\bigr)\equiv h\Bigl(G+16\chi_{-4}(p)\,p^2E_{p-3}\;x(2\theta_x+1)\theta_xG\Bigr)\pmod{p^3},
+\]
+that is, $U(hx^{pj})\equiv x^jh+16j(2j+1)\chi_{-4}(p)p^2E_{p-3}x^{j+1}h$. By the expansion in the proof of Corollary~\ref{cor:L8Lucas} (now with the terms $k\le2$), this law for all polynomials $G$ is equivalent to the two congruences
+\[
+U(hw)\equiv48\chi_{-4}(p)\,p\,E_{p-3}\,x^2h\pmod{p^2},\qquad U(hw^2)\equiv64\chi_{-4}(p)\,E_{p-3}\,x^3h\pmod p
+\]
+(take $G=x$ and $G=x^2$; conversely $x(2\theta_x+1)\theta_xx^j=j(2j+1)x^{j+1}$ and $48j+32j(j-1)=16j(2j+1)$). The first is Observation~\ref{obs:L8Gamma} (Proposition~\ref{prop:L8sigma}); the second also holds for $5\le p\le31$. So Observation~\ref{obs:L8Gamma} is the case $G=x$ of a law for the twisted operator $G\mapsto U(h\,G(x^p))/h$, whose correction term is the operator $16\chi_{-4}(p)p^2E_{p-3}\,x(2\theta_x+1)\theta_x$.
+\end{observation}
+
 \begin{remark}[what is left of Observation~\ref{obs:L8Gamma}]\label{rem:L8sigma}
-(1) So Observation~\ref{obs:L8Gamma} is now one congruence, $U(hx^p)\equiv xh+48\chi_{-4}(p)p^2E_{p-3}x^2h\pmod{p^3}$, equivalently $U(hw)\equiv48\chi_{-4}(p)\,p\,E_{p-3}\,x^2h\pmod{p^2}$ with $w=(x^p-Vx)/p$. It holds for $5\le p\le61$ (first $60$ coefficients). It involves neither the companion nor the series: it is a congruence for the weight-$4$ form $h$ and the Hauptmodul $x$ alone, one digit beyond Proposition~\ref{prop:L8Ux}. As a power series in $x$, $U(hx^p)/h=x+c_2x^2+\sum_{k\ge3}c_kx^k$ with $c_2\equiv48\chi_{-4}(p)p^2E_{p-3}\pmod{p^3}$ and $p^3\mid c_k$ for $3\le k<40$ ($p\le13$), but it is not a polynomial. We have not proved it. Since $U\equiv T_p\pmod{p^3}$ in weight $4$, it is a statement about $T_p(hx^p)$, and the term $E_{p-3}$ suggests that a proof needs the Eisenstein congruences of Remark~\ref{rem:eiscmethod}(4). (2) Checked in \repofile{scripts/conjB_L8_companion/gamma_reduction.py} (\repofile{data/anomalous/outside/conjB_L8_gamma_reduction.txt}): Lemma~\ref{lem:L8Euler}, Proposition~\ref{prop:L8ep2} and $\sigma$ for $5\le p<1000$, Proposition~\ref{prop:L8Ux} and the congruence of (1) for $5\le p\le61$; and in \repofile{scripts/conjB_L8_companion/sigma_proof.py} (\repofile{data/anomalous/outside/conjB_L8_sigma_proof.txt}): the substitution of Step 3 symbolically, and each step of the proof of Proposition~\ref{prop:L8sigma} for $5\le p<500$.
+(1) So Observation~\ref{obs:L8Gamma} is now one congruence, $U(hx^p)\equiv xh+48\chi_{-4}(p)p^2E_{p-3}x^2h\pmod{p^3}$, equivalently $U(hw)\equiv48\chi_{-4}(p)\,p\,E_{p-3}\,x^2h\pmod{p^2}$ with $w=(x^p-Vx)/p$. It holds for $5\le p\le61$ (first $60$ coefficients). It involves neither the companion nor the series: it is a congruence for the weight-$4$ form $h$ and the Hauptmodul $x$ alone, one digit beyond Proposition~\ref{prop:L8Ux}. As a power series in $x$, $U(hx^p)/h=x+c_2x^2+\sum_{k\ge3}c_kx^k$ with $c_2\equiv48\chi_{-4}(p)p^2E_{p-3}\pmod{p^3}$ and $p^3\mid c_k$ for $3\le k<40$ ($p\le13$), but it is not a polynomial. We have not proved it. It is the case $G=x$ of Observation~\ref{obs:L8Ulaw}, whose second congruence is open as well. A Sturm-bound argument does not apply directly: $x=T/(1+4T)^2$ with $T=\eta(\tau)^8\eta(8\tau)^8/(\eta(2\tau)^8\eta(4\tau)^8)$, the Hauptmodul of $\Gamma_0(8)$, and $h=-\frac1{30}E_4(\tau)+\frac{11}{30}E_4(2\tau)-\frac{22}{15}E_4(4\tau)+\frac{32}{15}E_4(8\tau)\in M_4(\Gamma_0(8))$, but $x$ has a double pole at the interior point $T=-\frac14$ (Observation~\ref{obs:poles}), so $hx^p$ has a pole of order $2p$ there, $xh\notin M_4(\Gamma_0(8))$, and $U(hx^p)\equiv T_p(hx^p)\pmod{p^3}$ does not lie in a finite-dimensional space of forms. Since $U\equiv T_p\pmod{p^3}$ in weight $4$, it is a statement about $T_p(hx^p)$, and the term $E_{p-3}$ suggests that a proof needs the Eisenstein congruences of Remark~\ref{rem:eiscmethod}(4). (2) Checked in \repofile{scripts/conjB_L8_companion/gamma_reduction.py} (\repofile{data/anomalous/outside/conjB_L8_gamma_reduction.txt}): Lemma~\ref{lem:L8Euler}, Proposition~\ref{prop:L8ep2} and $\sigma$ for $5\le p<1000$, Proposition~\ref{prop:L8Ux} and the congruence of (1) for $5\le p\le61$; and in \repofile{scripts/conjB_L8_companion/sigma_proof.py} (\repofile{data/anomalous/outside/conjB_L8_sigma_proof.txt}): the substitution of Step 3 symbolically, and each step of the proof of Proposition~\ref{prop:L8sigma} for $5\le p<500$; and in \repofile{scripts/conjB_L8_companion/u_frobenius_law.py} (\repofile{data/anomalous/outside/conjB_L8_u_frobenius_law.txt}): the description of $x$ and $h$ in (1), Observation~\ref{obs:L8Ulaw} and its second congruence for $5\le p\le31$, and Corollary~\ref{cor:L8Lucas} in coefficient form for $p=5,7,11$.
 \end{remark}
 
 \begin{remark}[routes for the companion block]\label{rem:companion}
