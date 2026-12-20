@@ -23,4 +23,8 @@
 (10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N=9 (numerical only) ok 
 (10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N=11 (numerical only) ok 
 (10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N=29 (numerical only) ok 
+(11) eta(2t)^4/eta(4t)^8 |_(-2) (1, 1, 0, 1) = itself (Gamma_0(4)) ok 
+(11) eta(2t)^4/eta(4t)^8 |_(-2) (1, 0, 4, 1) = itself (Gamma_0(4)) ok 
+(11) eta(2t)^4/eta(4t)^8 |_(-2) (3, -1, 4, -1) = itself (Gamma_0(4)) ok 
+(11) its orders at the cusps oo, 0, 1/2 are -1, 0, 0 (so q^-1 + O(1), no other poles) ok [-1, 0, 0]
 ALL OK

@@ -8,7 +8,7 @@ Checks: (1) F(z(tau)) = A(tau); (2) A^2 = eta^16/eta_2^8 + 64 eta_2^16/eta^8; (3
 (4) g|_4 iota = g, iota(tau) = (2tau-3)/(2tau-2); (5) eta^8/eta_2^4 (w) = +A(w)/sqrt2, t(w) = -1;
 (6) eta(tau)^4 eta(2tau)^4 has character chi_A on Gamma_0(2) (trivial on Gamma_A); (7) symbolic: R_2R_0 Q_1 kernel,
 R_2R_0 Im[Psi'+iPsi/y] = 2i Psi''', Delta Im[...] = -2 Im[...]; (8) L = R and the W_2-antisymmetry at sample points;
-(9) the N=3 normalization b zA/(c Dz) = sqrt6 (u(tau_0) = (3-2sqrt2)^2); (10) the same normalization sqrt(2N) at N = 5, 9, 11, 29.
+(9) the N=3 normalization b zA/(c Dz) = sqrt6 (u(tau_0) = (3-2sqrt2)^2); (10) the same normalization sqrt(2N) at N = 5, 9, 11, 29; (11) the weakly holomorphic input f = eta(2tau)^4/eta(4tau)^8 = q^-1 + O(1) in M^!_{-2}(Gamma_0(4)) for cor:L8archalg.
 Run: python3 scripts/conjB_L8_archimedean_green_proof.py   (needs mpmath, numpy, sympy; a few minutes)."""
 import math
 import numpy as np
@@ -96,4 +96,13 @@ for N, a, b, zz in [(5, 1, 10, mpf(1)/81), (9, 3, 40, mpf(1)/49**2), (11, 19, 28
     c = pi*sum((a+b*n)*An(n)*zz**n for n in range(60))
     tN = I*sqrt(mpf(N)/2); DzN = diff(z, tN)/(2*pi*I)
     chk(f'(10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N={N} (numerical only)', abs(z(tN)-zz) < small and abs(b*z(tN)*A(tN)/(c*DzN)-sqrt(2*N)) < mpf(10)**-15)
+f4 = lambda t: eta(2*t)**4/eta(4*t)**8
+t = mpc(0.17, 0.43)
+for (a, b, c, d) in [(1, 1, 0, 1), (1, 0, 4, 1), (3, -1, 4, -1)]:
+    chk(f'(11) eta(2t)^4/eta(4t)^8 |_(-2) {(a,b,c,d)} = itself (Gamma_0(4))', abs(f4((a*t+b)/(c*t+d))*(c*t+d)**2/f4(t)-1) < small)
+def etaorder(N, r, dd):
+    from math import gcd
+    return mpf(N)/24*sum(gcd(dd, dl)**2*rd/mpf(gcd(dd, N//dd)*dd*dl) for dl, rd in r.items())
+ords = [etaorder(4, {2: 4, 4: -8}, dd) for dd in (4, 1, 2)]
+chk('(11) its orders at the cusps oo, 0, 1/2 are -1, 0, 0 (so q^-1 + O(1), no other poles)', ords == [-1, 0, 0], str([int(o) for o in ords]))
 print('ALL OK' if ok else 'SOME CHECK FAILED')
