@@ -16,3 +16,8 @@ kmaxnz = number of k-only Pochhammer factors (bases 1/2,1/3,2/3,1,1/4,3/4,1/6,5/
 - wz2.c: as wz.c, degree-3 P, plus pairs (b)_{2n+tk}^e (b)_{2n+t'k}^{-e} (b = 1/2, 1).
 - wz3.c: per base exponents in {0,1} (resp. {-1,0}, {-1,-2} for b = 1) of (b)_{n+tk}, t = -1, 1, 2.
 Recovers the pairs of thm:leg192 (32 1 4 1 6 1) and thm:leg576 (32 -1 8 1 6 1) in 0.1 s.
+
+wz_cutoff.c (2026-12-20): wz.c without the termination condition (kernels need not contain 1/(n-k)!), for pairs
+that are cut off modulo p as in lem:leg4032red and lem:leg1836red; kernels with no k-dependence are skipped.
+Run with up to two k-only factors for Leg54 at 108w0 = 1/2 (1+6k), -9/16 (1+5k), 2/27 (2+15k):
+31,967,227 candidates each, no pair (data/anomalous/outside/wz_scan/cutoff_summary.txt).

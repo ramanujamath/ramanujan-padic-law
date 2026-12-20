@@ -1,0 +1,4 @@
+wz_cutoff.c, kmaxnz=2, family 54
+ z=1/2 alpha,beta=1,6: tests 31967227 found 0
+ z=-9/16 alpha,beta=1,5: tests 31967227 found 0
+ z=2/27 alpha,beta=2,15: tests 31967227 found 0
