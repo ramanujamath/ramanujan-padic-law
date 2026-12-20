@@ -83,3 +83,14 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
   Σ f_k/(k8^k) ≡ 3q_p(2) mod p). The F-side log congruence Σ f_r/(r8^r) ≡ (1/p)log_p(8^{p−1}) mod p³ holds for 17 ≤ p < 80
   (checked again) but is unproved. The second solution σ has no simple harmonic-Franel closed form (fit with H_k, H_{n−k}, H_n fails).
 - Recommendation: (17,6,72) stays numerical (proved for p < 200) unless someone proves Franel supercongruences mod p³.
+
+## Round 10 (2026-12-20) — (17,6,72): the Franel-sum route is circular
+
+- P(x) = Σ_{r<p} C(x,r)(−1/8)^r f_r has p-integral coefficients p_k and Σ_{0<r<p} f_r/(r8^r) = −p_1. Since
+  P(jp) = 8^{−jp}u_{jp} − Σ_{p≤r≤jp} C(jp,r)(−1/8)^r f_r exactly, 6p·p_1 ≡ −11 + 18P(p) − 9P(2p) + 2P(3p) mod p⁴
+  (checked p = 17, 19, 23; scripts/conjB_E_interp/f72_log_from_u.py). So the log congruence mod p³ FOLLOWS FROM u_{jp} mod p⁴
+  (j ≤ 3), the v = 0 case of (DL_p) for (17,6,72) itself. The Franel sums are not an independent input.
+- P(x) is not p-adically exponential: p_1 ≡ −L/p mod p³ (L = log_p 8^{p−1}), but p_2, p_3 differ from (L/p)²/2, −(L/p)³/6 mod p.
+- Similarly u_p mod p⁴ ⇔ Σ_{0<r<p} f_r C(p,r)(−8)^{−r} mod p⁴, and the 9-side sum Σ a_k/(k 9^k) plays the same role.
+- Status: (17,6,72) (E) proved for 11 ≤ p < 200 only. A uniform proof needs a genuinely new input (e.g. a modular or
+  Dwork-type argument for u_{mp} mod p⁴ with the Kummer twist of lem:f72twist). Recommend no further rounds on this route.
