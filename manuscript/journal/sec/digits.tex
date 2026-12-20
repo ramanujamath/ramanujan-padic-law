@@ -3631,8 +3631,51 @@ and $R(n)=8^{1-n}\frac{3^{2n+1}-3}{4(2n+1)}$ exactly. For $n=\frac{p-1}2$ this i
 \end{proof}
 All steps (the WZ identity, $P_{m-1}=\sum_kG(m,k)$, the formula for $e_jG(j,k)$, the reduced double sum, the exact value of $R(n)$, the generating function and its expansion) are checked exactly, and the theorem prime by prime for $5\le p<300$, in \repofile{scripts/leg32_576_wz_proof.py} (\repofile{data/anomalous/outside/leg32_576_wz_proof.txt}).
 
+\begin{lemma}[the good-side sum for Leg32 at $-\frac1{4032}$ as a single sum]\label{lem:leg4032red}
+Let $p\ge5$ be prime, $p\ne7$, $n=\frac{p-1}2$, and
+\[
+\Sigma_p=\sum_{k\le n}\frac{(42k+5)\binom{2k}k^3}{4096^k}\sum_{j=1}^k\frac{16^j}{j^2\binom{2j}j^2}
+\]
+(the left side of Remark~\ref{rem:legclassical}(3) for $z=-\frac1{4032}$). Then
+\[
+\Sigma_p\equiv-32\sum_{j=1}^n\frac{u_j}{j\binom{2j}j},\qquad u_j=\sum_{s=0}^{2j-1}\binom{j-\frac12}s^2\pmod p .
+\]
+\end{lemma}
+\begin{proof}
+Write $a_i=\frac{(42i+5)\binom{2i}i^3}{4096^i}$, $P_m=\sum_{i\le m}a_i$, $e_j=\frac{16^j}{j^2\binom{2j}j^2}=\frac{(j-1)!^2}{(\frac12)_j^2}$, $E_k=\sum_{j\le k}e_j$, so that $\Sigma_p=P_nE_n-\sum_{j=1}^ne_jP_{j-1}$, with $(\frac12)_{-m}=(-1)^m/(\frac12)_m$ throughout.
+
+\emph{Step 1 (Guillera's pair).} For integers $n,k\ge0$ let $U(n,k)=(-1)^{n+k}\frac{(\frac12)_{2n-k}(\frac12)_k^2(\frac12)_n^3}{(n+k)!\,(2n)!^2}$, $F=\frac{64n^2}{4n-2k-1}U$ and $G=(20n+2k+3)U$. This is the first WZ pair of \cite{Gui02} (there in binomial form for $k\le2n$, and with $\Gamma$-functions), continued to all $k\ge0$. Then $F(n+1,k)-F(n,k)=G(n,k+1)-G(n,k)$ (divided by $U(n,k)$ a rational identity), $F(0,k)=0$, and $F(n+1,n)+G(n,n)=\frac12a_n$. Summing the WZ identity over $k<n$ and then over $n<m$ gives $\frac12P_{m-1}=\sum_{i<m}G(i,0)+\sum_{k<m}F(m,k)$; summing it over $n<m$ and $k<K$ gives $\sum_{i<m}(G(i,K)-G(i,0))=\sum_{k<K}F(m,k)$. Hence, exactly, for $K\ge m\ge1$,
+\[
+P_{m-1}=2\sum_{i<m}G(i,K)-2\sum_{k=m}^{K-1}F(m,k).
+\]
+(Guillera uses the pair for the $20n+3$ series and gets the $42n+5$ series from the diagonal; here both sums are kept finite.)
+
+\emph{Step 2 (a cut-off modulo $p$).} Take $K=n+1$. For $0\le i\le n$, $U(i,n+1)$ has $(\frac12)_{n+1}^2\equiv0\pmod{p^2}$ in the numerator, and in the denominator $p$ divides $(i+n+1)!$ only for $i=n$ and $(\frac12)_{2i-n-1}$ only for $i=0$ (once each); so $G(i,n+1)\equiv0\pmod p$. Thus $P_n\equiv0$ ($m=n+1$) and $P_{j-1}\equiv-2\sum_{k=j}^nF(j,k)$ for $1\le j\le n$. Since $(2j)!=4^jj!(\frac12)_j$ and $(\frac12)_{2j-k}=(2j-k-\frac12)(\frac12)_{2j-k-1}$,
+\[
+e_jF(j,k)=T(j,k):=\frac{32(-1)^{j+k}(\frac12)_k^2(\frac12)_{2j-k-1}}{16^j(\frac12)_j\,(j+k)!},
+\]
+whose factors are units for $1\le j\le k\le n$. So $\Sigma_p\equiv2\sum_{1\le j\le k\le n}T(j,k)$.
+
+\emph{Step 3 (the inner sum).} With $k=j+i$, $T(j,j+i)=T(j,j)\frac{(j+\frac12)_i^2}{(\frac32-j)_i(2j+1)_i}$. Modulo $p$, $j+\frac12\equiv j-n$ and $\frac32-j\equiv1-n-j$; with $s=n-j-i$, the binomial form of these Pochhammer symbols, $(n+j)!\equiv(-1)^{n-j+1}/(n-j)!$ and $n!^2\equiv(-1)^{n+1}$ (Wilson) give
+\[
+\sum_{k=j}^nT(j,k)\equiv\frac{16(-1)^{n+j}}{j\binom{2j}j}\sum_{s=0}^{n-j}\binom{-2j}s\binom{n+j}s\pmod p .
+\]
+\emph{Step 4 (a truncated Vandermonde sum).} Put $L=n-j$. Then $\binom{-2j}s\equiv\binom{2L+1}s$ and $\binom{n+j}s\equiv\binom{-L-1}s$, and
+\[
+\sum_{s=0}^L\binom{2L+1}s\binom{-L-1}s=(-1)^L\sum_{s=0}^L\binom{L+s}s^2
+\]
+exactly: the left side is $[x^{2L+1}](1+x)^{2L+1}\sum_{s\le L}\binom{-L-1}sx^s$, and $y=-x$ in $\sum_{s\le L}\binom{L+s}s\bigl(y^s(1-y)^{L+1}+(1-y)^sy^{L+1}\bigr)=1$ gives $\sum_{s\le L}\binom{-L-1}sx^s=(1+x)^{-L-1}\bigl(1-(-x)^{L+1}\sum_{s\le L}\binom{L+s}s(1+x)^s\bigr)$, after which only $(-1)^L[x^L]\sum_s\binom{L+s}s(1+x)^{L+s}$ survives. Hence $\Sigma_p\equiv32\sum_{j=1}^n\frac1{j\binom{2j}j}\sum_{s\le n-j}\binom{n-j+s}s^2$.
+
+\emph{Step 5 (complement).} $\binom{n-j+s}s=(-1)^s\binom{j-n-1}s\equiv(-1)^s\binom{n+j}s$, so the inner sum is $\sum_{s\le n-j}\binom{n+j}s^2=\sum_{s\ge2j}\binom{n+j}s^2=\binom{2n+2j}{n+j}-\sum_{s<2j}\binom{n+j}s^2$, and $\binom{2n+2j}{n+j}=\binom{p+2j-1}{n+j}\equiv\binom{2j-1}{n+j}=0$ by Lucas ($j\le n$). Finally $\binom{n+j}s\equiv\binom{j-\frac12}s$.
+\end{proof}
+Every step (the WZ identity symbolically, the partial-sum identity, $e_jF=T$, the identity of Step~4 for $L<40$, and the four congruences for all $59$ primes $5\le p<300$, $p\ne7$) is checked in \repofile{scripts/leg4032_guillera_reduction.py} (\repofile{data/anomalous/outside/leg4032_guillera_reduction.txt}). So for $-\frac1{4032}$ the inverse-binomial partial sums are gone, as in Steps~1--2 of Theorem~\ref{thm:leg192}, and what is left is a single sum of truncations of $\sum_s\binom{j-\frac12}s^2=\Gamma(2j)/\Gamma(j+\frac12)^2$. By Remark~\ref{rem:legclassical}(3) the target is $672\,r_p$; in half-range form it reads (found by lattice reduction, and checked at the same $59$ primes)
+\[
+3\,\Sigma_p\equiv36H(\tfrac97)-180H(\tfrac47)-132H(-1)+144H(\tfrac17)+16H(\tfrac98)-18H(\tfrac89),\qquad H(x)=\sum_{m=1}^n\frac{x^m}m .
+\]
+We have not evaluated the single sum: as a function of $n$ it is not an exact combination of the $H_n(x)$ for the six values above and a dozen others, and the generating function of $\sum_{s\le L}\binom{L+s}s^2$ satisfies a linear differential equation of order three (singular at $x=\frac1{16},\frac{16}{25},4$) and none of order at most two with coefficients of degree at most five, so the generating-function step of Theorem~\ref{thm:leg192} does not apply as it stands.
+
 \begin{remark}[the other Legendre-type series: WZ, $q$-analogues, Coleman integration]\label{rem:legroutes}
-(1) The proof of Theorem~\ref{thm:leg192} needs a WZ pair whose kernel terminates in $k$ (a factor $1/(n-k)!$), so that the partial sums of the good-side series become finite sums whose certificate cancels the inverse binomial. For the other five series whose good side has a known WZ evaluation (Leg32 at $\frac1{576}$, $-\frac1{4032}$; Leg54 at $-\frac1{108}$, $\frac1{300}$, $-\frac1{1350}$) a first search found no such pair: Guillera's pairs \cite{GuilleraWZ} shift a parameter and give infinite sums in $k$, and a solver search over kernels $(\frac12)_n(a)_{n+sk}(b)_{n+tk}/((1)_n(1)_{n+uk}(1)_{n+vk})$ with $k$-only Pochhammer factors and certificates of degree $\le2$ found none (\repofile{notes/survey/leg_goodside_literature.md}). Allowing squared factors and a factor $x^k$ gives one for Leg32 at $\frac1{576}$, the kernel $(-\frac18)^n(-2)^k(\frac12)_{n+k}(\frac12)_{n-k}^2/(n!^2(n-k)!)$ of Theorem~\ref{thm:leg576}. A wider scan (\repofile{scripts/wz_scan/README.md}; kernels $z^nx^k\prod(b)_{sn+tk}^e$ terminating in $k$, with $x$ free, exponents of $(b)_{n\pm k}$ in $[-1,2]$ or shifts $t\in\{-1,0,1,2\}$, up to three $k$-only factors with $b\in\{\frac12,\frac13,\frac23,1,\frac14,\frac34,\frac16,\frac56\}$, certificates of degree $\le3$, and for $-\frac1{4032}$ also $(b)_{2n+tk}$ pairs and degree $4$) recovers both Leg32 pairs and finds none for Leg32 at $-\frac1{4032}$ or for any of the nine Leg54 series; so for these the WZ route needs a kernel outside this family. The six Leg54 series at $108w_0=-\frac1{16},\frac4{125},-\frac1{80},-\frac1{1024},-\frac1{3024},-\frac1{250000}$ have no known WZ evaluation.
+(1) The proof of Theorem~\ref{thm:leg192} needs a WZ pair whose kernel terminates in $k$ (a factor $1/(n-k)!$), so that the partial sums of the good-side series become finite sums whose certificate cancels the inverse binomial. For the other five series whose good side has a known WZ evaluation (Leg32 at $\frac1{576}$, $-\frac1{4032}$; Leg54 at $-\frac1{108}$, $\frac1{300}$, $-\frac1{1350}$) a first search found no such pair: Guillera's pairs \cite{GuilleraWZ} shift a parameter and give infinite sums in $k$, and a solver search over kernels $(\frac12)_n(a)_{n+sk}(b)_{n+tk}/((1)_n(1)_{n+uk}(1)_{n+vk})$ with $k$-only Pochhammer factors and certificates of degree $\le2$ found none (\repofile{notes/survey/leg_goodside_literature.md}). Allowing squared factors and a factor $x^k$ gives one for Leg32 at $\frac1{576}$, the kernel $(-\frac18)^n(-2)^k(\frac12)_{n+k}(\frac12)_{n-k}^2/(n!^2(n-k)!)$ of Theorem~\ref{thm:leg576}. A wider scan (\repofile{scripts/wz_scan/README.md}; kernels $z^nx^k\prod(b)_{sn+tk}^e$ terminating in $k$, with $x$ free, exponents of $(b)_{n\pm k}$ in $[-1,2]$ or shifts $t\in\{-1,0,1,2\}$, up to three $k$-only factors with $b\in\{\frac12,\frac13,\frac23,1,\frac14,\frac34,\frac16,\frac56\}$, certificates of degree $\le3$, and for $-\frac1{4032}$ also $(b)_{2n+tk}$ pairs and degree $4$) recovers both Leg32 pairs and finds none for Leg32 at $-\frac1{4032}$ or for any of the nine Leg54 series; so for these the WZ route needs a kernel outside this family. A pair that does not terminate still helps once it is cut off modulo $p$: for $-\frac1{4032}$ Guillera's first pair \cite{Gui02}, cut at $k=\frac{p+1}2$, where its $G$ vanishes modulo $p$, removes the inverse-binomial partial sums (Lemma~\ref{lem:leg4032red}); the single sum that is left is not yet evaluated. The six Leg54 series at $108w_0=-\frac1{16},\frac4{125},-\frac1{80},-\frac1{1024},-\frac1{3024},-\frac1{250000}$ have no known WZ evaluation.
 (2) Guo and Zudilin have a $q$-analogue of the WZ pair used in Theorem~\ref{thm:leg192}, so that theorem should have a $q$-version; this gives nothing for the other ten series, whose good sides have no known $q$-WZ pair.
 (3) For Leg32 and Leg54, $x=-w/(1-\lambda w)$ has its only pole at $w=1/\lambda$, which is a CM point (Legendre parameter $\frac12$, $j=1728$, resp.\ cubic parameter $\frac12$, $j=54000$). So $g=2x\,h$ is a meromorphic weight-four form with a pole at a CM point, as for the five families of Section~\ref{sec:families}, where the identification of the Coleman primitive with $\log_pW$ is proved for $30$ series. That argument is carried over to Leg32 and Leg54 below (Theorem~\ref{thm:legchain}): it computes every local term, the one at the level prime included (Proposition~\ref{prop:Blegl0}), which proves Conjecture~\ref{conj:A} at the ordinary primes for the five series with rational $W_z$, and Corollary~\ref{cor:legremain} states what remains for the other seven. Theorem~\ref{thm:leg192} is a test case, with $W=2+\sqrt3$.
 \end{remark}

@@ -1,0 +1,66 @@
+(a) symbolic WZ identity (divided by the kernel), residual: 0
+(a) exact WZ identity, n<=6, k<=4n+6: True
+(a) G = (20n+2k+3) U with U = (-1)^(n+k)(1/2)_(2n-k)(1/2)_k^2(1/2)_n^3/((n+k)!(2n)!^2), n<=8, k<=4n+6: True
+(a) e_j F(j,k) = T(j,k), j<=8, k<=3j: True
+(b) diagonal identity: True; partial-sum identity: True
+(d) phi(L) = (-1)^L sum C(L+s,s)^2 for L<40: True
+p=5 Sigma_p=1 2sumT=1 phi-form=1 phit-form=1 u-form=1 target=1 ok
+p=11 Sigma_p=3 2sumT=3 phi-form=3 phit-form=3 u-form=3 target=3 ok
+p=13 Sigma_p=0 2sumT=0 phi-form=0 phit-form=0 u-form=0 target=0 ok
+p=17 Sigma_p=0 2sumT=0 phi-form=0 phit-form=0 u-form=0 target=0 ok
+p=19 Sigma_p=10 2sumT=10 phi-form=10 phit-form=10 u-form=10 target=10 ok
+p=23 Sigma_p=8 2sumT=8 phi-form=8 phit-form=8 u-form=8 target=8 ok
+p=29 Sigma_p=16 2sumT=16 phi-form=16 phit-form=16 u-form=16 target=16 ok
+p=31 Sigma_p=4 2sumT=4 phi-form=4 phit-form=4 u-form=4 target=4 ok
+p=37 Sigma_p=6 2sumT=6 phi-form=6 phit-form=6 u-form=6 target=6 ok
+p=41 Sigma_p=7 2sumT=7 phi-form=7 phit-form=7 u-form=7 target=7 ok
+p=43 Sigma_p=13 2sumT=13 phi-form=13 phit-form=13 u-form=13 target=13 ok
+p=47 Sigma_p=44 2sumT=44 phi-form=44 phit-form=44 u-form=44 target=44 ok
+p=53 Sigma_p=1 2sumT=1 phi-form=1 phit-form=1 u-form=1 target=1 ok
+p=59 Sigma_p=37 2sumT=37 phi-form=37 phit-form=37 u-form=37 target=37 ok
+p=61 Sigma_p=41 2sumT=41 phi-form=41 phit-form=41 u-form=41 target=41 ok
+p=67 Sigma_p=27 2sumT=27 phi-form=27 phit-form=27 u-form=27 target=27 ok
+p=71 Sigma_p=10 2sumT=10 phi-form=10 phit-form=10 u-form=10 target=10 ok
+p=73 Sigma_p=29 2sumT=29 phi-form=29 phit-form=29 u-form=29 target=29 ok
+p=79 Sigma_p=27 2sumT=27 phi-form=27 phit-form=27 u-form=27 target=27 ok
+p=83 Sigma_p=69 2sumT=69 phi-form=69 phit-form=69 u-form=69 target=69 ok
+p=89 Sigma_p=22 2sumT=22 phi-form=22 phit-form=22 u-form=22 target=22 ok
+p=97 Sigma_p=80 2sumT=80 phi-form=80 phit-form=80 u-form=80 target=80 ok
+p=101 Sigma_p=85 2sumT=85 phi-form=85 phit-form=85 u-form=85 target=85 ok
+p=103 Sigma_p=10 2sumT=10 phi-form=10 phit-form=10 u-form=10 target=10 ok
+p=107 Sigma_p=5 2sumT=5 phi-form=5 phit-form=5 u-form=5 target=5 ok
+p=109 Sigma_p=4 2sumT=4 phi-form=4 phit-form=4 u-form=4 target=4 ok
+p=113 Sigma_p=73 2sumT=73 phi-form=73 phit-form=73 u-form=73 target=73 ok
+p=127 Sigma_p=45 2sumT=45 phi-form=45 phit-form=45 u-form=45 target=45 ok
+p=131 Sigma_p=38 2sumT=38 phi-form=38 phit-form=38 u-form=38 target=38 ok
+p=137 Sigma_p=83 2sumT=83 phi-form=83 phit-form=83 u-form=83 target=83 ok
+p=139 Sigma_p=61 2sumT=61 phi-form=61 phit-form=61 u-form=61 target=61 ok
+p=149 Sigma_p=90 2sumT=90 phi-form=90 phit-form=90 u-form=90 target=90 ok
+p=151 Sigma_p=98 2sumT=98 phi-form=98 phit-form=98 u-form=98 target=98 ok
+p=157 Sigma_p=74 2sumT=74 phi-form=74 phit-form=74 u-form=74 target=74 ok
+p=163 Sigma_p=73 2sumT=73 phi-form=73 phit-form=73 u-form=73 target=73 ok
+p=167 Sigma_p=20 2sumT=20 phi-form=20 phit-form=20 u-form=20 target=20 ok
+p=173 Sigma_p=7 2sumT=7 phi-form=7 phit-form=7 u-form=7 target=7 ok
+p=179 Sigma_p=156 2sumT=156 phi-form=156 phit-form=156 u-form=156 target=156 ok
+p=181 Sigma_p=84 2sumT=84 phi-form=84 phit-form=84 u-form=84 target=84 ok
+p=191 Sigma_p=30 2sumT=30 phi-form=30 phit-form=30 u-form=30 target=30 ok
+p=193 Sigma_p=20 2sumT=20 phi-form=20 phit-form=20 u-form=20 target=20 ok
+p=197 Sigma_p=46 2sumT=46 phi-form=46 phit-form=46 u-form=46 target=46 ok
+p=199 Sigma_p=20 2sumT=20 phi-form=20 phit-form=20 u-form=20 target=20 ok
+p=211 Sigma_p=196 2sumT=196 phi-form=196 phit-form=196 u-form=196 target=196 ok
+p=223 Sigma_p=181 2sumT=181 phi-form=181 phit-form=181 u-form=181 target=181 ok
+p=227 Sigma_p=117 2sumT=117 phi-form=117 phit-form=117 u-form=117 target=117 ok
+p=229 Sigma_p=1 2sumT=1 phi-form=1 phit-form=1 u-form=1 target=1 ok
+p=233 Sigma_p=48 2sumT=48 phi-form=48 phit-form=48 u-form=48 target=48 ok
+p=239 Sigma_p=161 2sumT=161 phi-form=161 phit-form=161 u-form=161 target=161 ok
+p=241 Sigma_p=219 2sumT=219 phi-form=219 phit-form=219 u-form=219 target=219 ok
+p=251 Sigma_p=130 2sumT=130 phi-form=130 phit-form=130 u-form=130 target=130 ok
+p=257 Sigma_p=108 2sumT=108 phi-form=108 phit-form=108 u-form=108 target=108 ok
+p=263 Sigma_p=90 2sumT=90 phi-form=90 phit-form=90 u-form=90 target=90 ok
+p=269 Sigma_p=125 2sumT=125 phi-form=125 phit-form=125 u-form=125 target=125 ok
+p=271 Sigma_p=0 2sumT=0 phi-form=0 phit-form=0 u-form=0 target=0 ok
+p=277 Sigma_p=43 2sumT=43 phi-form=43 phit-form=43 u-form=43 target=43 ok
+p=281 Sigma_p=272 2sumT=272 phi-form=272 phit-form=272 u-form=272 target=272 ok
+p=283 Sigma_p=74 2sumT=74 phi-form=74 phit-form=74 u-form=74 target=74 ok
+p=293 Sigma_p=155 2sumT=155 phi-form=155 phit-form=155 u-form=155 target=155 ok
+(c),(e): 59 primes, 0 failures
