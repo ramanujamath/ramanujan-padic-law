@@ -1,0 +1,3 @@
+(1) lem:L8alpha, 5 <= p < 1000: 166/166
+(2) 5 <= p <= 23: tpsi integral 7/7, tpsi mod p^2 7/7, G=1 identity 7/7, A_2 7/7, A_1 condition 7/7
+(3) (G_p), 5 <= p < 400: 76/76
