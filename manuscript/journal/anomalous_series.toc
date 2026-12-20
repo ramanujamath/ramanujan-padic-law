@@ -43,15 +43,15 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for Leg54}}{115}{section*.31}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{121}{section*.33}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{122}{section*.34}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{161}{section*.36}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{162}{section*.36}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{174}{section*.37}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{179}{section*.38}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{180}{section*.38}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{183}{section*.39}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{198}{section*.40}%
 \contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{200}{section.5}%
 \contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{201}{subsection.5.1}%
 \contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{202}{subsection.5.2}%
-\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{203}{subsection.5.3}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{204}{subsection.5.3}%
 \contentsline {section}{\tocsection {}{6}{The archimedean identity}}{207}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{209}{subsection.6.1}%
 \contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{210}{section.7}%
@@ -60,7 +60,7 @@
 \contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{215}{subsection.7.3}%
 \contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{220}{subsection.7.4}%
 \contentsline {subsection}{\tocsubsection {}{7.5}{The Gross--Zagier step in rational form}}{220}{subsection.7.5}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{222}{section.8}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{223}{section.8}%
 \contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{225}{subsection.8.1}%
 \contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{237}{subsection.8.2}%
 \contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{287}{subsection.8.3}%
