@@ -111,3 +111,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ## Integrality of ξ (thread "Prove ξ is p-integral in the anomalous series paper", 2026-12-20, started ~15:20 UTC)
 - EDITING sec/digits.tex, only locally: thm:eisL (statement (1) and one sentence of its proof), a new prop:xiint inserted just before "\subsubsection*{The natural truncation and the anomaly}", the hypothesis sentences of prop:extbound, prop:EfromDL, prop:EfromDLleg, thm:natural, and the phrase "under the integrality assumption of Proposition ..." in the (DL_p) theorems and cor:Efinite. Not touching thm:FrobC, thm:rhoall or open.tex's Hyp T item.
+
+## Inert-prime inputs (B), (I1), (I2), (I4) (thread "Write out the inert-prime inputs", 2026-12-20, started ~15:10 UTC)
+- EDITING sec/inert.tex (statements of thm:SpDwork, lem:LDord, prop:LD, cor:Sp5, cor:Sp, thm:G3inert; the "Inputs" paragraph, replaced by a new subsection subsec:inertinputs), plus one-line edits: sec/digits.tex statements of prop:legSp and thm:leginert and the "would enlarge S" sentence in the leg unit-primes computation; sec/open.tex "Inert primes" item only; sec/form.tex line on "given input (I1)"; sec/intro.tex the two sentences on (I1), (I2), (I4). Please avoid these spots until this note says done.
