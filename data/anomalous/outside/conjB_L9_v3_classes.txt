@@ -1,0 +1,6 @@
+(a) closed form, K<=60: True
+(b) shifted Jacobsthal, 11<=p<42: True
+(c) (*) after (V1)-(V3): True
+(c) (*) exactly at p=11,13,17: True
+(d) middle-digit corrections, min valuation: 4
+(e) (B1),(B2) at 11<=p<200, failures: []
