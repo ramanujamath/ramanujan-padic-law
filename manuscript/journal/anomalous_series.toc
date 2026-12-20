@@ -36,24 +36,23 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{($\rho $) in all degrees}}{63}{section*.15}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The $L$-value term for the C-families}}{81}{section*.19}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The link with Katz's $p$-adic Eisenstein series}}{91}{section*.22}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The natural truncation and the anomaly}}{94}{section*.24}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(E) from a deformed Lucas congruence}}{99}{section*.25}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L8}}{108}{section*.28}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9}}{111}{section*.30}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for Leg54}}{115}{section*.31}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{121}{section*.33}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{122}{section*.34}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{162}{section*.36}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{165}{section*.37}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{167}{section*.38}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{179}{section*.39}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{185}{section*.40}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{188}{section*.41}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{203}{section*.42}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The natural truncation and the anomaly}}{95}{section*.24}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(E) from a deformed Lucas congruence}}{100}{section*.25}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L8}}{110}{section*.28}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9}}{113}{section*.30}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for Leg54}}{117}{section*.31}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{122}{section*.33}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{123}{section*.34}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{164}{section*.36}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{166}{section*.37}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{179}{section*.38}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{184}{section*.39}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{188}{section*.40}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{203}{section*.41}%
 \contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{205}{section.5}%
 \contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{206}{subsection.5.1}%
 \contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{207}{subsection.5.2}%
-\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{209}{subsection.5.3}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{208}{subsection.5.3}%
 \contentsline {section}{\tocsection {}{6}{The archimedean identity}}{212}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{214}{subsection.6.1}%
 \contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{215}{section.7}%
@@ -61,9 +60,9 @@
 \contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{217}{subsection.7.2}%
 \contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{220}{subsection.7.3}%
 \contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{225}{subsection.7.4}%
-\contentsline {subsection}{\tocsubsection {}{7.5}{The Gross--Zagier step in rational form}}{226}{subsection.7.5}%
+\contentsline {subsection}{\tocsubsection {}{7.5}{The Gross--Zagier step in rational form}}{225}{subsection.7.5}%
 \contentsline {subsection}{\tocsubsection {}{7.6}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{228}{subsection.7.6}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{232}{section.8}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{231}{section.8}%
 \contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{234}{subsection.8.1}%
 \contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{246}{subsection.8.2}%
 \contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{296}{subsection.8.3}%
@@ -71,11 +70,11 @@
 \contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{308}{subsection.9.1}%
 \contentsline {section}{\tocsection {}{10}{The other five C-families}}{312}{section.10}%
 \contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{318}{subsection.10.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{327}{section*.46}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{327}{section*.45}%
 \contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{334}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{341}{section*.47}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{341}{section*.46}%
 \contentsline {section}{\tocsection {}{11}{Open problems}}{354}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{362}{appendix.A}%
 \contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{364}{appendix.B}%
 \contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{366}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{366}{section*.48}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{366}{section*.47}%

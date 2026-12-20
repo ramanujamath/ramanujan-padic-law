@@ -2285,10 +2285,51 @@ By Lemma~\ref{lem:split}, Katz's $\theta$ and the Maass--Shimura operator agree 
 
 (2) \emph{Where $W$ comes from.} With the Eisenstein part gone, $x\,h$ is a polar part plus a cusp form, and the polar part is the weight-four form attached to the higher Green function $G_2(\cdot,\tau_{\rm pole})$ at the CM poles of Observation~\ref{obs:poles} (Section~\ref{sec:form}). Its Gross--Zagier factorization is supported at the primes $\ell$ at which the CM points $\tau_z$ and $\tau_{\rm pole}$ meet modulo $\ell$, i.e.\ at which $x(\tau_z)=z$ and $x(\tau_{\rm pole})=\infty$ are congruent: the primes dividing the denominator of $z$. That is the support of $W$ in Conjecture~\ref{conj:A}, and the local intersection numbers of Lemma~\ref{lem:awayp} are this computation. So the shape of $W$ comes from the polar part (Conjecture~\ref{conj:P3}, Hypothesis~\ref{hyp:CG}), not from elliptic units; the cusp forms of weight four do not meet the sign part (Lemma~\ref{lem:signfam}).
 
-(3) \emph{What is left.} Proposition~\ref{prop:katzeis} is a congruence modulo $p$ at primes split in $K$, and it is derived from Theorem~\ref{thm:eisL}, that is, from the syntomic Eisenstein class of \cite{Jha} and the regulators of cyclotomic elements, not from Katz's theorem. A direct evaluation through \cite{Katz76} would give more: $(\theta^{-2}h^\flat)(\tau_z)$ should be a value of Katz's $p$-adic $L$-function of $K$ outside the range of interpolation, at the norm squared twisted by the genus characters of Lemma~\ref{lem:genusW}, which Gross's factorization would write through Kubota--Leopoldt values at $s=3$; this would give the $L$-value term to higher $p$-adic precision, with the same rational constant $W$ of Lemma~\ref{lem:genusW}. This is not carried out. At primes inert in $K$ the CM point is supersingular, $\theta^{-2}h^\flat$ has no value there, and only Theorem~\ref{thm:eisL} applies.
+(3) \emph{Beyond modulo $p$.} Proposition~\ref{prop:katzeis} is a congruence modulo $p$, derived from Theorem~\ref{thm:eisL}, that is, from the syntomic Eisenstein class of \cite{Jha} and the regulators of cyclotomic elements, not from Katz's theorem. Theorem~\ref{thm:katzexact} below removes the reduction: the CM value of $\theta^{-2}h^\flat$ is exactly $(1-\chi_D(p)p)\,c_z\,L_p(2,\chi_D\omega^{-1})$ up to the factor $-2bzB/\sqrt{P(z)}$. A proof through \cite{Katz76} itself, as a value of Katz's $p$-adic $L$-function of $K$ outside the range of interpolation combined with Gross's factorization, would be a second proof and is not carried out. At primes inert in $K$ the CM point is supersingular and $\theta^{-2}h^\flat$ has no value there; Theorem~\ref{thm:katzexact}(1), which does not involve Katz's series, holds there too.
 
 (4) \emph{Numerical check.} \repofile{scripts/katz_link/katz_eis_all_families.py} extends the check of Remark~\ref{rem:eiscmethod}(4), which covered L8 and $(10,3,9)$ ($33$ ordinary pairs), to the other six families at $11\le p\le29$ (\repofile{data/anomalous/outside/katz_link_eisenstein_all.txt}): the two sides of the second congruence agree at all $79$ ordinary pairs, at three of which both sides vanish because $p$ divides $L(3-p,\chi_D)$.
 \end{remark}
+
+The comparison in the proof of Proposition~\ref{prop:katzeis} is exact except for two reductions modulo $p$, and the proof of Theorem~\ref{thm:eisL} is exact except for its last step, the finite endpoint of \cite[Proposition~7.1]{Jha}. Removing these reductions gives the exact $p$-adic value.
+
+\begin{theorem}[the exact $p$-adic value of the Eisenstein residue]\label{thm:katzexact}
+Let the series and $p$ be as in Theorem~\ref{thm:eisL}. Let $\Delta=\log(z^p/z)$, let $y^{(1)}=\mathbf f_2/a$ and $y^{(k+1)}=My^{(k)}+\theta y^{(k)}$, put
+\[
+I^{\rm ex}=\sum_{k\ge1}\frac{\Delta^k}{k!}\,y^{(k)}(z),\qquad \xi^{\rm ex}_{\rm CM}=\xi(z)+p^{-3}\Phi(z)\,I^{\rm ex},
+\]
+so that $I^{\rm ex}$ is the value at $z^p$ of the solution of $\theta y=My+\mathbf f_2/a$ that vanishes at $z$, and $I^{\rm ex}\equiv I$ to the order used in Theorem~\ref{thm:eisL}. Let $L_p(s,\psi)$ be the Kubota--Leopoldt $p$-adic $L$-function and $\omega$ the Teichm\"uller character. Then:
+\begin{enumerate}
+\item $\bigl(A\,(\xi^{\rm ex}_{\rm CM})_0+B\,(\xi^{\rm ex}_{\rm CM})_1\bigr)(z)=-\dfrac{c_z}{2b\,z}\,L_p(2,\chi_D\,\omega^{-1})$;
+\item if moreover $p$ splits in the CM field $K$ and $F(\tau_z)$ is a $p$-adic unit, as in Proposition~\ref{prop:katzeis}, then
+\[
+-2b\,\frac{z\,B\,(\theta^{-2}h^\flat)(\tau_z)}{\sqrt{P(z)}}=\bigl(1-\chi_D(p)\,p\bigr)\,c_z\,L_p(2,\chi_D\,\omega^{-1}).
+\]
+\end{enumerate}
+\end{theorem}
+
+Since $L_p(2,\chi_D\omega^{-1})\equiv L(3-p,\chi_D)\pmod p$ (Kummer's congruences: both are values of $L_p(\cdot,\chi_D\omega^{-1})$, at $2$ and at $3-p$), (1) refines Theorem~\ref{thm:eisL}(2) and (2) refines Proposition~\ref{prop:katzeis}. Part~(2) is the $p$-adic counterpart of Observation~\ref{obs:eisc} term by term: the archimedean identity $c_zL(2,\chi_D)=-2bzB\,D_h(\tau_z)/\sqrt{P(z)}$ becomes an identity with the same rational number $c_z$, with Katz's $p$-adic Eisenstein series $\theta^{-2}h^\flat$ in place of the real-analytic Eisenstein series $D_h$ and $(1-\chi_D(p)p)L_p(2,\chi_D\omega^{-1})$ in place of $L(2,\chi_D)$.
+
+\begin{proof}
+(1) In the proof of Theorem~\ref{thm:eisL}, the specialization \cite[Lemma~5.5]{Jha} represents the pullback of the syntomic class to the CM fibre exactly by $\mathcal Q(\xi^{\rm ex}_{\rm CM})/240$: its vector $I$ is the value at $z^p$ of the local solution of $\theta y=My+\mathbf f_2/a$ with $y(z)=0$, expanded in powers of $\log(u/z)$, which is $I^{\rm ex}$; the truncation of $I$ there is used only in the reduction modulo $p$. The CM pairing, the comparison of regulators, the Galois bookkeeping and Borel's theorem $\beta=m\,c_H$ are identities. The only reduction modulo $p$ is the finite endpoint. It is replaced by the exact formula
+\[
+(1-p^{-2}\mathrm{Fr})\,\mathrm{reg}_p(c_H)=\tfrac12\sum_{a\bmod f}\chi_D(a)\,\Li_2^{(p)}(\zeta^a)=\tfrac12\,G(\chi_D)\,L_p(2,\chi_D\omega^{-1}),
+\]
+where $f$ is the conductor of $\chi_D$, $\zeta=e^{2\pi i/f}$, $\Li_2^{(p)}(u)=\Li_{2,p}(u)-p^{-2}\Li_{2,p}(u^p)$. The first equality is \cite[Theorem~1.12, Remark~1.13 and Proposition~7.14]{BdJ}, used exactly as in \cite[Proposition~7.1]{Jha}, and the second is Coleman's formula expressing $L_p(2,\chi\omega^{-1})$ through $\Li_2^{(p)}$ at roots of unity \cite{Col} (formally, $\Li_2^{(p)}(u)=\sum_{p\nmid n}u^nn^{-2}$, and $\sum_a\chi_D(a)\zeta^{an}=\chi_D(n)G(\chi_D)$, $\chi_D$ being real, turns the sum into $G(\chi_D)\sum_{p\nmid n}\chi_D(n)n^{-2}$, the $p$-adic regularization of which is $L_p(2,\chi_D\omega^{-1})$). (We checked the second equality numerically to $O(p^2)$ for $\chi_{-3}$ and $\chi_{-4}$ at $5\le p\le13$, \repofile{scripts/katz_link/coleman_check.py}.) Hence $(1-p^{-2}\mathrm{Fr})\mathrm{reg}_p(\beta)=\varepsilon\,m\,\frac12G(\chi_D)L_p(2,\chi_D\omega^{-1})$ exactly, and the comparison with $b_\alpha$ in the proof of Theorem~\ref{thm:eisL}, with $\varepsilon=1$, gives~(1).
+
+(2) In the proof of Proposition~\ref{prop:katzeis}, $\tau'(\tau_z)=\sum_n\frac{\Delta^n}{n!}(D_n(z))_{\bullet3}$ is the value at $z^p$ of the solution of the extended system with value $(0,0,0,1)^{\mathsf T}$ at $z$, that is, $\tau'(\tau_z)=I^{\rm ex}$. So $(\ast)$ at $\tau_z$ reads $\xi^{\rm ex}_{\rm CM}=\xi_c(\tau_z)+u\,y_0(\tau_z)$ exactly, and since $A+B\vartheta(\tau_z)=0$ exactly, Step~1 there gives
+\[
+A\,(\xi^{\rm ex}_{\rm CM})_0+B\,(\xi^{\rm ex}_{\rm CM})_1=\frac{B}{s(\tau_z)}\,(\theta_qX)(\tau_z),\qquad\theta_qX=\sum_{k\ge0}p^k\,V^k\bigl(\theta^{-2}h^\flat\bigr).
+\]
+Now $(V^k\theta^{-2}h^\flat)(\tau_z)=(\theta^{-2}h^\flat)(\varphi^k\tau_z)$, with $\varphi$ the Deligne--Tate lift. The function $G=\theta^{-2}h^\flat/s$ is invariant under the group $H$ of Proposition~\ref{prop:descent} (after the shift $\pi$ for the three shifted families). Indeed $\tilde h|_4\eta=\chi(\eta)\tilde h$ and $s\circ\eta=\chi(\eta)s$ for $\eta\in H$ (Proposition~\ref{prop:descent}(3)); Katz's $\theta$ commutes with these automorphisms, which come from isogenies of degree prime to $p$; and $U$ and $V$ commute with them up to replacing $\eta$ by its conjugate $\eta^\sigma$ under Frobenius, which again lies in $H$ (the group of deck transformations of $x$, a map defined over $\Q$) and has $\chi(\eta^\sigma)=\chi(\eta)$ (because $s$ is defined over $\Q$). So $(\theta^{-2}h^\flat)\circ\eta=\chi(\eta)\,\theta^{-2}h^\flat$, and $G$ is a function of $x$, and as $x(\varphi^k\tau_z)=z$ (Step~3 there), $G(\varphi^k\tau_z)=G(\tau_z)$. On the other hand $\varphi^k\tau_z=\sigma_{\mathfrak p}^k\tau_z$ (Deuring, Serre--Tate), and $s$ is a function on $X$ defined over $\Q$, so $s(\varphi^k\tau_z)=\sigma_{\mathfrak p}^k(\sqrt{P(z)})=\epsilon^k\,s(\tau_z)$ with $\epsilon=\bigl(\frac{P(z)}p\bigr)$. Hence
+\[
+(\theta_qX)(\tau_z)=\sum_{k\ge0}(\epsilon p)^k\,(\theta^{-2}h^\flat)(\tau_z)=\frac{(\theta^{-2}h^\flat)(\tau_z)}{1-\epsilon p}.
+\]
+Finally $\epsilon=\chi_D(p)$: for a $d$ that contributes to (W) in Lemma~\ref{lem:genusW} (there is one, as $W\ne0$), $\{\chi_{D_1},\chi_{D_2}\}=\{\chi_D,\chi_{\rm real}\}$ with $D_1D_2=f_d^2d_K$, so $\chi_D(p)\chi_{\rm real}(p)=\chi_{d_K}(p)=1$ as $p$ splits in $K$, and $\chi_{\rm real}(p)=\bigl(\frac{P(z)}p\bigr)$. Combining with~(1) and multiplying by $-2bz$ gives~(2).
+\end{proof}
+
+\begin{observation}[numerical check of Theorem~\ref{thm:katzexact}(2)]\label{obs:katzexact}
+The function $\theta^{-2}h^\flat/\sqrt{P(x)}$ on the $x$-line is computed modulo $p^K$ as $R(x)/H_F(x)^M$ with $M=p^{K-1}\frac{p-1}2$ and $R$ a polynomial (the $80$ coefficients beyond $\deg R$ vanish in every run), from the eta quotients of Lemma~\ref{lem:hform}, so no mirror-map denominators occur (\repofile{scripts/katz_link/katz_value_modpk.py}, \repofile{data/anomalous/outside/katz_link_value_modpK.txt}; the check of Coleman's formula is in \repofile{data/anomalous/outside/katz_link_coleman_check.txt}). Both sides of~(2) agree modulo $p^2$ at all $125$ ordinary pairs of the eight families with $11\le p\le31$, and modulo $p^3$ at all $45$ ordinary pairs with $p\le17$ ($p\le13$ for Leg32 and Leg54). With $L(3-p,\chi_D)$ in place of $(1-\chi_D(p)p)L_p(2,\chi_D\omega^{-1})$ the two sides differ modulo $p^2$, by a factor $1+p\,r$ in which $r$ depends only on $D$ and $p$, for all series and families alike; this is how the formula was found.
+\end{observation}
 
 \subsubsection*{The natural truncation and the anomaly}
 
