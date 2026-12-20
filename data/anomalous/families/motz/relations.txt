@@ -1,0 +1,12 @@
+Part 1: N = A^2 w^2 + B w + C^2 with A = u - v^2, C = u(u-1)^2, B = -2*u*(u - 1)**2*(u + v**2): True
+L8 poles: u+ (24, 8, 1) tau=(-0.16666666666666666+0.11785113019775793j), u- (8, -8, 3) tau=(0.5+0.3535533905932738j), W_8(u+) = u-: True
+  relation from level 2, tau -> 2 tau, Q = root of (2, 0, 1): fibre ['a', 'b', 'u+', 'u-'], coefficient 1
+  relation from level 4, tau -> 1 tau, Q = root of (8, -8, 3): fibre ['b', 'u-'], coefficient -1
+  relation from level 4, tau -> 2 tau, Q = root of (2, 0, 1): fibre ['a', 'u-'], coefficient -1
+  sum = {u+: 1, u-: -1}  (so Delta_u+ = Delta_u- given levels 2 and 4)
+  L8, level 2 only, |D| <= 128: u+ - u- in span: False
+  L8, level 2 only, |D| <= 512: u+ - u- in span: False
+(17,6,72) poles: (6, 0, 1), (30, 24, 5)
+  (17,6,72), levels 1-4 (4 via 12), |D| <= 96: 72 points, 254 relations, rank 42, in span: {'u+': False, 'u+ - u-': False, 'u+ + u-': False}
+  (17,6,72), levels 1-4 (4 via 12), |D| <= 384: 240 points, 890 relations, rank 142, in span: {'u+': False, 'u+ - u-': False, 'u+ + u-': False}
+  (17,6,72), levels 1-4 (4 via 12), |D| <= 864: 384 points, 1538 relations, rank 238, in span: {'u+': False, 'u+ - u-': False, 'u+ + u-': False}
