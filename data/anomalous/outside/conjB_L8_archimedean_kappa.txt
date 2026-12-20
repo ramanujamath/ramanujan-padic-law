@@ -1,0 +1,9 @@
+(a) p=3: F(1)/sqrt3 = 2/3, target/sqrt3 = 4/3, ratio 2             ok 2/3, 4/3
+(a) p=3: same value at n(1+sqrt3)                                  ok 
+(a) p=3: same value at nbar(2-sqrt3)                               ok 
+(a) p=3: same value at w                                           ok 
+(a) p=3: same value at m(2+sqrt3)                                  ok 
+(a) p=3: same value at k                                           ok 
+(b) p=2, P1: [L:L^-] = 2, |disc L^-| = 64, sqrt3-stable            ok basis [[1, 0, 0, 0], [0, 2, 0, 0], [0, 0, 4, 0], [0, 0, 0, 1]]
+(b) p=2, P2: [L:L^-] = 2, |disc L^-| = 64, sqrt3-stable            ok basis [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 8, 0], [0, 0, 0, 1]]
+ALL OK
