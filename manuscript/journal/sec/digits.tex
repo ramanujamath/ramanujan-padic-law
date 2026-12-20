@@ -3139,10 +3139,56 @@ because $\frac{1-8w}{1+8w}=\sqrt{1-32x}$. As $d_0=0$ and $(n+v)^3$ is a unit at 
 So the $v^3$ term that every single transform of $(17,6,72)$ carries is the same, up to the factor $\frac12$, for the Franel transform and the Domb pull-back, and it cancels in $2R_n-\beta_nT_n$; the Lucas law for $p^3E_{jp}$ of Observation~\ref{obs:interp1767} and the twisted congruence of Lemma~\ref{lem:f72twist} are not needed on this route. Domb's $\delta_k$ is again a combination of Gamma sums, so $r_n$ becomes a fixed combination of Gamma double sums modulo $v^4$, which the double sums of either family alone do not give.
 
 \begin{observation}[the two-transform route for $(17,6,72)$]\label{obs:f72combo}
-(1) With $S^{(\mu)}_k=\sum_j\binom{k+v}{j+\mu v}^{\!\circ\,2}\frac{\Gamma_{2\mu}(2j)\Gamma_{2-2\mu}(2k-2j)}{\Gamma_\mu(j)^2\Gamma_{1-\mu}(k-j)^2}$, $\delta_k\equiv\frac13(4S^{(1/2)}_k-S^{(0)}_k)\pmod{v^4}$ for $k\le14$, and the family $S^{(\mu)}$ has rank $2$, as for $6$A in Lemma~\ref{lem:interp6A4}(1) (whose boundary-term argument would apply given a creative-telescoping certificate for Domb's summand, which we have not written out). With Lemma~\ref{lem:interp6A4}(1) for $\varrho^{\rm6A}$, Lemma~\ref{lem:f72combo} then expresses $r_n$ modulo $v^4$ through the Gamma double sums $\sum_k8^{n-k}(\binom{2n+2v}{n-k}-\binom{2n+2v}{n-k-1})S^{(\mu)}_k$ and $\beta_n\sum_k\binom{n+v}{k+v}^\circ8^{n-k}(-1)^k\sum_j\binom{k+v}{j+\mu v}^{\circ\,3}$, $\mu\in\{0,\frac12\}$. The Domb double sums alone, with the outer lower index deformed by $\lambda v$ and the inner ones by $\lambda'v$, $\mu v$, give no interpolation (rank $11$ against $44$ conditions, inconsistent for $n\le10$).
-(2) The good families satisfy deformed Lucas congruences of the shape (DL$_p$): for Domb, $(7,3,81,0)$ and Ap\'ery, with $h_p=\eta\,p^3B_{p-3}$, $\eta=-\frac29,-\frac16,-\frac{17}{18}$, and $\alpha_p$ fixed by $m=1$, they hold for $m\le\min(6,p-1)$ at every prime $11\le p\le37$. The constants are additive along Lemma~\ref{lem:f72combo}: $2(-\frac29)-(-1)=2(-\frac16)-(-\frac89)=\frac59$, which is $\eta$ for $(17,6,72)$ in Observation~\ref{obs:DLall} (with $-1$, $-\frac89$ the values for $6$A and $(10,3,9)$). This is what one expects if each transform carries the cubic factor $1+h_pw^3$ of its good side unchanged.
+(1) With $S^{(\mu)}_k=\sum_j\binom{k+v}{j+\mu v}^{\!\circ\,2}\frac{\Gamma_{2\mu}(2j)\Gamma_{2-2\mu}(2k-2j)}{\Gamma_\mu(j)^2\Gamma_{1-\mu}(k-j)^2}$, $\delta_k\equiv\frac13(4S^{(1/2)}_k-S^{(0)}_k)\pmod{v^4}$ for $k\le14$, and the family $S^{(\mu)}$ has rank $2$, as for $6$A in Lemma~\ref{lem:interp6A4}(1); this is proved in Lemma~\ref{lem:dombinterp} below. With Lemma~\ref{lem:interp6A4}(1) for $\varrho^{\rm6A}$, Lemma~\ref{lem:f72combo} then expresses $r_n$ modulo $v^4$ through the Gamma double sums $\sum_k8^{n-k}(\binom{2n+2v}{n-k}-\binom{2n+2v}{n-k-1})S^{(\mu)}_k$ and $\beta_n\sum_k\binom{n+v}{k+v}^\circ8^{n-k}(-1)^k\sum_j\binom{k+v}{j+\mu v}^{\circ\,3}$, $\mu\in\{0,\frac12\}$. The Domb double sums alone, with the outer lower index deformed by $\lambda v$ and the inner ones by $\lambda'v$, $\mu v$, give no interpolation (rank $11$ against $44$ conditions, inconsistent for $n\le10$).
+(2) The good families satisfy deformed Lucas congruences of the shape (DL$_p$): for Domb, $(7,3,81,0)$ and Ap\'ery, with $h_p=\eta\,p^3B_{p-3}$, $\eta=-\frac29,-\frac16,-\frac{17}{18}$, and $\alpha_p$ fixed by $m=1$, they hold for $m\le\min(6,p-1)$ at every prime $11\le p\le37$. For Domb this is proved at every prime (Theorem~\ref{thm:DLdomb} below). The constants are additive along Lemma~\ref{lem:f72combo}: $2(-\frac29)-(-1)=2(-\frac16)-(-\frac89)=\frac59$, which is $\eta$ for $(17,6,72)$ in Observation~\ref{obs:DLall} (with $-1$, $-\frac89$ the values for $6$A and $(10,3,9)$). This is what one expects if each transform carries the cubic factor $1+h_pw^3$ of its good side unchanged.
 (3) What is missing for (DL$_p$) is the digit expansion of the two exact transforms modulo $(p^4,v^4)$. It does not reduce to the blocks $k\equiv0\pmod p$: at $p=11$, $m=1,2$, the part of $2R_{mp}(pv)$ with $p\nmid k$ is not divisible by $p$, and neither is its difference with the corresponding part of $\beta_{mp}T_{mp}(pv)$. So the block sums over $r<p$, built from the shifting identities of Domb and $6$A and truncated sums modulo $p^3$, still have to be evaluated; what Lemma~\ref{lem:f72combo} changes is that only their combination $2(\text{Domb})-(\text{Franel})$ enters, and whether that combination reduces to provable sums is open. (\repofile{scripts/conjB_E_interp/f72_pullback_combo.py}, \repofile{data/anomalous/outside/conjB_f72_pullback_combo.txt}.)
 \end{observation}
+
+The good side of the pull-back has a deformed Lucas congruence that can be proved by the route of Theorem~\ref{thm:DL6A}. For $\mu\in\Z_{(p)}$, $N=n+v$ and $K=k+\mu v$ put
+\[
+F_\mu(n,k)=\binom{n+v}{k+\mu v}^{\!\circ\,2}\frac{\Gamma_{2\mu}(2k)\,\Gamma_{2-2\mu}(2n-2k)}{\Gamma_\mu(k)^2\,\Gamma_{1-\mu}(n-k)^2},\qquad S^{(\mu)}_n=\sum_{k=0}^nF_\mu(n,k),
+\]
+and write $\langle X\rangle=\frac13\bigl(4X^{(1/2)}-X^{(0)}\bigr)$ for a quantity $X^{(\mu)}$ depending on $\mu$.
+
+\begin{lemma}[Domb's deformed sequence as Gamma sums]\label{lem:dombinterp}
+With $\delta_n$ as in Lemma~\ref{lem:f72combo}, modulo $v^4$: (1) $\delta_n\equiv\langle S_n\rangle$ for all $n\ge0$; (2) $\bigl\langle\sum_kF_\mu(n,k)K(N-K)\bigr\rangle\equiv\frac{N^2}3(\delta_n-4\delta_{n-1})$ for all $n\ge1$.
+\end{lemma}
+\begin{proof}
+Let $F(n,k)=\binom nk^2\binom{2k}k\binom{2n-2k}{n-k}$ (Domb's summand). There are the Zeilberger certificates
+\[
+(n+1)^3F(n+1,k)-(2n+1)(10n^2+10n+4)F(n,k)+64n^3F(n-1,k)=R(n,k+1)F(n,k+1)-R(n,k)F(n,k),
+\]
+\[
+3k(n-k)F(n,k)-n^2\bigl(F(n,k)-4F(n-1,k)\bigr)=R'(n,k+1)F(n,k+1)-R'(n,k)F(n,k),
+\]
+with $R=-2k^3(4k^3-18k^2n-12k^2+26kn^2+37kn+11k-12n^3-26n^2-16n-2)/(k-n-1)^3$ and $R'=k^3/n$; divided by $F(n,k)$ they are identities of rational functions, so they hold for the Gamma quotients $F(N,K)$, divided by the normalization $F(v,\mu v)$. (1) Sum the first identity over $-2\le k\le n+2$. As in the proof of Lemma~\ref{lem:interp6A4}(1), every term outside the ranges of $S^{(\mu)}_{n+1}$, $S^{(\mu)}_n$, $S^{(\mu)}_{n-1}$ has $K\in\Z_{<0}+\mu v$ or $N'-K\in\Z_{<0}+(1-\mu)v$ ($N'=N,N\pm1$), where the squared binomial gives $\mu^2v^2$, resp.\ $(1-\mu)^2v^2$, and the central factor $\Gamma_{2\mu}(2k)/\Gamma_\mu(k)^2$, resp.\ $\Gamma_{2-2\mu}(2n'-2k)/\Gamma_{1-\mu}(n'-k)^2$, a further $\mu v$, resp.\ $(1-\mu)v$, times a unit; so these terms are $\mu^3v^3$, resp.\ $(1-\mu)^3v^3$, times values at $v=0$ that do not depend on $\mu$, and the same holds for the two telescoped terms at $k=-2$ and $k=n+3$, where $R$ is finite. So $D^{(\mu)}=S^{(\mu)}-\delta$ satisfies the deformed recurrence up to $v^3(\mu^3X_n+(1-\mu)^3Y_n)$, and $X_n=Y_n$ because $S^{(\mu)}=S^{(1-\mu)}$ ($k\mapsto n-k$). Further $D^{(\mu)}_0=0$ and $(1+v)^3D^{(\mu)}_1\equiv4(\mu^3+(1-\mu)^3)v^3$ (from $F_\mu(1,0)=2(1+v)^2\frac{1+2(1-\mu)v}{(1+(1-\mu)v)^3}$, its mirror image, and $(1+v)^3\delta_1=(1+2v)(4+10v+10v^2)$). Hence $D^{(\mu)}\equiv(\mu^3+(1-\mu)^3)E$ with $E$ independent of $\mu$, and $\langle\mu^3+(1-\mu)^3\rangle=0$. (2) Summing the second identity over $-2\le k\le n+2$ in the same way, $3\sum_kF_\mu(n,k)K(N-K)-N^2(S^{(\mu)}_n-4S^{(\mu)}_{n-1})\equiv v^3(\mu^3+(1-\mu)^3)X'_n$, symmetric in $\mu\leftrightarrow1-\mu$ because each of the three sums is; take $\langle\cdot\rangle$ and use (1).
+\end{proof}
+
+\begin{theorem}[deformed Lucas congruence for Domb's family]\label{thm:DLdomb}
+For every $p\ge5$ and $1\le m<p$, with $B=B_{p-3}$ and $N=m+v$,
+\[
+\delta_{mp}(pv)\equiv\Bigl(1-\tfrac29p^3B\bigl(N^3-v^3\bigr)\Bigr)\delta_m(v)+\tfrac{56}9p^3B\,N^3\,\delta_{m-1}(v)\pmod{(p^4,v^4)}.
+\]
+So Domb's family satisfies the congruence of the shape (DL$_p$) with $h_p=-\frac29p^3B_{p-3}$ and $\alpha_p(w)=\frac{56}9p^3B_{p-3}(w+1)^3$.
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:dombinterp}(1), whose congruences are identities of the coefficients of $v^0,\dots,v^3$ and survive $v\mapsto pv$, it suffices to expand $S^{(\mu)}_{mp}(pv)$, split by $k=jp+r$.
+
+\emph{Terms with $r=0$.} The summand is the balanced quotient $\Gamma_1(m)^2\Gamma_{2\mu}(2j)\Gamma_{2-2\mu}(2m-2j)/(\Gamma_\mu(j)^4\Gamma_{1-\mu}(m-j)^4)$, so Lemma~\ref{lem:defjac4} gives $F_\mu(m,j)\bigl(1-\frac{p^3B}3\Lambda_\mu(m,j)\bigr)$ with $\Lambda_\mu=2S(m,v)+S(2j,2\mu v)+S(2m-2j,(2-2\mu)v)-4S(j,\mu v)-4S(m-j,(1-\mu)v)$. With $S(n,x)=\frac13(\varphi(x+n)-\varphi(x))$, $\varphi(y)=y^3-y$, and $\varphi(2y)-4\varphi(y)=4y^3+2y$, one gets $3\Lambda_\mu=6N^3-12NJ(N-J)-2v^3-4(\mu^3+(1-\mu)^3)v^3$ with $J=j+\mu v$. By Lemma~\ref{lem:dombinterp} and $\langle\mu^3+(1-\mu)^3\rangle=0$,
+\[
+\Bigl\langle\sum_jF_\mu(m,j)\Lambda_\mu(m,j)\Bigr\rangle\equiv\tfrac23N^3\delta_m+\tfrac{16}3N^3\delta_{m-1}-\tfrac23v^3\delta_m\pmod{v^4}.
+\]
+
+\emph{Terms with $r\ne0$.} By (U) the squared binomial is $p^2N^2\binom{m-1+v}{j+\mu v}^{\circ\,2}r^{-2}$ modulo $p^3$. Exactly one of the two central factors carries a factor $p$: for $2r>p$ the first, $\Gamma_{2\mu}(2jp+2r;pv)/\Gamma_\mu(jp+r;pv)^2\equiv p(2j+1+2\mu v)\frac{\Gamma_{2\mu}(2j)}{\Gamma_\mu(j)^2}\cdot\frac{-(2r-p)!}{r!^2}\pmod{p^2}$ (as in the proof of Proposition~\ref{prop:L1v4}(1)), while the second, at $(m-j-1)p+(p-r)$ with $2(p-r)<p$, is $\equiv\frac{\Gamma_{2-2\mu}(2m-2j-2)}{\Gamma_{1-\mu}(m-j-1)^2}\binom{2p-2r}{p-r}\pmod p$ (Lemma~\ref{lem:defjac}); for $2r<p$ the roles are exchanged, with $p(2(m-j-1)+1+(2-2\mu)v)$. Modulo $p$, $(p-s)!\equiv(-1)^s/(s-1)!$ and $(p-2s)!\equiv1/(2s-1)!$, so for $2r>p$ and $s=p-r$ the $r$-dependent factor is $\frac{-(2r-p)!}{r^2r!^2}\binom{2s}s\equiv-\frac2{s^3}$, and the same value arises for $2r<p$ with $s=r$. The two linear factors add up to $(2j+1+2\mu v)+(2m-2j-1+(2-2\mu)v)=2N$, so the terms with $r\ne0$ sum to
+\[
+2p^3N^3S^{(\mu)}_{m-1}(v)\sum_{s<p/2}\Bigl(-\frac2{s^3}\Bigr)=-4p^3H^{(3)}_{(p-1)/2}N^3S^{(\mu)}_{m-1}\equiv8p^3B\,N^3S^{(\mu)}_{m-1}\pmod{p^4},
+\]
+by $H^{(3)}_{(p-1)/2}\equiv-2B\pmod p$ \cite{Leh}.
+
+Taking $\langle\cdot\rangle$, $\delta_{mp}(pv)\equiv\delta_m-\frac{p^3B}3\bigl(\frac23N^3\delta_m+\frac{16}3N^3\delta_{m-1}-\frac23v^3\delta_m\bigr)+8p^3BN^3\delta_{m-1}$, which is the claim since $8-\frac{16}9=\frac{56}9$; multiplying by $1+h_pv^3$ gives the (DL$_p$) form. All terms are $p$-integral because $m<p$. The two certificates and $D^{(\mu)}_1$ are checked symbolically, Lemma~\ref{lem:dombinterp} for $n\le14$, the value $-2/s^3$ of the $r$-factor for $p<60$, and the theorem for $p\le13$ and all $m<p$ and for $17\le p\le23$, $m\le6$ ($50$ of $50$), in \repofile{scripts/conjB_E_interp/domb_DL_proof.py} (\repofile{data/anomalous/outside/conjB_domb_DL_proof.txt}).
+\end{proof}
+
+With Theorem~\ref{thm:DL6A} for the Franel side, both good sides of Lemma~\ref{lem:f72combo} now satisfy proved deformed Lucas congruences, and their constants $h_p$ combine to the observed one for $(17,6,72)$: $2\cdot(-\frac29)-(-1)=\frac59$. What is still missing for (DL$_p$) for $(17,6,72)$ is a transfer through the two exact transforms, that is, their digit expansion modulo $(p^4,v^4)$, where the blocks with $p\nmid k$ do not drop out (Observation~\ref{obs:f72combo}(3)).
 
 
 \begin{observation}[the companion block at second order]\label{obs:companion}

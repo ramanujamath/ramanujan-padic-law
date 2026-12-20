@@ -1,0 +1,6 @@
+(a) certificate 1: True
+(a) certificate 2: True
+(b) (1+v)^3 D1 - 4(mu^3+(1-mu)^3)v^3 mod v^4: True
+(c) lem:dombinterp(1), n<=14: True   (2), 1<=n<=14: True
+(d) r-factor == -2/s^3 mod p, 5<=p<60: True
+(e) thm:DLdomb: 50 of 50
