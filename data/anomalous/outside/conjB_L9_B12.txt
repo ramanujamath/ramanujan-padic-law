@@ -1,0 +1,15 @@
+last step of lem:L9B12, difference mod p^4 as polynomial in k: -26*B*k*p**3*(k - 2)*(k - 1)/81
+11 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+13 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+17 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+19 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+23 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+29 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+31 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+37 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+41 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+43 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+47 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+53 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+59 SP1:ok id1:ok SP2:ok id2:ok B1:ok B2:ok Jprime:ok GHr2:ok H3M:ok Y2:ok
+failures: []
