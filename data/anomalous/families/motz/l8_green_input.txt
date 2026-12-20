@@ -1,0 +1,21 @@
+(1) -A/(12h) = eta(2t)^2 eta(4t)^2/(eta(t)^4 eta(8t)^4) as q-series to q^198: True
+(1) f = -A/(12h) = q^-1 + 4q^0 + 12q^1 + 32q^2 + 74q^3 + 160q^4 + 328q^5 ...; integral up to q^198: True
+(1) f|W8 + f at (0.11 + 0.41j) : 5.17e-25  (|f| = 16.671 )
+(1) f|W8 + f at (-0.3 + 0.37j) : 9.03e-25  (|f| = 8.8196 )
+(1) f at the cusp 1/2: |f|gamma| at y=3, 6: 7.9985 8.0  (bounded: holomorphic there)
+(1) f at the cusp 1/4: |f|gamma| at y=3, 6: 4.0 4.0  (bounded: holomorphic there)
+(1b) 32 t(iota tau) t(tau) - 1 at (0.13 + 0.5j) : 1.57e-25
+(1b) 32 t(iota tau) t(tau) - 1 at (-0.21 + 0.37j) : 1.55e-25
+(2) principal part of the lift: {((0, 0), -1.0): np.float64(1.0), ((1, 7), -0.125): np.float64(-8.0), ((3, 5), -0.125): np.float64(-8.0), ((5, 3), -0.125): np.float64(-8.0), ((7, 1), -0.125): np.float64(-8.0)}
+(2) number of coefficients up to q^1: 89  non-integral: 0
+(2) principal part = q^-1 e_0 - 8 q^-1/8 sum_{A_8} e_mu: True
+(3) z = 1/160: D_tau = -160, E = Q(sqrt -40, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: True; sqrt2 in E: False
+(3) z = 1/800: D_tau = -288, E = Q(sqrt-2) (same CM field as u_pm); quartic splits over E as degrees [4]; sqrt(2P(z)) in E: False; sqrt2 in E: False
+(3) z = 1/156832: D_tau = -928, E = Q(sqrt -232, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: True; sqrt2 in E: False
+(3) z = -1/1568: D_tau = -352, E = Q(sqrt -88, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: False; sqrt2 in E: False
+(3) z = -1/32: D_tau = -96, E = Q(sqrt -24, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: False; sqrt2 in E: False
+(3) z = 1/64: D_tau = -96, E = Q(sqrt -24, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: True; sqrt2 in E: False
+(3) z = 1/1600: D_tau = -352, E = Q(sqrt -88, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: True; sqrt2 in E: False
+(3) z = -1/128: D_tau = -160, E = Q(sqrt -40, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: True; sqrt2 in E: False
+(3) z = -1/768: D_tau = -288, E = Q(sqrt-2) (same CM field as u_pm); quartic splits over E as degrees [4]; sqrt(2P(z)) in E: True; sqrt2 in E: False
+(3) z = -1/156800: D_tau = -928, E = Q(sqrt -232, sqrt -2); quartic splits over E as degrees [2, 2]; sqrt(2P(z)) in E: True; sqrt2 in E: False
