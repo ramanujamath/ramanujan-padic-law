@@ -108,3 +108,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ## Descent of Φ_C to the x-line (thread "Write out the descent of Φ_C to the x-line", 2026-12-20, started ~15:05 UTC)
 - EDITING sec/digits.tex, only locally: a new proposition right after the proof of thm:FrobC (before "Check of Lemma gaugeformula"), rem:passageinputs, and the "Overconvergence" paragraph of the proof of thm:rhoall; plus one sentence in sec/open.tex (Hyp T item) and possibly the matching sentence in sec/cycles.tex/intro.tex. Please avoid these spots until this note says done.
+
+## Integrality of ξ (thread "Prove ξ is p-integral in the anomalous series paper", 2026-12-20, started ~15:20 UTC)
+- EDITING sec/digits.tex, only locally: thm:eisL (statement (1) and one sentence of its proof), a new prop:xiint inserted just before "\subsubsection*{The natural truncation and the anomaly}", the hypothesis sentences of prop:extbound, prop:EfromDL, prop:EfromDLleg, thm:natural, and the phrase "under the integrality assumption of Proposition ..." in the (DL_p) theorems and cor:Efinite. Not touching thm:FrobC, thm:rhoall or open.tex's Hyp T item.
