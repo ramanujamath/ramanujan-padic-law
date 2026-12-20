@@ -76,8 +76,33 @@ def part_b(pmax=50):
             ok = (dd.numerator % (p*p) == 0) if dd.denominator % p else 'skip'
             out.append(f"(b) ({A}+{B}n, {z}) p={p}: block == T1+pY mod p^2: {ok}")
 
+def part_c(pmax=60):
+    """Round 10: 128 p v_{p-1} (T1 + pY) == V2 - v_p R_{p-1}(p) mod p^4, with
+    V2 = sum_{k<p} (A+B(p+k)) v_{p+k} z^k and R_{p-1}(e) the deformed Ramanujan truncation
+    (r_k(p) solves the recurrence at index p+k with r_{-1}=0, r_0=1)."""
+    for (A, B, z) in SERIES:
+        for p in primerange(11, pmax):
+            if any(t % p == 0 for t in (A, B, z.numerator, z.denominator)): continue
+            v = [Fr(1), Fr(8)]
+            for n in range(2, 2*p): v.append((P(n)*v[-1]-Q(n)*v[-2])/Fr(n**3))
+            r = [Fr(0), Fr(1)]
+            for k in range(1, p): n = p+k; r.append((P(n)*r[-1]-Q(n)*r[-2])/Fr(n**3))
+            r = r[1:]
+            V2 = sum((A+B*(p+k))*v[p+k]*z**k for k in range(p))
+            Rp = sum((A+B*(p+k))*r[k]*z**k for k in range(p))
+            w = D(0, 1)
+            sg = [D(0), (D(-1)*(2*w-1)*(2*w+1))*((w+1)*(w+1)*(w+1)).inv()]
+            for k in range(2, p):
+                n = w+k
+                sg.append((n*n*n).inv()*((2*(2*n-1)*(12*n*n-12*n+4))*sg[-1]-(128*(n-1)*(2*n-3)*(2*n-1))*sg[-2]))
+            T1 = sum((A+B*k)*sg[k].a*z**k for k in range(p))
+            Y = sum((B*sg[k].a+(A+B*k)*sg[k].b)*z**k for k in range(p))
+            dd = V2-v[p]*Rp-128*p*v[p-1]*(T1+p*Y)
+            ok = (dd.numerator % p**4 == 0) if dd.denominator % p else 'skip'
+            out.append(f"(c) ({A}+{B}n, {z}) p={p}: V2 - v_p R(p) == 128 p v_(p-1)(T1+pY) mod p^4: {ok}")
+
 if __name__ == "__main__":
-    part_a(); part_b()
+    part_a(); part_b(); part_c()
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
     fn = os.path.join(root, "data", "anomalous", "outside", "conjB_L8_y_deform.txt")
     open(fn, "w").write("\n".join(out)+"\n")
