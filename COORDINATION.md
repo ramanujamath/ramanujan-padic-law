@@ -130,3 +130,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ## L8 companion laws Y mod p, T1 mod p^2 (thread "Prove the L8 companion laws", 2026-12-20, started ~15:20 UTC)
 - EDITING sec/digits.tex only locally: rem:Yresidue, rem:L8T1proof, and new material inserted between rem:Yresidue and rem:companion. Not touching prop:L8archint / prop:L8archKp / prop:L8archmom / obs:L8archconj / rem:L8archint (archimedean thread). New scripts under scripts/conjB_L8_companion/.
+
+## Four large series (thread "Extend the theory to the four large series", 2026-12-20, started ~15:16 UTC)
+- EDITING, only locally: sec/digits.tex a new prop:G2large right after cor:G2all; the Leg sentence of thm:FrobC ("eleven" -> "twelve", Row 25 of Jha); the count sentences "61"/"50"/"eleven" in the paragraph after thm:FrobC (rem:passageinputs area), On (rho) paragraph, the series-count list before lem:hform, thm:eisL statement (first sentence only); sec/structure.tex the sentence after prop:legpull; sec/open.tex Hyp T item, p^3 item (count only) and the "four series with a large p^4 fit" item; sec/conj.tex obs:gauss (one added sentence); also resolve the committed merge-conflict markers in sec/open.tex (unit-exponent item). Not touching thm:G2all's proof, prop:FrobCdescent, prop:xiint, rem:Yresidue/L8 material.
