@@ -4,3 +4,8 @@
 (b) p=17: exact identities of lem:euler2 at a=-1/3: True
 (c) reductions of gamma_k, c_k and the k=0 values, 11 <= p < 120: failures []
 (d) lem:leg54M2 values and (M2)-(M5), 11 <= p < 120: failures []
+(e) p=11: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True
+(e) p=13: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True
+(e) p=17: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True
+(e) p=19: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True
+(e) p=23: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True

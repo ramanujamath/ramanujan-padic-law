@@ -3,7 +3,8 @@
  (a) lem:euler2(2) as an identity of rational functions of a, r <= 6;
  (b) the exact identities of lem:euler2 at a = -1/3 (sums over r < p), p = 11, 13, 17;
  (c) the reductions of gamma_k, c_k modulo p (resp. p^2) and the k = 0 values, 11 <= p < PMAX;
- (d) H2_M, H2_[p/6], H3_M, sum_{r<=M} t(M,r) H_r/r modulo p, and (M2)-(M5), 11 <= p < PMAX.
+ (d) H2_M, H2_[p/6], H3_M, sum_{r<=M} t(M,r) H_r/r modulo p, and (M2)-(M5), 11 <= p < PMAX;
+ (e) rem:leg54V: the reflection identity, the Euler convolution at eps = -p, and (V1) in reflected form, p = 11..23.
 Usage: python3 scripts/conjB_leg54_M_proofs.py [PMAX]   (default 120)"""
 import sys
 import sympy as sp
@@ -71,6 +72,19 @@ def part_cd(PMAX):
         if not ok: badd.append(p)
     print(f'(c) reductions of gamma_k, c_k and the k=0 values, 11 <= p < {PMAX}: failures', badc)
     print(f'(d) lem:leg54M2 values and (M2)-(M5), 11 <= p < {PMAX}: failures', badd)
+def part_e():
+    def poch(x, n):
+        r = F(1)
+        for i in range(n): r *= x+i
+        return r
+    Gd = lambda r, e: poch(F(1, 3)+e, r)*poch(F(2, 3)+e, r)/poch(1+e, r)**2
+    for p in (11, 13, 17, 19, 23):
+        G = lambda r: F(factorial(3*r), factorial(r)**3*27**r); Gp = Gd(p, 0)
+        ok = all(G(r)*r*r*Gd(p-r, -p) == p*p*Gp for r in range(1, p))
+        ok &= all(Gd(r, -p)*comb(p-1, r) == sum(comb(p, r-k)*G(k)/comb(p-1, k) for k in range(r+1)) for r in range(p))
+        S = sum(Gd(r, -p)/(p-r) for r in range(1, p)); q = F(pow(3, p-1)-1, p); B = F(str(sp.bernoulli(p-3)))
+        ok &= vp(S-F(6)/F(27)**p*(-F(27, 2)*q-F(27, 2)*p*q*q+p*p*(F(55, 3)*B-F(9, 2)*q**3)), p) >= 3
+        print(f'(e) p={p}: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form:', ok)
 if __name__ == '__main__':
     PMAX = int(sys.argv[1]) if len(sys.argv) > 1 else 120
-    part_a(); part_b(); part_cd(PMAX)
+    part_a(); part_b(); part_cd(PMAX); part_e()
