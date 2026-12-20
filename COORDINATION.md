@@ -114,3 +114,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ## Inert-prime inputs (B), (I1), (I2), (I4) (thread "Write out the inert-prime inputs", 2026-12-20, started ~15:10 UTC)
 - EDITING sec/inert.tex (statements of thm:SpDwork, lem:LDord, prop:LD, cor:Sp5, cor:Sp, thm:G3inert; the "Inputs" paragraph, replaced by a new subsection subsec:inertinputs), plus one-line edits: sec/digits.tex statements of prop:legSp and thm:leginert and the "would enlarge S" sentence in the leg unit-primes computation; sec/open.tex "Inert primes" item only; sec/form.tex line on "given input (I1)"; sec/intro.tex the two sentences on (I1), (I2), (I4). Please avoid these spots until this note says done.
+
+## L8 archimedean integral (thread "Prove the L8 archimedean integral equals log 2", 2026-12-20, started ~14:55 UTC)
+- EDITING sec/digits.tex, only locally: rem:L8archint and one new proposition/observation right after it (before obs:L8archV); new script scripts/conjB_L8_archimedean_moments.py. Please avoid rem:L8archint until this note says done.
