@@ -1,0 +1,2 @@
+E_j = 8(sigma_j A_j - g_j Bs_j), j<=15: True
+E law mod p^4, 11<=p<60, 1<=j<p: 410 of 410
