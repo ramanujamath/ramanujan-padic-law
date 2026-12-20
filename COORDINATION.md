@@ -94,3 +94,14 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - Similarly u_p mod p⁴ ⇔ Σ_{0<r<p} f_r C(p,r)(−8)^{−r} mod p⁴, and the 9-side sum Σ a_k/(k 9^k) plays the same role.
 - Status: (17,6,72) (E) proved for 11 ≤ p < 200 only. A uniform proof needs a genuinely new input (e.g. a modular or
   Dwork-type argument for u_{mp} mod p⁴ with the Kummer twist of lem:f72twist). Recommend no further rounds on this route.
+
+## Round 11 (2026-12-20) — F_p modulo p⁴ (from the author's Jarvis–Verrill preprint)
+
+- The author's preprint "A lift of the Jarvis–Verrill symmetry ..." proves F_p ≡ 6 + 5(p/3)p²B_{p−2}(1/3) mod p³ (its Thm 9.12;
+  matches our numbers, 7 ≤ p < 60) and gives the second Franel solution in closed form (its Lemma 9.18:
+  y_n = (1/8)Σ_k C(n,k)³[H^{(2)}_k + H^{(2)}_{n−k} + 3(H_k − H_{n−k})²], checked n ≤ 15).
+- The p³ digit of F_p is NOT a small rational combination of B_{p−3}, q_p(2), q_p(3) (degree ≤ 3), (p/3)B_{p−2}(1/3)·q's,
+  (p/3)B_{2p−3}(1/3), E_{p−3}, B_{p−2}(1/4) (lattice search 23 ≤ p < 260; script f72_Fp_mod_p4_fit.py, sanity check on the p²
+  digit recovers the known coefficient). It probably needs a new constant (e.g. a finite trilogarithm at 1/9 or a cube root of 1).
+- Also: F_p mod p⁴ only fixes α_p(0) in (DL_p) (the case m = 1 defines α_p), so a closed form for it would not prove (DL_p);
+  the content of (DL_p) is the consistency for m ≥ 2. Recommend stopping the (17,6,72) work here.
