@@ -1,0 +1,6 @@
+(a) lam=8: operator identity: True
+(a) lam=9: operator identity: True
+(b) lam=8: exact transform mod v^7, n<=12: True
+(b) lam=9: exact transform mod v^7, n<=12: True
+(c) u_n = sum C(n,k) 9^(n-k)(-1)^k a_k, n<=30: True
+(d) G == (-1)^k rho^6A(v) - v^3 E mod v^4, k<=12: True

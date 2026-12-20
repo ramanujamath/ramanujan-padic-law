@@ -1,0 +1,1 @@
+8-side and 9-side decoupled transforms together, n<=24: rho in the affine span mod v^4: False

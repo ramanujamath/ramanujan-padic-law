@@ -57,3 +57,17 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - Added to obs:interp1767; script scripts/conjB_E_interp/f72_E_law.py, output data/anomalous/outside/conjB_f72_E_law.txt.
 - Still open for (17,6,72): prove this law; carry it and thm:DL6A through the double expansion of T_{mp}(pv)
   (blocks k = jp + r, exact 6A shifting split already recorded) to get (DL_p) with h_p = (5/9)p³B_{p−3}.
+
+## Round 8 (2026-12-20) — (17,6,72): exact twisted transform
+
+- New lem:f72twist (proved): rho_n(v) = Σ_k C°(n+v,k+v) λ^{n−k} G_k(v) EXACTLY, where G solves the good-side deformed
+  recurrence with forcing v²·binom(−v,k)·λ^k (Kummer twist (1+λw)^{−v} at the good side's singular point w = −1/λ).
+  λ = 8: good side 6A (Franel, sign-flipped); λ = 9: good side (10,3,9), a_k = Σ_j C(k,j)²C(2j,j) (new identity
+  u_n = Σ_k C(n,k)9^{n−k}(−1)^k a_k). For λ = 8, G ≡ g − v³E mod v⁴, so the round-7 E-law is equivalent (given thm:DL6A)
+  to a 6A-shaped congruence for G with an extra term −(14/9)p³Bv³(g_j − (−8)^j).
+- Negative: decoupled outer deformations on both sides (λ = 8 and 9, all (λ1, η, κ)) do not interpolate rho mod v⁴
+  (consistent for n ≤ 16 by accident, inconsistent for n ≤ 24). Scripts: scripts/conjB_E_interp/f72_twist.py,
+  f72_outer_rank89.py; outputs in data/anomalous/outside/conjB_f72_twist.txt, conjB_f72_outer_rank89.txt.
+- Why the twisted G can't come from Gamma sums: the forcing (−8)^k/k is exponential, while boundary terms of Franel/(10,3,9)
+  Gamma sums are rational in n. A proof of the G-law needs a new method (e.g. the exact formula E_j = 8Σ_{i≤j}
+  (σ_j g_{i−1} − g_j σ_{i−1})/i with block transfer matrices across k = tp, reducing to truncated Franel-type sums).
