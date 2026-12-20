@@ -1,0 +1,26 @@
+(1) F(z(tau)) = A(tau) at (0.0 + 1.225j)                       ok 
+(2) A^2 = eta^16/eta2^8 + 64 eta2^16/eta^8 at (0.0 + 1.225j)   ok 
+(3) g = D^3 Phi at (0.0 + 1.225j)                              ok 
+(1) F(z(tau)) = A(tau) at (0.13 + 1.05j)                       ok 
+(2) A^2 = eta^16/eta2^8 + 64 eta2^16/eta^8 at (0.13 + 1.05j)   ok 
+(3) g = D^3 Phi at (0.13 + 1.05j)                              ok 
+(4) g|iota = g at (0.3 + 0.9j)                                 ok 
+(4) g|iota = g at (0.6 + 0.5j)                                 ok 
+(5) eta^8/eta2^4(w) = A(w)/sqrt2 and t(w) = -1                 ok 
+(6) eta^4 eta2^4 | (1, 0, 2, 1) = chi_A = -1                   ok 
+(6) eta^4 eta2^4 | (1, 1, 2, 3) = chi_A = +1                   ok 
+(6) eta^4 eta2^4 | (1, 1, 0, 1) = chi_A = -1                   ok 
+(7a) R_2R_0 Q_1(cosh d(tau,w)) = -2(w-wbar)^2/((tau-w)^2(tau-wbar)^2) ok 
+(7b) R_2R_0 Im[Psi'+iPsi/y] = 2i Psi'''                        ok 
+(7c) Delta Im[Psi'+iPsi/y] = -2 Im[...]                        ok 
+(8) L = R at (0.0 + 1.225j)                                    ok (0.200095042, 0.200094356)
+(8) L = R at (0.31 + 0.97j)                                    ok (0.210886656, 0.210887015)
+(8) L = R at (-0.2 + 1.4j)                                     ok (0.227311461, 0.227310790)
+(8) L(W_2 tau) = -L(tau), R(W_2 tau) = -R(tau)                 ok 
+(9) (b/c) zA/Dz = sqrt6 at tau_0 (b=8, c=2sqrt3)               ok 
+(9) u(tau_0) = (3-2sqrt2)^2                                    ok 
+(10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N=5 (numerical only) ok 
+(10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N=9 (numerical only) ok 
+(10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N=11 (numerical only) ok 
+(10) z(tau_N) = z_N and (b/c) zA/Dz = sqrt(2N), N=29 (numerical only) ok 
+ALL OK
