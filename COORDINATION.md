@@ -71,3 +71,15 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - Why the twisted G can't come from Gamma sums: the forcing (−8)^k/k is exponential, while boundary terms of Franel/(10,3,9)
   Gamma sums are rational in n. A proof of the G-law needs a new method (e.g. the exact formula E_j = 8Σ_{i≤j}
   (σ_j g_{i−1} − g_j σ_{i−1})/i with block transfer matrices across k = tp, reducing to truncated Franel-type sums).
+
+## Round 9 (2026-12-20) — (17,6,72): block-by-block attempt on the v³ rule
+
+- Exact block identity: E_{jp+r} = E_{jp}·ϱ_r(pj) + E_{jp−1}·S_r(pj) + (−8)^{jp}·𝔈_r(pj) (signed 6A solutions with parameter
+  w = pj; 𝔈 has forcing (−1)^{r−1}8^r/(r+w), 𝔈_r(0) = E_r). Recorded after lem:f72twist.
+- Start-up j = 1 ⇔ 8p²(σ_p A_{p−1} − g_p S_{p−1}) ≡ −8q_p(8) + (20/3)p²B mod p³ (checked p = 13, 17, 19;
+  scripts/conjB_E_interp/f72_startup_check.py). A_{p−1} = Σ_{k≤p−2}(−1)^k f_k/(k+1) ≡ −q_p(8) mod p (numerically).
+- Obstacle: every block crossing needs congruences mod p³ for truncated Franel sums (with 1/k, harmonic weights, and sums of
+  the second Franel solution σ). The literature has only mod-p versions (Sun, Adv. Appl. Math. 51 (2013), Remark 1.1:
+  Σ f_k/(k8^k) ≡ 3q_p(2) mod p). The F-side log congruence Σ f_r/(r8^r) ≡ (1/p)log_p(8^{p−1}) mod p³ holds for 17 ≤ p < 80
+  (checked again) but is unproved. The second solution σ has no simple harmonic-Franel closed form (fit with H_k, H_{n−k}, H_n fails).
+- Recommendation: (17,6,72) stays numerical (proved for p < 200) unless someone proves Franel supercongruences mod p³.

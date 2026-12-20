@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.20)  20 DEC 2026 14:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.20)  20 DEC 2026 14:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1074,7 +1074,7 @@ it/10.95 ;  J[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 j\OT1/cmr/m/n/10.95 ) =
 ][][]\OML/cmm/m/it/10.95 ;
  []
 
-
+[123]
 Overfull \hbox (31.97604pt too wide) detected at line 3125
 \OML/cmm/m/it/10.95 T[] \OMS/cmsy/m/n/10.95 ^^Q [] []\OT1/cmr/m/n/10.95 (1 + 6\
 OML/cmm/m/it/10.95 n\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 z[] [] t\OT1/cmr/m/
@@ -1086,7 +1086,7 @@ n; k\OT1/cmr/m/n/10.95 )([]\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 )\OML/cmm/m/
 it/10.95 :
  []
 
-[123] [124]
+[124]
 Underfull \hbox (badness 10000) in paragraph at lines 3164--3165
 []\T1/cmr/m/it/10.95 Remark \T1/cmr/m/n/10.95 4.150 (the el-lip-tic in-te-gral)
 \T1/cmr/m/it/10.95 . \T1/cmr/m/n/10.95 Nu-mer-i-cally ([]$\T1/cmtt/m/n/10.95 sc
@@ -1100,13 +1100,7 @@ ta / anomalous / outside / conjB _ L8 _ archimedean _ integral . txt$[]\T1/cmr/
 m/n/10.95 ) $[][]\OT1/cmr/m/n/10.95 (3 \OMS/cmsy/m/n/10.95 ^^@
  []
 
-[125] [126] [127]
-Underfull \vbox (badness 1552) has occurred while \output is active []
-
-[128] [129]
-Underfull \vbox (badness 2229) has occurred while \output is active []
-
-[130] [131]
+[125] [126] [127] [128] [129] [130] [131]
 Underfull \hbox (badness 2644) in paragraph at lines 3331--3332
 []\T1/cmr/m/it/10.95 What does not work \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.9
 5 notes / survey / leg _ goodside _ literature . md$[]\T1/cmr/m/n/10.95 , []$\T
@@ -1132,7 +1126,10 @@ m/m/it/10.95 ^^_[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 )
 \OML/cmm/m/it/10.95 p \OT1/cmr/m/n/10.95 +
  []
 
-[134] [135] [136] [137]
+[134] [135] [136]
+Underfull \vbox (badness 1577) has occurred while \output is active []
+
+[137]
 Underfull \hbox (badness 10000) in paragraph at lines 3481--3482
 []\T1/cmr/m/it/10.95 Evaluation \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.95 script
 s / leg _ g1z _ local . py$[]\T1/cmr/m/n/10.95 , []$\T1/cmtt/m/n/10.95 scripts 
@@ -1187,6 +1184,9 @@ C[]\OT1/cmr/m/n/10.95 ) =
  []
 
 [147] [148] [149] [150] [151] [152] [153] [154] [155]
+Underfull \vbox (badness 7649) has occurred while \output is active []
+
+[156]
 Underfull \hbox (badness 6526) in paragraph at lines 3902--3903
 []\T1/cmr/bx/n/10.95 Corollary 4.188 \T1/cmr/m/n/10.95 (the unit ex-po-nents of
  the six re-al-quadratic Leg-en-dre--type se-
@@ -1198,7 +1198,7 @@ Underfull \hbox (badness 4416) in paragraph at lines 3902--3903
 ) (The-o-rem []4.178[]), the unit ex-po-nents of the five Leg54 se-ries
  []
 
-[156] [157] [158]
+[157] [158]
 Overfull \hbox (74.26924pt too wide) detected at line 3964
 []\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 m \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/
 it/10.95 j\OT1/cmr/m/n/10.95 )[][]\OML/cmm/m/it/10.95 ^^U[]x[] \OT1/cmr/m/n/10.
@@ -1668,7 +1668,7 @@ Package rerunfilecheck Info: File `anomalous_series.out' has not changed.
 Here is how much of TeX's memory you used:
  13546 strings out of 476106
  197007 string characters out of 5793932
- 2033975 words of memory out of 5000000
+ 2032975 words of memory out of 5000000
  34099 multiletter control sequences out of 15000+600000
  588504 words of font info for 123 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
@@ -1715,10 +1715,10 @@ fm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7
 pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.p
 fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb
 >
-Output written on anomalous_series.pdf (307 pages, 2916983 bytes).
+Output written on anomalous_series.pdf (307 pages, 2919342 bytes).
 PDF statistics:
- 7822 PDF objects out of 8907 (max. 8388607)
- 6703 compressed objects within 68 object streams
+ 7824 PDF objects out of 8907 (max. 8388607)
+ 6705 compressed objects within 68 object streams
  1067 named destinations out of 1200 (max. 500000)
  409 words of extra memory for PDF output out of 10000 (max. 10000000)
 

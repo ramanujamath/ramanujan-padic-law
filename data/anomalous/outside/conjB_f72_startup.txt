@@ -1,0 +1,3 @@
+13 v(X_p - target) = 3
+17 v(X_p - target) = 3
+19 v(X_p - target) = 3
