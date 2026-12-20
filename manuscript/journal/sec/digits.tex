@@ -3190,6 +3190,28 @@ Taking $\langle\cdot\rangle$, $\delta_{mp}(pv)\equiv\delta_m-\frac{p^3B}3\bigl(\
 
 With Theorem~\ref{thm:DL6A} for the Franel side, both good sides of Lemma~\ref{lem:f72combo} now satisfy proved deformed Lucas congruences, and their constants $h_p$ combine to the observed one for $(17,6,72)$: $2\cdot(-\frac29)-(-1)=\frac59$. What is still missing for (DL$_p$) for $(17,6,72)$ is a transfer through the two exact transforms, that is, their digit expansion modulo $(p^4,v^4)$, where the blocks with $p\nmid k$ do not drop out (Observation~\ref{obs:f72combo}(3)).
 
+The Franel transform can be replaced by a third pull-back, so that only geometric pull-backs of good families enter. Let $A_k(v)$ be the coefficients of the Frobenius solution of Ap\'ery's family, $A_0=1$ and $(k+v)^3A_k=(2k+2v-1)\bigl(17(k+v)(k+v-1)+5\bigr)A_{k-1}-(k+v-1)^3A_{k-2}$.
+
+\begin{lemma}[three pull-backs]\label{lem:f72three}
+Put $\tilde Q(u)=1+34u+u^2$,
+\[
+R^{\rm Ap}_n(v)=\sum_{k=0}^n(-1)^k\bigl[u^{n-k}\bigr]\Bigl(\tilde Q(u)^{n+v-1/2}(1-u^2)\Bigr)A_k(v),
+\]
+and let $R_n$, $R^{(9)}_n$ be the transforms of Lemma~\ref{lem:f72combo} over Domb's family and over $(7,3,81,0)$. Then $R^{\rm Ap}_n\equiv r_n+\frac12v^3\binom{2n}n\bigl(e_n+e^{(9)}_n\bigr)\pmod{v^4}$, and hence, for $(17,6,72)$ and all $n\ge0$,
+\[
+r_n\equiv R_n+R^{(9)}_n-R^{\rm Ap}_n\pmod{v^4}.
+\]
+\end{lemma}
+\begin{proof}
+With $u=-w$ the pair $(17,6,72)$ over Ap\'ery of Theorem~\ref{thm:pullbacks} reads $x=u/\tilde Q(u)$, and one has $L_C\circ\sqrt{\tilde Q}=\sqrt{\tilde Q}\,(1-u^2)^{-1}L_{\rm Ap}$, with $L_{\rm Ap}=\theta_u^3+u(2\theta_u+1)(17\theta_u^2+17\theta_u+5)+u^2(\theta_u+1)^3$ (checked on $\sqrt{\tilde Q}\,u^s$ with $s$ symbolic). Lagrange inversion as in the proof of Lemma~\ref{lem:f72combo}, now with $\phi=\tilde Q$ and $\tilde Q-u\tilde Q'=1-u^2$, gives $x^v\sum R^{\rm Ap}_nx^n=\sqrt{\tilde Q}\,u^v\sum_k(-1)^kA_ku^k$, so $L_C(x^v\sum R^{\rm Ap}_nx^n)=v^3u^v\sqrt{\tilde Q}/(1-u^2)$, while $v^3x^v=v^3u^v\tilde Q^{-v}$. Since $1-32x=(1+u)^2/\tilde Q$ and $1-36x=(1-u)^2/\tilde Q$,
+\[
+\frac{\sqrt{\tilde Q}}{1-u^2}=\frac12\Bigl(\frac1{\sqrt{1-32x}}+\frac1{\sqrt{1-36x}}\Bigr),
+\]
+so the right side of the recurrence for $R^{\rm Ap}-r$ is, modulo $v^4$, $v^3$ times the sum of the right sides for $R-r$ and $R^{(9)}-r$ found in the proof of Lemma~\ref{lem:f72combo}. The operator identity, the algebraic identity and both congruences (exactly for $n\le10$, modulo $2^{61}-1$ for $n\le30$) are checked in \repofile{scripts/conjB_E_interp/f72_three_pullbacks.py} (\repofile{data/anomalous/outside/conjB_f72_three_pullbacks.txt}).
+\end{proof}
+
+So $x^v\sum r_nx^n$ is, modulo $v^4$, the sum of the three pulled-back Frobenius solutions with signs $+,+,-$, and again the constants add up: $-\frac29-\frac16-(-\frac{17}{18})=\frac59$ (Observation~\ref{obs:f72combo}(2)). Ap\'ery's $A_n(v)$ is also a combination of Gamma sums, $A_n\equiv\frac7{36}T^{(1/2)}_n+\frac{31}{24}T^{(1)}_n-\frac7{12}T^{(3/2)}_n+\frac7{72}T^{(2)}_n\pmod{v^4}$ with $T^{(\lambda)}_n=\sum_k\binom{n+v}{k+\lambda v}^{\circ\,2}\bigl(\Gamma_{1+\lambda}(n+k)/(\Gamma_\lambda(k)\Gamma_1(n))\bigr)^2$ (checked for $n\le16$, not proved), so its (DL$_p$) can presumably be proved as in Theorem~\ref{thm:DLdomb}, with terms off the multiples of $p$ of order $p^2$ as for L5. This does not remove the remaining difficulty. A Frobenius-transport argument along the three pull-backs, with the mirror maps matched ($q_x=\pm q_w$), compares the Frobenius structure of $(17,6,72)$ for the lift $x\mapsto x^p$ with that for the excellent lift through a single transport between $x(w)^p$ and $x(w^p)$, the same for all three; at the level of coefficients this is again the digit expansion of the transforms, with the blocks $p\nmid k$ of Observation~\ref{obs:f72combo}(3) and their truncated sums modulo $p^3$. We have not found a way around these sums.
+
 
 \begin{observation}[the companion block at second order]\label{obs:companion}
 Expanding $\varsigma_k(p)=p\psi_k(p)$ as in Remark~\ref{rem:nat}(1) gives exactly the congruence

@@ -1,0 +1,6 @@
+(a) operator identity: True
+(b) defect identity: True
+(c) exact over Q, n<=10, failures: []
+(c) mod 2^61-1, n<=30, failures: []
+(d) Apery: A_n == (7/36)T^(1/2) + (31/24)T^(1) - (7/12)T^(3/2) + (7/72)T^(2) mod v^4, n<=16: True
+(e) -2/9 - 1/6 - (-17/18) = 5/9
