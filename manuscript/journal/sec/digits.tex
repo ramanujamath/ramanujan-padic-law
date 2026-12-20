@@ -3638,6 +3638,23 @@ S_p\equiv A\chi(p)p+4c\,\varepsilon_p\,z\Bigl(\frac{1-\lambda z}p\Bigr)\,p^2\sum
 (3) is Corollary~\ref{cor:p2term} combined with (2).
 \end{proof}
 
+\begin{proposition}[the transport to second order]\label{prop:legtransport2}
+In the setting of Proposition~\ref{prop:legtransport}, put $y=\lambda z$, $h=\frac{p-1}2$, $U=(1-y)^h$ (so $U\equiv(\frac{1-\lambda z}p)\pmod p$), $H(t)=\sum_{i=1}^{p-1}t^i/i$, and let $r_{k,m}$ be the coefficient of $t^m$ in $(1-t)^{h-k}H(t)$. Then, exactly,
+\[
+T_1:=\sum_{n<p}(A+Bn)\,s_nz^n=\sum_{k<p}(-1)^kY_k\,E_p(k),\qquad E_p(k)=\sum_{n=k}^{p-1}(A+Bn)\,\lambda^{n-k}\binom{n-\frac12}{n-k}z^n,
+\]
+and modulo $p^2$
+\[
+T_1\equiv U\Bigl(G_1-\frac p2\,\frac{By}{1-y}\,G_0\Bigr)+\frac p2\sum_{k\le h}(-1)^kY_k\sum_{m\le p-1-k}r_{k,m}\bigl(A+B(k+m)\bigr)\lambda^mz^{k+m}+\sum_{h<k<p}(-1)^kY_kE_p(k),
+\]
+with $G_1=\sum_{k\le h}(\alpha+\beta k)Y_kw_0^k$ and $G_0=\sum_{k\le h}Y_kw_0^k$. In the last sum $Y_k\equiv0\pmod p$, so only $E_p(k)\bmod p$ enters.
+\end{proposition}
+\begin{proof}
+The exact identity is the expansion $s_n=\sum_k(-1)^k\lambda^{n-k}\binom{n-1/2}{n-k}Y_k$ of the proof of Proposition~\ref{prop:legtransport}(2), summed against $(A+Bn)z^n$ for $n<p$. For $k\le h$, $E_p(k)$ is $(A+B\theta)$ applied to $x^k$ times the truncation in degrees $\le p-1-k$ of $(1-\lambda x)^{-k-1/2}=(1-\lambda x)^{h-k}(1-\lambda x)^{-p/2}$, at $x=z$. For $1\le i<p$, $\binom{-p/2}i(-1)^i=\frac p{2i}\prod_{l=1}^{i-1}\frac{l+p/2}l\equiv\frac p{2i}\pmod{p^2}$, so $(1-t)^{-p/2}\equiv1+\frac p2H(t)\pmod{(p^2,t^p)}$. Since $(1-t)^{h-k}$ has degree $h-k\le p-1-k$, the truncation of $(1-t)^{-k-1/2}$ is $(1-t)^{h-k}+\frac p2\sum_{m\le p-1-k}r_{k,m}t^m$ modulo $p^2$. With $\theta\bigl[x^k(1-\lambda x)^{h-k}\bigr]=x^k(1-\lambda x)^{h-k}\bigl(k+(k+\frac12)\frac{\lambda x}{1-\lambda x}-\frac p2\frac{\lambda x}{1-\lambda x}\bigr)$, $A+Bk+B(k+\frac12)\frac y{1-y}=\alpha+\beta k$ and $(-1)^kz^k(1-y)^{h-k}=Uw_0^k$, the first part gives $Uw_0^k(\alpha+\beta k-\frac p2\frac{By}{1-y})$ and the second the stated sum. For $h<k<p$, $Y_k\equiv0\pmod p$ by the proof of Proposition~\ref{prop:legtransport}(2).
+\end{proof}
+
+So, for the twelve Legendre-type series, the first digit of the companion sum is the good-side sum $UG_1$ of Proposition~\ref{prop:legtransport}, and its second digit is a good-side expression in the same $Y_k$: the second digit of $G_1$, the sum $G_0$, one harmonic-weighted sum, and the $Y_k/p$ for $k>h$ against truncated binomial sums. Both the claim for each $E_p(k)$ with $k\le h$ and the assembled congruence were checked for all twelve series at all admissible primes $11\le p<140$ ($347$ of $347$; \repofile{scripts/leg_transport_p2.py}). By Observation~\ref{obs:companion} and Corollary~\ref{cor:conjBd2} (with (E) for Leg32 and Leg54, Theorems~\ref{thm:DLleg32red} and~\ref{thm:DLleg54red}), Conjecture~\ref{conj:B} for these series, Leg54 at $\frac1{27000108}$ included, is therefore equivalent to the mod-$p^2$ evaluation of these good-side sums together with the mod-$p$ evaluation of $Y$, the sum of the first $w$-derivative of the deformed second solution; whether $Y$ transports to the good side in the same way is not settled here.
+
 So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone: by Corollary~\ref{cor:rholeg} it is equivalent to the mod $p$ evaluation of $4c\,\varepsilon_pz\bigl(\frac{1-\lambda z}p\bigr)\sum_{k\le(p-1)/2}(\alpha+\beta k)g_kw_0^k\sum_{j\le k}c_j$, a hypergeometric sum weighted by the partial sums of $\sum c_j$, which are inverse-binomial sums of Ap\'ery's $\zeta(2)$ type. For Leg54 at $\frac1{8748}$ ($4c/54=54$) the statement is
 \[
 -54\,\varepsilon_p\,z\Bigl(\frac5p\Bigr)\sum_{k\le\frac{p-1}2}(18+162k)\,g_k\Bigl(\frac{-1}{8640}\Bigr)^k\sum_{j=1}^k\frac{27^j\,j!^3}{j^2\,(3j)!}\equiv\chi_{-3}(p)\Bigl(-\frac25q_p(2)-\frac45q_p(3)\Bigr)\pmod p .
