@@ -1,0 +1,10 @@
+(a) shifted certificate: True
+(a) s-deformed certificate: True  Lambda_0 = 5N(N-1)^2 L: True True True  P_0(N,0)=5N^2(N-1)^3(11N-7): True
+(a) moment certificate, line 1 : True
+(a) moment certificate, line 2 : True
+(b) interpolation rho = T(1,2)-2/5 D1+1/15 D2 mod v^4, n<=40: 41 of 41
+(b) D2 = O(v^3): 41  [v^3]D2 = harmonic sum = recurrence solution: 41 of 41
+(c) derivative form has the ten moments: True
+(d) digit expansions of both lines (p=11,13, three lambdas, m<=3): 36 of 36
+(e) rho_{mp}(pv) congruence, 7<=p<=43, m<=6: 66 of 66
+(e) (DL_p) with h_p=-4/3 p^3 B, alpha_p(w)=2/3 p^3 B (w+1)^2(2w+1): 66 of 66
