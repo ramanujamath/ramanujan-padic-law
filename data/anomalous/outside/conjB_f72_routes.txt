@@ -1,0 +1,19 @@
+(1) p=11 m=1: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=3
+(1) p=11 m=2: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=2
+(1) p=11 m=3: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=3
+(1) p=11 m=4: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=2
+(1) p=13 m=1: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=3
+(1) p=13 m=2: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=2
+(1) p=13 m=3: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=2
+(1) p=13 m=4: min val(T_mp(pv)-T_m)=2, val(p^3e_mp-e_m)=2
+p=11 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=13 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=17 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=19 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=23 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=29 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=31 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=37 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=41 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+p=43 (2) exact identity: True  (3) sum f_r/(r 8^r) == (1/p)log_p 8^(p-1) mod p^3: True
+rank A 20 rank [A|b] 21 (20 moments)
