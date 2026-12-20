@@ -4122,6 +4122,58 @@ with no square of a Fermat quotient. This holds at all primes $7\le p<120$. Latt
 (6) \emph{Two other attempts.} (i) For $(11+70n,-\frac1{768})$ and $(61+462n,\frac1{1600})$ the law for $Y$ modulo $p$ is still unknown: lattice reduction finds no relation of small height with the Fermat quotients of the primes dividing $z\,P(z)$, their products, $\chi_{-4}(p)E_{p-3}$, and the finite dilogarithms $\sum_{k<p}t^k/k^2$ at the four points $t=16z,32z,1-16z,1-32z$ attached to the singular points $\frac1{16},\frac1{32}$ ($29\le p<300$, resp.\ $<380$). The same basis recovers the known laws at $\frac1{64}$ and $-\frac1{128}$. (ii) For L8 at $\frac1{64}$, the two laws together say that $f(w)=\sum_{k<p}(A+B(k+w))\sigma_k(w)z^k\in\Z_{(p)}[[w]]$ agrees in value modulo $p^2$ and in its $w$-derivative modulo $p$ with $-\frac{1-2w}{2w}\bigl(2^{(p-1)w/p}-1\bigr)-\frac p4\chi_{-4}(p)E_{p-3}$, where $2^{(p-1)w/p}=\exp(w\lambda_2)$; its value at $w=p$ is the block law of (2). The coefficient of $w^2$ does not follow this function, and is not a combination of small height of $1$, $\chi_{-4}(p)$, $q_p(2)^{1,2,3}$, $\chi_{-4}(p)q_p(2)^{1,2}$, $E_{p-3}$, $\chi_{-4}(p)E_{p-3}$, $q_p(2)E_{p-3}$, $\chi_{-4}(p)q_p(2)E_{p-3}$, $B_{p-3}$ and the finite trilogarithms at $\frac12$ and $-1$ ($29\le p<420$). So the two laws are not the start of a closed form in $w$.
 \end{remark}
 
+\subsubsection*{The Wronskian argument for $Y$}
+The rest of this block runs the argument of Proposition~\ref{prop:L8wron2} on the $w$-derivative. It reduces the law for $Y$ modulo $p$ to the value at $\tau_z$ of one depleted $p$-adic modular function, built from the truncated companion $s_p$ alone. It does not compute that value.
+
+\begin{lemma}[the deformed truncation error]\label{lem:L8epw}
+For L8 and $p\ge5$, let $\sigma_k(w)$ be as in Proposition~\ref{prop:L8Ydeform} and put $e(w)=P(p+w)\sigma_{p-1}(w)-Q(p+w)\sigma_{p-2}(w)$ and $e_1(w)=Q(p+1+w)\sigma_{p-1}(w)$, both in $\Z_{(p)}[[w]]$. So the deformed truncation $C_{w,<p}=\sum_{k<p}\sigma_k(w)x^k$ satisfies $x^{-w}\mathcal D\bigl(x^wC_{w,<p}\bigr)=(1-4w^2)x+E_p(w)$ with $E_p(w)=-e(w)x^p+e_1(w)x^{p+1}$, and $E_p(0)=E_p$. Then
+\[
+e(0)\equiv\chi_{-4}(p)\,p\pmod{p^2},\qquad e'(0)\equiv2\chi_{-4}(p)\pmod p,\qquad e_1(0)\equiv0\pmod{p^2},\qquad e_1'(0)\equiv0\pmod p .
+\]
+In particular $E'_p=\partial_wE_p(w)|_{w=0}\equiv-2\chi_{-4}(p)\,x^p\pmod p$.
+\end{lemma}
+\begin{proof}
+Write $\chi=\chi_{-4}(p)$ and $h=\frac{p-1}2$. At $w=0$, $e(0)\equiv-8s_{p-1}+384s_{p-2}\pmod{p^2}$ because $s_{p-1}\equiv s_{p-2}\equiv0\pmod p$, so $e(0)\equiv\chi p$ is Lemma~\ref{lem:L8ep}. Also $e_1(0)=Q(p+1)s_{p-1}$ with $p\mid Q(p+1)$ and $p\mid s_{p-1}$, and $e_1'(0)=Q'(p+1)s_{p-1}+Q(p+1)\sigma'_{p-1}(0)\equiv0\pmod p$.
+
+For $e'(0)$, let $r_k(w)$ be the deformed first solution ($r_{-1}=0$, $r_0=1$). The Casoratian $W_k(w)=\sigma_kr_{k-1}-\sigma_{k-1}r_k$ satisfies $(k+w)^3W_k=Q(k+w)W_{k-1}$, $W_1=\sigma_1$. With $\tilde R(w)=P(p+w)r_{p-1}-Q(p+w)r_{p-2}=(p+w)^3r_p(w)$ one has, exactly,
+\[
+e(w)\,r_{p-1}(w)-\tilde R(w)\,\sigma_{p-1}(w)=Q(p+w)\,W_{p-1}(w).
+\]
+Three facts about the factors follow from $r_k(w)=c_k(w)u_k(w)$. Here $c_k(w)=\prod_{i\le k}\frac{2(2i-1+2w)}{i+w}$, and $u_k(w)$ solves $(n+w)^2u_n=(12(n+w)^2-12(n+w)+4)u_{n-1}-32(n-1+w)^2u_{n-2}$ with $u_{-1}=0$, $u_0=1$. This holds because the L8 recurrence is the recurrence of Zagier's sequence $u_n$ conjugated by $\binom{2n}n$, at every index $n+w$. (i) The factor $i=h+1$ of $c_{p-1}$ is $\frac{2(p+2w)}{h+1+w}$, so $r_{p-1}(w)=(p+2w)K(w)u_{p-1}(w)$ with $K\in\Z_{(p)}[[w]]^\times$. Hence $r_{p-1}(0)=v_{p-1}=p\,a$ with $a=K(0)u_{p-1}$, and $r'_{p-1}(0)\equiv2a\pmod p$. Here $a\equiv\frac1p\binom{2p-2}{p-1}u_{p-1}\equiv-\chi\pmod p$, by $\frac1p\binom{2p-2}{p-1}\equiv-1$ and $u_{p-1}\equiv\chi$ (proof of Proposition~\ref{prop:L8Yfrob}). (ii) $c_p(w)$ contains $p+2w$ and $\frac{2(2p-1+2w)}{p+w}$, and $\tilde U(w)=(p+w)^2u_p(w)\in\Z_{(p)}[[w]]$ has $\tilde U(0)=p^2u_p$. So $\tilde R(w)=2(2p-1+2w)(p+2w)K_1(w)\tilde U(w)$ with $K_1\in\Z_{(p)}[[w]]$, whence $\tilde R(0)\equiv0\pmod{p^3}$ and $\tilde R'(0)\equiv0\pmod p$. (iii) $W_{p-1}(w)$ contains $p+2w$ twice, from the factors $2i-1+2w$ at $i=h+1$ and $2i-3+2w$ at $i=h+2$ of $Q(i+w)$. So $W_{p-1}(w)=(p+2w)^2\hat W(w)$ with $\hat W(0)=W_{p-1}/p^2$, and by the closed form $W_{p-1}=2^{5p-11}\binom{2p-2}{p-1}\binom{2p-4}{p-2}/(p-1)^2$ of Remark~\ref{rem:L8laws}(2), with $\frac1p\binom{2p-4}{p-2}\equiv-\frac16$, $\hat W(0)\equiv\frac1{384}\pmod p$.
+
+Differentiate the displayed identity at $w=0$ and reduce modulo $p^2$. On the left, $e'(0)pa+e(0)r'_{p-1}(0)-\tilde R'(0)s_{p-1}-\tilde R(0)\sigma'_{p-1}(0)\equiv pa\,e'(0)-2p$. On the right, $Q'(p)W_{p-1}(0)\equiv0$ and $Q(p)W'_{p-1}(0)\equiv Q(0)\cdot4p\hat W(0)\equiv-384\cdot\frac{4p}{384}=-4p$. So $a\,e'(0)\equiv-2$, and $e'(0)\equiv2\chi\pmod p$.
+\end{proof}
+
+\begin{proposition}[the Wronskian identity for the derivative]\label{prop:L8Ywron}
+For L8 and $p\ge5$ put $s'_p=\sum_{k<p}\sigma'_k(0)x^k$, $\Phi=2s_p/F$, $\phi=\theta_qx/x=F\sqrt P$ and
+\[
+\mathcal C\Phi=3\phi\,\theta_q^2\Phi+3(\theta_q\phi)\,\theta_q\Phi+(\theta_q^2\phi)\,\Phi .
+\]
+Then, exactly as $q$-series, $\theta_q^3\bigl(2s'_p/F\bigr)=2h\,E'_p-\mathcal C\Phi$.
+\end{proposition}
+\begin{proof}
+Adjoin $L=\log x$ with $\theta_xL=1$, so $\theta_qL=\phi$ and $x^w=e^{wL}$. Then $x^{-w}\mathcal D x^w=\mathcal D+w\mathcal D^{(1)}+O(w^2)$ with $\mathcal D(Ly)=L\,\mathcal Dy+\mathcal D^{(1)}y$. Differentiating the defining relation of Lemma~\ref{lem:L8epw} at $w=0$ gives $\mathcal Ds'_p+\mathcal D^{(1)}s_p=E'_p$, that is, $\mathcal D(s'_p+Ls_p)=E'_p+L(x+E_p)$. Bol's identity $\theta_q^3(y/F)=h\,\mathcal Dy$ is formal in $\theta_x$, so it holds on $\Q[[x]][L]$, and it gives $\theta_q^3\bigl(2(s'_p+Ls_p)/F\bigr)=2hE'_p+L\,\theta_q^3\Phi$. Since $\theta_q^3(L\Phi)=L\,\theta_q^3\Phi+\mathcal C\Phi$, the terms with $L$ cancel.
+\end{proof}
+
+\begin{theorem}[the law for $Y$ reduced to one value at $\tau_z$]\label{thm:L8Yred}
+Let $(A+Bn,z)$ and $p$ be as in Theorem~\ref{thm:L8T1law}, $\kappa=2cBz/\sqrt{P(z)}$, $c=32$, and put
+\[
+\Omega=\theta_q^{-2}\bigl((\mathcal C\Phi)^\flat\bigr)-\phi\,\Phi,\qquad\Phi=\frac{2s_p}F .
+\]
+Then
+\[
+Y\equiv\frac{\chi_{-4}(p)\,c_z}8\,E_{p-3}-\frac{\kappa\,\Omega(\tau_z)}{4cz}\pmod p .
+\]
+\end{theorem}
+\begin{proof}
+As in the proof of Proposition~\ref{prop:L8wron2}, $\theta_q(2s'_p/F)=\theta_q^{-2}\bigl([\theta_q^3(2s'_p/F)]^\flat\bigr)+pV\bigl(\theta_qU(2s'_p/F)\bigr)$ exactly, and $U(2s'_p/F)$ is $p$-integral because $s'_p\in\Z_{(p)}[x]$. So, by Proposition~\ref{prop:L8Ywron}, $\theta_q(2s'_p/F)\equiv2\theta_q^{-2}(hE'_p)^\flat-\theta_q^{-2}(\mathcal C\Phi)^\flat\pmod p$. By Lemma~\ref{lem:L8epw} and $x^p\equiv Vx\pmod p$, $2\theta_q^{-2}(hE'_p)^\flat\equiv-4\chi_{-4}(p)\,Vx\cdot\theta_q^{-2}h^\flat$, as in that proof. All functions here are $p$-adic modular with $p$-integral $q$-expansions, so the congruence passes to values at $\tau_z$. There: $\kappa\,\theta_q(2s'_p/F)(\tau_z)=4cz\bigl((A+B\theta)s'_p\bigr)(z)=4cz(Y-BT_0)$ by (E$2_z$) (Proposition~\ref{prop:L8E2z}), by the computation in the proof of Proposition~\ref{prop:L8wron2}; $(Vx)(\tau_z)=z$ and $\kappa(\theta_q^{-2}h^\flat)(\tau_z)\equiv-4c_zE_{p-3}$ (Proposition~\ref{prop:katzeis}); and $\kappa(\phi\Phi)(\tau_z)=4czB\,T_0$ exactly, since $\phi\Phi=2\sqrt P\,s_p$. So $4czY\equiv16\chi_{-4}(p)zc_zE_{p-3}-\kappa\,\Omega(\tau_z)$, and $4c=128$.
+\end{proof}
+
+\begin{remark}[what Theorem~\ref{thm:L8Yred} leaves]\label{rem:L8Yred}
+(1) \emph{Checks.} Lemma~\ref{lem:L8epw} at all primes $11\le p<300$; Proposition~\ref{prop:L8Ywron} exactly to $q^{2p+5}$ for $p=7,11,13$; Theorem~\ref{thm:L8Yred}, with $\Omega(\tau_z)$ computed by Katz expansion as in Proposition~\ref{prop:L8wron2}, at all ordinary pairs $11\le p\le31$ for the five series (\repofile{scripts/conjB_L8_companion/y_wronskian.py}, \repofile{data/anomalous/outside/conjB_L8_y_wronskian.txt}). Numerically also $e'(0)\equiv2\chi-p\chi(2+5q_p(2))$ and $e_1'(0)\equiv96\chi pE_{p-3}\pmod{p^2}$ ($\chi=\chi_{-4}(p)$, $11\le p<300$); with Proposition~\ref{prop:L8sigma} the second says $\sigma'_{p-1}(0)\equiv-\frac12\chi E_{p-3}\pmod p$.
+(2) \emph{The remaining value.} The term with $E'_p$ is handled by the Katz--Eisenstein value already used for $T_1$, and gives $\frac18\chi_{-4}(p)c_zE_{p-3}$. Everything else sits in the single function $\Omega$. It is built from $s_p$ alone, so neither the derivative $s'_p$ nor the extension class enters. Formally $\mathcal C\Phi=\theta_q^3(L\Phi)-L\,\theta_q^3\Phi$ with $L=\log x$, so $\Omega$ is a depleted double integral of the commutator of $\theta_q^3$ with the logarithm. Its value at $\tau_z$ is a second-order Coleman integral at the CM point, the dilogarithm that Remark~\ref{rem:L8laws}(3) predicts. The laws say $-\kappa\Omega(\tau_z)/(4cz)\equiv q_p(2)-\frac14q_p(2)^2+\frac34\chi_{-4}(p)E_{p-3}$ at $\frac1{64}$, and $4q_p(2)-2q_p(2)^2+\frac{15}4\chi_{-4}(p)E_{p-3}$ at $-\frac1{128}$. A proof needs the second-order analogue of (G1$_z$) and Proposition~\ref{prop:fident} for this function. We have not found one.
+\end{remark}
+
 \begin{remark}[routes for the companion block]\label{rem:companion}
 (1) By the Casoratian, $s_k=v_k\sum_{j=1}^kW_j/(v_jv_{j-1})$ with $W_1=1$ and $W_j/W_{j-1}=4c(j-1)(2j-3)(2j-1)/j^3$ (for L8, $128(j-1)(2j-3)(2j-1)/j^3$, Remark~\ref{rem:p3L8}(7)). So $T_1=\sum_{j<p}\frac{W_j}{v_jv_{j-1}}\sum_{k=j}^{p-1}(A+Bk)v_kz^k$ is a sum of tails of the truncated series weighted by $W_j/(v_jv_{j-1})$, and $T'_1$ has the same shape with the derivative of the Casoratian recurrence. A proof of the laws of Observation~\ref{obs:companion} along \cite{MT11} would need the tails $\sum_{k\ge j}(A+Bk)v_kz^k$ modulo $p^2$ as functions of $j$; for L8 the hypergeometric pull-back of Remark~\ref{rem:p3L8}(1) writes $v_k$ as a single binomial sum, but the weights $1/(v_jv_{j-1})$ are not binomial, and we have not found such a formula.
 (2) The first-order law $T_1\bmod p$ is proved, for the series where (G1$_z$) is, through the Coleman argument of Section~\ref{sec:families}. The second-order laws would follow from the same argument carried one order further: a second-order Coleman integral (a $p$-adic dilogarithm) along the CM fibre, for $T_1$ only in its degenerate form (the square of the logarithm), for $Y$ in full. We have not carried this out.

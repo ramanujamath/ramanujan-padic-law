@@ -263,7 +263,6 @@ INPUT ./sec/cycles.tex
 INPUT ./sec/cycles.tex
 INPUT ./sec/cycles.tex
 INPUT sec/cycles.tex
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1000.tfm
 INPUT ./sec/ordinary.tex
 INPUT ./sec/ordinary.tex
 INPUT ./sec/ordinary.tex
@@ -274,6 +273,7 @@ INPUT ./sec/inert.tex
 INPUT ./sec/inert.tex
 INPUT ./sec/inert.tex
 INPUT sec/inert.tex
+INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1000.tfm
 INPUT ./sec/families.tex
 INPUT ./sec/families.tex
 INPUT ./sec/families.tex

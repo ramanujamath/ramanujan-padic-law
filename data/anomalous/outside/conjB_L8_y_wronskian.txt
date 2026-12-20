@@ -1,0 +1,11 @@
+(a) lem:L8epw (and observed second digits) at all primes 11<=p<300 except none
+(b) prop:L8Ywron p=7 exact to q^19: True
+(b) prop:L8Ywron p=11 exact to q^27: True
+(b) prop:L8Ywron p=13 exact to q^31: True
+(c) thm:L8Yred p=11: 1/64 True, -1/128 True
+(c) thm:L8Yred p=13: 1/1600 True, -1/128 True
+(c) thm:L8Yred p=17: -1/768 True
+(c) thm:L8Yred p=19: 1/1600 True, -1/128 True, -1/768 True
+(c) thm:L8Yred p=23: 1/1600 True, -1/128 True
+(c) thm:L8Yred p=29: 1/64 True, 1/1600 True
+(c) thm:L8Yred p=31: 1/64 True, 1/1600 True, -1/156800 True
