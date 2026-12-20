@@ -1,0 +1,10 @@
+# Round 3, four-large-series thread (2026-12-20): the companion sum T1 of obs:companion, first and second p-adic digit
+# (scripts/large4_companion.py, scripts/large4_t1_first_digit.py, scripts/large4_t1_second_digit.py; primes 11 <= p < 3000 of data/anomalous/NN.txt)
+# First digit: T1 == (m/p) X / (4 c z) mod p (equivalent to the p^2 law), X = the p^2-term combination of Im-logs:
+#   (10,3,9) -1/1123596: coefficient -31211 = 1/(4cz), 270/270 held out;  (10,3,9) 1/900: 25, 276/276;  (10,3,9) -1/45: -5/4, 276/276.
+# Second digit, control (k = Q): (10,3,9) 1/324: (T1 - 9(lambda_3 - 2 lambda_2))/p == -(1/4) chi L, 325/325 (reproduces obs:companion).
+# Second digit, quadratic k: NO fit (0 held-out primes agree) for (10,3,9) 1/900 with features
+#   {1,(m/p)} or {1,chi,(m/p),chi(m/p)} x [chi_D L, L(3-p,chi_-3), L(3-p,chi_-24), products and linear terms of Im log of the
+#   generators and lambda_2, lambda_3, lambda_5, rational {2,3,5}-unit dilogarithms (17 orbits), 12-16 small {2,3,5}-units of Q(sqrt6)
+#   (both components, Im twisted by (6/p))], up to 252 features; and for (10,3,9) -1/1123596 with products/linear terms of the five
+#   independent generators and lambda_l, l | 6 den(z), twists {1,(m/p)}.
