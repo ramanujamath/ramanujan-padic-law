@@ -1,0 +1,12 @@
+(A) p=11: symbolic digit expansion = exact expansion mod p^4: True
+(A) p=13: symbolic digit expansion = exact expansion mod p^4: True
+(A) p=17: symbolic digit expansion = exact expansion mod p^4: True
+(B) coefficient of rho_m: all conditions vanish mod p^4 with h' = 6 p^3 B: True
+(B) coefficient of rho_{m-1}: solved by a cubic alpha, alpha in p^2, [N^3]alpha in p^3: True
+(C) explicit v^3 coefficient of the Jacobsthal factor = (8/3) p^3 B: True
+(C) transforms E^{Phi_2} = -27y, E^{Phi_1} = -27y+729y_2, E^{Phi_0}, E^Psi (n <= 40): True
+(C) given (V1)-(V3): all omegas = 0 mod p^2: True | y, x coefficients = 0 and U coefficient = 26/3 p^3 B mod p^4: True | v^3 u_m coefficient 8/3 - 26/3 = -h'/(p^3 B): True
+(D) block formula: g_j (p^3 phi_{jp} - phi_j - Delta_j) = 0 mod p^4, p = 11..19, 1 <= j < p: True
+(D) p=11: Lucas congruence (Le) for p^3 e_mp, 1 <= m < p, holds mod p^4: True
+(D) p=13: Lucas congruence (Le) for p^3 e_mp, 1 <= m < p, holds mod p^4: True
+(D) (M1)-(M5), (V1)-(V3) at the primes 11 <= p < 200: failures []
