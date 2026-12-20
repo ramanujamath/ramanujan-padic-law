@@ -4,6 +4,8 @@
 (a) e_j F(j,k) = T(j,k), j<=8, k<=3j: True
 (b) diagonal identity: True; partial-sum identity: True
 (d) phi(L) = (-1)^L sum C(L+s,s)^2 for L<40: True
+(f) certificate (half-integer a): True; beta_m (m<40): True; P_{m-1} = 32 m C(2m,m) u_m/16^m (m<40): True
+(f) beta_m / closed form, symbolically: 1
 p=5 Sigma_p=1 2sumT=1 phi-form=1 phit-form=1 u-form=1 target=1 ok
 p=11 Sigma_p=3 2sumT=3 phi-form=3 phit-form=3 u-form=3 target=3 ok
 p=13 Sigma_p=0 2sumT=0 phi-form=0 phit-form=0 u-form=0 target=0 ok

@@ -4,6 +4,9 @@ Sigma_p = sum_{k<=n} (42k+5) C(2k,k)^3 4096^-k sum_{j<=k} 16^j/(j^2 C(2j,j)^2), 
 to the single sum  -32 sum_{j<=n} u_j/(j C(2j,j)),  u_j = sum_{s<2j} binom(j-1/2, s)^2   (mod p),
 via Guillera's WZ pair (Adv. Appl. Math. 29 (2002), first pair) with a mod-p cutoff (lem:leg4032red).
 
+Also Lemma lem:leg4032red(1): P_{m-1} = 32 m C(2m,m) 16^-m u_m, proved by the certificate
+ (a+1) f(a+1,s) - 2(2a+1) f(a,s) = g(a,s+1) - g(a,s),  f = C(a,s)^2,  g = f s^2 (2s-3a-3)/(a+1-s)^2  (check (f)).
+ Note: e_j P_{j-1} = 32 u_j/(j C(2j,j)), so the u-form below is Sigma_p == -sum e_j P_{j-1} rewritten.
 Checks:
  (a) the WZ identity F(n+1,k)-F(n,k) = G(n,k+1)-G(n,k) as a rational-function identity (sympy), and exactly
      with the Gamma continuation of (1/2)_m for all n<=6, k<=4n+6;
@@ -82,6 +85,27 @@ ok2 = all(sum(a(i) for i in range(m)) == 2*sum(G(i, K) for i in range(m)) - 2*su
 log("(b) diagonal identity: %s; partial-sum identity: %s" % (ok1, ok2))
 # (d)
 log("(d) phi(L) = (-1)^L sum C(L+s,s)^2 for L<40: %s" % all(phi(L) == (-1)**L * phit(L) for L in range(40)))
+# (f)
+h2 = Fr(1, 2)
+fC = lambda aa, ss: gc(aa, ss)**2
+gC = lambda aa, ss: fC(aa, ss)*ss**2*(2*ss-3*aa-3)/(aa+1-ss)**2
+okc = all((aa+1)*fC(aa+1, ss)-2*(2*aa+1)*fC(aa, ss) == gC(aa, ss+1)-gC(aa, ss) for aa in [Fr(k, 2) for k in range(-3, 30, 2)] for ss in range(14))
+okb = all(gC(m-h2, 2*m)+(m+h2)*(fC(m+h2, 2*m)+fC(m+h2, 2*m+1)) == Fr((42*m+5)*comb(2*m, m)**2, 8*256**m) for m in range(1, 40))
+okp = all(sum(a(i) for i in range(m)) == 32*m*comb(2*m, m)*u(m)/Fr(16)**m for m in range(1, 40))
+log("(f) certificate (half-integer a): %s; beta_m (m<40): %s; P_{m-1} = 32 m C(2m,m) u_m/16^m (m<40): %s" % (okc, okb, okp))
+try:
+    import sympy as sp
+    mm = sp.symbols('m', positive=True, integer=True); gg = sp.Symbol('g')
+    Cs = lambda A, S: sp.gamma(A+1)/(sp.gamma(S+1)*sp.gamma(A-S+1))
+    hh = sp.Rational(1, 2)
+    fs = lambda A, S: Cs(A, S)**2
+    gs = lambda A, S: fs(A, S)*S**2*(2*S-3*A-3)/(A+1-S)**2
+    rr = sp.simplify(sp.gammasimp(sp.combsimp((gs(mm-hh, 2*mm)+(mm+hh)*(fs(mm+hh, 2*mm)+fs(mm+hh, 2*mm+1)))
+                                              / ((42*mm+5)*(sp.gamma(2*mm+1)/sp.gamma(mm+1)**2)**2/(8*256**mm)))))
+    rr = sp.simplify(rr.subs({sp.gamma(hh-mm): gg/(hh-mm), sp.gamma(-mm-hh): gg/((-mm-hh)*(hh-mm)), sp.gamma(3*hh-mm): gg}))
+    log("(f) beta_m / closed form, symbolically: %s" % rr)
+except ImportError:
+    pass
 # (c), (e)
 def primes(a, b):
     return [p for p in range(a, b) if all(p % q for q in range(2, int(p**.5) + 1))]
