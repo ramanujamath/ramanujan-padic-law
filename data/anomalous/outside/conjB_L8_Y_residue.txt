@@ -1,0 +1,5 @@
+(a) reflection, symbolic a,b,c, j<=5: True
+(b) family (12,4,32) z=1/64, N=12, c=0,1,2 exact over Q: True
+(b) family (10,3,9) z=1/54, N=12, c=0,1,2 exact over Q: True
+(c) residue formula = direct Y = q-q^2/4 mod p: 42/42 primes 11<=p<200
+(d) R_{p-1}(e) == chi(6e+34 q e^2) mod p: 42/42

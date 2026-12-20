@@ -2754,6 +2754,54 @@ By Observation~\ref{obs:L8cm}, the second digit of the companion law for L8 at $
 
 
 
+\begin{lemma}[reflection of the deformed solutions]\label{lem:reflect}
+Let $(a,b,c)$ be one of the C-families, so that its recurrence is $n^3y_n=P_C(n)y_{n-1}-Q_C(n)y_{n-2}$ with $P_C(n)=2(2n-1)(an^2-an+b)$ and $Q_C(n)=4c(n-1)(2n-3)(2n-1)$. Let $r_k(w)$ be the deformed first solution ($r_{-1}=0$, $r_0=1$, the recurrence at index $k+w$ for $k\ge1$), and $\sigma_k(w)=\psi_k(w)/(4c)$ the deformed companion, so that $\sigma_0=0$, $\sigma_1(w)=(1-4w^2)/(1+w)^3$ and $\sigma_k$ satisfies the recurrence at index $k+w$ for $k\ge2$. Then for every $j\ge1$, as rational functions of $e$,
+\[
+\sigma_j(-j+e)=-\frac{(2j-1-2e)(2j+1-2e)}{e^3}\,r_{j-1}(-e),\qquad r_j(-j+e)=-\frac{(j-e)^3}{e^3}\,r_j(-e).
+\]
+\end{lemma}
+\begin{proof}
+Put $M(t)=\begin{pmatrix}P_C(t)/t^3&-Q_C(t)/t^3\\1&0\end{pmatrix}$, so that $(y_k,y_{k-1})^{\mathsf T}=M(k+w)(y_{k-1},y_{k-2})^{\mathsf T}$, and $J=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $D(t)=\operatorname{diag}\bigl(1,t^3/Q_C(t+1)\bigr)$. The polynomial identities $P_C(-t)=-P_C(t+1)$ and $Q_C(-t)=-Q_C(t+2)$ give, entry by entry,
+\[
+M(-t)=\frac{Q_C(t+1)}{t^3}\,D(t)\,J\,M(t+1)^{-1}J\,D(t+1)^{-1}.
+\]
+Now $(\sigma_j,\sigma_{j-1})^{\mathsf T}$ at $w=-j+e$ is $M(e)M(e-1)\cdots M(e-j+2)\,(\sigma_1(-j+e),0)^{\mathsf T}$, a product of the matrices $M(-t)$ for $t=-e,1-e,\dots,j-2-e$. The identity telescopes it to $\lambda\,D(-e)\,J\,\Pi^{-1}J\,D(j-1-e)^{-1}$ with $\Pi=M(j-1-e)\cdots M(1-e)$ and $\lambda=\prod_{i=0}^{j-2}Q_C(i+1-e)/(i-e)^3$. The columns of $\Pi$ are $(r_{j-1},r_{j-2})^{\mathsf T}$ and $(\varsigma_{j-1},\varsigma_{j-2})^{\mathsf T}$ at $-e$, and $\det\Pi=\prod_{i=1}^{j-1}Q_C(i-e)/(i-e)^3$, so $J\Pi^{-1}J(1,0)^{\mathsf T}=(r_{j-1}(-e),-\varsigma_{j-1}(-e))^{\mathsf T}/\det\Pi$. Hence $\sigma_j(-j+e)=\sigma_1(-j+e)\,r_{j-1}(-e)\,\lambda/\det\Pi$, and $\lambda/\det\Pi=(j-1-e)^3/(-e)^3$, $\sigma_1(-j+e)=(2j-1-2e)(2j+1-2e)/(j-1-e)^3$. The second identity is the same computation with $(1,0)^{\mathsf T}$ in place of $(\sigma_1,0)^{\mathsf T}$ and one more factor.
+\end{proof}
+
+\begin{proposition}[the deformed companion through the first solution]\label{prop:Yresidue}
+Let $(A,B,z)$ be a series of a C-family $(a,b,c)$, $N\ge1$, and put
+\[
+f_N(w)=\sum_{k=0}^N\bigl(A+B(k+w)\bigr)z^k\sigma_k(w),\qquad R_M(e)=\sum_{m=0}^M\bigl(A+B(m+e)\bigr)z^mr_m(e),
+\]
+and $g_0=0$, $g_1=-4$, $g_k=4a\,g_{k-1}-16c\,g_{k-2}$. Then for every $\ell\ge0$
+\[
+[w^\ell]\,f_N(w)=\delta_{\ell0}\,B\sum_{k=0}^Ng_kz^k+\sum_{j=1}^Nz^j\,[e^2]\Bigl(\frac{(2j-1-2e)(2j+1-2e)}{(e-j)^{\ell+1}}\,r_{j-1}(-e)\,R_{N-j}(e)\Bigr).
+\]
+In particular, with $N=p-1$, $f_{p-1}(0)=T_1$ and $f'_{p-1}(0)=B\,T_0+T'_1=Y$, so
+\[
+Y=\sum_{j=1}^{p-1}z^j\,[e^2]\Bigl(\frac{(2j-1-2e)(2j+1-2e)}{(j-e)^2}\,r_{j-1}(-e)\,R_{p-1-j}(e)\Bigr)
+\]
+exactly, and modulo $p$ only the Taylor coefficients of $r_m(\pm e)$ up to $e^2$ for $m<p$ enter, which are $p$-integral.
+\end{proposition}
+\begin{proof}
+$f_N$ is a rational function of $w$ whose poles lie at $w=-1,\dots,-N$, since $\sigma_k$ has denominator $\prod_{i\le k}(i+w)^3$. At infinity, $P_C(k+w)/(k+w)^3\to4a$ and $Q_C(k+w)/(k+w)^3\to16c$, and $\sigma_1=-4/w+O(w^{-2})$, so by induction $\sigma_k=g_k/w+O(w^{-2})$ and $f_N(w)=B\sum_kg_kz^k+O(1/w)$. The residue theorem for $f_N(w)w^{-\ell-1}dw$ on $\mathbb P^1$ gives $[w^\ell]f_N=\delta_{\ell0}f_N(\infty)-\sum_{j=1}^N\operatorname{Res}_{w=-j}f_N(w)w^{-\ell-1}$. Near $w=-j+e$, for $k\ge j$,
+\[
+\sigma_k(-j+e)=\sigma_j(-j+e)\,r_{k-j}(e)+\sigma_{j-1}(-j+e)\,\varsigma_{k-j}(e),
+\]
+because both sides solve the recurrence at index $k-j+e$ for $k\ge j+1$ and agree at $k=j-1,j$ (with $r_{-1}=0$, $\varsigma_{-1}=1$, $\varsigma_0=0$). The functions $\sigma_k(w)$ for $k<j$, $\sigma_{j-1}(w)$ and $\varsigma_m(e)$ for $m<N$ are regular there, so the principal part of $f_N$ at $-j$ is that of $z^j\sigma_j(-j+e)R_{N-j}(e)$, and Lemma~\ref{lem:reflect} gives the residue. The last sentence holds because $r_m(e)$ has denominator $\prod_{i\le m}(i+e)^3$.
+\end{proof}
+
+\begin{remark}[what Proposition~\ref{prop:Yresidue} gives for $Y$, and what is still missing]\label{rem:Yresidue}
+(1) \emph{The companion drops out.} The congruence $Y\equiv q_p(2)-\frac14q_p(2)^2\pmod p$ of Observation~\ref{obs:companion} for L8 at $\frac1{64}$ is now a statement about the deformed first solution alone: neither $s_n$ nor its derivative $s'_n$, and so neither Catalan's constant nor the closed forms of Propositions~\ref{prop:L8second} and~\ref{prop:L8deriv}, enters. The weight is $\frac{(2j-1-2e)(2j+1-2e)}{(j-e)^2}=\frac{Q_C(j+1-e)}{4c\,(j-e)^3}$, the gauge factor of Lemma~\ref{lem:reflect}. With the Frobenius deformation $F_e(x)=x^e\sum_mr_m(e)x^m$ and the operator $D_C=Q_C(\theta+1)/(4c\,\theta^3)$, the identity reads
+\[
+Y=[e^2]\,\Bigl[D_C\bigl(xF_{-e}\bigr)\cdot(A+B\theta)F_e\Bigr]_{<p}(z),
+\]
+where $[\,\cdot\,]_{<p}$ keeps the monomials $x^n$ with $n<p$ after the factors $x^{\pm e}$ cancel. Modulo $e^3$, $F_{\pm e}$ are the three Frobenius-basis solutions of $L_3$, so $Y$ is the truncation at degree $p$ of a quadratic expression in the solutions of the homogeneous operator $L_3$, the terms in $e$ and $-e$ pairing as $\Phi_0\Phi_2-\Phi_1\Phi_1+\Phi_2\Phi_0$. No extension class enters: the construction asked for in Remark~\ref{rem:L8lit}(4), the Frobenius structure of the extension $L_3S=x$ deformed in $w$, is replaced by the Frobenius structure of $L_3$ itself. By Lemma~\ref{lem:binomv3}, $r_m(e)$ is an explicit binomial transform modulo $e^3$, so $Y$ is an explicit finite sum of binomial products against harmonic sums of weight at most $2$; it is a truncated convolution of two such sums, which is the new difficulty.
+(2) \emph{Checks.} Lemma~\ref{lem:reflect} holds symbolically in $(a,b,c)$ for $j\le5$, Proposition~\ref{prop:Yresidue} exactly over $\Q$ for $N\le12$ and $\ell\le2$ (L8 at $\frac1{64}$ and $(10,3,9)$ at $\frac1{54}$), and its value of $Y$ agrees with the definition and with $q_p(2)-\frac14q_p(2)^2$ at all $42$ primes $11\le p<200$ (\repofile{scripts/conjB_L8_Y_residue.py}, \repofile{data/anomalous/outside/conjB_L8_Y_residue.txt}). The same identity holds without truncation, $N=\infty$: for L8 at $\frac1{64}$ both sides equal $-0.4935927631193533629656532591\ldots$ ($30$ digits), a value we have not identified.
+(3) \emph{What does not work.} The split into $j\le\frac{p-1}2$ and $j>\frac{p-1}2$ is not natural: neither part is a rational combination of small height of $1$, $q_p(2)$, $q_p(2)^2$, $\chi_{-4}(p)$, $\chi_{-4}(p)q_p(2)$, $\chi_{-4}(p)q_p(2)^2$, $L(3-p,\chi_{-4})$, $\chi_{-4}(p)L(3-p,\chi_{-4})$, $B_{p-3}$ (lattice reduction on $23\le p<140$). The partial sums $R_M(0)$ have no hypergeometric closed form, and modulo $p$ the reflection $j\mapsto p-j$ does not turn the first factor into a forward solution, because the gauge factor $D(t)$ of Lemma~\ref{lem:reflect} has zeros and poles at $t\equiv\pm\frac12\pmod p$. The deformed Ramanujan truncation itself is simple: numerically $R_{p-1}(e)\equiv\chi_{-4}(p)\bigl(6e+34\,q_p(2)\,e^2\bigr)\pmod{p,e^3}$ for L8 at $\frac1{64}$ ($11\le p<200$), but $Y$ needs all the partial sums $R_M$.
+(4) \emph{What remains.} To prove the law for $Y$ one has to evaluate modulo $p$ the truncation at degree $p$ of the quadratic expression in (1) at the CM point. This is where the finite dilogarithm of Conjecture~\ref{conj:B} has to come from (for L8 at $\frac1{64}$ the term $-\frac14q_p(2)^2$; recall $\sum_{k=1}^{p-1}2^k/k^2\equiv-q_p(2)^2\pmod p$). A result of the kind needed would express truncations of products of Frobenius-basis solutions through the Frobenius matrix of $L_3$ and its second-order Coleman integrals; we know of none. The case $\ell=0$ of Proposition~\ref{prop:Yresidue} gives in the same way $T_1$ modulo $p^2$ as a bilinear expression in the deformed first solution, plus the explicit term $B\sum_kg_kz^k$.
+\end{remark}
+
 \begin{remark}[routes for the companion block]\label{rem:companion}
 (1) By the Casoratian, $s_k=v_k\sum_{j=1}^kW_j/(v_jv_{j-1})$ with $W_1=1$ and $W_j/W_{j-1}=4c(j-1)(2j-3)(2j-1)/j^3$ (for L8, $128(j-1)(2j-3)(2j-1)/j^3$, Remark~\ref{rem:p3L8}(7)). So $T_1=\sum_{j<p}\frac{W_j}{v_jv_{j-1}}\sum_{k=j}^{p-1}(A+Bk)v_kz^k$ is a sum of tails of the truncated series weighted by $W_j/(v_jv_{j-1})$, and $T'_1$ has the same shape with the derivative of the Casoratian recurrence. A proof of the laws of Observation~\ref{obs:companion} along \cite{MT11} would need the tails $\sum_{k\ge j}(A+Bk)v_kz^k$ modulo $p^2$ as functions of $j$; for L8 the hypergeometric pull-back of Remark~\ref{rem:p3L8}(1) writes $v_k$ as a single binomial sum, but the weights $1/(v_jv_{j-1})$ are not binomial, and we have not found such a formula.
 (2) The first-order law $T_1\bmod p$ is proved, for the series where (G1$_z$) is, through the Coleman argument of Section~\ref{sec:families}. The second-order laws would follow from the same argument carried one order further: a second-order Coleman integral (a $p$-adic dilogarithm) along the CM fibre, for $T_1$ only in its degenerate form (the square of the logarithm), for $Y$ in full. We have not carried this out.
