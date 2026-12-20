@@ -3,6 +3,7 @@
 (2) the three groups of u_p/r^p mod p^3 (k = 0, p;  1 <= k <= m;  m < k < p) against their closed forms;
 (3) alpha_p == 2r[(e'+e^2)(t-2P^2) + (2e^3+e^2-2e')S + e'(1+e)S_h + e^2 X] and the evaluations used;
 (4) alpha_p == 256 chi_-4(p) L(3-p,chi_-4), resp. 729 chi_-3(p) L(3-p,chi_-3).
+(5) thm:alpha1039: for (10,3,9), alpha_p == 2 sum_{k<p} binom(2k,k)/k^2 == 9 chi_-3(p) L(3-p,chi_-3) (u_n = sum binom(n,k)^2 binom(2k,k)).
 Usage: python3 scripts/round7_legalpha.py PMAX"""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -55,3 +56,10 @@ if __name__ == '__main__':
     for fam in (32, 54):
         res = [check(fam, p) for p in sp.primerange(5, int(sys.argv[1]))]
         print(f'Leg{fam}', 'groups k=0,p / 1..m / m+1..p-1, assembly, alpha law:', [f'{sum(x[i] for x in res)}/{len(res)}' for i in range(5)], flush=True)
+    res = []
+    for p in sp.primerange(5, 300):
+        u1039 = sum(comb(p, k)**2 * comb(2*k, k) for k in range(p + 1))
+        al = ((comb(2*p, p) * u1039 - 6) // p**2) % p
+        S = sum(comb(2*k, k) * pow(k*k, -1, p) for k in range(1, p)) % p
+        res.append(((al - 2*S) % p == 0, (al - 9 * int(sp.kronecker_symbol(-3, p)) * Lval(-3, p)) % p == 0))
+    print('(10,3,9): alpha_p == 2 sum binom(2k,k)/k^2, alpha_p == 9 chi_-3 L (5 <= p < 300):', [f'{sum(x[i] for x in res)}/{len(res)}' for i in range(2)])

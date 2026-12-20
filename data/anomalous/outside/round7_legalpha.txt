@@ -1,4 +1,5 @@
-# Round 7, four-large-series thread (2026-12-20): checks for thm:legalpha. python3 scripts/round7_legalpha.py 150
+# Rounds 7-8, four-large-series thread (2026-12-20): checks for thm:legalpha and thm:alpha1039. python3 scripts/round7_legalpha.py 150
 identities (a)-(d) and sum (-1)^k C(n,k) H_k = -1/n, n <= 60: True
 Leg32 groups k=0,p / 1..m / m+1..p-1, assembly, alpha law: ['33/33', '33/33', '33/33', '33/33', '33/33']
 Leg54 groups k=0,p / 1..m / m+1..p-1, assembly, alpha law: ['33/33', '33/33', '33/33', '33/33', '33/33']
+(10,3,9): alpha_p == 2 sum binom(2k,k)/k^2, alpha_p == 9 chi_-3 L (5 <= p < 300): ['60/60', '60/60']
