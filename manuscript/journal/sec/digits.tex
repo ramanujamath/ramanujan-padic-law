@@ -2060,7 +2060,7 @@ For $49$ of the $65$ series (the \emph{genus-split} ones: the $23$ series of $(1
 \begin{theorem}[the $L$-value term of Conjecture~\ref{conj:B} for the C-families]\label{thm:eisL}
 Let $\sum(A+Bn)v_nz^n$ be one of the $61$ series of Lemma~\ref{lem:genusW} that are covered by Theorem~\ref{thm:FrobC}(3), namely the $50$ series of Theorem~\ref{thm:G2all} and the eleven series of Leg32 and Leg54 other than Leg54 at $\frac1{27000108}$ (see the count below). Let $D$ be its CM discriminant and $(a,b,c)$ its family, of level $N$ (Lemma~\ref{lem:hform}), and let $c_z$ be the rational number of Observation~\ref{obs:eisc} (equivalently of Lemma~\ref{lem:genusW}). Let $p$ be a prime with $p\ge7$, $p\nmid6N$, $p$ prime to the numerators and denominators of $z$, $P(z)$, $c_z$, $A$, $B$ and $D$, and outside the finitely many primes excluded by the standing assumption of \cite[Section~3]{Jha} for the cyclotomic denominators of \cite[Proposition~6.2]{Jha}. Then:
 \begin{enumerate}
-\item the equation $\theta\xi-M\xi=\mathbf f_2/a(x)-p^{-2}\Phi(x)\mathbf f_2/a(x^p)$ has a unique solution $\xi$ with entries in the weak completion $R_x^\dagger$ of Theorem~\ref{thm:rhoall};
+\item the equation $\theta\xi-M\xi=\mathbf f_2/a(x)-p^{-2}\Phi(x)\mathbf f_2/a(x^p)$ has a unique solution $\xi$ with entries in $R_x^\dagger[1/p]$, $R_x^\dagger$ the weak completion of Theorem~\ref{thm:rhoall}; by Proposition~\ref{prop:xiint} its entries lie in $R_x^\dagger$;
 \item with $\xi_{\rm CM}=\xi(z)+p^{-3}\Phi(z)I$ as in Remark~\ref{rem:eiscmethod}(5),
 \[
 \bigl(A\,(\xi_{\rm CM})_0+B\,(\xi_{\rm CM})_1\bigr)(z)\equiv-\frac{c_z}{2b\,z}\,L(3-p,\chi_D)\pmod p .
@@ -2073,7 +2073,7 @@ We follow \cite[Sections~5 and~6]{Jha} and indicate only what changes.
 
 \emph{The Eisenstein class.} The C-family is the symmetric square of the elliptic family on the $t$-line (Theorem~\ref{thm:clausen}), and by Lemma~\ref{lem:hform} the map $t\colon X_0(N)\to\mathbb P^1$ (of degree $1$, or $2,6,6$ for $(17,6,72)$, L9, Leg54) identifies that family, after pull-back, with the universal family over $X_0(N)$ (with a $\Gamma_1(N)$-structure where needed); we work on $X_0(N)$, where the CM point is the point $\tau_z$ of Observation~\ref{obs:eisc}, and all objects below are pulled back from the $x$-line. By Lemma~\ref{lem:hform}, $h=\sum_d\beta_dd^2E_4(d\tau)$, so there is a $\Q$-valued function $\phi_h$ on $E[N]$ (in weight $4$ no vanishing condition on $\phi_h$ is needed), invariant under the covering group as in \cite[Section~5]{Jha}, whose Fourier transform is $\sum_d\beta_d\,d^2\,\mathbf 1_{d\mid m}$ up to the normalizing constant; the corresponding combination of the motivic Eisenstein classes of \cite[Theorem~4.1.1]{KLZ} gives a class $\mathcal X_h$ on $\mathcal E\times\mathcal E$ whose de Rham realization is $e_0\,dx/x$ up to the constant fixed as in \cite[Lemma~5.2]{Jha}, by the computation of that lemma with $M^{(\ell)}$ replaced by $h$, and whose real-analytic realization has middle coefficient $-D_h(\tau)$.
 
-\emph{(1): overconvergence and uniqueness.} By \cite[Proposition~2.9]{BK}, used as in \cite[Proposition~5.3]{Jha}, the syntomic realization of $\mathcal X_h$ on the ordinary and the supersingular locus together is a pair $(a_{\rm rig},e_0\,dx/x)$ with $a_{\rm rig}$ overconvergent and satisfying the syntomic equation of \cite[Section~5]{Jha} for the Frobenius structure of $L_3$, which is $\Phi$ by Proposition~\ref{prop:G2ssPhi} and Theorem~\ref{thm:FrobC}; and $\Phi\in M_3(R_x^\dagger)$ by Theorem~\ref{thm:rhoall} (for Leg32 and Leg54 by the last paragraph of Theorem~\ref{thm:FrobC}, where $\Phi$ is the Frobenius matrix of \cite{Jha} after a M\"obius change of variable). Then $\xi=\Lambda\,J^{-\mathsf T}a_{\rm rig}^{\mathsf T}$ solves the equation in~(1), as in \cite[Lemma~5.1]{Jha} read backwards. Two solutions differ by a horizontal section, which on the residue disc at $0$ is a multiple of $y_0=(F,\theta F,\theta^2F)^{\mathsf T}$; $y_0$ is not overconvergent, because $F\equiv H_F(x)F(x^p)\pmod p$ with $H_F$ the truncation, and $F$ is not a rational function modulo $p$. So $\xi$ is unique. (Numerically, the solution with the free multiple of $y_0$ fixed by rationality modulo $p$ is the one used in Remark~\ref{rem:eiscmethod}(5).)
+\emph{(1): overconvergence and uniqueness.} By \cite[Proposition~2.9]{BK}, used as in \cite[Proposition~5.3]{Jha}, the syntomic realization of $\mathcal X_h$ on the ordinary and the supersingular locus together is a pair $(a_{\rm rig},e_0\,dx/x)$ with $a_{\rm rig}$ overconvergent and satisfying the syntomic equation of \cite[Section~5]{Jha} for the Frobenius structure of $L_3$, which is $\Phi$ by Proposition~\ref{prop:G2ssPhi} and Theorem~\ref{thm:FrobC}; and $\Phi\in M_3(R_x^\dagger)$ by Theorem~\ref{thm:rhoall} (for Leg32 and Leg54 by the last paragraph of Theorem~\ref{thm:FrobC}, where $\Phi$ is the Frobenius matrix of \cite{Jha} after a M\"obius change of variable). Then $\xi=\Lambda\,J^{-\mathsf T}a_{\rm rig}^{\mathsf T}$, with entries in $R_x^\dagger[1/p]$, solves the equation in~(1), as in \cite[Lemma~5.1]{Jha} read backwards. (That these entries are $p$-integral is not used here; it is proved in Proposition~\ref{prop:xiint} below.) Two solutions differ by a horizontal section, which on the residue disc at $0$ is a multiple of $y_0=(F,\theta F,\theta^2F)^{\mathsf T}$; $y_0$ is not overconvergent, because $F\equiv H_F(x)F(x^p)\pmod p$ with $H_F$ the truncation, and $F$ is not a rational function modulo $p$. So $\xi$ is unique. (Numerically, the solution with the free multiple of $y_0$ fixed by rationality modulo $p$ is the one used in Remark~\ref{rem:eiscmethod}(5).)
 
 \emph{Specialization.} \cite[Lemma~5.5]{Jha} uses only the comparison of $\Phi$ with crystalline Frobenius at the CM fibre, which is Proposition~\ref{prop:G2ssPhi}(Fr2) (for these families also Theorem~\ref{thm:FrobC}(3)), and the Taylor expansion of the solution of the inhomogeneous equation between $z$ and $z^p$. Its proof applies verbatim to $L_3$ and gives that the pullback of the syntomic realization of $\mathcal X_h$ to the CM fibre is represented by $\mathcal Q(\xi_{\rm CM})/\Lambda$. The CM pairing $b_\alpha$ of \cite[Section~6]{Jha} then gives, as in \cite[equation~(6.1)]{Jha}, a multiple of $A(\xi_{\rm CM})_0+B(\xi_{\rm CM})_1$, by the CM line (CM$_z$) of Theorem~\ref{thm:FrobC}(3) with eigenvector $\mathbf b_0=(A,B,0)$.
 
@@ -2093,6 +2093,52 @@ then (Gen$_z$) holds: averaging $(\ast)$ over the Galois orbit writes $D_h(x_z)$
 \end{remark}
 
 
+
+\begin{proposition}[integrality of $\xi$]\label{prop:xiint}
+Let $(a,b,c)$ be one of the eight families, of level $N$ (Lemma~\ref{lem:hform}), let $p\ge5$ be a prime with $p\nmid N$ (for instance any $p\ge7$), and let $\xi$ be the solution of Theorem~\ref{thm:eisL}(1), with entries in $R_x^\dagger[1/p]$. Let $Y_j=[v^j]\bigl(x^v\sum_nr_n(v)x^n\bigr)$ for $j\le3$, $\mathcal Y=(\theta^iY_j)_{i,j\le2}$, so that $\Phi=\mathcal Y(x)\Delta\mathcal Y(x^p)^{-1}$, $y_3=(Y_3,\theta Y_3,\theta^2Y_3)^{\mathsf T}$ and $y_0=(F,\theta F,\theta^2F)^{\mathsf T}$, and put
+\[
+\xi^{(0)}=y_3(x)-p^{-3}\Phi(x)\,y_3(x^p).
+\]
+Then:
+\begin{enumerate}
+\item $\xi^{(0)}$ is a solution of the equation of Theorem~\ref{thm:eisL}(1) with entries in $\Z_p[[x]]$;
+\item $\xi=\xi^{(0)}+p^{-3}h^*y_0$ with $h^*\in p^3\Z_p$. In particular $\xi$ has entries in $R_x^\dagger$, that is, $p$-integral coefficients.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) In the frame $(y,\theta y,\theta^2y,L_3y)$ of Observation~\ref{obs:jetrow} the matrix $\hat{\mathcal Y}=\left(\begin{smallmatrix}\mathcal Y&y_3\\0&1\end{smallmatrix}\right)$ is a solution matrix of the extended connection $\hat M=\left(\begin{smallmatrix}M&\mathbf f_2/a(x)\\0&0\end{smallmatrix}\right)$, since $\theta^3Y_3=m_0Y_3+m_1\theta Y_3+m_2\theta^2Y_3+1/a$. For a Frobenius lift $\sigma$ congruent to $x\mapsto x^p$ modulo $p$ put $\hat\Phi_\sigma=\hat{\mathcal Y}(x)\hat\Delta\hat{\mathcal Y}(\sigma(x))^{-1}$, $\hat\Delta=\mathrm{diag}(1,p,p^2,p^3)$. Its upper right column is $p^3y_3(x)-\mathcal Y(x)\Delta\mathcal Y(\sigma(x))^{-1}y_3(\sigma(x))$; for $\sigma(x)=x^p$ this is $p^3\xi^{(0)}$, and $\hat\Phi_{x^p}$ is the matrix $\hat\Phi_0$ of the proof of Proposition~\ref{prop:EfromDL}, written in this frame. There it is shown that $\hat\Phi_0$ has power-series entries and that $\xi^{(0)}$ solves the equation of Theorem~\ref{thm:eisL}(1). We compare it with the canonical lift.
+
+\emph{The canonical lift.} Let $q$ be the nome. By Theorem~\ref{thm:clausen} and the table of Lemma~\ref{lem:hform}, $x=t(1-at+ct^2)/(1-ct^2)^2$ with $t(q)\in q+q^2\Z[[q]]$, so $x(q)\in q+q^2\Z[[q]]$ and $q(x)\in x+x^2\Z[[x]]$. Put $\sigma_c(x)=x(q(x)^p)$, the lift $q\mapsto q^p$; since $x(q)^p\equiv x(q^p)\pmod p$, $\tilde\Delta=\log(\sigma_c(x)/x^p)$ lies in $px\Z_p[[x]]$. Write $L=\log q$. As in the proof of Lemma~\ref{lem:hform}(2), $Y_1/Y_0=L$ and $Y_2=FL^2/2$ (both sides are solutions with the same logarithmic terms and the same constant term). By Lemma~\ref{lem:hform}(2), $\theta_x\log q=1/(F\sqrt P)$, and $L_3y=P\,F\,(\theta_x\log q)^3\,\theta_q^3(y/F)$, since both sides have leading term $P\theta_x^3$ and kill $F,FL,FL^2$. So $\Gamma=Y_3/F$ satisfies $\theta_q^3\Gamma=F^2\sqrt P=h$ (Lemma~\ref{lem:hform}(3)), and $\Gamma=\sum_{n\ge1}h_nq^n/n^3+h_0L^3/6+c_2L^2/2+c_1L$ for constants $c_1,c_2$ (there is no constant term, as $[v^3]r_0=0$). Variation of parameters gives $y_3=\sum_j\gamma_jy_j$ with $\gamma_2=\theta_q^2\Gamma$, $\gamma_1=\theta_q\Gamma-L\theta_q^2\Gamma$, $\gamma_0=\Gamma-L\theta_q\Gamma+\frac{L^2}2\theta_q^2\Gamma$, hence $\mathcal Y(x)\Delta\mathcal Y(\sigma_c(x))^{-1}y_3(\sigma_c(x))=\sum_jp^j\gamma_j(\sigma_c(x))\,y_j(x)$, and since $L(\sigma_c(x))=pL$ its first entry is $F\sum_jp^j\gamma_j(q^p)L^j/j!=F\,\Gamma(q^p)$. So the first entry of the upper right column of $\hat\Phi_{\sigma_c}$ is
+\[
+F\bigl(p^3\Gamma(q)-\Gamma(q^p)\bigr)=p^3F\sum_{n\ge1}\frac{h_n-h_{n/p}}{n^3}\,q^n+F\Bigl(c_2(p^3-p^2)\frac{L^2}2+c_1(p^3-p)L\Bigr),
+\]
+with $h_{n/p}=0$ for $p\nmid n$ (the term $h_0L^3/6$ cancels, as $\Gamma(q^p)$ contains $h_0p^3L^3/6$).
+
+\emph{Change of lift.} $\hat{\mathcal T}=\hat{\mathcal Y}(\sigma_c(x))\hat{\mathcal Y}(x^p)^{-1}=\sum_{n\ge0}\frac{\tilde\Delta^n}{n!}D_n(x^p)$, with $D_0=1$ and $D_{n+1}=\theta D_n+D_n\hat M$ (Taylor expansion along $\theta$; $\theta^n\hat{\mathcal Y}=D_n\hat{\mathcal Y}$), and $\hat\Phi_0=\hat\Phi_{\sigma_c}\hat{\mathcal T}$. The entries of $\hat M$ lie in $\Z_{(p)}[x,a(x)^{-1}]$, so $\hat{\mathcal T}$ has entries in $\Z_p[[x]]$. In particular $\hat\Phi_{\sigma_c}=\hat\Phi_0\hat{\mathcal T}^{-1}$ has no logarithmic terms, which forces $c_1=c_2=0$, and the first entry of its upper right column is $p^3\Xi$ with
+\[
+\Xi=F\sum_{n\ge1}\frac{h_n-h_{n/p}}{n^3}\,q^n .
+\]
+By Lemma~\ref{lem:hform}, $h=\sum_{d\mid N}\gamma_dE_4(d\tau)$, so $h_n=240\sum_{d\mid(n,N)}\gamma_d\sigma_3(n/d)$ for $n\ge1$. Let $n=p^km$ with $p\nmid m$ and $k\ge1$. As $p\nmid N$, $d\mid n$ if and only if $d\mid m$, and $\sigma_3(p^km')-\sigma_3(p^{k-1}m')=p^{3k}\sigma_3(m')$ for $p\nmid m'$; hence $(h_n-h_{n/p})/n^3=h_m/m^3$. Since $F\in\Z[[x]]$ and $\sqrt P=\sum_k\binom{1/2}k(-4)^k(ax-4cx^2)^k\in\Z[[x]]$, $h\in\Z[[q]]$, so all coefficients $h_m/m^3$ are $p$-integral and $\Xi\in\Z_p[[x]]$.
+
+Now compare the upper right blocks of $\hat\Phi_{\sigma_c}=\hat\Phi_0\hat{\mathcal T}^{-1}$. Write $\tau'$ for the first three entries of the last column of $\hat{\mathcal T}^{-1}=\hat{\mathcal Y}(x^p)\hat{\mathcal Y}(\sigma_c(x))^{-1}=\sum_n\frac{(-\tilde\Delta)^n}{n!}D_n(\sigma_c(x))$. Then $p^3\Xi=(\Phi\tau')_0+p^3\xi^{(0)}_0$. The matrix $\hat M$ has no nonzero entries above the diagonal except the superdiagonal ones, so $(D_n)_{j3}=0$ for $n<3-j$. For $n\le3$, $v_p(\tilde\Delta^n/n!)\ge n$, and for $n\ge4$, $v_p(\tilde\Delta^n/n!)\ge n-\frac{n-1}{p-1}\ge3$; so $\tau'_j\in p^{3-j}\Z_p[[x]]$. Column $j$ of $\Phi$ is divisible by $p^j$ (Theorem~\ref{thm:FrobC}), so $(\Phi\tau')_0\in p^3\Z_p[[x]]$, and $\xi^{(0)}_0=\Xi-p^{-3}(\Phi\tau')_0\in\Z_p[[x]]$. The first two rows of the equation give $\xi^{(0)}_1=\theta\xi^{(0)}_0+p^{-2}\Phi_{02}/a(x^p)$ and $\xi^{(0)}_2=\theta\xi^{(0)}_1+p^{-2}\Phi_{12}/a(x^p)$, which are integral by the same divisibility.
+
+(2) Elements of $R_x^\dagger[1/p]$ converge on a strict neighbourhood of $\{|x|=|a(x)|=1\}$, which contains an annulus $r<|x|<1$ because $|a(x)|=1$ for $|x|<1$; there they are bounded Laurent series, and the expansion of $1/a(x)$ is its power series at $0$. So on such an annulus $\eta=\xi-\xi^{(0)}$ is a horizontal vector of Laurent series, and the argument of the first paragraph of the proof of \cite[Lemma~3.6]{Jha}, which uses only that the residue of $M$ at $0$ is regular nilpotent, gives $\eta=u\,y_0$ with $u\in\Q_p$. Two facts are used.
+
+(i) If $g\in R_x^\dagger[1/p]$ has $p$-integral Laurent coefficients, then $g\in R_x^\dagger$. Indeed, write $g=p^{-j}g'$ with $g'\in R_x^\dagger$ and $j\ge0$ minimal. If $j\ge1$, the expansion of $g'$ vanishes modulo $p$; but $R_x^\dagger/p$ is $\F_p[x,x^{-1},a(x)^{-1}]$, which embeds in the Laurent series field by expansion, so $g'\in pR_x^\dagger$, against minimality.
+
+(ii) $\bar F=F\bmod p$ is not a rational function. The first entry of $\Phi(x)y_0(x^p)=y_0(x)$ ($y_0$ is the first column of $\mathcal Y$) is $F=\Phi_{00}F(x^p)+\Phi_{01}\theta F(x^p)+\Phi_{02}\theta^2F(x^p)$; by the column divisibility and $\Phi_{00}\equiv G_0\pmod p$ in all degrees (the reduction modulo $p$ of the first-row congruence of Corollary~\ref{cor:rhoall}(1), which holds in all degrees for the eight families by Corollaries~\ref{cor:rhoall}, \ref{cor:L1vL9F} and~\ref{cor:rholeg}), $\bar F=\bar G_0\bar F^p$. If $\bar F$ were rational, then $\bar G_0=(1/\bar F)^{p-1}$, and $1/\bar F$ would be a polynomial (it is integral over $\F_p[x]$), so $\deg\bar G_0$ would be $0$ or at least $p-1$. But $\bar G_0=\sum_{k<p}\binom{2k}ku_kx^k$ has degree at most $\frac{p-1}2$, since $p\mid\binom{2k}k$ for $\frac{p+1}2\le k\le p-1$, and degree at least $1$: its coefficient of $x$ is $v_1=2b$, which is prime to $p$ except for Leg54 at $p=7$, and there $v_2=6\cdot495=2970\not\equiv0\pmod7$.
+
+Suppose $v_p(u)=-k<0$. Then $g=p^k\xi_0\in R_x^\dagger[1/p]$ has expansion $p^k\xi^{(0)}_0+p^kuF\in\Z_p[[x]]$, congruent to $p^ku\,F$ modulo $p$ with $p^ku$ a unit. By (i), $g\in R_x^\dagger$, and its reduction is an element of $\F_p(x)$ with expansion $\overline{p^ku}\,\bar F$, against (ii). So $u\in\Z_p$, and $h^*=p^3u\in p^3\Z_p$. Then $\xi_0$ has expansion in $\Z_p[[x]]$, so $\xi_0\in R_x^\dagger$ by (i), and $\xi_1=\theta\xi_0+p^{-2}\Phi_{02}/a(x^p)$, $\xi_2=\theta\xi_1+p^{-2}\Phi_{12}/a(x^p)$ lie in $R_x^\dagger$, because $\theta$ preserves $R_x^\dagger$, $\Phi_{02},\Phi_{12}\in p^2R_x^\dagger$ (Theorem~\ref{thm:FrobC} and the proof of Theorem~\ref{thm:rhoall}) and $a(x^p)^{-1}\in R_x^\dagger$.
+\end{proof}
+
+\begin{remark}\label{rem:xiint}
+(1) The proof identifies $\xi$ with the lift $q\mapsto q^p$: $\Xi/F=\sum_{p\nmid m}\frac{h_m}{m^3}\sum_{k\ge0}q^{p^km}$, the $p$-depleted triple Eichler integral of the Eisenstein series $h$, whose coefficients are $p$-integral because $h$ is a combination of the $E_4(d\tau)$ with $p\nmid d$ (for a cusp form in place of $h$ this fails). The comparison with $x\mapsto x^p$ costs only the transport $\hat{\mathcal T}$, which is integral, and whose last column has entries divisible by $p^3,p^2,p$.
+
+(2) In the notation of the proof of Proposition~\ref{prop:EfromDL}, $\xi^{(0)}$ is the solution built from $\hat\Phi_0$ and $\xi=\xi^{(h^*)}$; the proposition gives $h^*\in p^3\Z_p$ directly, before (DL$_p$) is used.
+
+(3) \repofile{scripts/xi_integrality_check.py} checks the identity $p^3\xi^{(0)}_0=p^3\Xi-(\Phi\tau')_0$ exactly in all degrees $<22$ for all eight families at $p=7$, and the $p$-integrality of $\xi^{(0)}_0$, $\Xi$ and $p^{j-3}\tau'_j$ there (\repofile{data/anomalous/outside/xi_integrality_check.txt}); \repofile{scripts/conjB_anomaly_split.py} computes $\xi^{(0)}_0$ (the solution with constant term $0$) through degree $17p$, and it is $p$-integral for L8 at $p=11,13$, $(10,3,9)$, $(17,6,72)$, 6A, Leg32 at $p=11$ and L9 at $p=13$.
+\end{remark}
 
 \subsubsection*{The natural truncation and the anomaly}
 
@@ -2130,7 +2176,7 @@ which is (E) in these degrees with $\beta_p=v_p-v_1-2bp^3\kappa_p$. In degrees $
 \end{observation}
 
 \begin{theorem}[the natural truncation]\label{thm:natural}
-Let $\sum(A+Bn)v_nz^n$ be a series of a C-family and $p\ge7$ a prime as in Proposition~\ref{prop:passage}. Assume (Frob$_C$) and (CM$_z$) with $\lambda_p=\chi(p)p$, that the solution $\xi$ of Theorem~\ref{thm:eisL}(1) has $p$-integral coefficients, and (E). Then
+Let $\sum(A+Bn)v_nz^n$ be a series of a C-family and $p\ge7$ a prime as in Proposition~\ref{prop:passage}. Assume (Frob$_C$) and (CM$_z$) with $\lambda_p=\chi(p)p$, and (E). (The solution $\xi$ of Theorem~\ref{thm:eisL}(1) has $p$-integral coefficients by Proposition~\ref{prop:xiint}.) Then
 \[
 S^\natural_p\equiv\chi(p)\,p\,A-a(z)m_0(z)\,p^3\bigl(A(\xi_{\rm CM})_0+B(\xi_{\rm CM})_1\bigr)(z)\pmod{p^4}.
 \]
@@ -2206,10 +2252,10 @@ because $\theta^3y=m_0y+m_1\theta y+m_2\theta^2y+L_3y/a$. Numerically all four e
 \end{observation}
 
 \begin{proposition}[a degree bound for the Eisenstein extension]\label{prop:extbound}
-Let $(a,b,c)$ and $p$ be as in Theorem~\ref{thm:rhoall}, and assume that $\xi$ (Theorem~\ref{thm:eisL}(1)) has $p$-integral entries. Then for $m\le4$ and $i=0,1,2$, $a(x)^{(m-1)p+1}\,p^3\xi_i$ is congruent modulo $p^m$ to a polynomial of degree at most $2(m-1)p+2+\frac{3p-1}2$. Consequently (E) holds in all degrees if it holds in all degrees $\le\frac{19p+3}2$.
+Let $(a,b,c)$ and $p$ be as in Theorem~\ref{thm:rhoall}, and let $\xi$ be as in Theorem~\ref{thm:eisL}(1); its entries are $p$-integral by Proposition~\ref{prop:xiint}. Then for $m\le4$ and $i=0,1,2$, $a(x)^{(m-1)p+1}\,p^3\xi_i$ is congruent modulo $p^m$ to a polynomial of degree at most $2(m-1)p+2+\frac{3p-1}2$. Consequently (E) holds in all degrees if it holds in all degrees $\le\frac{19p+3}2$.
 \end{proposition}
 \begin{proof}
-Apply \cite[Theorem~2.1]{KT12} to $\hat\Phi$ of Observation~\ref{obs:jetrow}, as in the proof of Theorem~\ref{thm:rhoall}. $\hat\Phi$ is overconvergent by Theorem~\ref{thm:eisL}(1) and Theorem~\ref{thm:rhoall}; $v_p(\hat N)\ge0$; $v_p(\hat\Phi)=0$ by the integrality assumption; and $\hat\Phi^{-1}=\left(\begin{smallmatrix}\Phi^{-1}&-\Phi^{-1}\xi\\0&p^{-3}\end{smallmatrix}\right)$ has $v_p\ge-3$. So $f(i)\ge0$ for $i<p$ (the second term in the definition of $f$ in \cite{KT12} is $3\,v_p(\hat N)\ge0$ for $i<p$) and $g(m)=m-1$ for $m\le p$. The residue of $\hat M$ at $z_i$ has eigenvalues $0,0,\frac32,0$, at $\infty$ the exponents are $-\frac12,-1,-\frac32,0$ ($\mathbf f_2/a$ vanishes there), and at $0$ the residue is nilpotent. So $\alpha_1(z_i)=1$, $\alpha_1(\infty)=\frac{3p-1}2$, $\alpha_1(0)=0$, exactly as for $\Phi$, and the proof of Theorem~\ref{thm:rhoall} gives the bound for the top right column of $\hat\Phi$, which is $p^3\xi$.
+Apply \cite[Theorem~2.1]{KT12} to $\hat\Phi$ of Observation~\ref{obs:jetrow}, as in the proof of Theorem~\ref{thm:rhoall}. $\hat\Phi$ is overconvergent by Theorem~\ref{thm:eisL}(1) and Theorem~\ref{thm:rhoall}; $v_p(\hat N)\ge0$; $v_p(\hat\Phi)=0$ by Proposition~\ref{prop:xiint}; and $\hat\Phi^{-1}=\left(\begin{smallmatrix}\Phi^{-1}&-\Phi^{-1}\xi\\0&p^{-3}\end{smallmatrix}\right)$ has $v_p\ge-3$. So $f(i)\ge0$ for $i<p$ (the second term in the definition of $f$ in \cite{KT12} is $3\,v_p(\hat N)\ge0$ for $i<p$) and $g(m)=m-1$ for $m\le p$. The residue of $\hat M$ at $z_i$ has eigenvalues $0,0,\frac32,0$, at $\infty$ the exponents are $-\frac12,-1,-\frac32,0$ ($\mathbf f_2/a$ vanishes there), and at $0$ the residue is nilpotent. So $\alpha_1(z_i)=1$, $\alpha_1(\infty)=\frac{3p-1}2$, $\alpha_1(0)=0$, exactly as for $\Phi$, and the proof of Theorem~\ref{thm:rhoall} gives the bound for the top right column of $\hat\Phi$, which is $p^3\xi$.
 
 For the consequence, let $\Delta$ be the difference of the two sides of (E). By Theorem~\ref{thm:rhoall} ($m=4$) and the bound just proved, $a(x)^{3p+1}\Phi_{00}$ and $a(x)^{3p+1}p^3\xi_0$ are congruent modulo $p^4$ to polynomials of degree $\le6p+2+\frac{3p-1}2$, and $a(x^p)m_0(x^p)=2bx^p-12cx^{2p}$; so $a(x)^{3p+1}\Delta$ is congruent to a polynomial of degree $\le8p+2+\frac{3p-1}2=\frac{19p+3}2$. If $\Delta\equiv0$ in degrees $\le\frac{19p+3}2$, so is $a(x)^{3p+1}\Delta$, hence it vanishes, and $\Delta\equiv0$.
 \end{proof}
@@ -2236,7 +2282,7 @@ In the recurrence $n^3s_n=2(2n-1)(a(n-1)^2+a(n-1)+b)s_{n-1}-4c(n-1)(4(n-1)^2-1)s
 \end{proof}
 
 \begin{proposition}[(E) from (DL$_p$)]\label{prop:EfromDL}
-Let $(a,b,c)$ be one of the families of Theorem~\ref{thm:rhoall}, let $p\ge11$ with $p\nmid c(a^2-4c)$, and assume that $\xi$ has $p$-integral entries (as in Proposition~\ref{prop:extbound}), (DL$_p$) and (Id$_p$). Then the first row of the Frobenius matrix of the Eisenstein extension in the jet basis (Observation~\ref{obs:jetrow}) is congruent modulo $p^4$ to polynomials of degree $<2p$, and (E) holds at $p$ in all degrees, with $\beta_p=v_p-(1+h_p)v_1$.
+Let $(a,b,c)$ be one of the families of Theorem~\ref{thm:rhoall}, let $p\ge11$ with $p\nmid c(a^2-4c)$, and assume (DL$_p$) and (Id$_p$). ($\xi$ has $p$-integral entries by Proposition~\ref{prop:xiint}.) Then the first row of the Frobenius matrix of the Eisenstein extension in the jet basis (Observation~\ref{obs:jetrow}) is congruent modulo $p^4$ to polynomials of degree $<2p$, and (E) holds at $p$ in all degrees, with $\beta_p=v_p-(1+h_p)v_1$.
 \end{proposition}
 \begin{proof}
 \emph{The jet row of a Dwork matrix.} Let $Y_j=[v^j]\bigl(x^v\sum_nr_n(v)x^n\bigr)$ for $j\le3$. These are solutions of $\theta\circ L_3$ ($L_3Y_j=0$ for $j\le2$ and $L_3Y_3=1$, since $L_3(x^v\sum r_nx^n)=v^3x^v$ with $L_3=a(x)(\theta^3-m_2\theta^2-m_1\theta-m_0)$). Put $\hat{\mathcal Y}=(\theta^iY_j)_{i,j\le3}$, $\hat\Delta=\mathrm{diag}(1,p,p^2,p^3)$, let $E$ be the matrix unit at $(0,3)$, and for $h\in\Q_p$ put $\hat\Phi_h=\hat{\mathcal Y}(x)\,\hat\Delta(1+hE)\,\hat{\mathcal Y}(x^p)^{-1}$. On columns, monodromy is multiplication of the generating function in $v$ by $e^{2\pi iv}$, and $1+hE$ is multiplication by $1+hv^3$, so they commute and $\hat\Phi_h$ has power-series entries; it satisfies $\theta\hat\Phi_h=\hat M_J\hat\Phi_h-p\hat\Phi_h\hat M_J(x^p)$ with $\hat M_J$ the companion matrix of $\theta\circ L_3$. In the frame $(y,\theta y,\theta^2y,L_3y)$ it becomes $\left(\begin{smallmatrix}\Phi&p^3\xi^{(h)}\\0&p^3\end{smallmatrix}\right)$: the top left block is $\Phi$ because $Y_0,Y_1,Y_2$ span the solutions of $L_3$ and $1+hE$ fixes their columns, and the bottom row is $(0,0,0,p^3)$ because $L_3$ maps the columns $Y_0,\dots,Y_3$ to $0,0,0,1$. So $\xi^{(h)}$ is a power-series solution of the equation of Theorem~\ref{thm:eisL}(1); two of them differ by a multiple of $y_0$, and $\xi^{(h)}=\xi^{(0)}+hp^{-3}y_0$, so $\xi=\xi^{(h^*)}$ for one $h^*\in\Q_p$. Changing to the jet frame (as in Observation~\ref{obs:jetrow}) the first row of $\hat\Phi_h$ is $\Lambda^{(h)}=(\Lambda_0,\dots,\Lambda_3)$ with $\Lambda_j=\Phi_{0j}-a(x^p)m_j(x^p)p^3\xi^{(h)}_0$ for $j\le2$ and $\Lambda_3=a(x^p)p^3\xi^{(h)}_0$. As in Proposition~\ref{prop:rhored}(1), row $0$ of $\hat\Phi_h\hat{\mathcal Y}(x^p)=\hat{\mathcal Y}(x)\hat\Delta(1+hE)$ reads
@@ -2263,7 +2309,7 @@ For Leg32 and Leg54, where $a^2=4c$, the degree bounds of Theorem~\ref{thm:rhoal
 With $M_p=p-1$ this holds for every $p\ge11$: $v_1=2b\not\equiv0\pmod p$, so $d_0=\deg(G_0\bmod p)\in[1,\frac{p-1}2]$, and $\Psi'$ has degree $5+d_0\in[6,p-1]$, with top coefficient $12c\lambda^3v_{d_0}\not\equiv0$.
 
 \begin{proposition}[(E) for Leg32 and Leg54]\label{prop:EfromDLleg}
-Let $(a,b,c,\lambda)=(32,12,256,64)$ or $(54,21,729,108)$, so that $a(x)=(1-\lambda x)^2$, and let $p\ge11$ with $p\nmid c$. Assume that $\xi$ (Theorem~\ref{thm:eisL}(1)) has $p$-integral entries, (DL$_p$) and (Id$'_p$). Then:
+Let $(a,b,c,\lambda)=(32,12,256,64)$ or $(54,21,729,108)$, so that $a(x)=(1-\lambda x)^2$, and let $p\ge11$ with $p\nmid c$. Assume (DL$_p$) and (Id$'_p$). ($\xi$ of Theorem~\ref{thm:eisL}(1) has $p$-integral entries by Proposition~\ref{prop:xiint}.) Then:
 \begin{enumerate}
 \item for $m\le4$, $(1-\lambda x)^{(m-1)p+1}p^3\xi_0$ is congruent modulo $p^m$ to a polynomial of degree at most $(m-1)p+1+\frac{3p-1}2-p$, and $(1-\lambda x)^{3p+1}\Lambda_j$ ($j\le3$, Observation~\ref{obs:jetrow}) is congruent modulo $p^4$ to a polynomial of degree at most $\frac{11p+1}2$;
 \item the first row of the Frobenius matrix of the Eisenstein extension in the jet basis is congruent modulo $p^4$ to polynomials of degree $<2p$, and (E) holds at $p$ in all degrees, with $\beta_p=v_p-(1+h_p)v_1$.
@@ -2292,7 +2338,7 @@ For 6A, every $p\ge5$ and $1\le m<p$, with $B=B_{p-3}$,
 \[
 r_{mp}(pv)\equiv\Bigl(1-p^3B\bigl((m+v)^3-v^3\bigr)\Bigr)r_m(v)+\tfrac73p^3B\,(m+v)^2(2m+2v-1)\,r_{m-1}(v)\pmod{(p^4,v^4)}.
 \]
-So (DL$_p$) holds with $h_p=-p^3B_{p-3}$ and $\alpha_p(w)=\frac73p^3B_{p-3}(w+1)^2(2w+1)$, and, under the integrality assumption of Proposition~\ref{prop:extbound}, (E) and the polynomial jet row hold for 6A at every prime $p\ge11$.
+So (DL$_p$) holds with $h_p=-p^3B_{p-3}$ and $\alpha_p(w)=\frac73p^3B_{p-3}(w+1)^2(2w+1)$, and (E) and the polynomial jet row hold for 6A at every prime $p\ge11$.
 \end{theorem}
 \begin{proof}
 The proof of Proposition~\ref{prop:L1v4}(2) uses Lemma~\ref{lem:interp} only through $\varrho\equiv\frac13(4T^{(1/2)}-T^{(0)})$; Lemma~\ref{lem:defjac4} is an identity in $v$ modulo $p^4$, and (U) holds coefficientwise. So with Lemma~\ref{lem:interp6A4}(1) its formula holds modulo $(p^4,v^4)$. Since $S(n,x)=\frac13(\phi(x+n)-\phi(x))$ with $\phi(y)=y^3-y$, one gets $\mu_\lambda(m,j)=NK(N-K)-\lambda(1-\lambda)v^3$, and Lemma~\ref{lem:interp6A4}(2), with $T^{(\lambda)}_m(0)=u_m$, gives
@@ -2338,7 +2384,7 @@ For $(10,3,9)$, every $p\ge5$ and $1\le m<p$, with $N=m+v$ and $B=B_{p-3}$,
 \[
 r_{mp}(pv)\equiv\Bigl(1-\tfrac89p^3B(N^3-v^3)\Bigr)r_m(v)+2N(2N-1)\Bigl(p^2(K_0-2NK_2)-\tfrac29p^3B(4-N)\Bigr)r_{m-1}(v)\pmod{(p^4,v^4)}.
 \]
-So (DL$_p$) holds with $h_p=-\frac89p^3B_{p-3}$ and $\alpha_p(w)=2(w+1)(2w+1)\bigl(p^2(K_0-2(w+1)K_2)-\frac29p^3B(3-w)\bigr)$ (note $K_2\in p\Z_{(p)}$), and, under the integrality assumption of Proposition~\ref{prop:extbound}, (E) and the polynomial jet row hold for $(10,3,9)$ at every prime $p\ge11$.
+So (DL$_p$) holds with $h_p=-\frac89p^3B_{p-3}$ and $\alpha_p(w)=2(w+1)(2w+1)\bigl(p^2(K_0-2(w+1)K_2)-\frac29p^3B(3-w)\bigr)$ (note $K_2\in p\Z_{(p)}$), and (E) and the polynomial jet row hold for $(10,3,9)$ at every prime $p\ge11$.
 \end{theorem}
 \begin{proof}
 Write $K=j+\lambda v$ and $W_n=\sum_k(k+\lambda v)t_\lambda(n,k)$. From $\phi(y)=y^3-y$ one gets $3\lambda_{m,j}=2N^3+4K^3-2(N-K)^3+c_\lambda v^3$ with $c_\lambda=-2-4\lambda^3+2(1-\lambda)^3$. As in Lemma~\ref{lem:interp6A4}(2), $K^2\binom NK^2=N^2\binom{N-1}{K-1}^2$, $(N-K)^2\binom NK^2=N^2\binom{N-1}K^2$ and $K\binom{2K}K=2(2K-1)\binom{2K-2}{K-1}$ give, modulo $v^4,$
@@ -2491,7 +2537,7 @@ Eliminate $\sum t_rH_r^2/r$ with Lemma~\ref{lem:legharm3}(iii): $P=-K+6\sum\frac
 \end{proof}
 
 \begin{theorem}[(DL$_p$) for Leg32]\label{thm:DLleg32red}
-Let $p\ge11$ be a prime. Then \textup{(DL$_p$)} holds for Leg32 with $M_p=p-1$ and $h_p=\frac83p^3B_{p-3}$, and, under the integrality assumption of Proposition~\ref{prop:EfromDLleg}, (E) holds for Leg32 at $p$.
+Let $p\ge11$ be a prime. Then \textup{(DL$_p$)} holds for Leg32 with $M_p=p-1$ and $h_p=\frac83p^3B_{p-3}$, and (E) holds for Leg32 at $p$.
 \end{theorem}
 \begin{proof}
 We work with $\varrho=r/\beta$; since $\beta_{mp}(pv)\equiv\beta_m(v)(1-\frac23p^3B(N^3-v^3))$ (Lemma~\ref{lem:defjac4}) and $\beta_{m-1}/\beta_m=\frac N{2(2N-1)}$, (DL$_p$) with $h_p$ is equivalent to
@@ -2560,7 +2606,7 @@ By Lemma~\ref{lem:legharm} ($\sum t_r/r^2=-2X^2$, $\sum t_rD_r/r=-H^{(2)}_{N_0}\
 \end{proof}
 
 \begin{theorem}[(DL$_p$) for L8]\label{thm:DLL8}
-Let $p\ge11$ be a prime. Then \textup{(DL$_p$)} holds for L8 with $M_p=p-1$ and $h_p=-\frac14p^3B_{p-3}$, and, under the integrality assumption of Proposition~\ref{prop:extbound}, (E) holds for L8 at $p$.
+Let $p\ge11$ be a prime. Then \textup{(DL$_p$)} holds for L8 with $M_p=p-1$ and $h_p=-\frac14p^3B_{p-3}$, and (E) holds for L8 at $p$.
 \end{theorem}
 \begin{proof}
 As in the proof of Theorem~\ref{thm:DLleg32red} it is enough to prove ($\dagger$) there with $h'=h_p+\frac23p^3B=\frac5{12}p^3B$, for $(a,b,c)=(12,4,32)$.
@@ -2597,7 +2643,7 @@ Let $p\ge11$. (1) \textup{(R0)} holds. (2) There are polynomials $\mathcal P_0,\
 \[
 \text{(V$_p$)}\qquad p^3e_{mp}\equiv\sum_{b\le3}\mathcal P_b(m)\,m^{\underline b}\,3^be_{m-b}+\tfrac{26}{81}p^3B\,u_m\pmod{p^4}.
 \]
-Then \textup{(DL$_p$)} holds for L9 with $M_p=p-1$ and $h_p=-\frac49p^3B_{p-3}$, and, under the integrality assumption of Proposition~\ref{prop:extbound}, (E) holds for L9 at $p$.
+Then \textup{(DL$_p$)} holds for L9 with $M_p=p-1$ and $h_p=-\frac49p^3B_{p-3}$, and (E) holds for L9 at $p$.
 \end{proposition}
 \begin{proof}
 (1) Modulo $p$, $\binom{-1/3}r\binom{-2/3}r=b_r$ and $-\frac23=-1-(-\frac13)$, so $b_r\equiv t(n_3,r)$ for $r\le n_3$, as $n_3\equiv-\frac13$ or $-\frac23\pmod p$ according as $p\equiv1$ or $2\pmod3$. Lemma~\ref{lem:L8oddsums}(iii) gives $A_0\equiv-2H_{n_3}$, and $H_{n_3}\equiv-\frac32Q\pmod p$ (Lehmer \cite{Leh}).
@@ -2703,7 +2749,7 @@ Let $p\ge11$ be a prime, and assume
 &\text{(V2)}\ d_1+3c_2+p(9c_1+2c'_2)\equiv-\tfrac{81}2q^2+p(30B-162q^3)\pmod{p^2},\\
 &\text{(V3)}\ d_2+9c_1+3c'_2\equiv-24B-\tfrac{81}2q^3\pmod p .
 \end{align*}
-Then \textup{(DL$_p$)} holds for Leg54 with $M_p=p-1$ and $h_p=\frac{16}3p^3B_{p-3}$, and, under the integrality assumption of Proposition~\ref{prop:EfromDLleg}, (E) holds for Leg54 at $p$.
+Then \textup{(DL$_p$)} holds for Leg54 with $M_p=p-1$ and $h_p=\frac{16}3p^3B_{p-3}$, and (E) holds for Leg54 at $p$.
 \end{theorem}
 \begin{proof}
 As in the proof of Theorem~\ref{thm:DLleg32red}, (DL$_p$) with $h_p$ is equivalent to ($\dagger$) there with $h'=h_p+\frac23p^3B=6p^3B$ and $(a,b,c)=(54,21,729)$, and $\varrho_n\equiv T_n-v^3e_n$ with $T_n=\sum_k\binom{n+v}{k+v}^\circ27^{n-k}g_k(v)$, $e_n=\sum_k\binom nk27^{n-k}g_k\varphi_k$, $\varphi_k=-\sum_{i\le k}\frac{27^i}{i^3|g_i|}$ (Lemma~\ref{lem:binomv3}).
@@ -2778,7 +2824,7 @@ So $\sum_{\rho<p}\frac{p^2}{\rho^3G_\rho}=\frac1{G_p}\sum_{r<p}\frac{G_r(-p)}{p-
 \end{remark}
 
 \begin{proposition}\label{prop:leg54V}
-\textup{(V1)}, \textup{(V2)} and \textup{(V3)} hold for every prime $p\ge11$. Hence \textup{(DL$_p$)} holds for Leg54 with $M_p=p-1$ and $h_p=\frac{16}3p^3B_{p-3}$ at every prime $p\ge11$, and, under the integrality assumption of Proposition~\ref{prop:EfromDLleg}, so does (E).
+\textup{(V1)}, \textup{(V2)} and \textup{(V3)} hold for every prime $p\ge11$. Hence \textup{(DL$_p$)} holds for Leg54 with $M_p=p-1$ and $h_p=\frac{16}3p^3B_{p-3}$ at every prime $p\ge11$, and so does (E).
 \end{proposition}
 \begin{proof}
 Let $G_s(x)=\frac{(\frac13+x)_s(\frac23+x)_s}{(1+x)_s^2}$, so $G_s=G_s(0)$ and $G_{sp+\rho}=G_{sp}G_\rho(sp)$. For an integer $s\ge0$ put
@@ -2849,7 +2895,7 @@ with $\sigma_0=-3q+\frac32pq^2-p^2q^3-\frac{52}{27}p^2B$, $\sigma_1=\frac92q^2-\
 \end{proof}
 
 \begin{theorem}[(DL$_p$) for L9]\label{thm:DLL9}
-Let $p\ge11$ be a prime. Then \textup{(DL$_p$)} holds for L9 with $M_p=p-1$ and $h_p=-\frac49p^3B_{p-3}$, and, under the integrality assumption of Proposition~\ref{prop:extbound}, (E) holds for L9 at $p$.
+Let $p\ge11$ be a prime. Then \textup{(DL$_p$)} holds for L9 with $M_p=p-1$ and $h_p=-\frac49p^3B_{p-3}$, and (E) holds for L9 at $p$.
 \end{theorem}
 \begin{proof}
 By Lemma~\ref{lem:L9toLeg54}(4), (W) and (C1)--(C3) hold; by Lemma~\ref{lem:L9B12}, (B1) and (B2) hold, so Proposition~\ref{prop:L9V} gives (V$_p$) for $1\le m<p$. Proposition~\ref{prop:DLL9red}(3) applies.
@@ -2924,7 +2970,7 @@ For L5, every $p\ge7$ and $1\le m<p$, with $N=m+v$ and $B=B_{p-3}$,
 \[
 r_{mp}(pv)\equiv\Bigl(1-\tfrac43p^3B(N^3-v^3)\Bigr)r_m(v)+\tfrac23p^3B\,N^2(2N-1)\,r_{m-1}(v)\pmod{(p^4,v^4)}.
 \]
-So (DL$_p$) holds with $h_p=-\frac43p^3B_{p-3}$ and $\alpha_p(w)=\frac23p^3B_{p-3}(w+1)^2(2w+1)$, and, under the integrality assumption of Proposition~\ref{prop:extbound}, (E) and the polynomial jet row hold for L5 at every prime $p\ge11$.
+So (DL$_p$) holds with $h_p=-\frac43p^3B_{p-3}$ and $\alpha_p(w)=\frac23p^3B_{p-3}(w+1)^2(2w+1)$, and (E) and the polynomial jet row hold for L5 at every prime $p\ge11$.
 \end{theorem}
 \begin{proof}
 Apply the form $\mathbb E$ of Lemma~\ref{lem:L5interp4}, i.e.\ the value at $\lambda=1$ on the line $\sigma=1$, minus $\frac25$ times the $\lambda$-derivative at $\lambda=1$ on the line $\sigma=1$, plus $\frac1{15}$ times that on the line $\sigma=2$, to Proposition~\ref{prop:L5lines}. This is legitimate because both sides are, coefficientwise in $v$, polynomials in $\lambda$ of degree $<p$ with $p$-integral coefficients, congruent modulo $p^4$ for every $\lambda\in\Z_{(p)}$, hence congruent as polynomials. By Lemma~\ref{lem:L5interp4}(2), with $v\mapsto pv$, the left side becomes $\varrho_{mp}(pv)$ and the first sum, without its $p^3B$ part, becomes $\varrho_m(v)$.
@@ -2944,7 +2990,7 @@ All steps are checked in \repofile{scripts/conjB_L5_DL/l5_DL_proof.py} (\repofil
 \end{observation}
 
 \begin{corollary}\label{cor:Efinite}
-Under the integrality assumption of Proposition~\ref{prop:extbound}, (E) holds, with the polynomial jet row of Observation~\ref{obs:jetrow}, for 6A and $(10,3,9)$ at every prime $p\ge11$, for Leg32 at every prime $p\ge11$ (under the assumption of Proposition~\ref{prop:EfromDLleg}), for L8, L9 and L5 at every prime $p\ge11$, for $(17,6,72)$ at every prime $11\le p<200$ with $p\nmid c(a^2-4c)$, and for Leg54 at every prime $p\ge11$ (under the assumption of Proposition~\ref{prop:EfromDLleg}; Proposition~\ref{prop:leg54V}). For the series of Theorem~\ref{thm:eisL} in these families, Theorem~\ref{thm:natural} and Corollary~\ref{cor:conjBd2} then hold at these primes with no further assumption.
+(E) holds, with the polynomial jet row of Observation~\ref{obs:jetrow}, for 6A and $(10,3,9)$ at every prime $p\ge11$, for Leg32 at every prime $p\ge11$, for L8, L9 and L5 at every prime $p\ge11$, for $(17,6,72)$ at every prime $11\le p<200$ with $p\nmid c(a^2-4c)$, and for Leg54 at every prime $p\ge11$ (Proposition~\ref{prop:leg54V}). For the series of Theorem~\ref{thm:eisL} in these families, Theorem~\ref{thm:natural} and Corollary~\ref{cor:conjBd2} then hold at these primes with no further assumption.
 \end{corollary}
 \begin{proof}
 Theorems~\ref{thm:DL6A}, \ref{thm:DL1039}, \ref{thm:DLleg32red}, \ref{thm:DLL8}, \ref{thm:DLL9} and~\ref{thm:DLL5} and Proposition~\ref{prop:leg54V}, and for the other families Observation~\ref{obs:DLall}, which is an exact finite computation of (DL$_p$) and (Id$_p$), resp.\ (Id$'_p$), at each prime; then Proposition~\ref{prop:EfromDL}, resp.\ Proposition~\ref{prop:EfromDLleg}. Independently, the computation of Observation~\ref{obs:natshape} (\repofile{data/anomalous/outside/conjB_defect_shape.txt}) checks (E) against the exact Frobenius matrix and the overconvergent $\xi$ in all degrees below $17p>\frac{19p+3}2$, for L8 at $p=11,13,17,19$, $(10,3,9)$ at $p=11,13$ and $(17,6,72)$, L9 at $p=11$ (with the free multiple of $F$ in $\xi$ fixed by overconvergence, \repofile{scripts/conjB_xi_uniqueness.py}), in agreement.

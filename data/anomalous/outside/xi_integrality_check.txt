@@ -1,0 +1,16 @@
+(7, 2, -8, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
+(10, 3, 9, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
+(17, 6, 72, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
+(11, 3, -1, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
+(12, 4, 32, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
+(9, 3, 27, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
+(32, 12, 256, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
+(54, 21, 729, 7, 22) identity holds in degrees < 22 : True []
+ xi0^(0) integral: True  Xi integral: True  tau valuations ok: True
