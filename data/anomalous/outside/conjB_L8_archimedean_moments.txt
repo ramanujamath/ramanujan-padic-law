@@ -33,4 +33,6 @@ ODE coefficient of s^8                                     ok  (1.571044921875)
 ODE coefficient of s^9                                     ok  (-1.6692352294921875)
 ODE coefficient of s^10                                    ok  (1.76197052001953125)
 ODE coefficient of s^11                                    ok  (-1.8500690460205078125)
+prop:L8archfrob: int f K via Psi(x), x in Z/2              ok  (0.6931471805599453094172321)
+prop:L8archfrob: int f K' via Psi(1/2)                     ok  (1.047197551196597746154214)
 ALL OK

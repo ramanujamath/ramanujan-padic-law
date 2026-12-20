@@ -8,6 +8,7 @@ Checks for prop:L8archKp, prop:L8archmom and obs:L8archconj in sec/digits.tex.
 (3) the WZ pair (F,G) of Guillera (identity 6 of [GuilleraWZ]) as an exact rational identity (sympy),
     and L(a) = (2 sqrt3/pi)/cos(2 pi a) at sample a.
 (4) the ODE in s for Gs(s) = int K(v)(1+sv)^(-1/2) dv, on Taylor coefficients.
+(5) prop:L8archfrob: int f K = 4G/pi - (1/(2 sqrt3)) sum_j C(-3/2,j) Psihat((j+1)/2)/(j+1)^3.
 Run: python3 scripts/conjB_L8_archimedean_moments.py  (needs mpmath, sympy)."""
 from mpmath import mp, mpf, quad, sqrt, pi, agm, log, catalan, rf, binomial, nsum, inf, gamma, cos
 import sympy as sp
@@ -72,4 +73,10 @@ g = [binomial(-0.5, m)*mu[m] for m in range(M)]
 for m in range(2, M):
     lhs = m**3*g[m]-(m-mpf(3)/2)*(m-1)*(m-mpf(1)/2)*g[m-2]
     chk(f'ODE coefficient of s^{m}', lhs, -binomial(-1.5, m-1)/2)
+# (5) prop:L8archfrob: Frobenius decomposition through Guillera's shifted sums Psi(x)
+Ax = lambda x: gamma(x+0.25)*gamma(x+0.5)*gamma(x+0.75)/(gamma(x+1)**3*gamma(0.25)*gamma(0.5)*gamma(0.75))
+Psih = lambda x: nsum(lambda m: rf(x+0.25, m)*rf(x+0.5, m)*rf(x+0.75, m)/rf(x+1, m)**3*(8*(m+x)+1)*mpf(9)**(-m-x), [0, inf])
+SF = nsum(lambda j: binomial(-1.5, j)*Psih((j+1)/2)/(j+1)**3, [0, inf])
+chk('prop:L8archfrob: int f K via Psi(x), x in Z/2', 4*catalan/pi-SF/(2*sqrt(3)), log(2))
+chk('prop:L8archfrob: int f K\' via Psi(1/2)', pi/2-Psih(mpf(1)/2)/(2*sqrt(3)), pi/3)
 print('ALL OK' if ok else 'SOME CHECK FAILED')
