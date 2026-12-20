@@ -3364,6 +3364,29 @@ Let $\mathcal G(s)=\int_0^1K(v)(1+sv)^{-1/2}dv=\sum_m\binom{-1/2}m\mu_ms^m$ ($|s
 For $K'$ only $x=\frac12$ occurs, and Guillera's identity $\Psi(x)=\sum_kF(x,k)+\frac{2\sqrt3}{\pi\cos2\pi x}$ (proof of Proposition~\ref{prop:L8archKp}) evaluates it. For $K$ the boundary value $(1+s)^{-1/2}$ of the kernel at $v=1$ brings in every $x\in\frac12\Z_{\ge1}$, with weights $\binom{-3/2}j(j+1)^{-3}A(x)^{-1}$. Inserting Guillera's identity termwise does not work, because $A(x)^{-1}$ grows like $64^x$ and only the sum $\Psi(x)=O(9^{-x})$ is small. Resumming over $j$ by the Mellin--Barnes integral $\sum_j\binom{-3/2}j\phi(j)=\frac1{\Gamma(3/2)}\frac1{2\pi i}\int\Gamma(-t)\Gamma(\frac32+t)\phi(t)\,dt$, on a line $-1<\operatorname{Re}t<-\frac12$ where both parts of Guillera's identity are holomorphic, splits the sum in Proposition~\ref{prop:L8archfrob} into two pieces. The periodic part becomes $\frac{4\sqrt3}\pi\int_0^1\frac{K'(w)\,dw}{\sqrt w(1+\sqrt w)}$: after the duplication formula its Mellin--Barnes integrand is $4\sqrt{3\pi}\,\nu_t/\sin2\pi t$, with $\nu_t$ the Mellin transform of $K'$. The $\sum_kF$ part becomes, by Beta integrals for $(x+\frac12)_k/(x+1)_k$ and $(\frac12)_k/(\frac32-2x)_k$, an explicit threefold integral of an algebraic function. Numerically the two pieces add up to $2\sqrt3(\frac{4G}\pi-\log2)$ (to $8$ digits, \texttt{scipy}), but we could not evaluate either piece by itself, so this does not prove the $\log2$ identity.
 \end{remark}
 
+\begin{observation}[the same evaluation at Ramanujan's other signature-$4$ points]\label{obs:L8archfamily}
+Let $\sum_n(a+bn)A_nz^n=\frac c\pi$ be one of Ramanujan's series with $A_n=\frac{(1/4)_n(1/2)_n(3/4)_n}{n!^3}$ and $0<z<1$; its CM point is $\tau=i\sqrt{N/2}$ on $X_0(2)$, of discriminant $-8N$ (with $z=4x(1-x)$, ${}_2F_1(\frac14,\frac34;1;1-x)/{}_2F_1(\frac14,\frac34;1;x)=\sqrt N$). Put $s=\sqrt z$ and, for $e=\pm1$,
+\[
+Y_e=\frac1c\int_0^1\Bigl(a+\bigl(a-\tfrac b4\bigr)e\,s\,v\Bigr)(1+e\,s\,v)^{-3/2}K(v)\,dv ,
+\]
+which is $\frac1c(a+\frac b2\vartheta_s)\mathcal G$ at $\pm s$ in the notation of Observation~\ref{obs:L8archconj}. To $60$ digits (\repofile{scripts/conjB_L8_archimedean_family.py}, \repofile{data/anomalous/outside/conjB_L8_archimedean_family.txt}):
+\begin{center}
+\begin{tabular}{llll}
+$N$ & series & $Y_+$ & $Y_-$\\\hline
+$3$ & $\frac{8n+1}{9^n}$ & $\frac12\log2$ & $\log(1+\sqrt2)$\\
+$5$ & $\frac{10n+1}{81^n}$ & $\log\frac{1+\sqrt5}2$ & $\log2$\\
+$9$ & $\frac{40n+3}{49^{2n}}$ & ? & $\frac32\log\frac32$\\
+$11$ & $\frac{280n+19}{99^{2n}}$ & $\log\frac5{2\sqrt2}$ & ?\\
+$29$ & $\frac{26390n+1103}{99^{4n}}$ & ? & $\log\frac{224}{125}$
+\end{tabular}
+\end{center}
+The row $N=3$ is Observation~\ref{obs:L8arch} and its conjugate (Observation~\ref{obs:L8archconj}). The others say, for instance, $\int_0^1(6-v)(9+v)^{-3/2}K\,dv=\frac1{\sqrt2}\log\frac{1+\sqrt5}2$, $\int_0^1(6+v)(9-v)^{-3/2}K\,dv=\frac1{\sqrt2}\log2$, $\int_0^1(21+v)(49-v)^{-3/2}K\,dv=\frac1{2\sqrt3}\log\frac32$, $\int_0^1(627-17v)(99+v)^{-3/2}K\,dv=\log\frac{25}8$ and $\int_0^1(72798+37v)(9801-v)^{-3/2}K\,dv=\frac1{3\sqrt2}\log\frac{224}{125}$. For the entries marked ? PSLQ finds no relation with logarithms of the primes up to $31$ and of the fundamental units of $\Q(\sqrt d)$, $d\in\{2,3,6,11,22,29,58\}$ (coefficients up to $5000$). So the $\log2$ of Observation~\ref{obs:L8arch} is one member of a family of CM values of logarithmic type, attached to the pair formed by the CM point of discriminant $-8N$ and the point $s=-e$, which lies over the fixed point $i/\sqrt2$ of the Fricke involution (discriminant $-8$, where $z=1$); the kernel $(1+esv)^{-1/2}$ is singular there.
+\end{observation}
+
+\begin{remark}[the modular route]\label{rem:L8archGZ}
+These are the values one expects from the Gross--Zagier conjecture for higher Green functions of weight $4$ (the case $s=2$), proved in many cases by Bruinier--Ehlen--Yang and by Bruinier--Li--Yang \cite{BEYinv,BLY} (see also \cite{Mel08}), which says that suitable combinations of $G_2(\tau_1,\tau_2)$ at two CM points are $(D_1D_2)^{-1/2}$ times logarithms of algebraic numbers. A proof of Observation~\ref{obs:L8arch} along this line needs two steps, and we have done neither. (a) Identify $\mathcal G$, through the uniformization $z=z(\tau)$ of the Clausen operator, with a higher Green function between the CM point and the point $s=-1$, including the term at the cusp. That term is not simply the one of the $\Gamma_0(2)^+$ Green function $G_2(\cdot,i/\sqrt2)$: in $\mathcal G=2G\,F(z;0)+\mathcal G_p$ (Proposition~\ref{prop:L8archfrob}) it involves $\mu_0=2G=2L(2,\chi_{-4})$, which belongs to discriminant $-4$ (the point $s=\infty$, over $\tau=\frac{1+i}2$), and summing the defining series numerically gives $\sum_{\gamma\in\Gamma_0(2)/\pm1}Q_1(\cosh d(i\sqrt{3/2},\gamma\,i/\sqrt2))=1.1405189\ldots$ (the option \texttt{--green} of the script), with no relation to $\log2$, $\log3$, $\log(1+\sqrt2)$ found at this precision. (b) Evaluate the resulting CM value exactly. The theorems cited give algebraicity, and an exact value only through their explicit formulas, which we have not worked out for this level. The table above, where the same construction gives logarithms of rational numbers or of units at five discriminants, is evidence that (a) holds with the kernel singular at $s=-e$, and (b) would then give Observation~\ref{obs:L8arch}.
+\end{remark}
+
 \begin{observation}[the companion law is the archimedean Conjecture~A]\label{obs:L8archV}
 For each of the ten L8 series $\sum(A+Bn)v_nz^n$ of the catalogue, put $C(z)=\sum_n(A+Bn)\bigl(s_n-\frac G4v_n\bigr)z^n$, and let $V(z)$ be the regularized higher-Green value of Section~\ref{sec:arch}, so that $X_\infty(z)=\frac{2cBz}{\sqrt{P(z)}}V(z)$ with $c=32$ and $P(z)=1-48z+512z^2$. Then, to $20$ digits,
 \[
