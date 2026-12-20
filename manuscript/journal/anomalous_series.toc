@@ -45,30 +45,30 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{131}{section*.33}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{137}{section*.34}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{140}{section*.35}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{150}{section*.36}%
-\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{153}{section.5}%
-\contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{154}{subsection.5.1}%
-\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{155}{subsection.5.2}%
-\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{156}{subsection.5.3}%
-\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{160}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{162}{subsection.6.1}%
-\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{163}{section.7}%
-\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{163}{subsection.7.1}%
-\contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{164}{subsection.7.2}%
-\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{167}{subsection.7.3}%
-\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{172}{subsection.7.4}%
-\contentsline {subsection}{\tocsubsection {}{7.5}{The Gross--Zagier step in rational form}}{173}{subsection.7.5}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{175}{section.8}%
-\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{178}{subsection.8.1}%
-\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{189}{subsection.8.2}%
-\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{237}{subsection.8.3}%
-\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{238}{section.9}%
-\contentsline {section}{\tocsection {}{10}{The other five C-families}}{250}{section.10}%
-\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{256}{subsection.10.1}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{264}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{271}{section*.39}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{284}{section.11}%
-\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{290}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{293}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{294}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{294}{section*.40}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{154}{section*.36}%
+\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{156}{section.5}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{157}{subsection.5.1}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{158}{subsection.5.2}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{159}{subsection.5.3}%
+\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{163}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{165}{subsection.6.1}%
+\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{166}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{166}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{167}{subsection.7.2}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{170}{subsection.7.3}%
+\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{175}{subsection.7.4}%
+\contentsline {subsection}{\tocsubsection {}{7.5}{The Gross--Zagier step in rational form}}{176}{subsection.7.5}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{178}{section.8}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{181}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{192}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{240}{subsection.8.3}%
+\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{241}{section.9}%
+\contentsline {section}{\tocsection {}{10}{The other five C-families}}{253}{section.10}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{259}{subsection.10.1}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{267}{subsection.10.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{274}{section*.39}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{287}{section.11}%
+\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{293}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{296}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{298}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{298}{section*.40}%
