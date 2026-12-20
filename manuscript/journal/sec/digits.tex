@@ -3566,7 +3566,7 @@ Let $h(t)=\sum_{n<p}\frac{(a)_n(1-a)_n}{n!^2}t^n\bmod p$, with $a=\frac12$, resp
 Part~(a) was checked as an identity of power series modulo $13$ to $t^{39}$, and part~(b) at all $453$ inert pairs with $p<400$; there $s_p(z)\not\equiv0$ at $444$ of them (\repofile{data/anomalous/outside/leg_sp_hasse.json}).
 
 \begin{proposition}[(S$_p$) for Leg32 and Leg54]\label{prop:legSp}
-Let $z$ and $p\ge7$ be as in the setting, or as in Theorem~\ref{thm:legchain}; so $p$ is ordinary or inert in $K_z$. Assume the inputs (I1), (I2) and (I4) of Section~\ref{sec:inert}.
+Let $z$ and $p\ge7$ be as in the setting, or as in Theorem~\ref{thm:legchain}; so $p$ is ordinary or inert in $K_z$. The inputs (I1), (I2) and (I4) of Section~\ref{sec:inert} hold for these families (Remark~\ref{rem:leginputs}).
 \begin{itemize}
 \item[(a)] $w\equiv\chi p^2\,\vec{(Fh)}\pmod{p^3}$ in all degrees, with $h$ the series of Proposition~\ref{prop:Lnorm}(a).
 \item[(b)] There is a unique $\tau^\dagger\in\Q_p$ such that $w^\dagger=w+\tau^\dagger\vec F$ has entries in $A^\dagger\otimes\Q$; then $w^\dagger\in p^2(A^\dagger)^3$, and $w^\dagger\equiv\chi p^2\,\vec{(2s_p+H(x)\rho(x^p))}\pmod{p^3}$ with $\rho\in\F_p[y,(1-\lambda y)^{-1}]$.
@@ -3593,7 +3593,7 @@ The proofs of Proposition~\ref{prop:Wexact}, Lemmas~\ref{lem:Fnotrat} and~\ref{l
 \end{proof}
 
 \begin{theorem}[the chain for Leg32 and Leg54 at every good prime]\label{thm:leginert}
-Let $z$ be one of the twelve Legendre-type series and $p\ge7$ as in the setting (inert) or as in Theorem~\ref{thm:legchain} (split). Assume (I1), (I2) and (I4). Then:
+Let $z$ be one of the twelve Legendre-type series and $p\ge7$ as in the setting (inert) or as in Theorem~\ref{thm:legchain} (split). Then, with (I1), (I2) and (I4) as in Remark~\ref{rem:leginputs}:
 \begin{itemize}
 \item[(a)] Theorem~\ref{thm:legchain}(b),(c) hold at $p$: (C), (A), and (B) away from $\lambda\,\mathrm{den}(z)$, with the same $\rho_z$ and the same local terms $c_\ell$ (Proposition~\ref{prop:Bleg});
 \item[(b)] if Proposition~\ref{prop:legtransport}(3) holds at $p$ (for the eleven series of Proposition~\ref{prop:legpull}(1) it does, by Corollary~\ref{cor:rholeg} and Theorem~\ref{thm:FrobC}, whose hypotheses do not ask $p$ to split in $K_z$), then
@@ -3715,7 +3715,7 @@ For each of the six series let $S$ be the set of primes $23\le p<15000$ split in
 \begin{proof}
 By Theorem~\ref{thm:legmot}, $y_p=y$, and by Corollary~\ref{cor:legremain}(b), $(y-y_{\rm tab})\beta_p(\mathfrak u_m)\equiv0\pmod p$ at $p\in S$; here $y$ is $p$-integral, since otherwise $y\,b_p(\mathfrak u_m)$ would have valuation $\le0$ while $\kappa\mathcal L(\tau_z)$ and the other terms are divisible by $p$. So $p$ divides the numerator of $y-y_{\rm tab}$, and $p\nmid\mathrm{den}(y_{\rm tab})\in\{1,8,25\}$. If $y\ne y_{\rm tab}$, then $|y-y_{\rm tab}|\ge\prod_Sp/\mathrm{den}(y-y_{\rm tab})$, and $\mathrm{den}(y-y_{\rm tab})\le25\,\mathrm{den}(y)$; with Proposition~\ref{prop:legarch} this forces $\mathrm{den}(y)>10^{3110+354}/25>10^{3400}$.
 \end{proof}
-\emph{Computation} (\repofile{scripts/leg\_unit\_primes.py}, \repofile{data/anomalous/outside/leg\_unit\_primes.json}). The good-side sum $\Sigma_p$ is computed modulo $p$ with $p$-adic valuations, which agrees with the exact computation of \repofile{scripts/leg\_goodside\_classical.py} for all $p<140$, and $X_p$ follows from Proposition~\ref{prop:legtransport}(3). The inert primes are counted separately; they would enlarge $S$ under the inputs (I1), (I2), (I4) of Theorem~\ref{thm:leginert}.
+\emph{Computation} (\repofile{scripts/leg\_unit\_primes.py}, \repofile{data/anomalous/outside/leg\_unit\_primes.json}). The good-side sum $\Sigma_p$ is computed modulo $p$ with $p$-adic valuations, which agrees with the exact computation of \repofile{scripts/leg\_goodside\_classical.py} for all $p<140$, and $X_p$ follows from Proposition~\ref{prop:legtransport}(3). The inert primes are counted separately; they would enlarge $S$ by Theorem~\ref{thm:leginert}.
 
 \begin{theorem}[an explicit cycle for Leg32]\label{thm:leg32cycle}
 Let $E_\lambda\colon y^2=f_\lambda(x)=x(x-1)(x-\lambda)$ be the Legendre curve over $Y(2)$, $\lambda=\lambda(\tau')$, with $\tau'=2\tau$, so that $\Gamma_0(4)$ becomes $\Gamma(2)$ and $\tau_u=\frac i2$ becomes $i$ ($\lambda=\frac12$); let $z$ be the coordinate on $E_\lambda$ with period lattice $\Z+\Z\tau'$, and $A_0=(0,0)$, $A_1=(1,0)$, $A_\lambda=(\lambda,0)$. On $E_\lambda\times E_\lambda$ put
