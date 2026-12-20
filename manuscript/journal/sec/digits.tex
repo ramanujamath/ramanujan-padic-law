@@ -2755,7 +2755,7 @@ the contribution of the block $sp<i<(s+1)p$ to $p^3\varphi_{jp}$, divided by $27
 \[
 (3s+1)(3s+2)\beta(s)\equiv p(d_0+2pc_2+2p^2c_1)+sp^2\bigl(d_1+3c_2+p(9c_1+2c'_2)-\tfrac p2Q^2d_0\bigr)+s^2p^3(d_2+9c_1+3c'_2)\pmod{p^4}.
 \]
-The right side is a quadratic polynomial in $s$, and $d_0\equiv-27q\pmod p$ by (V1) modulo $p$ (Remark~\ref{rem:leg54V}). So (V1)--(V3) say that it equals a given quadratic $\mathcal T(s)$, and it is enough to check this at $s=0,1,2$, where $3s+2<p$; the Vandermonde determinant is $2$.
+The right side is a quadratic polynomial in $s$, and $d_0\equiv-27q\pmod p$ by (V1) modulo $p$ (Remark~\ref{rem:leg54V}). So (V1)--(V3) say that it equals $\mathcal T(s)=2p\bigl(-\frac{27}2q-\frac{27}2pq^2+p^2(\frac{55}3B-\frac92q^3)\bigr)+sp^2\bigl(-\frac{81}2q^2+p(30B-162q^3)+\frac{27}2pqQ^2\bigr)+s^2p^3\bigl(-24B-\frac{81}2q^3\bigr)$ modulo $p^4$, and it is enough to check this at $s=0,1,2$, where $3s+2<p$; the Vandermonde determinant is $2$.
 
 \emph{Reflection.} For any $x$ and $1\le\rho\le p-1$, writing $(\frac13+x)_{p-\rho}=(\frac13+x)_p/\prod_{i=1}^\rho(p+x+\frac13-i)$ and similarly gives the exact identity $G_{p-\rho}(x)\,G_\rho(-p-x)=G_p(x)\frac{(x+p)^2}{(\rho-x-p)^2}$. With $x=-P$, $P=p(1+s)$, and $r=p-\rho$, this reads $\frac1{(sp+\rho)^3G_\rho(sp)}=\frac{G_r(-P)}{p^2s^2G_p(-P)\,(P-r)}$ (for $s\ge1$; for $s=0$ use Remark~\ref{rem:leg54V}). In $G_p(-P)$ exactly two factors of the numerator are divisible by $p$, with product $p^2(\frac13+s)(\frac23+s)$, and one of $(1-P)_p$, namely $-ps$; comparing the remaining factors with $s=0$, $\frac{p(3s+1)(3s+2)}{s^2G_p(-P)}=\frac{2p}{G_p}\exp\bigl(-2\sum_kP^kH^{(k)}_{p-1}/k+\sum_k(3P)^kH^{(k)}_J/k\bigr)$ with $J=\{1\le j<3p:3\nmid j,\ p\nmid j\}$, and $H_J\equiv0\pmod{p^2}$, $H^{(2)}_J\equiv0\pmod p$, $H_{p-1}\equiv0\pmod{p^2}$, $H^{(2)}_{p-1}\equiv0\pmod p$; so this prefactor is $\frac{2p}{G_p}\equiv9p(1+pQ)$ relative to $p^3$, using $G_p=\binom{3p}p\binom{2p}p27^{-p}\equiv6\cdot27^{-p}\pmod{p^3}$. Also $G_s/G_{sp}\equiv(1+pQ)^s\pmod{p^3}$ by Jacobsthal, and the sum defining $\beta(s)$ is $O(p)$. Hence
 \[
@@ -2765,7 +2765,7 @@ The right side is a quadratic polynomial in $s$, and $d_0\equiv-27q\pmod p$ by (
 \[
 S(s)\equiv-\sum_{k<p}\frac{G_k}k-P\sum_{k<p}\frac{G_k}{k^2}-P^2\sum_{k\le M}\frac{t_k}{k^3}+pP\sum_{k\le M}\frac{t_kH^{(2)}_k}k+\tfrac23pPB\pmod{p^3}.
 \]
-By (M1), $\sum_k\frac{G_k}{k^2}\equiv-\frac92q^2+\frac92pq^3\pmod{p^2}$ (proof of Proposition~\ref{prop:leg54M345}), $\sum t_kH^{(2)}_k/k=-2H^{(3)}_M\equiv8B$ and $\sum t_k/k^3\equiv\frac92q^3+\frac83B$,
+Substituting (M1), $\sum_k\frac{G_k}{k^2}\equiv-\frac92q^2+\frac92pq^3\pmod{p^2}$ (proof of Proposition~\ref{prop:leg54M345}), $\sum t_kH^{(2)}_k/k=-2H^{(3)}_M\equiv8B$ and $\sum t_k/k^3\equiv\frac92q^3+\frac83B$ (proof of Proposition~\ref{prop:leg54M345}) gives
 \[
 S(s)\equiv-3q+\tfrac32pq^2-p^2q^3-\tfrac{52}{27}p^2B+(1+s)p\bigl(\tfrac92q^2-\tfrac92pq^3\bigr)-(1+s)^2p^2\bigl(\tfrac92q^3+\tfrac83B\bigr)+(1+s)\tfrac{26}3p^2B .
 \]

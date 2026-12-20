@@ -1025,7 +1025,7 @@ it/10.95 :
  []
 
 [109] [110]
-Underfull \vbox (badness 3240) has occurred while \output is active []
+Underfull \vbox (badness 2680) has occurred while \output is active []
 
  [111]
 Overfull \hbox (38.12613pt too wide) detected at line 2805
@@ -1684,10 +1684,10 @@ fm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7
 pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.p
 fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb
 >
-Output written on anomalous_series.pdf (294 pages, 2813856 bytes).
+Output written on anomalous_series.pdf (294 pages, 2814158 bytes).
 PDF statistics:
- 7567 PDF objects out of 8907 (max. 8388607)
- 6465 compressed objects within 65 object streams
+ 7568 PDF objects out of 8907 (max. 8388607)
+ 6466 compressed objects within 65 object streams
  1033 named destinations out of 1200 (max. 500000)
  409 words of extra memory for PDF output out of 10000 (max. 10000000)
 
