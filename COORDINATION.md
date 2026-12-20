@@ -105,3 +105,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
   digit recovers the known coefficient). It probably needs a new constant (e.g. a finite trilogarithm at 1/9 or a cube root of 1).
 - Also: F_p mod p⁴ only fixes α_p(0) in (DL_p) (the case m = 1 defines α_p), so a closed form for it would not prove (DL_p);
   the content of (DL_p) is the consistency for m ≥ 2. Recommend stopping the (17,6,72) work here.
+
+## Descent of Φ_C to the x-line (thread "Write out the descent of Φ_C to the x-line", 2026-12-20, started ~15:05 UTC)
+- EDITING sec/digits.tex, only locally: a new proposition right after the proof of thm:FrobC (before "Check of Lemma gaugeformula"), rem:passageinputs, and the "Overconvergence" paragraph of the proof of thm:rhoall; plus one sentence in sec/open.tex (Hyp T item) and possibly the matching sentence in sec/cycles.tex/intro.tex. Please avoid these spots until this note says done.
