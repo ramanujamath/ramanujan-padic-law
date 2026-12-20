@@ -9,3 +9,8 @@
 (e) p=17: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True
 (e) p=19: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True
 (e) p=23: reflection G_r r^2 G_(p-r)(-p) = p^2 G_p, Euler convolution, (V1) in reflected form: True
+(f) p=11: prop:leg54V steps (block quadratic, reflection, convolution, S(s), final) hold to the needed order: True
+(f) p=13: prop:leg54V steps (block quadratic, reflection, convolution, S(s), final) hold to the needed order: True
+(f) p=17: prop:leg54V steps (block quadratic, reflection, convolution, S(s), final) hold to the needed order: True
+(f) p=19: prop:leg54V steps (block quadratic, reflection, convolution, S(s), final) hold to the needed order: True
+(f) symbolic: 9p(1+pQ)^(1+s) S(s) = T(s) mod p^4 as polynomials in s: True
