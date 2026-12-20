@@ -162,15 +162,15 @@ The data of the six families are as follows; the last column says where (G1$_z$)
 (10,3,9)&\chi_{-3}&\text{rational}&\iota=W_3,\ W_-=W_2&\text{proved, 8 series}\\
 6\text{A}&1&\text{conjugate over }\Q(\sqrt{-8})&\iota=W_2,\ W_-=W_3&\text{proved, all 12 series}\\
 \text{L5}&1&\text{conjugate over }\Q(\sqrt{-1})&\iota=\langle2\rangle,\ W_-=W_5&\text{proved, all 4 series}\\
-\text{L8}&\chi_{-4}&\text{conjugate over }\Q(\sqrt{8})&\iota=m,\ W_-=W_8&\text{proved, 5 validated series}\\
-(17,6,72)&\chi_{-3}&\text{conjugate over }\Q(\sqrt{8})&\iota=W_6,\ W_-=W_2&\text{proved, 6 validated series}\\
+\text{L8}&\chi_{-4}&\text{conjugate over }\Q(\sqrt{8})&\iota=m,\ W_-=W_8&\text{5 proved, 5 up to a unit}\\
+(17,6,72)&\chi_{-3}&\text{conjugate over }\Q(\sqrt{8})&\iota=W_6,\ W_-=W_2&\text{6 proved, 5 up to a unit}\\
 \text{L9}&\chi_{-3}&\text{conjugate over }\Q(\sqrt{12})&\iota=W_9,\ W_-=A&\text{proved, 3 validated series}
 \end{array}
 \]
 In every row the rest of the chain is proved: Propositions~\ref{prop:asdfam}, \ref{prop:Lnorm}, \ref{prop:fident}, Lemmas~\ref{lem:greenfam}, \ref{lem:tatechar}, \ref{lem:froblift}, \ref{lem:hodgelift} and the reduction of (G3) to (G1$_z$) in Theorem~\ref{thm:G3fam}. Two inputs are computer-assisted: the identification of the modular involutions' action on $t$ (60 digits, then exact) and the Atkin--Lehner eigenvalues of the cusp forms.
 
 \subsection{\texorpdfstring{(G1$_z$) in the five families}{(G1z) in the five families}}\label{subsec:G1zfam}
-This section carries Propositions~\ref{prop:Cholds}, \ref{prop:Bsupport}, \ref{prop:Bl511} and Lemma~\ref{lem:lamexact} over to the five families, with the notation of Lemma~\ref{lem:famgeom}. We use the series of \repofile{data/anomalous/fit_cm.json} with a validated fit: $12$ of 6A, $4$ of L5, $5$ of L8, $6$ of $(17,6,72)$ and $3$ of L9. All of them have $\mathrm{num}(z)=\pm1$. Write $N_X=6,5,8,6,9$ for the level of $X$, and $F=\Q(\sqrt m)$ with $m=D_{\rm fam}D_zP(z)$ modulo squares (Theorem~\ref{thm:G3fam}(d)). For L8, $(17,6,72)$ and L9, $m$ is a square and $E_z$ is untwisted. For 6A and L5, $F$ is imaginary quadratic, and this is what makes $W_z$ accessible: $F$ has no units of infinite order, so the Selmer line of Lemma~\ref{lem:kummertw}(d) is $0$ and the local terms at $\ell\ne p$ determine $E_z$ completely.
+This section carries Propositions~\ref{prop:Cholds}, \ref{prop:Bsupport}, \ref{prop:Bl511} and Lemma~\ref{lem:lamexact} over to the five families, with the notation of Lemma~\ref{lem:famgeom}. We use the series of \repofile{data/anomalous/fit_cm.json} with a validated fit: $12$ of 6A, $4$ of L5, $5$ of L8, $6$ of $(17,6,72)$ and $3$ of L9. The other ten (five of L8, five of $(17,6,72)$) have $W_z$ in a real quadratic field and are treated after Corollary~\ref{cor:G1zL8L9} (Corollary~\ref{cor:G1ztwistfam}). All of them have $\mathrm{num}(z)=\pm1$. Write $N_X=6,5,8,6,9$ for the level of $X$, and $F=\Q(\sqrt m)$ with $m=D_{\rm fam}D_zP(z)$ modulo squares (Theorem~\ref{thm:G3fam}(d)). For L8, $(17,6,72)$ and L9, $m$ is a square and $E_z$ is untwisted. For 6A and L5, $F$ is imaginary quadratic, and this is what makes $W_z$ accessible: $F$ has no units of infinite order, so the Selmer line of Lemma~\ref{lem:kummertw}(d) is $0$ and the local terms at $\ell\ne p$ determine $E_z$ completely.
 
 \begin{proposition}[(C) and (A) in the five families]\label{prop:Cfam}
 Let $z$ be one of these series and $p\ge5$, $p\nmid N_X$, ordinary as in Theorem~\ref{thm:G3fam}, such that the reductions modulo $p$ of $Z_z$, $u_\pm$ and the cusps are pairwise distinct and $p$ is unramified in $L_z=\Q(\sqrt{D_z},\sqrt{P(z)},\sqrt c)$ (the poles are defined over $\Q(\sqrt c)$). Then (C) holds for $M_z=e_\varepsilon H^1(U,Z_z;j_*V)$, with $S$ the set of primes dividing $6N_Xp\,\mathrm{den}(z)$, the primes ramified in $L_z$, and the primes modulo which two points of $Z_z$ meet. Consequently $E_z$ is an extension of $\Q_p$ by $\Q_p(1)\otimes\chi_m$ of $G_{\Q,S}$-modules, crystalline at $p$, with Bloch--Kato logarithm $\rho_z\kappa\mathcal L(\tau_z)$, $\rho_z\in\Q^\times\sqrt m$ independent of $p$.
@@ -292,7 +292,7 @@ Let $p$ be as in Proposition~\ref{prop:Cfam}. Then (G1$_z$) holds for all twelve
 $(17,6,72)$. Here $m$ is a square and $E_z$ is untwisted, so Lemma~\ref{lem:kummerQ} applies as in Corollary~\ref{cor:G1zeight}: $c_\ell=\mathrm{ord}_\ell W_z$ at $\ell\nmid6\,\mathrm{den}(z)$ by Proposition~\ref{prop:Bsuppfam}, at $\ell=17$ for $\frac1{1123632}$ by Proposition~\ref{prop:Blocfam}, and at $\ell=2,3$ by Proposition~\ref{prop:Bl23fam}. Hence $\rho_z\kappa\mathcal L(\tau_z)=\rho_z\log_pW_z$.
 \end{proof}
 
-\emph{Summary.} Proved: (C) and (A) for every series (Proposition~\ref{prop:Cfam}); (B) at every prime for 6A, L5 and $(17,6,72)$ (Propositions~\ref{prop:Bsuppfam}, \ref{prop:Blocfam}, \ref{prop:Bl23fam}), hence (G1$_z$) for those $22$ series (Corollary~\ref{cor:G1zfam}); for L8 and L9, (B) away from the level prime by the same propositions, and at the level prime by Propositions~\ref{prop:BL8two} and~\ref{prop:BL9three} below, hence (G1$_z$) for those eight series too (Corollary~\ref{cor:G1zL8L9}). At the level prime the two cases are
+\emph{Summary.} Proved: (C) and (A) for every series (Proposition~\ref{prop:Cfam}); (B) at every prime for 6A, L5 and $(17,6,72)$ (Propositions~\ref{prop:Bsuppfam}, \ref{prop:Blocfam}, \ref{prop:Bl23fam}), hence (G1$_z$) for those $22$ series (Corollary~\ref{cor:G1zfam}); for L8 and L9, (B) away from the level prime by the same propositions, and at the level prime by Propositions~\ref{prop:BL8two} and~\ref{prop:BL9three} below, hence (G1$_z$) for those eight series too (Corollary~\ref{cor:G1zL8L9}). The ten series of L8 and $(17,6,72)$ with real quadratic $W_z$ get (B) at every prime and (G1$_z$) up to a unit (Corollary~\ref{cor:G1ztwistfam}). At the level prime the two cases are
 \begin{itemize}
 \item[(a)] L8 at $\ell=2$, for all five series ($\mathrm{ord}_2W_z=-1,3,2,-1,\frac{10}3$ for $\frac1{64},\frac1{1600},-\frac1{128},-\frac1{768},-\frac1{156800}$);
 \item[(b)] L9 at $\ell=3$, for all three series ($\mathrm{ord}_3W_z=0,0,2$ for $\frac1{640332},-\frac1{54},-\frac1{243}$).
@@ -364,7 +364,7 @@ As for Proposition~\ref{prop:BL8two}, with Lemma~\ref{lem:wildD}(ii): $\mathcal 
 \end{proof}
 
 \begin{corollary}[(G1$_z$) for L8 and L9]\label{cor:G1zL8L9}
-(G1$_z$) holds for the five series of L8 and the three series of L9, as $\kappa\mathcal L(\tau_z)=\log_pW_z$. Together with Corollary~\ref{cor:G1zfam}, it holds for all $30$ validated series of the five families.
+(G1$_z$) holds for the five series of L8 and the three series of L9, as $\kappa\mathcal L(\tau_z)=\log_pW_z$. Together with Corollary~\ref{cor:G1zfam}, it holds for all $30$ validated series of the five families. For the remaining ten series of L8 and $(17,6,72)$ it holds up to the exponent of a unit (Corollary~\ref{cor:G1ztwistfam}).
 \end{corollary}
 \begin{proof}
 For both families $m$ is a square and $E_z$ is untwisted, so Lemma~\ref{lem:kummerQ} applies as in Corollary~\ref{cor:G1zeight}. (A) and (C) hold by Proposition~\ref{prop:Cfam}; (B) holds away from the level prime by Propositions~\ref{prop:Bsuppfam} and~\ref{prop:Blocfam}, and at it by Propositions~\ref{prop:BL8two} and~\ref{prop:BL9three}.
@@ -373,6 +373,58 @@ For both families $m$ is a square and $E_z$ is untwisted, so Lemma~\ref{lem:kumm
 \emph{What the proofs rest on.} Lemma~\ref{lem:wildgraph} uses \cite[XV]{SGA7} on a cover of prime-to-$\ell$ level and the vanishing of the toric part in the $\varepsilon$-component (for L9 on $X_0(9)$, Lemma~\ref{lem:signfam}); Lemma~\ref{lem:wildD} is exact computation in number fields; Lemma~\ref{lem:iotaperp} uses only that $\Q(J_u)$ differs from the field generated by the monodromy. Lemma~\ref{lem:iotaperp} is needed: for L9 the component at $\zeta_u$ does carry invariants ($\mathcal F(\zeta_u)$ is a line). For L8 the radius of convergence of the $H^1$ series ($\mathrm{rel}>1$) is smaller than the disc $\mathrm{rel}>\frac12$ on which $V$ is constant (Lemma~\ref{lem:wildD}(iii)); the difference is a quadratic twist, which $V$ does not see.
 
 \emph{Method} (\repofile{scripts/families_l9_level_radius.py}, \repofile{scripts/families_l8_level_cover.py} and \repofile{scripts/families_l8_wild_disc.py}, with outputs in \repofile{data/anomalous/families/g1z/}; the positions and the L9 values are from \repofile{scripts/families_l8_l9_level.py}, output \repofile{data/anomalous/families/g1z/level_l8_l9.json}). The first two scripts compute, exactly in number fields, the Taylor coefficients, the tail bounds from the partial fractions, the distances between the roots and the residue-field test of Lemma~\ref{lem:wildD}, with assertions. The third computes the Cauchy products of the $H^1$ series at $u$ ($500$ coefficients), their radius, and $X_u$ and $c_2$ at every $2$-adic factor of every point. The $j$-functions are $j=(4096t^4-2048t^3-640t^2+224t+1)^3/\bigl(t(4t-1)(8t-1)^8\bigr)$ for L8 and $j=-(9t-1)^3(6561t^3-2187t^2+243t-1)^3/\bigl(t(27t^2-9t+1)\bigr)$ for L9, found from the $q$-expansions.
+
+\subsubsection*{The ten series with real quadratic \texorpdfstring{$W_z$}{Wz}}\label{subsec:G1ztwistfam}
+The family series of \repofile{data/anomalous/fit_cm.json} not covered by Corollaries~\ref{cor:G1zfam} and~\ref{cor:G1zL8L9} are five of L8 and five of $(17,6,72)$; all series of 6A, L5 and L9 are covered. For these ten $m=D_{\rm fam}D_zP(z)$ is not a square modulo squares, so $F=\Q(\sqrt m)$ is real quadratic and $E_z$ is twisted, exactly as for the five series of $(10,3,9)$ in \S\ref{sec:twisted}. The fit over $\Q$ fails for them, and the fit in $F$ of \repofile{data/anomalous/fit_quadsub_all.json} (fitted to $T_0$ modulo $p$ at $150$ primes and confirmed at all $370$ held-out primes, $191$ for $\frac1{156832}$) gives $W_z\in F^\times\otimes\Q$:
+\[
+\begin{array}{llcll}
+&z&m&W_z&\text{split }\ell\mid N_X\mathrm{den}(z)\\\hline
+\text{L8}&\frac1{160}&5&\frac{1-\sqrt5}2&\text{none}\\
+&\frac1{800}&6&\bigl(\frac{3\sqrt6-2}{10}\bigr)^{1/3}&5\\
+&\frac1{156832}&29&\bigl(\frac{35215-12461\sqrt{29}}{57122}\bigr)^{1/3}&13\\
+&-\frac1{1568}&2&\frac{31+41\sqrt2}{49}&7\\
+&-\frac1{32}&2&-1-\sqrt2&\text{none}\\\hline
+(17,6,72)&\frac1{144}&3&2-\sqrt3&\text{none}\\
+&\frac1{2736}&57&\frac{285-41\sqrt{57}}{304}&2\\
+&\frac1{24336}&3&\frac{194-55\sqrt3}{169}&13\\
+&-\frac1{288}&2&(1+\sqrt2)^{1/3}&\text{none}\\
+&-\frac1{39168}&17&\bigl(\frac{171633+38473\sqrt{17}}{65536}\bigr)^{1/3}&2
+\end{array}
+\]
+All ten fields have class number $1$; write $\mathfrak u_m$ for a fundamental unit and $b_p$ as in \S\ref{sec:twisted}. Lemma~\ref{lem:kummertw} holds for these $F$ as stated, and Proposition~\ref{prop:Cfam} gives (C), (A) and $\rho_z=q_z\sqrt m$ with $q_z\in\Q^\times$ independent of $p$, so $b_p(\beta)=q_z\kappa\mathcal L(\tau_z)$ for the element $\beta\in(\mathcal O_{F,S}^\times\otimes\Q_p)^-$ attached to $E_z$.
+
+\begin{proposition}[twisted (B) in the five families]\label{prop:Btwistfam}
+Let $z$ be one of these ten series and $p$ as in Proposition~\ref{prop:Cfam}; put $c_{\mathfrak l}=e_{\mathfrak l}/\rho_z$ at a place $\mathfrak l$ of $F$ above a split $\ell\ne p$.
+\begin{itemize}
+\item[(a)] $e_\ell=0$ for every $\ell\ne p$ with $\ell\nmid N_X\,\mathrm{den}(z)$, and for every $\ell\mid N_X\,\mathrm{den}(z)$ inert or ramified in $F$. This includes the level prime $2$ for all five series of L8 ($2$ is inert in $\Q(\sqrt5)$, $\Q(\sqrt{29})$ and ramified in the other three fields), the prime $3$ for all five series of $(17,6,72)$, and the prime $2$ for $\frac1{144}$, $\frac1{24336}$, $-\frac1{288}$.
+\item[(b)] At the six split primes $\ell\mid N_X\,\mathrm{den}(z)$ of the table, $c_{\mathfrak l}\sqrt m=\frac12\bigl(v_{\mathfrak l}-v_{\mathfrak l'}\bigr)(W_z)$, with $\sqrt m$ read in $F_{\mathfrak l}=\Q_\ell$:
+\[
+\begin{array}{l|cccccc}
+(z,\ell)&(\frac1{800},5)&(\frac1{156832},13)&(-\frac1{1568},7)&(\frac1{24336},13)&(\frac1{2736},2)&(-\frac1{39168},2)\\\hline
+c_{\mathfrak l}\sqrt m&-\frac13&-\frac43&2&2&3&5
+\end{array}
+\]
+The weights are $m_\ell=1$ at $\ell=5,7,13$; at $\ell=2$ the points of $Z_z$ and both poles lie on $A_2$ at $p=\frac32$, with Green weight $G_3(\frac32,\frac32)=\frac34$ and collision weights $i_2=\frac14,\frac14$ for $\frac1{2736}$ and $i_2=\frac32,1$ for $-\frac1{39168}$.
+\end{itemize}
+Hence $\beta=(W_z/W_z')^{q_z/2}\cdot\mathfrak u_m^{\,q_zy_p}$ in $(\mathcal O_{F,S}^\times\otimes\Q_p)^-$ for a unique $y_p\in\Q_p$. For $\frac1{160}$, $-\frac1{32}$, $\frac1{144}$ and $-\frac1{288}$ there is no split prime dividing $N_X\mathrm{den}(z)$, and $\beta$ is a pure unit.
+\end{proposition}
+\begin{proof}
+(a) For $\ell\nmid N_X\mathrm{den}(z)$ this is Proposition~\ref{prop:Bsuppfam}, whose proof uses only $H^1_{\rm ur}(\Q_\ell,\Q_p(1)\otimes\chi_m)=0$, true for real $m$ as in Proposition~\ref{prop:Btwist}(a). At inert or ramified $\ell$ the local group is $0$ by Lemma~\ref{lem:kummertw}(b); in particular the wild monodromy of L8 at $2$ (Lemma~\ref{lem:wildD}) is not needed for these five series.
+(b) At $\ell=5,7,13$ the prime does not divide $N_X$, and Proposition~\ref{prop:Blocfam} gives $c_{\mathfrak l}$; at $\ell=2$ for $(17,6,72)$ it is Proposition~\ref{prop:Bl23fam}. Neither proof uses the sign of $m$, and $\lambda_\tau$, $\lambda_u$ are exact by Lemmas~\ref{lem:lamfam} and~\ref{lem:ramrelfam}, which cover all ten series. Exactness is as in Proposition~\ref{prop:Btwist}(b): $\sqrt{D_uD_\tau}\,\mathrm{tr}(J_uJ_\tau)$ is a bounded integer and $s(\tau)\sqrt{D_uD_\tau}\in\Q^\times\sqrt m$, so $c_{\mathfrak l}\sqrt m$ is rational with bounded denominator, and its $\ell$-adic value determines it. The table is the output (below). The last sentences follow from (a), (b) and Lemma~\ref{lem:kummertw}(b),(d), as in Proposition~\ref{prop:Btwist}, since $(W_z/W_z')^{1/2}$ has $v_{\mathfrak l}=\frac12(v_{\mathfrak l}-v_{\mathfrak l'})(W_z)$ and, by a direct computation in $F$, $W_z/W_z'$ is supported exactly on the split primes of the table.
+\end{proof}
+\emph{Evaluation} (\repofile{scripts/families_g1z_twisted.py}, outputs in \repofile{data/anomalous/families/g1z_twisted/}). The script runs \repofile{scripts/families_g1z_local.py} and \repofile{scripts/families_level_primes.py} unchanged on the ten series, with the minus part of $W_z$ at each split prime written as one generator of norm $\pm\ell$. It computes $35$ local values, at every $\ell$-adic factor of $\Q(t_\tau,\sqrt c)$ where a point of $Z_z$ meets a pole: the $16$ at places above the six split primes are $\ell$-adically independent of $t_\tau$ and equal the table, sign included, and the $19$ at places where Lemma~\ref{lem:kummertw}(b) forces $0$ (the ramified $\ell=5,29,19,17$ for $\frac1{160}$, $\frac1{156832}$, $\frac1{2736}$, $-\frac1{39168}$, and $\ell=2,3$ for $(17,6,72)$ wherever $\ell$ is ramified or inert) are $0$. In each case $c_\ell^2\in m\,\Q^{\times2}$ or $c_\ell=0$, which confirms the field $F$ independently of the fit.
+
+\begin{corollary}[twisted (G1$_z$) up to the unit for the ten series]\label{cor:G1ztwistfam}
+For the ten series and every $p$ as in Proposition~\ref{prop:Cfam},
+\[
+\kappa\mathcal L(\tau_z)=b_p(W_z)+y_p\,b_p(\mathfrak u_m),\qquad y_p\in\Q_p .
+\]
+So the twisted form of (G1$_z$), $\kappa\mathcal L(\tau_z)=b_p(W_z)$, holds if and only if $y_p=0$. For $\frac1{160}$, $-\frac1{32}$, $\frac1{144}$ and $-\frac1{288}$, where $W_z$ is a power of $\mathfrak u_m$, the local terms give no information, and the whole content of (G1$_z$) is the value $\kappa\mathcal L(\tau_z)/b_p(\mathfrak u_m)=1,\ 1,\ 1,\ \frac13$ for $\mathfrak u_m=\frac{1-\sqrt5}2,\ 1+\sqrt2,\ 2-\sqrt3,\ 1+\sqrt2$ ($b_p$ kills $-1$).
+\end{corollary}
+\begin{proof}
+Apply $b_p$ to the last display of Proposition~\ref{prop:Btwistfam} and divide by $q_z$, as in Corollary~\ref{cor:G1ztwist}.
+\end{proof}
+Numerically $y_p\equiv0$: the fits reproduce $T_0$ modulo $p$ at all held-out primes, which by Theorem~\ref{thm:G3fam}(c) is $\kappa\mathcal L(\tau_z)\equiv b_p(W_z)\pmod{p^2}$, so $v_p(y_p)\ge1$ wherever $v_p(b_p(\mathfrak u_m))=1$. The exponent $y_p$ is the coordinate of $[E_z]$ along the Selmer line $\Q_p\kappa(\mathfrak u_m)$, invisible to every local condition (Lemma~\ref{lem:kummertw}(d)), so, as for the five series of $(10,3,9)$, determining it needs a global input of the type of (Mot$_z$) and the archimedean comparison of \S\ref{sec:twisted}. We have not carried this out for L8 and $(17,6,72)$; it is not claimed here.
 
 \subsection{The chain for Franel$^4$, Cooper~7 and $(14,6,192,-12)$}\label{subsec:outsidechain}
 This subsection runs the chain of the preceding subsections for the nine series of \S\ref{sec:outside}. It cannot be transported from L5, L9 or the hypergeometric families through Theorem~\ref{thm:outside}. The identities there match the periods and the canonical coordinates, but not the forms $g=2F\theta_qx$: for Franel$^4$ over L5, with $x=t(1-t)/4$,
