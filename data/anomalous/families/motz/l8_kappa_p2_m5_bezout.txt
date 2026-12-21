@@ -1,0 +1,3 @@
+trial 0 2-part 2^0 odd part digits 192 running gcd of odd parts ('digits', 192) 23 s
+trial 1 2-part 2^0 odd part digits 194 running gcd of odd parts 1 47 s
+m 5 bases used 2 gcd of odd parts 1 max 2-power 2^0

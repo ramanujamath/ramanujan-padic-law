@@ -1,0 +1,6 @@
+nonzero target columns 254
+rank of targets mod p 40
+nonzero test columns 6960 of 200000 654 s
+rank of test sections mod p 1280
+rank of [tests | targets] mod p 1280
+m 29 test-section equivariance checks 1600 failures 0
