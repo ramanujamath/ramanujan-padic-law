@@ -8,7 +8,6 @@ OUTPUT anomalous_series.log
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amscls/amsart.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amscls/amsart.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
-INPUT /usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
@@ -263,6 +262,7 @@ INPUT ./sec/cycles.tex
 INPUT ./sec/cycles.tex
 INPUT ./sec/cycles.tex
 INPUT sec/cycles.tex
+INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1000.tfm
 INPUT ./sec/ordinary.tex
 INPUT ./sec/ordinary.tex
 INPUT ./sec/ordinary.tex
@@ -273,7 +273,6 @@ INPUT ./sec/inert.tex
 INPUT ./sec/inert.tex
 INPUT ./sec/inert.tex
 INPUT sec/inert.tex
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1000.tfm
 INPUT ./sec/families.tex
 INPUT ./sec/families.tex
 INPUT ./sec/families.tex
@@ -324,6 +323,7 @@ INPUT ./anomalous_series.out
 INPUT ./anomalous_series.out
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt0900.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk
+INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1000.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecit1095.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1095.600pk

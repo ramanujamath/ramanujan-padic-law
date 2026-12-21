@@ -15,6 +15,8 @@ Exact algebraic input (recognized at the real place and checked):
     on the conductor-p points, e being Atkin-Lehner invariant).
 Then everything is evaluated in Q_l[y]/(g(y)) for the l-adic factors g of Psi, and summed (traces).
 Usage: python3 p3_local_gz.py z p l1 [l2 ...]          e.g. python3 p3_local_gz.py 1/54 7 5 11
+       python3 p3_local_gz.py --pair z p                every l in S_{z,p} for the four pairs of PAIRS, with data file
+At l = 2, 3 the weights are those of lem:annulusN (Green weight G_3 at 2, collision weight i_3 at 3).
 """
 import sys, os, json
 from fractions import Fraction
@@ -163,7 +165,7 @@ def local_terms(ex, l, prec=60, N=400):
     tot = str(rat(total / nb, l, prec // 2))       # average over the nb embeddings of the base point
     return details, sigma, tot
 
-def local_terms_23(ex, l, prec=130):
+def local_terms_23(ex, l, prec=800, Nlaur=200):
     """The same sum at l = 2, 3, with the weights of Lemma lem:annulusN (supersingular annulus), reusing
     scripts/b_local_2_3.py: Green weight G_3 on the annulus at 2 (trace branch independent), collision weight
     i_3 on the branch P^(0) at 3; points off the annulus contribute 0."""
@@ -171,13 +173,16 @@ def local_terms_23(ex, l, prec=130):
     spec = importlib.util.spec_from_file_location('b23', os.path.join(HERE, 'b_local_2_3.py'))
     b23 = importlib.util.module_from_spec(spec); spec.loader.exec_module(b23)
     pq = b23.pari                                   # b_local_2_3 has its own PARI instance
+    # the conductor-p translates generate fields with large discriminant at l (e.g. v_2(disc) = 368 for 1/54 at 7),
+    # so the arithmetic in Q_l[y]/(g) needs a much higher working precision than for the points of Z_z
+    b23.PREC = prec - 60
     z = Fraction(ex['z']); B = [s for s in AC.SERIES if s[0] == '(10,3,9)' and s[1] == z][0][3]
     Rpol = '+'.join(f'({c})*X^{k}' for k, c in enumerate(ex['R']))
     Psi = '+'.join('(' + '+'.join(f'({c})*t^{i}' for i, c in enumerate(co)) + f')*Y^{k}' for k, co in enumerate(ex['Psi']))
     pq(f'Rp={Rpol}; mb={ex["min_b"]}; PsiT={Psi}; NT=polresultant(mb,PsiT,t)')
     pq('NW=subst(NT,Y,w); G=gcd(mb*Mod(1,NW), subst(PsiT,Y,Mod(w,NW))); rb=-polcoef(G,0,t)/polcoef(G,1,t)')
     pq('xr(t)=t*(1-10*t+9*t^2)/(1-9*t^2)^2')
-    sols = b23.laurent(l, int(b23.PREC * 1.6) + 20)
+    sols = b23.laurent(l, Nlaur)
     Np = {}
     for nm, (tu, lu, Du) in b23.POLES.items():
         XP = b23.Xof(l, b23.padic(tu, l)); Np[nm] = (b23.Nmat(l, sols, XP, b23.padic(lu, l)), XP)
@@ -188,8 +193,13 @@ def local_terms_23(ex, l, prec=130):
         XP = b23.Xof(l, root); pos = Fraction(int(pq.valuation(pq.norm(XP), l)), k)
         if not 0 < pos < width:
             details.append({'deg': k, 'ord_X': str(pos), 'in_annulus': False}); continue
-        xT = pq(f'subst(xr(t),t,{root})'); xpT = pq(f'subst(deriv(xr(t)),t,{root})')
-        lam_t = xpT / (2 * xT) * pq(f'subst(Rp,X,{xT})') + 9 * root / (1 - 9 * root ** 2)
+        # an element of Q_l[y]/(g) that lies in a smaller field (e.g. x(zeta) in Q_l when the factor is an
+        # Atkin-Lehner orbit) has coordinates 0 + O(l^N) that PARI carries with tiny relative precision; reset
+        # every coordinate to a common absolute precision before dividing, or the inverses lose everything
+        K = prec - 120
+        cl = lambda el: pq(f'Mod(Pol(apply(c->c+O({l}^{K}),Vec(lift({el}))),y),{gy})')
+        xT = cl(pq(f'subst(xr(t),t,{root})')); xpT = cl(pq(f'subst(deriv(xr(t)),t,{root})'))
+        lam_t = cl(cl(xpT / (2 * xT)) * cl(pq(f'subst(Rp,X,{xT})')) + cl(9 * root / (1 - 9 * root ** 2)))
         Nt = b23.Nmat(l, sols, XP, lam_t)
         signed = pq(0); rec = {'deg': k, 'ord_X': str(pos), 'in_annulus': True}
         for nm, (Nu, Xu) in Np.items():
@@ -200,22 +210,68 @@ def local_terms_23(ex, l, prec=130):
             if wgt == 0: continue
             Ju = Nu * b23.S * Nu ** -1; Jt = Nt * b23.S * Nt ** -1
             aa = Ju[0, 0] * Jt[0, 0] + Ju[1, 1] * Jt[1, 1]; bb = Ju[0, 1] * Jt[1, 0]; dd = Ju[1, 0] * Jt[0, 1]
-            trb = aa if l == 2 else bb * b23.sqrt1(XP / Xu, 4 * b23.PREC) + dd / b23.sqrt1(XP / Xu, 4 * b23.PREC)
+            vv = lambda g: 10 ** 6 if g == 0 else int(pq.valuation(pq.norm(g), l)) // k
+            rec[nm]['shape_digits'] = min(999, min(vv(bb), vv(dd)) if l == 2 else vv(aa))   # b = d = 0 at 2, a = 0 at 3
+            if l == 2: trb = aa
+            else:
+                c = XP / Xu; r = pq(1) * c ** 0                 # sqrt(X_zeta/X_u) == 1, by Newton's iteration
+                for _ in range(40): r = (r + c / r) / 2
+                trb = bb * r + dd / r
             signed = signed + b23.SIGMA[nm] * pq(f'{wgt.numerator}/{wgt.denominator}') * trb
         if signed == 0:
             details.append(rec); continue
-        tb = pq(f'subst(lift(rb),w,{root})'); sb = b23.s_of_t(tb)
+        tb = cl(pq(f'subst(lift(rb),w,{root})')); sb = b23.s_of_t(tb)
         sb = pq(f'Mod(lift(lift({sb})),{gy})')
         for _ in range(14): sb = (sb + Pz / sb) / 2
         ct = pq.trace(-6 * B * pq(str(z)) * signed / sb)
-        total += ct; rec['sum_c'] = str(rat_q(pq, ct, l, 40)); details.append(rec)
+        total += ct; rec['sum_c'] = str(rat_q(pq, ct, l, 60)); rec['padicprec'] = int(pq.padicprec(ct, l)); details.append(rec)
     nb = int(pq('poldegree(mb)'))
-    return details, str(rat_q(pq, total / nb, l, 40))
+    return details, str(rat_q(pq, total / nb, l, 60))
 
 def rat_q(P, x, l, K):
+    """rational reconstruction of an l-adic number from l^K, checked against the reconstruction from l^(3K/2).
+    (PARI's precision bookkeeping overstates the accuracy here: the Laurent series on the annulus are truncated,
+    so the true accuracy is a few hundred l-adic digits, far below padicprec.)"""
     if x == 0: return P(0)
-    v = int(P.valuation(x, l)); u = P(f'lift(({x})/{l}^({v})+O({l}^{K}))')
-    return P(f'bestappr(Mod({u},{l}^{K}))') * P(l) ** v
+    v = int(P.valuation(x, l))
+    def rec(N):
+        u = P(f'lift(({x})/{l}^({v})+O({l}^{N}))')
+        return P(f'bestappr(Mod({u},{l}^{N}))') * P(l) ** v
+    r1, r2 = rec(K), rec(3 * K // 2)
+    assert r1 == r2, ('reconstruction unstable', r1, r2)
+    return r1
+
+# the four pairs done in round 2, with p*log Y_{z,p} = sum c_l log l as identified at the real place
+# (obs:P3support; data/anomalous/p3_kummer_support.json; 1/54 at 7 from subsec:P3)
+PAIRS = {('1/54', 7): {2: 30, 3: 11, 5: 10, 11: -16},
+         ('1/54', 13): {2: -12, 3: -64, 5: 80, 11: 14, 17: 9, 23: -40},
+         ('-1/12', 13): {2: 24, 3: 0, 11: 40, 23: 44, 107: -40, 251: 32, 311: -28, 443: -16, 491: 8, 503: -4},
+         ('1/100', 19): {2: -36, 3: 0, 5: 2, 23: -50, 29: -14, 53: 29, 317: -43, 797: -37, 941: 35, 1637: 23,
+                         1877: 17, 1997: -13, 2141: 5}}
+OUTDIR = os.path.join(HERE, '..', 'data', 'anomalous', 'p3_local_gz')
+
+def run_pair(z, p, prec5=300, prec23=1500):
+    """all l in S_{z,p} (the keys of PAIRS: primes of 6 den(z) and of the denominators of Phi_{z,p}); compares
+    the local sum e_l with ord_l Y_{z,p} = c_l/p. Writes data/anomalous/p3_local_gz/<z>_<p>.json."""
+    os.makedirs(OUTDIR, exist_ok=True)
+    tag = z.replace('/', '_').replace('-', 'm') + f'_{p}'
+    exf = os.path.join(OUTDIR, f'exact_{tag}.json')
+    if os.path.exists(exf): ex = json.load(open(exf)); setup(100)     # defines xr, st for local_terms
+    else:
+        ex = exact_data(z, p, 400 if p < 10 else 1500); json.dump(ex, open(exf, 'w'))
+    out = {'z': z, 'p': p, 'primes': {}}
+    for l, c in sorted(PAIRS[(z, p)].items()):
+        if l in (2, 3): det, tot = local_terms_23(ex, l, prec=prec23)
+        else: det, _, tot = local_terms(ex, l, prec=prec5)
+        tot = Fraction(str(tot)); target = Fraction(c, p)
+        out['primes'][l] = {'e_l': str(tot), 'ord_l_Y': str(target), 'match': tot == target, 'details': det}
+        print(z, p, l, 'e_l =', tot, ' ord_l Y =', target, tot == target, flush=True)
+    out['all_match'] = all(v['match'] for v in out['primes'].values())
+    json.dump(out, open(os.path.join(OUTDIR, f'{tag}.json'), 'w'), indent=1, default=str)
+    return out
+
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == '--pair':
+    run_pair(sys.argv[2], int(sys.argv[3])); sys.exit(0)
 
 if __name__ == '__main__':
     z, p = sys.argv[1], int(sys.argv[2]); ls = [int(a) for a in sys.argv[3:]]
