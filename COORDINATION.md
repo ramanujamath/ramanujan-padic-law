@@ -276,3 +276,4 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ### 2026-12-21 (L8 log-2 integral thread, round 14) — rem:L8archcal
 - Calibrated the constant of thm:L8archlog2 on the CM pair (rho, i/2) (discs -3, -16, F = Q(sqrt3), E = F(i)): numerically sqrt3*(G4(rho,i/2) - G4(rho'',i/2)) = log(11/27) to 100 digits; the same Eisenstein bookkeeping gives exactly -1/2 of it (primes 2, 3, 11 contribute). Same factor -2 as for P1, so the integral is log 2 with the calibrated constant. thm:L8archlog2 now states = log 2 (in our reading of BLY/BEY, calibrated).
+- 2026-12-21 05:20 UTC (conj:P3 thread, round 6 STARTED on AJ's word): TAKING again the end of sec/cycles.tex (from obs:P3two on) and the open.tex P3 item. Plan: prove (*_2): Phi_2(D p^2) = 2(a_p(6.4.a.a) - eps_p p).
