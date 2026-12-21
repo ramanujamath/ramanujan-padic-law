@@ -40,23 +40,27 @@
 
 \begin{document}
 
-\title[Rational Ramanujan series for $1/\pi$ modulo $p^4$]{Rational Ramanujan series for $1/\pi$ modulo fourth powers of primes}
+\title[A uniform supercongruence modulo $p^4$]{A uniform supercongruence modulo $p^4$ for the rational Ramanujan series for $1/\pi$}
 \author{Sumit Kumar Jha}
 \address{Plot No.~78, Jal Shakti Vihar, Phi II, Greater Noida, U.P.~201310, India}
-\email{sumitkumarjha75@gmail.com}
+\email{kumarjha.sumit@alumni.iiit.ac.in}
 \subjclass[2020]{Primary 11A07; Secondary 11F33, 11G15, 11G55, 14J28, 19F27, 33C20}
 \keywords{Supercongruence, Ramanujan series, complex multiplication, Frobenius structure, Eisenstein class, syntomic regulator, Epstein zeta function, K3 surface, Bloch group, tame kernel}
 
 \begin{abstract}
-Ramanujan's rational series for $1/\pi$ and the series of the Chudnovskys belong to four hypergeometric families
+We prove a single supercongruence modulo $p^4$ that covers all thirty-six rational Ramanujan-type series for $1/\pi$, among them Ramanujan's series with $26390n+1103$ and the Chudnovskys' series with $545140134n+13591409$. These series belong to four hypergeometric families
 \[
 \sum_{n\ge0}(An+B)\,a_n^{(s)}z^n=\frac{C\sqrt d}{\pi},\qquad a_n^{(s)}=\frac{(\frac12)_n(\frac1s)_n(1-\frac1s)_n}{n!^3},\quad s\in\{2,3,4,6\}.
 \]
-For each of the $36$ such series with rational $z$, and for every prime $p\ge5$ not dividing the denominators of $z$ and $c$, we prove that the truncation $S_p$ at $n=p-1$ satisfies
+For each of them, and for every prime $p\ge5$ dividing neither the denominator of $z$ nor that of $c$, the truncation $S_p=\sum_{n<p}(An+B)a_n^{(s)}z^n$ satisfies
 \[
 S_p\equiv B\,\chi(p)\,p+c\,p^3L(3-p,\chi)\pmod{p^4},
 \]
-where $\chi$ is the quadratic character of the imaginary quadratic field $\Q(\sqrt{-d})$, so that $\chi(p)=(\frac{-d}p)$ for odd primes $p\nmid d$, and $c$ is an explicit rational number. For $s=2,3,4$ the constant $c$ is the value at the CM point of a difference of real-analytic Eisenstein series of weight four, divided by $L(2,\chi)$, and the proof combines Dwork's Frobenius structure, complex multiplication, the syntomic realization of a motivic Eisenstein class, Borel's theorem and the syntomic regulator of cyclotomic elements. The cases include Zhao's conjecture for Ramanujan's series $26390n+1103$. For the eleven series with $s=6$, Chudnovsky's included, there is no Eisenstein class on a modular curve: the constant is the CM value of a real-analytic Eichler integral of $E_6/\sqrt{E_4}$. There we use instead a Doran--Kerr symbol on a family of K3 surfaces, paired with a rational curve on the CM fibre. We find these curves explicitly, the largest of degree $41$ for the discriminant $-163$, evaluate their classes in Bloch groups, and compute the tame kernels needed to control denominators; in particular $8\mid\#K_2(\mathcal O_{\Q(\sqrt{-10005})})\mid2312$, with equality $\#K_2=2312$ given Galois descent for $K_3^{\rm ind}$. The level-one part relies on several published results that we list explicitly.
+where $\chi$ is the quadratic character of $\Q(\sqrt{-d})$, so that $\chi(p)=(\frac{-d}p)$ for odd primes $p\nmid d$, and $c$ is an explicit rational number. The constant has a uniform description: for $s=2,3,4$ it is the value at the CM point of a difference of real-analytic Eisenstein series of weight four, divided by $L(2,\chi)$; for $s=6$ it is the CM value of a real-analytic Eichler integral of $E_6/\sqrt{E_4}$.
+
+For $s=2,3,4$ the proof combines Dwork's Frobenius structure, complex multiplication, the syntomic realization of a motivic Eisenstein class, Borel's theorem and the syntomic regulator of cyclotomic elements; because the whole Frobenius matrix is used, ordinary and supersingular primes are treated alike. For $s=6$ the function $E_6/\sqrt{E_4}$ is not modular, and no Eisenstein class on a modular curve has the required de Rham realization. We replace the modular curve by a family of K3 surfaces carrying a Doran--Kerr symbol, paired with a rational curve on the CM fibre. We determine these curves explicitly, the largest of degree $41$ at discriminant $-163$, evaluate their classes in Bloch groups, and compute the tame kernels that bound the denominators; in particular $8\mid\#K_2(\mathcal O_{\Q(\sqrt{-10005})})\mid2312$, with equality given Galois descent for $K_3^{\rm ind}$.
+
+The result contains Zhao's conjectured refinement for the $1103$ series. For $s=6$ no case appears to have been known modulo $p^4$, nor modulo $p^3$ at supersingular primes. The published results used in that part are listed explicitly in the introduction.
 \end{abstract}
 
 \maketitle
