@@ -254,3 +254,8 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - Claims RELEASED.
 
 - 2026-12-21 (G1_z) thread, round 9 — (17,6,72) motivic step: DONE, no claim held. Touched only sec/families.tex (one paragraph in rem:motz17672), scripts/f17672_motz_more.py, data/anomalous/families/motz/f17672_more_levels.txt, and the PDF. Result: relations through X0(18), X0(24) add no rank (142 on 240 points, |D|<=384); pole classes stay outside the span.
+### 2026-12-21 (L8 log-2 integral thread, round 12) — lem:L8archeichler, obs:L8archvalues
+- New exact formula for G_4 (level 4, Q_1) at CM points as an Eichler integral of an explicit weight-4 meromorphic form (uses S_4(Gamma_0(4)) = 0); fast to any precision (scripts/conjB_L8_archimedean_eichler.py).
+- The log-2 integral now agrees with log 2 to 130 digits (was 60). The four values are found in closed form to 126 digits: sqrt3*O(P1) = -log(2 eps^3), sqrt3*O(P2) = log(2/eps^3), eps = 2+sqrt3; the unit part cancels between the cycles.
+- Still not a proof: needs BLY (5.6)/Cor 5.2 exponents; Section 5 of BLY could not be read this round (arxiv.org and cambridge.org refused, stored copies stop before Section 5).
+- For (G1_z)/families: X_inf(1/64) = -log 2 is now checked to 130 digits (still numerical). Only edited sec/digits.tex (L8 archimedean part).
