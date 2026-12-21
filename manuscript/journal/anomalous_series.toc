@@ -64,19 +64,19 @@
 \contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{231}{subsection.7.5}%
 \contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{234}{subsection.7.6}%
 \contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{236}{subsection.7.7}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{247}{section.8}%
-\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{249}{subsection.8.1}%
-\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{261}{subsection.8.2}%
-\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{311}{subsection.8.3}%
-\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{312}{section.9}%
-\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{323}{subsection.9.1}%
-\contentsline {section}{\tocsection {}{10}{The other five C-families}}{327}{section.10}%
-\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{333}{subsection.10.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{342}{section*.47}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{354}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{361}{section*.48}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{374}{section.11}%
-\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{381}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{384}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{386}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{386}{section*.49}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{248}{section.8}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{250}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{262}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{312}{subsection.8.3}%
+\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{313}{section.9}%
+\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{324}{subsection.9.1}%
+\contentsline {section}{\tocsection {}{10}{The other five C-families}}{328}{section.10}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{334}{subsection.10.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{343}{section*.47}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{355}{subsection.10.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{362}{section*.48}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{375}{section.11}%
+\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{382}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{385}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{387}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{387}{section*.49}%

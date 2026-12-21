@@ -123,7 +123,7 @@ where $\theta\Psi^\flat=\sum_{p\nmid n}a_nn^{-2}q^n$ is evaluated at the canonic
 \item $z=1/54$ at $p=7$. The CM points lie in the unramified quadratic extension of $\Q_7$; the value $C/T_0$ comes out in $\Q_7$, as it must. Here $7\log Y=30\log2+11\log3+10\log5-16\log11$ (residual $10^{-84}$). The prediction $1+3\cdot7+3\cdot7^2+1\cdot7^3+4\cdot7^4+\cdots$ agrees with the measurement modulo $7^5$, i.e.\ through the term $4\cdot7^4$: four more digits.
 \item Seven more pairs modulo $p^2$, with $p$ up to $61$ and among them the two class-number-four points, in the form $(\mathrm P3_{z,p})$ of \S\ref{subsec:P3kummer} (Observation~\ref{obs:P3support}).
 \item For $(\frac1{54},7)$, $(\frac1{54},13)$, $(-\frac1{12},13)$ and $(\frac1{100},19)$ the local statements $(\mathrm B_{z,p})$ hold at every prime of $S_{z,p}$, so, with (C$_p$) (Corollary~\ref{cor:Cpholds}), the $p$-adic side is $\log_p$ of the rational number $Y_{z,p}$ found at the real place (Theorem~\ref{thm:P3four}).
-\item For $-\frac1{12}$ and $\frac1{100}$ a closed formula of Gross--Zagier type for $Y_{z,p}$ at every ordinary $p$ (Conjecture~\ref{conj:P3GZ}), exact on the four identified pairs and checked $p$-adically for all admissible $p<80$ (Observation~\ref{obs:P3GZ}); its local terms at every $\ell\ge5$ prime to $\mathrm{den}(z)$ are proved for every $p$ (Theorem~\ref{thm:P3GZell}), and the $p$-adic side is in closed form at every $p$, with the $2$-part given by $a_p(6.4.a.a)$ (Theorem~\ref{thm:P3closed}).
+\item For $-\frac1{12}$ and $\frac1{100}$ a closed formula of Gross--Zagier type for $Y_{z,p}$ at every ordinary $p$ (Conjecture~\ref{conj:P3GZ}), exact on the four identified pairs and checked $p$-adically for all admissible $p<80$ (Observation~\ref{obs:P3GZ}); its local terms at every $\ell\ge5$ prime to $\mathrm{den}(z)$ are proved for every $p$ (Theorem~\ref{thm:P3GZell}), and the $p$-adic side equals the conjectured closed form at every $p$, with the $2$-part given by $a_p(6.4.a.a)$ (Theorems~\ref{thm:P3closed} and~\ref{thm:P3GZpadic}); so for these two series $(\mathrm P3_{z,p})$ is equivalent to the archimedean factorization of $Y_{z,p}$.
 \item Technically, modulo $p^K$ the denominator needed is $H(t)^{2p^{K-1}}(1-ct^2)^{K(p-1)}$, the Katz-type growth.
 \end{itemize}
 
@@ -715,8 +715,33 @@ At every $\ell\ne2$ the exponent is the one of Conjecture~\ref{conj:P3GZ}. At $\
 Theorem~\ref{thm:P3kummer} with Corollary~\ref{cor:Cpholds}, Theorem~\ref{thm:P3GZell} for $\ell\ge5$ prime to $\mathrm{den}(z)$, Proposition~\ref{prop:P3five} at $\ell=5$ for $\frac1{100}$, and Proposition~\ref{prop:P3hecke} at $2$ and $3$, where $\Phi_3(D_zp^2)=0$ because $3\nmid m(x)$ whenever $\chi_{-3}(x/2)\ne0$, and $\mathrm{ord}_3W_z=0$.
 \end{proof}
 
-\begin{observation}[the identity $(\ast_2)$]\label{obs:P3two}
-$(\ast_2)$ holds for every admissible $p<2000$: for $146$ primes for $-\frac1{12}$ and $144$ for $\frac1{100}$ (\repofile{scripts/p3_gz_two.py}, data \repofile{data/anomalous/p3_gz_two.json}). The left side is the same for both series whenever $p$ is admissible for both. $(\ast_2)$ is an identity between a sum of Gross--Zagier type at $2$ and the Hecke eigenvalues of $f$; we have not proved it.
-\end{observation}
+\begin{proposition}[the identity $(\ast_2)$]\label{prop:P3two}
+$(\ast_2)$ holds for $z\in\{-\frac1{12},\frac1{100}\}$ and every admissible $p$.
+\end{proposition}
+\begin{proof}
+Let $r_A(n)$ be the number of representations of $n$ by $A=x^2+xy+y^2$, so $r_A(n)=6\sum_{d\mid n}\chi_{-3}(d)$ for $n\ge1$, and put $\theta_A=\sum_{n\ge0}r_A(n)q^n$. With $x=2y$, $m(x)=3p^2-y^2$ for $D=-4$ and $6p^2-y^2$ for $D=-8$. By Lemma~\ref{lem:epsm}, with $\epsilon(2)=\chi_{-3}(2)=-1$, only $m$ with $\mathrm{ord}_2m$ odd contribute, and $c_2(m)=\frac{a+1}2\rho(m/2^a)$. For $D=-4$ and $y$ odd, $m\equiv2\pmod 8$, so $a=1$; for $y$ even $m$ is odd. For $D=-8$ only even $y=2w$ contribute, with $m=2(3p^2-2w^2)$ and again $a=1$. When $\chi_{-3}(y)\ne0$ the odd part $k$ of $m$ is prime to $3$, so $\rho(k)=\sum_{d\mid k}\chi_{-3}(d)=r_A(k)/6$. Hence
+\[
+\Phi_2(D_zp^2)=\tfrac13\,b(3p^2),\qquad
+G=\Bigl(\sum_{y\ \mathrm{odd}}\chi_{-3}(y)\,y\,q^{y^2}\Bigr)\theta_A(q^2)\ (D=-4),\quad
+G'=\Bigl(\sum_{w\ge1}\chi_{-3}(w)\,w\,q^{2w^2}\Bigr)\theta_A(q)\ (D=-8),
+\]
+with $b(n)$ the coefficients of $G$, resp.\ $G'$; the signs work out because $-2K_z=1$, resp.\ $-\frac12$, and $\chi_{-3}(2)=-1$. Both are cusp forms of weight $\frac52$: a unary theta series $\sum\psi(n)nq^{n^2}$ with $\psi$ odd has weight $\frac32$ \cite{Shi73}, and $\theta_A$ has weight $1$ on $\Gamma_0(3)$. Both lie on $\Gamma_1(144)$. With PARI/GP: $G\in S_{5/2}(\Gamma_0(144))$ and $G'\in S_{5/2}(\Gamma_0(144),\chi_8)$, of dimensions $24$ and $28$; the coefficients agree to $3300$ terms, beyond the Sturm bound $2880$ for weight $\frac52$ on $\Gamma_1(144)$. Moreover $T(p^2)G=a_p(f)G$ and $T(p^2)G'=a_p(f)G'$ for $p=5,7,11,13,17$, by exact linear algebra in these spaces.
 
-So for $-\frac1{12}$ and $\frac1{100}$ the $p$-adic side of $(\mathrm P3_{z,p})$ is $\frac1p\log_p$ of an explicit rational number at every admissible $p$, and Conjecture~\ref{conj:P3GZ} for its $p$-adic side reduces to $(\ast_2)$. $(\mathrm P3_{z,p})$ itself then says that the archimedean Gross--Zagier number $Y_{z,p}$ is this rational number, i.e.\ $p\log Y_{z,p}=(2a_p(f)-4\varepsilon_pp)\log2+\sum_{\ell\ge3}(\Phi_\ell(D_zp^2)-\varepsilon_pp\,\mathrm{ord}_\ell W_z)\log\ell$. That is a factorization statement for a higher Green function of level $6$ at the pair $(-3,D_zp^2)$, and it is the only part of $(\mathrm P3_{z,p})$ for these two series that is not proved here. Its $2$-part is given by the Hecke eigenvalue $a_p(f)$, because at $2$ the poles and the translates lie on the supersingular annulus, where the toric part of $f$ enters.
+Now let $p\ge5$ be prime. The $T(\ell^2)$, $\ell\nmid6$, are normal for the Petersson product, so $G$ is a sum of simultaneous eigenforms, each with $T(\ell^2)$-eigenvalues $a_\ell(f)$ for $\ell\in\{5,7,11,13\}$. By Shimura's correspondence \cite{Shi73} and Niwa's theorem \cite{Niwa75}, the eigenvalues of each are the Hecke eigenvalues of a weight-$4$ eigenform on $\Gamma_0(72)$. Among the newforms of weight $4$ and level dividing $72$, only $f$ has $(a_5,a_7,a_{11},a_{13})=(6,-16,12,38)$. So every component, and hence $G$, has $T(p^2)$-eigenvalue $a_p(f)$; the same holds for $G'$. Shimura's formula for the action of $T(p^2)$ on coefficients, at $n=3$ with $b(3)=6$ and $b(3/p^2)=0$, gives
+\[
+b(3p^2)=6\,a_p(f)-6\,\chi(p)\Bigl(\frac3p\Bigr)p,
+\]
+with $\chi=1$ for $G$ and $\chi=\chi_8$ for $G'$. For admissible $p$, $(\frac3p)=(\frac{-3}p)$ when $p\equiv1\pmod4$, and $\chi_8(p)(\frac3p)=(\frac6p)=(\frac{-3}p)$ when $(\frac{-2}p)=1$. By Lemma~\ref{lem:epsPchi} this is $\varepsilon_p$, so $\Phi_2(D_zp^2)=2(a_p(f)-\varepsilon_pp)$. The finite checks are \repofile{scripts/p3_gz_shimura.py} (output \repofile{data/anomalous/p3_gz_shimura.json}); the identity itself was also checked directly for every admissible $p<2000$, $290$ primes in all (\repofile{scripts/p3_gz_two.py}).
+\end{proof}
+
+\begin{theorem}[the $p$-adic side of Conjecture~\ref{conj:P3GZ}]\label{thm:P3GZpadic}
+For $z\in\{-\frac1{12},\frac1{100}\}$ and every admissible $p$,
+\[
+p\,\kappa\sum_{\zeta\in T_p(\tau_z)^{(p)}}\mathcal L(\zeta)=\sum_\ell\bigl(\Phi_\ell(D_zp^2)-\varepsilon_p\,p\,\mathrm{ord}_\ell W_z\bigr)\log_p\ell .
+\]
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:P3closed} and Proposition~\ref{prop:P3two}.
+\end{proof}
+
+So for $-\frac1{12}$ and $\frac1{100}$ the $p$-adic side of $(\mathrm P3_{z,p})$ is, at every admissible $p$, $\frac1p\log_p$ of the rational number that Conjecture~\ref{conj:P3GZ} predicts. $(\mathrm P3_{z,p})$, and with it Conjecture~\ref{conj:P3GZ}, is therefore equivalent to the archimedean statement $p\log Y_{z,p}=\sum_\ell(\Phi_\ell(D_zp^2)-\varepsilon_pp\,\mathrm{ord}_\ell W_z)\log\ell$, a Gross--Zagier factorization for a higher Green function of level $6$ at the pair $(-3,D_zp^2)$. This is the only part of $(\mathrm P3_{z,p})$ for these two series that is not proved here. It was checked at the real place for $p=13,61$ and $19,43$ (Observation~\ref{obs:P3GZ}(a)). Its $2$-part is $2a_p(f)-4\varepsilon_pp$, because at $2$ the poles and the translates lie on the supersingular annulus, where the toric part of $f$ enters. The cited inputs are those of Theorem~\ref{thm:P3GZell} and Proposition~\ref{prop:P3hecke}: the deformation length of \cite{GZ85} and the position of the translates in the annulus \cite{Katz73,Buz03}.
