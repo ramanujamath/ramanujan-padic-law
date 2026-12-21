@@ -231,3 +231,7 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 ## L8 denominator bound, part 3 RESUMED (thread "Prove (G1_z) for series with no validated W_z", round 7, 2026-12-21 ~04:05 UTC, on AJ's "Please resume all")
 - TAKING again: BLY local matching for the L8 cycles (-160,-32) at 2, 5 and (-928,-32) at 2, 29 (lattice of Gamma_0(8), twisted input of lem:L8greeninput). NOTE: the L8 archimedean thread has WIP scripts/kappa_p2ram/ for its own level-4 lattice at 2; no overlap in files.
 - EDITING sec/families.tex only, after prop:L8greencycle and its paragraph. Scripts scripts/l8_kappa/.
+
+## hyp:CG (thread "Prove hyp:CG for the anomalous series paper", 2026-12-21, started 04:12 UTC)
+- Finding: hyp:CG is used only by thm:P3cond (sec/cycles.tex, subsec:P3proof) and the remark after hyp:G1z in sec/ordinary.tex; sec/inert.tex does not use it.
+- EDITING sec/cycles.tex inside subsec:P3proof ONLY (from hyp:CG through the end of thm:P3cond's proof, i.e. before subsec:rational); new material goes right after thm:P3cond. One sentence in sec/ordinary.tex (paragraph after hyp:G1z). NOT touching subsec:P3kummer / hyp:Cp / the end of cycles.tex (conj:P3 thread holds it).
