@@ -1,0 +1,114 @@
+== PAIR=P1
+built A (384, 20000) time 139
+independent columns 384 time 139
+targets time 211
+ mu (0, 0) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 0) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 0) im rat coefficient denominator {5: 2, 19: 1} exact
+ mu (0, 0) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (0, 1) re rat coefficient denominator {5: 2, 19: 1} exact
+ mu (0, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 2) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 2) im rat coefficient denominator {5: 2, 19: 1} exact
+ mu (0, 2) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (0, 3) re rat coefficient denominator {5: 2, 19: 1} exact
+ mu (1, 0) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 0) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 0) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 0) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 1) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 1) re sqrt2 coefficient denominator {} exact
+ mu (1, 1) im rat coefficient denominator {19: 1} exact
+ mu (1, 1) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 2) re sqrt2 coefficient denominator {3: 2, 5: 1, 19: 1} exact
+ mu (1, 2) im rat coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (1, 2) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (1, 3) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 3) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 3) im rat coefficient denominator {3: 2, 19: 1} exact
+ mu (1, 3) im sqrt2 coefficient denominator {} exact
+ mu (2, 0) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 0) re sqrt2 coefficient denominator {5: 2, 19: 1} exact
+ mu (2, 0) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 0) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 1) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 2) re sqrt2 coefficient denominator {5: 2, 19: 1} exact
+ mu (2, 2) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 2) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 3) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 0) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 0) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 0) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 0) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 1) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 1) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 1) im rat coefficient denominator {3: 2, 19: 1} exact
+ mu (3, 1) im sqrt2 coefficient denominator {} exact
+ mu (3, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 2) re sqrt2 coefficient denominator {3: 2, 5: 1, 19: 1} exact
+ mu (3, 2) im rat coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (3, 2) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (3, 3) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 3) re sqrt2 coefficient denominator {} exact
+ mu (3, 3) im rat coefficient denominator {19: 1} exact
+ mu (3, 3) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+P1 lcm of coefficient denominators {3: 2, 5: 2, 19: 1} all exact: True time 231
+== PAIR=P2
+built A (384, 20000) time 139
+independent columns 384 time 140
+targets time 213
+ mu (0, 0) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 0) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 0) im rat coefficient denominator {5: 2, 19: 1} exact
+ mu (0, 0) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (0, 1) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 1) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 1) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 1) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 2) re sqrt2 coefficient denominator {5: 2, 19: 1} exact
+ mu (0, 2) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 2) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 3) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 3) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 3) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (0, 3) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 0) re rat coefficient denominator {5: 2, 19: 1} exact
+ mu (1, 1) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 1) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 1) im rat coefficient denominator {3: 2, 19: 1} exact
+ mu (1, 1) im sqrt2 coefficient denominator {} exact
+ mu (1, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 3) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (1, 3) re sqrt2 coefficient denominator {} exact
+ mu (1, 3) im rat coefficient denominator {19: 1} exact
+ mu (1, 3) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 0) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 0) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 0) im rat coefficient denominator {5: 2, 19: 1} exact
+ mu (2, 0) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (2, 1) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 1) re sqrt2 coefficient denominator {3: 2, 5: 1, 19: 1} exact
+ mu (2, 1) im rat coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (2, 1) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (2, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 2) re sqrt2 coefficient denominator {5: 2, 19: 1} exact
+ mu (2, 2) im rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 2) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 3) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (2, 3) re sqrt2 coefficient denominator {3: 2, 5: 1, 19: 1} exact
+ mu (2, 3) im rat coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (2, 3) im sqrt2 coefficient denominator {3: 1, 5: 2, 19: 1} exact
+ mu (3, 0) re rat coefficient denominator {5: 2, 19: 1} exact
+ mu (3, 1) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 1) re sqrt2 coefficient denominator {} exact
+ mu (3, 1) im rat coefficient denominator {19: 1} exact
+ mu (3, 1) im sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 2) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 3) re rat coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 3) re sqrt2 coefficient denominator {3: 2, 5: 2, 19: 1} exact
+ mu (3, 3) im rat coefficient denominator {3: 2, 19: 1} exact
+ mu (3, 3) im sqrt2 coefficient denominator {} exact
+P2 lcm of coefficient denominators {3: 2, 5: 2, 19: 1} all exact: True time 232

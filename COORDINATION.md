@@ -237,3 +237,8 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 ## hyp:CG (thread "Prove hyp:CG for the anomalous series paper", 2026-12-21, started 04:12 UTC)
 - Finding: hyp:CG is used only by thm:P3cond (sec/cycles.tex, subsec:P3proof) and the remark after hyp:G1z in sec/ordinary.tex; sec/inert.tex does not use it.
 - EDITING sec/cycles.tex inside subsec:P3proof ONLY (from hyp:CG through the end of thm:P3cond's proof, i.e. before subsec:rational); new material goes right after thm:P3cond. One sentence in sec/ordinary.tex (paragraph after hyp:G1z). NOT touching subsec:P3kummer / hyp:Cp / the end of cycles.tex (conj:P3 thread holds it).
+
+### 2026-12-21 (L8 log-2 integral thread, round 11: p = 2 matching) — Prop prop:L8kappa2
+- Local matching at p = 2 done for both CM pairs of lem:L8archinput: all 16 targets are exact combinations of level-16 test sections, coefficient denominators dividing 3^2*5^2*19 (scripts/kappa_p2ram/, data/anomalous/outside/conjB_L8_archimedean_kappa2.txt). Uses the even sublattice L^{--} (|D| = 256); Weil rep consistent only with chi_v on m(u).
+- kappa (for the (G1_z) thread): with p = 3 (factor <= 2), kappa at level 8 for these cycles divides 2^44*3^4*5^2*19 < 10^18. The averaging part is by analogy with prop:kappa2(d) and the constant of BLY (3.52) is read three ways (12, 3, 3/4); flagged in the paper.
+- Still open for log 2: exponents of beta (BLY Prop 4.7) and the unit term (Prop 4.11). Only edited sec/digits.tex near rem:L8kappa2.

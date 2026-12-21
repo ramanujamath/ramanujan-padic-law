@@ -1,5 +1,6 @@
 """Explicit matching sections at p=2: choose 384 independent test sections, solve exactly for each target component,
 and report the 2-power denominators (prop:L8kappa2)."""
+import sympy as sp
 import os, sys, time, random, numpy as np, itertools
 os.environ.setdefault('ELEV', '4')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -34,7 +35,8 @@ for j in order:
 B = A[:, chosen]
 print('independent columns', len(chosen), 'time', round(time.time()-t0))
 mus = list(itertools.product(range(4), range(4)))
-Tg = np.array([[(T.omega(k)@T.phi_vec(*st))[T.zero_i] for st in mus] for k in reps])
+PH = np.array([T.phi_vec(*st) for st in mus]).T
+Tg = np.array([(T.omega(k)@PH)[T.zero_i] for k in reps])
 print('targets time', round(time.time()-t0))
 def split(col):
     """col = a + b sqrt2 entrywise, a,b in (1/8)Z: return integer vectors 8a, 8b"""
@@ -44,22 +46,32 @@ def split(col):
         else:
             y = x*8/np.sqrt(2); assert abs(y-round(y)) < 1e-7, x; b[i] = round(y)
     return a, b
-Bf = B.astype(float)
-maxk = 0; report = []
+from sympy.polys.matrices import DomainMatrix
+from sympy import ZZ, QQ
+import math as _m
+comps_all = []; labels = []
 for j, st in enumerate(mus):
     comps = split(Tg[:, j].real)+split(Tg[:, j].imag)
     for ci, tv in enumerate(comps):
-        if not tv.any(): continue
-        # solve (B/SC) y = tv/8  =>  B y = tv*SC/8
-        rhs = tv*SC/8.0
-        y = np.linalg.solve(Bf, rhs)
-        for k in range(0, 64):
-            yk = y*2**k
-            if np.max(np.abs(yk-np.rint(yk))) < 1e-6: break
-        yi = [int(round(t)) for t in y*2**k]
-        # exact verification with python ints
-        lhs = [sum(int(B[i, c])*yi[c] for c in range(nr) if yi[c]) for i in range(nr)]
-        exact = all(lhs[i]*8 == int(tv[i])*SC*2**k for i in range(nr))
-        maxk = max(maxk, k); report.append((st, ci, k, exact))
-for r_ in report: print(' mu', r_[0], ['re rat', 're sqrt2', 'im rat', 'im sqrt2'][r_[1]], 'denominator 2^%d' % r_[2], 'exact' if r_[3] else 'NOT EXACT')
-print(T.PAIR, 'max denominator 2^%d over chosen basis; all exact:' % maxk, all(r_[3] for r_ in report), 'time', round(time.time()-t0))
+        if tv.any(): comps_all.append(tv); labels.append((st, ci))
+# exact solve  (B/SC) y = tv/8  <=>  B y = tv*SC/8 ; all RHS at once over QQ
+RHS = np.array(comps_all, dtype=object).T*(SC//8) if SC % 8 == 0 else None
+Mrows = [[ZZ(int(B[i, c])) for c in range(nr)]+[ZZ(int(RHS[i, k])) for k in range(RHS.shape[1])] for i in range(nr)]
+Dm = DomainMatrix(Mrows, (nr, nr+RHS.shape[1]), ZZ).convert_to(QQ)
+R, piv = Dm.rref()
+assert list(piv[:nr]) == list(range(nr)), 'B singular'
+Rl = R.to_Matrix()
+maxden = 1; report = []
+for k, lab in enumerate(labels):
+    y = [Rl[i, nr+k] for i in range(nr)]
+    den = 1
+    for t in y: den = den*t.q//_m.gcd(den, t.q)
+    # exact check
+    yi = [int(t*den) for t in y]
+    lhs = B.astype(object)@np.array(yi, dtype=object)
+    exact = all(int(lhs[i]) == int(RHS[i, k])*den for i in range(nr))
+    f = sp.factorint(den) if den > 1 else {}
+    report.append((lab, f, exact)); maxden = maxden*den//_m.gcd(maxden, den)
+import sympy as sp
+for lab, f, ex in report: print(' mu', lab[0], ['re rat', 're sqrt2', 'im rat', 'im sqrt2'][lab[1]], 'coefficient denominator', f, 'exact' if ex else 'NOT EXACT')
+print(T.PAIR, 'lcm of coefficient denominators', sp.factorint(maxden), 'all exact:', all(r_[2] for r_ in report), 'time', round(time.time()-t0))

@@ -76,11 +76,19 @@ def e(q): return np.exp(2j*np.pi*float(frac2(q)))
 lev = 0
 while not all(v2((2**lev)*trQa(b, z)) >= 0 for b in Ob for z in D): lev += 1
 lev += int(os.environ.get('EXTRA', '1'))
-def Mn(beta): return np.diag([e(trQa(beta, z)) for z in D])
+_MNC = {}
+def Mn(beta):
+    key = (beta.x, beta.y)
+    if key not in _MNC: _MNC[key] = np.diag([e(trQa(beta, z)) for z in D])
+    return _MNC[key]
+_MMC = {}
 def Mmu(a):
+    key = (a.x, a.y)
+    if key in _MMC: return _MMC[key]
     Mx = np.zeros((nD, nD))
     for z in D: Mx[idx[keyD(z)], idx[keyD(Oact_vec(a, z))]] = 1
-    return (chi(a) if CHIM else 1)*Mx
+    _MMC[key] = (chi(a) if CHIM else 1)*Mx
+    return _MMC[key]
 def Mw():
     Mx = np.zeros((nD, nD), dtype=complex)
     for i, x in enumerate(D):
@@ -120,7 +128,12 @@ def check_relations():
         if isunit(gh[3]):
             tot += 1; bad += not np.allclose(omega(gh), omega(g)@omega(h), atol=1e-8)
     return bad, tot
+_PHC = {}
 def phi_vec(s, t):
+    if (s, t) in _PHC: return _PHC[(s, t)]
+    _PHC[(s, t)] = _phi_vec(s, t)
+    return _PHC[(s, t)]
+def _phi_vec(s, t):
     mu = [Fr(0), Fr(s, 4), Fr(t), Fr(0)]
     return np.array([1.0 if inL(BmL, [z[i]-mu[i] for i in range(4)]) else 0.0 for z in D])
 zero_i = idx[keyD([Fr(0)]*4)]
