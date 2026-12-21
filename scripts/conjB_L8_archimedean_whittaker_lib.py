@@ -1,7 +1,10 @@
 # Local Whittaker functions W*_{t,v}(s, Char(L_v)) for the P1 cycle, v | 2, 3, by counting.
 import numpy as np, itertools, sys
 from fractions import Fraction as Fr
-S1=np.array([[0,6],[-4,0]]); S2=np.array([[0,2],[-4,0]]); CC=8
+import os
+PAIR=os.environ.get('PAIR','P1')
+S1,S2,CC={'P1':(np.array([[0,6],[-4,0]]),np.array([[0,2],[-4,0]]),8),'R':(np.array([[1,2],[-2,-1]]),np.array([[2,2],[-4,-2]]),2),'R2':(np.array([[1,2],[-2,-1]]),np.array([[0,2],[-8,0]]),4)}[PAIR]
+DQ=12*CC
 def ordp(n,p):
     n=abs(int(n)); 
     if n==0: return 10**9
@@ -39,10 +42,10 @@ class Local:
     def ords(s,t0,t1):
         """ord_P(Q(y)-t) for t = t0 + t1 sqrt3 (Fractions); via norm. Returns array (capped)."""
         # Q - t = (det/2 - t0) + sqrt3 (Bq/96 - t1); scale by M
-        M = 96*t0.denominator*t1.denominator
+        M = DQ*t0.denominator*t1.denominator
         A = (s.det*(M//2) - (t0*M).numerator//(t0*M).denominator*1)  # exact since M divisible
         A = s.det*(M//2) - int(t0*M)
-        B = s.Bq*(M//96) - int(t1*M)
+        B = s.Bq*(M//DQ) - int(t1*M)
         if s.p==2:
             N = (A*A - 3*B*B).astype(np.uint64)   # wraps mod 2^64: trailing zeros give ord_2 up to 63
             o = np.full(N.shape, 63, dtype=np.int64)
