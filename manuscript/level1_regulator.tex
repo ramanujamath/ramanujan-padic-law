@@ -282,7 +282,7 @@ $\mathcal R(h_1)(\tau_0)>0$ at all eleven CM points. Hence $\beta\ne0$.
 \end{lemma}
 
 \begin{proof}
-The coefficients of $h_1$ are bounded in absolute value by those of $(1+504\sum\sigma_5(k)x^k)(1-240\sum\sigma_3(k)x^k)^{-1/2}$, which has nonnegative coefficients and is less than $8.2$ at $x=0.0035$. So the tail of~\eqref{eq:l1:R} after $90$ terms is below $10^{-105}$ at every $\tau_0$, and the truncated sums range from $0.1186\ldots$ ($|D|=7$) to $4.4532\ldots$ ($|D|=163$) (file \repofile{scripts/check_level1_final.py}).
+The coefficients of $h_1$ are bounded in absolute value by those of $(1+504\sum\sigma_5(k)x^k)(1-240\sum\sigma_3(k)x^k)^{-1/2}$, which has nonnegative coefficients and is less than $8.2$ at $x=0.0035$ (in ball arithmetic it is $8.1447\ldots$). So the tail of~\eqref{eq:l1:R} after $160$ terms is below $10^{-191}$ at every $\tau_0$, and with this bound the certified enclosures of $\mathcal R(h_1)(\tau_0)$ range from $0.11862\ldots$ ($|D|=7$) to $4.45325\ldots$ ($|D|=163$), all positive (Remark~\ref{rem:l1:certified}; files \repofile{scripts/certify_level1.py}, \repofile{scripts/certify_level1.c}).
 \end{proof}
 
 \subsection{The congruences with a closed-form constant}

@@ -1120,3 +1120,9 @@ New subsection `subsec:outsidechain` just before "Other open points" in `notes/p
 - obs:L8archV: for all 10 L8 series, the archimedean companion C(z) = r_z (cBz/sqrtP) V(z) with r_z rational, so obs:L8arch is the z=1/64 case of obs:arch (archimedean Conj A, W=1/2).
 - rem:L8T1proof (c) corrected: BFK needs class number one; Q(sqrt-6) has h=2; Katz76 only split p.
 - Finite analogue (sum over t<p of the alternating Gamma form) gives no clean split mod p^2 (not written up).
+
+### 2026-12-21 — certified (ball-arithmetic) level-one numerics (branch ant-submission)
+- New scripts/certify_level1.py (python-flint, all eleven sections) and scripts/certify_level1.c (FLINT in C, |D| = 7, 11, 19, 43, 67, 163): Arb enclosures of D_chi(beta_S), L(2,chi), r_D, R(h1)(tau0) and the ratio. All eleven r_D certified (radius < 1e-183 for |D| <= 67, 1.04e-159 at 163 vs 9.6e-65 needed); ratio = 40 to within 1e-157; R(h1)(tau0) > 0. Seconds to run. Output data/level1_certificate.json, data/level1_certificate_c.txt.
+- Separation at 163 sharpened: 3335/578 has denominator 578, so other admissible rationals are > 1/(578 * 1.8e61) > 9e-65 away (65 digits suffice, not 123).
+- FOUND: Table tab:l1:values had r_D = 220/13 at |D| = 67; correct is 110/13 (220/13 is D_chi/(sqrt(330) L) as in notes/level1_construction.tex; the table normalizes by sqrt(1320)). Columns R(h1)/L and c were already right. Fixed.
+- Manuscript: new rem:l1:certified; proof of thm:l1:cc, prop:l1:d163 (first proof), rem:l1:robust, lem:l1:nonvan and subsec:status now cite the certified enclosures. Second proof at 163 (Inose curve) remains floating point only.

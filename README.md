@@ -84,7 +84,7 @@ sources.
 
 ## Status of the computations
 
-The manuscript distinguishes three kinds of computation, and says at each use which it is.
+The manuscript distinguishes the following kinds of computation, and says at each use which it is.
 
 - **Exact.** Identities of polynomials and rational functions, factorizations, Galois cycle types,
   class groups, the Hesse and Inose identities, the index and order computations for the tame kernels,
@@ -92,10 +92,17 @@ The manuscript distinguishes three kinds of computation, and says at each use wh
 - **Certified.** The tame-kernel bounds, by Tate's method with explicit certificates:
   #K₂(𝒪_ℚ(√−330)) | 52 and 8 | #K₂(𝒪_ℚ(√−10005)) | 2312, the latter with equality given Galois
   descent for K₃^ind.
-- **High-precision floating point, not interval arithmetic.** The evaluations of D_χ(β_S), of
-  ℛ(h₁)(τ₀) and of their ratio. Each identifies a number known a priori to be an integer or a rational
-  of bounded denominator, and the agreement exceeds the separation needed by many orders of magnitude
-  (10⁻³⁴⁹ against 10⁻¹²³ at |D| = 163). Each is recomputed independently.
+- **Certified (ball arithmetic).** The evaluations of D_χ(β_S), L(2, χ), r_D, ℛ(h₁)(τ₀) and the
+  ratio |D_χ(β_S)|/(y₀ℛ(h₁)(τ₀)) for all eleven level-one sections. They are computed in Arb ball
+  arithmetic (FLINT), so every value is an interval guaranteed to contain the true one; roots are
+  isolated rigorously and the tail of the q-series for ℛ(h₁) is bounded explicitly. Each identifies a
+  number known a priori to be an integer or a rational of bounded denominator, and each interval is
+  narrower than the separation needed by many orders of magnitude (10⁻¹⁵⁸ against 9·10⁻⁶⁵ at
+  |D| = 163; 10⁻¹⁸³ against 10⁻²¹ for |D| ≤ 67). Two independent programs agree:
+  `scripts/certify_level1.py` (all eleven) and `scripts/certify_level1.c` (the six with rational
+  coefficients, including |D| = 163). Together they take a few seconds.
+- **Floating point only.** The second proof at |D| = 163, through the Inose curve and Galois descent.
+  The first proof, through the degree-41 Hesse section, is certified and does not depend on it.
 
 ## Verification
 
@@ -108,6 +115,10 @@ The manuscript distinguishes three kinds of computation, and says at each use wh
   divide B for |D| = 43, 67, 163.
 - **The closed formula for c.** Agrees with the fitted constants to 70 digits at level one, and the
   regulators to all 45 stored digits (`scripts/level1_closed_form.py`, `data/c_formula_check.csv`).
+- **The level-one identifications, certified.** `scripts/certify_level1.py` and `scripts/certify_level1.c`
+  certify r_D for all eleven sections, the archimedean ratio 40 (to within 10⁻¹⁵⁷), and the positivity
+  of ℛ(h₁)(τ₀); the enclosures are in `data/level1_certificate.json` and `data/level1_certificate_c.txt`.
+  Negative controls (a wrong rational, a corrupted section) are rejected.
 - **The manuscript's numbered statements.** `scripts/check_manuscript.py` runs one check per numbered
   statement in the manuscript's own notation (about a minute); `scripts/check_level1_steps.py` does the
   same for Sections 9–10 with the s = 6 constants N = 1728, β = (120, 1104, 2592), γ = 5/72, μ = 31
@@ -125,6 +136,9 @@ The manuscript distinguishes three kinds of computation, and says at each use wh
 | `data/c_formula_check.csv` | The closed formula for c against the fitted constants, with D_real and W |
 | `data/level1_section_d*.json` | The explicit Hesse and Inose sections (|D| = 43, 67, 163) |
 | `data/k2_330_*`, `data/k2_10005_fast/` | Tame-kernel data for ℚ(√−330) and ℚ(√−10005) |
+| `scripts/certify_level1.py` | Certified (Arb ball arithmetic) evaluation of D_χ(β_S), L(2,χ), r_D, ℛ(h₁)(τ₀) and the archimedean ratio for all eleven level-one sections, with the separation checks of Section 13 (under a minute) |
+| `scripts/certify_level1.c` | Independent C implementation (FLINT 3) for the six sections with rational coefficients, including \|D\| = 163 (a few seconds; build: `gcc -O2 -o certify_level1 certify_level1.c -lflint -lmpfr -lgmp -lm`, run from `scripts/`) |
+| `data/level1_certificate.json`, `data/level1_certificate_c.txt` | The certified enclosures from the two programs |
 | `scripts/check_law.py`, `scripts/check_law_level1.py` | Exact check of the mod p⁴ law, levels 2–4 and level one |
 | `scripts/check_manuscript.py`, `scripts/check_level1_steps.py` | One check per numbered statement of the manuscript |
 | `scripts/verify_inputs.py` | The weighted formula (exact), CM eigenline, genus identity, formula for c (numerical) and finite endpoints (exact) |
@@ -173,6 +187,8 @@ python3 check_law.py 140              # the law, the 25 series of levels 2, 3, 4
 python3 check_law_level1.py 170       # the law, the 11 level-one series, p < 170
 python3 check_level1_steps.py main    # Sections 9–10 with the s = 6 constants (about two minutes)
 python3 verify_inputs.py all          # all inputs (a few minutes)
+python3 certify_level1.py             # certified level-one identifications (under a minute; needs python-flint)
+gcc -O2 -o certify_level1 certify_level1.c -lflint -lmpfr -lgmp -lm && ./certify_level1   # same, in C
 ```
 
 ## Relation to earlier work

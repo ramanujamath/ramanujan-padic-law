@@ -1,0 +1,20 @@
+certify_level1 (C, FLINT 3.0.1), working precision 640 bits
+|D| =   7: hesse ok  r_D = 5/4  enclosure [1.250000000000000000000000 +/- 1e-29]
+          radius 8.57e-191  needed < 9.62e-22  ratio-40 [+/- 4.44e-189]  R(h1) [0.118628454660 +/- 7.52e-14]
+          CERTIFIED
+|D| =  11: hesse ok  r_D = 16/3  enclosure [5.333333333333333333333333 +/- 3.34e-25]
+          radius 4.47e-190  needed < 1.28e-21  ratio-40 [+/- 3.45e-189]  R(h1) [0.242135560528 +/- 2.44e-13]
+          CERTIFIED
+|D| =  19: hesse ok  r_D = 8/1  enclosure [8.000000000000000000000000 +/- 3e-29]
+          radius 8.11e-190  needed < 3.85e-21  ratio-40 [+/- 4.09e-189]  R(h1) [0.475548799359 +/- 3.37e-14]
+          CERTIFIED
+|D| =  43: hesse ok  r_D = 30/1  enclosure [30.00000000000000000000000 +/- 3e-28]
+          radius 1.17e-188  needed < 3.85e-21  ratio-40 [+/- 1.61e-188]  R(h1) [1.14872191616 +/- 3.44e-12]
+          CERTIFIED
+|D| =  67: hesse ok  r_D = 110/13  enclosure [8.461538461538461538461538 +/- 4.62e-25]
+          radius 1.89e-185  needed < 2.96e-22  ratio-40 [+/- 8.96e-185]  R(h1) [1.81269131406 +/- 3.21e-12]
+          CERTIFIED
+|D| = 163: hesse ok  r_D = 3335/578  enclosure [5.769896193771626297577855 +/- 3.29e-25]
+          radius 1.00e-160  needed < 9.61e-65  ratio-40 [+/- 6.94e-160]  R(h1) [4.45325324048 +/- 2.14e-12]
+          CERTIFIED
+ALL CERTIFIED
