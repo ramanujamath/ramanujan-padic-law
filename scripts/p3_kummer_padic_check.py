@@ -9,7 +9,8 @@ Needs cypari2."""
 import sys, json, cypari2
 from fractions import Fraction
 z, B, p, W, rel = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), json.loads(sys.argv[4]), json.loads(sys.argv[5])
-K = 2
+import os
+K = int(os.environ.get("P3K", 2))
 pk = cypari2.Pari(); pk.allocatemem(6 * 10**9)
 pk('a=10;b=3;c=9;')
 pk('EtaM(d,L,m)=my(s=Mod(1,m)*eta(q+O(q^(ceil(L/d)+1)))); subst(s,q,q^d)+O(q^L)')
@@ -34,5 +35,5 @@ for fa in pk(f'factorpadic(Qz,{p},{K+10})[,1]'):
 logY = '(' + '+'.join(f'({c})*log({l}+O({p}^12))' for l, c in rel.items()) + f')/{p}'
 zf = Fraction(z); Pz = 1 - 40*zf + 144*zf*zf
 eps = int(pk(f'kronecker({Pz.numerator*Pz.denominator},{p})'))
-pred = pk(f'1-{p}+({eps})*({logY})/({Wexpr})+O({p}^2)')
+pred = pk(f'1-{p}+({eps})*({logY})/({Wexpr})+O({p}^{K})')
 print(json.dumps({'z': z, 'p': p, 'eps_p': eps, 'measured_C_over_T0 [Q_p part, t-part]': vals, 'predicted': str(pred), 'predicted_neg': str(pk(f'-({pred})'))}))
