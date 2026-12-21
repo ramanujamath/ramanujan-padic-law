@@ -78,5 +78,5 @@
 \contentsline {section}{\tocsection {}{11}{Open problems}}{365}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{372}{appendix.A}%
 \contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{375}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{376}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{376}{section*.48}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{377}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{377}{section*.48}%
