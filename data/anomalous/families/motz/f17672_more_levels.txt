@@ -1,0 +1,1 @@
+levels [6, 12, 18, 24], |D| <= 384: 240 points, 2576 relations, rank 142, corank 98; in span: {'u+': False, 'u-': False, 'u+ - u-': False, 'u+ + u-': False}; 88 s
