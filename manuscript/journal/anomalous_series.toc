@@ -44,16 +44,16 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{122}{section*.33}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{123}{section*.34}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{167}{section*.36}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{169}{section*.37}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{171}{section*.38}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{170}{section*.37}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{172}{section*.38}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{184}{section*.39}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{189}{section*.40}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{190}{section*.40}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{193}{section*.41}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{208}{section*.42}%
 \contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{210}{section.5}%
 \contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{211}{subsection.5.1}%
 \contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{212}{subsection.5.2}%
-\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{213}{subsection.5.3}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{214}{subsection.5.3}%
 \contentsline {section}{\tocsection {}{6}{The archimedean identity}}{217}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{219}{subsection.6.1}%
 \contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{220}{section.7}%
