@@ -1,0 +1,10 @@
+# Round 8 (obs:L8hecke): scripts/l8_m32/hecke_avg.py, lattice sums with cut-off T = 200000 (error about 1e-6..1e-5)
+# a_p of 8.4.a.a: a_3 = -4, a_5 = -2, a_7 = 24, a_11 = -44, a_13 = 22 (eta(2t)^4 eta(4t)^4, PARI)
+p = 3, n = 3: sqrt(n) V = 7.050987494, sqrt(n) V^(p) = -3.101536225, sqrt(n) H_p = 18.899341300   (3 | D1: bad prime, no relation found)
+p = 3, n = 11: sqrt(n) V = 4.772976663, sqrt(n) V^(p) = 60.963920792, sqrt(n) H_p = 201.983669028
+p = 5, n = 3: sqrt(n) V = 7.050987494, sqrt(n) V^(p) = -13.344208698, sqrt(n) H_p = -52.619068502
+# PSLQ (u = log(1+sqrt2), L_p = log((x+y sqrt2)/(x-y sqrt2)), x^2-2y^2 = p):
+# p = 5, n = 3:  5 sqrt3 V^(5) = -48u - 16 L_71   (71 = 11^2 - 2*5^2 = 75 - 2^2), residual 9e-7
+#                sqrt3 H_5 = -32u - 16 L_71
+# p = 3, n = 11: sqrt11 V^(3) = -119u + 162 L_7, residual 2e-6 (coefficients large: weaker)
+#                sqrt11 H_3 = -261u + 422 L_7
