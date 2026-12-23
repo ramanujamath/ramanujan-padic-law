@@ -1,0 +1,74 @@
+# hat Y for the five rational-W Leg32/Leg54 series: deformed Pfaff form and explicit F_p formula
+# (sec/digits.tex: lem:legpfaffw, prop:legYhatmodp, cor:legYhatexplicit, obs:legYhatfifth, rem:legYhatleft)
+
+## python3 scripts/leg_hatY/yhat_explicit.py 300
+(1) deformed Pfaff form, exact, n<=25, four values of w, Leg32 and Leg54: True
+(3) L o (1-y)^(a-1) = (1-y)^a D_(a,a), symbolically in a: True
+(2) Leg32 at 1/576: T_1 mod p 60/60, hat Y mod p 60/60, 5<=p<300
+(2) Leg54 at 1/300: T_1 mod p 59/59, hat Y mod p 59/59, 5<=p<300
+(2) Leg54 at -1/1350: T_1 mod p 59/59, hat Y mod p 59/59, 5<=p<300
+(2) Leg54 at 1/8748: T_1 mod p 60/60, hat Y mod p 60/60, 5<=p<300
+(2) Leg54 at 1/326700: T_1 mod p 58/58, hat Y mod p 58/58, 5<=p<300
+
+## python3 scripts/leg_hatY/yhat_laws.py 1500   (laws of obs:legYhat and obs:legYhatfifth(1))
+Leg32 at 1/576: hat Y law 234/234 primes, 13<=p<1500 (split and inert)
+Leg54 at 1/300: hat Y law 233/233 primes, 13<=p<1500 (split and inert)
+Leg54 at -1/1350: hat Y law 232/232 primes, 13<=p<1500 (split and inert)
+Leg54 at 1/8748: hat Y law 233/233 primes, 13<=p<1500 (split and inert)
+Leg54 at 1/326700: hat Y law 233/233 primes, 13<=p<1500 (split and inert)
+
+
+## python3 scripts/leg_hatY/fit_yhat.py 4 2,3,5,7,11 110   (fit of Q_z for Leg54 at 1/326700; relation -63*Yhat + 285273*chiL + ... == 0)
+37 basis, 110 primes, up to 659
+YHAT-REL {'Yhat': -63, 'chiL': 285273, 'q2q2': -163680, 'q2q3': 108570, 'q2q5': 20900, 'q2q11': 60500, 'q3q3': -18810, 'q3q5': -39600, 'q5q5': -4400, 'q5q11': 24200, 'q11q11': -24200, 'Li2(-1/2)': -12100, 'Li2(-2)': 24200, 'Li2(-2/3)': 6702, 'Li2(-3/2)': -10052, 'Li2(-1/4)': 29040, 'Li2(-5/6)': 16230, 'Li2(-6/5)': -19475, 'Li2(-3/8)': -52800, 'Li2(-2/9)': -29700}
+
+## python3 scripts/leg_hatY/check326700.py 13 31; ... 660 1100   (held-out primes)
+5 / 5 primes in 13 31
+64 / 64 primes in 660 1100
+
+## pieces of hat Y (obs:legYhatfifth(3)): python3 scripts/leg_hatY/fit.py IDX PIECE NPR 2,3 -2,4,3 chi,l2,l3
+## pieces: B = B*omega_k*N_k; C1 = (A+Bk)omega'_k N_k, k<=h; C2 = same, k>h; N1, N2 = (A+Bk)omega_k N'_k with j<=m, j>m
+## no line REL = no relation involving the piece among the short lattice vectors
+Leg32 1/576 piece B:
+41 basis 70 primes
+Leg32 1/576 piece C1:
+41 basis 70 primes
+Leg32 1/576 piece C2:
+41 basis 70 primes
+Leg32 1/576 piece N1:
+41 basis 70 primes
+Leg32 1/576 piece C1+N1:
+41 basis 70 primes
+Leg32 1/576 piece B+C2:
+41 basis 70 primes
+Leg32 1/576 piece B+C1:
+41 basis 70 primes
+Leg32 1/576 piece B+C1+N1:
+41 basis 70 primes
+Leg32 1/576 piece C2+N1:
+41 basis 70 primes
+Leg54 1/8748 piece B:
+41 basis 60 primes
+Leg54 1/8748 piece C1:
+41 basis 60 primes
+Leg54 1/8748 piece C2:
+41 basis 60 primes
+Leg54 1/8748 piece N1:
+41 basis 60 primes
+Leg54 1/8748 piece N2:
+41 basis 60 primes
+Leg54 1/8748 piece C1+N1:
+41 basis 60 primes
+Leg54 1/8748 piece B+C2:
+41 basis 60 primes
+Leg32 1/576 full hat Y:
+11 basis 30 primes
+REL {'piece': -16, 'q2q2': 5, 'q2q3': -6, 'Li2(-2)': -5, 'Li2(3)': 3, 'chiL': 24}
+Leg54 1/8748 piece N1+N2:
+41 basis 60 primes
+Leg54 1/8748 full hat Y (control, same basis):
+41 basis 60 primes
+REL {'piece': 5, 'q2q2': 6, 'q2q3': 6, 'q3q3': 6, 'Li2(-2)': -8, 'Li2(4)': -1, 'chiL': -96, 'chi*L': -97}
+Leg32 1/576 full hat Y (control, same basis as pieces):
+41 basis 70 primes
+REL {'piece': 16, 'q2q2': -5, 'q2q3': 6, 'Li2(-2)': 5, 'Li2(3)': -3, 'chiL': -12, 'chi*L': -12}

@@ -1,0 +1,5 @@
+    1/144: u_m = 2+(1)sqrt3; ordinary pairs checked mod p^2 (5<=p<1500): 119; v_p(b_p(u_m)) = 1 at 118 of them, product 10^318.7; v_p >= 2 at [103]
+   1/2736: u_m = -151+(20)sqrt57; ordinary pairs checked mod p^2 (5<=p<1500): 122; v_p(b_p(u_m)) = 1 at 122 of them, product 10^325.9; v_p >= 2 at []
+  1/24336: u_m = 2+(1)sqrt3; ordinary pairs checked mod p^2 (5<=p<1500): 121; v_p(b_p(u_m)) = 1 at 121 of them, product 10^326.6; v_p >= 2 at []
+   -1/288: u_m = -1+(-1)sqrt2; ordinary pairs checked mod p^2 (5<=p<1500): 114; v_p(b_p(u_m)) = 1 at 112 of them, product 10^301.7; v_p >= 2 at [13, 31]
+ -1/39168: u_m = -4+(1)sqrt17; ordinary pairs checked mod p^2 (5<=p<1500): 122; v_p(b_p(u_m)) = 1 at 122 of them, product 10^331.4; v_p >= 2 at []

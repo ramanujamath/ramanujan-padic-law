@@ -1,0 +1,39 @@
+      1/81: tau'_z form [3,-3,2], D' = -15, Heegner of level 6: False, k = Q(sqrt1), F_E = Q(sqrt10), Q(sqrt P(z)) = Q(sqrt5), cycle (sqrt(2P(z)) in E)
+     1/144: tau'_z form [6,-6,5], D' = -84, Heegner of level 6: True, k = Q(sqrt3), F_E = Q(sqrt14), Q(sqrt P(z)) = Q(sqrt21), genus-twisted (sqrt(2P(z)) not in E)
+      D' = Delta d_1 = (-4)(21); Cl(O_D') = [2, 2]; Delta mod 24 = 20 (square: False), d_1 mod 24 = 21 (square: False)
+      chi_Delta(p_2) = -1, chi_Delta(p_3) = -1  (eps(W_2), eps(W_3) = -1, -1)
+      4 Heegner points of discriminant -84 on X_0(6) (expected h(D') x 1 = 4):
+        [6,6,5]  x = 0.00694444444444, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.082960549581, chi(Q)chi(Q_z)V(tau_z) = -0.082960549581
+        [42,42,11]  x = 0.00694444444444, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.082960549581, chi(Q)chi(Q_z)V(tau_z) = +0.082960549581
+        [66,-42,7]  x = 0.00694444444444, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.082960549581, chi(Q)chi(Q_z)V(tau_z) = +0.082960549581
+        [30,-6,1]  x = 0.00694444444444, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.082960549581, chi(Q)chi(Q_z)V(tau_z) = -0.082960549581
+     1/432: tau'_z form [6,-6,7], D' = -132, Heegner of level 6: True, k = Q(sqrt1), F_E = Q(sqrt22), Q(sqrt P(z)) = Q(sqrt11), cycle (sqrt(2P(z)) in E)
+    1/2736: tau'_z form [6,-6,11], D' = -228, Heegner of level 6: True, k = Q(sqrt57), F_E = Q(sqrt38), Q(sqrt P(z)) = Q(sqrt3), genus-twisted (sqrt(2P(z)) not in E)
+      D' = Delta d_1 = (-19)(12); Cl(O_D') = [2, 2]; Delta mod 24 = 5 (square: False), d_1 mod 24 = 12 (square: True)
+      chi_Delta(p_2) = -1, chi_Delta(p_3) = -1  (eps(W_2), eps(W_3) = -1, -1)
+      4 Heegner points of discriminant -228 on X_0(6) (expected h(D') x 1 = 4):
+        [6,6,11]  x = 0.000365497076023, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.060935841215, chi(Q)chi(Q_z)V(tau_z) = -0.060935841215
+        [114,114,29]  x = 0.000365497076023, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.060935841215, chi(Q)chi(Q_z)V(tau_z) = +0.060935841215
+        [174,-114,19]  x = 0.000365497076023, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.060935841215, chi(Q)chi(Q_z)V(tau_z) = +0.060935841215
+        [66,-6,1]  x = 0.000365497076023, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.060935841215, chi(Q)chi(Q_z)V(tau_z) = -0.060935841215
+   1/24336: tau'_z form [6,-6,17], D' = -372, Heegner of level 6: True, k = Q(sqrt3), F_E = Q(sqrt62), Q(sqrt P(z)) = Q(sqrt93), genus-twisted (sqrt(2P(z)) not in E)
+      D' = Delta d_1 = (-4)(93); Cl(O_D') = [2, 2]; Delta mod 24 = 20 (square: False), d_1 mod 24 = 21 (square: False)
+      chi_Delta(p_2) = -1, chi_Delta(p_3) = -1  (eps(W_2), eps(W_3) = -1, -1)
+      4 Heegner points of discriminant -372 on X_0(6) (expected h(D') x 1 = 4):
+        [6,6,17]  x = 4.10913872452e-05, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.048263256868, chi(Q)chi(Q_z)V(tau_z) = -0.048263256868
+        [186,186,47]  x = 4.10913872452e-05, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.048263256868, chi(Q)chi(Q_z)V(tau_z) = +0.048263256868
+        [282,-186,31]  x = 4.10913872452e-05, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.048263256868, chi(Q)chi(Q_z)V(tau_z) = +0.048263256868
+        [102,-6,1]  x = 4.10913872452e-05, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.048263256868, chi(Q)chi(Q_z)V(tau_z) = -0.048263256868
+ 1/1123632: tau'_z form [6,-6,31], D' = -708, Heegner of level 6: True, k = Q(sqrt1), F_E = Q(sqrt118), Q(sqrt P(z)) = Q(sqrt59), cycle (sqrt(2P(z)) in E)
+     -1/64: tau'_z form [2,-4,3], D' = -8, Heegner of level 6: False, k = Q(sqrt1), F_E = Q(sqrt3), Q(sqrt P(z)) = Q(sqrt6), cycle (sqrt(2P(z)) in E)
+    -1/288: tau'_z form [6,-12,11], D' = -120, Heegner of level 6: True, k = Q(sqrt2), F_E = Q(sqrt5), Q(sqrt P(z)) = Q(sqrt5), genus-twisted (sqrt(2P(z)) not in E)
+      D' = Delta d_1 = (-24)(5); Cl(O_D') = [2, 2]; Delta mod 24 = 0 (square: True), d_1 mod 24 = 5 (square: False)
+      chi_Delta(p_2) = -1, chi_Delta(p_3) = -1  (eps(W_2), eps(W_3) = -1, -1)
+      4 Heegner points of discriminant -120 on X_0(6) (expected h(D') x 1 = 4):
+        [30,0,1]  x = -0.00347222222222, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.092904933483, chi(Q)chi(Q_z)V(tau_z) = -0.092904933483
+        [6,0,5]  x = -0.00347222222222, s/sqrt(P(z)) = +1.000000, chi_Delta = +1, V(tau_Q) = -0.092904933483, chi(Q)chi(Q_z)V(tau_z) = -0.092904933483
+        [78,-72,17]  x = -0.00347222222222, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.092904933483, chi(Q)chi(Q_z)V(tau_z) = +0.092904933483
+        [102,-72,13]  x = -0.00347222222222, s/sqrt(P(z)) = -1.000000, chi_Delta = -1, V(tau_Q) = +0.092904933483, chi(Q)chi(Q_z)V(tau_z) = +0.092904933483
+    -1/864: tau'_z form [6,-12,13], D' = -168, Heegner of level 6: True, k = Q(sqrt1), F_E = Q(sqrt7), Q(sqrt P(z)) = Q(sqrt14), cycle (sqrt(2P(z)) in E)
+  -1/10368: tau'_z form [6,-12,19], D' = -312, Heegner of level 6: True, k = Q(sqrt1), F_E = Q(sqrt13), Q(sqrt P(z)) = Q(sqrt26), cycle (sqrt(2P(z)) in E)
+  -1/39168: tau'_z form [6,-12,23], D' = -408, Heegner of level 6: True, k = Q(sqrt17), F_E = Q(sqrt17), Q(sqrt P(z)) = Q(sqrt2), cycle (sqrt(2P(z)) in E)

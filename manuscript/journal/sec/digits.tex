@@ -5365,9 +5365,107 @@ At all primes $13\le p<300$ prime to the data, split or inert, congruence (2) of
 \frac1{8748}: & Q_z=\frac65\Li_{2,p}(-2)-\frac{12}5q_2^2-\frac65q_2q_3-\frac65q_3^2,
 \end{array}
 \]
-with $q_\ell=q_p(\ell)$. The laws were found by lattice reduction on $30$ to $35$ primes, with the coefficient of $\chi L$ left free, and hold at all other primes; the representations are not unique, because the $\Li_{2,p}$ of $S$-units satisfy functional equations. The fitted coefficient of $\chi L$ is in each case exactly $\frac14(\frac{4c_z}b+B)$ ($\frac32$, $\frac73$, $\frac{185}8$, $\frac{193}5$), as Theorem~\ref{thm:legconjB} predicts if Conjecture~\ref{conj:B} holds with $c=c_z$; so (2) has no first-order term and no $L$-value beyond that one, as for L8 (Theorem~\ref{thm:L8conjB}). For $\frac1{8748}$ the law is that of Observation~\ref{obs:leg8748comp} rewritten with $\hat Y=Y+2T_1$, the linear terms cancelling. For $\frac1{326700}$ ($S=\{2,3,5,7,11\}$) we have not fitted $Q_z$; the $p^4$ formula of Theorem~\ref{thm:legconjB}, with $\hat Y$ computed from its definition and $S_p$ computed directly, holds there too. Checked in \repofile{scripts/leg\_d2/leg\_conjB\_yhat.py} (\repofile{data/anomalous/outside/leg\_conjB\_yhat.txt}), which also checks the $p^4$ formula for all five series at every prime $13\le p<300$ prime to the data, split and inert.
+with $q_\ell=q_p(\ell)$. The laws were found by lattice reduction on $30$ to $35$ primes, with the coefficient of $\chi L$ left free, and hold at all other primes; the representations are not unique, because the $\Li_{2,p}$ of $S$-units satisfy functional equations. The fitted coefficient of $\chi L$ is in each case exactly $\frac14(\frac{4c_z}b+B)$ ($\frac32$, $\frac73$, $\frac{185}8$, $\frac{193}5$), as Theorem~\ref{thm:legconjB} predicts if Conjecture~\ref{conj:B} holds with $c=c_z$; so (2) has no first-order term and no $L$-value beyond that one, as for L8 (Theorem~\ref{thm:L8conjB}). For $\frac1{8748}$ the law is that of Observation~\ref{obs:leg8748comp} rewritten with $\hat Y=Y+2T_1$, the linear terms cancelling. For $\frac1{326700}$ ($S=\{2,3,5,7,11\}$) $Q_z$ is fitted in Observation~\ref{obs:legYhatfifth}(1) below; the $p^4$ formula of Theorem~\ref{thm:legconjB}, with $\hat Y$ computed from its definition and $S_p$ computed directly, holds there too. Checked in \repofile{scripts/leg\_d2/leg\_conjB\_yhat.py} (\repofile{data/anomalous/outside/leg\_conjB\_yhat.txt}), which also checks the $p^4$ formula for all five series at every prime $13\le p<300$ prime to the data, split and inert.
 \end{observation}
 So, for the five Legendre-type series with rational $W$, Conjecture~\ref{conj:B} at split ordinary primes is equivalent to the single congruence (2) modulo $p$ for the finite sum $\hat Y$, exactly as for the five rational L8 series. Congruence (2) is a second-order statement at the CM point of the kind described in Remark~\ref{rem:L8Ytarget}; the Pfaff form of Lemma~\ref{lem:legpfaffs} writes $\hat Y$ as an explicit double sum of hypergeometric terms against the partial sums $\mathcal G_k$ and their $w$-derivatives, but we have not found an evaluation of it at the CM point. So for these five series the second digit of the companion sum $T_1$ is proved at split primes; what Conjecture~\ref{conj:B} still needs, through Corollary~\ref{cor:conjBd2}, is the law for $Y$ (Observation~\ref{obs:leg8748comp} for $\frac1{8748}$).
+
+\medskip
+\noindent\emph{$\hat Y$ modulo $p$ as an explicit finite sum.} The Pfaff form of Lemma~\ref{lem:legpfaffs} extends to the deformed companion of Lemma~\ref{lem:d2exact}, with the factor $1-2w$ already removed. This writes $\hat Y\bmod p$ as an explicit sum over $\F_p$ of binomial products against harmonic numbers, with no recurrence left, and turns congruence~(2) of Theorem~\ref{thm:legconjB} into one identity in $\F_p$ for each series.
+
+\begin{lemma}[the deformed companion in Pfaff form]\label{lem:legpfaffw}
+Let $(a,r)$, $\mu_k$ and $\nu_k$ be as in Lemma~\ref{lem:legpfaffs}, $\lambda=4r$, and let $\varrho_k(w)$ and $\hat\sigma_k(w)=\frac{1+2w}{(1+w)^3}\varrho_k(w)$ be as in Lemma~\ref{lem:d2exact} for Leg32, resp.\ Leg54. Define $\phi_k(w)$ by $\phi_0=0$ and $(k+w)^2\phi_k=(k-1+a+w)^2\phi_{k-1}+\mu_{k-1}$ for $k\ge1$, that is,
+\[
+\phi_k(w)=\sum_{i=1}^k\frac{\mu_{i-1}}{(i+w)^2}\prod_{l=i}^{k-1}\Bigl(\frac{a+l+w}{1+l+w}\Bigr)^2 .
+\]
+Then, as rational functions of $w$, for every $k\ge0$
+\[
+\hat\sigma_k(w)=\frac{\lambda^k}{2r}\,\frac{(\frac12+w)_k}{(1+w)_k}\sum_{j=1}^k\nu_{k-j}\,\phi_j(w).
+\]
+At $w=0$, $\phi_j(0)=\mu_j^2\mathcal G_j$, and this is Lemma~\ref{lem:legpfaffs}.
+\end{lemma}
+\begin{proof}
+Write $(a_C,b,c)$ for the C-family, $(32,12,256)$ or $(54,21,729)$; in both cases $a_C=2r$, $b=r(1-a+a^2)$ and $c=r^2$. Put $\beta_k(w)=\prod_{i=2}^k\frac{2(2i-1+2w)}{i+w}$ and $\tau_k=\varrho_k/\beta_k$. Dividing the recurrence $n^3y_n=P_C(n)y_{n-1}-Q_C(n)y_{n-2}$ at $n=k+w$ by $\beta_k$, as in Lemma~\ref{lem:d2exact}(2), gives $(k+w)^2\tau_k=\bigl(a_C(k+w)^2-a_C(k+w)+b\bigr)\tau_{k-1}-c(k-1+w)^2\tau_{k-2}$ for $k\ge2$, with $\tau_0=0$ and $\tau_1=1$. Let $\mathcal L=\theta^2-x(a_C\theta^2+a_C\theta+b)+cx^2(\theta+1)^2$. The coefficient of $x^{k+w}$ in $\mathcal L\bigl[x^w\sum_k\tau_kx^k\bigr]$ is the left side minus the right side of this recurrence; it vanishes for $k\ge2$ and is $(1+w)^2\tau_1$ for $k=1$. So $\Xi=x^w\sum_k\tau_kx^k$ satisfies $\mathcal L\Xi=(1+w)^2x^{1+w}$. In the variable $y=rx$ we have $\mathcal L=\theta^2-y(2\theta^2+2\theta+1-a+a^2)+y^2(\theta+1)^2$, and a direct computation gives the identity of differential operators
+\[
+\mathcal L\circ(1-y)^{a-1}=(1-y)^{a}\,D_{a,a},\qquad D_{a,a}=\theta^2-y(\theta+a)^2
+\]
+(symbolically in $a$, \repofile{scripts/leg\_hatY/yhat\_explicit.py}). Hence $\tilde\Psi=(1-y)^{1-a}\,\Xi$, an element of $r^{-w}y^{1+w}\,\Q(w)[[y]]$ (as $x^w=r^{-w}y^w$), satisfies
+\[
+D_{a,a}\tilde\Psi=(1+w)^2r^{-1-w}\,y^{1+w}(1-y)^{-a}=(1+w)^2r^{-1-w}\sum_{k\ge1}\mu_{k-1}\,y^{k+w}.
+\]
+Since $D_{a,a}y^{k+w}=(k+w)^2y^{k+w}-(k+w+a)^2y^{k+1+w}$, the recurrence defining $\phi_k$ says that $(1+w)^2r^{-1-w}y^w\sum_k\phi_ky^k$ satisfies the same equation. The operator $D_{a,a}$ is injective on $r^{-w}y^{1+w}\Q(w)[[y]]$, because its leading coefficient $(k+w)^2$ does not vanish, so the two series are equal. Expanding $\Xi=(1-y)^{a-1}\tilde\Psi$ with $(1-y)^{a-1}=\sum_n\nu_ny^n$ and $y^{k+w}=r^{k+w}x^{k+w}$ gives $\tau_k=(1+w)^2r^{k-1}\sum_j\nu_{k-j}\phi_j$. Finally $\frac{1+2w}{1+w}\beta_k=\frac12\prod_{i=1}^k\frac{2(2i-1+2w)}{i+w}=\frac12\,4^k\frac{(\frac12+w)_k}{(1+w)_k}$, so $\hat\sigma_k=\frac{1+2w}{(1+w)^3}\beta_k\tau_k$ is as claimed. At $w=0$, $\mu_j^2\mathcal G_j$ satisfies the recurrence of $\phi_j(0)$ (proof of Lemma~\ref{lem:legpfaffs}), and $\hat\sigma_k(0)=\varrho_k(0)=s_k$.
+\end{proof}
+
+\begin{proposition}[$T_1$ and $\hat Y$ modulo $p$ as finite sums over $\F_p$]\label{prop:legYhatmodp}
+Let $(A+Bn,z)$ be a series of Leg32 or Leg54, $p\ge5$ a prime not dividing $\mathrm{num}(z)\,\mathrm{den}(z)$, and $T_1$, $\hat Y$ as in Lemma~\ref{lem:d2exact}. Let $m$ and $m'$ be as in the proof of Theorem~\ref{thm:legNN} ($m\equiv-a\pmod p$, $0\le m<p$, $m'=p-1-m$), $h=\frac{p-1}2$, $t=\lambda z$, and $H_n$ the harmonic numbers. Define the following elements of $\F_p$, for $1\le k<p$, $1\le j<p$ and $0\le n<p$:
+\begin{align*}
+&\omega_k=(-1)^k\tbinom hk,\quad\omega'_k=\omega_k\,(H_{h-k}-H_h-H_k)\quad(k\le h);\qquad\omega_k=0,\quad\omega'_k=\frac{(-1)^hh!\,(k-1-h)!}{k!}\quad(k>h);\\
+&\bar\nu_n=(-1)^n\tbinom{m'}n\quad(n\le m'),\qquad\bar\nu_n=0\quad(n>m');\\
+&\phi_j=\tbinom mj^2\mathcal K_j,\quad\phi'_j=2(H_{m-j}-H_j)\,\phi_j+2\tbinom mj^2\mathcal K'_j\quad(j\le m);\\
+&\phi_j=(-1)^m\Bigl(\frac{m!\,(j-1-m)!}{j!}\Bigr)^2,\quad\phi'_j=2(H_{j-1-m}-H_j+H_m)\,\phi_j\quad(j>m),
+\end{align*}
+where
+\[
+\mathcal K_j=\sum_{i=1}^j\frac{(-1)^{i-1}}{i\,(m+1-i)\binom mi},\qquad\mathcal K'_j=\sum_{i=1}^j\frac{(-1)^{i-1}\,(H_{i-1}-H_{m-i})}{i\,(m+1-i)\binom mi},
+\]
+and $\mathcal N_k=\sum_{j=1}^k\bar\nu_{k-j}\phi_j$, $\mathcal N'_k=\sum_{j=1}^k\bar\nu_{k-j}\phi'_j$. Then
+\begin{align*}
+T_1&\equiv\frac1{2r}\sum_{k=1}^h(A+Bk)\,t^k\,\omega_k\,\mathcal N_k\pmod p,\\
+\hat Y&\equiv\frac1{2r}\sum_{k=1}^{p-1}t^k\Bigl(\bigl(B\omega_k+(A+Bk)\,\omega'_k\bigr)\mathcal N_k+(A+Bk)\,\omega_k\,\mathcal N'_k\Bigr)\pmod p .
+\end{align*}
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:d2exact}(1) and Lemma~\ref{lem:legpfaffw}, $T_1=g(0)$ and $\hat Y=g'(0)$ for
+\[
+g(w)=\frac1{2r}\sum_{k<p}\bigl(A+B(k+w)\bigr)\,t^k\,\varpi_k(w)\sum_{j=1}^k\nu_{k-j}\,\phi_j(w),\qquad\varpi_k(w)=\frac{(\frac12+w)_k}{(1+w)_k}.
+\]
+For $k<p$ every factor lies in $\Z_{(p)}[[w]]$: the denominators are products of $1+l+w$ with $0\le l<k$ and of $i+w$ with $1\le i\le k$, and $t$, $\mu_n$, $\nu_n$ are $p$-integral. So it suffices to know each factor modulo $(p,w^2)$, that is, its value and its first derivative at $w=0$ modulo $p$. We use $a\equiv-m$, $1-a\equiv-m'$ and $\frac12\equiv-h\pmod p$, and $a+m=pe$, $1-a+m'=pe'$ with $p$-adic units $e,e'$.
+
+(i) $\nu_n=\frac{(1-a)_n}{n!}\equiv(-1)^n\binom{m'}n$ for $n\le m'$, and for $m'<n<p$ the factor $1-a+m'=pe'$ gives $\nu_n\equiv0$; so $\nu_n\equiv\bar\nu_n$.
+
+(ii) For $k\le h$ all factors of $\varpi_k$ are units, $\varpi_k(0)\equiv\prod_{l<k}\frac{l-h}{l+1}=\omega_k$, and $\varpi'_k(0)/\varpi_k(0)=\sum_{l<k}\bigl(\frac1{l+\frac12}-\frac1{l+1}\bigr)\equiv-(H_h-H_{h-k})-H_k$. For $h<k<p$ the numerator of $\varpi_k$ contains $\frac12+h+w=\frac p2+w$, so $\varpi_k(w)\equiv w\prod_{l<k,\,l\ne h}(l-h)/k!\pmod{(p,w^2)}$, and $\prod_{l<k,\,l\ne h}(l-h)=(-1)^hh!\,(k-1-h)!$. So $\varpi_k(0)\equiv\omega_k$ and $\varpi'_k(0)\equiv\omega'_k$ for every $k<p$.
+
+(iii) Let $j\le m$. Then $a+l\equiv l-m\not\equiv0$ for the indices $l\le j-1$ that occur, $\mu_{i-1}\equiv(-1)^{i-1}\binom m{i-1}$, and $\prod_{l=i}^{j-1}\frac{l-m}{l+1}=(-1)^{j-i}\binom mj/\binom mi$; with $\binom m{i-1}=\frac i{m+1-i}\binom mi$ the $i$-th term of $\phi_j(0)$ is $\equiv(-1)^{i-1}\binom mj^2/\bigl(i(m+1-i)\binom mi\bigr)$, so $\phi_j(0)\equiv\phi_j$. The logarithmic derivative of the $i$-th term at $0$ is $-\frac2i+2\sum_{l=i}^{j-1}\bigl(\frac1{l-m}-\frac1{l+1}\bigr)\equiv2\bigl(H_{i-1}-H_{m-i}+H_{m-j}-H_j\bigr)$, which gives $\phi'_j(0)\equiv\phi'_j$.
+
+(iv) Let $m<j<p$. In the terms $i\le m$ the product contains $\bigl(\frac{a+m+w}{1+m+w}\bigr)^2=\frac{(pe+w)^2}{(1+m+w)^2}\equiv0\pmod{(p,w^2)}$; in the terms $i\ge m+2$ the constant $\mu_{i-1}$ contains $a+m=pe$. So
+\[
+\phi_j(w)\equiv\frac{\mu_m}{(m+1+w)^2}\prod_{l=m+1}^{j-1}\Bigl(\frac{l-m+w}{l+1+w}\Bigr)^2\pmod{(p,w^2)},
+\]
+whose value is $(-1)^m\bigl(m!\,(j-1-m)!/j!\bigr)^2=\phi_j$ (as $\mu_m\equiv(-1)^m$) and whose logarithmic derivative is $-\frac2{m+1}+2\sum_{l=m+1}^{j-1}\bigl(\frac1{l-m}-\frac1{l+1}\bigr)=2(H_{j-1-m}-H_j+H_m)$.
+
+Inserting (i)--(iv) in $g(0)$ and $g'(0)$ gives the two congruences; the terms $k>h$ drop out of $T_1$ and of every part of $\hat Y$ except the one with $\omega'_k$, because $\omega_k=0$ there.
+\end{proof}
+
+So $\hat Y\bmod p$ is a sum over $k$ of $t^k$ times binomial coefficients in $h$, against the truncated convolution $\mathcal N_k$, $\mathcal N'_k$ of $\binom{m'}n$ with inverse-binomial partial sums of weight two; the terms $h<k<p$, where $\omega'_k=(-1)^{s+1}/\bigl(s\binom hs\bigr)$ for $k=p-s$, come from the zero $\frac12+h+w=\frac p2+w$ of the numerator of $\varpi_k$, and the terms $j>m$ from the pole at $i=m$ of $\mathcal G_i$, as in the proof of Theorem~\ref{thm:legNN}.
+
+\begin{corollary}[congruence (2) of Theorem~\ref{thm:legconjB} as an identity in $\F_p$]\label{cor:legYhatexplicit}
+Under the hypotheses of Theorem~\ref{thm:legconjB}, and with the notation of Proposition~\ref{prop:legYhatmodp}, Conjecture~\ref{conj:B} in the form~(1) of Theorem~\ref{thm:legconjB} holds at $p$ if and only if
+\[
+\textup{(H$_z$)}\qquad\frac1{2r}\sum_{k=1}^{p-1}t^k\Bigl(\bigl(B\omega_k+(A+Bk)\,\omega'_k\bigr)\mathcal N_k+(A+Bk)\,\omega_k\,\mathcal N'_k\Bigr)\equiv Q_z+\frac14\Bigl(\frac{4c_z}b+B\Bigr)\chi L\pmod p .
+\]
+At the same primes the identity $\frac1{2r}\sum_{k\le h}(A+Bk)\,t^k\omega_k\mathcal N_k\equiv X_p/(4cz)\pmod p$ holds; it is the reduction modulo $p$ of Theorem~\ref{thm:legT1five}.
+\end{corollary}
+\begin{proof}
+The equivalence is Theorem~\ref{thm:legconjB} with Proposition~\ref{prop:legYhatmodp}. For the second statement, $X^\lambda_p\equiv X_p\pmod p$, so Theorem~\ref{thm:legT1five} gives $T_1\equiv X_p/(4cz)$, and Proposition~\ref{prop:legYhatmodp} gives $T_1\bmod p$.
+\end{proof}
+
+\begin{observation}[the law for the fifth series, and the pieces of $\hat Y$]\label{obs:legYhatfifth}
+(1) For Leg54 at $\frac1{326700}$ congruence~(2) of Theorem~\ref{thm:legconjB} holds, at every prime $13\le p<1500$ prime to the data, split or inert, with $\frac14(\frac{4c_z}b+B)=\frac{31697}7$ and
+\begin{multline*}
+63\,Q_z=-163680q_2^2+108570q_2q_3+20900q_2q_5+60500q_2q_{11}-18810q_3^2-39600q_3q_5-4400q_5^2\\
++24200q_5q_{11}-24200q_{11}^2-12100\Li_{2,p}(-\tfrac12)+24200\Li_{2,p}(-2)+6702\Li_{2,p}(-\tfrac23)-10052\Li_{2,p}(-\tfrac32)\\
++29040\Li_{2,p}(-\tfrac14)+16230\Li_{2,p}(-\tfrac56)-19475\Li_{2,p}(-\tfrac65)-52800\Li_{2,p}(-\tfrac38)-29700\Li_{2,p}(-\tfrac29).
+\end{multline*}
+It was found by lattice reduction on the $110$ primes $31<p<660$ prime to the data, with $\hat Y$ from Proposition~\ref{prop:legYhatmodp} and the basis $\chi L$, $q_\ell q_{\ell'}$ ($\ell,\ell'\in S=\{2,3,5,7,11\}$), $\Li_{2,p}(t)$ for $14$ values of $t$ with $t$ and $1-t$ $S$-units, chosen so that their symbols $t\wedge(1-t)$ span, $q_\ell$ and $1$; the coefficient of $\chi L$ was left free and came out as $\frac{31697}7$, the value Theorem~\ref{thm:legconjB} predicts if Conjecture~\ref{conj:B} holds with $c=c_z$. No linear term and no constant occur, and the prime $7$, which divides $1-\lambda z$ but neither $z$ nor $W_z$, does not occur, as in feature (ii) of Observation~\ref{obs:L8Yfive}. The representation is not unique, and we have not found a shorter one. So all five series have a law of the shape of Theorem~\ref{thm:legconjB}(2), and for all five Conjecture~\ref{conj:B} with $c=c_z$ is equivalent at the primes of Theorem~\ref{thm:legconjB} to the identity (H$_z$) with an explicit $Q_z$.
+
+(2) \emph{Checks.} Lemma~\ref{lem:legpfaffw} exactly for $k\le25$ at $w=\frac17,-\frac29,\frac35,\frac5{11}$ for both families; the operator identity in its proof symbolically in $a$; Proposition~\ref{prop:legYhatmodp} against $T_1$ and $\hat Y$ computed from their definitions (the companion and the deformed recurrence of Lemma~\ref{lem:d2exact}) for all five series at every prime $5\le p<300$ prime to $\mathrm{num}(z)\mathrm{den}(z)$; and the four laws of Observation~\ref{obs:legYhat} and the law of (1), with $\hat Y$ from Proposition~\ref{prop:legYhatmodp}, at every prime $13\le p<1500$ prime to the data ($232$ to $234$ primes per series). (\repofile{scripts/leg\_hatY/yhat\_explicit.py}, \repofile{scripts/leg\_hatY/yhat\_laws.py}, \repofile{scripts/leg\_hatY/fit\_yhat.py}, \repofile{data/anomalous/outside/leg\_hatY.txt}.)
+
+(3) \emph{The pieces.} Split the sum of Proposition~\ref{prop:legYhatmodp} for $\hat Y$ into the four sums with only $B\omega_k\mathcal N_k$, only $(A+Bk)\omega'_k\mathcal N_k$ with $k\le h$, only the terms $k>h$, and only $(A+Bk)\omega_k\mathcal N'_k$. For Leg32 at $\frac1{576}$ and Leg54 at $\frac1{8748}$ none of the four, and none of the sums of two or three of them that we tried, is a rational combination of small height of $q_\ell q_{\ell'}$ ($\ell,\ell'\in\{2,3\}$), $\Li_{2,p}(-2)$, $\Li_{2,p}(4)$, $\Li_{2,p}(3)$, $\chi L$, $q_2$, $q_3$ and $1$, untwisted or twisted by $\chi$, $\bigl(\frac2p\bigr)$ and $\bigl(\frac3p\bigr)$ (lattice reduction on $60$ to $70$ primes; for $\frac1{8748}$ also the two parts $j\le m$ and $j>m$ of the last sum), while with the same basis and the same primes the full sum is found at once (\repofile{scripts/leg\_hatY/fit.py}). So, as for L8 (Remark~\ref{rem:Yresidue}(3)), the law is carried by the whole sum and not by any of the pieces into which the deformation splits it.
+\end{observation}
+
+\begin{remark}[what is left for $\hat Y$]\label{rem:legYhatleft}
+(1) \emph{Proved.} Lemma~\ref{lem:legpfaffw} and Proposition~\ref{prop:legYhatmodp} hold at every prime $p\ge5$ prime to $\mathrm{num}(z)\mathrm{den}(z)$ and need no hypothesis. With Theorem~\ref{thm:legconjB} (and the inputs listed there) they reduce Conjecture~\ref{conj:B} for the five Legendre-type series with rational $W$, at split ordinary primes, to the identity (H$_z$) in $\F_p$, one for each series, with the $Q_z$ of Observation~\ref{obs:legYhat} and Observation~\ref{obs:legYhatfifth}(1). No congruence for $\hat Y$ itself is proved here: we have not proved (H$_z$) for any of the five series.
+(2) \emph{What remains.} Exactly the hypothesis (H$_z$). Its left side is the derivative at $w=0$ of the deformed truncated sum of Lemma~\ref{lem:legpfaffw}, so (H$_z$) is the second-order term of the identity whose first-order term, $\frac1{2r}\sum_{k\le h}(A+Bk)t^k\omega_k\mathcal N_k\equiv X_p/(4cz)$, is Corollary~\ref{cor:legYhatexplicit}. That first-order identity is proved only through the Coleman chain behind Theorem~\ref{thm:legT1five} (and, for $\frac1{576}$, through the WZ pair of Theorem~\ref{thm:leg576} on the good side); we know no proof of it inside the Pfaff form. A proof of (H$_z$) along the same lines would need either the second-order Coleman integral of Remark~\ref{rem:L8Ytarget}, or a WZ pair for the deformed sum whose derivative in $w$ produces the inverse-binomial sums $\mathcal K'_j$ and the harmonic weights $\omega'_k$, in the way the WZ certificate of Theorem~\ref{thm:leg576} cancels the inverse binomial $e_j$. By Observation~\ref{obs:legYhatfifth}(3) such an argument has to treat the four pieces together.
+\end{remark}
 
 
 So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone: by Corollary~\ref{cor:rholeg} it is equivalent to the mod $p$ evaluation of $4c\,\varepsilon_pz\bigl(\frac{1-\lambda z}p\bigr)\sum_{k\le(p-1)/2}(\alpha+\beta k)g_kw_0^k\sum_{j\le k}c_j$, a hypergeometric sum weighted by the partial sums of $\sum c_j$, which are inverse-binomial sums of Ap\'ery's $\zeta(2)$ type. For Leg54 at $\frac1{8748}$ ($4c/54=54$) the statement is

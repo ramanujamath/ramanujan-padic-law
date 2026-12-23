@@ -952,5 +952,145 @@ $\frac1{39204}$ & $6\tau^2+17=0$ & $-408$ & $4$ & $\Q(\sqrt{34})$
 \item[(ii)] For the other five, $E=\Q(\sqrt{-3},\sqrt{D_z})$ is biquadratic and \cite[Corollary~5.2]{BLY} applies, but $3$ ramifies in both $\Q(\sqrt{-3})$ and $\Q(\sqrt{D_z})$, so it is unramified in $F$, and the local factor at $3$ is not the one of Lemma~\ref{lem:P3loc23}; $2$ ramifies in all five fields $F$, and so do $7$, $5$, $19$, $31$, $17$ respectively, and at these places the factors are not the standard ones of that lemma either. All of these have to be counted, as at $2$ and $3$ above.
 \item[(iii)] $h(D_z)=4$, so the CM cycle through $(\tau_z,u_+)$ has more than one point, and $(\mathrm E_z)$ becomes a statement about the cycle, as Conjecture~\ref{conj:P3} itself is a statement about the four points of $Z_z$ for these series (Remark~\ref{rem:classfour}).
 \end{itemize}
-The identified relations of Observation~\ref{obs:P3support} at $(\frac1{54},7)$, $(\frac1{54},13)$, $(-\frac1{108},19)$, $(\frac1{324},31)$, $(-\frac1{2700},31)$ and $(-\frac1{24300},43)$ are the data a modified formula has to reproduce. We have not written that formula down.
+The identified relations of Observation~\ref{obs:P3support} at $(\frac1{54},7)$, $(\frac1{54},13)$, $(-\frac1{108},19)$, $(\frac1{324},31)$, $(-\frac1{2700},31)$ and $(-\frac1{24300},43)$ are the data a modified formula has to reproduce. We now write it down for all six series, and test it.
+
+\emph{Normalization.} For $n\ge1$ prime to $6\,\mathrm{den}(z)$ put
+\[
+A_z(n)=n\,\kappa\,V\bigl(T_n(\tau_z)\bigr),\qquad\kappa=\frac{2cBz}{\sqrt{P(z)}},
+\]
+with $V$ the signed regularized Green value of Observation~\ref{obs:arch} at the point $\tau_z$ of the table and $T_n(\tau)$ the full Hecke divisor (all $(a\tau+b)/d$ with $ad=n$, $0\le b<d$), so that $A_z(1)=\log W_z$. Since $V\circ W_2=-V$ and $W_3u_+=u_+$, $A_z(n)$ is a constant multiple of $n\bigl(G(T_n\tau_z,u_+)-G(T_nW_2\tau_z,u_+)\bigr)$, the left side of $(\mathrm E_z)$. For an admissible $p$ the two conductor-one points of $T_p(\tau_z)$ are both $W\tau_z$ with $\varepsilon_W=\varepsilon_p$ (Lemmas~\ref{lem:condp}(a) and~\ref{lem:ALfrob}; this holds for every class number), and $V\circ W=\varepsilon_WV$, so
+\[
+A_z(p)=p\log Y_{z,p}+2\varepsilon_p\,p\log W_z .
+\]
+At the six identified pairs $\varepsilon_p=1$, and this was confirmed numerically to $49$ digits. So a formula for $A_z(n)$ is what is wanted. The values $A_z(n)$ were computed at the real place to $60$ digits as in Observation~\ref{obs:P3arch} (\repofile{scripts/p3_threeD/arch.py}; data \texttt{arch\_*.jsonl} in \repofile{data/anomalous/p3_threeD/}).
+
+\emph{The small CM point $\frac1{54}$.} Here $\tau_z=i/\sqrt3$, with matrix $S_1=(\begin{smallmatrix}0&2\\-6&0\end{smallmatrix})$. Take $S_2$ for $u_+$ as in Proposition~\ref{prop:P3archEis}, and $S_2'=W_2S_2W_2^{-1}=(\begin{smallmatrix}-3&1\\-12&3\end{smallmatrix})$ for $W_2u_+$. For $u\in\{u_+,W_2u_+\}$ the map $Jx=-\frac16S_1xS_2$ (with $S_2'$ for $W_2u_+$) is an isometry of $(V,\det)$ with $J^2=1$. Its eigenspaces are a positive definite plane $V_P$ and a negative definite plane $U$, both rational, and $(\tau_z,u)$ is the small CM point $z_U$ of \cite[\S5.1]{BEYinv}. Let $P^*=\mathrm{pr}_P(L)$ be the projection of $L$ to $V_P$ and $N=L\cap U$; for $x_P\in P^*$ let $\nu(x_P)=\mathrm{pr}_U(x)+N$ for any $x\in L$ with $\mathrm{pr}_P(x)=x_P$. For $\lambda'=Q(x_P)<n$ and $\lambda=n-\lambda'$, let $W_p(X)$ be the representation polynomial of $\lambda$ by the coset $\nu(x_P)+N_p$, normalized by counting as in Lemma~\ref{lem:P3loc23} ($I_k=p^k\,\mathrm{vol}\{y\in\nu+N_p:Q(y)-\lambda\in p^k\Z_p\}$, $W_p=\sum_k(I_k-I_{k-1})X^k$, $I_{-1}=0$). Let $\mathrm{Diff}(\lambda)$ be the set of primes $\ell$ with $(\lambda/Q_0,-3)_\ell=-1$, $Q_0\in Q(U)$, i.e.\ where $\lambda$ is not represented by $U_\ell$, and put $\kappa_{x_P}(\lambda)=-W_\ell'(1)\prod_{p\ne\ell}W_p(1)\log\ell$ if $\mathrm{Diff}(\lambda)=\{\ell\}$, and $0$ otherwise. In our reading of \cite[Theorem~5.4]{BEYinv} for $j=1$, the Green function of $T_n$ at $z_U$ is a constant multiple of
+\[
+S_u(n)=\sum_{x_P\in P^*,\ Q(x_P)<n}\frac{\lambda-\lambda'}2\,\kappa_{x_P}(\lambda),
+\]
+the coefficient of $q^n$ in the Rankin--Cohen bracket $[\theta_P,\mathcal E'_N]_1$ (whose weight at $(\lambda',\lambda)$ is $\lambda-\lambda'$), plus the cusp-form term, a multiple of $a_n(6.4.a.a)$. Write $S_u=S_u^{\rm odd}+S_u^{(2)}$, where $S_u^{(2)}$ collects the terms with $\mathrm{Diff}(\lambda)=\{2\}$. We write $S_+$ and $S_-$ for $u=u_+$ and $u=W_2u_+$.
+
+\begin{lemma}[binary lattices at $3$]\label{lem:P3bin3}
+Let $M$ be a binary $\Z_3$-lattice whose quadratic form is $u(x^2+3y^2)$ with $u\in\Z_3^\times$, and for $\lambda\in\Q_3^\times$ let $I_k=3^k\,3^{-2k}\#\{y\in M/3^kM:Q(y)\equiv\lambda\bmod 3^k\}$ ($k\ge0$; $I_0=1$ if $\lambda\in\Z_3$ and $0$ otherwise) and $W_\lambda(X)=\sum_k(I_k-I_{k-1})X^k$. Then $W_\lambda=0$ if $a=\mathrm{ord}_3\lambda<0$, and
+\[
+W_\lambda(X)=1+\varepsilon X^{a+1},\qquad\varepsilon=(\lambda/u,-3)_3,
+\]
+if $a\ge0$. A binary $\Z_3$-lattice whose discriminant lies in $-3(\Z_3^\times)^2$ has this form for some $u$, and $u$ may be replaced by any nonzero value of the form.
+\end{lemma}
+
+\begin{proof}
+For $a=0$: modulo $3$ the solutions of $u(x^2+3y^2)\equiv\lambda$ are $x\equiv\pm1$ with $y$ arbitrary if $\lambda/u\equiv1$, and there are none if $\lambda/u\equiv-1$; the gradient $2ux$ is a unit, so by Hensel's lemma $I_k=I_1=1+\varepsilon$ for $k\ge1$, with $\varepsilon=(\frac{\lambda/u}3)=(\lambda/u,-3)_3$. For $a=1$, $\lambda=3w$: modulo $3$ the solutions are $x\equiv0$, so $I_1=1$; modulo $9$ they are $x\equiv0\bmod3$ and $uy^2\equiv w\bmod3$, so $I_2=1+\varepsilon$ with $\varepsilon=(\frac{w/u}3)=(\lambda/u,-3)_3$ (as $(3,-3)_3=1$); the gradient $6uy$ has valuation $1$, so $I_k=I_2$ for $k\ge3$. For $a\ge2$, $\lambda=9\lambda'$: every solution modulo $3^k$, $k\ge2$, has $3\mid x$ and then $3\mid y$, which gives $I_0=I_1=1$ and $I_k(\lambda)=I_{k-2}(\lambda')$ for $k\ge2$, i.e.\ $W_\lambda(X)=1+X^2(W_{\lambda'}(X)-1)$, and $(\lambda/u,-3)_3=(\lambda'/u,-3)_3$. Induction on $a$ gives the formula. For $a<0$, $Q(M)\subset\Z_3$ gives $I_k=0$. Finally, a binary $\Z_3$-lattice whose discriminant has valuation $1$ represents a unit $u$, so it is $\langle u\rangle\perp\langle t\rangle$ with $\mathrm{ord}_3t=1$, and $-4ut\in-3(\Z_3^\times)^2$ forces $t\in3u(\Z_3^\times)^2$. Every nonzero value of $u(x^2+3y^2)$ is $u$ times a norm from $\Q_3(\sqrt{-3})$, which does not change the Hilbert symbol.
+\end{proof}
+
+\begin{lemma}[the lattices and local factors at $\frac1{54}$]\label{lem:P3smallloc}
+Let $\mathcal O=\Z[\rho]$, $\rho=e^{2\pi i/3}$, $\mathcal O_2=\Z[\sqrt{-3}]=\Z+2\mathcal O$, and let $n$ be odd.
+\begin{itemize}
+\item[(a)] For $u_+$ there is an isomorphism $\mathcal O\to P^*$, $\alpha\mapsto x_P$, with $Q(x_P)=\frac12\mathrm N\alpha$, and $N$ has the form $-2(x^2+3y^2)$; we take $Q_0=-2$. For $W_2u_+$ there is an isomorphism $\mathcal O_2\to P^*$, $\beta\mapsto x_P$, with $Q(x_P)=\frac14\mathrm N\beta$, and $N$ has the form $-4(x^2-xy+y^2)$; we take $Q_0=-4$. In both cases $L\cap V_P$ has index $8$ in $P^*$, so $\nu(x_P)$ is trivial at every odd prime.
+\item[(b)] At $p\ge5$, $W_p(X)=\sum_{j\le\mathrm{ord}_p\lambda}(\chi_{-3}(p)X)^j$, the standard factor.
+\item[(c)] At $3$, $W_3$ is the polynomial of Lemma~\ref{lem:P3bin3} with $u=Q_0$: $W_3=1+\varepsilon X^{a+1}$, $a=\mathrm{ord}_3\lambda\ge0$, $\varepsilon=(\lambda/Q_0,-3)_3$.
+\item[(d)] At $2$, $W_2(X)=1-X$ if $\alpha\in\mathcal O_2$ (resp.\ $\beta\in2\mathcal O$), and $W_2(X)=1$ otherwise.
+\end{itemize}
+In particular the terms of $S_\pm^{\rm odd}$ are the terms with $\alpha\notin\mathcal O_2$, resp.\ $\beta\notin2\mathcal O$, and the terms of $S_\pm^{(2)}$ are those with $\alpha\in\mathcal O_2$, resp.\ $\beta\in2\mathcal O$.
+\end{lemma}
+
+\begin{proof}
+(a) is a finite computation with explicit bases, printed by \repofile{scripts/p3_threeD/smallcm.py}. For $u_+$, $P^*=\Z b_1+\Z b_2$ with $Q(c_1b_1+c_2b_2)=\frac12(3c_1^2+3c_1c_2+c_2^2)=\frac12\mathrm N\bigl((c_2+2c_1)+c_1\rho\bigr)$, and $L\cap V_P=\Z\,4b_1+\Z\,2b_2$; for $W_2u_+$, $Q(c_1b_1+c_2b_2)=\frac34c_1^2+\frac32c_1c_2+c_2^2=\frac14\mathrm N\bigl(2(c_1+c_2)+c_1\rho\bigr)$, and $\bar\rho\,(2\Z+\Z\rho)=\mathcal O_2$; the Gram matrices of $N$ in the bases printed there are $\mathrm{diag}(-2,-6)$ and $(\begin{smallmatrix}-4&2\\2&-4\end{smallmatrix})$. (b) For $p\ge5$, $N_p$ is unimodular and is a scaled norm form of $\mathcal O\otimes\Z_p$, and the coset is trivial; the factor is the standard one, as at the places $\ell\ge5$ of Lemma~\ref{lem:P3loc23}. (c) The coset is trivial at $3$ by (a), and $x^2+3y^2$ and $x^2-xy+y^2$ are equivalent over $\Z_3$; apply Lemma~\ref{lem:P3bin3} with $u=Q_0$. (d) $W_2$ depends only on the class of $x_P$ modulo $L\cap V_P$ (eight classes, $c_1\bmod4$ and $c_2\bmod2$) and on $\lambda$ $2$-adically; only $\lambda\equiv n-Q(x_P)$ with $n$ odd occurs. For the four classes with $c_1$ even, i.e.\ $\alpha\in\mathcal O_2$, resp.\ $\beta\in2\mathcal O$, no $y\in\nu(x_P)+N_2$ has $Q(y)-\lambda\in2\Z_2$, a condition modulo $2$; so $I_k=0$ for $k\ge1$ and $W_2=1-X$. For the four classes with $c_1$ odd, $\mathrm{ord}_2\lambda=-1$, resp.\ $-2$, and the exact counts (with $y$ modulo $2^{k+2}$) give $I_k=1$ in the computed range; constancy beyond it is Hensel's lemma: at every solution of $Q(y)\equiv\lambda\bmod2^{k}$, $k=\mathrm{ord}_2\lambda+3$, the gradient $(B(y,n_1),B(y,n_2))$ has valuation $h$ with $k>2h$, a finite check. Both statements were checked for every class and every residue of $\lambda$ modulo $2^5$ that occurs. The same count at $3$ confirms (c) for all residues of $\lambda$ modulo $3^4$. Script: \repofile{scripts/p3_threeD/smallcm_local.py} (modes \texttt{classes} and \texttt{hensel}); output \repofile{data/anomalous/p3_threeD/smallcm_local.json}, \repofile{data/anomalous/p3_threeD/smallcm_hensel.json}.
+\end{proof}
+
+Putting the factors together gives a closed form of Gross--Zagier type, with the representation numbers of $\mathcal O$ and $\mathcal O_2$ in place of the theta coefficients. For $Q_0\in\{-2,-4\}$ and $\lambda\in\Q_{>0}$ put $\kappa_{Q_0}(\lambda)=0$ unless $\mathrm{Diff}(\lambda)=\{\ell\}$ with $\ell\ne2$, and then
+\[
+\kappa_{Q_0}(\lambda)=f_3(\lambda)\,\prod_{q\ge5,\ q\ne\ell}\ \sum_{j\le\mathrm{ord}_q\lambda}\chi_{-3}(q)^j\cdot\Bigl(\frac{\mathrm{ord}_\ell\lambda+1}2\Bigr)^{[\ell\ge5]}\log\ell,
+\]
+with $f_3(\lambda)=1+(\lambda/Q_0,-3)_3$ if $\ell\ne3$ and $f_3(\lambda)=\mathrm{ord}_3\lambda+1$ if $\ell=3$.
+
+\begin{proposition}[the small-CM sums in closed form]\label{prop:P3smallclosed}
+For $n$ odd,
+\[
+S_+^{\rm odd}(n)=\sum_{\substack{\alpha\in\mathcal O\smallsetminus\mathcal O_2\\ \mathrm N\alpha<2n}}\frac{n-\mathrm N\alpha}2\,\kappa_{-2}\Bigl(n-\frac{\mathrm N\alpha}2\Bigr),\qquad
+S_-^{\rm odd}(n)=\sum_{\substack{\beta\in\mathcal O_2\smallsetminus2\mathcal O\\ \mathrm N\beta<4n}}\frac{2n-\mathrm N\beta}4\,\kappa_{-4}\Bigl(n-\frac{\mathrm N\beta}4\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:P3smallloc}(a) the sum over $x_P$ is the sum over $\alpha$, resp.\ $\beta$, with $\lambda'=\frac12\mathrm N\alpha$, resp.\ $\frac14\mathrm N\beta$, and $\frac{\lambda-\lambda'}2=\frac n2-\lambda'$. By (d) the terms of $S^{\rm odd}_\pm$ are those with $\alpha\notin\mathcal O_2$, resp.\ $\beta\notin2\mathcal O$, where $W_2=1$; by (b) and (c) the remaining factors are those of $\kappa_{Q_0}$: at $3$ the value $W_3(1)=1+\varepsilon$ off $\mathrm{Diff}$ and $-W_3'(1)=a+1$ at $3\in\mathrm{Diff}$ (where $\varepsilon=-1$), and at $q\ge5$ the standard value, with $-W'_\ell(1)=\frac{\mathrm{ord}_\ell\lambda+1}2$ at $\ell\in\mathrm{Diff}$.
+\end{proof}
+
+The closed form was checked against the lattice sums $S_\pm(n)$ computed directly from the counts for $n\le23$ (\repofile{scripts/p3_threeD/closed54.py}, \repofile{scripts/p3_threeD/smallcm.py}).
+
+\begin{observation}[the formula for $\frac1{54}$]\label{obs:P3smallE}
+For every $n\le127$ prime to $6$ ($43$ values, among them the composite $n=25,35,49,55,65,77,85,91,95,115,119,121,125$),
+\[
+(\mathrm E_{1/54})\qquad A_{1/54}(n)=-S_+^{\rm odd}(n)+S_-^{\rm odd}(n)-a_n(6.4.a.a)\log2
+\]
+holds to at least $46$ digits. The relative sign of the two sums is that of $G(\cdot,u_+)-G(\cdot,W_2u_+)$; the overall factor $-1$ in front of $S_+^{\rm odd}-S_-^{\rm odd}$ and the cusp-form constant $-\log2$ are fixed at $n=1$, where $S_+^{\rm odd}(1)=0$, $S_-^{\rm odd}(1)=\frac12\log3$ and $A_{1/54}(1)=\log W_{1/54}=-\log2+\frac12\log3$; every other $n$ is a prediction. For $n\le23$ the parts with $\mathrm{Diff}$ above $2$, computed from the lattice sums, are $S_+^{(2)}(n)=a_n(6.4.a.a)\log2$ and $S_-^{(2)}(n)=\bigl(n\,r(n)-a_n(6.4.a.a)\bigr)\log2$ with $r(n)=\sum_{d\mid n}\chi_{-3}(d)$, so $(\mathrm E_{1/54})$ can also be written $A_{1/54}(n)=-S_+(n)+S_-^{\rm odd}(n)$. At $n=7$ and $13$ it gives, with $p\log Y_{z,p}=A_z(p)-2p\log W_z$ ($\varepsilon_p=1$ since $P(\frac1{54})$ is a square), exactly the relations $7\log Y_{1/54,7}=30\log2+11\log3+10\log5-16\log11$ and $13\log Y_{1/54,13}=-12\log2-64\log3+80\log5+14\log11+9\log17-40\log23$ of Observation~\ref{obs:P3support}. (\repofile{scripts/p3_threeD/closed54.py}; data \repofile{data/anomalous/p3_threeD/closed54_check.jsonl}, \repofile{data/anomalous/p3_threeD/verify_pairs.json}.)
+\end{observation}
+
+The shape is the one of the case $3\nmid D_z$: the terms with $\mathrm{Diff}$ above $2$ are a multiple of $a_n(6.4.a.a)\log2$ for the pair $(\tau_z,u_+)$, and they are replaced, together with those of the other pair, by one cusp-form term. What is new is the second sum. For $3\nmid D_z$ the antisymmetry $\lambda\leftrightarrow\lambda'$ of \cite[(5.3)]{BLY} produces the two cycles $Z(W_\alpha)$ and $Z(W_{\alpha^\vee})$ from one coefficient sum; here $F=\Q$, the two pairs are separate small CM points with different lattices $N$ ($Q_0=-2$ and $-4$), and their sums enter with opposite signs. In the variable $x=6(\lambda-\lambda')$ of Conjecture~\ref{conj:P3GZ}, for which $36\lambda\lambda'=\frac14(36n^2-x^2)=m(x)$ with $d=-12n^2$, the first sum runs over the $x\equiv0\pmod6$ and the second over the odd $x\equiv3\pmod6$, and the weights are the representation numbers of $\lambda'$ by $\mathcal O$ and $\mathcal O_2$ times local factors of $\lambda$ alone. The terms with $x\equiv0\pmod6$, where $\lambda'\in\frac12\Z$, are why $\log3$ occurs in $Y_{1/54,p}$. We have not compared this with the count of \cite{LV15} for $(d_1,d_2)=(-3,-12n^2)$.
+
+\emph{The five series with $h(D_z)=4$.} For $z=-\frac1{108},\frac1{324},-\frac1{2700},-\frac1{24300},\frac1{39204}$ take the single CM pair $(\tau_z,u_+)$ on $X_0(6)^2$ as in Proposition~\ref{prop:P3archEis}, with $S_1$ the matrix of the form of $\tau_z$ in the table and $Jx=\frac16S_1xS_2$. Then $J^2=d_F$ with $d_F=7,10,19,31,34$, $F=\Q(\sqrt{d_F})$ and $E=F(\sqrt{-3})$ is biquadratic; $\alpha=Q_\alpha(1)=\frac12+a_1\sqrt{d_F}$ with $a_1=-\frac27,-\frac7{20},-\frac5{19},-\frac8{31},-\frac{19}{68}$. Let $q_F=7,5,19,31,17$ be the odd prime ramified in $F$. With $\lambda=\frac n2+\frac y{2d_F}\sqrt{d_F}$ ($y\in\Z$, $y^2<d_Fn^2$; this is the condition $\lambda\in\mathfrak d_F^{-1}$, $\lambda\gg0$), $\mu=y^2-d_Fn^2=-4d_F\mathrm N\lambda$, the local factors $W_v$ and the set $\mathrm{Diff}(W_\alpha,\lambda)$ as in Proposition~\ref{prop:P3archEis} and Lemma~\ref{lem:P3loc23}, put
+\[
+S_z(n)=\sum_{y}\frac y{2d_F}\,\tilde W_\lambda\log\mathrm N\mathfrak p_\lambda,
+\]
+with natural weights, and write $S_z=S_z^{\rm odd}+S_z^{(2)}$ as before.
+
+\begin{lemma}[the local factors for the five series]\label{lem:P3bigloc}
+Let $z$ be one of the five series.
+\begin{itemize}
+\item[(a)] $J$ is $3$-integral and $3$ splits in $F$, so $L_3=(L_3\cap W_+)\oplus(L_3\cap W_-)$ for the two eigenspaces $W_\pm$ of $J$ in $V\otimes\Q_3$, and each summand is a binary $\Z_3$-lattice with discriminant in $-3(\Z_3^\times)^2$. Hence, for the two places $v$ of $F$ above $3$,
+\[
+W_3(X)=\prod_{v\mid3}\bigl(1+\varepsilon_vX^{a_v+1}\bigr),\qquad a_v=\mathrm{ord}_v\lambda,\quad\varepsilon_v=(\lambda/\alpha,-3)_v,
+\]
+and $W_3=0$ if some $a_v<0$.
+\item[(b)] At $q=q_F$, $L_q$ is a module over $\mathcal O_F\otimes\Z_q$, self-dual for $\mathrm{tr}_{F/\Q}B_\alpha$, and with $\chi=(\frac{-3}q)$ and $k=\mathrm{ord}_v(\sqrt{d_F}\lambda)=\mathrm{ord}_q\mathrm N\lambda+1$,
+\[
+W_q(X)=\Bigl(1-\frac{\chi X}q\Bigr)\sum_{j=0}^{k}(\chi X)^j .
+\]
+\item[(c)] At $\ell\ge5$, $\ell\ne q_F$, the factors are the standard ones of Lemma~\ref{lem:P3loc23}.
+\end{itemize}
+\end{lemma}
+
+\begin{proof}
+(a) The matrix of $J$ on the basis of $L$ is integral (a finite check, \repofile{scripts/p3_threeD/local3_check.py}, output \repofile{data/anomalous/p3_threeD/local3_check.json}), and $d_F\equiv1\pmod3$ is a $3$-adic unit square, so $\pi_\pm=\frac12(1\pm J/\sqrt{d_F})$ are $3$-integral idempotents on $L_3$ with images $L_3\cap W_\pm$. The two embeddings of $Q_\alpha(y)$ are $Q(\pi_+y)$ and $Q(\pi_-y)$, so the count factors and $W_3$ is the product of the two binary representation polynomials. The discriminants of the two binary lattices were computed from a Smith basis of $\pi_+$ (\repofile{scripts/p3_threeD/splitlocal.py}, \repofile{scripts/p3_threeD/local3_check.py}): valuation $1$ and unit part $\equiv-1\pmod 3$ in all ten cases. Lemma~\ref{lem:P3bin3} with $u$ replaced by the value $\alpha_v$ of the form gives the factors. (b) $CC=6$ is a $q$-adic unit, so $J$ is $q$-integral with $J^2=d_F$, and $L_q$ is a module over $\Z_q[\sqrt{d_F}]=\mathcal O_{F,q}$; it is self-dual for $\det=\mathrm{tr}\,Q_\alpha$. So $\sqrt{d_F}\,Q_\alpha$ is a unimodular $\mathcal O_{F,v}$-valued binary form on $L_q$; its space is $E_v$ with a multiple of the norm form, $E_v/F_v$ being unramified as $-3$ is a $q$-adic unit, and since $q$ is odd, $L_q$ is isometric to $\mathcal O_{E_v}$ with $u\,\mathrm N_{E_v/F_v}$, $u$ a unit. The condition at the level $0$ is empty, as $Q_\alpha(L_q)\subset\mathfrak d^{-1}$, so $I_0=1$; at the level $k\ge1$ it is the congruence $u\,\mathrm N(x)\equiv\sqrt{d_F}\lambda\pmod{\mathfrak p^{k}}$ (the different is $\sqrt{d_F}$ times a unit at $q$), and the classical count of the solutions of $u\,\mathrm N(x)\equiv\sqrt{d_F}\lambda\pmod{\mathfrak p^k}$ for an unramified quadratic extension, together with $I_0=1$, gives the display (for $\chi=-1$ the norm form is anisotropic and the reduction from $\mathrm{ord}_v(\sqrt{d_F}\lambda)=a$ to $a-2$ is as in Lemma~\ref{lem:P3bin3}; for $\chi=1$ it is $xy$, and one sums over $\mathrm{ord}\,x$; the cases $a\le2$ were also counted directly for residue fields of size $3,5,7$, \repofile{scripts/p3_threeD/check_qF.py}, mode \texttt{normform}). We also compared the formula with the direct count of $L_q$ modulo $q^2$, which determines the coefficients of $X^0,X^1,X^2$, for $q=5$ ($\frac1{324}$, $221$ values of $\lambda$ with $k\le1$) and $q=7$ ($-\frac1{108}$, $185$ values), with no exception (\repofile{scripts/p3_threeD/check_qF.py}, output \repofile{data/anomalous/p3_threeD/check_qF.jsonl}). (c) As in Lemma~\ref{lem:P3loc23}: $L_\ell$ is self-dual and $J$ is $\ell$-integral with $J^2$ a unit.
+\end{proof}
+
+The factor $1-\chi/q$ at $X=1$ does not depend on $\lambda$ and goes into the overall constant. At $2$ we have no proof. The exact counts with $L_2$ modulo $2^6$ (as for $p=2$ in Lemma~\ref{lem:P3loc23}) give, for every $\lambda$ that occurs below,
+\[
+W_2(X)=1\ \ (\mu\ \text{odd}),\qquad W_2(X)=1-X^2\ \ (2\,\|\,\mu),
+\]
+up to a constant factor, with the place above $2$ in $\mathrm{Diff}$ exactly when $2\,\|\,\mu$ (\repofile{scripts/p3_threeD/poly2.py}); this is the shape of Lemma~\ref{lem:P3loc23}. The counts are constant over the last two computed levels in every case, but we have not written out the Hensel bound for these lattices: the crude bound from the Jacobian over all primitive $y$ (\repofile{scripts/p3_threeD/hensel2_big.py}, run for $-\frac1{108}$) does not reach down into the computed range.
+
+\begin{observation}[the formula for the five series]\label{obs:P3bigE}
+For each of the five series and every $n$ in our list (all $n\le43$ prime to $6$, and all $n\le97$ prime to $6\,\mathrm{den}(z)$: $33$, $33$, $29$, $29$ and $31$ values),
+\[
+(\mathrm E_z)\qquad A_z(n)=\gamma_z\Bigl(S_z^{\rm odd}(n)+\tfrac12S_z^{(2)}(n)\Bigr),\qquad\gamma_z=7,\ -5,\ 19,\ 31,\ -\tfrac{17}2,
+\]
+holds to at least $39$ digits (at least $44$ except at $(-\frac1{108},65)$ and $(-\frac1{2700},61)$, where the archimedean values have fewer correct digits). The constant $\gamma_z$ is fixed by the coefficient of $\log3$ at $n=1$; the other coefficients at $n=1$ (of $\log2$, and of $\log5$ or $\log11$ where they occur) and everything at $n>1$ are predictions. Here $S_z$ is computed from the local factors of Lemma~\ref{lem:P3bigloc} and the displayed $W_2$ (\repofile{scripts/p3_threeD/closed_big.py}), and it agrees exactly, prime by prime, with the sum in which the factor at $2$ is the direct count of $L_2$ modulo $2^6$ for each $\lambda$ (and the factor at $3$ is compared with the direct count of Lemma~\ref{lem:P3bigloc}(a) for $n\le11$), wherever both were computed ($131$ pairs $(z,n)$; \repofile{scripts/p3_threeD/bigcm.py}, output \texttt{eis\_*.jsonl}). Moreover $\gamma_zS_z^{(2)}(n)=2\,\mathrm{ord}_2(W_z)\,a_n(6.4.a.a)\log2$ for every such $n$, so $(\mathrm E_z)$ is equivalently
+\[
+A_z(n)=\gamma_z\,S_z^{\rm odd}(n)+\mathrm{ord}_2(W_z)\,a_n(6.4.a.a)\log2,
+\]
+the shape of Observation~\ref{obs:P3twoEis} and of the cusp-form term of \cite[Theorem~5.10]{BEYinv}, with the cusp-form constant equal to $\mathrm{ord}_2W_z=-2,-2,-2,10,2$. At the four identified pairs ($\varepsilon_p=1$), $p\log Y_{z,p}=A_z(p)-2p\log W_z$ with $A_z(p)$ from $(\mathrm E_z)$ reproduces the relations of Observation~\ref{obs:P3support} at $(-\frac1{108},19)$, $(\frac1{324},31)$, $(-\frac1{2700},31)$ and $(-\frac1{24300},43)$ exactly, coefficient by coefficient (\repofile{scripts/p3_threeD/verify_pairs.py}; data \repofile{data/anomalous/p3_threeD/closed_big.json}, \repofile{data/anomalous/p3_threeD/verify_pairs.json}).
+\end{observation}
+
+The constants $\gamma_z=d_F$ for $d_F$ odd and $-5$, $-\frac{17}2$ for $d_F=10,34$ are not derived. As for Proposition~\ref{prop:P3gamma} they should be the normalizing factors of \cite[(2.53)]{BLY} at the counted places $2$, $3$ (two places) and $q_F$, divided by $\Lambda(0,\chi)=L(0,\chi_{-3})L(0,\chi_{D_z})=\frac13\cdot4$, together with the factor from $Z(W_\alpha)$ having four points rather than one, and the normalization of $A_z$; we have not traced them. The single CM point $\tau_z$ suffices on the archimedean side because the four points of $Z_z$ give the same $\kappa V$ (Remark~\ref{rem:classfour}).
+
+\emph{What this gives.} The six series behave like $-\frac1{12}$ and $\frac1{100}$: in each case the archimedean side of $(\mathrm P3_{z,p})$ is a coefficient sum of an incoherent Eisenstein series for one CM pair, with explicit local factors, plus a multiple of $a_p(6.4.a.a)\log2$.
+
+\begin{corollary}[the archimedean half for $3\mid D_z$]\label{cor:P3threeD}
+Let $z$ be one of the six series with $3\mid D_z$ and $p$ admissible. Assume $(\mathrm E_z)$ at $n=p$ (Observation~\ref{obs:P3smallE} for $\frac1{54}$, Observation~\ref{obs:P3bigE} for the other five). Then
+\[
+p\log Y_{z,p}=\begin{cases}-S_+^{\rm odd}(p)+S_-^{\rm odd}(p)-a_p(6.4.a.a)\log2-2\varepsilon_pp\log W_z,&z=\frac1{54},\\[2pt] \gamma_zS_z^{\rm odd}(p)+\mathrm{ord}_2(W_z)\,a_p(6.4.a.a)\log2-2\varepsilon_pp\log W_z,&\text{otherwise,}\end{cases}
+\]
+and $(\mathrm P3_{z,p})$ is equivalent to the local statements $(\mathrm B_{z,p})$ of Theorem~\ref{thm:P3kummer} with $\mathrm{ord}_\ell Y_{z,p}$ read off from this formula, whose terms at $\ell\ne2,3$ are supported on the primes $\ell$ with $\mathrm{Diff}(\lambda)=\{\ell\}$ for some $\lambda$ of trace $p$. In particular, in our reading of \cite[Theorem~5.4]{BEYinv} for $\frac1{54}$, resp.\ \cite[(5.3)]{BLY} and \cite[Theorem~5.10]{BEYinv} for the others, with the overall factor and the cusp-form constant fixed at $n=1$ (where the input is $X_\infty(z)=\log W_z$, Proposition~\ref{prop:xinfcert}), $(\mathrm P3_{1/54,7})$ and $(\mathrm P3_{1/54,13})$ hold.
+\end{corollary}
+
+\begin{proof}
+The display is $(\mathrm E_z)$ at $n=p$ and the identity $A_z(p)=p\log Y_{z,p}+2\varepsilon_pp\log W_z$ above. The equivalence is Theorem~\ref{thm:P3kummer} with $Y_{z,p}$ given by the display, whose right side is $\frac1p\sum c_\ell\log\ell$ with rational $c_\ell$. For $\frac1{54}$ at $p=7,13$ the display gives the relations of Observation~\ref{obs:P3smallE}, and Theorem~\ref{thm:P3four} proves $(\mathrm B_{z,p})$ with exactly these $c_\ell$ at every prime of $S_{z,p}$.
+\end{proof}
+
+So for $(\frac1{54},7)$ and $(\frac1{54},13)$ the \texttt{lindep} identification of Theorem~\ref{thm:P3four} is replaced by the small-CM formula, which is tested at $43$ values of $n$. For the four class-number-four pairs, $(\mathrm B_{z,p})$ has not been computed. What is still missing, exactly:
+\begin{itemize}
+\item[(i)] a derivation of $(\mathrm E_z)$ from \cite[Theorem~5.4]{BEYinv}, resp.\ \cite[Theorem~5.10]{BEYinv} and \cite[(5.3)]{BLY}, with the constants: the overall factor ($1$ for $\frac1{54}$, $\gamma_z$ for the others) and the cusp-form constant ($-\log2$, resp.\ $\mathrm{ord}_2(W_z)\log2$, i.e.\ the value of the lift of $6.4.a.a$ on the CM cycle), which we fixed at $n=1$; for $\frac1{54}$ also the reason why the terms with $\mathrm{Diff}$ above $2$ of the pair $(\tau_z,W_2u_+)$, which are $(n\,r(n)-a_n(6.4.a.a))\log2$ for $n\le23$, drop out;
+\item[(ii)] a proof of the $2$-adic factor of the five series for all $\lambda$ (the Hensel step);
+\item[(iii)] the $p$-adic side: $(\mathrm B_{z,p})$ with the exponents of Corollary~\ref{cor:P3threeD}, the analogue of Theorems~\ref{thm:P3GZell} and~\ref{thm:P3GZpadic}, for every admissible $p$; for the class-number-four pairs not even one case is computed.
+\end{itemize}
 

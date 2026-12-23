@@ -1,0 +1,77 @@
+{
+ "-1/108": {
+  "t": 0,
+  "J_denominators": [
+   1
+  ],
+  "W+": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "W-": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "ok": true
+ },
+ "1/324": {
+  "t": 0,
+  "J_denominators": [
+   1
+  ],
+  "W+": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "W-": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "ok": true
+ },
+ "-1/2700": {
+  "t": 0,
+  "J_denominators": [
+   1
+  ],
+  "W+": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "W-": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "ok": true
+ },
+ "-1/24300": {
+  "t": 0,
+  "J_denominators": [
+   1
+  ],
+  "W+": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "W-": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "ok": true
+ },
+ "1/39204": {
+  "t": 0,
+  "J_denominators": [
+   1
+  ],
+  "W+": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "W-": {
+   "v3_disc": 1,
+   "unit_mod3": 2
+  },
+  "ok": true
+ }
+}
