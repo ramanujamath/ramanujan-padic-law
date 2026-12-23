@@ -635,10 +635,49 @@ The identities and the pairing are checked numerically and as $q$-series in \rep
 \begin{remark}[the other three quadratic series of L8]\label{rem:L8otherthree}
 Proposition~\ref{prop:L8involution} moves the value at a quadratic series to the CM point of the paired rational series, with the second point $a$ and the twist $W'$ in place of $u_-$ and $W_8$. It does not remove the obstruction of Proposition~\ref{prop:L8greencycle}(b): $S\times S$ is defined over $\Q$, so it carries the CM cycle and its sign character $\chi_{2P(z')}$ along, and $2P(z')\equiv2(1-16z_0)$ up to squares. So the needed statements are:
 \begin{itemize}
-\item[(1)] for $z=-\frac1{32}$ and $-\frac1{1568}$, a genus-twisted CM value: the sum of $\chi_{2P(z)}(\sigma)G^\varepsilon(\sigma\tau_z,\sigma u_-)$ over the cycle, which is $\deg Z(W)\cdot G^\varepsilon(\tau_z,u_-)$, with an explicit denominator. For $z=-\frac1{32}$ the value itself should be $G^\varepsilon(\tau_{-1/32},u_-)=\frac1{\sqrt3}\log(1+\sqrt2)$ (lattice sums, $10^{-7}$); with (i) of Corollary~\ref{cor:L8greenred} this is equivalent to $y=0$, and $\frac12\log2$, $\log(1+\sqrt2)$ are the two values at $N=3$ in Observation~\ref{obs:L8archfamily}, of which only the first is a cycle value;
+\item[(1)] for $z=-\frac1{32}$ and $-\frac1{1568}$, a genus-twisted CM value: the sum of $\chi_{2P(z)}(\sigma)G^\varepsilon(\sigma\tau_z,\sigma u_-)$ over the cycle, which is $\deg Z(W)\cdot G^\varepsilon(\tau_z,u_-)$, with an explicit denominator. For $z=-\frac1{32}$ the value itself should be $G^\varepsilon(\tau_{-1/32},u_-)=\frac1{\sqrt3}\log(1+\sqrt2)$ (lattice sums, $10^{-7}$; to $10^{-125}$ by Proposition~\ref{prop:L8m32red} and Observation~\ref{obs:L8m32} below, which put it on the CM cycle of Theorem~\ref{thm:L8archlog2}); with (i) of Corollary~\ref{cor:L8greenred} this is equivalent to $y=0$, and $\frac12\log2$, $\log(1+\sqrt2)$ are the two values at $N=3$ in Observation~\ref{obs:L8archfamily}, of which only the first is a cycle value;
 \item[(2)] for $z=\frac1{800}$, a CM value at two points with CM by orders of the same field $\Q(\sqrt{-2})$, with an explicit denominator.
 \end{itemize}
 Neither is available. Bruinier, Ehlen and Yang \cite{BEYinv} treat genus-twisted partial averages in the first variable with a single CM point in the second, for $\mathrm{GSpin}(n,2)$ and an arbitrary even lattice, but their statements for modular curves are in level~$1$ with $d_1$ fundamental, and the integer $r$ in their algebraicity result is not explicit; here $d_1=-96,-352$ is not fundamental and the level is $8$. Viazovska proves algebraicity for two CM points in the same imaginary quadratic field, in level~$1$, without an explicit denominator (CM values of higher Green's functions, arXiv:1110.4654). The single-point theorem of \cite{Li21} covers (1) up to its non-effective $\tilde\kappa$ (Remark~\ref{rem:litilde}). So for these three series $y=0$ stays open, as for the four series of $(10,3,9)$ in Remark~\ref{rem:litilde}.
+\end{remark}
+
+\begin{proposition}[the value at $-\frac1{32}$ on the cycle of the $\log2$ integral]\label{prop:L8m32red}
+Let $G_4$ and the pairs $P_1=(\tau_3,\tau_e)$, $\sigma P_1=(W_2\tau_3,\frac{\tau_e}{2\tau_e+1})$ on $X_0(4)$ be as in Lemma~\ref{lem:L8archinput}, with $\tau_3=\frac{\sqrt{-6}}2$, $\tau_e=\frac{\sqrt{-2}}2$ and $W_2\tau_3=-\frac1{2\tau_3}$. Then
+\[
+G^\varepsilon(\tau_{-1/32},u_-)=-\tfrac12\bigl(G_4(P_1)-G_4(\sigma P_1)\bigr).
+\]
+So the value at $-\frac1{32}$ is the $\sigma$-twisted value on the CM cycle $Z(W_\alpha)=\{P_1,\sigma P_1\}$ of Theorem~\ref{thm:L8archlog2}, where $\sigma$ generates $\mathrm{Gal}(E_{\rm CM}(\sqrt2)/E_{\rm CM})$, $E_{\rm CM}=\Q(\sqrt{-6},\sqrt{-2})$.
+\end{proposition}
+
+\begin{proof}
+Put $\tau_0=\tau_{1/64}=\frac{\sqrt{-6}}4$ and $G_2^{(N)}=\sum_{\Gamma_0(N)/\pm1}Q_1(\cosh d)$, so that $G_2=G_2^{(8)}$ in Theorem~\ref{thm:L8green} and $G_2^{(4)}=-\frac12G_4$. By Proposition~\ref{prop:L8involution}, $G^\varepsilon(\tau_{-1/32},u_-)=G_2(\tau_0,a)-G_2(\tau_0,b)$ with $a=\frac{\sqrt{-2}}4$ and $b=W'a+1=\frac13+\frac{\sqrt{-2}}{12}$, the point $b$ of the proof of Theorem~\ref{thm:L8mot}. Unfolding a sum over a group into the cosets of a subgroup of finite index gives two relations, both at points that are not elliptic. (i) $\Gamma_0(4)=\Gamma_0(8)\sqcup\Gamma_0(8)r$ with $r=\bigl(\begin{smallmatrix}1&0\\4&1\end{smallmatrix}\bigr)$, so $G_2^{(4)}(\tau_0,u_-)=G_2(\tau_0,u_-)+G_2(\tau_0,ru_-)$; here $ru_-=\frac2{11}+\frac{\sqrt{-2}}{44}$, and $\gamma=\bigl(\begin{smallmatrix}-5&1\\-16&3\end{smallmatrix}\bigr)\in\Gamma_0(8)$ maps it to $b$ (on forms, $[88,-32,3]\mapsto[24,-16,3]$). (ii) With $M=\mathrm{diag}(2,1)$, $M\Gamma_0(8)M^{-1}$ has index $2$ in $\Gamma_0(4)$ with coset representatives $1$ and $\bigl(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\bigr)$, and $d(2z,2w)=d(z,w)$, so $G_2^{(4)}(2\tau_0,\tau_e)=G_2(\tau_0,\frac{\tau_e}2)+G_2(\tau_0,\frac{\tau_e+1}2)=G_2(\tau_0,a)+G_2(\tau_0,u_-)$. Subtracting (i) from (ii),
+\[
+G_2(\tau_0,a)-G_2(\tau_0,b)=-\tfrac12\bigl(G_4(2\tau_0,\tau_e)-G_4(\tau_0,u_-)\bigr),
+\]
+and $2\tau_0=\tau_3$, so the first term is $G_4(P_1)$. For the second, $(\tau_0,u_-)=(\frac{\tau_3}2,\frac{\tau_e+1}2)$, and $W_4=\bigl(\begin{smallmatrix}0&-1\\4&0\end{smallmatrix}\bigr)$, which normalizes $\Gamma_0(4)$, maps it to $(-\frac1{2\tau_3},-\frac1{2\tau_e+2})$; then $r\in\Gamma_0(4)$ maps $-\frac1{2\tau_e+2}=-\frac13+\frac{\sqrt{-2}}6$ to $\frac{\tau_e}{2\tau_e+1}=\frac13+\frac{\sqrt{-2}}6$ (forms $[6,4,1]\mapsto[6,-4,1]$). Since $G_4(gz_1,gz_2)=G_4(z_1,z_2)$ for $g$ in the normalizer and $G_4(z_1,\gamma z_2)=G_4(z_1,z_2)$ for $\gamma\in\Gamma_0(4)$, $G_4(\tau_0,u_-)=G_4(\sigma P_1)$.
+\end{proof}
+
+\begin{observation}[the value at $-\frac1{32}$ as a genus component]\label{obs:L8m32}
+Let $\rho$ be the automorphism of $H=\Q(\sqrt2,\sqrt3,i)$ with $\sqrt3\mapsto-\sqrt3$, $\sqrt2\mapsto\sqrt2$, as in the proof of Theorem~\ref{thm:L8archlog2}(a). By the values of $h_4$, $\rho P_1$ is equivalent to $\sigma P_2$ and $\rho\sigma P_1$ to $P_2$ under the normalizer of $\Gamma_0(4)$. So the four values of Observation~\ref{obs:L8archvalues} are $v_\gamma=G_4(\gamma P_1)$ for $\gamma\in\{1,\sigma,\rho,\rho\sigma\}$, and they split into the four characters of this group, labelled by the real quadratic subfield of $H$ that each one cuts out:
+\[
+A_1=\sum_\gamma v_\gamma,\quad A_3=v_1+v_\sigma-v_\rho-v_{\rho\sigma},\quad A_2=v_1+v_\rho-v_\sigma-v_{\rho\sigma},\quad A_6=v_1+v_{\rho\sigma}-v_\sigma-v_\rho .
+\]
+From the $130$-digit values, $\sqrt3A_1=-6\log(2+\sqrt3)$ (the unit term), $-\frac{\sqrt3}2A_3=\log2$ (the integral of Theorem~\ref{thm:L8archlog2}), $|A_2|<10^{-130}$, and $A_6=-\frac4{\sqrt3}\log(1+\sqrt2)$ to $10^{-124}$. Since $v_1-v_\sigma=\frac12(A_2+A_6)$, Proposition~\ref{prop:L8m32red} gives
+\[
+G^\varepsilon(\tau_{-1/32},u_-)=-\tfrac14(A_2+A_6)=\tfrac1{\sqrt3}\log(1+\sqrt2)\qquad\text{to }10^{-125}.
+\]
+A lattice sum on $\Gamma_0(8)$ (cut-off $3\cdot10^4$) reproduces $G_2(\tau_0,a)-G_2(\tau_0,b)$ to $10^{-7}$.
+\end{observation}
+
+The exact steps (the forms, the matrices $\gamma$, $r$, $W_4$) and the numbers are in \repofile{scripts/l8_m32/m32_reduction.py} (output \repofile{data/anomalous/families/motz/l8_m32_reduction.txt}); the identifications by $h_4$ are numerical ($40$ digits). The value at $-\frac1{32}$ rests on the same $130$-digit floating-point values as Observation~\ref{obs:L8archvalues}, not on an independent computation.
+
+\begin{remark}[what the route of Theorem~\ref{thm:L8archlog2} gives at $-\frac1{32}$]\label{rem:L8m32route}
+By Theorem~\ref{thm:L8mot} and Theorem~\ref{thm:L8archlog2} ($c=1$ in Proposition~\ref{prop:L8arch}), the identity of Observation~\ref{obs:L8m32} is equivalent to $y=0$ for $-\frac1{32}$, and so to (G1$_z$) there; we have not proved it. Proposition~\ref{prop:L8m32red} places the value on the same cycle $Z(W_\alpha)$, with the same input $F$ of Lemma~\ref{lem:L8archinput}(c), as the $\log2$ integral, but in a different character. Theorem~\ref{thm:L8archlog2} isolates $A_3$, the difference of $Z(W_\alpha)$ and its conjugate $Z(W_{\alpha^\vee})$, each summed over its points, and that difference is an incoherent Eisenstein coefficient. A sum over a cycle is $\sigma$-invariant, so neither \cite[Theorem~1.2]{BLY} nor the difference trick sees $v_1-v_\sigma$. What is needed is a twisted version: the theta integral over the torus $T$ of $Z(W)$ twisted by the quadratic character of $T(\mathbb A_f)$ that cuts out $E_{\rm CM}(\sqrt2)$, which factors through the spinor norm. Bruinier, Ehlen and Yang twist by a character of the spinor norm in the same way for $\mathrm{SO}(1,2)$ (\cite[\S6]{BEYinv}, through the subgroup $K_\Delta$ and the genus character $\chi_\Delta$), in level~$1$. For $Z(W_\alpha)$ and $Z(W_{\alpha^\vee})$, the twisted cycle values are $v_1-v_\sigma$ and $\pm(v_\rho-v_{\rho\sigma})$, so their difference and their sum are $A_6$ and $A_2$ in some order. By analogy with Theorem~\ref{thm:L8archlog2}, one would expect the difference to be a coefficient of a twisted incoherent Eisenstein series and the sum to carry the $\kappa$ and unit terms. Two points stop us from writing this out:
+\begin{itemize}
+\item[(a)] neither \cite{BLY} nor \cite{BEYinv} states such a twisted formula for big CM cycles, and we have not derived one;
+\item[(b)] the value is a unit logarithm, $\log(1+\sqrt2)$, with no prime, while the local counting of steps (c)--(d) of the proof of Theorem~\ref{thm:L8archlog2} produces only rational multiples of $\log\mathrm N\mathfrak p$ for primes in $\mathrm{Diff}(W,\lambda)$. So a twisted formula would have to produce it from a term of another kind. One candidate, which we have not checked, is $L'(0,\chi_8)=\log(1+\sqrt2)$ from the twisted normalization.
+\end{itemize}
+The vanishing of $A_2$ is part of what such a formula has to give; numerically it holds to $10^{-130}$.
 \end{remark}
 
 \begin{remark}[what is left for $y=0$]\label{rem:motz17672}

@@ -1,0 +1,18 @@
+(1) exact steps
+   W'a: form (192, 256, 88) (b - 1 = -2/3 + sqrt(-2)/12 has form [24,32,11]); b: form [24,-16,3] = translate by 1: (24, -16, 3)
+   r u_-, r = (1 0;4 1): form (88, -32, 3)  (u_- = root of [8,-8,3])
+   gamma in Gamma_0(8) with gamma(r u_-) = b: (-5, 1, -16, 3)
+   delta_2 fibre over taue = sqrt(-2)/2: {taue/2, (taue+1)/2} = {a, u_-} (exact)
+   W_4 (taue+1)/2: form (48, 32, 8)  -> (1 0;4 1): (48, -32, 8) = form of taue/(2taue+1) = [6,-4,1]
+   W_4 (tau3/2): form (48, 0, 8) = form of -1/(2 tau3) = sqrt(-6)/6 = [6,0,1]
+(2) h_4-identifications (40 digits)
+   h4(W_4 X) - h4(sigma P1): 2.65e-39
+(3) value from obs:L8archvalues (130 digits)
+   -(1/2)(G_4(P1)-G_4(sigma P1)) = 0.5088612777223592141318723974372325408144
+   minus log(1+sqrt2)/sqrt3        = 1.3773e-125
+   Q(sqrt2)-component A_2 = -4.5083e-131
+   Q(sqrt6)-component A_6 + (4/sqrt3) log(1+sqrt2) = -5.5093e-125
+   Q(sqrt3)-component (sqrt3/2) A_3 + log 2 = -4.1235e-126   [the log 2 integral of thm:L8archlog2 is -(sqrt3/2) A_3]
+   trivial component sqrt3 A_1 + 6 log(2+sqrt3) = -1.1093e-124
+(4) lattice sums on Gamma_0(8), cut-off 30000.0
+   G_2(tau0,a) - G_2(tau0,b) = 0.5088613914, -(1/2)(G_4(P1)-G_4(sigma P1)) = 0.5088612777
