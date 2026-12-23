@@ -4927,7 +4927,7 @@ The $T_1$ law gives $4czT_1\equiv X^\lambda_p+4cz\frac{c_z+2A}{16}\chi pE\pmod{p
 (1) \emph{Checks.} The identity of Lemma~\ref{lem:d2exact}(2) and the shifting identity behind it, in exact rational arithmetic at $p=11,13$; and, for all five series at every prime $11\le p<3000$ allowed in Theorem~\ref{thm:L8conjB} ($422$ to $426$ primes per series, ordinary and supersingular), the $T_1$ law, congruence (2) and congruence (1), the last computed directly from $S_p$ modulo $p^4$ (\repofile{scripts/conjB_d2/l8_conjB_from_Y.py}, \repofile{data/anomalous/outside/conjB_d2_L8_five.txt}). For $\frac1{64}$, (1) is the law $S_p\equiv\chi p\,2^{1-p}-6p^3L$ of the Example after Observation~\ref{obs:gauss}; for the other four series it is a $p^4$ law with the coefficient $c=c_z$ of Theorem~\ref{thm:eisL}, now with every term explicit.
 (2) \emph{What is proved.} Lemma~\ref{lem:d2exact} and the displayed congruence of Theorem~\ref{thm:L8conjB} are proved, so for these five series Conjecture~\ref{conj:B} is equivalent, at every prime where the $T_1$ law is proved, to the single congruence (2) modulo $p$ for the finite sum $\hat Y$. The inputs are those of Theorems~\ref{thm:natural}, \ref{thm:DLL8}, \ref{thm:L8T1law} and Corollary~\ref{cor:L8T1ss} (with the readings and inputs listed there), and Lemmas~\ref{lem:Sr} and~\ref{lem:up1L8}.
 (3) \emph{What is left.} Congruence (2) is numerical. It has no first-order term: its right side is a quadratic form in Fermat quotients, finite dilogarithms through $\Lambda_p$, and an $L$-value. For $\frac1{64}$, where $c_z+B=0$, it reads $\hat Y\equiv-\frac14q_p(2)^2\equiv\frac14\sum_{k=1}^{p-1}2^k/k^2\pmod p$, the image under the dictionary of Observation~\ref{obs:L8Yarch} of $g'_\infty(0)=-\frac14\log^22-\frac{\pi^2}{24}$. Of its $L$-value part, $\frac{c_z}8\chi E$ is the $E'_p$ term of Theorem~\ref{thm:L8Yred}; the rest, $\frac B8\chi E+Q_z$, is the value of $-\kappa\Omega(\tau_z)/(4cz)+2u$, a second-order Coleman integral at the CM point for which no method is known (Remarks~\ref{rem:L8Yred}(2), \ref{rem:Yresidue}(4) and~\ref{rem:L8Ytarget}).
-(4) \emph{Other families.} Lemma~\ref{lem:d2exact} holds for every C-family, so for every series covered by Theorem~\ref{thm:eisL}, at primes where (E) holds, Conjecture~\ref{conj:B} is equivalent to the value of $\tilde u_{p-1}z^{p-1}(T_1+p\hat Y)$ modulo $p^2$, given $\alpha_p$ in Lemma~\ref{lem:Sr} (proved for every C-family but L9, Theorems~\ref{thm:legalpha}, \ref{thm:alpha1039} and~\ref{thm:f72alpha}). For the five rational Leg32 and Leg54 series, $\tilde u_{p-1}$ modulo $p^2$ (Lemma~\ref{lem:legup1}) and $T_1$ modulo $p^2$ at split ordinary primes (Theorem~\ref{thm:legT1five}) are proved, so there too Conjecture~\ref{conj:B} comes down to $\hat Y$ modulo $p$ (Theorem~\ref{thm:legconjB}); its law is found numerically for four of the five series in Observation~\ref{obs:legYhat}. For $(17,6,72)$, with $\alpha_p$ now proved, $d_1$ is known, (E) is proved only below $10^4$ (Corollary~\ref{cor:Efinite}), and neither digit of $T_1$ beyond the first is known.
+(4) \emph{Other families.} Lemma~\ref{lem:d2exact} holds for every C-family, so for every series covered by Theorem~\ref{thm:eisL}, at primes where (E) holds, Conjecture~\ref{conj:B} is equivalent to the value of $\tilde u_{p-1}z^{p-1}(T_1+p\hat Y)$ modulo $p^2$, given $\alpha_p$ in Lemma~\ref{lem:Sr} (proved for every C-family but L9, Theorems~\ref{thm:legalpha}, \ref{thm:alpha1039} and~\ref{thm:f72alpha}). For the five rational Leg32 and Leg54 series, $\tilde u_{p-1}$ modulo $p^2$ (Lemma~\ref{lem:legup1}) and $T_1$ modulo $p^2$ at split ordinary primes (Theorem~\ref{thm:legT1five}) are proved, so there too Conjecture~\ref{conj:B} comes down to $\hat Y$ modulo $p$ (Theorem~\ref{thm:legconjB}); its law is found numerically for four of the five series in Observation~\ref{obs:legYhat}. For the eight rational series of $(10,3,9)$ and the three of L9 the same reduction holds given (N1), (N2) (and $\alpha_p$ for L9), and the laws for $\hat Y$ are found numerically (Theorems~\ref{thm:T1four} and~\ref{thm:conjBfour}, Observation~\ref{obs:Yhatfour}); for 6A and L5, (N1) and (N2) are proved (Theorem~\ref{thm:NN6AL5}). For $(17,6,72)$, with $\alpha_p$ now proved, $d_1$ is known, (E) is proved only below $10^4$ (Corollary~\ref{cor:Efinite}), and neither digit of $T_1$ beyond the first is known.
 \end{remark}
 
 \subsubsection*{The Legendre anomaly on the good side}
@@ -5237,7 +5237,7 @@ and $-\frac7{10}+\frac{17}4=\frac{71}{20}$.
 
 \begin{observation}[(N1) and (N2), and their shape in every C-family]\label{obs:leg54NN}
 (1) (N1) and (N2) hold for Leg54 at all $74$ primes $11\le p<400$, and the values $\alpha_p\equiv729\chi L$, $\sigma\equiv-\frac\chi2L$, $\beta\equiv\frac{21}2L$ are confirmed there. The conclusions of Propositions~\ref{prop:leg54U} and~\ref{prop:leg54Gamma}, including $\Gamma\equiv\frac{\chi\alpha_p}{2c}\theta_q^3(1/F)$, were also checked on $q$-expansions (first $12$ coefficients) at $p=7,11,13$, and the $T_1$ law of Theorem~\ref{thm:leg8748T1}, computed directly from the companion, holds at all $73$ primes $11\le p<400$, $p\ne17$ ($36$ of them $\equiv1\pmod3$).
-(2) The same two laws, $s_{p-1}/p\equiv-\alpha_p/(2c)\pmod p$ and $p^2s_p\equiv\chi+p^2\,b\chi\alpha_p/(2c)\pmod{p^3}$ with $\chi\equiv p^2s_p\pmod p$, hold for all eight C-families (6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, Leg32, Leg54) at every prime $11\le p<100$ prime to $c$. So the analogue of Observation~\ref{obs:L8Gamma}, $\Gamma\equiv\frac{\chi\alpha_p}{2c}\theta_q^3(1/F)\pmod p$, is presumably a single statement for the C-families, of which Theorem~\ref{thm:L8Gammaproof} is the case L8; (N1) and (N2) are proved for L8 (Propositions~\ref{prop:L8sigma} and~\ref{prop:L8ep2}) and for Leg32 and Leg54 (Theorem~\ref{thm:legNN}).
+(2) The same two laws, $s_{p-1}/p\equiv-\alpha_p/(2c)\pmod p$ and $p^2s_p\equiv\chi+p^2\,b\chi\alpha_p/(2c)\pmod{p^3}$ with $\chi\equiv p^2s_p\pmod p$, hold for all eight C-families (6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, Leg32, Leg54) at every prime $11\le p<100$ prime to $c$. So the analogue of Observation~\ref{obs:L8Gamma}, $\Gamma\equiv\frac{\chi\alpha_p}{2c}\theta_q^3(1/F)\pmod p$, is presumably a single statement for the C-families, of which Theorem~\ref{thm:L8Gammaproof} is the case L8; (N1) and (N2) are proved for L8 (Propositions~\ref{prop:L8sigma} and~\ref{prop:L8ep2}), for Leg32 and Leg54 (Theorem~\ref{thm:legNN}), and for 6A and L5 (Theorem~\ref{thm:NN6AL5}); for $(10,3,9)$ and L9 Proposition~\ref{prop:NNred} reduces them to explicit sums.
 Checked in \repofile{scripts/leg54_T1/leg54_T1_check.py} (\repofile{data/anomalous/outside/leg54_T1_check.txt}).
 \end{observation}
 
@@ -5706,6 +5706,146 @@ The pair, the partial-sum identity, $e_jF=T$ and the congruence at every prime $
 (1) The proof of Theorem~\ref{thm:leg192} needs a WZ pair whose kernel terminates in $k$ (a factor $1/(n-k)!$), so that the partial sums of the good-side series become finite sums whose certificate cancels the inverse binomial. For the other five series whose good side has a known WZ evaluation (Leg32 at $\frac1{576}$, $-\frac1{4032}$; Leg54 at $-\frac1{108}$, $\frac1{300}$, $-\frac1{1350}$) a first search found no such pair: Guillera's pairs \cite{GuilleraWZ} shift a parameter and give infinite sums in $k$, and a solver search over kernels $(\frac12)_n(a)_{n+sk}(b)_{n+tk}/((1)_n(1)_{n+uk}(1)_{n+vk})$ with $k$-only Pochhammer factors and certificates of degree $\le2$ found none (\repofile{notes/survey/leg_goodside_literature.md}). Allowing squared factors and a factor $x^k$ gives one for Leg32 at $\frac1{576}$, the kernel $(-\frac18)^n(-2)^k(\frac12)_{n+k}(\frac12)_{n-k}^2/(n!^2(n-k)!)$ of Theorem~\ref{thm:leg576}. A wider scan (\repofile{scripts/wz_scan/README.md}; kernels $z^nx^k\prod(b)_{sn+tk}^e$ terminating in $k$, with $x$ free, exponents of $(b)_{n\pm k}$ in $[-1,2]$ or shifts $t\in\{-1,0,1,2\}$, up to three $k$-only factors with $b\in\{\frac12,\frac13,\frac23,1,\frac14,\frac34,\frac16,\frac56\}$, certificates of degree $\le3$, and for $-\frac1{4032}$ also $(b)_{2n+tk}$ pairs and degree $4$) recovers both Leg32 pairs and finds none for Leg32 at $-\frac1{4032}$ or for any of the nine Leg54 series; so for these the WZ route needs a kernel outside this family. A pair that does not terminate can still be cut off modulo $p$: for $-\frac1{4032}$ Guillera's first pair \cite{Gui02}, cut at $k=\frac{p+1}2$, gives the partial sums of the good-side series in closed form (Lemma~\ref{lem:leg4032red}), but the weighted sum then becomes the original one rewritten, not a simpler one. Of the six Leg54 series at $108w_0=-\frac1{16},\frac4{125},-\frac1{80},-\frac1{1024},-\frac1{3024},-\frac1{250000}$, the first has a WZ proof after all, by Guillera's kernel \cite[(22)]{Gui09} (not of the scanned shape), and its cut-off is Lemma~\ref{lem:leg1836red}; for the other five we know no WZ evaluation.
 (2) Guo and Zudilin have a $q$-analogue of the WZ pair used in Theorem~\ref{thm:leg192}, so that theorem should have a $q$-version; this gives nothing for the other ten series, whose good sides have no known $q$-WZ pair.
 (3) For Leg32 and Leg54, $x=-w/(1-\lambda w)$ has its only pole at $w=1/\lambda$, which is a CM point (Legendre parameter $\frac12$, $j=1728$, resp.\ cubic parameter $\frac12$, $j=54000$). So $g=2x\,h$ is a meromorphic weight-four form with a pole at a CM point, as for the five families of Section~\ref{sec:families}, where the identification of the Coleman primitive with $\log_pW$ is proved for $30$ series. That argument is carried over to Leg32 and Leg54 below (Theorem~\ref{thm:legchain}): it computes every local term, the one at the level prime included (Proposition~\ref{prop:Blegl0}), which proves Conjecture~\ref{conj:A} at the ordinary primes for the five series with rational $W_z$, and Corollary~\ref{cor:legremain} states what remains for the other seven. Theorem~\ref{thm:leg192} is a test case, with $W=2+\sqrt3$.
+\end{remark}
+
+\subsubsection*{The companion and $d_2$ for $(10,3,9)$, 6A, L5 and L9}
+The method of the last two parts (the two top coefficients (N1), (N2) of the companion, then the $T_1$ law, then Lemma~\ref{lem:d2exact}) is now carried to the four Zagier families 6A, $(10,3,9)$, L5 and L9. For all four the companion has a closed form; for 6A and L5 it gives (N1) and (N2) at once, and for $(10,3,9)$ and L9 it reduces them to explicit single and double sums. Throughout, $\tilde s_n=s_n/\binom{2n}n$ for the companion $s$ of Observation~\ref{obs:closed} ($s_0=0$, $s_1=1$). Dividing the recurrence by $\binom{2n}n$ (as in Lemma~\ref{lem:d2exact}(2)) shows that $\tilde s$ solves Zagier's recurrence
+\[
+n^2y_n=(an^2-an+b)\,y_{n-1}-c\,(n-1)^2y_{n-2}\qquad(n\ge2),\qquad\tilde s_0=0,\ \tilde s_1=\tfrac12 ,
+\]
+so that $\tilde S=\sum_n\tilde s_nt^n$ satisfies $L_2\tilde S=\frac t2$ with $L_2$ as in Theorem~\ref{thm:clausen}, and $L_2$ determines a power series without constant term from its image. The same recurrence for all $n\ge1$ with $y_0=1$ gives Zagier's sequence $u_n$, and $u_n\tilde s_{n-1}-u_{n-1}\tilde s_n=-c^{n-1}/(2n^2)$ (the Casoratian: it is multiplied by $c(n-1)^2/n^2$ from $n-1$ to $n$, and is $-\frac12$ at $n=1$).
+
+\begin{lemma}[closed companions]\label{lem:fourcomp}
+For all $n\ge0$:
+\begin{enumerate}
+\item (6A, $u_n=\sum_k\binom nk^3$) $16\,\tilde s_n=\sum_k\binom nk^3\bigl(H^{(2)}_k+H^{(2)}_{n-k}+3(H_k-H_{n-k})^2\bigr)$.
+\item (L5, $u_n=\sum_k\binom nk^2\binom{n+k}k$, Ap\'ery's numbers for $\zeta(2)$) $10\,\tilde s_n=\sum_k\binom nk^2\binom{n+k}k\,c_{n,k}$ with
+\[
+c_{n,k}=2\sum_{m=1}^n\frac{(-1)^{m-1}}{m^2}+\sum_{m=1}^k\frac{(-1)^{n+m-1}}{m^2\binom nm\binom{n+m}m}.
+\]
+\item (L9, $u_n=\sum_k(-1)^k3^{n-3k}\binom n{3k}\frac{(3k)!}{k!^3}$) $2\,\tilde s_n=\sum_{j=0}^n\binom nj3^{n-j}\kappa_j$, where $\kappa_0=0$, $\kappa_j=0$ for $j<0$ and
+\[
+j^2\kappa_j+27(j-1)(j-2)\,\kappa_{j-3}=(-3)^{j-1}\qquad(j\ge1).
+\]
+\item ($(10,3,9)$, $u_n=\sum_k\binom nk^2\binom{2k}k$) $2\,\tilde s_n=\sum_{k=0}^n\binom nk\,G_k$, where $G_0=0$ and
+\[
+n^2G_n-(7n^2-7n+2)\,G_{n-1}-8(n-1)^2G_{n-2}=(-1)^{n-1}\qquad(n\ge1),
+\]
+the Franel recurrence with the alternating right side.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) is Proposition~\ref{prop:sigmap1}, since there $\sigma_0=0$, $\sigma_1=1$, so $\sigma=2\tilde s$. (2) Ap\'ery's sequence $a_n=\sum_k\binom nk^2\binom{n+k}kc_{n,k}$ satisfies $n^2a_n-(11n^2-11n+3)a_{n-1}-(n-1)^2a_{n-2}=0$ for $n\ge2$ \cite{vdP79}, which is Zagier's recurrence for $(11,3,-1)$, and $a_0=0$, $a_1=5$. (3) Put $\tau=t/(1-3t)$ and $\mathcal D=(\frac13\theta_\tau)^2+27\tau^3(\frac13\theta_\tau+\frac13)(\frac13\theta_\tau+\frac23)$, the hypergeometric operator of ${}_2F_1(\frac13,\frac23;1;27y)$ written in $y=-\tau^3$. For every power series $K$,
+\[
+L_2\bigl[(1-3t)^{-1}K(\tau)\bigr]=9\,(\mathcal DK)(\tau)\qquad\text{for L9},
+\]
+by a direct computation (\repofile{scripts/d2\_four/closed\_forms.py}, symbolically). For $K=\sum_j\kappa_j\tau^j$ the coefficient of $\tau^j$ in $\mathcal DK$ is $\frac19\bigl(j^2\kappa_j+27(j-1)(j-2)\kappa_{j-3}\bigr)$, so the recurrence says $\mathcal DK=\frac19\sum_{j\ge1}(-3)^{j-1}\tau^j=\frac\tau{9(1+3\tau)}=\frac t9$. Hence $C=(1-3t)^{-1}K(\tau)$ satisfies $L_2C=t$ and $C(0)=0$, so $C=2\tilde S$, and $[t^n](1-3t)^{-1}\tau^j=\binom nj3^{n-j}$. (With $K=\sum_k(-1)^k\frac{(3k)!}{k!^3}\tau^{3k}$, for which $\mathcal DK=0$, the same computation gives the formula for $u_n$.) (4) In the same way, with $y=t/(1-t)$ and the Franel operator $L_{\rm Fr}=\theta_y^2-y(7\theta_y^2+7\theta_y+2)-8y^2(\theta_y+1)^2$,
+\[
+L_2\bigl[(1-t)^{-1}\mathcal G(y)\bigr]=(L_{\rm Fr}\mathcal G)(y)\qquad\text{for }(10,3,9)
+\]
+for every power series $\mathcal G$ (same script). The recurrence for $G$ says $L_{\rm Fr}\sum_kG_ky^k=\sum_{n\ge1}(-1)^{n-1}y^n=\frac y{1+y}=t$, and $[t^n](1-t)^{-1}y^k=\binom nk$. (For $\mathcal G=\sum_kf_ky^k$, $f_k$ the Franel numbers, this is Barrucand's identity $u_n=\sum_k\binom nkf_k$.)
+\end{proof}
+
+The four closed forms agree with the recurrence for $n<40$ (same script). The L9 form is the analogue for a cubic substitution of the transport of Proposition~\ref{prop:legtransport}: the substitution is a M\"obius map followed by $\tau\mapsto-\tau^3$, so the inhomogeneous equation splits into three first-order recurrences, one for each class of $j$ modulo $3$. For $(10,3,9)$ the cubic substitution of ${}_2F_1(\frac13,\frac23;1;\cdot)$ (Remark~\ref{rem:alphaothers}) is not of this kind, and the closed form passes through the Franel side instead; we found no closed form for $G$ (an ansatz with $\binom nk^3$, $\pm\binom nk^3$ and weight-two products of ordinary and alternating harmonic numbers of $k$, $n-k$, $n$ is inconsistent for $n\le80$, and so is one with $\binom nk^2\binom{2k}k$ and $199$ weights, among them partial sums of $x^m/(m^2\binom{2m}m)$, $x^m/(m^2\binom nm^2)$, $x^m/(m^2\binom nm\binom{n+m}m)$ for $x\in\{\pm1,\pm3,\pm9,\pm\frac13,\pm\frac19\}$, for $n\le240$).
+
+\begin{theorem}[(N1) and (N2) for 6A and L5]\label{thm:NN6AL5}
+For 6A and every prime $p\ge5$, and for L5 and every prime $p\ge7$,
+\[
+\text{(N1)}\quad\frac{s_{p-1}}p\equiv0\pmod p,\qquad\text{(N2)}\quad p^2s_p\equiv1\pmod{p^3}.
+\]
+In both families $\alpha_p\equiv0\pmod p$, so these are the laws $s_{p-1}/p\equiv-\alpha_p/(2c)$ and $p^2s_p\equiv\chi+p^2b\chi\alpha_p/(2c)$ of Observation~\ref{obs:leg54NN}(2) with $\chi=1$. Moreover $u_{p-1}\equiv c^{p-1}\pmod{p^3}$, that is, $\sum_k\binom{p-1}k^3\equiv8^{p-1}$ and $\sum_k\binom{p-1}k^2\binom{p-1+k}k\equiv1\pmod{p^3}$.
+\end{theorem}
+\begin{proof}
+Since $\binom{2p-2}{p-1}\equiv-p\pmod{p^2}$ and $\binom{2p}p\equiv2\pmod{p^3}$, (N1) and (N2) say $\tilde s_{p-1}\equiv0\pmod p$ and $p^2\tilde s_p\equiv\frac12\pmod{p^3}$. We use $H_{p-1}\equiv0\pmod{p^2}$ and $H^{(2)}_{p-1}\equiv H^{(2)}_{(p-1)/2}\equiv0\pmod p$, so that also $A_{p-1}=\sum_{m<p}(-1)^{m-1}/m^2=H^{(2)}_{p-1}-\frac12H^{(2)}_{(p-1)/2}\equiv0\pmod p$.
+
+\emph{6A.} $\tilde s_{p-1}=\frac12\sigma_{p-1}\equiv0$ by Proposition~\ref{prop:sigmap1}. In Lemma~\ref{lem:fourcomp}(1) at $n=p$ the terms $0<k<p$ are divisible by $p^3$, since $p^3\mid\binom pk^3$ and the harmonic numbers of $k,p-k<p$ are $p$-integral. The terms $k=0$ and $k=p$ are both $H^{(2)}_p+3H_p^2$, and $p^2H^{(2)}_p=1+p^2H^{(2)}_{p-1}\equiv1$, $p^2H_p^2=(1+pH_{p-1})^2\equiv1\pmod{p^3}$. So $16p^2\tilde s_p\equiv8$.
+
+\emph{L5, (N1).} At $n=p-1$: $\binom{p-1}k\equiv(-1)^k\pmod p$ and $\binom{p-1+k}k=\frac pk\binom{p-1+k}{k-1}\equiv\frac pk\pmod{p^2}$ for $1\le k<p$, so $\binom{p-1}k^2\binom{p-1+k}k=\frac pk+O(p^2)$. In $c_{p-1,k}$ the $m$-th term is $(-1)^{m+1}/\bigl(m^2\binom{p-1}m\binom{p-1+m}m\bigr)=-\frac1{pm}+O(1)$, so $pc_{p-1,k}$ is $p$-integral and $\equiv-H_k\pmod p$, and the $k$-th summand is $\equiv-H_k/k\pmod p$. Hence $10\tilde s_{p-1}\equiv2A_{p-1}-\sum_{k=1}^{p-1}\frac{H_k}k=2A_{p-1}-\frac12\bigl(H_{p-1}^2+H^{(2)}_{p-1}\bigr)\equiv0\pmod p$.
+
+\emph{L5, (N2).} At $n=p$, with $A_p=A_{p-1}+p^{-2}$: the term $k=0$ is $2A_p$, and $p^2\cdot2A_p\equiv2\pmod{p^3}$. For $0<k<p$, $\binom pk^2\equiv p^2/k^2\pmod{p^3}$ and $c_{p,k}=2A_p+O(p^{-1})$, so $p^2$ times the term is $\equiv2p^2\binom{p+k}k\binom{p-1}{k-1}^2/k^2\equiv2p^2/k^2\pmod{p^3}$, and these add up to $2p^2H^{(2)}_{p-1}\equiv0$. For $k=p$: the summand is $\binom{2p}pc_{p,p}$, the term $m=p$ of $c_{p,p}$ is $-1/(p^2\binom{2p}p)$, and for $m<p$, from $\binom pm=\frac pm\binom{p-1}{m-1}$, $\binom{p-1}{m-1}\equiv(-1)^{m-1}(1-pH_{m-1})$ and $\binom{p+m}m\equiv1+pH_m\pmod{p^2}$, the $m$-th term is $\equiv-\frac1{pm}+\frac1{m^2}\pmod p$; these add up to $-\frac{H_{p-1}}p+H^{(2)}_{p-1}\equiv0\pmod p$. So $p^2\binom{2p}pc_{p,p}\equiv2\cdot2-1=3\pmod{p^3}$, and $10p^2\tilde s_p\equiv2+3=5$.
+
+\emph{$\alpha_p$.} For 6A see the remark after Theorem~\ref{thm:alpha1039}. For L5, in $u_p=\sum_k\binom pk^2\binom{p+k}k$ the terms $k=0,p$ give $1+\binom{2p}p\equiv3$ and the others $\equiv p^2H^{(2)}_{p-1}\equiv0\pmod{p^3}$, so $u_p\equiv3=u_1$ and $v_p\equiv v_1\pmod{p^3}$.
+
+\emph{$u_{p-1}$.} Multiply the Casoratian at $n=p$ by $p^2$: $p^2u_p\tilde s_{p-1}-u_{p-1}\,p^2\tilde s_p=-\frac12c^{p-1}$. The first term is $\equiv0\pmod{p^3}$ by (N1), and $p^2\tilde s_p\equiv\frac12$ by (N2).
+\end{proof}
+
+So for 6A and L5 the scalar $\Gamma$ of Proposition~\ref{prop:leg54Gamma} vanishes modulo $p$: that proposition and Proposition~\ref{prop:leg54U} carry over to these families (Corollary~\ref{cor:rhoall}(1), Proposition~\ref{prop:asdfam}, Theorem~\ref{thm:wronskian}), and in the formula $\Gamma\equiv-2\beta\,xh-6\chi(\alpha_p+4c\sigma)x^2h$ all three of $\beta$, $\sigma$, $\alpha_p$ are $\equiv0$. The $U$-part of the $T_1$ law is then absent. All series of these two families have quadratic $k$ (Table~\ref{tab:main}), and for them the second digit of $T_1$ needs the value of the Coleman logarithm $\kappa\mathcal L(\tau_z)$ modulo $p^2$ with its twist; we have not carried this out (compare the last paragraph of Observation~\ref{obs:companion}). Lemma~\ref{lem:d2exact} and the theorem give, for every series of 6A and L5 at primes where (E) holds,
+\[
+d_2\equiv-4c\,p^2\,(cz)^{p-1}z\,\bigl(T_1+p\hat Y\bigr)\pmod{p^4}.
+\]
+
+\begin{proposition}[(N1) for L9 and $(10,3,9)$ as explicit sums]\label{prop:NNred}
+Let $p\ge7$ be prime, $\chi=\chi_{-3}(p)$ and $L=L(3-p,\chi_{-3})$.
+\begin{enumerate}
+\item For L9 put $e_j=\kappa_j/(-3)^j$, so that $j^2e_j-(j-1)(j-2)e_{j-3}=-\frac13$ ($j\ge1$, $e_0=0$). Then $\tilde s_{p-1}\equiv\frac12\sum_{j<p}e_j\pmod p$, so (N1), $s_{p-1}/p\equiv-\frac\chi2L$, is equivalent to $\sum_{j<p}e_j\equiv\chi L\pmod p$. The part of this sum with $3\mid j$ is
+\[
+\sum_{3k<p}e_{3k}\equiv-\frac1{27}\,T(m)\pmod p,\qquad T(n)=\sum_{1\le i\le k\le n}(-1)^{k-i}\frac{\binom nk\binom{n+k}k}{i^2\binom ni\binom{n+i}i},\quad m=\Bigl\lfloor\frac p3\Bigr\rfloor .
+\]
+\item For $(10,3,9)$, $\tilde s_{p-1}\equiv\frac12\sum_{k<p}(-1)^kG_k\pmod p$, so (N1) is equivalent to $\sum_{k<p}(-1)^kG_k\equiv\chi L\pmod p$.
+\item In both families, by the Casoratian, (N2) is equivalent, given (N1), to $u_{p-1}\equiv\chi c^{p-1}\bigl(1+\frac b2\chi p^2L\bigr)\pmod{p^3}$, and the weak form $p^2s_p\equiv\chi\pmod{p^2}$ of (N2) is equivalent to $u_{p-1}\equiv\chi c^{p-1}\pmod{p^2}$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) and (2): $\binom{p-1}j\equiv(-1)^j\pmod p$, $3^{p-1-j}\equiv3^{-j}$, and $\kappa_j$, $G_k$ are $p$-integral for $j,k<p$ (their denominators are products of squares of integers $<p$). For the part with $3\mid j$: $e_{3k}=-\frac{a_k}{27}\sum_{i=1}^k\frac1{i^2a_i}$ with $a_k=\frac{(1/3)_k(2/3)_k}{k!^2}$, since $a_k/a_{k-1}=\frac{(3k-1)(3k-2)}{9k^2}$. Let $m_1\equiv-\frac13$ and $m_2\equiv-\frac23\pmod p$ with $0\le m_i<p$; then $m_1+m_2=p-1$, $\min(m_1,m_2)=m$, and $\frac{(1/3)_k(2/3)_k}{k!^2}\equiv\binom{m_1}k\binom{m_2}k\equiv(-1)^k\binom mk\binom{m+k}k\pmod p$ for $k\le m$, a $p$-adic unit since $m+k<p$. The range $3k<p$ is $k\le m$. (3) is the Casoratian at $n=p$ multiplied by $p^2$, with $u_p\equiv u_1=b\pmod p$, as in the proof of Theorem~\ref{thm:NN6AL5}.
+\end{proof}
+
+\begin{observation}[(N1), (N2) for L9 and $(10,3,9)$, numerically]\label{obs:NNfour}
+(1) (N1) and (N2), in the form $s_{p-1}/p\equiv-\frac\chi2L$ and $p^2s_p\equiv\chi+\frac b2p^2L$ (with $b=3$ in both families), hold at every prime $7\le p<300$, and so do the two congruences for $u_{p-1}$ of Proposition~\ref{prop:NNred}(3) (and $u_{p-1}\equiv c^{p-1}\pmod{p^3}$ for 6A and L5, as proved). Since $\alpha_p\equiv9\chi L$ for $(10,3,9)$ (Theorem~\ref{thm:alpha1039}) and, numerically, $\alpha_p\equiv27\chi L$ for L9 (Lemma~\ref{lem:Sr}), these are the laws $s_{p-1}/p\equiv-\alpha_p/(2c)$ and $p^2s_p\equiv\chi+p^2b\chi\alpha_p/(2c)$ of Observation~\ref{obs:leg54NN}(2).
+(2) For L9 the three classes of $j$ modulo $3$ contribute separately: at every prime $7\le p<400$,
+\[
+\sum_{\substack{j<p\\ j\equiv r\ (3)}}e_j\equiv\tfrac23\,\chi L\quad(r\not\equiv-p),\qquad\sum_{\substack{j<p\\ j\equiv-p\ (3)}}e_j\equiv-\tfrac13\,\chi L\pmod p .
+\]
+For $r=0$ this follows from Proposition~\ref{prop:NNred}(1) and the identity $T(n)=\sum_{i=1}^n\frac{2(-1)^{i-1}-1}{i^2}=H^{(2)}_n-H^{(2)}_{\lfloor n/2\rfloor}$, exact for $n<25$ but not proved (it is the identity of Remark~\ref{rem:leg54NN}(2)): with $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi L$ and $H^{(2)}_{\lfloor p/6\rfloor}\equiv\frac{45}2\chi L$ (proof of Theorem~\ref{thm:legalpha}) it gives $-\frac1{27}T(m)\equiv\frac23\chi L$. The classes $r=1,2$ reduce in the same way to double sums of the shape of $T$ with $\binom{m_1+k}k/\bigl((m_1-k)^2\binom{m_1}k^2\bigr)$ in place of $\binom nk\binom{n+k}k$; these satisfy the expected congruences, but we found no exact identity for them.
+(\repofile{scripts/d2\_four/nn\_check.py}, \repofile{scripts/d2\_four/casoratian.py}, \repofile{scripts/d2\_four/closed\_forms.py}.)
+\end{observation}
+
+\begin{theorem}[the $T_1$ law for the rational $(10,3,9)$ and L9 series, given (N1) and (N2)]\label{thm:T1four}
+Let $(A+Bn,z)$ be one of the eight series of $(10,3,9)$ with $k=\Q$ or one of the three of L9 with $k=\Q$ (Table~\ref{tab:main}; $D_z=-3$ for all eleven), with $X_p=\sum_\ell c_\ell q_p(\ell)$, $X^\lambda_p=\sum_\ell c_\ell\lambda_\ell$, $\lambda_\ell=\frac1p\log_p(\ell^{p-1})$, and $c_z$ as there. Let $p\equiv1\pmod3$ be a prime allowed in Theorem~\ref{thm:eisL} and in (G1$_z$) (Corollary~\ref{cor:G1zeight}, resp.\ Corollary~\ref{cor:G1zL8L9}), with $F(\tau_z)$ a $p$-adic unit. Assume (N1) and (N2) at $p$ and, for L9, $\alpha_p\equiv27L\pmod p$. Then
+\[
+T_1=\sum_{k<p}(A+Bk)\,s_kz^k\equiv\frac{X^\lambda_p}{4cz}+p\Bigl(\frac{c_z}{2b}+\frac A4\Bigr)L(3-p,\chi_{-3})\pmod{p^2}.
+\]
+\end{theorem}
+\begin{proof}
+This is the proof of Theorems~\ref{thm:leg8748T1} and~\ref{thm:legT1five}, with $(a,b,c)=(10,3,9)$, resp.\ $(9,3,27)$, and $\chi=\chi_{-3}$; we list where its inputs come from. The $U$-law of Proposition~\ref{prop:leg54U}: Lemma~\ref{lem:hform}, Theorem~\ref{thm:clausen}, Proposition~\ref{prop:rhored}(1), the column divisibility (proof of Theorem~\ref{thm:rhoall}), the first-row congruence with the vector $(1,3,2)$ (Corollaries~\ref{cor:rhoall}(1) and~\ref{cor:L1vL9F}), $Uh\equiv h\pmod{p^3}$ (Lemma~\ref{lem:hform}), and $\alpha_p\equiv cL$ (Theorem~\ref{thm:alpha1039}; the hypothesis for L9); in $U(hx^{p+1})$ the input $v_{p-1}\equiv-\chi p\pmod{p^2}$ is Proposition~\ref{prop:NNred}(3) with the weak form of (N2). The top of the companion (Lemma~\ref{lem:leg54ep}): $\Psi_\chi$ is $p$-integral by Proposition~\ref{prop:asd}, resp.\ Proposition~\ref{prop:asdfam}, and Bol's identity and the vanishing of $s_k$ for $\frac{p+1}2\le k<p$ are in Theorem~\ref{thm:wronskian}, which covers both families. Then Proposition~\ref{prop:leg54Gamma} holds verbatim, and with (N1), (N2) and $\alpha_p\equiv cL$ it gives $\Gamma\equiv\frac L2\,h(12cx^2-2bx)$, i.e.\ $\gamma=\frac L2$. (E2$_z$) holds by the proof of Proposition~\ref{prop:L8E2z}, with Lemma~\ref{lem:ramrel}, resp.\ Lemma~\ref{lem:ramrelfam}, for $A+Be_z=0$. The two values: Proposition~\ref{prop:katzeis} gives $\kappa(\theta^{-2}h^\flat)(\tau_z)\equiv-\frac cbc_zL$, and Proposition~\ref{prop:fident} with $\eta_p=1$ (here $m=D_uD_z=9$ is a square) and (G1$_z$) in the form $\kappa\mathcal L(\tau_z)=\log_pW_z$ give $\kappa(\theta h)(\tau_z)=X^\lambda_p$. As in Theorem~\ref{thm:leg8748T1}, $4czT_1\equiv X^\lambda_p-p\bigl(2z\kappa(\theta^{-2}h^\flat)(\tau_z)-2cAz\gamma\bigr)$, which is the claim.
+\end{proof}
+
+\begin{theorem}[Conjecture~\ref{conj:B} for the eleven series, given the $T_1$ law]\label{thm:conjBfour}
+Let $(A+Bn,z)$ be one of the eleven series of Theorem~\ref{thm:T1four}, and let $p\ge11$ be prime to $6\,\mathrm{num}(z)\mathrm{den}(z)AB$ and to the numerator and denominator of $c_z$, such that (N1), (N2) and the $T_1$ law of Theorem~\ref{thm:T1four} hold at $p$ (with $\chi_{-3}(p)$ in front of the $L$-term when $p\equiv2\pmod3$), and, for L9, $\alpha_p\equiv27\chi L$. Write $\chi=\chi_{-3}(p)$, $L=L(3-p,\chi_{-3})$ and $q_p(x)=q_p(\mathrm{num}\,x)-q_p(\mathrm{den}\,x)$. Then
+\[
+S_p\equiv\chi pA+\chi p^2X^\lambda_p+p^3\Bigl[\Bigl(c_z-cz\Bigl(\frac{4c_z}b+B\Bigr)\Bigr)L+\chi\bigl(q_p(cz)\,X_p+4cz\,\hat Y\bigr)\Bigr]\pmod{p^4},
+\]
+with $\hat Y$ as in Lemma~\ref{lem:d2exact}. Hence Conjecture~\ref{conj:B} at $p$, in the form $S_p\equiv\chi pA+\chi p^2X^\lambda_p+p^3\bigl[c_zL+\chi\bigl(q_p(cz)X_p+4czQ_z\bigr)\bigr]$, is equivalent to
+\[
+\hat Y\equiv Q_z+\frac14\Bigl(\frac{4c_z}b+B\Bigr)\chi L\pmod p .
+\]
+\end{theorem}
+\begin{proof}
+As for Theorems~\ref{thm:L8conjB} and~\ref{thm:legconjB}. (E) holds at every $p\ge11$ (Theorems~\ref{thm:DL1039} and~\ref{thm:DLL9}), so Theorem~\ref{thm:natural} gives $S^\natural_p\equiv\chi pA+c_z(1-\frac{6cz}b)p^3L$, and Lemma~\ref{lem:Sr} gives $d_1\equiv c(A+B)z\,p^3L$. By Proposition~\ref{prop:NNred}(3), $\tilde u_{p-1}z^{p-1}\equiv\chi(cz)^{p-1}\equiv\chi\bigl(1+p\,q_p(cz)\bigr)\pmod{p^2}$, so Lemma~\ref{lem:d2exact}(3) and the $T_1$ law give
+\[
+\frac{d_2}{p^2}\equiv-\chi X^\lambda_p-p\bigl(\chi q_p(cz)X_p+4cz\kappa_zL+4cz\chi\hat Y\bigr)\pmod{p^2},\qquad\kappa_z=\frac{c_z}{2b}+\frac A4 .
+\]
+With $S_p=S^\natural_p-d_1-d_2$ the coefficient of $p^3L$ is $c_z-\frac{6czc_z}b-c(A+B)z+4cz\kappa_z=c_z-cz(\frac{4c_z}b+B)$.
+\end{proof}
+
+\begin{observation}[the laws for $\hat Y$]\label{obs:Yhatfour}
+For all eleven series the $T_1$ law of Theorem~\ref{thm:T1four} holds at every admissible prime $11\le p<300$ ($53$ to $58$ primes per series), split and inert (with $\chi_{-3}(p)$ in front of the $L$-term), and so does the congruence of Theorem~\ref{thm:conjBfour} with $S_p$ computed directly. Lattice reduction with the products $q_p(\ell)q_p(\ell')$ of the primes of $6\,\mathrm{den}(z)$ and the finite dilogarithms $\Li_{2,p}(t)$ at one $t$ in each orbit of $t\mapsto1-t,\frac1t$ of the $S$-units with $1-t$ an $S$-unit (exponents at most $2$ or $3$) finds $Q_z$ for all eleven, with the $L$-term of Theorem~\ref{thm:conjBfour} exactly as predicted; each law was fitted on $60$ to $110$ primes and holds at all $85$ to $143$ admissible primes $29\le p<900$ used. The simplest are
+\[
+\begin{array}{ll}
+(10,3,9),\ \tfrac1{324}: & \hat Y\equiv-18\Li_{2,p}(-2)+9q_3^2-36q_2q_3+13\chi L,\\[2pt]
+(10,3,9),\ \tfrac1{54}: & \hat Y\equiv-\tfrac34\Li_{2,p}(-2)+\tfrac38q_3^2-\tfrac32q_2q_3-\tfrac18\chi L,\\[2pt]
+(10,3,9),\ -\tfrac1{108}: & \hat Y\equiv6\Li_{2,p}(-2)-3q_3^2+6q_2q_3+22\chi L,\\[2pt]
+(10,3,9),\ -\tfrac1{12}: & \hat Y\equiv-\tfrac23\Li_{2,p}(-2)-\tfrac13\Li_{2,p}(-3)+\tfrac12q_3^2-2q_2q_3+4\chi L,\\[2pt]
+\text{L9},\ -\tfrac1{54}: & \hat Y\equiv-\tfrac14q_2^2+\tfrac{25}8\chi L,\\[2pt]
+\text{L9},\ -\tfrac1{243}: & \hat Y\equiv-\tfrac92q_3^2+\tfrac{185}4\chi L,
+\end{array}
+\]
+with $q_\ell=q_p(\ell)\bmod p$. For $\frac1{324}$ and $\frac1{54}$ these are the laws for $Y$ of Observation~\ref{obs:companion} with the linear part $-2u$ removed, as Lemma~\ref{lem:d2exact}(1) predicts ($\hat Y=Y+2T_1$). For L9 at $-\frac1{54}$ the quadratic form is $-\frac14q_2^2$, as for L8 at $\frac1{64}$ (Remark~\ref{rem:L8conjB}(3)). The other five ($\frac1{100}$, $\frac1{39204}$, $-\frac1{2700}$, $-\frac1{24300}$ of $(10,3,9)$ and $\frac1{640332}$ of L9) need $8$ to $28$ dilogarithms in our basis, which is not reduced modulo the functional equations, so their coefficients are not canonical; they are in \repofile{scripts/d2\_four/check\_all.py}. (\repofile{scripts/d2\_four/series.py}, \repofile{scripts/d2\_four/fit\_yhat.py}, \repofile{scripts/d2\_four/check\_all.py}, \repofile{data/anomalous/outside/d2\_four.txt}.)
+\end{observation}
+
+\begin{remark}[what is proved, and what is left]\label{rem:d2four}
+(1) \emph{Proved.} The closed companions of Lemma~\ref{lem:fourcomp}; (N1), (N2) and $u_{p-1}\equiv c^{p-1}\pmod{p^3}$ for 6A and L5 at every prime (Theorem~\ref{thm:NN6AL5}); the reductions of Proposition~\ref{prop:NNred}; and Theorems~\ref{thm:T1four} and~\ref{thm:conjBfour} as implications.
+(2) \emph{What is left for $(10,3,9)$ and L9.} (N1) and (N2) (Observation~\ref{obs:NNfour}; for L9 three class congruences, one of which is the identity for $T(n)$; for $(10,3,9)$ one congruence for the alternating Franel-side sum $\sum_{k<p}(-1)^kG_k$, whose summand has no closed form we know), $\alpha_p$ for L9 (Remark~\ref{rem:alphaothers}), and the congruences for $\hat Y$ of Observation~\ref{obs:Yhatfour}, which are of second order exactly as for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3)). Granted (N1), (N2), and $\alpha_p$ for L9, Conjecture~\ref{conj:B} for the eleven series is equivalent at split ordinary primes to the congruence for $\hat Y$ alone.
+(3) \emph{6A and L5.} Here the $U$-part of the $T_1$ law vanishes, but every series has quadratic $k$, and the second digit of $T_1$ needs the twisted Coleman value modulo $p^2$; neither the $T_1$ law nor the law for $\hat Y$ is known there, even numerically in a closed form.
 \end{remark}
 
 \subsubsection*{The Coleman chain for Leg32 and Leg54}

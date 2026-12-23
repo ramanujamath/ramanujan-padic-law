@@ -1,0 +1,29 @@
+# d_2 for (10,3,9), 6A, L5, L9: checks (scripts/d2_four)
+## closed_forms.py
+Barrucand operator identity: True
+L9 cube operator identity: True
+closed forms (n<40): {'6A': True, 'L5': True, 'L9': True, '1039': True}
+L9 class sums mod p (7<=p<400): (75, 75)
+T(n) identity (n<25): True
+## nn_check.py 300
+6A N1 59 / 59  N2 59 / 59
+1039 N1 59 / 59  N2 59 / 59
+L5 N1 59 / 59  N2 59 / 59
+L9 N1 59 / 59  N2 59 / 59
+## casoratian.py 300
+6A 59 / 59
+1039 59 / 59
+L5 59 / 59
+L9 59 / 59
+## check_all.py 300
+1039 at 1/100 (A+Bn = 3+16n, c_z = -9): primes 11<=p<300 admissible: 58 (split 27); T1 law 58; hat Y law 58; u~_(p-1) == chi c^(p-1) 58; p^4 formula from S_p 58
+1039 at 1/324 (A+Bn = 13+80n, c_z = -21): primes 11<=p<300 admissible: 57 (split 26); T1 law 57; hat Y law 57; u~_(p-1) == chi c^(p-1) 57; p^4 formula from S_p 57
+1039 at 1/39204 (A+Bn = 899+9520n, c_z = -69): primes 11<=p<300 admissible: 53 (split 26); T1 law 53; hat Y law 53; u~_(p-1) == chi c^(p-1) 53; p^4 formula from S_p 53
+1039 at -1/108 (A+Bn = 13+56n, c_z = 24): primes 11<=p<300 admissible: 57 (split 26); T1 law 57; hat Y law 57; u~_(p-1) == chi c^(p-1) 57; p^4 formula from S_p 57
+1039 at -1/2700 (A+Bn = 253+1976n, c_z = 114): primes 11<=p<300 admissible: 54 (split 25); T1 law 54; hat Y law 54; u~_(p-1) == chi c^(p-1) 54; p^4 formula from S_p 54
+1039 at -1/24300 (A+Bn = 2239+22568n, c_z = 240): primes 11<=p<300 admissible: 56 (split 25); T1 law 56; hat Y law 56; u~_(p-1) == chi c^(p-1) 56; p^4 formula from S_p 56
+1039 at -1/12 (A+Bn = 3+8n, c_z = 6): primes 11<=p<300 admissible: 58 (split 27); T1 law 58; hat Y law 58; u~_(p-1) == chi c^(p-1) 58; p^4 formula from S_p 58
+1039 at 1/54 (A+Bn = 1+5n, c_z = -33/8): primes 11<=p<300 admissible: 57 (split 27); T1 law 57; hat Y law 57; u~_(p-1) == chi c^(p-1) 57; p^4 formula from S_p 57
+L9 at 1/640332 (A+Bn = 58831+786638n, c_z = -561): primes 11<=p<300 admissible: 53 (split 24); T1 law 53; hat Y law 53; u~_(p-1) == chi c^(p-1) 53; p^4 formula from S_p 53
+L9 at -1/54 (A+Bn = 2+7n, c_z = 33/8): primes 11<=p<300 admissible: 57 (split 27); T1 law 57; hat Y law 57; u~_(p-1) == chi c^(p-1) 57; p^4 formula from S_p 57
+L9 at -1/243 (A+Bn = 26+133n, c_z = 39): primes 11<=p<300 admissible: 56 (split 25); T1 law 56; hat Y law 56; u~_(p-1) == chi c^(p-1) 56; p^4 formula from S_p 56
