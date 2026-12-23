@@ -1,0 +1,470 @@
+{
+ "constants": {
+  "-1/12": {
+   "kappa": "-3*sqrt(3)",
+   "d_F": 12,
+   "Lambda": "1/6",
+   "places": [
+    {
+     "p": "2",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "16",
+     "DFv": "4",
+     "disc": "4",
+     "L": "2/3",
+     "vol": "1/2",
+     "N_local": "4/3",
+     "N_literal": "4/3"
+    },
+    {
+     "p": "3",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "9",
+     "DFv": "3",
+     "disc": "3",
+     "L": "3/4",
+     "vol": "sqrt(3)/3",
+     "N_local": "3*sqrt(3)/4",
+     "N_literal": "3*sqrt(3)/4"
+    }
+   ],
+   "const_local": "sqrt(3)",
+   "const_literal": "sqrt(3)",
+   "gamma_local": "6",
+   "gamma_literal": "6",
+   "gamma_fitted": "6",
+   "closed_form": "6"
+  },
+  "1/100": {
+   "kappa": "3*sqrt(6)/2",
+   "d_F": 24,
+   "Lambda": "1/3",
+   "places": [
+    {
+     "p": "2",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "64",
+     "DFv": "8",
+     "disc": "8",
+     "L": "2/3",
+     "vol": "sqrt(2)/4",
+     "N_local": "4*sqrt(2)/3",
+     "N_literal": "4*sqrt(2)/3"
+    },
+    {
+     "p": "3",
+     "deg": "2",
+     "chi": "1",
+     "DEv": "9",
+     "DFv": "3",
+     "disc": "3",
+     "L": "3/2",
+     "vol": "sqrt(3)/3",
+     "N_local": "3*sqrt(3)/2",
+     "N_literal": "3*sqrt(3)/2"
+    }
+   ],
+   "const_local": "sqrt(6)",
+   "const_literal": "sqrt(6)",
+   "gamma_local": "-6",
+   "gamma_literal": "-6",
+   "gamma_fitted": "-6",
+   "closed_form": "-6"
+  },
+  "1/54": {
+   "kappa": "3",
+   "d_F": 1,
+   "Lambda": "1/3",
+   "places": [
+    {
+     "p": "2",
+     "deg": "1",
+     "chi": "-1",
+     "DEv": "1",
+     "DFv": "1",
+     "disc": "1",
+     "L": "2/3",
+     "vol": "1",
+     "N_local": "2/3",
+     "N_literal": "2/3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "sqrt(3)"
+    }
+   ],
+   "const_local": "1/2",
+   "const_literal": "1/2",
+   "gamma_local": "-1",
+   "gamma_literal": "-1",
+   "gamma_fitted": "-1 (overall factor of S_+ - S_-)",
+   "closed_form": null
+  },
+  "-1/108": {
+   "kappa": "-3*sqrt(7)",
+   "d_F": 28,
+   "Lambda": "4/3",
+   "places": [
+    {
+     "p": "2",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "16",
+     "DFv": "4",
+     "disc": "4",
+     "L": "2/3",
+     "vol": "1/2",
+     "N_local": "4/3",
+     "N_literal": "4/3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "7",
+     "deg": "2",
+     "chi": "1",
+     "DEv": "49",
+     "DFv": "7",
+     "disc": "7",
+     "L": "7/6",
+     "vol": "sqrt(7)/7",
+     "N_local": "7*sqrt(7)/6",
+     "N_literal": "7*sqrt(7)/6"
+    }
+   ],
+   "const_local": "sqrt(7)/2",
+   "const_literal": "3*sqrt(7)/2",
+   "gamma_local": "7",
+   "gamma_literal": "21",
+   "gamma_fitted": "7",
+   "closed_form": "14"
+  },
+  "1/324": {
+   "kappa": "3*sqrt(10)/2",
+   "d_F": 40,
+   "Lambda": "4/3",
+   "places": [
+    {
+     "p": "2",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "64",
+     "DFv": "8",
+     "disc": "8",
+     "L": "2/3",
+     "vol": "sqrt(2)/4",
+     "N_local": "4*sqrt(2)/3",
+     "N_literal": "4*sqrt(2)/3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "5",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "25",
+     "DFv": "5",
+     "disc": "5",
+     "L": "5/6",
+     "vol": "sqrt(5)/5",
+     "N_local": "5*sqrt(5)/6",
+     "N_literal": "5*sqrt(5)/6"
+    }
+   ],
+   "const_local": "sqrt(10)/2",
+   "const_literal": "3*sqrt(10)/2",
+   "gamma_local": "-5",
+   "gamma_literal": "-15",
+   "gamma_fitted": "-5",
+   "closed_form": "-10"
+  },
+  "-1/2700": {
+   "kappa": "-3*sqrt(19)",
+   "d_F": 76,
+   "Lambda": "4/3",
+   "places": [
+    {
+     "p": "2",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "16",
+     "DFv": "4",
+     "disc": "4",
+     "L": "2/3",
+     "vol": "1/2",
+     "N_local": "4/3",
+     "N_literal": "4/3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "19",
+     "deg": "2",
+     "chi": "1",
+     "DEv": "361",
+     "DFv": "19",
+     "disc": "19",
+     "L": "19/18",
+     "vol": "sqrt(19)/19",
+     "N_local": "19*sqrt(19)/18",
+     "N_literal": "19*sqrt(19)/18"
+    }
+   ],
+   "const_local": "sqrt(19)/2",
+   "const_literal": "3*sqrt(19)/2",
+   "gamma_local": "19",
+   "gamma_literal": "57",
+   "gamma_fitted": "19",
+   "closed_form": "38"
+  },
+  "-1/24300": {
+   "kappa": "-3*sqrt(31)",
+   "d_F": 124,
+   "Lambda": "4/3",
+   "places": [
+    {
+     "p": "2",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "16",
+     "DFv": "4",
+     "disc": "4",
+     "L": "2/3",
+     "vol": "1/2",
+     "N_local": "4/3",
+     "N_literal": "4/3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "31",
+     "deg": "2",
+     "chi": "1",
+     "DEv": "961",
+     "DFv": "31",
+     "disc": "31",
+     "L": "31/30",
+     "vol": "sqrt(31)/31",
+     "N_local": "31*sqrt(31)/30",
+     "N_literal": "31*sqrt(31)/30"
+    }
+   ],
+   "const_local": "sqrt(31)/2",
+   "const_literal": "3*sqrt(31)/2",
+   "gamma_local": "31",
+   "gamma_literal": "93",
+   "gamma_fitted": "31",
+   "closed_form": "62"
+  },
+  "1/39204": {
+   "kappa": "3*sqrt(34)/4",
+   "d_F": 136,
+   "Lambda": "4/3",
+   "places": [
+    {
+     "p": "2",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "64",
+     "DFv": "8",
+     "disc": "8",
+     "L": "2/3",
+     "vol": "sqrt(2)/4",
+     "N_local": "4*sqrt(2)/3",
+     "N_literal": "4*sqrt(2)/3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "3",
+     "deg": "1",
+     "chi": "0",
+     "DEv": "3",
+     "DFv": "1",
+     "disc": "sqrt(3)",
+     "L": "1",
+     "vol": "1",
+     "N_local": "sqrt(3)",
+     "N_literal": "3"
+    },
+    {
+     "p": "17",
+     "deg": "2",
+     "chi": "-1",
+     "DEv": "289",
+     "DFv": "17",
+     "disc": "17",
+     "L": "17/18",
+     "vol": "sqrt(17)/17",
+     "N_local": "17*sqrt(17)/18",
+     "N_literal": "17*sqrt(17)/18"
+    }
+   ],
+   "const_local": "sqrt(34)/2",
+   "const_literal": "3*sqrt(34)/2",
+   "gamma_local": "-17/2",
+   "gamma_literal": "-51/2",
+   "gamma_fitted": "-17/2",
+   "closed_form": "-17"
+  }
+ },
+ "recheck": {
+  "-1/108": {
+   "gamma": "7",
+   "n_tested": 33,
+   "min_digits": 39,
+   "n1_prediction": {
+    "2": "-2",
+    "3": "2"
+   }
+  },
+  "1/324": {
+   "gamma": "-5",
+   "n_tested": 33,
+   "min_digits": 46,
+   "n1_prediction": {
+    "2": "-2",
+    "3": "1"
+   }
+  },
+  "-1/2700": {
+   "gamma": "19",
+   "n_tested": 29,
+   "min_digits": 41,
+   "n1_prediction": {
+    "2": "-2",
+    "3": "-4",
+    "5": "4"
+   }
+  },
+  "-1/24300": {
+   "gamma": "31",
+   "n_tested": 29,
+   "min_digits": 44,
+   "n1_prediction": {
+    "2": "10",
+    "3": "6",
+    "5": "-8"
+   }
+  },
+  "1/39204": {
+   "gamma": "-17/2",
+   "n_tested": 31,
+   "min_digits": 45,
+   "n1_prediction": {
+    "2": "2",
+    "3": "-5/2",
+    "11": "1/2"
+   }
+  }
+ }
+}
