@@ -386,3 +386,4 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ### 2026-12-23 (thread "Finish T1 and Y for L8") — TAKING
 - 2026-12-23 09:05 UTC STARTED: the law for Y modulo p for L8 at 1/64 (and the other four series if the method allows), then d_2 / Conjecture B for L8 at 1/64. EDITING sec/digits.tex locally: new material right after rem:L8Ytarget (before the next subsubsection), plus one-sentence pointers in rem:L8Yred(2) and rem:L8Ytarget if a result is proved. NOT touching the T1 block (thm:L8T1law etc.), the L8 archimedean part, the abstract/intro, or sec/families.tex. Scripts under scripts/L8_Y/.
+- 2026-12-23 09:10 UTC STOPPED on the user's word before any paper edit. Claim on sec/digits.tex (after rem:L8Ytarget) RELEASED. Nothing proved; no paper or script changes.
