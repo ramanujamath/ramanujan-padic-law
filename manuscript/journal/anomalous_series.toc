@@ -79,9 +79,9 @@
 \contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{365}{subsection.10.1}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{374}{section*.57}%
 \contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{396}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{403}{section*.58}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{404}{section*.58}%
 \contentsline {section}{\tocsection {}{11}{Open problems}}{416}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{425}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{427}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{429}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{429}{section*.59}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{428}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{430}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{430}{section*.59}%
