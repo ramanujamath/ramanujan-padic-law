@@ -3558,6 +3558,25 @@ Theorem~\ref{thm:identityI} and Proposition~\ref{prop:afromI}.
 
 So of the five closed forms of Observation~\ref{obs:f72Cclosed}, (a) is proved, and (C0), (C3), (C1$'$), (C2$'$) reduce to (b)--(e): the third digit of the logarithmic congruence, the second digit of $\mathfrak a_2-\mathfrak a_1$, and two relations among $\mathfrak b_{KK},\mathfrak b_{aK},\mathfrak b_{aa}$, together with the $v^3$ coefficient of (G$_{p,j}$). The sum of the second solution at the other singular point, $\sum(-1)^r\sigma_r/r$ (Theorem~\ref{thm:f1039route}), is not reached by this argument, which works on the chain $i\ge1$ at $-1$.
 
+Given Corollary~\ref{cor:aproved} and Theorem~\ref{thm:f72Clow} (with $q\equiv3q_p(2)$ and $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi_{-3}(p)L(3-p,\chi_{-3})\pmod p$), the four remaining conditions match (b)--(e) one by one: (C3) is equivalent to (d), (C0) to $9\text{(d)}+\text{(e)}$, (C2$'$) to (c) given (d) and (e), and (C1$'$) to (b) given (c), (d) and (e). Three of the four lie on one line.
+
+\begin{proposition}[the line $N=0$]\label{prop:Nzero}
+For $p\ge5$ let $\Psi_p(x)=\sum_{r=0}^{p-1}\frac x{x-r}\,8^{-r}\varrho^{\rm6A}_r(-x)$, a power series in $x$ with $p$-integral coefficients (the term $r=0$ is $1$). Then
+\[
+\Psi_p(x)=1+\mathfrak a_0x+(\mathfrak a_2-\mathfrak a_1)x^2+(\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa})x^3+O(x^4).
+\]
+So (b), (c) and (d) of Observation~\ref{obs:f72Cclosed} together say that, with $B=B_{p-3}$,
+\[
+\Psi_p(x)\equiv\exp\Bigl(-\frac xp\log_p8^{p-1}\Bigr)+\frac7{12}\,pB\,x^2+\frac14\,B\,x^3,
+\]
+in the coefficient of $x$ modulo $p^3$, of $x^2$ modulo $p^2$ and of $x^3$ modulo $p$.
+\end{proposition}
+\begin{proof}
+In Step~1 of the proof of Theorem~\ref{thm:f72DLred}, $ap\,c_re_r(a,K)=8^{-r}\binom{Np}{Kp+r}^\circ/\binom{Np}{Kp}^\circ=8^{-r}\Gamma(1+X)\Gamma(1+Y)/(\Gamma(1+X-r)\Gamma(1+Y+r))$ with $X=ap$, $Y=Kp$, and $\log e_r=-\sum_{m\ge1}\bigl(X^mH^{(m)}_{r-1}+(-1)^{m-1}Y^mH^{(m)}_r\bigr)/m$; so $\Phi=1+\sum_{0<r<p}ap\,c_re_r\varrho^{\rm6A\pm}_r(Y)$ is a power series in $X,Y$ whose coefficients up to total degree $3$ are, by definition, $1$, $\mathfrak a_0$, $\mathfrak a_2$, $\mathfrak a_1$ and $\mathfrak b_{aa},\mathfrak b_{aK},\mathfrak b_{KK}$ (times $X$). On $Y=-X=-x$ the Gamma quotient is $x(x-1)\cdots(x-r+1)/((1-x)\cdots(r-x))=(-1)^{r-1}x/(r-x)$, and $\varrho^{\rm6A\pm}_r(-x)=(-1)^r\varrho^{\rm6A}_r(-x)$, which gives $\Psi_p$. Directly: $\mathfrak a_2-\mathfrak a_1=\sum c_r(\varphi_0[r]/r-\varphi_1[r])$ and $\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa}=\sum c_r(\varphi_2[r]-\varphi_1[r]/r+\varphi_0[r]/r^2)$, by $H_r-H_{r-1}=1/r$. The coefficients of the exponential are $-L$, $\frac12L^2$, $-\frac16L^3$ with $L=\frac1p\log_p8^{p-1}\equiv q-\frac p2q^2+\frac{p^2}3q^3\pmod{p^3}$; with $q\equiv3q_p(2)+3pq_p(2)^2\pmod{p^2}$ they give (b), (c) and (d).
+\end{proof}
+
+So (b)--(d) say that the truncated Franel Frobenius solution, integrated against $ds/s$ from $0$ to the singular point $\frac18$, is a $p$-adic exponential up to two multiples of $B_{p-3}$: with $v=-x$, $\Psi_p=8^v\,v\int_0^{1/8}\sum_{r<p}\varrho^{\rm6A}_r(v)s^{r+v}\,\frac{ds}s$. The coefficient of $x$ is (b), $\sum_{0<k<p}\frac{f_k}{k8^k}\equiv\frac1p\log_p8^{p-1}\equiv3q_p(2)-\frac32pq_p(2)^2+p^2q_p(2)^3\pmod{p^3}$. A public listing attributes a proof of exactly this congruence to a preprint of G.-S.~Mao (December 2023, DOI 10.13140/RG.2.2.23378.73922), and of $\sum_{k=1}^{p-1}\frac{f_{k-1}}{k8^{k-1}}\equiv-p^2B_{p-3}\pmod{p^3}$ to another (April 2024, DOI 10.13140/RG.2.2.28230.48964). We have not been able to read either preprint, so nothing here relies on them; both congruences hold at all primes $11\le p<2000$. The reflection of Lemma~\ref{lem:franelrefl} does not reach (b) or (c), which are needed modulo $p^3$ and $p^2$, and it turns (d) into a sum at $-1$ with the index shifted and the parameter deformed, for which the argument of Proposition~\ref{prop:afromI} would need the Ap\'ery--Franel transform of the deformed solutions $\varrho^{\rm6A}_k(w)$; we have not found its closed form. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/nzero_line.py}.)
+
 
 
 

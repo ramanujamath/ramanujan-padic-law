@@ -77,3 +77,8 @@ numerical check (mpmath): d/ddelta sum_{j>=1} R(k,j+delta)c(k,j+delta)/(j+delta)
     bilateral sum, k=2, delta=0.1,0.3,-0.2: ['-180.0', '-180.0', '-180.0']
     bilateral sum, k=3, delta=0.1,0.3,-0.2: ['-1504.0', '-1504.0', '-1504.0']
     bilateral sum, k=4, delta=0.1,0.3,-0.2: ['-12340.0', '-12340.0', '-12340.0']
+## nzero_line.py 2000 (prop:Nzero)
+(1) p=11 Taylor coefficients of Psi = [1, a0, a2-a1, bKK-baK+baa] mod p^4: [True, True, True, True]
+(1) p=13 Taylor coefficients of Psi = [1, a0, a2-a1, bKK-baK+baa] mod p^4: [True, True, True, True]
+(2) at 299 primes 11<=p<2000, failures of the x, x^2, x^3 coefficients: [0, 0, 0]
+(3) failures of the two congruences of Mao: [0, 0]

@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798016331.79529 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798016336.63799 0
+["pdflatex"] 1798016901.52272 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798016905.96363 0
   "/etc/texmf/web2c/texmf.cnf" 1798007165.92422 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk" 1798007215.5261 22480 6a1f7920c759c03f9924c586fea0939d ""
   "/root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk" 1798007219.95482 28952 2d813ea5b6deefbaf98a33203cae74ca ""
@@ -175,10 +175,10 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1798007170.67391 165012 f177baa1c39a3ebd62c3096a43521a0d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1798007175 6831280 5036c1737ce598b1fba7340e02e9cd3a ""
-  "anomalous_series.aux" 1798016336.22435 91089 d0758673814c1c4e8ed9dc67721075e8 "pdflatex"
-  "anomalous_series.out" 1798016336.22835 13390 94b07c2e2dc11870d2202fc9741592a0 "pdflatex"
+  "anomalous_series.aux" 1798016905.50292 91158 9d5d50b9ce93e3fe9ef31357a0ae7387 "pdflatex"
+  "anomalous_series.out" 1798016905.51092 13390 94b07c2e2dc11870d2202fc9741592a0 "pdflatex"
   "anomalous_series.tex" 1798006129.25788 5942 da69513d80c17d1a9d775748a78805d9 ""
-  "anomalous_series.toc" 1798016336.22835 9252 39c9665bb91bae924f29a209d4ba6d80 "pdflatex"
+  "anomalous_series.toc" 1798016905.51092 9252 67e167bceabc8a8099982034bea704f7 "pdflatex"
   "sec/anomalous_table.tex" 1798006129.25788 8453 bfc6562d094017ad9248b149ac0da70e ""
   "sec/app_numerics.tex" 1798006129.26119 11467 c1f982d2a0e2a0ee6f895b92abcc2fbe ""
   "sec/app_repro.tex" 1798006129.26119 873 e387a55b15725ce8add51e3e8d6fc642 ""
@@ -187,12 +187,12 @@
   "sec/biblio.tex" 1798006129.26119 23423 7c2b18ca808d935383d7c44dcad9bc62 ""
   "sec/conj.tex" 1798006129.26119 12749 ab68153dd86b4c5ae440e038463ed6c9 ""
   "sec/cycles.tex" 1798006677.3979 172097 38c8f0d6e1b1bb0f5a5670ed3710f315 ""
-  "sec/digits.tex" 1798016291.05358 1015306 571928595e559d362d929bb045d8f451 ""
+  "sec/digits.tex" 1798016896.88692 1018831 4bba5c7d9a16f4dce730800726cbb9d1 ""
   "sec/families.tex" 1798016262.14435 284814 9d26a15687fc0bb97627006fb2a3a8a8 ""
   "sec/form.tex" 1798006129.26588 29739 99cf96be1533a9aed99be7bcc19b14f2 ""
   "sec/inert.tex" 1798006129.26988 75038 fdbf14b138bbbf70c09b104e961797ee ""
   "sec/intro.tex" 1798006129.26988 30867 8dac0c534173f155733e64a00f6f85ae ""
-  "sec/open.tex" 1798016291.05436 47077 4a7e2f4320a72ae299d0a00c15befc24 ""
+  "sec/open.tex" 1798016896.89038 47251 196ab27c5cb003b7cedfdce3a34e6f13 ""
   "sec/ordinary.tex" 1798006129.26988 324777 790eb9e849eb8edf3e11c1da0087efeb ""
   "sec/structure.tex" 1798006129.26988 17299 2c034b647861d76b225f26c71fafcd17 ""
   (generated)
