@@ -3441,6 +3441,18 @@ With Theorem~\ref{thm:f72Clow}, write $\mathfrak a_0\equiv-q+\frac p2q^2+p^2x_p\
 \end{enumerate}
 the third digits of (C1) and (C2). (C1$'$) involves the third digit $x_p$ of the logarithmic congruence, numerically $x_p\equiv-\frac{q^3}3$ (that is, $\mathfrak a_0\equiv-\frac1p\log_p(8^{p-1})\pmod{p^3}$, Observation~\ref{obs:f72DLred}(1)); the other three are relations among the weight-three quantities $\mathfrak a_1q$, $q^3$, $\mathfrak b_{KK}$, $\mathfrak b_{aK}$, $\mathfrak b_{aa}$, $\mathfrak s$, $y_p$ and $B_{p-3}$, none of which, apart from $\mathfrak a_1q$, we can evaluate. The coefficients of $v^0$, $v^1$, $v^2$ of (G$_{p,j}$) are Theorem~\ref{thm:DL6A}, because $G\equiv(-1)^k\varrho^{\rm6A}\pmod{v^3}$; only its coefficient of $v^3$, which is the Lucas law for $p^3E_{jp}$ of Observation~\ref{obs:interp1767}, is open. So (C0), (C3), (C1$'$) and (C2$'$) alone give (DL$_p$) for $(17,6,72)$ modulo $(p^4,v^3)$, and with the law for $p^3E_{jp}$ they give it modulo $(p^4,v^4)$, hence (E). All of them hold at every prime tested (Observation~\ref{obs:f72DLred}; (C1$'$), (C2$'$) and $x_p\equiv-\frac{q^3}3$ also directly at $11\le p<2000$, and the three congruences of Theorem~\ref{thm:f72Clow} at $5\le p<2000$, in \repofile{scripts/conjB_E_interp/f72_DL_reduction/lower_digits.py}).
 
+\begin{observation}[closed forms among the one-block sums]\label{obs:f72Cclosed}
+With $x_p,y_p$ as above, $q=q_p(8)$, $B=B_{p-3}$, the following hold at all $665$ primes $11\le p<5000$, modulo $p$:
+\begin{enumerate}
+\item[(a)] $\mathfrak s\equiv\frac72B$, that is, $\displaystyle\sum_{0<r<p}\frac{\sigma_r}{r\,8^r}\equiv\frac7{16}B_{p-3}$, where $\sigma$ is the second solution of the Franel recurrence with $\sigma_0=0$, $\sigma_1=1$ (so $\mathfrak t_r=8(-1)^{r-1}\sigma_r$);
+\item[(b)] $x_p\equiv-\frac{q^3}3$, the third digit of $\mathfrak a_0\equiv-\frac1p\log_p(8^{p-1})$;
+\item[(c)] $y_p\equiv\frac7{12}B-\frac{27}2q_p(2)^3$;
+\item[(d)] $\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa}\equiv\frac14B-\frac92q_p(2)^3$;
+\item[(e)] $7\mathfrak b_{KK}+\mathfrak b_{aK}-9\mathfrak b_{aa}\equiv\frac{49}4B+\frac{81}2q_p(2)^3+30\,q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$.
+\end{enumerate}
+They were found by a lattice search over $60$ primes $17\le p<400$ among $\mathfrak b_{KK}$, $\mathfrak b_{aK}$, $\mathfrak b_{aa}$, $\mathfrak s$, $x_p$, $y_p$, $B$, the cubic monomials in $q_p(2)$, $q_p(3)$, and $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$, $q_p(3)H^{(2)}_{\lfloor p/3\rfloor}$; every relation found is a combination of (a)--(e). (C0), (C3), (C1$'$), (C2$'$) are linear combinations of (a)--(e), and together with (b) they span the same space. So, granted the logarithmic congruence modulo $p^3$, the four remaining congruences say exactly that the sum of the second Franel solution in (a), and the second digit of $\mathfrak a_2-\mathfrak a_1$ in (c), have the closed forms shown, and that the three weight-three sums $\mathfrak b_{KK},\mathfrak b_{aK},\mathfrak b_{aa}$ satisfy the two relations (d), (e). The space they span leaves one combination free, which carries $\kappa_p=p^3(16\mathfrak b_{KK}-\frac{401}9B)$; this matches Remark~\ref{rem:f72Elimit}(2), where no closed form for $\kappa_p$ was found. None of (a)--(e) is proved. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/closed_forms.py}, which also checks the span statements symbolically.)
+\end{observation}
+
 
 
 

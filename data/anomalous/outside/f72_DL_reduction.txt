@@ -34,3 +34,6 @@ a_p, kappa_p of the theorem against r_p(pv): primes 74 failures 0
 primes 299 failures 0
 ## lower_digits.py 2000 (thm:f72Clow, (C1'), (C2'))
 primes 5<=p<2000: 301; failures: {'thm1': 0, 'thm2': 0, 'thm2_double_sum': 0, 'thm3': 0, "C1'": 0, "C2'": 0, 'x_p': 0}
+## closed_forms.py 5000 (obs:f72Cclosed)
+rank of (a)-(e): 5 ; (C0),(C3),(C1'),(C2') in their span: True ; span of the four + (b) = span of (a)-(e): True
+primes 11<=p<5000: 665; failures of (a)-(e): [0, 0, 0, 0, 0]
