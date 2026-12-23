@@ -1,0 +1,19 @@
+(1) scalar congruences (N1), (N2)
+  Leg54: 74/74 primes 11<=p<400 (also alpha_p == 729 chi L, sigma == -chi L/2, beta == 21L/2)
+  L8: N1 21/21, N2 21/21  (11<=p<100)
+  (10,3,9): N1 21/21, N2 21/21  (11<=p<100)
+  Leg32: N1 21/21, N2 21/21  (11<=p<100)
+  Leg54: N1 21/21, N2 21/21  (11<=p<100)
+  6A: N1 21/21, N2 21/21  (11<=p<100)
+  (17,6,72): N1 21/21, N2 21/21  (11<=p<100)
+  L9: N1 21/21, N2 21/21  (11<=p<100)
+  L5: N1 21/21, N2 21/21  (11<=p<100)
+(2) q-series checks for Leg54 (first 12 coefficients)
+  p=7: U-law mod p^3 True; U(hx^(p+1)) law mod p^2 True; Gamma p-integral True; Gamma law True
+  p=11: U-law mod p^3 True; U(hx^(p+1)) law mod p^2 True; Gamma p-integral True; Gamma law True
+  p=13: U-law mod p^3 True; U(hx^(p+1)) law mod p^2 True; Gamma p-integral True; Gamma law True
+(3) transport forms and blocks (Leg54)
+  identity T(n) = sum (2(-1)^(i-1)-1)/i^2 for n<=11: True
+  blocks A==C==-18chiL, B==9chiL, (N1) sum, (N2) p^2E_p: 26/26 primes 11<=p<120
+(4) T_1 law at z=1/8748 directly from the companion
+  all primes: 73/73; p == 1 mod 3: 36/36  (11<=p<400, p != 17)
