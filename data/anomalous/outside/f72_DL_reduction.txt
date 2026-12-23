@@ -58,3 +58,10 @@ primes 11<=p<3000: 426; failures: {'R': 0, 'p2sig': 0, 'Z': 0, 'A': 0, 'Ap': 0, 
 (5) closed form 8 sigma_n = sum_k C(n,k)^3 (H2_k+H2_{n-k}+3(H_k-H_{n-k})^2), n<=30: True
 (5) sigma_{p-1} == 7pB/48 mod p^2 and sum_{m<p}(2m+1)B_m == 4p sigma_{p-1} mod p^3 at 426 primes 11<=p<3000: failures 0, 0
 (5) B_n forcing 2(2n+1), n<=18: True ; sum_{m<n}(2m+1)B_m = n^2 sum_k C(n-1,k)C(n+k,k)sigma_k/(k+1), n<=19: True
+## apery_identity.py 200 (prop:afromI, obs:identityI)
+(1) (I_n) exact for n<36: True; modulo 2^61-1 for n<200: True
+(2) Gosper: G(m+1,x)/T - G(m,x)/T = 2*m + 1
+    sum_{m<n}(2m+1)B_m formula, n<36: True
+(3) at 42 primes 11<=p<200, failures of [middle==7B/12, rest==R, R==0]: [0, 0, 0]
+(4) sigma_k = rho_k for k<20: True
+numerical check (mpmath): d/ddelta sum_{j>=1} R(k,j+delta)c(k,j+delta)/(j+delta) at 0 vanishes for k=1..6
