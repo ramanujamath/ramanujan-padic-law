@@ -1,0 +1,5 @@
+chi_8 on a, b, u_+, u_-: [1, -1, 1, -1]
+z0 = 1/64: G_2(tau,Z_8) = 0.308766906, G^eps(tau_z0,u_-) = 0.200094485, log(W^-1)/(2 sqrt(d/2)) = 0.200094356
+    G_2(tau,Z_8) + G^eps(tau_z0,u_-) = 0.508861391, quadratic value (obs) = 0.508861278, predicted G_2(tau,Z_8) = 0.308766922
+z0 = 1/1600: G_2(tau,Z_8) = 0.008112186, G^eps(tau_z0,u_-) = 0.171776185, log(W^-1)/(2 sqrt(d/2)) = 0.171776181
+    G_2(tau,Z_8) + G^eps(tau_z0,u_-) = 0.179888371, quadratic value (obs) = 0.179888392, predicted G_2(tau,Z_8) = 0.008112211
