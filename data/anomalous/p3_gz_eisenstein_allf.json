@@ -1,0 +1,576 @@
+{
+ "description": "Round 9 of the conj:P3 work (sec/cycles.tex, lem:P3loc23, thm:P3archEisall, obs:P3twoEis): the identity of Outputs of the modes local, hensel, perx, two.",
+ "rows": [
+  {
+   "mode": "hensel",
+   "z": "1/100",
+   "p": 2,
+   "e": 3,
+   "j0": 5,
+   "a": 4,
+   "solutions": 8192,
+   "max_u2": -1,
+   "min_ordv_on_basis": -3,
+   "dord": 3
+  },
+  {
+   "mode": "hensel",
+   "z": "-1/12",
+   "p": 2,
+   "e": 3,
+   "j0": 5,
+   "a": 4,
+   "solutions": 8192,
+   "max_u2": 0,
+   "min_ordv_on_basis": -2,
+   "dord": 2
+  },
+  {
+   "mode": "hensel",
+   "z": "1/100",
+   "p": 3,
+   "e": 2,
+   "j0": 3,
+   "a": 3,
+   "solutions": 78732,
+   "max_u2": 0,
+   "min_ordv_on_basis": -1,
+   "dord": 1
+  },
+  {
+   "mode": "hensel",
+   "z": "-1/12",
+   "p": 3,
+   "e": 2,
+   "j0": 3,
+   "a": 3,
+   "solutions": 78732,
+   "max_u2": 0,
+   "min_ordv_on_basis": -1,
+   "dord": 1
+  },
+  {
+   "mode": "local",
+   "z": "1/100",
+   "p": 2,
+   "e": 6,
+   "a": 4,
+   "K": 12,
+   "polys": [
+    {
+     "y_mod_p": 0,
+     "coeffs": [
+      "1/2",
+      "0",
+      "-1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 64
+    },
+    {
+     "y_mod_p": 1,
+     "coeffs": [
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 64
+    }
+   ]
+  },
+  {
+   "mode": "local",
+   "z": "-1/12",
+   "p": 2,
+   "e": 6,
+   "a": 4,
+   "K": 12,
+   "polys": [
+    {
+     "y_mod_p": 0,
+     "coeffs": [
+      "1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 64
+    },
+    {
+     "y_mod_p": 1,
+     "coeffs": [
+      "1/2",
+      "0",
+      "-1/2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 64
+    }
+   ]
+  },
+  {
+   "mode": "local",
+   "z": "1/100",
+   "p": 3,
+   "e": 3,
+   "a": 3,
+   "K": 6,
+   "polys": [
+    {
+     "y_mod_p": 0,
+     "coeffs": [
+      "1/3",
+      "0",
+      "-1/3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 162
+    },
+    {
+     "y_mod_p": 1,
+     "coeffs": [
+      "1/3",
+      "1/3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 162
+    },
+    {
+     "y_mod_p": 2,
+     "coeffs": [
+      "1/3",
+      "-1/3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 162
+    }
+   ]
+  },
+  {
+   "mode": "local",
+   "z": "-1/12",
+   "p": 3,
+   "e": 3,
+   "a": 3,
+   "K": 6,
+   "polys": [
+    {
+     "y_mod_p": 0,
+     "coeffs": [
+      "1/3",
+      "0",
+      "-1/3",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 162
+    },
+    {
+     "y_mod_p": 1,
+     "coeffs": [
+      "1/3",
+      "1/3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 162
+    },
+    {
+     "y_mod_p": 2,
+     "coeffs": [
+      "1/3",
+      "-1/3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "classes": 162
+    }
+   ]
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 1,
+   "x_values": 2,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 5,
+   "x_values": 12,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 7,
+   "x_values": 17,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 11,
+   "x_values": 26,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 13,
+   "x_values": 31,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 17,
+   "x_values": 41,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 19,
+   "x_values": 46,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 25,
+   "x_values": 61,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 35,
+   "x_values": 85,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 49,
+   "x_values": 120,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "1/100",
+   "f": 77,
+   "x_values": 188,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 1,
+   "x_values": 1,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 5,
+   "x_values": 8,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 7,
+   "x_values": 12,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 11,
+   "x_values": 19,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 13,
+   "x_values": 22,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 17,
+   "x_values": 29,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 19,
+   "x_values": 32,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 23,
+   "x_values": 39,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 25,
+   "x_values": 43,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 35,
+   "x_values": 60,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 49,
+   "x_values": 84,
+   "mismatches": []
+  },
+  {
+   "mode": "perx",
+   "z": "-1/12",
+   "f": 77,
+   "x_values": 133,
+   "mismatches": []
+  },
+  {
+   "mode": "two",
+   "z": "1/100",
+   "rows": [
+    {
+     "n": 1,
+     "diff2_part": "-1/18",
+     "a_n": 1,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 5,
+     "diff2_part": "-1/3",
+     "a_n": 6,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 7,
+     "diff2_part": "8/9",
+     "a_n": -16,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 11,
+     "diff2_part": "-2/3",
+     "a_n": 12,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 13,
+     "diff2_part": "-19/9",
+     "a_n": 38,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 17,
+     "diff2_part": "7",
+     "a_n": -126,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 19,
+     "diff2_part": "-10/9",
+     "a_n": 20,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 23,
+     "diff2_part": "-28/3",
+     "a_n": 168,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 25,
+     "diff2_part": "89/18",
+     "a_n": -89,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 29,
+     "diff2_part": "-5/3",
+     "a_n": 30,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 31,
+     "diff2_part": "44/9",
+     "a_n": -88,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 35,
+     "diff2_part": "16/3",
+     "a_n": -96,
+     "ratio": "-1/18"
+    },
+    {
+     "n": 37,
+     "diff2_part": "-127/9",
+     "a_n": 254,
+     "ratio": "-1/18"
+    }
+   ]
+  },
+  {
+   "mode": "two",
+   "z": "-1/12",
+   "rows": [
+    {
+     "n": 1,
+     "diff2_part": "1/18",
+     "a_n": 1,
+     "ratio": "1/18"
+    },
+    {
+     "n": 5,
+     "diff2_part": "1/3",
+     "a_n": 6,
+     "ratio": "1/18"
+    },
+    {
+     "n": 7,
+     "diff2_part": "-8/9",
+     "a_n": -16,
+     "ratio": "1/18"
+    },
+    {
+     "n": 11,
+     "diff2_part": "2/3",
+     "a_n": 12,
+     "ratio": "1/18"
+    },
+    {
+     "n": 13,
+     "diff2_part": "19/9",
+     "a_n": 38,
+     "ratio": "1/18"
+    },
+    {
+     "n": 17,
+     "diff2_part": "-7",
+     "a_n": -126,
+     "ratio": "1/18"
+    },
+    {
+     "n": 19,
+     "diff2_part": "10/9",
+     "a_n": 20,
+     "ratio": "1/18"
+    },
+    {
+     "n": 23,
+     "diff2_part": "28/3",
+     "a_n": 168,
+     "ratio": "1/18"
+    },
+    {
+     "n": 25,
+     "diff2_part": "-89/18",
+     "a_n": -89,
+     "ratio": "1/18"
+    },
+    {
+     "n": 29,
+     "diff2_part": "5/3",
+     "a_n": 30,
+     "ratio": "1/18"
+    },
+    {
+     "n": 31,
+     "diff2_part": "-44/9",
+     "a_n": -88,
+     "ratio": "1/18"
+    },
+    {
+     "n": 35,
+     "diff2_part": "-16/3",
+     "a_n": -96,
+     "ratio": "1/18"
+    },
+    {
+     "n": 37,
+     "diff2_part": "127/9",
+     "a_n": 254,
+     "ratio": "1/18"
+    }
+   ]
+  }
+ ]
+}
