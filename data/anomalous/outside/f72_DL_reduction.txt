@@ -65,3 +65,15 @@ primes 11<=p<3000: 426; failures: {'R': 0, 'p2sig': 0, 'Z': 0, 'A': 0, 'Ap': 0, 
 (3) at 42 primes 11<=p<200, failures of [middle==7B/12, rest==R, R==0]: [0, 0, 0]
 (4) sigma_k = rho_k for k<20: True
 numerical check (mpmath): d/ddelta sum_{j>=1} R(k,j+delta)c(k,j+delta)/(j+delta) at 0 vanishes for k=1..6
+## apery_identity.py 200 (round 8: thm:identityI, cor:aproved)
+(1) (I_n) exact for n<36: True; modulo 2^61-1 for n<200: True
+(2) Gosper: G(m+1,x)/T - G(m,x)/T = 2*m + 1
+    sum_{m<n}(2m+1)B_m formula, n<36: True
+(3) at 42 primes 11<=p<200, failures of [middle==7B/12, rest==R, R==0]: [0, 0, 0]
+(4) sigma_k = rho_k for k<20: True
+(5) Franel certificate: True
+    WZ certificate for Strehl at non-integer x: True
+    bilateral sum, k=1, delta=0.1,0.3,-0.2: ['-20.0', '-20.0', '-20.0']
+    bilateral sum, k=2, delta=0.1,0.3,-0.2: ['-180.0', '-180.0', '-180.0']
+    bilateral sum, k=3, delta=0.1,0.3,-0.2: ['-1504.0', '-1504.0', '-1504.0']
+    bilateral sum, k=4, delta=0.1,0.3,-0.2: ['-12340.0', '-12340.0', '-12340.0']

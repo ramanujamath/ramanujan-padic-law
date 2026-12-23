@@ -3450,7 +3450,7 @@ With $x_p,y_p$ as above, $q=q_p(8)$, $B=B_{p-3}$, the following hold at all $665
 \item[(d)] $\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa}\equiv\frac14B-\frac92q_p(2)^3$;
 \item[(e)] $7\mathfrak b_{KK}+\mathfrak b_{aK}-9\mathfrak b_{aa}\equiv\frac{49}4B+\frac{81}2q_p(2)^3+30\,q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$.
 \end{enumerate}
-They were found by a lattice search over $60$ primes $17\le p<400$ among $\mathfrak b_{KK}$, $\mathfrak b_{aK}$, $\mathfrak b_{aa}$, $\mathfrak s$, $x_p$, $y_p$, $B$, the cubic monomials in $q_p(2)$, $q_p(3)$, and $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$, $q_p(3)H^{(2)}_{\lfloor p/3\rfloor}$; every relation found is a combination of (a)--(e). (C0), (C3), (C1$'$), (C2$'$) are linear combinations of (a)--(e), and together with (b) they span the same space. So, granted the logarithmic congruence modulo $p^3$, the four remaining congruences say exactly that the sum of the second Franel solution in (a), and the second digit of $\mathfrak a_2-\mathfrak a_1$ in (c), have the closed forms shown, and that the three weight-three sums $\mathfrak b_{KK},\mathfrak b_{aK},\mathfrak b_{aa}$ satisfy the two relations (d), (e). The space they span leaves one combination free, which carries $\kappa_p=p^3(16\mathfrak b_{KK}-\frac{401}9B)$; this matches Remark~\ref{rem:f72Elimit}(2), where no closed form for $\kappa_p$ was found. None of (a)--(e) is proved; Proposition~\ref{prop:afromI} below reduces (a) to an exact identity. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/closed_forms.py}, which also checks the span statements symbolically.)
+They were found by a lattice search over $60$ primes $17\le p<400$ among $\mathfrak b_{KK}$, $\mathfrak b_{aK}$, $\mathfrak b_{aa}$, $\mathfrak s$, $x_p$, $y_p$, $B$, the cubic monomials in $q_p(2)$, $q_p(3)$, and $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$, $q_p(3)H^{(2)}_{\lfloor p/3\rfloor}$; every relation found is a combination of (a)--(e). (C0), (C3), (C1$'$), (C2$'$) are linear combinations of (a)--(e), and together with (b) they span the same space. So, granted the logarithmic congruence modulo $p^3$, the four remaining congruences say exactly that the sum of the second Franel solution in (a), and the second digit of $\mathfrak a_2-\mathfrak a_1$ in (c), have the closed forms shown, and that the three weight-three sums $\mathfrak b_{KK},\mathfrak b_{aK},\mathfrak b_{aa}$ satisfy the two relations (d), (e). The space they span leaves one combination free, which carries $\kappa_p=p^3(16\mathfrak b_{KK}-\frac{401}9B)$; this matches Remark~\ref{rem:f72Elimit}(2), where no closed form for $\kappa_p$ was found. (a) is proved in Corollary~\ref{cor:aproved} below; (b)--(e) are not. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/closed_forms.py}, which also checks the span statements symbolically.)
 \end{observation}
 
 \begin{lemma}[reflection for the two Franel solutions]\label{lem:franelrefl}
@@ -3499,7 +3499,7 @@ The exact transform is the proof of Lemma~\ref{lem:f72twist} with $\lambda=1$, $
 So the $(10,3,9)$ route proves six congruences for the one-block sums at the singular point $-1$, but the sum of the second solution there is left as one congruence, for instance the one for $\sum(-1)^kf_k/k$ modulo $p^3$, which holds at every prime tested. For (a) itself the chains can be crossed by summing over $n$ instead of splitting at $n=mp$, as Sun does for $f$ \cite[(1.5)]{SunFr}.
 
 \begin{observation}[(a) as an Ap\'ery-type congruence]\label{obs:apfr}
-Let $B_n=\sum_k\binom nk\binom{n+k}k\sigma_k$, so that $B_0=0$, $B_1=2$ and $(n+1)^3B_{n+1}-(34n^3+51n^2+27n+5)B_n+n^3B_{n-1}=2(2n+1)$ for $n\ge1$ (the Ap\'ery--Franel transform $A_n=\sum_k\binom nk\binom{n+k}kf_k$ of the second solution; the forcing is checked for $n\le12$). The kernel identity used by Sun, $\sum_{m<n}(2m+1)\binom{m+k}{2k}=\frac{n(n-k)}{k+1}\binom{n+k}{2k}$, holds for every sequence, so $\sum_{m=0}^{n-1}(2m+1)B_m=n^2\sum_k\binom{n-1}k\binom{n+k}k\frac{\sigma_k}{k+1}$. At $n=p$, with $\binom{p-1}k\binom{p+k}k\equiv(-1)^k\pmod{p^2}$ for $k\le p-2$, $\binom{2p-1}{p-1}\equiv1\pmod{p^3}$, Lemma~\ref{lem:franelrefl} and Proposition~\ref{prop:sigmap1}, this gives the proved equivalence
+Let $B_n=\sum_k\binom nk\binom{n+k}k\sigma_k$, so that $B_0=0$, $B_1=2$ and $(n+1)^3B_{n+1}-(34n^3+51n^2+27n+5)B_n+n^3B_{n-1}=2(2n+1)$ for $n\ge1$ (the Ap\'ery--Franel transform $A_n=\sum_k\binom nk\binom{n+k}kf_k$ of the second solution; the forcing is checked for $n\le12$). The kernel identity used by Sun, $\sum_{m<n}(2m+1)\binom{m+k}{2k}=\frac{n(n-k)}{k+1}\binom{n+k}{2k}$ (a Gosper sum: $(2m+1)\binom{m+k}{2k}=h(m+1)-h(m)$ with $h(m)=\frac{m(m-k)}{k+1}\binom{m+k}{2k}$), does not involve the sequence, so $\sum_{m=0}^{n-1}(2m+1)B_m=n^2\sum_k\binom{n-1}k\binom{n+k}k\frac{\sigma_k}{k+1}$. At $n=p$, with $\binom{p-1}k\binom{p+k}k\equiv(-1)^k\pmod{p^2}$ for $k\le p-2$, $\binom{2p-1}{p-1}\equiv1\pmod{p^3}$, Lemma~\ref{lem:franelrefl} and Proposition~\ref{prop:sigmap1}, this gives the proved equivalence
 \[
 \text{(a)}\iff\sum_{m=0}^{p-1}(2m+1)B_m\equiv\frac7{12}\,p^2B_{p-3}\pmod{p^3},
 \]
@@ -3522,13 +3522,41 @@ Put $G(m,x)=\Gamma(m+x+1)^2/(\Gamma(x+1)^4\Gamma(m-x)^2(2x+1))$, so $G(n,j)=n^2\
 Take $n=p$, $N=\frac{p-1}2$ and $e_j=\frac1{2j+1}$. As $\binom{p-1}j\binom{p+j}j=\pm\prod_{i\le j}(1-p^2/i^2)$, $G(p,j)\equiv p^2e_j\pmod{p^4}$ for $j\ne N$ and $G(p,N)\equiv p\pmod{p^3}$. Modulo $p^2$, $H_{p+j}\equiv\frac1p+H_j-pH^{(2)}_j$ and $H_{p-1-j}\equiv H_j+pH^{(2)}_j$, since $H_{p-1}\equiv0$; so $u(p,j)\equiv\frac1p-e_j\pmod{p^2}$, and $u(p,N)\equiv0$. The term $j=N$ therefore contributes $\frac p4H^{(2)}_N\equiv\frac7{12}p^2B_{p-3}\pmod{p^3}$, by $H^{(2)}_{(p-1)/2}\equiv\frac73pB_{p-3}\pmod{p^2}$ \cite{Leh}, and the other terms contribute $p^2\sum_{j\ne N}e_j\bigl(\frac14H^{(2)}_j-\frac12H_j(\frac1p-e_j)\bigr)$ modulo $p^3$. Pairing $j$ with $j'=p-1-j$, where $e_{j'}\equiv-e_j-2pe_j^2$ and $H_{j'}\equiv H_j+pH^{(2)}_j\pmod{p^2}$, gives $\sum_{j\ne N}e_jH_j\equiv-\frac p2\sum_{j\ne N}(2e_j^2H_j+e_jH^{(2)}_j)\pmod{p^2}$, so the bracketed sum is $\equiv\sum_{j\ne N}(\frac12e_jH^{(2)}_j+e_j^2H_j)\pmod p$. Its terms at $j$ and $j'$ agree modulo $p$ ($H^{(2)}_{j'}\equiv-H^{(2)}_j$), so it is $\equiv\sum_{0\le j<N}(e_jH^{(2)}_j+2e_j^2H_j)=4\sum g(x,y)$, summed over the pairs of an odd $x=2j+1$ and an even $y=2i\ge2$ with $y<x<p$, where $g(x,y)=\frac{x+y}{x^2y^2}$. The involution $(x,y)\mapsto(p-y,p-x)$ maps this set of pairs onto itself, and $g(p-y,p-x)\equiv-g(x,y)\pmod p$, so the sum is $\equiv0\pmod p$. This gives the congruence, and (a) follows by Observation~\ref{obs:apfr}.
 \end{proof}
 
-\begin{observation}[the identity (I$_n$)]\label{obs:identityI}
-(I$_n$) holds exactly for $n\le35$ and modulo $2^{61}-1$ for $n<200$, and the formula for $\sum_{m<n}(2m+1)B_m$ in the proof above holds exactly for $n\le35$; the steps modulo $p$ of the proof are checked at $11\le p<200$ (\repofile{scripts/conjB_E_interp/f72_DL_reduction/apery_identity.py}). So (a), and with it the second-solution input of Theorem~\ref{thm:f72DLred}, rests on one exact identity for the inhomogeneous Ap\'ery sequence $B$, which we have not proved. It has an equivalent form one level down: Strehl's termwise identity $\sum_k\binom nk\binom{n+k}k\binom kx^2\binom{2x}k=T(n,x)$, which we checked numerically also for non-integer $x$, turns (I$_n$) for all $n$ into
+\begin{theorem}[the identity (I$_n$)]\label{thm:identityI}
+(I$_n$) holds for every $n\ge0$. Equivalently, with $c(k,x)=\binom kx^2\binom{2x}k=\Gamma(k+1)\Gamma(2x+1)/(\Gamma(x+1)^2\Gamma(k-x+1)^2\Gamma(2x-k+1))$ and $c'(k,j)=\partial_xc(k,x)|_{x=j}$,
 \[
-\sigma_k=\frac14\sum_{j=0}^k\Bigl(H^{(2)}_j\,c(k,j)-H_j\,\partial_xc(k,x)|_{x=j}\Bigr),\qquad c(k,x)=\binom kx^{\!2}\binom{2x}k,
+\sigma_k=\frac14\sum_{j=0}^k\Bigl(H^{(2)}_j\,c(k,j)-H_j\,c'(k,j)\Bigr)\qquad(k\ge0),
 \]
-which holds for $k<20$; here $\partial_xc(k,x)|_{x=j}$ is nonzero also for $j<k/2$, where $c(k,j)=0$. Summation by parts against the certificate $R(k,x)=x^2(2x-k)(2x-3k-3)/(k+1-x)^2$ of the Franel recurrence for $c(k,x)$ reduces this to the vanishing of $\partial_\delta\sum_{j\ge1}R(k,j+\delta)c(k,j+\delta)/(j+\delta)$ at $\delta=0$ for $k\ge1$; the summand is not Gosper-summable in $x$, and we have not found the right second certificate.
-\end{observation}
+where $c'(k,j)\ne0$ also for $j<k/2$, where $c(k,j)=0$.
+\end{theorem}
+\begin{proof}
+\emph{Two facts about $c$.} By $\Gamma(k+1-x)\Gamma(x-k)=\pi/\sin\pi(x-k)$, $\binom kx=k!\sin(\pi x)/(\pm\pi\prod_{i=0}^k(x-i))$, so $c(k,x)=\binom{2x}k\,k!^2\sin^2(\pi x)/(\pi^2\prod_{i=0}^k(x-i)^2)$, an entire function with a double zero at every integer outside $[0,k]$; likewise $T(n,x)=((x+1)_n)^2\sin^2(\pi x)/(\pi^2\prod_{i=0}^n(x-i)^2)$. (i) Strehl's identity holds for all $x$: $\sum_{k=0}^n\binom nk\binom{n+k}kc(k,x)=T(n,x)$. Indeed, $F(n,k)=\binom nk\binom{n+k}kc(k,x)/T(n,x)$ and $G(n,k)=-\frac{2k}{n+1-k}\frac{(x-k)^2}{(x+n+1)^2}F(n,k)$ satisfy $F(n+1,k)-F(n,k)=G(n,k+1)-G(n,k)$, an identity of rational functions after division by $F(n,k)$; summing over $0\le k\le n+1$ ($G(n,0)=G(n,n+2)=0$) shows that $\sum_kF(n,k)$ does not depend on $n$, and it is $1$ at $n=0$. (ii) With $R(k,x)=x^2(2x-k)(2x-3k-3)/(k+1-x)^2$ and $G_k(x)=R(k,x)c(k,x)$, which is entire (the double pole of $R$ at $x=k+1$ meets the double zero of $c$),
+\[
+(k+1)^2c(k+1,x)-(7k^2+7k+2)c(k,x)-8k^2c(k-1,x)=G_k(x+1)-G_k(x),
+\]
+again an identity of rational functions after division by $c(k,x)$.
+
+\emph{The formula for $\sigma_k$.} Let $\rho_k$ be the right side, with $j$ running over $0\le j\le J$ for any $J\ge k+2$ (the added terms vanish, as $c$ has double zeros there). Apply the Franel operator $L_ky=(k+1)^2y_{k+1}-(7k^2+7k+2)y_k-8k^2y_{k-1}$ to $4\rho_k$, use (ii) and its $x$-derivative, and sum by parts, with $H^{(2)}_0=H_0=0$, $H^{(2)}_j-H^{(2)}_{j-1}=1/j^2$, $H_j-H_{j-1}=1/j$ and $G_k(J+1)=G'_k(J+1)=0$:
+\[
+4L_k\rho=\sum_{j=1}^J\Bigl(\frac{G'_k(j)}j-\frac{G_k(j)}{j^2}\Bigr)=\Phi'(0),\qquad\Phi(\delta)=\sum_{j=1}^J\frac{G_k(j+\delta)}{j+\delta}.
+\]
+The terms of $\sum_{j\in\Z}G_k(j+\delta)/(j+\delta)$ with $j\le0$ or $j>J$ are $O(\delta^2)$ (double zeros of $c$, and $R(k,x)c(k,x)/x=O(x^2)$ at $x=0$ for $k\ge1$), so $\Phi'(0)$ is the derivative at $0$ of the bilateral sum. That sum is $\sin^2(\pi\delta)\sum_{j\in\Z}r(j+\delta)$ with $r(x)=R(k,x)\binom{2x}kk!^2/(\pi^2x\prod_{i=0}^k(x-i)^2)$, a rational function of degree $-k-1\le-2$ whose poles are at integers and at most double. Writing $r=\sum_a\bigl(A_a(x-a)^{-2}+B_a(x-a)^{-1}\bigr)$ with $\sum_aB_a=0$, $\sum_jr(j+\delta)=\pi^2\sin^{-2}(\pi\delta)\sum_aA_a+\pi\cot(\pi\delta)\sum_aB_a$, so the bilateral sum is the constant $\pi^2\sum_aA_a$, and $L_k\rho=0$ for $k\ge1$. Since $\rho_0=0$ and $\rho_1=1$, $\rho=\sigma$.
+
+\emph{(I$_n$).} Multiply by $\binom nk\binom{n+k}k$ and sum over $k\le n$; by (i) and its $x$-derivative at $x=j$, $B_n=\frac14\sum_{j=0}^n\bigl(H^{(2)}_jT(n,j)-H_j\,\partial_xT(n,x)|_{x=j}\bigr)$, and $\partial_xT(n,x)|_{x=j}=2T(n,j)D(n,j)$. Conversely (I$_n$) for all $n$ gives the formula for $\sigma_k$, as the matrix $\binom nk\binom{n+k}k$ is triangular with nonzero diagonal. The two certificates are checked symbolically, (I$_n$) exactly for $n\le35$ and modulo $2^{61}-1$ for $n<200$, the formula for $\sigma_k$ for $k<20$, and the constancy of the bilateral sum numerically for $k\le4$, in \repofile{scripts/conjB_E_interp/f72_DL_reduction/apery_identity.py}.
+\end{proof}
+
+\begin{corollary}[the second-solution input of Theorem~\ref{thm:f72DLred}]\label{cor:aproved}
+For every prime $p\ge5$,
+\[
+\sum_{0<r<p}\frac{\sigma_r}{r\,8^r}\equiv\frac7{16}B_{p-3}\pmod p,
+\]
+that is, (a) of Observation~\ref{obs:f72Cclosed} holds, $\mathfrak s\equiv\frac72B_{p-3}$; equivalently (Lemma~\ref{lem:franelrefl}) $\sum_{k=1}^{p-1}(-1)^k\sigma_{k-1}/k\equiv-\frac7{16}B_{p-3}\pmod p$.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:identityI} and Proposition~\ref{prop:afromI}.
+\end{proof}
+
+So of the five closed forms of Observation~\ref{obs:f72Cclosed}, (a) is proved, and (C0), (C3), (C1$'$), (C2$'$) reduce to (b)--(e): the third digit of the logarithmic congruence, the second digit of $\mathfrak a_2-\mathfrak a_1$, and two relations among $\mathfrak b_{KK},\mathfrak b_{aK},\mathfrak b_{aa}$, together with the $v^3$ coefficient of (G$_{p,j}$). The sum of the second solution at the other singular point, $\sum(-1)^r\sigma_r/r$ (Theorem~\ref{thm:f1039route}), is not reached by this argument, which works on the chain $i\ge1$ at $-1$.
 
 
 
