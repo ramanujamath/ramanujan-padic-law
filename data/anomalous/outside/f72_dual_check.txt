@@ -1,0 +1,8 @@
+p=13: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)
+p=37: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)
+p=61: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)
+p=73: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)
+p=97: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)
+p=109: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)
+p=157: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)
+p=181: duality at 8 random (a,b), W3 = sum Z(+-sqrt3,+-i), C = sum Z(+-i sqrt3,+-1) - sum Z(+-1,+-1): (True, True, True)

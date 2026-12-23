@@ -1,0 +1,14 @@
+p 1009 target value (682, 0) 2q2^2 682
+in span: True unknowns 100 relations 102 rank 82
+p 1013 target value (279, 0) 2q2^2 279
+in span: True unknowns 100 relations 102 rank 82
+p 1031 target value (688, 0) 2q2^2 688
+in span: True unknowns 100 relations 102 rank 82
+p 1033 target value (937, 0) 2q2^2 937
+in span: True unknowns 100 relations 102 rank 82
+p 1039 target value (766, 0) 2q2^2 766
+in span: True unknowns 100 relations 102 rank 82
+p 1093 target value (0, 0) 2q2^2 0
+in span: True unknowns 100 relations 102 rank 82
+p 1117 target value (228, 0) 2q2^2 228
+in span: True unknowns 100 relations 102 rank 82
