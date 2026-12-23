@@ -113,3 +113,7 @@ numerical check (mpmath): d/ddelta sum_{j>=1} R(k,j+delta)c(k,j+delta)/(j+delta)
 ## closed_d.py (lem:betayp, cor:dfour)
 closed forms at all primes 11<=p<200: True []
 shifted Apery binomial sum = A_n(u) + (7b_n/6)u^3 mod u^4, n<=7: True
+## iv_proof.py (lem:Tj, lem:halfH, prop:ivproved)
+Strehl form f_k = sum_j C(k,j)^2 C(2j,k), k<40: True
+lem:Tj exact, j<=14: True
+(iv) == 4B + 2S, the half-range sums, and (iv) == B/2 at all primes 11<=p<400: True
