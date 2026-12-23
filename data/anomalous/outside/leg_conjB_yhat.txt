@@ -1,0 +1,5 @@
+Leg32 at 1/576: hat Y law 57/57; p^4 formula of thm:legconjB 57/57 (split 28/28), 13<=p<300
+Leg54 at 1/300: hat Y law 56/56; p^4 formula of thm:legconjB 56/56 (split 27/27), 13<=p<300
+Leg54 at -1/1350: hat Y law 55/55; p^4 formula of thm:legconjB 55/55 (split 26/26), 13<=p<300
+Leg54 at 1/8748: hat Y law 56/56; p^4 formula of thm:legconjB 56/56 (split 27/27), 13<=p<300
+Leg54 at 1/326700: hat Y law not fitted; p^4 formula of thm:legconjB 57/57 (split 27/27), 13<=p<300
