@@ -448,3 +448,8 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - NOT touching AJ's regions, prop:P3archEis, lem:P3loc23, thm:P3archEisall, prop:P3gamma's proof, abstract, intro.
 ### 2026-12-23 (thread "Evaluate d₂ for (10,3,9), 6A, L5 and L9") — TAKING
 - 2026-12-23 17:10 UTC STARTED: (N1)/(N2) (top coefficients of the companion), T1 and hat Y / d2 for the four families (10,3,9), 6A, L5, L9, via closed (Apery-type) second solutions. EDITING sec/digits.tex: NEW subsubsection right after rem:legYhatleft (before rem:legclassical), plus one clause each in obs:leg54NN(2), rem:L8conjB(4) and open.tex's p^3 item. NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 and -1/1568), the Leg (H_z) identity material (lem:legpfaffw .. rem:legYhatleft), the abstract or intro. Scripts under scripts/d2_four/.
+
+### 2026-12-23 (thread "Prove y = 0 for L8 at 1/800", round 2, 18:55 UTC) — TAKING
+- sec/families.tex: prop:L8m800, obs:L8m800, the paragraph after it, rem:L8m800route, and NEW material right after rem:L8m800route (before obs:L8hpvals). One clause in item (2) of rem:L8otherthree and the 1/800 clause of open.tex's (G1_z) item. Scripts under scripts/l8_800/.
+- Plan: identify the weight-one form of level 192 as a Hecke theta series of an odd ray class character of Q(sqrt6) (class number one) and use Charollois-Li (JEMS) for an effective harmonic preimage; then the level-4 see-saw.
+- NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), the L8 Y law, L8 -1/32 / -1/1568, obs:L8hpvals and earlier -1/32 material).
