@@ -3586,6 +3586,49 @@ a sum of the deformed $(17,6,72)$ coefficients at its own singular point $\frac1
 (2) \emph{The deformed Ap\'ery route.} The argument of Proposition~\ref{prop:afromI} and Theorem~\ref{thm:identityI} would apply to (d) if its ingredients survive the deformation by $w$. Two do numerically. Strehl's identity holds with all indices shifted by $u$: $\sum_k\binom{n+u}{k+u}\binom{n+k+2u}{k+u}\binom{k+u}{j+u}^2\binom{2j+2u}{k+u}=\binom{n+u}{j+u}^2\binom{n+j+2u}{j+u}^2$. And the Ap\'ery--Franel transform of the deformed Franel coefficients is the deformed Ap\'ery sequence modulo $u^3$: $\frac{\Gamma(1+u)^2}{\Gamma(1+2u)}\sum_k\binom{n+u}{k+u}\binom{n+k+2u}{k+u}\varrho^{\rm6A}_k(u)\equiv A_n(u)\pmod{u^3}$, where $(n+u)^3A_n=(2n+2u-1)(17(n+u)(n+u-1)+5)A_{n-1}-(n+u-1)^3A_{n-2}$; it fails at $u^3$, as in Lemma~\ref{lem:binomv3}. What is missing is the reflection of Lemma~\ref{lem:franelrefl} for the deformed solutions (it maps the parameter $w$ to $-w$ and mixes $\varrho^{\rm6A\pm}$ with $S$), the deformed kernel of Observation~\ref{obs:apfr}, and a closed form like (I$_n$) for the transform of the second deformed solution. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/route_d.py}.)
 \end{remark}
 
+Two of the three missing pieces can be supplied. Let $y_k(w)$ be the deformed Franel coefficients, $(k+w)^2y_k=(7(k+w)(k+w-1)+2)y_{k-1}+8(k+w-1)^2y_{k-2}$ with $y_0=1$, $y_{-1}=0$ (so $y_k(w)=\varrho^{\rm6A}_k(w)$), and $S_k(w)$ the solution of the same recurrence with $S_0=0$, $S_1=1$. For $p\ge5$ and $0\le k\le p-1$ their coefficients in $w$ are $p$-integral.
+
+\begin{lemma}[reflection for the deformed Franel solutions]\label{lem:franelreflw}
+Let $p\ge5$, $\alpha_p(w)=y_{p-1}(w)$ and $\beta_p(w)=-8y_{p-2}(w)-\alpha_p(w)y_1(-w)$. Then for $0\le k\le p-1$, coefficientwise in $w$,
+\[
+(-8)^ky_{p-1-k}(w)\equiv\alpha_p(w)\,y_k(-w)+\beta_p(w)\,S_k(-w)\pmod p.
+\]
+\end{lemma}
+\begin{proof}
+Put $z_k=(-8)^ky_{p-1-k}(w)$. The recurrence for $y$ at the index $m=p+1-k$, $2\le k\le p-1$, involves $y_m,y_{m-1},y_{m-2}=z_{k-2},z_{k-1},z_k$ up to powers of $-8$, and modulo $p$ we have $m+w\equiv-(k-1-w)$ and $m-1+w\equiv-(k-w)$. Multiplying by $(-8)^k/8$ gives $(k-w)^2z_k\equiv(7(k-w)(k-w-1)+2)z_{k-1}+8(k-w-1)^2z_{k-2}$, the recurrence with parameter $-w$. Since $(k-w)^2$ is a unit for $1\le k\le p-1$, $z$ is determined by $z_0,z_1$, and $z=z_0\,y(-w)+(z_1-z_0y_1(-w))\,S(-w)$.
+\end{proof}
+
+At $w=0$ this is Lemma~\ref{lem:franelrefl} for $f$. Numerically, $\alpha_p(w)\equiv1+qw+\frac12q^2w^2\pmod{(p,w^3)}$ and $\beta_p(w)\equiv-7w^2/(1-w)^2\pmod{(p,w^5)}$, with $q\equiv3q_p(2)$ ($11\le p<70$).
+
+\begin{proposition}[(d) as a sum at $-1$]\label{prop:dLambda}
+For $p\ge5$ let $\Lambda_p(x)=\sum_{k=0}^{p-2}(-1)^k\frac{y_k(x)}{k+1+x}=\lambda_0+\lambda_1x+\lambda_2x^2+\cdots$ and $\Sigma_p(x)=\sum_{k=0}^{p-2}(-1)^k\frac{S_k(x)}{k+1+x}$. Then, coefficientwise,
+\[
+\Psi_p(x)\equiv1+x\,\alpha_p(-x)\Lambda_p(x)+x\,\beta_p(-x)\Sigma_p(x)\pmod p,
+\]
+with $\Psi_p$ as in Proposition~\ref{prop:Nzero}, and $\Sigma_p(0)=\sum_{k\le p-2}(-1)^k\sigma_k/(k+1)\equiv\frac7{16}B_{p-3}\pmod p$. Write $\alpha_p=1+\alpha_1w+\alpha_2w^2+\cdots$ and $\beta_p=\beta_0+\beta_1w+\beta_2w^2+\cdots$. Given the numerical values $\alpha_1\equiv q$, $\alpha_2\equiv\frac12q^2$, $\beta_0\equiv\beta_1\equiv0$, $\beta_2\equiv-7$, $\lambda_0\equiv-q$ and $\lambda_1\equiv-\frac12q^2$, (d) of Observation~\ref{obs:f72Cclosed} is equivalent to
+\[
+\lambda_2=\sum_{k=0}^{p-2}(-1)^k\Bigl(\frac{y''_k(0)}{2(k+1)}-\frac{y'_k(0)}{(k+1)^2}+\frac{f_k}{(k+1)^3}\Bigr)\equiv-\frac{q^3}6+\frac{53}{16}B_{p-3}\pmod p.
+\]
+\end{proposition}
+\begin{proof}
+In $\Psi_p=\sum_r\frac x{x-r}8^{-r}y_r(-x)$ put $r=p-1-k$ for $r\ge1$. Modulo $p$, $8^{-r}\equiv8^k$ and $\frac x{x-r}\equiv\frac x{x+k+1}$, and Lemma~\ref{lem:franelreflw} at $w=-x$ gives $8^{-r}y_r(-x)\equiv(-1)^k(\alpha_p(-x)y_k(x)+\beta_p(-x)S_k(x))$; the term $r=0$ is $1$. The value of $\Sigma_p(0)$ is Corollary~\ref{cor:aproved}. With the stated values, the coefficient of $x^3$ is $\lambda_2-\alpha_1\lambda_1+\alpha_2\lambda_0+\beta_2\Sigma_p(0)\equiv\lambda_2-\frac{49}{16}B_{p-3}$, and (d) says that it is $\equiv-\frac16q^3+\frac14B_{p-3}$.
+\end{proof}
+
+The coefficients of $x$ and $x^2$ give $\lambda_0=\mathfrak a_0$ and $\lambda_1=\mathfrak a_2-\mathfrak a_1+\alpha_1\mathfrak a_0$ (given $\beta_0\equiv\beta_1\equiv0$). The second missing piece is the deformed kernel. For $m\ge0$ put $W(m,k,u)=\frac{(1+2u)_{m+k}}{(1+u)_k^2\,(m-k)!}$, so that $\binom{m+u}{k+u}\binom{m+k+2u}{k+u}=\frac{\Gamma(1+2u)}{\Gamma(1+u)^2}W(m,k,u)$, and $\tilde A_m(u)=\sum_{k\le m}W(m,k,u)\,y_k(u)$, the normalized deformed Ap\'ery--Franel transform of Remark~\ref{rem:f72droute}(2).
+
+\begin{proposition}[the deformed kernel]\label{prop:defkernel}
+(1) For $n\ge1$, $\sum_{m=0}^{n-1}(2m+2u+1)\tilde A_m(u)=(n+u)\sum_{k<n}\frac{n-k}{k+u+1}W(n,k,u)\,y_k(u)$.
+(2) For $p\ge5$, with $E_k(u)=\prod_{j=1}^k\frac{1+2u/j}{(1+u/j)^2}=1-H^{(2)}_ku^2+2H^{(3)}_ku^3+O(u^4)$,
+\[
+\sum_{m=0}^{p-1}(2m+2u+1)\tilde A_m(u)\equiv2u\,\alpha_p(u)+2u^2\sum_{k=0}^{p-2}(-1)^kE_k(u)\frac{y_k(u)}{k+1+u}\pmod{(p,u^{p-1})}.
+\]
+\end{proposition}
+\begin{proof}
+(1) The kernel identity of Observation~\ref{obs:apfr} holds for real arguments: with $M=m+u$, $K=k+u$, $(2M+1)\binom{M+K}{2K}=h(M+1)-h(M)$ for $h(M)=\frac{M(M-K)}{K+1}\binom{M+K}{2K}$, since the certificate is rational. Sum over $k\le m\le n-1$; $h(k+u)=0$ because $M-K=0$. Multiply by $\binom{2k+2u}{k+u}y_k(u)\Gamma(1+u)^2/\Gamma(1+2u)$ and sum over $k$. (2) At $n=p$ and $k\le p-2$, modulo $(p,u^{p-1})$: $p+u\equiv u$, $(1+2u)_{p+k}\equiv\prod_{j<p}(j+2u)\cdot2u\cdot(1+2u)_k\equiv-2u(1+2u)_k$, and $(p-k-1)!\equiv(-1)^{k+1}/k!$ by Wilson's theorem, so $(p+u)(p-k)W(p,k,u)\equiv2u^2(-1)^kE_k(u)$. The term $k=p-1$ is $\frac{(1+2u)_{2p-1}}{(1+u)_{p-1}^2}y_{p-1}(u)\equiv2u\,\alpha_p(u)$.
+\end{proof}
+
+So the deformed sum $\Lambda_p$ of Proposition~\ref{prop:dLambda}, with the weights $E_k$, and the coefficient $\alpha_p$ of the reflection are one sum of the deformed Ap\'ery--Franel transform. Two numerical facts say what that transform is. Exactly over $\mathbb Q$, $\tilde A_n(u)=A_n(u)+\frac{b_n}6u^3+O(u^4)$ for $n\le8$, where $A_n(u)$ is the deformed Ap\'ery sequence of Remark~\ref{rem:f72droute}(2) and $b_n$ ($b_0=0$, $b_1=6$, $b_2=\frac{351}4$) is Ap\'ery's second solution, with $b_n/a_n\to\zeta(3)$; this is the failure at $u^3$ found there. And modulo $p$, $\sum_{m<p}(2m+2u+1)A_m(u)\equiv2u\pmod{u^4}$ and $\sum_{m<p}(2m+1)b_m\equiv0$ ($11\le p<70$). Comparing the coefficients of $u^2$ and $u^3$ in Proposition~\ref{prop:defkernel}(2) then gives $\lambda_0\equiv-\alpha_1$ and $\lambda_1\equiv-\alpha_2$, consistent with the values above. The coefficient of $u^4$ involves $\lambda_2$, but also $\alpha_3$, $\sum_{k\le p-2}(-1)^kH^{(2)}_kf_k/(k+1)$ and the $u^4$ terms of the two Ap\'ery sums, none of which we can evaluate. So (d) is now reduced to congruences modulo $p$ for the deformed Ap\'ery numbers and Ap\'ery's $b_n$, but these are not proved, and neither are $\alpha_1,\alpha_2,\beta_2$. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/deformed_reflection.py}.)
+
 
 
 

@@ -93,3 +93,20 @@ numerical check (mpmath): d/ddelta sum_{j>=1} R(k,j+delta)c(k,j+delta)/(j+delta)
 (2) n=3 Taylor coefficients u^0..u^3: ['2.1205e-45', '-4.4176e-33', '3.0923e-21', '289.5']
 (2) n=4 Taylor coefficients u^0..u^3: ['3.1744e-44', '-6.6133e-32', '4.6293e-20', '6611.5']
 (3) shifted Strehl, u=0.13, n<=4: max error 7.6468e-57
+## deformed_reflection.py (lem:franelreflw, prop:dLambda, prop:defkernel)
+11 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+13 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+17 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+19 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+23 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+29 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+31 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+37 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+41 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+43 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+47 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+53 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+59 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+61 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+67 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
+(6) exact over Q, n<=8: At_n(u)-A_n(u) == (b_n/6)u^3 mod u^4: True
