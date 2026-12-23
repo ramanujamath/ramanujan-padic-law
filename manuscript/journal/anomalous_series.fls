@@ -1,4 +1,4 @@
-PWD /root/ramanujan-padic-law/manuscript/journal
+PWD /home/user/ramanujan-padic-law/manuscript/journal
 INPUT /etc/texmf/web2c/texmf.cnf
 INPUT /usr/share/texmf/web2c/texmf.cnf
 INPUT /usr/share/texlive/texmf-dist/web2c/texmf.cnf
@@ -8,6 +8,7 @@ OUTPUT anomalous_series.log
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amscls/amsart.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amscls/amsart.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+INPUT /usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
 INPUT /usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
@@ -247,7 +248,6 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/euler/eufm10.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/euler/eufm7.tfm
-INPUT /usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-t1.enc
 INPUT ./sec/form.tex
 INPUT ./sec/form.tex
 INPUT ./sec/form.tex
@@ -324,6 +324,8 @@ INPUT ./anomalous_series.out
 INPUT ./anomalous_series.out
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt0900.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk
+INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk
+INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1000.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecit1095.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1095.600pk
 INPUT /root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecti1095.600pk
@@ -365,5 +367,3 @@ INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb
-INPUT /usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb
-INPUT /usr/share/texmf/fonts/type1/public/cm-super/sfti1000.pfb
