@@ -1,0 +1,10 @@
+(1) Leg32: Pfaff form of s_n exact for n<40: True
+(1) Leg54: Pfaff form of s_n exact for n<40: True
+(2) Pfaff operator identity (symbolic in a): True
+(3) Leg32: X_m+X_m', p^2 Sigma_p, (N1), (N2) at 60/60 primes 5<=p<300
+(3) Leg54: X_m+X_m', p^2 Sigma_p, (N1), (N2) at 60/60 primes 5<=p<300
+(4) Leg32 at 1/576: T_1 law at 28/28 split primes 11<=p<300 and at 30/30 inert primes
+(4) Leg54 at 1/300: T_1 law at 27/27 split primes 11<=p<300 and at 30/30 inert primes
+(4) Leg54 at -1/1350: T_1 law at 26/26 split primes 11<=p<300 and at 30/30 inert primes
+(4) Leg54 at 1/8748: T_1 law at 27/27 split primes 11<=p<300 and at 30/30 inert primes
+(4) Leg54 at 1/326700: T_1 law at 27/27 split primes 11<=p<300 and at 30/30 inert primes

@@ -5023,7 +5023,7 @@ So the split of Observation~\ref{obs:companion} also holds for this Legendre-typ
 \[
 T_1+p\,Y\equiv-\tfrac65(1-2p)\bigl(\tilde q_2+2\tilde q_3\bigr)+p\Bigl(\tfrac65\Li_{2,p}(-2)-\tfrac95q_2^2-\tfrac65q_2q_3+\tfrac{843}{20}\chi(p)L\Bigr)\pmod{p^2},
 \]
-with $\tilde q_\ell$ the Fermat quotient modulo $p^2$, the analogue of Remark~\ref{rem:L8laws}(1). Its first digit, $T_1\equiv-\frac65(q_2+2q_3)\pmod p$, is the $p^2$ law, proved by Corollary~\ref{cor:leggoodside}. The second digit does not split along Proposition~\ref{prop:legtransport2}: of the four good-side pieces there, only $G_1\bmod p$ is a combination of logarithms (it is $\bigl(\frac5p\bigr)(-\frac65q_2-\frac{12}5q_3)$), while $G_0\bmod p$, the harmonic sum and the tail $\sum_{h<k<p}(-1)^kY_kE_p(k)/p$ are not rational combinations of $q_2,q_3,q_5$, $L$ and $1$, untwisted or twisted by $\chi$, $\bigl(\frac5p\bigr)$ and $\chi\bigl(\frac5p\bigr)$ (at most $1$ of $156$ held-out primes agrees). So the logarithms of the second digit come out of a cancellation between the pieces, and an evaluation has to treat $T_1+pY$, or the double sum of Proposition~\ref{prop:legd2}, as a whole (\repofile{scripts/round6_leg8748.py}, \repofile{scripts/round6_leg8748_pieces.py}, \repofile{data/anomalous/outside/round6_leg8748.txt}). At ordinary primes, Theorem~\ref{thm:leg8748T1} below proves the $T_1$ law given two congruences (N1), (N2) for the top coefficients of the companion, which do not involve $z$.
+with $\tilde q_\ell$ the Fermat quotient modulo $p^2$, the analogue of Remark~\ref{rem:L8laws}(1). Its first digit, $T_1\equiv-\frac65(q_2+2q_3)\pmod p$, is the $p^2$ law, proved by Corollary~\ref{cor:leggoodside}. The second digit does not split along Proposition~\ref{prop:legtransport2}: of the four good-side pieces there, only $G_1\bmod p$ is a combination of logarithms (it is $\bigl(\frac5p\bigr)(-\frac65q_2-\frac{12}5q_3)$), while $G_0\bmod p$, the harmonic sum and the tail $\sum_{h<k<p}(-1)^kY_kE_p(k)/p$ are not rational combinations of $q_2,q_3,q_5$, $L$ and $1$, untwisted or twisted by $\chi$, $\bigl(\frac5p\bigr)$ and $\chi\bigl(\frac5p\bigr)$ (at most $1$ of $156$ held-out primes agrees). So the logarithms of the second digit come out of a cancellation between the pieces, and an evaluation has to treat $T_1+pY$, or the double sum of Proposition~\ref{prop:legd2}, as a whole (\repofile{scripts/round6_leg8748.py}, \repofile{scripts/round6_leg8748_pieces.py}, \repofile{data/anomalous/outside/round6_leg8748.txt}). At ordinary primes, Theorem~\ref{thm:leg8748T1} below proves the $T_1$ law given two congruences (N1), (N2) for the top coefficients of the companion, which do not involve $z$, and Theorem~\ref{thm:legNN} proves (N1) and (N2) (Theorem~\ref{thm:legT1five}).
 \end{observation}
 
 \subsubsection*{The $T_1$ law for Leg54 at $\frac1{8748}$ at ordinary primes}
@@ -5096,7 +5096,7 @@ and $-\frac7{10}+\frac{17}4=\frac{71}{20}$.
 
 \begin{observation}[(N1) and (N2), and their shape in every C-family]\label{obs:leg54NN}
 (1) (N1) and (N2) hold for Leg54 at all $74$ primes $11\le p<400$, and the values $\alpha_p\equiv729\chi L$, $\sigma\equiv-\frac\chi2L$, $\beta\equiv\frac{21}2L$ are confirmed there. The conclusions of Propositions~\ref{prop:leg54U} and~\ref{prop:leg54Gamma}, including $\Gamma\equiv\frac{\chi\alpha_p}{2c}\theta_q^3(1/F)$, were also checked on $q$-expansions (first $12$ coefficients) at $p=7,11,13$, and the $T_1$ law of Theorem~\ref{thm:leg8748T1}, computed directly from the companion, holds at all $73$ primes $11\le p<400$, $p\ne17$ ($36$ of them $\equiv1\pmod3$).
-(2) The same two laws, $s_{p-1}/p\equiv-\alpha_p/(2c)\pmod p$ and $p^2s_p\equiv\chi+p^2\,b\chi\alpha_p/(2c)\pmod{p^3}$ with $\chi\equiv p^2s_p\pmod p$, hold for all eight C-families (6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, Leg32, Leg54) at every prime $11\le p<100$ prime to $c$. So the analogue of Observation~\ref{obs:L8Gamma}, $\Gamma\equiv\frac{\chi\alpha_p}{2c}\theta_q^3(1/F)\pmod p$, is presumably a single statement for the C-families, of which Theorem~\ref{thm:L8Gammaproof} is the case L8.
+(2) The same two laws, $s_{p-1}/p\equiv-\alpha_p/(2c)\pmod p$ and $p^2s_p\equiv\chi+p^2\,b\chi\alpha_p/(2c)\pmod{p^3}$ with $\chi\equiv p^2s_p\pmod p$, hold for all eight C-families (6A, $(10,3,9)$, L5, L8, $(17,6,72)$, L9, Leg32, Leg54) at every prime $11\le p<100$ prime to $c$. So the analogue of Observation~\ref{obs:L8Gamma}, $\Gamma\equiv\frac{\chi\alpha_p}{2c}\theta_q^3(1/F)\pmod p$, is presumably a single statement for the C-families, of which Theorem~\ref{thm:L8Gammaproof} is the case L8; (N1) and (N2) are proved for L8 (Propositions~\ref{prop:L8sigma} and~\ref{prop:L8ep2}) and for Leg32 and Leg54 (Theorem~\ref{thm:legNN}).
 Checked in \repofile{scripts/leg54_T1/leg54_T1_check.py} (\repofile{data/anomalous/outside/leg54_T1_check.txt}).
 \end{observation}
 
@@ -5114,9 +5114,85 @@ both checked for $11\le p<120$. (N1) is a truncation at the singular point $27w=
 \[
 T(n)=\sum_{1\le j\le k\le n}(-1)^{k-j}\frac{\binom nk\binom{n+k}k}{j^2\binom nj\binom{n+j}j}=\sum_{i=1}^n\frac{2(-1)^{i-1}-1}{i^2}
 \]
-(exact for $n\le11$, not proved), so $A\equiv C\equiv-18\chi L$ by the values of $H^{(2)}_{\lfloor p/3\rfloor}$ and $H^{(2)}_{\lfloor p/6\rfloor}$ in the proof of Theorem~\ref{thm:legalpha}. The middle block, where the recurrence for $K_k$ restarts at $m_1+1$, satisfies $B\equiv9\chi L$ numerically; we found no closed form for it.
-(3) \emph{What the recurrence gives.} The Casoratian $v_ns_{n-1}-v_{n-1}s_n=-c^{n-1}\binom{2n}n\binom{2n-2}{n-1}/(2n^2)$, with $v_{p-1}$ modulo $p^2$ (Lemma~\ref{lem:legup1}), gives $p^2s_p\equiv\chi\pmod{p^2}$ again, but it leaves one scalar free: (N1) does not follow from the recurrence. Given (N1), the Casoratian at $n=p$ makes (N2) equivalent to the value of $v_{p-1}$ modulo $p^3$, one digit beyond Lemma~\ref{lem:legup1}, which the three-group computation of the proof of Theorem~\ref{thm:legalpha} should give. So the $T_1$ law for Leg54 at $\frac1{8748}$ at ordinary primes now rests on (N1) and (N2), two congruences for the companion alone that do not involve $z$; the supersingular primes ($p\equiv2\pmod3$) and the law for $Y$ are not touched.
+(exact for $n\le11$, not proved), so $A\equiv C\equiv-18\chi L$ by the values of $H^{(2)}_{\lfloor p/3\rfloor}$ and $H^{(2)}_{\lfloor p/6\rfloor}$ in the proof of Theorem~\ref{thm:legalpha}. The middle block, where the recurrence for $K_k$ restarts at $m_1+1$, satisfies $B\equiv9\chi L$ numerically; we found no closed form for it. (This route is not needed: Theorem~\ref{thm:legNN} below proves (N1) through the Pfaff form of the companion, Lemma~\ref{lem:legpfaffs}.)
+(3) \emph{What the recurrence gives.} The Casoratian $v_ns_{n-1}-v_{n-1}s_n=-c^{n-1}\binom{2n}n\binom{2n-2}{n-1}/(2n^2)$, with $v_{p-1}$ modulo $p^2$ (Lemma~\ref{lem:legup1}), gives $p^2s_p\equiv\chi\pmod{p^2}$ again, but it leaves one scalar free: (N1) does not follow from the recurrence. Given (N1), the Casoratian at $n=p$ makes (N2) equivalent to the value of $v_{p-1}$ modulo $p^3$, one digit beyond Lemma~\ref{lem:legup1}, which the three-group computation of the proof of Theorem~\ref{thm:legalpha} should give. So the $T_1$ law for Leg54 at $\frac1{8748}$ at ordinary primes rests on (N1) and (N2), two congruences for the companion alone that do not involve $z$. Theorem~\ref{thm:legNN} below proves both, for Leg32 and Leg54 at every prime $p\ge5$, and Theorem~\ref{thm:legT1five} gives the $T_1$ law at split primes for all five Legendre-type series with rational $W$; the supersingular primes and the law for $Y$ are not touched.
 \end{remark}
+
+\subsubsection*{(N1) and (N2) for Leg32 and Leg54: the companion in Pfaff form}
+The two scalars of Proposition~\ref{prop:leg54Gamma} can be computed from a closed form of the companion that has no double sum. It comes from Pfaff's transformation, which turns the inhomogeneous good-side equation of Remark~\ref{rem:legclassical}(1) into an equation whose right side is a single hypergeometric term.
+
+\begin{lemma}[the companion in Pfaff form]\label{lem:legpfaffs}
+Put $(a,r)=(\frac12,16)$ for Leg32 and $(a,r)=(\frac13,27)$ for Leg54, and let
+\[
+\mu_k=\frac{(a)_k}{k!},\qquad\nu_k=\frac{(1-a)_k}{k!},\qquad\mathcal G_k=\sum_{i=0}^{k-1}\frac1{\mu_i\,(i+a)^2}.
+\]
+Then for every $n\ge0$ the companion ($s_0=0$, $s_1=1$) is
+\[
+s_n=\binom{2n}n\frac{r^{n-1}}2\sum_{k=0}^n\mu_k^2\,\nu_{n-k}\,\mathcal G_k ,
+\]
+in the same way as $v_n=\binom{2n}nr^n\sum_k\mu_k^2\nu_{n-k}$ (proof of Lemma~\ref{lem:legup1}).
+\end{lemma}
+\begin{proof}
+Let $h_k$, $e_j$ and $K_k=h_k\sum_{j\le k}e_j$ be as in Remark~\ref{rem:legclassical}, and $\lambda=4r$. By Proposition~\ref{prop:legtransport}(1), $s_n=\sum_k(-1)^k\lambda^{n-k}\binom{n-\frac12}{n-k}Y_k$, and with $Y_k=-\frac2\lambda\binom{2k}kK_k$ (Remark~\ref{rem:legclassical}(1)) and $\binom{n-1/2}{n-k}\binom{2k}k=4^{k-n}\binom nk\binom{2n}n$ this is $s_n=-\frac1{2r}\binom{2n}n\,u^{\rm s}_n$ with $u^{\rm s}_n=\sum_k\binom nk(-1)^kr^{n-k}K_k$ (for Leg54 this is Remark~\ref{rem:leg54NN}(1)). So $\sum_nu^{\rm s}_nt^n=(1-rt)^{-1}K\bigl(\frac{-t}{1-rt}\bigr)$. Put $x=rt$ and $\kappa(y)=K(y/r)$; by Remark~\ref{rem:legclassical}(1), $D_{a,1-a}\kappa=\frac y{1-y}$, where $D_{a,c}=\theta^2-x(\theta+a)(\theta+c)$ (in the variable of the function it acts on). For every power series $\kappa$ one has the operator form of Pfaff's transformation
+\[
+D_{a,a}\Bigl[(1-x)^{-a}\kappa\Bigl(\frac x{x-1}\Bigr)\Bigr]=(1-x)^{-a}\,(D_{a,1-a}\kappa)\Bigl(\frac x{x-1}\Bigr),
+\]
+which follows from $\theta_x=\frac1{1-x}\theta_y$ for $y=\frac x{x-1}$ by a direct computation (\repofile{scripts/leg\_d2/leg\_NN\_pfaff.py}, symbolically in $a$). At $y=\frac x{x-1}$, $\frac y{1-y}=-x$, so $\tilde\Phi=(1-x)^{-a}\kappa(\frac x{x-1})$ satisfies $D_{a,a}\tilde\Phi=-x(1-x)^{-a}=-\sum_{n\ge1}\mu_{n-1}x^n$, and $\tilde\Phi(0)=0$. On the other hand $\Phi=\sum_k\mu_k^2\mathcal G_kx^k$ satisfies $D_{a,a}\Phi=\sum_{n\ge1}\mu_{n-1}x^n$: since $n\mu_n=(n-1+a)\mu_{n-1}$,
+\[
+n^2\mu_n^2\mathcal G_n-(n-1+a)^2\mu_{n-1}^2\mathcal G_{n-1}=n^2\mu_n^2(\mathcal G_n-\mathcal G_{n-1})=\frac{n^2\mu_n^2}{\mu_{n-1}(n-1+a)^2}=\mu_{n-1}.
+\]
+As $D_{a,a}$ is injective on series without constant term, $\tilde\Phi=-\Phi$. Hence $\sum_nu^{\rm s}_n(x/r)^n=(1-x)^{-1}\kappa(\frac x{x-1})=(1-x)^{-(1-a)}\tilde\Phi(x)=-\sum_nx^n\sum_k\nu_{n-k}\mu_k^2\mathcal G_k$, which is the claim.
+\end{proof}
+
+So, for these two families, the companion has the binomial-harmonic shape that Remark~\ref{rem:L8laws}(5) asks for, with the harmonic numbers replaced by the partial sums $\mathcal G_k$ of an inverse hypergeometric series; modulo $p$ these are the inverse-binomial sums of Remark~\ref{rem:legclassical}(2). (The analogous closed form for L8 is Proposition~\ref{prop:L8second}.)
+
+\begin{theorem}[(N1) and (N2) for Leg32 and Leg54]\label{thm:legNN}
+For Leg32 and Leg54 and every prime $p\ge5$, with $\chi=\chi_{D_u}(p)$ and $L=L(3-p,\chi_{D_u})$ ($D_u=-4$, resp.\ $-3$),
+\[
+\text{(N1)}\quad\frac{s_{p-1}}p\equiv-\frac\chi2\,L\equiv-\frac{\alpha_p}{2c}\pmod p,\qquad\text{(N2)}\quad p^2s_p\equiv\chi+\frac b2\,p^2L\equiv\chi+p^2\,\frac{b\chi\alpha_p}{2c}\pmod{p^3}.
+\]
+Hence, for Leg54, $\Gamma\equiv\frac{\chi\alpha_p}{2c}\theta_q^3(1/F)=\frac L2\,h\,(12cx^2-2bx)\pmod p$ (Proposition~\ref{prop:leg54Gamma}), and the hypotheses of Theorem~\ref{thm:leg8748T1} hold at every prime.
+\end{theorem}
+\begin{proof}
+We use the notation of the proofs of Lemma~\ref{lem:legup1} and Theorem~\ref{thm:legalpha}: $m\equiv-a\pmod p$ with $0\le m<p$, $m'=p-1-m$, $a+m=pe$, $1-a+m'=pe'$, $(-1)^m=(-1)^{m'}=\chi$; $P=H_m\bmod p^2$, $S=H^{(2)}_m$, $r^{p-1}=1+pQ$, $t=(Q+2P)/p$; and $X_n=H^{(2)}_{\lfloor n/2\rfloor}-H^{(2)}_n$, so that identity~(d) of that proof reads $\sum_{j=1}^n(-1)^j/(j^2\binom nj)=X_n$. Recall $H_{m'}\equiv P+pS\pmod{p^2}$ and $H^{(2)}_{m'}\equiv-S\pmod p$. Modulo $p$: $\mu_k\equiv(-1)^k\binom mk$ and $\nu_k\equiv(-1)^k\binom{m'}k$; $\mu_k\equiv0$ for $m<k<p$ (the factor $a+m=pe$, once), and $\nu_k$ contains $pe'$ once for $m'<k\le p-1$. Also $(p-t)!\equiv(-1)^t/(t-1)!$ and $m!\,m'!\equiv(-1)^{m+1}\pmod p$. In the sums of Lemma~\ref{lem:legpfaffs} the only pole of $\mathcal G_k$ ($k\le p$) is the term $i=m$, which is $1/(\mu_mp^2e^2)$, and the terms $m<i<p$ are $O(p^{-1})$.
+
+\emph{(N1).} Since $\binom{2p-2}{p-1}\equiv-p\pmod{p^2}$ and $r^{p-2}\equiv1/r$, $s_{p-1}/p\equiv-\frac1{2r}\Sigma\pmod p$ with $\Sigma=\sum_{k<p}\mu_k^2\nu_{p-1-k}\mathcal G_k$. For $k<m$ the factor $\nu_{p-1-k}$ is divisible by $p$ and $\mathcal G_k$ is $p$-integral. For $k=m$, $\mu_m^2\nu_{m'}\equiv(-1)^{m'}$ and $\mathcal G_m\equiv\sum_{i<m}\frac{(-1)^i}{\binom mi(m-i)^2}=(-1)^mX_m$. For $m<k<p$, only the pole of $\mathcal G_k$ contributes, and
+\[
+\frac{\mu_k^2}{\mu_mp^2e^2}=\frac{(a)_m\,m!}{k!^2}\prod_{i=m+1}^{k-1}(a+i)^2\equiv(-1)^m\Bigl(\frac{m!\,(k-1-m)!}{k!}\Bigr)^2\pmod p ;
+\]
+with $\nu_{p-1-k}\equiv(-1)^{p-1-k}\binom{m'}{p-1-k}$, $j=m'-(p-1-k)$ and the two Wilson-type congruences, the term is $(-1)^{m+m'-j}/(j^2\binom{m'}j)$, so these terms add up to $X_{m'}$. Hence $\Sigma\equiv X_m+X_{m'}$. With the values in the proof of Theorem~\ref{thm:legalpha} ($H^{(2)}_{(p-1)/2}\equiv0$, $H^{(2)}_{\lfloor p/4\rfloor}\equiv8\chi L$ for Leg32; $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi L$, $H^{(2)}_{\lfloor p/6\rfloor}\equiv\frac{45}2\chi L$ for Leg54) and $H^{(2)}_{p-1-n}\equiv-H^{(2)}_n$: for Leg32, $X_m=X_{m'}=8\chi L$; for Leg54, $(X_m,X_{m'})=(18\chi L,9\chi L)$ if $p\equiv1$ and $(9\chi L,18\chi L)$ if $p\equiv2\pmod3$. So $\Sigma\equiv r\chi L$ in both families, and $s_{p-1}/p\equiv-\frac\chi2L$. Since $\alpha_p\equiv c\chi L$ (Theorem~\ref{thm:legalpha}), this is $-\alpha_p/(2c)$.
+
+\emph{(N2).} As $\binom{2p}p\equiv2\pmod{p^3}$, $p^2s_p\equiv r^{p-1}p^2\Sigma_p\pmod{p^3}$ with $\Sigma_p=\sum_{k\le p}\mu_k^2\nu_{p-k}\mathcal G_k$. The terms $1\le k\le m$ are $O(p)$ ($\nu_{p-k}$ contains $pe'$), and for $m<k<p$ only the pole of $\mathcal G_k$ survives modulo $p$; as in (N1) (now with $\nu_{p-k}$ and $t=p-k$) these terms add up to $\chi X_{m'}$ modulo $p$. The term $k=p$ is $\mu_p^2\mathcal G_p$. By the proof of Theorem~\ref{thm:legalpha}(i), $\mu_p\equiv e\exp\bigl(pP+p^2(e+\frac12)S\bigr)$, and in the same way $\mu_m=(-1)^m\prod_{j\le m}(1-\frac{pe}j)\equiv\chi\exp(-peP-\frac{p^2e^2}2S)\pmod{p^3}$. So the pole of $\mathcal G_p$ contributes
+\[
+\frac{\mu_p^2}{\mu_me^2}\equiv\chi\exp\Bigl((2+e)pP+p^2\bigl(1+2e+\tfrac{e^2}2\bigr)S\Bigr)\pmod{p^3},
+\]
+the terms $i<m$ contribute $p^2e^2\chi X_m$, and for $m<i<p$, writing $i=p-t$ and expanding the factors of $\mu_i$ as above to first order,
+\[
+\frac p{\mu_i(i+a)^2}\equiv\frac{(-1)^{t-1}t\binom{m'}t}{e\,(m'+1-t)^2}\Bigl(1+p\Bigl(H_{t-1}-(1-e)H_m-eH_{m'-t}-\frac{2e}{m'+1-t}\Bigr)\Bigr)\pmod{p^2}.
+\]
+With $j=m'+1-t$, $t\binom{m'}t=j\binom{m'}j$, the sum over $m<i<p$ is evaluated by identities (a)--(c) of the proof of Theorem~\ref{thm:legalpha} and $\sum_{j\le n}(-1)^j\binom nj/j^2=-\frac12(H_n^2+H^{(2)}_n)$: it is $\frac\chi e\bigl(-P+p(-\frac e2P^2-(1+\frac{3e}2)S-X_{m'})\bigr)$ modulo $p^2$. Multiplying by $p\,\mu_p^2\equiv pe^2(1+2pP)$ and adding,
+\[
+p^2\Sigma_p\equiv\chi\Bigl(1+2pP+p^2\bigl(2P^2+(1+e-e^2)S+e^2X_m+(1-e)X_{m'}\bigr)\Bigr)\pmod{p^3}.
+\]
+Since $r^{p-1}(1+2pP+2p^2P^2)\equiv1+p^2(t-2P^2)$ (use $Q\equiv-2P\pmod p$), $p^2s_p\equiv\chi+p^2\beta$ with
+\[
+\beta\equiv\chi\Bigl(t-2P^2+(1+e-e^2)S+e^2X_m+(1-e)X_{m'}\Bigr)\pmod p .
+\]
+For Leg32, $e=\frac12$, $t=2P^2$ and $S\equiv0$, so $\beta\equiv\chi(\frac14+\frac12)8\chi L=6L$. For Leg54 the proof of Theorem~\ref{thm:legalpha} gives $t-2P^2\equiv-3\chi L$, resp.\ $6\chi L$; if $p\equiv1\pmod3$ ($e=\frac13$, $S\equiv\frac92\chi L$) then $\beta\equiv L(-3+\frac{11}9\cdot\frac92+\frac19\cdot18+\frac23\cdot9)=\frac{21}2L$, and if $p\equiv2\pmod3$ ($e=\frac23$, $S\equiv-\frac92\chi L$) then $\beta\equiv L(6-\frac{11}9\cdot\frac92+\frac49\cdot9+\frac13\cdot18)=\frac{21}2L$. In both families $\beta\equiv\frac b2L=b\chi\alpha_p/(2c)$. The statement on $\Gamma$ is Proposition~\ref{prop:leg54Gamma}.
+\end{proof}
+The Pfaff form is exact for $n<40$, and each displayed congruence of the proof (the values of $\Sigma$ and $p^2\Sigma_p$, (N1) and (N2)) holds at every prime $5\le p<300$ for both families (\repofile{scripts/leg\_d2/leg\_NN\_pfaff.py}, \repofile{data/anomalous/outside/leg\_NN\_pfaff.txt}). The block decomposition of Remark~\ref{rem:leg54NN}(2) is not needed: in the Pfaff form the double sum of (N1) becomes the two single sums $X_m$, $X_{m'}$.
+
+\begin{theorem}[the $T_1$ law for the five Legendre-type series with rational $W$]\label{thm:legT1five}
+Let $(A+Bn,z)$ be one of $(1+8n,\frac1{576})$ (Leg32) and $(1+32n,\frac1{300})$, $(13+81n,-\frac1{1350})$, $(17+160n,\frac1{8748})$, $(1427+18144n,\frac1{326700})$ (Leg54), the five series of Corollary~\ref{cor:legremain}(a); let $X_p=\sum_\ell c_\ell q_p(\ell)$ and $c_z$ be as in Table~\ref{tab:main} ($c_z=-6,-119,\frac{483}8,-\frac{147}5,-165$), and $X^\lambda_p=\sum_\ell c_\ell\lambda_\ell$ with $\lambda_\ell=\frac1p\log_p(\ell^{p-1})$. Let $p$ split in $\Q(\sqrt{D_u})$, which is $K_z$, satisfy the hypotheses of Theorem~\ref{thm:legchain}, be allowed in Theorem~\ref{thm:eisL}, and have $F(\tau_z)$ a $p$-adic unit. Then
+\[
+T_1=\sum_{k<p}(A+Bk)\,s_kz^k\equiv\frac{X^\lambda_p}{4cz}+p\,\chi_{D_u}(p)\Bigl(\frac{c_z}{2b}+\frac A4\Bigr)L(3-p,\chi_{D_u})\pmod{p^2},
+\]
+where $\chi_{D_u}(p)=1$. For $\frac1{8748}$ this is the law of Observation~\ref{obs:leg8748comp} at $p\equiv1\pmod3$, now without assumption; for $\frac1{576}$ the coefficient $\frac{c_z}{2b}+\frac A4$ is $0$, so there $T_1\equiv-\frac9{32}\lambda_3$.
+\end{theorem}
+\begin{proof}
+For Leg54 at $\frac1{8748}$ this is Theorem~\ref{thm:leg8748T1} with Theorem~\ref{thm:legNN}. For the other three Leg54 series the proof of Theorem~\ref{thm:leg8748T1} applies word for word: it uses (E2$_z$) from Proposition~\ref{prop:legSp}(c), Propositions~\ref{prop:katzeis} and~\ref{prop:fident} (with $\eta_p=\chi(p)=1$, since $m=D_uD_z$ is a square), and $\kappa\mathcal L(\tau_z)=\log_pW_z$ from Theorem~\ref{thm:legchain} and Corollary~\ref{cor:legremain}(a), so that $\kappa(\theta h)(\tau_z)=X^\lambda_p$; it gives $\frac{\kappa(\theta h)(\tau_z)-4czT_1}p\equiv2z\kappa(\theta^{-2}h^\flat)(\tau_z)-2cAz\gamma$ with $\gamma=\chi\alpha_p/(2c)=\frac L2$ and $\kappa(\theta^{-2}h^\flat)(\tau_z)\equiv-\frac cbc_zL$, which is the claim. For Leg32, Proposition~\ref{prop:leg54U}, Lemma~\ref{lem:leg54ep}, Proposition~\ref{prop:leg54Gamma} and this argument hold with $(a,b,c,\lambda)=(32,12,256,64)$ and $\chi=\chi_{-4}$: their proofs use Corollary~\ref{cor:rholeg}(3) (the same vector $(1,3,2)$ for both families), Theorem~\ref{thm:legalpha}, Lemmas~\ref{lem:legup1}, \ref{lem:leggeom}(e) and~\ref{lem:hform}, and the bracket computation, which does not depend on $P$; and Theorem~\ref{thm:legNN} gives (N1), (N2) for Leg32 with the same constants $-\alpha_p/(2c)$ and $b\chi\alpha_p/(2c)$, so again $\gamma=\frac L2$.
+\end{proof}
+Computing $T_1$ directly from the companion, the displayed law (with the factor $\chi_{D_u}(p)$) holds for all five series at every prime $11\le p<300$ prime to the data, split or inert (\repofile{scripts/leg\_d2/leg\_NN\_pfaff.py}); so only the method restricts the theorem to split primes, as for L8 before Theorem~\ref{thm:L8T1ss}. So for these five series the second digit of the companion sum $T_1$ is proved at split primes; what Conjecture~\ref{conj:B} still needs, through Corollary~\ref{cor:conjBd2}, is the law for $Y$ (Observation~\ref{obs:leg8748comp} for $\frac1{8748}$).
 
 
 So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone: by Corollary~\ref{cor:rholeg} it is equivalent to the mod $p$ evaluation of $4c\,\varepsilon_pz\bigl(\frac{1-\lambda z}p\bigr)\sum_{k\le(p-1)/2}(\alpha+\beta k)g_kw_0^k\sum_{j\le k}c_j$, a hypergeometric sum weighted by the partial sums of $\sum c_j$, which are inverse-binomial sums of Ap\'ery's $\zeta(2)$ type. For Leg54 at $\frac1{8748}$ ($4c/54=54$) the statement is
