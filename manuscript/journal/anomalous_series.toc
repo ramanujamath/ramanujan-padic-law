@@ -80,8 +80,8 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{378}{section*.57}%
 \contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{402}{subsection.10.2}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{409}{section*.58}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{421}{section.11}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{422}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{431}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{433}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{434}{appendix.B}%
 \contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{435}{appendix.C}%
 \contentsline {section}{\tocsection {Appendix}{}{References}}{435}{section*.59}%
