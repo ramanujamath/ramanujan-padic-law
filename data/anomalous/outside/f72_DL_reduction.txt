@@ -32,3 +32,5 @@ N^3 coeff of c1n (=k/2): p**3*(136*A1*q/9 - 3*B/2 - 200*BKK/9 + 136*BaK/9 + 17*s
 a_p, kappa_p of the theorem against r_p(pv): primes 74 failures 0
 ## glaw_fast.py 11 2000
 primes 299 failures 0
+## lower_digits.py 2000 (thm:f72Clow, (C1'), (C2'))
+primes 5<=p<2000: 301; failures: {'thm1': 0, 'thm2': 0, 'thm2_double_sum': 0, 'thm3': 0, "C1'": 0, "C2'": 0, 'x_p': 0}
