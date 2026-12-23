@@ -5464,8 +5464,97 @@ It was found by lattice reduction on the $110$ primes $31<p<660$ prime to the da
 
 \begin{remark}[what is left for $\hat Y$]\label{rem:legYhatleft}
 (1) \emph{Proved.} Lemma~\ref{lem:legpfaffw} and Proposition~\ref{prop:legYhatmodp} hold at every prime $p\ge5$ prime to $\mathrm{num}(z)\mathrm{den}(z)$ and need no hypothesis. With Theorem~\ref{thm:legconjB} (and the inputs listed there) they reduce Conjecture~\ref{conj:B} for the five Legendre-type series with rational $W$, at split ordinary primes, to the identity (H$_z$) in $\F_p$, one for each series, with the $Q_z$ of Observation~\ref{obs:legYhat} and Observation~\ref{obs:legYhatfifth}(1). No congruence for $\hat Y$ itself is proved here: we have not proved (H$_z$) for any of the five series.
-(2) \emph{What remains.} Exactly the hypothesis (H$_z$). Its left side is the derivative at $w=0$ of the deformed truncated sum of Lemma~\ref{lem:legpfaffw}, so (H$_z$) is the second-order term of the identity whose first-order term, $\frac1{2r}\sum_{k\le h}(A+Bk)t^k\omega_k\mathcal N_k\equiv X_p/(4cz)$, is Corollary~\ref{cor:legYhatexplicit}. That first-order identity is proved only through the Coleman chain behind Theorem~\ref{thm:legT1five} (and, for $\frac1{576}$, through the WZ pair of Theorem~\ref{thm:leg576} on the good side); we know no proof of it inside the Pfaff form. A proof of (H$_z$) along the same lines would need either the second-order Coleman integral of Remark~\ref{rem:L8Ytarget}, or a WZ pair for the deformed sum whose derivative in $w$ produces the inverse-binomial sums $\mathcal K'_j$ and the harmonic weights $\omega'_k$, in the way the WZ certificate of Theorem~\ref{thm:leg576} cancels the inverse binomial $e_j$. By Observation~\ref{obs:legYhatfifth}(3) such an argument has to treat the four pieces together.
+(2) \emph{What remains.} Exactly the hypothesis (H$_z$). Its left side is the derivative at $w=0$ of the deformed truncated sum of Lemma~\ref{lem:legpfaffw}, so (H$_z$) is the second-order term of the identity whose first-order term, $\frac1{2r}\sum_{k\le h}(A+Bk)t^k\omega_k\mathcal N_k\equiv X_p/(4cz)$, is Corollary~\ref{cor:legYhatexplicit}. That first-order identity is proved only through the Coleman chain behind Theorem~\ref{thm:legT1five} (and, for $\frac1{576}$, through the WZ pair of Theorem~\ref{thm:leg576} on the good side); we know no proof of it inside the Pfaff form. A proof of (H$_z$) along the same lines would need either the second-order Coleman integral of Remark~\ref{rem:L8Ytarget}, or a WZ pair for the deformed sum whose derivative in $w$ produces the inverse-binomial sums $\mathcal K'_j$ and the harmonic weights $\omega'_k$, in the way the WZ certificate of Theorem~\ref{thm:leg576} cancels the inverse binomial $e_j$. By Observation~\ref{obs:legYhatfifth}(3) such an argument has to treat the four pieces together. Lemma~\ref{lem:leggoodw} and Proposition~\ref{prop:leggoodwmodp} below move (H$_z$) to the good side, and at $\frac1{576}$ the WZ pair of Theorem~\ref{thm:leg576} survives the deformation of one of the three resulting pieces (Proposition~\ref{prop:leg576wz}, Remark~\ref{rem:leggoodleft}).
 \end{remark}
+
+\subsubsection*{The identity (H$_z$) on the good side, and the deformed WZ pair at $\frac1{576}$}
+The transport of Proposition~\ref{prop:legtransport} extends to the deformed companion of Lemma~\ref{lem:d2exact}, exactly as Proposition~\ref{prop:legd2} extends it to the block $d_2$, but now normalized so that $\hat Y$ is read off at first order. This writes (H$_z$) as a good-side identity in which the deformation shifts the index of the Ramanujan factor and of the partial sums together, which is the deformation that a WZ pair survives.
+
+\begin{lemma}[the deformed companion on the good side]\label{lem:leggoodw}
+Let $(\lambda,R)$ be as in Proposition~\ref{prop:legtransport} ($R(t)=8(2t+1)^3$, resp.\ $6(2t+1)(3t+1)(3t+2)$), let $\varrho_k(w)$ be as in Lemma~\ref{lem:d2exact}, and define $\hat Z_k(w)$ by $\hat Z_0=0$ and
+\[
+(k+w)^3\hat Z_k=R(k-1+w)\,\hat Z_{k-1}+\hat f_k,\qquad\hat f_k(w)=-\lambda^{k-1}\frac{(\frac32+w)_{k-1}}{(k-1)!}\qquad(k\ge1).
+\]
+Then, as rational functions of $w$, $\varrho_n(w)=(1+w)^3\sum_{k\le n}(-1)^k\lambda^{n-k}\binom{n+w-\frac12}{n-k}\hat Z_k(w)$ for every $n\ge0$. Hence, for a series $(A+Bn,z)$ and the function $g$ of Lemma~\ref{lem:d2exact},
+\[
+g(w)=(1+2w)\sum_{k<p}(-1)^k\,\hat Z_k(w)\,\mathcal E_k(w),\qquad\mathcal E_k(w)=\sum_{n=k}^{p-1}\bigl(A+B(n+w)\bigr)\lambda^{n-k}\binom{n+w-\frac12}{n-k}z^n .
+\]
+At $w=0$, $\hat Z_k=Y_k$ of Proposition~\ref{prop:legtransport}(1), and this is the exact identity of Proposition~\ref{prop:legtransport2}.
+\end{lemma}
+\begin{proof}
+Let $\Xi=\sum_k\varrho_kx^{k+w}$ and let $\mathcal D_{\rm C}$ be the operator of the proof of Proposition~\ref{prop:legtransport}(1). Since $\varrho_0=0$, $\varrho_1=1$ and the recurrence holds at the index $k+w$ for $k\ge2$, $\mathcal D_{\rm C}\Xi=(1+w)^3x^{1+w}$. By the operator identity of that proof, $\Psi=(1-\lambda x)^{1/2}\Xi$ satisfies, with $W=-x/(1-\lambda x)$ (so $1-\lambda x=(1-\lambda W)^{-1}$),
+\[
+\mathcal D_g\Psi=(1-\lambda x)^{1/2}(1+w)^3x^{1+w}=(1+w)^3(-W)^{1+w}(1-\lambda W)^{-\frac32-w}=(-W)^w\sum_{k\ge1}(1+w)^3\hat f_kW^k .
+\]
+On $(-W)^w\sum_kZ_kW^k$ the operator $\mathcal D_g$ acts through $(k+w)^3Z_k-R(k-1+w)Z_{k-1}$, and $\Psi$ has no term $(-W)^w$; so $\Psi=(1+w)^3(-W)^w\sum_k\hat Z_kW^k$. Expanding $\Xi=(1-\lambda x)^{-1/2}\Psi$ with $(-W)^wW^k=(-1)^kx^{k+w}(1-\lambda x)^{-k-w}$ gives the formula for $\varrho_n$, and $g(w)=\sum_{n<p}(A+B(n+w))z^n\frac{1+2w}{(1+w)^3}\varrho_n(w)$ gives the second.
+\end{proof}
+
+\begin{proposition}[(H$_z$) on the good side]\label{prop:leggoodwmodp}
+In the setting of Lemma~\ref{lem:leggoodw}, let $p\ge5$ be prime to the numerators and denominators of $z$ and $1-\lambda z$, and let $h=\frac{p-1}2$, $U=(1-\lambda z)^h$, $w_0$, $\alpha$, $\beta$ be as in Proposition~\ref{prop:legtransport}, and $L(y)=\sum_{i=1}^{p-1}y^i/i$.
+\begin{enumerate}
+\item $\hat Z_k(w)\in\Z_{(p)}[[w]]$ for $0\le k<p$, and $\hat Z_k(0)=Y_k\equiv0\pmod p$ for $h<k<p$.
+\item For $0\le k\le h$, modulo $(p,w^2)$,
+\[
+\mathcal E_k(w)\equiv(-1)^kUw_0^k\bigl(\alpha+\beta k+wB\bigr)+w\,\epsilon_k,\qquad\epsilon_k=\sum_{d=0}^{p-1-k}\bigl(A+B(k+d)\bigr)\ell_{k,d}\,\lambda^dz^{k+d},
+\]
+where $\ell_{k,d}$ is the coefficient of $y^d$ in $(1-y)^{h-k}L(y)$.
+\item $\hat Y\equiv2T_1+\Pi_A+\Pi_3+\Pi_4\pmod p$, where
+\begin{gather*}
+\Pi_A=U\frac{d}{dw}\Big|_{w=0}\sum_{k=1}^h\bigl(\alpha+\beta(k+w)\bigr)w_0^k\hat Z_k(w),\qquad\Pi_3=\sum_{k=1}^hY_k\bigl((B-\beta)Uw_0^k+(-1)^k\epsilon_k\bigr),\\
+\Pi_4=\sum_{h<k<p}(-1)^k\hat Z'_k(0)\,\mathcal E_k(0).
+\end{gather*}
+\end{enumerate}
+So, at the primes of Theorem~\ref{thm:legconjB}, (H$_z$) is equivalent to $2T_1+\Pi_A+\Pi_3+\Pi_4\equiv Q_z+\frac14\bigl(\frac{4c_z}b+B\bigr)\chi L\pmod p$, with $T_1\equiv X_p/(4cz)$.
+\end{proposition}
+\begin{proof}
+(1) The recurrence divides by $(k+w)^3$, a unit of $\Z_{(p)}[[w]]$ for $1\le k<p$, and $\hat f_k$ is a polynomial with $p$-integral coefficients; $Y_k\equiv0$ for $k>h$ is in the proof of Proposition~\ref{prop:legtransport}(2). (2) The coefficient $\lambda^{n-k}\binom{n+w-1/2}{n-k}$ is the coefficient of $x^{n-k}$ in $(1-y)^{-k-\frac12-w}$, $y=\lambda x$, and $(1-y)^{-k-\frac12-w}=(1-y)^{h-k}(1-y)^{-p/2}(1-y)^{-w}$. Modulo $p$, $(1-y)^{-p/2}\equiv1$ in degrees $<p$, since $(\frac p2)_i/i!\equiv0$ for $0<i<p$; and $(1-y)^{-w}\equiv1+wL(y)$ modulo $w^2$ in degrees $<p$. As $(1-y)^{h-k}$ has degree $h-k\le p-1-k$, the truncation of $(1-y)^{-k-\frac12-w}$ at degree $p-1-k$ is $(1-y)^{h-k}+w\sum_{d\le p-1-k}\ell_{k,d}y^d$ modulo $(p,w^2)$. Apply $A+B(\theta+w)$ to $x^k$ times this at $x=z$: the part $(A+B\theta)[x^k(1-\lambda x)^{h-k}]$ is $(-1)^kUw_0^k(\alpha+\beta k)$ by the proof of Proposition~\ref{prop:legtransport}(2), the part $Bw\,z^k(1-\lambda z)^{h-k}$ is $wB(-1)^kUw_0^k$, and the rest is $w\epsilon_k$. (3) Differentiate $g=(1+2w)\sum_k(-1)^k\hat Z_k\mathcal E_k$ at $0$: the factor $1+2w$ gives $2T_1$; for $k\le h$, (2) gives $(-1)^k(\hat Z_k\mathcal E_k)'(0)\equiv Uw_0^k\bigl(\hat Z'_k(0)(\alpha+\beta k)+\beta Y_k\bigr)+Y_k\bigl((B-\beta)Uw_0^k+(-1)^k\epsilon_k\bigr)$, which is the $k$-th term of $\Pi_A$ plus that of $\Pi_3$; for $k>h$ only $\hat Z'_k(0)\mathcal E_k(0)$ survives, by (1). The last statement is Corollary~\ref{cor:legYhatexplicit}.
+\end{proof}
+
+Here $\Pi_A$ is the first derivative of the good-side sum of Proposition~\ref{prop:legtransport}(2) under the deformation that shifts the index of the hypergeometric factor and of the partial sums together, and $\Pi_3$, $\Pi_4$ are the two effects of the truncation: $\Pi_3$ comes from the finite logarithm $L$ in the truncation of $(1-\lambda x)^{-k-\frac12-w}$, and $\Pi_4$ from the block $h<k<p$, where $Y_k$ vanishes modulo $p$ but $\hat Z_k(w)$ does not vanish to first order. For Leg32 at $\frac1{576}$ the WZ pair of Theorem~\ref{thm:leg576} survives the deformation of $\Pi_A$.
+
+\begin{proposition}[the deformed WZ pair at $\frac1{576}$]\label{prop:leg576wz}
+For Leg32 at $\frac1{576}$ ($A=1$, $B=8$, $\lambda=64$, $w_0=-\frac1{512}$, $\alpha+\beta k=\frac32(6k+1)$), put, with $(x)_{-m}=1/\prod_{i=1}^m(x-i)$,
+\[
+\mathsf h(n,k)=\Bigl(-\frac18\Bigr)^n(-2)^k\frac{(\frac12+w)_{n+k}\,(\frac12+w)_{n-k}^2}{(1+w)_n^2\,(1+w)_{n-k}},
+\]
+\[
+\mathsf F=\bigl(6(n+w)-2k+1\bigr)\mathsf h,\qquad\mathsf G=\frac{16(n+w)^2}{2(n+w)+2k-1}\mathsf h,
+\]
+and $a_n(w)=\mathsf F(n,0)=(6(n+w)+1)(-\frac18)^n\bigl((\frac12+w)_n/(1+w)_n\bigr)^3$, $A_m(w)=\sum_{n\le m}a_n(w)$, $e_j(w)=\hat f_j(w)/\bigl((j+w)^3P_j(w)\bigr)$ with $P_j(w)=64^j\bigl((\frac12+w)_j/(1+w)_j\bigr)^3$, so that $\hat Z_k=P_k\sum_{j\le k}e_j$ and $(\alpha+\beta(k+w))w_0^kP_k=\frac32a_k$.
+\begin{enumerate}
+\item $\mathsf F(n,k-1)-\mathsf F(n,k)=\mathsf G(n+1,k)-\mathsf G(n,k)$ identically in $n,k,w$, and for every $m\ge1$, exactly,
+\[
+A_{m-1}(w)=\sum_{k=1}^m\bigl(\mathsf G(m,k)-\mathsf G(0,k)\bigr)+\sum_{n<m}\mathsf F(n,m).
+\]
+\item For $1\le m\le h$ every term lies in $\Z_{(p)}[[w]]$, $\mathsf G(0,k)\equiv0\pmod{w^3}$, and $\mathsf F(n,m)\equiv w\,(-1)^{m-n-1}(m-n-1)!\,(6n-2m+1)(-\frac18)^n(-2)^m(\frac12)_{n+m}(\frac12)_{n-m}^2/n!^2\pmod{w^2}$ for $n<m$.
+\item $e_j(w)\mathsf G(j,k)=-\frac18(-\frac18)^j(-2)^k\dfrac{(1+w)_{j-1}\,(\frac12+w)_{j+k-1}\,(\frac12+w)_{j-k}^2}{(j-1)!\,(\frac12+w)\,(\frac12+w)_j^2\,(1+w)_{j-k}}$, with no partial sums.
+\item Modulo $p$,
+\[
+\Pi_A\equiv\frac32\Bigl(\frac2p\Bigr)\bigl(Q_1-Q_2-Q_3\bigr),\qquad Q_1=A'_h(0)\sum_{j\le h}e_j(0),
+\]
+\[
+Q_2=\frac{d}{dw}\Big|_{0}\sum_{1\le k\le j\le h}e_j(w)\mathsf G(j,k),\quad Q_3=\sum_{j\le h}e_j(0)\sum_{n<j}\frac{d}{dw}\Big|_0\mathsf F(n,j).
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) $\mathsf F$, $\mathsf G$ are the $F$, $G$ of Theorem~\ref{thm:leg576} at $n+w$ divided by the constant $H(w,0)$ (with $(\frac12)_x=\Gamma(\frac12+x)/\Gamma(\frac12)$), so the WZ identity, a rational identity after division by $\mathsf h(n,k)$, holds for $n+w$ in place of $n$. Summing it over $0\le n<m$ and $1\le k\le m$ gives the second identity; unlike at $w=0$, $\mathsf G(0,k)$ and $\mathsf F(n,m)$ for $n<m$ do not vanish. (2) For $n<m\le h$: $1/(1+w)_{n-m}=\prod_{i=1}^{m-n}(w+1-i)$ is $w(-1)^{m-n-1}(m-n-1)!$ plus $O(w^2)$; the factors $\frac12+w-i$ of $(\frac12+w)_{n-m}$ have $i\le h$ and are units; and the denominator $2(n+w)+2k-1$ of $\mathsf G$ cancels the last factor of $(\frac12+w)_{n+k}$, so $\mathsf G=8(n+w)^2(\frac12+w)_{n+k-1}\mathsf h/(\frac12+w)_{n+k}$ is $p$-integral; $\mathsf G(0,k)$ contains $16w^2$ and $1/(1+w)_{-k}$, which is divisible by $w$. (3) is a direct computation, using $(\frac32+w)_{j-1}=(\frac12+w)_j/(\frac12+w)$ and $(1+w)_j/(j+w)=(1+w)_{j-1}$. (4) By (2) and the remark before the proposition, $\Pi_A=\frac32U\frac d{dw}\sum_{k\le h}a_k\sum_{j\le k}e_j$, and $U\equiv(\frac{8/9}p)=(\frac2p)$. Summation by parts gives $\sum_{k\le h}a_k\sum_{j\le k}e_j=A_h\sum_{j\le h}e_j-\sum_{j\le h}e_jA_{j-1}$; $A_h(0)=\sum_{k\le h}(6k+1)\binom{2k}k^3/(-512)^k\equiv0$ (proof of Theorem~\ref{thm:leg576}) and the $e_j(w)$, $j\le h$, are $p$-integral, so the first term contributes $Q_1$; insert (1) and (2) for $A_{j-1}$.
+\end{proof}
+
+\begin{observation}[the pieces]\label{obs:leggoodpieces}
+At $\frac1{576}$, $Q_1\equiv3(\frac2p)\chi_{-4}(p)L$ at every prime $13\le p<260$. None of $\Pi_A$, $\Pi_3$, $\Pi_4$, $Q_2$, $Q_3$, nor $\Pi_3+\Pi_4$, $Q_2+Q_3$, $\Pi_A+\Pi_3$, $\Pi_A+\Pi_4$, is a rational combination of small height of $q_\ell q_{\ell'}$ ($\ell,\ell'\in\{2,3\}$), $\Li_{2,p}(-2)$, $\Li_{2,p}(4)$, $\Li_{2,p}(3)$, $\Li_{2,p}(-3)$, $\chi L$, $L$, $q_2$, $q_3$ and $1$, untwisted and twisted by $(\frac2p)$ (lattice reduction on the $48$ primes $19\le p<260$), while with the same data the full sum gives the law of Observation~\ref{obs:legYhat} at once. So on the good side too the law is carried only by the whole sum, as in Observation~\ref{obs:legYhatfifth}(3).
+Lemma~\ref{lem:leggoodw} is checked exactly ($n\le15$, three values of $w$, both families), Proposition~\ref{prop:leggoodwmodp}(2), (3) against the definition of $\hat Y$ for all five series at every prime $13\le p<200$ prime to the data ($41$ per series), Proposition~\ref{prop:leg576wz}(1), (3) exactly at $w=\frac27$, and (4) at every prime $13\le p<130$ (\repofile{scripts/leg\_hatY\_good/leg\_hatY\_good.py}, \repofile{scripts/leg\_hatY\_good/fit\_pieces.py}, \repofile{data/anomalous/outside/leg\_hatY\_good.txt}).
+\end{observation}
+
+\begin{remark}[what this leaves for (H$_z$)]\label{rem:leggoodleft}
+(1) \emph{Proved.} Lemma~\ref{lem:leggoodw} and Propositions~\ref{prop:leggoodwmodp} and~\ref{prop:leg576wz} hold without hypothesis. At $\frac1{576}$, where $T_1\equiv-\frac9{32}q_p(3)$ (Theorem~\ref{thm:legT1five}, and modulo $p$ already Theorem~\ref{thm:leg576}), they turn (H$_z$) into
+\[
+\frac32\Bigl(\frac2p\Bigr)(Q_1-Q_2-Q_3)+\Pi_3+\Pi_4\equiv-\frac14\Li_{2,p}(-2)-\frac1{32}\Li_{2,p}(4)-\frac9{32}q_p(3)^2+\frac32\chi L+\frac9{16}q_p(3)\pmod p,
+\]
+in which $Q_2$ and $Q_3$ are double sums of hypergeometric terms without partial sums.
+(2) \emph{What is missing.} Two things. (a) $Q_2$ and $Q_3$ should be evaluated by generating functions, as in Step~3 of the proof of Theorem~\ref{thm:leg576}, where the $w$-derivative turns the Beta integral into one with a logarithmic weight; the terms with $j+k-1>h$, which vanished at $w=0$, now enter at first order. We have not done this. (b) $\Pi_3$ and $\Pi_4$ still contain the partial sums $\sum_{j\le k}e_j$ (in $\Pi_4$ through their upper block $h<j\le k$), and by Observation~\ref{obs:leggoodpieces} they cannot be evaluated separately from $\Pi_A$. Removing them would need a WZ-type identity for the partial sums of $\sum_kY_k\epsilon_k$, whose weight $\epsilon_k$ is a truncated finite logarithm and not a hypergeometric term; no such certificate is known. For the four Leg54 series no WZ pair is known at all (Remark~\ref{rem:legroutes}(1)), so for them only Proposition~\ref{prop:leggoodwmodp} applies. The other route remains the second-order Coleman integral of Remark~\ref{rem:L8Ytarget}.
+\end{remark}
+
 
 
 So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone: by Corollary~\ref{cor:rholeg} it is equivalent to the mod $p$ evaluation of $4c\,\varepsilon_pz\bigl(\frac{1-\lambda z}p\bigr)\sum_{k\le(p-1)/2}(\alpha+\beta k)g_kw_0^k\sum_{j\le k}c_j$, a hypergeometric sum weighted by the partial sums of $\sum c_j$, which are inverse-binomial sums of Ap\'ery's $\zeta(2)$ type. For Leg54 at $\frac1{8748}$ ($4c/54=54$) the statement is

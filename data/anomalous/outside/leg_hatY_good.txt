@@ -1,0 +1,32 @@
+(1) good-side form of the deformed companion, exact, n<=15, w=1/7,-2/9,3/5, Leg32 and Leg54: True
+(2),(3) Leg32 at 1/576: E_k(w) formula 41/41, hat Y = 2T_1+Pi_A+Pi_3+Pi_4 41/41 primes, 13<=p<200
+(2),(3) Leg54 at 1/300: E_k(w) formula 41/41, hat Y = 2T_1+Pi_A+Pi_3+Pi_4 41/41 primes, 13<=p<200
+(2),(3) Leg54 at -1/1350: E_k(w) formula 41/41, hat Y = 2T_1+Pi_A+Pi_3+Pi_4 41/41 primes, 13<=p<200
+(2),(3) Leg54 at 1/8748: E_k(w) formula 41/41, hat Y = 2T_1+Pi_A+Pi_3+Pi_4 41/41 primes, 13<=p<200
+(2),(3) Leg54 at 1/326700: E_k(w) formula 41/41, hat Y = 2T_1+Pi_A+Pi_3+Pi_4 41/41 primes, 13<=p<200
+(4) 1/576 at w=2/7: WZ identity True, partial sums m<=7 True, product e_j g(j,k) True
+(4) 1/576: Pi_A == (3/2)(2/p)(Q1-Q2-Q3) 26/26, Q1 == 3(2/p)chi L 26/26, 13<=p<130
+
+obs:leggoodpieces fits (basis q_l q_l', Li2(-2),Li2(4),Li2(3),Li2(-3), chi L, L, q2, q3, 1, and all twisted by (2/p); 48 primes 19<=p<260):
+11 basis 48 primes ['Y']
+REL {'piece': 32, 'q3q3': 9, 'Li2(-2)': 8, 'Li2(4)': 1, 'chiL': -48}
+25 basis 48 primes ['PA']
+no relation
+25 basis 48 primes ['P3']
+no relation
+25 basis 48 primes ['P4']
+no relation
+25 basis 48 primes ['Q1']
+REL {'piece': 1, 'l2*chiL': -3}
+25 basis 48 primes ['Q2']
+no relation
+25 basis 48 primes ['Q3']
+no relation
+25 basis 48 primes ['P3', 'P4']
+no relation
+25 basis 48 primes ['Q2', 'Q3']
+no relation
+25 basis 48 primes ['PA', 'P3']
+no relation
+25 basis 48 primes ['PA', 'P4']
+no relation
