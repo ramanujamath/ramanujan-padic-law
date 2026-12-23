@@ -375,3 +375,5 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - 2026-12-23 07:40 UTC ((E) for (17,6,72) thread, round 5) DONE: new lem:franelrefl (proved: reflection mod p for both Franel solutions, p^2 sigma_p == 1; (a) of obs:f72Cclosed is equivalent to a sum of the truncated second solution at -1) plus a paragraph of numerics (sigma_{p-1}==0; the lambda=-1 sums == -B/2, -B/16) and two failed routes; open.tex sentence extended. scripts/.../f72_DL_reduction/reflection.py. (a) still numerical. Released digits.tex/open.tex. PDF 435 pp.
 
 - DONE 2026-12-23 (G1_z) −1/32 thread, round 13 (preimage coefficient): rem:L8coef in sec/families.tex after rem:L8swap; one clause in open.tex. Script scripts/l8_m32/ideal_model.py; data l8_ideal_model.txt. Claim released.
+
+- DONE 2026-12-23 (G1_z) −1/32 thread, round 14 (preimage attempt): rem:L8s1 in sec/families.tex after rem:L8coef; one clause in open.tex. Script scripts/l8_m32/s1_values.py; data l8_s1_values.txt. Claim released.
