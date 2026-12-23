@@ -1,0 +1,15 @@
+(0) Mobius maps c -> w(c) with j(E_w(c)) = j(E_c/<2P>): ['1/(9*c)']
+(1) W6 fixes c_pm = -1 +- 2sqrt2/3; W2(c_+) = W3(c_+) = c_-; j(E_pm) = 2417472 +- 1707264 sqrt2: ok
+(2) E_+/<2P> = E_- over K(sqrt-3) only: u^2 = 36 sqrt2 - 51 = -3(3-2sqrt2)^2, not a square in Q(sqrt2): ok
+(3) p = 73: sigma(lambda) o lambda = [-3] on 29 points of order not dividing 6
+(3) p = 97: sigma(lambda) o lambda = [-3] on 35 points of order not dividing 6
+(3) p = 193: sigma(lambda) o lambda = [-3] on 36 points of order not dividing 6
+(3) p = 241: sigma(lambda) o lambda = [-3] on 33 points of order not dividing 6
+(3) p = 313: sigma(lambda) o lambda = [-3] on 37 points of order not dividing 6
+(3) p = 337: sigma(lambda) o lambda = [-3] on 32 points of order not dividing 6
+(3) p = 409: sigma(lambda) o lambda = [-3] on 38 points of order not dividing 6
+(3) p = 433: sigma(lambda) o lambda = [-3] on 39 points of order not dividing 6
+(3) p = 457: sigma(lambda) o lambda = [-3] on 39 points of order not dividing 6
+(3) p = 577: sigma(lambda) o lambda = [-3] on 37 points of order not dividing 6
+(3) p = 601: sigma(lambda) o lambda = [-3] on 39 points of order not dividing 6
+So sigma(lambda) = -dual(lambda).
