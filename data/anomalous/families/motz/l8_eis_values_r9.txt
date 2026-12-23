@@ -22,3 +22,4 @@ n = 123: 48 Heegner points; V = -5.0556155902; sqrt(n) V = -56.0694892650; sqrt(
 n = 127: 64 Heegner points; V = 0.4859486351; sqrt(n) V = 5.4763629948; sqrt(n) V / log(1+sqrt2) = 6.21344124
 n = 131: 24 Heegner points; V = -2.7992652901; sqrt(n) V = -32.0390556586; sqrt(n) V / log(1+sqrt2) = -36.35127729
 n = 135: 48 Heegner points; V = 8.3791936326; sqrt(n) V = 97.3574321810; sqrt(n) V / log(1+sqrt2) = 110.46102767
+n = 199: 80 Heegner points; V = 4.9980636452; sqrt(n) V = 70.5063642520; sqrt(n) V / log(1+sqrt2) = 79.99600316
