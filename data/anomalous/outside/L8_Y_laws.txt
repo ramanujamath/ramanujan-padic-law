@@ -1,0 +1,5 @@
+(1+6n, 1/64): c_z=-6, (c_z+B)/8=0; primes 11<=p<4000: 546; Y-law failures 0; R'(0)==chi*B failures 0
+(7+30n, -1/128): c_z=14, (c_z+B)/8=11/2; primes 11<=p<4000: 546; Y-law failures 0; R'(0)==chi*B failures 0
+(11+70n, -1/768): c_z=34/3, (c_z+B)/8=61/6; primes 11<=p<4000: 545; Y-law failures 0; R'(0)==chi*B failures 0
+(61+462n, 1/1600): c_z=-46, (c_z+B)/8=52; primes 11<=p<4000: 544; Y-law failures 0; R'(0)==chi*B failures 0
+(2081+24882n, -1/156800): c_z=66, (c_z+B)/8=6237/2; primes 11<=p<4000: 542; Y-law failures 0; R'(0)==chi*B failures 0
