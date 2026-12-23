@@ -453,3 +453,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - sec/families.tex: prop:L8m800, obs:L8m800, the paragraph after it, rem:L8m800route, and NEW material right after rem:L8m800route (before obs:L8hpvals). One clause in item (2) of rem:L8otherthree and the 1/800 clause of open.tex's (G1_z) item. Scripts under scripts/l8_800/.
 - Plan: identify the weight-one form of level 192 as a Hecke theta series of an odd ray class character of Q(sqrt6) (class number one) and use Charollois-Li (JEMS) for an effective harmonic preimage; then the level-4 see-saw.
 - NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), the L8 Y law, L8 -1/32 / -1/1568, obs:L8hpvals and earlier -1/32 material).
+### 2026-12-23 17:10 UTC (thread "Prove the Heegner-cycle hypothesis for the quadratic (17,6,72) series") — TAKING
+- sec/families.tex: rem:f72yleft and NEW material right after it (the archimedean value at -1/64 via the conjugate-cycle difference of BLY Cor. 5.2; BLY local matching at -1/39168 if reached); one sentence of rem:f17672heeg (3) on why (Mot_pole) is out of reach; the (17,6,72) clause of the (G1_z) item in sec/open.tex.
+- NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32, -1/1568) or thm:f72green / lem:f72ginput / prop:f72cycle statements.
