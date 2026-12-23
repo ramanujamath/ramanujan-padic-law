@@ -285,3 +285,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ### 2026-12-23 (abstract/intro thread, "Update the anomaly paper's intro and abstract")
 - 2026-12-23 05:00 UTC STARTED: TAKING the abstract in manuscript/journal/anomalous_series.tex and all of manuscript/journal/sec/intro.tex. Plan: bring both up to date with the theorems as they now stand in the source (Legendre good-side sums, thm:L8archlog2, hyp:CG/(C_p), thm:katzexact, T_1 law, conj:P3 results, reductions). NOT touching any other section. The (G1_z) thread writing 1/160 and 1/156832 into sec/families.tex: I will describe those only once they are in the source; otherwise as pending.
+
+### 2026-12-23 (conj:P3 archimedean thread, round 1)
+- 2026-12-23 05:05 UTC STARTED: TAKING the end of manuscript/journal/sec/cycles.tex from "The Eisenstein side" paragraph / prop:P3archEis to the end of the file, and the open.tex P3 item. Plan: prove prop:P3archEis for every f (local densities at 2 and 3 for the pair (tau_z, u_+), z = -1/12, 1/100), derive c_z and the weight 1/2 at 2 from BEY/BLY. NOT touching the abstract, intro, families.tex.
