@@ -1,0 +1,10 @@
+x(sqrt(-22)/4) - 1/1600 = 7.85e-44   x(sqrt(-22)/4 + 1/2) + 1/1568 = 1.22e-44
+Q(sqrt11)-component: sqrt11*A11 = -2.27886856637672964189964460416   PSLQ vs log 2,3,5,7,11,units: [-1, 6, 0, -4, 0, 0, 0, 0, 0]
+   -(sqrt11/2)*A11 - log(25/8) = 0.0   [log W_{1/1600} = log(8/25), ord_2 = 3]
+Q(sqrt2)-component A2 = -9.6815e-122
+value -(1/2)(G_4(P1)-G_4(sigma P1)) = 0.1798883920842917911983031464096125985006
+   minus (1/sqrt11) log((9+4sqrt2)^2/(49(1+sqrt2))) = 9.6815e-122
+   PSLQ [sqrt11*value, log(1+sqrt2), log((2sqrt2+1)/(2sqrt2-1))]: [1, 1, -2]
+Q(sqrt22)-component A22 + 4*value = 0.0
+trivial component A1 = -2.31233324258386471552533884007  PSLQ sqrt11*A1: None
+lattice sum G^eps(tau_{-1/1568},u_-) = 0.1798883713 (cut-off 30000), value = 0.1798883921
