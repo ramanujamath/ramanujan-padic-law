@@ -80,7 +80,7 @@
 \contentsline {section}{\tocsection {}{10}{The other five C-families}}{388}{section.10}%
 \contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{394}{subsection.10.1}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{403}{section*.59}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{432}{section*.60}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{433}{section*.60}%
 \contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{438}{subsection.10.2}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{445}{section*.61}%
 \contentsline {section}{\tocsection {}{11}{Open problems}}{458}{section.11}%

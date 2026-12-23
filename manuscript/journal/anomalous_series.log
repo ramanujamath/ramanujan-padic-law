@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.23)  23 DEC 2026 19:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.23)  23 DEC 2026 19:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2168,7 +2168,14 @@ Underfull \hbox (badness 6808) in paragraph at lines 991--992
 tt/m/n/10.95 l8_hp_fit.txt \T1/cmr/m/n/10.95 and
  []
 
-[428] [429] [430] [431] [432] [433] [434] [435] [436] [437]
+[428] [429] [430] [431]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [432]
+Underfull \vbox (badness 2073) has occurred while \output is active []
+
+ [433]
+[434] [435] [436] [437]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 1211.
@@ -2229,14 +2236,14 @@ Underfull \hbox (badness 7576) in paragraph at lines 1509--1510
 N \OMS/cmsy/m/n/10.95 ^^@
  []
 
-
+[450]
 Underfull \hbox (badness 1005) in paragraph at lines 1529--1531
 \T1/cmr/m/it/10.95 the con-gru-ence hold-ing for ev-ery co-ef-fi-cient in $\OML
 /cmm/m/it/10.95 v$\T1/cmr/m/it/10.95 . Con-se-quently, if $[][] \OML/cmm/m/it/1
 0.95 e[]N[] \OT1/cmr/m/n/10.95 = 0$\T1/cmr/m/it/10.95 , then
  []
 
-[450] [451]
+[451]
 Underfull \hbox (badness 1057) in paragraph at lines 1579--1581
 []\T1/cmr/m/it/10.95 Remark \T1/cmr/m/n/10.95 10.109 (routes for $\OT1/cmr/m/n/
 10.95 (14\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 6\OML/cmm/m/it/10.95 ; \OT1/c
@@ -2245,7 +2252,11 @@ mr/m/n/10.95 192\OML/cmm/m/it/10.95 ; \OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95
 5 These were tried be-fore
  []
 
-[452] [453] [454] [455] [456]
+[452] [453] [454]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [455]
+[456]
 Underfull \hbox (badness 3590) in paragraph at lines 1661--1662
 []\T1/cmr/m/n/10.95 (a) Ex-act com-pu-ta-tion in the com-posi-tum ([]$\T1/cmtt/
 m/n/10.95 scripts / outside _ level _ az3 /
@@ -2314,13 +2325,16 @@ mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
 7--1768;
  []
 
-
+[473]
 Underfull \hbox (badness 3525) in paragraph at lines 23--24
 []\T1/cmr/m/n/9 P. Bor-dignon, A $\OML/cmm/m/it/9 p$\T1/cmr/m/n/9 -adic co-ho-m
 o-log-i-cal ap-proach to con-gru-ences of mero-mor-phic mod-u-lar forms,
  []
 
-[473]
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [474]
 Underfull \hbox (badness 1655) in paragraph at lines 57--58
 []\T1/cmr/m/n/9 S. K. Jha, Ra-tio-nal Ra-manu-jan se-ries for $\OT1/cmr/m/n/9 1
 \OML/cmm/m/it/9 =^^Y$ \T1/cmr/m/n/9 mod-ulo fourth pow-ers of primes, preprint 
@@ -2328,9 +2342,6 @@ Underfull \hbox (badness 1655) in paragraph at lines 57--58
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [474]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [475]
@@ -2364,11 +2375,11 @@ Package rerunfilecheck Info: File `anomalous_series.out' has not changed.
 Here is how much of TeX's memory you used:
  14315 strings out of 476106
  206057 string characters out of 5793932
- 2042975 words of memory out of 5000000
+ 2044975 words of memory out of 5000000
  34375 multiletter control sequences out of 15000+600000
  588504 words of font info for 123 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,15n,79p,17411b,751s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,15n,79p,17400b,785s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt0900.600pk> </
 root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk> </root/
 .texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk> </root/.texl
@@ -2411,10 +2422,10 @@ pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb>
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb><
 /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></
 usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (477 pages, 4336442 bytes).
+Output written on anomalous_series.pdf (477 pages, 4338769 bytes).
 PDF statistics:
- 12489 PDF objects out of 12825 (max. 8388607)
- 11135 compressed objects within 112 object streams
+ 12491 PDF objects out of 12825 (max. 8388607)
+ 11137 compressed objects within 112 object streams
  1560 named destinations out of 1728 (max. 500000)
  433 words of extra memory for PDF output out of 10000 (max. 10000000)
 
