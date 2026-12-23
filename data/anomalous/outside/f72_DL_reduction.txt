@@ -110,3 +110,6 @@ numerical check (mpmath): d/ddelta sum_{j>=1} R(k,j+delta)c(k,j+delta)/(j+delta)
 61 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
 67 {'refl': True, 'alpha': True, 'beta': True, 'Psi': True, 'sig': True, 'lam01': True, 'lam2': True, 'd': True, 'kernel': True, 'SA': True, 'Sb': True}
 (6) exact over Q, n<=8: At_n(u)-A_n(u) == (b_n/6)u^3 mod u^4: True
+## closed_d.py (lem:betayp, cor:dfour)
+closed forms at all primes 11<=p<200: True []
+shifted Apery binomial sum = A_n(u) + (7b_n/6)u^3 mod u^4, n<=7: True

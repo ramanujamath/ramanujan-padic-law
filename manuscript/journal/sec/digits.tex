@@ -3629,6 +3629,29 @@ The coefficients of $x$ and $x^2$ give $\lambda_0=\mathfrak a_0$ and $\lambda_1=
 
 So the deformed sum $\Lambda_p$ of Proposition~\ref{prop:dLambda}, with the weights $E_k$, and the coefficient $\alpha_p$ of the reflection are one sum of the deformed Ap\'ery--Franel transform. Two numerical facts say what that transform is. Exactly over $\mathbb Q$, $\tilde A_n(u)=A_n(u)+\frac{b_n}6u^3+O(u^4)$ for $n\le8$, where $A_n(u)$ is the deformed Ap\'ery sequence of Remark~\ref{rem:f72droute}(2) and $b_n$ ($b_0=0$, $b_1=6$, $b_2=\frac{351}4$) is Ap\'ery's second solution, with $b_n/a_n\to\zeta(3)$; this is the failure at $u^3$ found there. And modulo $p$, $\sum_{m<p}(2m+2u+1)A_m(u)\equiv2u\pmod{u^4}$ and $\sum_{m<p}(2m+1)b_m\equiv0$ ($11\le p<70$). Comparing the coefficients of $u^2$ and $u^3$ in Proposition~\ref{prop:defkernel}(2) then gives $\lambda_0\equiv-\alpha_1$ and $\lambda_1\equiv-\alpha_2$, consistent with the values above. The coefficient of $u^4$ involves $\lambda_2$, but also $\alpha_3$, $\sum_{k\le p-2}(-1)^kH^{(2)}_kf_k/(k+1)$ and the $u^4$ terms of the two Ap\'ery sums, none of which we can evaluate. So (d) is now reduced to congruences modulo $p$ for the deformed Ap\'ery numbers and Ap\'ery's $b_n$, but these are not proved, and neither are $\alpha_1,\alpha_2,\beta_2$. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/deformed_reflection.py}.)
 
+\begin{lemma}\label{lem:betayp}
+For $p\ge5$, $(1-w)^2\beta_p(w)\equiv-(p+w)^2y_p(w)\pmod p$, where $(p+w)^2y_p(w)=(7(p+w)(p-1+w)+2)y_{p-1}(w)+8(p-1+w)^2y_{p-2}(w)$ has $p$-integral coefficients.
+\end{lemma}
+\begin{proof}
+Modulo $p$, $7(p+w)(p-1+w)+2\equiv7w^2-7w+2=(1-w)^2y_1(-w)$ and $(p-1+w)^2\equiv(1-w)^2$; now use the definition of $\beta_p$.
+\end{proof}
+
+\begin{corollary}[(d) from four congruences]\label{cor:dfour}
+Let $p\ge5$ and $B=B_{p-3}$. Suppose that, modulo $p$,
+\begin{enumerate}
+\item[(i)] $(p+w)^2y_p(w)\equiv7w^2\pmod{w^3}$;
+\item[(ii)] $\sum_{m<p}(2m+2u+1)\tilde A_m(u)\equiv2u+9Bu^4\pmod{u^5}$;
+\item[(iii)] $[w^3]\,y_{p-1}(w)\equiv\frac16q^3+\frac{27}{16}B$;
+\item[(iv)] $\sum_{k=0}^{p-2}(-1)^kH^{(2)}_kf_k/(k+1)\equiv\frac12B$.
+\end{enumerate}
+Then (d) of Observation~\ref{obs:f72Cclosed} holds at $p$.
+\end{corollary}
+\begin{proof}
+By (i) and Lemma~\ref{lem:betayp}, $\beta_p\equiv-7w^2\pmod{w^3}$, so by Proposition~\ref{prop:dLambda} the coefficient of $x^3$ in $\Psi_p$ is $\lambda_2-\alpha_1\lambda_1+\alpha_2\lambda_0-7\Sigma_p(0)$, with $\Sigma_p(0)\equiv\frac7{16}B$. In Proposition~\ref{prop:defkernel}(2), $E_k=1-H^{(2)}_ku^2+O(u^3)$, so the coefficients of $u^2,u^3,u^4$ on the right are $2(\alpha_1+\lambda_0)$, $2(\alpha_2+\lambda_1)$ and $2(\alpha_3+\lambda_2)-2\sum_k(-1)^kH^{(2)}_kf_k/(k+1)$. By (ii) the first two vanish, so the coefficient of $x^3$ in $\Psi_p$ is $\lambda_2-\frac{49}{16}B$, and by (ii)--(iv) $\lambda_2\equiv\frac92B-\frac16q^3-\frac{27}{16}B+\frac12B=-\frac16q^3+\frac{53}{16}B$. So that coefficient is $-\frac16q^3+\frac14B$, which is (d) by Proposition~\ref{prop:Nzero}.
+\end{proof}
+
+None of (i)--(iv) is proved; all four hold at every prime $11\le p<200$, together with the finer statements $(p+w)^2y_p(w)\equiv7w^2\pmod{(p,w^5)}$ (that is, $\beta_p\equiv-7w^2/(1-w)^2$), $y_{p-1}(w)\equiv e^{qw}+\frac{27}{16}Bw^3\pmod{(p,w^4)}$, and the split of (ii) into the deformed Ap\'ery sum $\sum_{m<p}(2m+2u+1)A_m(u)\equiv2u+\frac{17}2Bu^4$ and its correction by Ap\'ery's $b_n$, which contributes $\frac12Bu^4$; the closed forms were found by lattice reduction over these primes. Each of (i), (iii) and (iv) is a statement about the Franel sequence and its first two deformations at a single index or at $-1$, and (ii) is one about the Ap\'ery numbers. The deformed Ap\'ery numbers are not shifted binomial sums either: exactly over $\mathbb Q$, $\frac{\Gamma(1+u)^4}{\Gamma(1+2u)^2}\sum_k\binom{n+u}{k+u}^2\binom{n+k+2u}{k+u}^2=A_n(u)+\frac76b_nu^3+O(u^4)$ for $n\le7$. So the round~8 method, which used exact identities of this kind, would need the corrections by $b_n$ to be carried through. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/closed_d.py}.)
+
 
 
 
