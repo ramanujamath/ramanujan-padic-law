@@ -291,3 +291,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ### 2026-12-23 (thread "T1 law for Leg54 at 1/8748")
 - 2026-12-23 05:05 UTC STARTED: TAKING sec/digits.tex locally: obs:leg8748comp and new material right after it (a T1 proposition/theorem for Leg54 at 1/8748). NOT touching the abstract/intro, sec/families.tex, or the L8 T1 block (only citing it). Scripts under scripts/leg54_T1/.
+
+### 2026-12-23 (thread "Write up 1/160 and 1/156832") — TAKING
+- Writing y = 0 for the L8 series 1/160 and 1/156832 from thm:L8archlog2 (via cor:L8greenred(i), prop:L8kappa, rem:L8kappabound). EDITING sec/families.tex: new corollary right after rem:L8kappabound, the paragraph after cor:L8greenred, the last paragraph of rem:L8kappabound, the L8 part of rem:motz17672, the six-family table row for L8, the Summary paragraph; sec/open.tex (G1_z) item. NOT touching sec/intro.tex or the abstract (the abstract/intro thread holds them; it can describe the result once this entry says DONE). New script scripts/l8_y0_two_series.py.
