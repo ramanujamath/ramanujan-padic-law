@@ -1,0 +1,20 @@
+ray class group mod p2^3*inf_1: cyc = [4]
+character [0]: f_phi = g up to n=100: 0; = gbar: 0; conductor [[1, 0; 0, 1], [0, 0]]
+character [1]: f_phi = g up to n=100: 0; = gbar: 1; conductor [[4, 0; 0, 2], [1, 0]]
+character [2]: f_phi = g up to n=100: 0; = gbar: 0; conductor [[2, 0; 0, 2], [0, 0]]
+character [3]: f_phi = g up to n=100: 1; = gbar: 0; conductor [[4, 0; 0, 2], [1, 0]]
+g = f_phi with phi = character [3] (order 4)
+fundamental unit: -2*x - 5
+explicit part of c_phi(n), n <= 100, as sum over ideals (lambda) of norm n (generator lambda shown) of (1/2)(phibar(l)-phibar(lc))*log|l/lc|:
+  n=5: lambda=-x + 1, coeff=I, |lambda/lambda'|=2.37979589711327123927; lambda=-x - 1, coeff=-I, |lambda/lambda'|=0.42020410288672876072
+  n=15: lambda=2*x + 3, coeff=1, |lambda/lambda'|=0.24040820577345752144; lambda=-2*x + 3, coeff=-1, |lambda/lambda'|=4.15959179422654247855
+  n=23: lambda=-2*x - 1, coeff=-1, |lambda/lambda'|=0.66095830560292554813; lambda=2*x - 1, coeff=1, |lambda/lambda'|=1.51295473787533532142
+  n=29: lambda=3*x + 5, coeff=-I, |lambda/lambda'|=0.19018302470705713979; lambda=3*x - 5, coeff=I, |lambda/lambda'|=5.25809283736190837744
+  n=45: lambda=-3*x + 3, coeff=-I, |lambda/lambda'|=2.37979589711327123927; lambda=-3*x - 3, coeff=I, |lambda/lambda'|=0.42020410288672876072
+  n=47: lambda=4*x + 7, coeff=1, |lambda/lambda'|=0.16656541285408567023; lambda=4*x - 7, coeff=-1, |lambda/lambda'|=6.00364735310336113827
+  n=53: lambda=-3*x + 1, coeff=I, |lambda/lambda'|=1.31503657465469940734; lambda=3*x + 1, coeff=-I, |lambda/lambda'|=0.76043512345850813982
+  n=69: lambda=5*x - 9, coeff=I, |lambda/lambda'|=6.54281270797805838895; lambda=5*x + 9, coeff=-I, |lambda/lambda'|=0.15283946593498508930
+  n=71: lambda=-4*x + 5, coeff=1, |lambda/lambda'|=3.08421957339897357644; lambda=4*x + 5, coeff=-1, |lambda/lambda'|=0.32423113082637853622
+  n=87: lambda=4*x - 3, coeff=-1, |lambda/lambda'|=1.88261786007811809605; lambda=-4*x - 3, coeff=1, |lambda/lambda'|=0.53117524337015776601
+  n=95: lambda=6*x - 11, coeff=-1, |lambda/lambda'|=6.95086995839346851538; lambda=-4*x + 1, coeff=1, |lambda/lambda'|=1.22732545202384657669; lambda=4*x + 1, coeff=-1, |lambda/lambda'|=0.81477981113404816015; lambda=6*x + 11, coeff=1, |lambda/lambda'|=0.14386688371179464250
+(n with no line: the explicit part is a multiple of log eps, absorbed in the Z[i] log eps ambiguity)
