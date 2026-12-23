@@ -456,3 +456,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 ### 2026-12-23 17:10 UTC (thread "Prove the Heegner-cycle hypothesis for the quadratic (17,6,72) series") — TAKING
 - sec/families.tex: rem:f72yleft and NEW material right after it (the archimedean value at -1/64 via the conjugate-cycle difference of BLY Cor. 5.2; BLY local matching at -1/39168 if reached); one sentence of rem:f17672heeg (3) on why (Mot_pole) is out of reach; the (17,6,72) clause of the (G1_z) item in sec/open.tex.
 - NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32, -1/1568) or thm:f72green / lem:f72ginput / prop:f72cycle statements.
+
+### 2026-12-23 (thread "Prove the F_p identity behind Conjecture B for the Leg series") — TAKING
+- ~19:10 UTC STARTED. EDITING sec/digits.tex only locally: NEW material right after rem:legYhatleft (before the paragraph "So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone"), plus at most one pointer sentence at the end of rem:legYhatleft(2) and one clause in open.tex's Leg/p^3 item. Not touching thm:legconjB, obs:legYhat, lem:legpfaffw, prop:legYhatmodp, cor:legYhatexplicit, obs:legYhatfifth, thm:leg576 or anything AJ holds. Scripts under scripts/leg_hatY_good/.
