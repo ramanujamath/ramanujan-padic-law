@@ -49,40 +49,41 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{189}{section*.42}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{191}{section*.43}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$ at the five series, and its archimedean twin}}{193}{section*.44}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{195}{section*.45}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law for Leg54 at $\frac 1{8748}$ at ordinary primes}}{205}{section*.47}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(N1) and (N2) for Leg32 and Leg54: the companion in Pfaff form}}{208}{section*.48}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{217}{section*.49}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{222}{section*.50}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{226}{section*.51}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{241}{section*.52}%
-\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{243}{section.5}%
-\contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{244}{subsection.5.1}%
-\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{245}{subsection.5.2}%
-\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{246}{subsection.5.3}%
-\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{250}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{252}{subsection.6.1}%
-\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{253}{section.7}%
-\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{253}{subsection.7.1}%
-\contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{255}{subsection.7.2}%
-\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{258}{subsection.7.3}%
-\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{263}{subsection.7.4}%
-\contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{264}{subsection.7.5}%
-\contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{270}{subsection.7.6}%
-\contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{272}{subsection.7.7}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{291}{section.8}%
-\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{294}{subsection.8.1}%
-\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{305}{subsection.8.2}%
-\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{356}{subsection.8.3}%
-\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{357}{section.9}%
-\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{369}{subsection.9.1}%
-\contentsline {section}{\tocsection {}{10}{The other five C-families}}{373}{section.10}%
-\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{379}{subsection.10.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{388}{section*.58}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{416}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{423}{section*.59}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{436}{section.11}%
-\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{446}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{448}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{450}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{450}{section*.60}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{Conjecture\nonbreakingspace \ref {conj:B} for the five rational L8 series}}{195}{section*.45}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{197}{section*.46}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law for Leg54 at $\frac 1{8748}$ at ordinary primes}}{206}{section*.48}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(N1) and (N2) for Leg32 and Leg54: the companion in Pfaff form}}{209}{section*.49}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{218}{section*.50}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{224}{section*.51}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{227}{section*.52}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{242}{section*.53}%
+\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{245}{section.5}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{245}{subsection.5.1}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{247}{subsection.5.2}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{248}{subsection.5.3}%
+\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{252}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{253}{subsection.6.1}%
+\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{255}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{255}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{256}{subsection.7.2}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{260}{subsection.7.3}%
+\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{265}{subsection.7.4}%
+\contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{266}{subsection.7.5}%
+\contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{271}{subsection.7.6}%
+\contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{273}{subsection.7.7}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{293}{section.8}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{295}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{307}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{358}{subsection.8.3}%
+\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{359}{section.9}%
+\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{371}{subsection.9.1}%
+\contentsline {section}{\tocsection {}{10}{The other five C-families}}{375}{section.10}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{381}{subsection.10.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{390}{section*.59}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{418}{subsection.10.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{425}{section*.60}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{438}{section.11}%
+\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{448}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{450}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{452}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{452}{section*.61}%

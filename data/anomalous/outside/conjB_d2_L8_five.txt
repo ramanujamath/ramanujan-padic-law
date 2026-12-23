@@ -1,0 +1,14 @@
+1/64 exact d2 identity at p=11,13: [True, True]
+-1/128 exact d2 identity at p=11,13: [True, True]
+-1/768 exact d2 identity at p=11,13: [True, True]
+1/1600 exact d2 identity at p=11,13: [True, True]
+-1/156800 exact d2 identity at p=11,13: [True, True]
+1/64: 426 primes, failures (p,(T1 law, Yhat law, p^4 law)): []
+-1/128: 426 primes, failures (p,(T1 law, Yhat law, p^4 law)): []
+-1/768: 425 primes, failures (p,(T1 law, Yhat law, p^4 law)): []
+1/1600: 424 primes, failures (p,(T1 law, Yhat law, p^4 law)): []
+-1/156800: 422 primes, failures (p,(T1 law, Yhat law, p^4 law)): []
+
+real	0m21.316s
+user	0m21.193s
+sys	0m0.045s
