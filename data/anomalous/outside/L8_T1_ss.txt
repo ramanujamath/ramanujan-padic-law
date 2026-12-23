@@ -1,0 +1,42 @@
+# L8 T1 law on Dwork's lift (thread 'Prove the L8 T1 law at supersingular primes', 2026-12-23)
+# (1) scripts/L8_T1_ss/dwork_t1.py 4 p: Hz = H(z) mod p (0 = supersingular), nu from thm:FrobC(3),
+#     vp_r1 = v_p(L^D - log_p W_z) (99 = 0 mod p^3), vp_r2 = v_p(c_D - chi p^2 T_s + 8z(c_z+2A)p^3 E_{p-3}) (99 = 0 mod p^4)
+({'p': 11, 'chi': -1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 1, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 7, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 13, 'chi': 1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 8, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 6, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 17, 'chi': 1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 15, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 19, 'chi': -1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 6, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 2, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 15, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 23, 'chi': -1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 19, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 20, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 29, 'chi': 1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 8, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 14, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 31, 'chi': -1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 24, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 26, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 23, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 37, 'chi': 1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 17, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 32, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 41, 'chi': 1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 4, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 5, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 0, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 43, 'chi': -1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 1, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 29, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 47, 'chi': -1, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/64', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '1/1600', 'Hz': 41, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/128', 'Hz': 39, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/768', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}, {'z': '-1/156800', 'Hz': 22, 'nu': -1, 'vp_r1': 99, 'vp_r2': 99}])
+# (2) scripts/L8_T1_ss/dwork_split.py p: K = ratio in thm:katzexact(1) mod p (1 = holds), T_vp = v_p of the transport difference (99 = 0 mod p^4), U = ratio of the U-part to -16AzE (1 = holds), ss = supersingular
+(13, [{'z': '1/64', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '1/1600', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/768', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}])
+(11, [{'z': '1/64', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}])
+(17, [{'z': '1/64', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '1/1600', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/768', 'ss': False, 'K': 'both0', 'T_vp': 99, 'U': 1}, {'z': '-1/156800', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}])
+(19, [{'z': '1/64', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '1/1600', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/768', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/156800', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}])
+(23, [{'z': '1/64', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '1/1600', 'ss': False, 'K': 'both0', 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/768', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/156800', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}])
+(29, [{'z': '1/64', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '1/1600', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/768', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}])
+(31, [{'z': '1/64', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '1/1600', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/768', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/156800', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}])
+(37, [{'z': '1/64', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '1/1600', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/128', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/768', 'ss': True, 'K': 1, 'T_vp': 99, 'U': 1}, {'z': '-1/156800', 'ss': False, 'K': 1, 'T_vp': 99, 'U': 1}])
+# (3) scripts/L8_T1_ss/omega_shape.py p: (Omega_p) in all degrees < 15p, rows 0 and 1: nbad = number of failing coefficients; alpha/(chi E/4) mod p^2 (== -1 mod p), beta = coefficient of [Phi Phi(x^p)]_00 (0)
+{'p': 17, 'chi': 1, 'alpha_over_target': 50, 'beta_over_target': 0, 'nbad0': 0, 'firstbad0': [], 'nbad1': 0, 'firstbad1': [], 'Mval': 255}
+{'p': 19, 'chi': -1, 'alpha_over_target': 75, 'beta_over_target': 0, 'nbad0': 0, 'firstbad0': [], 'nbad1': 0, 'firstbad1': [], 'Mval': 285}
+{'p': 23, 'chi': -1, 'alpha_over_target': 482, 'beta_over_target': 0, 'nbad0': 0, 'firstbad0': [], 'nbad1': 0, 'firstbad1': [], 'Mval': 345}
+{'p': 29, 'chi': 1, 'alpha_over_target': 840, 'beta_over_target': 0, 'nbad0': 0, 'firstbad0': [], 'nbad1': 0, 'firstbad1': [], 'Mval': 435}
+# (4) scripts/L8_T1_ss/ulaw_q.py 60 p: (U_p) to q-degree 60: nbad = failing coefficients, b1 == -E_{p-3}/4 mod p, b2 mod p
+{'p': 5, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 4, 'b2': 10}
+{'p': 7, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 46, 'b2': 35}
+{'p': 11, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 3, 'b2': 22}
+{'p': 13, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 160, 'b2': 52}
+{'p': 17, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 202, 'b2': 255}
+{'p': 19, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 212, 'b2': 323}
+{'p': 23, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 213, 'b2': 437}
+{'p': 29, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 733, 'b2': 29}
+{'p': 31, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 847, 'b2': 217}
+{'p': 37, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 1037, 'b2': 1332}
+{'p': 41, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 411, 'b2': 205}
+{'p': 43, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 988, 'b2': 1247}
+{'p': 47, 'D': 60, 'nbad': 0, 'firstbad': [], 'b1_vs_mE4': True, 'b2_mod_p': 0, 'b1': 631, 'b2': 564}

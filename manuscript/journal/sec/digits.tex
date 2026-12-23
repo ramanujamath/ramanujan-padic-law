@@ -4191,8 +4191,112 @@ which is Observation~\ref{obs:L8T1uniform}(1) at $p$. For $z=\frac1{64}$ it is t
 Corollary~\ref{cor:L8T1red} has three inputs: (E2$_z$), which is Proposition~\ref{prop:L8E2z}; the Katz--Eisenstein congruence, which is Proposition~\ref{prop:katzeis}; and Observation~\ref{obs:L8Gamma}, which is Theorem~\ref{thm:L8Gammaproof}. It gives $4czT_1\equiv\kappa(\theta h)(\tau_z)+\chi_{-4}(p)pE_{p-3}(8zc_z+16Az)\pmod{p^2}$. By Theorem~\ref{thm:G3fam}(b)--(d), Proposition~\ref{prop:fident} holds for L8 with $\eta_p=\chi_m(p)$ at ordinary $p$. Here $m$ is a square for these five series (proof of Corollary~\ref{cor:G1zL8L9}), so $\eta_p=1$ and $\kappa(\theta h)(\tau_z)=(1-\frac1p)\kappa\mathcal L(\tau_z)$. By Corollary~\ref{cor:G1zL8L9}, $\kappa\mathcal L(\tau_z)=\log_pW_z$, and $(1-\frac1p)\log_pW_z=X^\lambda_p$. Divide by $4cz$. For $\frac1{64}$, $A=1$, $c_z=-6$, $X^\lambda_p=-\lambda_2$, $4cz=2$ and $E_{p-3}=2L(3-p,\chi_{-4})$.
 \end{proof}
 
-So at ordinary primes the second digit of the $T_1$ law is proved for all five series. Two cases are not covered. At supersingular primes the law also holds numerically, but this route needs the canonical lift. The finitely many split primes excluded above are covered only numerically, by Observation~\ref{obs:L8T1uniform}(1). The derivative law for $Y$ modulo $p$ is not touched by this argument; Corollary~\ref{cor:L8Yblock} below reduces it to one congruence modulo $p^2$. The archimedean input of Proposition~\ref{prop:L8E2z} was rechecked to $60$ digits in \repofile{scripts/conjB_L8_companion/e2z_archimedean.py} (\repofile{data/anomalous/outside/conjB_L8_e2z_archimedean.txt}). That check covers $A+B(\delta_2F/h)(\tau_z)=0$ and $\sum(A+Bn)v_nz^n=B/(2\pi y_z\sqrt{P(z)})$ for the five series, with $y_z=-\log|q(z)|/2\pi$.
+So at ordinary primes the second digit of the $T_1$ law is proved for all five series. Two cases are not covered. At supersingular primes this route needs the canonical lift; Theorem~\ref{thm:L8T1ss} below carries the law over to every good prime on Dwork's lift, given one congruence of $q$-series that does not involve $z$ and two inputs of the inert chain for L8. The finitely many split primes excluded above are covered numerically, by Observation~\ref{obs:L8T1uniform}(1), and by Theorem~\ref{thm:L8T1ss} under the same hypotheses. The derivative law for $Y$ modulo $p$ is not touched by this argument; Corollary~\ref{cor:L8Yblock} below reduces it to one congruence modulo $p^2$. The archimedean input of Proposition~\ref{prop:L8E2z} was rechecked to $60$ digits in \repofile{scripts/conjB_L8_companion/e2z_archimedean.py} (\repofile{data/anomalous/outside/conjB_L8_e2z_archimedean.txt}). That check covers $A+B(\delta_2F/h)(\tau_z)=0$ and $\sum(A+Bn)v_nz^n=B/(2\pi y_z\sqrt{P(z)})$ for the five series, with $y_z=-\log|q(z)|/2\pi$.
 
+
+\subsubsection*{The $T_1$ law at supersingular primes: Dwork's lift}
+The proof of Theorem~\ref{thm:L8T1law} uses the canonical lift at four places: the evaluation of $p$-adic modular functions at $\tau_z$, with $V$ acting as evaluation at $\varphi\tau_z$ (Proposition~\ref{prop:L8wron2}); (E2$_z$), through Katz's splitting at an ordinary CM point (Proposition~\ref{prop:L8E2z}); the Katz--Eisenstein congruence (Proposition~\ref{prop:katzeis}); and $\kappa\mathcal L(\tau_z)$, through Proposition~\ref{prop:fident}. At a supersingular prime none of them is available. Theorem~\ref{thm:katzexact}(1) is of a different kind: it is a statement about Dwork's lift $x\mapsto x^p$ and the overconvergent primitive $\xi$, and it holds at every prime of Theorem~\ref{thm:eisL}, ordinary or supersingular. So it does not close the gap by itself, but it supplies exactly the Eisenstein part of a proof on Dwork's lift, the second-digit analogue of Theorem~\ref{thm:SpDwork}. The rest of this part gives that proof. It reduces the $T_1$ law at any good prime, in particular at a supersingular one, to one congruence of $q$-series that does not depend on $z$, (U$_p$) below, and to two inputs of the inert chain of \S\ref{sec:inert} for L8, (Ext) and (G1$_z^D$) below. The reduction itself is proved.
+
+\emph{Notation.} For a function $y$ write $\vec y=(y,\theta y,\theta^2y)^{\mathsf T}$ and $\vec y|_{x^p}$ for this vector evaluated at $x^p$. For L8, $(a,b,c)=(12,4,32)$, let $\Phi$ be Dwork's Frobenius matrix of $L_3$ (Lemma~\ref{lem:sym2}), $S=\sum s_nx^n$ the companion, so that $2S$ solves $L_3y=2x$, $\chi=\chi_{-4}(p)$, $\lambda=\chi p^2$ (Lemma~\ref{lem:eigfam}), and
+\[
+w=\lambda\,\vec{2S}(x)-\Phi(x)\,\vec{2S}|_{x^p},
+\]
+as in \S\ref{sec:inert}. For a series $(A+Bn,z)$ of Observation~\ref{obs:L8T1uniform} put $\ell_z(V)=2cz\,(AV_0+BV_1)$, so that $T_s:=\ell_z(\vec{2s_p}(z))=4cz\,T_1$, and let $\nu_p=\lambda_p/p$ with $\lambda_p$ as in Theorem~\ref{thm:FrobC}(3). We use two inputs of the inert chain:
+\begin{itemize}
+\item[(Ext)] there is $\tau^\dagger\in\Q_p$ such that $w^\dagger=w+\tau^\dagger\vec F$ has entries in $R_x^\dagger[1/p]$;
+\item[(G1$_z^D$)] $\mathcal L^D_p(z)=\log_pW_z$, where $\mathcal L^D_p(z)=\ell_z(\vec y_F(z))$ and $y_F$ is the solution of $L_3y=2x$ on the residue disc of $z$ with $\mathrm{Fr}^\dagger(y_F)=\lambda y_F$, $\vec{\mathrm{Fr}^\dagger(V)}=\Phi\,\vec V|_{x^p}+w^\dagger$.
+\end{itemize}
+Given (Ext), $\tau^\dagger$ is unique, since $F\bmod p$ is not rational (Proposition~\ref{prop:xiint}(ii)), and $y_F$ exists and is unique, since the eigenvalues of $\Phi(z)\mathsf T_{\rm C}(z^p,z)$ on solutions of $L_3y=0$ are those of crystalline Frobenius on the CM fibre (Proposition~\ref{prop:G2ssPhi}), of absolute value $p$. For $(10,3,9)$, (Ext) is Lemma~\ref{lem:extfrob} with Proposition~\ref{prop:Wover}(b), and (G1$_z^D$) is Proposition~\ref{prop:LD} with Proposition~\ref{prop:inertcris}(d), at every good prime; for Leg32 and Leg54 the same holds by Theorem~\ref{thm:leginert}. Their proofs use (I1), (I2), (I4), (B) and, for the normalizing constant, one ordinary prime; for L8 these are available (Lemma~\ref{lem:eigfam}, Theorem~\ref{thm:G3fam}, Corollary~\ref{cor:G1zL8L9}, \S\ref{subsec:inertinputs}), but we have not written the L8 version out, so (Ext) and (G1$_z^D$) are kept as hypotheses here. Numerically, (Ext) holds at every prime tested (Observations~\ref{obs:L8extfrob}(1) and~\ref{obs:L8cm}(1)), and (G1$_z^D$) holds modulo $p^3$ at all pairs of Observation~\ref{obs:L8T1ss} below, supersingular ones included.
+
+With $\Theta$ and $\Gamma$ as before Lemma~\ref{lem:L8ep}, so that $\theta_q^3(U\Theta)=-\Gamma$, and $X=\sum_{n\ge1}(h_n-h_{n/p})n^{-3}q^n$ as in Proposition~\ref{prop:katzeis}, the congruence is
+\[
+\text{(U$_p$)}\qquad U\Theta-2\chi p\,x\,X\ \in\ \Z_p\cdot F^{-1}+\Z_p+\Z_p\cdot x+p^2\Z_p[[q]].
+\]
+It is one congruence for each prime, independent of $z$. It continues Theorem~\ref{thm:L8Gammaproof}, which determines $\theta_q^3(U\Theta)$ modulo $p$: (U$_p$) determines $U\Theta$ itself modulo $p^2$, including its part in $q^p$, up to three constants.
+
+\begin{lemma}[the transport term]\label{lem:L8sstransport}
+Let $(A+Bn,z)$ be one of the five series and $p\ge7$ prime to $z$ and $P(z)$. Let $Y_0$ be the solution of $\theta\vec Y=M\vec Y+(0,0,2x/a(x))^{\mathsf T}$ on the residue disc of $z$ with $\vec Y_0(z)=0$, and $I^{\rm ex}$ as in Theorem~\ref{thm:katzexact}. Then $\ell_z\bigl(\Phi(z)\vec Y_0(z^p)\bigr)\equiv2z\,\ell_z\bigl(\Phi(z)I^{\rm ex}\bigr)\pmod{p^4}$.
+\end{lemma}
+\begin{proof}
+$I^{\rm ex}=\vec Y^e(z^p)$ for the solution $Y^e$ of $\theta\vec Y=M\vec Y+(0,0,1/a)^{\mathsf T}$ with $\vec Y^e(z)=0$. So $Z=\vec Y_0-2z\vec Y^e$ solves $\theta Z=MZ+(0,0,2(x-z)/a)^{\mathsf T}$ with $Z(z)=0$. In the coordinate $t=x-z$, $\theta=(z+t)\frac d{dt}$, and the first two rows of $M$ are $(0,1,0)$, $(0,0,1)$; so $Z_2=O(t^2)$, $Z_1=O(t^3)$, $Z_0=O(t^4)$, and the coefficient of $t^n$ has denominator dividing $n!$, as $z$ and $a(z)$ are units. Since $v_p(z^p-z)\ge1$ and $n-v_p(n!)\ge\min(n,6)$ for $p\ge7$, the entries of $Z(z^p)$ have valuations $\ge4,3,2$. Column $j$ of $\Phi(z)$ is divisible by $p^j$ (Theorem~\ref{thm:FrobC}), so $\Phi(z)Z(z^p)\equiv0\pmod{p^4}$.
+\end{proof}
+
+\begin{proposition}[the extension column of $L_3S=x$ modulo $p^4$]\label{prop:L8Omega}
+Let $p\ge7$ and assume (Ext) and (U$_p$). Let $\xi$ be the solution of Theorem~\ref{thm:eisL}(1), with entries in $R_x^\dagger$ (Proposition~\ref{prop:xiint}), and $e_0=(1,0,0)^{\mathsf T}$. Then there is $\alpha_p\in\Z_p$ with $\alpha_p\equiv-\frac\chi4E_{p-3}\pmod p$ such that, in rows $0$ and $1$,
+\[
+p^{-2}w^\dagger\equiv\chi\,\vec{2s_p}+2p\,x^p\,\xi+\alpha_p\,\Phi\,e_0\pmod{p^2R_x^\dagger}.
+\]
+\end{proposition}
+\begin{proof}
+Congruences between vectors refer to rows $0$ and $1$, and $q$-series are read as power series in $x$ through the mirror map. Since $\theta=(Fs)^{-1}\theta_q$ with $F,s$ units of $\Z_p[[q]]$, the operations $y\mapsto\vec y$ and $y\mapsto Fy$ preserve congruences modulo $p^k$ between $p$-integral series. Let $\delta$ and $W$ be as in Lemma~\ref{lem:sym2} ($\delta\in\Z_p[[x]]$ by the proof of Theorem~\ref{thm:FrobC}(1)), and for a $q$-series $k$ with $p$-integral coefficients put $R^{(k)}_j=\sum_{n\ge3-j}\frac{\delta^n}{n!}\,p^{j+n}(\theta_q^{j+n-3}k)(q^p)$, $j=0,1,2$. The terms with $j+n\ge4$ are divisible by $p^4$ for $p\ge7$, as in the proof of Proposition~\ref{prop:Wexact}, so
+\[
+R^{(k)}\equiv p^3\,Vk\cdot\bigl(\tfrac{\delta^3}6,\tfrac{\delta^2}2,\delta\bigr)^{\mathsf T}\pmod{p^4}.\tag{R}
+\]
+\emph{Step 1: both extension columns on the disc of $0$.} The computation in the proof of Proposition~\ref{prop:Wexact} uses only Lemma~\ref{lem:sym2}, Bol's identity and the integrality of the mirror map and of $\delta$. For L8, with $\Psi_\chi$ $p$-integral by Proposition~\ref{prop:asdfam}, it gives exactly $w=\chi p^2\,\vec{(F\Psi_\chi)}-W\mathsf E(-\delta)R^{(g)}$, $g=2xh$. The same computation for the inhomogeneity of Theorem~\ref{thm:eisL}, with $Y_3=F\Gamma_3$, $\theta_q^3\Gamma_3=h$ and $\lambda$ replaced by $p^3$, and with $p^3\Gamma_3-\Gamma_3(q^p)=p^3X$ (proof of Proposition~\ref{prop:xiint}; the logarithmic terms cancel), gives $p^3\xi^{(0)}=p^3\vec{(FX)}-W\mathsf E(-\delta)R^{(h)}$. With Proposition~\ref{prop:xiint}(2), $\xi=\vec{(FX)}+u\vec F-p^{-3}W\mathsf E(-\delta)R^{(h)}$ with $u\in\Z_p$. (This is the identity $(\ast)$ of the proof of Proposition~\ref{prop:katzeis}, with $\Phi\tau'=W\mathsf E(-\delta)R^{(h)}$.)
+
+\emph{Step 2: the transport terms cancel.} By (R), $W\mathsf E(-\delta)\bigl(R^{(g)}-2x^pR^{(h)}\bigr)\equiv p^3W\mathsf E(-\delta)(\frac{\delta^3}6,\frac{\delta^2}2,\delta)^{\mathsf T}\,(Vg-2x^pVh)\pmod{p^4}$, and $Vg-2x^pVh=2Vh\,(Vx-x^p)\equiv0\pmod p$, as $x\in\Z[[q]]$. Hence, with $\Theta=\Psi_\chi-2s_p/F$,
+\[
+p^{-2}w^\dagger-\chi\vec{2s_p}-2px^p\xi\equiv\chi\,\vec{(F\Theta)}-2p\,x^p\,\vec{(FX)}+(p^{-2}\tau^\dagger-2pu\,x^p)\vec F\pmod{p^2}.\tag{$\ast\ast$}
+\]
+\emph{Step 3: the Eisenstein part cancels.} Write $\Theta=\Theta^\flat+V(U\Theta)$. By the proof of Lemma~\ref{lem:L8ep}, $\theta_q^3\Theta=-\chi pVg-2hE_p$, so $\Theta^\flat=-2\theta_q^{-3}(hE_p)^\flat$, and $E_p=e_px^p+e_{p+1}x^{p+1}$ with $e_p\equiv-\chi p$ and $e_{p+1}\equiv0\pmod{p^2}$. Hence $\Theta^\flat\equiv2\chi p\,\theta_q^{-3}(hx^p)^\flat\pmod{p^2}$. Modulo $p$, $x^p\equiv Vx$, $(h\,Vx)^\flat=Vx\cdot h^\flat$, and $\theta_q^{-3}(Vx\cdot y)\equiv Vx\cdot\theta_q^{-3}y$ for depleted $y$, because $\theta_q(Vx\cdot y)=Vx\cdot\theta_qy+pV(\theta_qx)\,y$. Since $\theta_q^{-3}h^\flat=X-VX$,
+\[
+\Theta\equiv2\chi p\,Vx\,(X-VX)+V(U\Theta)\pmod{p^2},\qquad \chi\vec{(F\Theta)}\equiv2p\,\vec{(F\,Vx\,X)}+\chi\,\vec{\bigl(F\cdot V\phi\bigr)},\quad \phi=U\Theta-2\chi p\,xX .
+\]
+In rows $0$ and $1$, $2p\vec{(F\,Vx\,X)}\equiv2px^p\vec{(FX)}\pmod{p^2}$, because $Vx\equiv x^p$ and $\theta(Vx)\equiv0\pmod p$. So the right side of $(\ast\ast)$ is $\chi\vec{(F\cdot V\phi)}+(p^{-2}\tau^\dagger-2pu\,x^p)\vec F$.
+
+\emph{Step 4: the $U$-part.} By (U$_p$), $\phi\equiv\beta_1F^{-1}+\beta_0+\beta_2x\pmod{p^2}$ with $\beta_i\in\Z_p$. For a $q$-series $\psi$ with all $\theta_q^j\psi$ $p$-integral, the computation of Step~1 with $\psi$ in place of $\theta_q^{-3}g$ gives $\Phi\,\vec{(F\psi)}|_{x^p}=\vec{(F\cdot V\psi)}+W\mathsf E(-\delta)R_\psi$, where $(R_\psi)_j=\sum_{n\ge3-j}\frac{\delta^n}{n!}p^{j+n}(\theta_q^{j+n}\psi)(q^p)\equiv0\pmod{p^3}$. For $\psi=F^{-1}$ this says $\vec{(F\cdot VF^{-1})}\equiv\Phi e_0\pmod{p^3}$. Also $p\,x^p\vec F\equiv p\,\vec{(F\cdot Vx)}\pmod{p^2}$. Hence
+\[
+G:=p^{-2}w^\dagger-\chi\vec{2s_p}-2px^p\xi-\chi\beta_1\Phi e_0\equiv c_1\vec F+c_2\,\vec{(F\cdot Vx)}\pmod{p^2},\qquad c_1=p^{-2}\tau^\dagger+\chi\beta_0,\quad c_2=\chi\beta_2-2pu .
+\]
+\emph{Step 5: the constants.} $G$ has entries in $R_x^\dagger[1/p]$, by (Ext), Theorem~\ref{thm:rhoall} and Proposition~\ref{prop:xiint}. Suppose $k=\min(v_p(c_1),v_p(c_2))<2$. Then $p^{-k}G_0$ has $p$-integral expansion, congruent modulo $p$ to $(\bar c_1+\bar c_2x^p)\bar F$ with $\bar c_1+\bar c_2x^p\ne0$, where $\bar c_i$ is the reduction of $p^{-k}c_i$. By Proposition~\ref{prop:xiint}(i) its reduction lies in $\F_p(x)$, so $\bar F\in\F_p(x)$, against Proposition~\ref{prop:xiint}(ii). So $c_1\equiv c_2\equiv0\pmod{p^2}$, $G\equiv0\pmod{p^2}$, and $\beta_2\equiv0\pmod p$. Put $\alpha_p=\chi\beta_1$.
+
+\emph{Step 6: $\alpha_p$ modulo $p$.} Apply $\theta_q^3$ to (U$_p$) modulo $p$. As $\theta_q^3(U\Theta)=-\Gamma$, $\theta_q^3(2\chi p\,xX)\equiv0$ and $\beta_2\equiv0$, this gives $-\Gamma\equiv\beta_1\theta_q^3(F^{-1})\pmod p$. By Theorem~\ref{thm:L8Gammaproof}, $\Gamma\equiv\frac{E_{p-3}}4\theta_q^3(F^{-1})$, and $\theta_q^3(F^{-1})=h\,(384x^2-8x)$ has $q$-coefficient $-8\not\equiv0$. So $\beta_1\equiv-\frac14E_{p-3}$.
+\end{proof}
+
+\begin{theorem}[the $T_1$ law at every good prime, on Dwork's lift]\label{thm:L8T1ss}
+Let $(A+Bn,z)$ be one of the five L8 series of Observation~\ref{obs:L8T1uniform}, and let $p\ge7$ be prime to $AB$, be allowed in Theorem~\ref{thm:eisL} and satisfy the hypotheses of Theorem~\ref{thm:FrobC}(3), ordinary or supersingular. Assume (Ext), (U$_p$) and (G1$_z^D$) at $p$. Then
+\[
+T_1\equiv\frac{X^\lambda_p}{4cz}+\frac{c_z+2A}{16}\,\chi_{-4}(p)\,p\,E_{p-3}\pmod{p^2}.
+\]
+\end{theorem}
+\begin{proof}
+\emph{The eigenvalue.} By Theorem~\ref{thm:FrobC}(3), with $\mathbf b_0=(A,B,0)$ and $\ell_z=2cz\,\mathbf b_0$, $\ell_z(\Phi(z)\mathsf T\,V)=\nu_pp\,\ell_z(V)$ for every $V$, where $\mathsf T=\mathsf T_{\rm C}(z^p,z)$ and $\nu_p=\chi_{D_z}(p)\chi_{P(z)}(p)$. For the five series $-4D_zP(z)$ is a square (proof of Corollary~\ref{cor:G1zL8L9}), so $\nu_p=\chi$. As in the first part of the proof of Theorem~\ref{thm:SpDwork}, with Theorem~\ref{thm:FrobC}(3) in place of Lemma~\ref{lem:tatefunc},
+\[
+(\lambda-\nu_pp)\,\mathcal L^D_p(z)=\mathfrak c:=\ell_z\bigl(\Phi(z)\vec Y_0(z^p)\bigr)+\ell_z\bigl(w^\dagger(z)\bigr),
+\]
+with $Y_0$ as in Lemma~\ref{lem:L8sstransport}. By (G1$_z^D$), $\mathfrak c=\chi p(p-1)\log_pW_z=\chi p^2X^\lambda_p$.
+
+\emph{The value of $\mathfrak c$.} The difference in Proposition~\ref{prop:L8Omega} lies in $p^2R_x^\dagger$, and $z$, $a(z)$ are units, so its value at $z$ lies in $p^2\Z_p$. Since $z^p\equiv z\pmod p$ and $\ell_z(\xi(z))\in\Z_p$,
+\[
+\ell_z\bigl(w^\dagger(z)\bigr)\equiv\chi p^2T_s+2p^3z\,\ell_z(\xi(z))+p^2\alpha_p\,\ell_z(\Phi(z)e_0)\pmod{p^4}.
+\]
+The transport $\mathsf T$ is over a distance of valuation $\ge1$, so $\mathsf T\equiv1\pmod p$, and $\ell_z(\Phi(z)e_0)=\chi p\,\ell_z(\mathsf T^{-1}e_0)\equiv2cz\,\chi pA\pmod{p^2}$; with $\alpha_p\equiv-\frac\chi4E_{p-3}$ and $c=32$ the last term is $-16AzE_{p-3}p^3$. By Lemma~\ref{lem:L8sstransport} the first term of $\mathfrak c$ is $2z\,\ell_z(\Phi(z)I^{\rm ex})$, and $\Phi(z)I^{\rm ex}\in p^3\Z_p^3$. So
+\[
+\mathfrak c\equiv\chi p^2T_s+2p^3z\,\ell_z(\xi^{\rm ex}_{\rm CM})-16AzE_{p-3}p^3\pmod{p^4},\qquad\xi^{\rm ex}_{\rm CM}=\xi(z)+p^{-3}\Phi(z)I^{\rm ex}.
+\]
+By Theorem~\ref{thm:katzexact}(1), $\ell_z(\xi^{\rm ex}_{\rm CM})=2cz\cdot\bigl(-\frac{c_z}{2bz}\bigr)L_p(2,\chi_{-4}\omega^{-1})=-8c_zL_p(2,\chi_{-4}\omega^{-1})$, and $L_p(2,\chi_{-4}\omega^{-1})\equiv L(3-p,\chi_{-4})=\frac12E_{p-3}\pmod p$. Hence $\mathfrak c\equiv\chi p^2T_s-8z(c_z+2A)E_{p-3}p^3\pmod{p^4}$.
+
+\emph{Conclusion.} Comparing, $T_s\equiv X^\lambda_p+8\chi z(c_z+2A)\,p\,E_{p-3}\pmod{p^2}$. Divide by $4cz=128z$.
+\end{proof}
+
+Nothing in this proof uses the reduction type of $\tau_z$: the canonical lift enters only on the disc of $0$, through the identity of $q$-expansions behind Proposition~\ref{prop:L8Omega}, and every evaluation at $z$ is of an element of $R_x^\dagger$. The ordinary-prime inputs are replaced as follows: (E2$_z$) by the eigenvalue $\chi p$ of $\ell_z\Phi(z)\mathsf T$ (Theorem~\ref{thm:FrobC}(3)), which together with $\alpha_p\Phi e_0$ gives the term $\frac{2A}{16}$; the Katz--Eisenstein value by Theorem~\ref{thm:katzexact}(1), which gives $\frac{c_z}{16}$; and Proposition~\ref{prop:fident} with (G1$_z$) by (G1$_z^D$). The theorem also covers the finitely many split primes excluded in Theorem~\ref{thm:L8T1law}, under the same three hypotheses. Modulo $p$ (the first digit, which is Conjecture~\ref{conj:A} for these series) only (Ext) and (G1$_z^D$) are needed: the argument of Theorem~\ref{thm:SpDwork}, with Theorem~\ref{thm:FrobC}(3) for Lemma~\ref{lem:tatefunc}.
+
+\begin{observation}[the Dwork-side computation]\label{obs:L8T1ss}
+In \repofile{scripts/L8\_T1\_ss/} (output \repofile{data/anomalous/outside/L8\_T1\_ss.txt}; exact rational arithmetic for the series, rational reconstruction $N(x)/a(x)^m$ modulo $p^4$ for the overconvergent functions, as in \repofile{scripts/conjB\_L8\_extension\_frobenius.py}):
+\begin{enumerate}
+\item (\repofile{dwork\_t1.py}) At all $50$ pairs (series, $p$) with $11\le p\le47$, $26$ of them supersingular ($H(z)\equiv0\pmod p$): $\tau^\dagger$ exists and lies in $p^2\Z_p$ (Ext); $\nu_p=\chi_{-4}(p)$; $\mathcal L^D_p(z)\equiv\log_pW_z\pmod{p^3}$, i.e.\ (G1$_z^D$) to that precision; and $\mathfrak c\equiv\chi p^2T_s-8z(c_z+2A)E_{p-3}p^3\pmod{p^4}$.
+\item (\repofile{dwork\_split.py}) At the $35$ pairs with $11\le p\le37$, $18$ of them supersingular: Theorem~\ref{thm:katzexact}(1) modulo $p$; Lemma~\ref{lem:L8sstransport} (the difference vanishes modulo $p^4$); and the $U$-part $p^{-3}(\ell_z(w^\dagger(z))-\chi p^2T_s)-2z\ell_z(\xi(z))\equiv-16AzE_{p-3}\pmod p$.
+\item (\repofile{omega\_shape.py}) Proposition~\ref{prop:L8Omega} holds in all computed degrees ($<15p$), in rows $0$ and $1$, for $p=11,13,17,19,23,29$, with $\alpha_p\equiv-\frac\chi4E_{p-3}\pmod p$ (modulo $p^2$, $\alpha_p/(\frac\chi4E_{p-3})$ is not $-1$); adding $[\Phi(x)\Phi(x^p)]_{\bullet0}$ to the fit gives coefficient $0$.
+\item (\repofile{ulaw\_q.py}) (U$_p$) holds to $q$-degree $60$ for every prime $5\le p\le47$, with $\beta_1\equiv-\frac14E_{p-3}$ and $\beta_2\equiv0\pmod p$.
+\end{enumerate}
+\end{observation}
+
+\begin{remark}[what remains for the supersingular primes]\label{rem:L8T1ss}
+(1) \emph{Proved.} Lemma~\ref{lem:L8sstransport} unconditionally; Proposition~\ref{prop:L8Omega} given (Ext) and (U$_p$); Theorem~\ref{thm:L8T1ss} given (Ext), (U$_p$) and (G1$_z^D$). The theorem uses Theorem~\ref{thm:katzexact}(1), Theorem~\ref{thm:FrobC}(3), Proposition~\ref{prop:xiint}, Lemma~\ref{lem:L8ep}, Theorem~\ref{thm:L8Gammaproof} and the computation of Proposition~\ref{prop:Wexact}, each at every good prime.
+(2) \emph{(U$_p$).} This is the one new statement, a congruence of $q$-series per prime with no $z$ in it, checked for $5\le p\le47$. It is the next digit of the $U$-law of Theorem~\ref{thm:L8Gammaproof}, and the natural route is the one used there: the exact transfer formula of Proposition~\ref{prop:L8transfer} for $U$ through the lift $x\mapsto x^p$, now applied to $U(2s_p/F)$ and $p^{-3}\theta_q^{-3}(Ug-\chi pg)$, with the next row of Corollary~\ref{cor:rhoall}. We have not done this.
+(3) \emph{(Ext) and (G1$_z^D$).} These are the inert chain of \S\ref{sec:inert} for L8, at the level of Proposition~\ref{prop:LD}: the eigenvalue of $[g]$ (Lemma~\ref{lem:eigfam}), (I1), (I2) and (I4) for $X_0(8)$, the local terms (B) at $\ell\ne p$, which do not depend on $p$, and the normalization at one ordinary prime (Corollary~\ref{cor:G1zL8L9}). Nothing in them is new, but the L8 version is not written out here, and without it even the first digit of the $T_1$ law at a supersingular prime is not proved.
+(4) \emph{Relation to Observation~\ref{obs:L8cm}.} That observation reads the second digit of $T_1$ at $\frac1{64}$ off the CM value of the extension column, with the constant $\eta'$ left unexplained. Proposition~\ref{prop:L8Omega} explains it: modulo $p^4$ the column is $\chi p^2\vec{2s_p}$ plus the Eisenstein column $2p^3x^p\xi$ plus a multiple of the first column of $\Phi$, so its CM value is fixed by Theorem~\ref{thm:katzexact}(1) and Theorem~\ref{thm:FrobC}(3). No second-order Gross--Zagier input is needed for $T_1$ (step (c) at the end of Observation~\ref{obs:L8extfrob}); the logarithm enters only through (G1$_z^D$).
+\end{remark}
 
 \subsubsection*{The law for $Y$: the deformed companion on the $q$-side}
 The rest of this block concerns the derivative law $Y\equiv q_p(2)-\frac14q_p(2)^2\pmod p$ of Observation~\ref{obs:companion}. It does not prove it. It puts $Y$ in the same $q$-side form that carried the $T_1$ law, and writes the reduction of Remark~\ref{rem:L8laws}(4) to the next block of degrees in that form and in terms of the deformed Ramanujan truncation.
