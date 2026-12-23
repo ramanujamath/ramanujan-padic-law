@@ -45,39 +45,39 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{126}{section*.34}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{126}{section*.35}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The digit expansion of the twisted transform}}{138}{section*.36}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law at supersingular primes: Dwork's lift}}{175}{section*.39}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{182}{section*.42}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{184}{section*.43}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$ at the five series, and its archimedean twin}}{186}{section*.44}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{188}{section*.45}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law at supersingular primes: Dwork's lift}}{176}{section*.39}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{183}{section*.42}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{185}{section*.43}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$ at the five series, and its archimedean twin}}{187}{section*.44}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{189}{section*.45}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law for Leg54 at $\frac 1{8748}$ at ordinary primes}}{198}{section*.47}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{207}{section*.48}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{213}{section*.49}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{216}{section*.50}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{231}{section*.51}%
-\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{233}{section.5}%
+\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{234}{section.5}%
 \contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{234}{subsection.5.1}%
-\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{235}{subsection.5.2}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{236}{subsection.5.2}%
 \contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{237}{subsection.5.3}%
-\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{240}{section.6}%
+\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{241}{section.6}%
 \contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{242}{subsection.6.1}%
-\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{243}{section.7}%
-\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{243}{subsection.7.1}%
+\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{244}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{244}{subsection.7.1}%
 \contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{245}{subsection.7.2}%
 \contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{249}{subsection.7.3}%
 \contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{254}{subsection.7.4}%
-\contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{254}{subsection.7.5}%
+\contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{255}{subsection.7.5}%
 \contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{260}{subsection.7.6}%
 \contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{262}{subsection.7.7}%
 \contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{279}{section.8}%
 \contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{282}{subsection.8.1}%
-\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{293}{subsection.8.2}%
-\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{343}{subsection.8.3}%
-\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{344}{section.9}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{294}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{344}{subsection.8.3}%
+\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{345}{section.9}%
 \contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{356}{subsection.9.1}%
 \contentsline {section}{\tocsection {}{10}{The other five C-families}}{360}{section.10}%
-\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{365}{subsection.10.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{374}{section*.57}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{366}{subsection.10.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{375}{section*.57}%
 \contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{397}{subsection.10.2}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{404}{section*.58}%
 \contentsline {section}{\tocsection {}{11}{Open problems}}{417}{section.11}%

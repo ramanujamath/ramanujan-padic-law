@@ -37,3 +37,5 @@ primes 5<=p<2000: 301; failures: {'thm1': 0, 'thm2': 0, 'thm2_double_sum': 0, 't
 ## closed_forms.py 5000 (obs:f72Cclosed)
 rank of (a)-(e): 5 ; (C0),(C3),(C1'),(C2') in their span: True ; span of the four + (b) = span of (a)-(e): True
 primes 11<=p<5000: 665; failures of (a)-(e): [0, 0, 0, 0, 0]
+## reflection.py 3000 (lem:franelrefl)
+primes 11<=p<3000: 426; failures: {'R': 0, 'p2sig': 0, 'Z': 0, 'A': 0, 'Ap': 0, 'F': 0, 'M1': 0, 'M2': 0}
