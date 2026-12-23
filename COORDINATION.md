@@ -352,3 +352,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 - 2026-12-23 06:35 UTC ((E) for (17,6,72) thread, round 2, on AJ's word "Start round 2"): TAKING again cor:f72DLp3, rem:f72Elimit and NEW material right after rem:f72Elimit in sec/digits.tex (block expansion of the twisted transform of lem:f72twist modulo p^4), and the same open.tex sentence. Not touching lem:f72twist itself or anything else.
 
 - DONE 2026-12-23 (G1_z) −1/32 thread, round 8 (remove 8.4.a.a): obs:L8hecke and rem:L8heckeroute in sec/families.tex after rem:L8eisside; one clause in open.tex. Script scripts/l8_m32/hecke_avg.py; data data/anomalous/families/motz/l8_hecke_avg.txt. Claim released.
+
+### 2026-12-23 (thread "Y law for L8") — TAKING
+- 2026-12-23 07:10 UTC STARTED (round 1): TAKING sec/digits.tex locally: NEW material right after rem:L8Yred (before rem:companion), one pointer sentence each at the end of obs:L8T1uniform(4), rem:L8Yblock(6)(i) and obs:L8arch, and one sentence after the Y sentence of open.tex's p^3 item. Not touching thm:L8Yred, the T1 blocks, the abstract or intro. New scripts under scripts/L8_Y/.
