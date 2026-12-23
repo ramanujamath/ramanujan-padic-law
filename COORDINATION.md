@@ -294,3 +294,6 @@ What I am taking on, in this order: (1) L9: (Y2), then (B1), (B2), so that (E) h
 
 ### 2026-12-23 (thread "Write up 1/160 and 1/156832") — TAKING
 - Writing y = 0 for the L8 series 1/160 and 1/156832 from thm:L8archlog2 (via cor:L8greenred(i), prop:L8kappa, rem:L8kappabound). EDITING sec/families.tex: new corollary right after rem:L8kappabound, the paragraph after cor:L8greenred, the last paragraph of rem:L8kappabound, the L8 part of rem:motz17672, the six-family table row for L8, the Summary paragraph; sec/open.tex (G1_z) item. NOT touching sec/intro.tex or the abstract (the abstract/intro thread holds them; it can describe the result once this entry says DONE). New script scripts/l8_y0_two_series.py.
+
+### 2026-12-23 (status-sentences thread, "Update outdated status sentences")
+- 2026-12-23 05:05 UTC STARTED: wording fixes only, so that sentences that call things unproved match the theorems as they now stand. EDITING single sentences in manuscript/journal/sec/families.tex (the lambda paragraph and similar), form.tex (hypothesis of part (c)), digits.tex (Conjecture A for the Legendre series, log 2 integral, obs:L8cm statements), arch.tex, and any other section except: the abstract and sec/intro.tex (abstract/intro thread) and the (G1_z) write-up of 1/160 and 1/156832 in sec/families.tex (G1_z thread). No new theorems.
