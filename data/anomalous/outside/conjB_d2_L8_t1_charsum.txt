@@ -1,0 +1,3 @@
+(a),(b) failures at 13<=p<300: []
+(c) Phi = G0*Lambda matches phi_n for n<40: True
+(d) general character-sum formula, five series, 13<=p<200, failures: []

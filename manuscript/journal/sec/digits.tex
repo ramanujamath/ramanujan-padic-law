@@ -5249,6 +5249,43 @@ Theorem~\ref{thm:L8conjB} with $c_z+B=0$ and Proposition~\ref{prop:L8Yhatmodp}; 
 (3) \emph{What is missing.} Modulo $p$, $\bar\phi_{2s+1}=\frac{16^s}{(2s+1)^2\binom hs^2}\sum_{i\le s}\binom hi^2$ and $\bar\phi_{2s}=-16^{s-1}\binom hs^2\sum_{i=1}^s\binom hi^{-2}i^{-2}$ ($s\le h$, by $\binom{2i}i\equiv(-4)^i\binom hi$), so the identity is a sum over $n$ of binomials $\binom hn$ against partial sums of $\binom hi^{\pm2}$, of the kind that Mattarei--Tauraso evaluate in finite polylogarithms when the weights are binomial \cite{MT11}; here the weights $\binom hn/\binom h{\lfloor n/2\rfloor}^2$ are not, and the $J'_n$ tail ($n\le h<n+j$) brings in reciprocal binomials. The first-order analogue, $T_1\equiv-\frac12q_p(2)$, is the single sum of Proposition~\ref{prop:L8Yhatmodp}; it is proved by the Coleman route (Theorem~\ref{thm:L8T1law}), not as an identity of finite sums, and an elementary proof of it would be the natural first test of this route. The archimedean value $g'_\infty(0)=-\frac14\log^22-\frac{\pi^2}{24}$ (Observation~\ref{obs:L8Yarch}) is the target of the same sum without truncation, which suggests evaluating the $n$-sum through the generating function of $D_G$, $\sum_s\binom{2s}s^2x^{2s}={}_2F_1(\frac12,\frac12;1;16x^2)$, rather than term by term; we have not done this.
 \end{remark}
 
+\subsubsection*{The first-order test: $T_1$ as a character sum}
+As a test of the route of Proposition~\ref{prop:L8Yhatmodp}, we tried to prove the first digit $T_1\equiv\frac{X_p}{4cz}\pmod p$ of the (proved) $T_1$ law from the finite sum for $T_1$ alone. We did not succeed; what we found is recorded here, because it locates where the input of the Coleman proof re-enters.
+
+\begin{lemma}[binomial sums modulo $p$ as character sums]\label{lem:binomcharsum}
+Let $p$ be an odd prime, $h=\frac{p-1}2$, $u\in\F_p$, and $a_1,\dots,a_{p-2}\in\F_p$; put $\mathcal A(x)=\sum_{n=1}^{p-2}a_nx^n$. Then
+\[
+\sum_{n=1}^h(-1)^n\binom hn a_nu^n=(-1)^{h+1}\sum_{s\in\F_p}\Bigl(\frac{s(1-s)}p\Bigr)\mathcal A(us)\qquad\text{in }\F_p .
+\]
+\end{lemma}
+\begin{proof}
+$\bigl(\frac{s(1-s)}p\bigr)=(s(1-s))^h=\sum_{j=0}^h(-1)^j\binom hjs^{h+j}$ in $\F_p$, and $\sum_{s\in\F_p}s^m$ is $-1$ if $m>0$ and $(p-1)\mid m$, and $0$ otherwise. For $1\le n\le p-2$ the exponent $h+j+n$ lies between $h+1$ and $2p-3$, so only $h+j+n=p-1$, i.e.\ $j=h-n$ with $n\le h$, contributes, and it gives $-(-1)^{h-n}\binom hn$.
+\end{proof}
+
+\begin{proposition}[$T_1$ for L8 as a character sum of an iterated integral]\label{prop:L8T1charsum}
+(1) Let $G_0(x)=\sum_s\binom{2s}s^2x^{2s}$ and $\Phi(x)=\sum_{n\ge1}\phi_n(0)x^n$ with $\phi_n$ as in Lemma~\ref{lem:L8compbinom}. Then $\Phi=G_0\Lambda$, where $\Lambda(0)=0$ and
+\[
+\theta\Bigl[(1-16x^2)\,G_0(x)^2\,\theta\Lambda\Bigr]=\frac{x\,G_0(x)}{1+4x},\qquad\text{i.e.}\qquad \Phi(x)=G_0(x)\int_0^x\frac{dt}{t(1-16t^2)G_0(t)^2}\int_0^t\frac{G_0(r)\,dr}{1+4r}.
+\]
+(2) Let $(A+Bn,z)$ be a series of L8, $p\ge5$ prime to $\mathrm{num}(z)\,\mathrm{den}(z)$ with $y=16z\not\equiv1\pmod p$, $u=\frac y{4(1-y)}$, and $\Psi_z(x)=\sum_{n=1}^{p-2}\bigl(A(1-y)+B(n+\frac y2)\bigr)\phi_n(0)\,x^n$. Then
+\[
+T_1\equiv\tfrac12(1-y)^{h-1}(-1)^{h+1}\sum_{s\in\F_p}\Bigl(\frac{s(1-s)}p\Bigr)\Psi_z(us)\pmod p .
+\]
+For $(1+6n,\frac1{64})$, $u=\frac1{12}$ and $\Psi_z=\frac32(4\theta+1)\Phi$, and the first digit of the $T_1$ law says
+\[
+\sum_{n=1}^h\Bigl(-\frac1{12}\Bigr)^n\binom hn(4n+1)\,\phi_n(0)\equiv(-1)^{h+1}\sum_{s\in\F_p}\Bigl(\frac{s(1-s)}p\Bigr)\bigl((4\theta+1)\Phi\bigr)_{<p-1}\Bigl(\frac s{12}\Bigr)\equiv-\frac12\Bigl(\frac3p\Bigr)q_p(2)\pmod p .
+\]
+\end{proposition}
+\begin{proof}
+(1) $G_0$ solves $D_G G_0=0$, and $D_G=(1-16x^2)\theta^2-32x^2\theta-16x^2$. For $\Phi=G_0\Lambda$, $D_G\Phi=(1-16x^2)G_0\theta^2\Lambda+2\bigl((1-16x^2)\theta G_0-16x^2G_0\bigr)\theta\Lambda$, and multiplying by $G_0$ this is $\theta[(1-16x^2)G_0^2\theta\Lambda]$. At $w=0$ the proof of Lemma~\ref{lem:L8compbinom} gives $D_G\Phi=x/(1+4x)$; the solution in $x\Q[[x]]$ is unique. (2) By Proposition~\ref{prop:L8Yhatmodp}, $J_n=(1-y)^{h-n}\bigl(A+Bn-B(h-n)\frac y{1-y}\bigr)$ for $n\le h$; with $-h\equiv\frac12$ this is $(1-y)^{h-n-1}\bigl(A(1-y)+B(n+\frac y2)\bigr)$, so $T_1\equiv\frac12(1-y)^{h-1}\sum_{n\le h}(-1)^n\binom hn\phi_n(0)\,u^n\bigl(A(1-y)+B(n+\frac y2)\bigr)$, and Lemma~\ref{lem:binomcharsum} applies (the $\phi_n(0)$ with $n\le p-2$ are $p$-integral). At $\frac1{64}$, $A(1-y)+B(n+\frac y2)=\frac32(4n+1)$ and $\frac12(\frac34)^{h-1}\frac32=(\frac34)^h\equiv(\frac3p)$; Theorem~\ref{thm:L8T1law} gives $T_1\equiv-\frac12q_p(2)$.
+\end{proof}
+
+\begin{remark}[what the test shows]\label{rem:L8T1charsum}
+(1) \emph{Checks.} Part (1) exactly over $\Q$ for $n<40$; part (2) for all five rational L8 series at every allowed prime $13\le p<200$; for $\frac1{64}$ the displayed identities at all primes $13\le p<300$ (\repofile{scripts/conjB\_d2/l8\_t1\_charsum.py}, \repofile{data/anomalous/outside/conjB\_d2\_L8\_t1\_charsum.txt}).
+(2) \emph{No telescoping.} The sum over $n$ in (2) does not split usefully: its parts over odd and over even $n$ have no law in Fermat quotients of $2$ and $3$ twisted by $\chi_{-4}$, $(\frac3p)$, $(\frac{-3}p)$ (lattice reduction, $13\le p<400$), while the whole sum recovers $-\frac12(\frac3p)q_p(2)$ in the same test. With the closed forms of Lemma~\ref{lem:L8compbinom} the even and odd summands are hypergeometric in $s=\lfloor n/2\rfloor$ times Ap\'ery-type partial sums, and neither summand ($(\frac12)_{2s}\binom{2s}s^2(8s+1)144^{-s}/(2s)!$, resp.\ its odd analogue) is Gosper-summable; and summation by parts against the recurrence of $\phi_n$ needs a solution of the adjoint recurrence $n^2a_n-16(n+1)^2a_{n+2}=(\frac12)_n(4n+1)12^{-n}/n!$, which has no hypergeometric solution with a rational factor (Abramov's algorithm, as implemented in SymPy, finds none).
+(3) \emph{Where the input re-enters.} Modulo $p$, $G_0$ truncated is the Hasse-type polynomial $\sum_{s\le h}\binom hs^216^sx^{2s}$, and by (1) the character sum is a sum over $\F_p$ of an iterated integral whose inner kernel is $dt/\bigl(t(1-16t^2)G_0(t)^2\bigr)$, the ratio of the two periods of the family. Evaluating it at the points $s/12$ needs the behaviour of that kernel modulo $p$, which is the Frobenius structure of the family at the CM point; this is the input of the Coleman proof of Theorem~\ref{thm:L8T1law}, in finite form. We did not find a way to evaluate the sum without it. So at first order the elementary route does not avoid the Coleman argument, and at second order it would need the second-order analogue (Remark~\ref{rem:L8Ytarget}), for which no method is known. This is our reason for not pursuing the elementary route for $\hat Y$ further.
+\end{remark}
+
 \subsubsection*{The Legendre anomaly on the good side}
 \begin{proposition}[the Legendre anomaly on the good side]\label{prop:legtransport}
 Let $(a,b,c,\lambda)=(54,21,729,108)$ (Leg54, good family $g_k=\binom{2k}k\frac{(3k)!}{k!^3}$, $\mathcal D_g=\theta^3-6w(2\theta+1)(3\theta+1)(3\theta+2)$) or $(32,12,256,64)$ (Leg32, $g_k=\binom{2k}k^3$, $\mathcal D_g=\theta^3-8w(2\theta+1)^3$), and let $s_k\in\Q$ solve the recurrence of Observation~\ref{obs:closed} with $s_0=0$, $s_1=1$.
