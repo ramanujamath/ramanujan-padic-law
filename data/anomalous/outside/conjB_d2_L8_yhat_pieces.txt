@@ -1,0 +1,19 @@
+total = -1/4*q2^2
+('hieven', 'inn') = 
+('hieven', 'phi') = 
+('hieven', 'pre') : no small relation 8919297
+('hiodd', 'inn') = 
+('hiodd', 'phi') = 
+('hiodd', 'pre') : no small relation 10088168
+('loeven', 'inn') : no small relation 11288862
+('loeven', 'phi') : no small relation 10949553
+('loeven', 'pre') : no small relation 10038974
+('loodd', 'inn') : no small relation 7170032
+('loodd', 'phi') : no small relation 8863799
+('loodd', 'pre') : no small relation 8448133
+lo : no small relation 7749838
+hi : no small relation 8449036
+odd : no small relation 8371584
+even : no small relation 8371584
+
+[exited with code 0]

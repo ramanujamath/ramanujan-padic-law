@@ -1,0 +1,9 @@
+tau_k(w) identity, k<=10: True
+hat sigma_k = sigma_k/(1-2w) form, k<=10: True
+closed forms of phi_n(0) (n<30) and of s_k (k<20): True
+closed forms of phi_n(0) (n<30) and of s_k (k<20): True
+z=1/64: 74 primes, mismatches 0
+z=-1/128: 74 primes, mismatches 0
+z=-1/768: 73 primes, mismatches 0
+z=1/1600: 72 primes, mismatches 0
+z=-1/156800: 71 primes, mismatches 0
