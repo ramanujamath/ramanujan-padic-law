@@ -1,0 +1,9 @@
+(1) reflection identity rho_{N-1}(-N) = 2N^2 s~_N: 120 / 120
+(2) closed forms of T_{p-1}(-p) and rho == T mod p^3, 5<=p<60: 15 / 15
+(3) single sums mod p^3, 7<=p<1000 (165 primes): {'N2_1039': 165, 'N2_L9': 165, 'U_1039': 165, 'U_L9': 165}
+(4) U(n,s) identity, n<=12, 1<=s<=12: 156 / 156
+(4) auxiliary sums alpha, alpha', beta, beta', n<=14: 120 / 120
+(5) exact class identities (T(m) formula, (I1)=T(m), class c' = U), m<=30: 90 / 90
+(5) class sums mod p and (N1) for L9, 7<=p<400: 75 / 75
+(6) alpha_p == 2 A_2 == 27 chi L for L9 and the intermediate congruences, 11<=p<400: 74 / 74
+(7) G by variation of parameters (n<40): True ; Franel forms of (N1), (N2) and p^2 sigma_p == 1 mod p^3, 7<=p<300: 59 / 59

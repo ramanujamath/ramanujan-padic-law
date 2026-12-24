@@ -5830,6 +5830,100 @@ For $r=0$ this follows from Proposition~\ref{prop:NNred}(1) and the identity $T(
 (\repofile{scripts/d2\_four/nn\_check.py}, \repofile{scripts/d2\_four/casoratian.py}, \repofile{scripts/d2\_four/closed\_forms.py}.)
 \end{observation}
 
+\noindent\emph{(N1) and $\alpha_p$ for L9, and (N2) as one single sum.} Two facts settle (N1) and $\alpha_p$ for L9 and turn (N2), in both families, into a congruence for one single sum: a reflection of the deformed sequence $\varrho_n(v)$ of Lemma~\ref{lem:binomv3} at $v=-N$, and an exact identity for the double sums of the third class of $j$ modulo $3$ in Proposition~\ref{prop:NNred}(1).
+
+\begin{lemma}[reflection of the deformed sequence]\label{lem:NNrefl}
+Let $a,b,c$ be integers, $c\ne0$, let $u$ and $\tilde s$ be the solutions of Zagier's recurrence with $(u_0,u_1)=(1,b)$ and $(\tilde s_0,\tilde s_1)=(0,\frac12)$, and let $\varrho_n(v)$ be the solution of $(n+v)^2\varrho_n=\bigl(a(n+v)(n+v-1)+b\bigr)\varrho_{n-1}-c(n+v-1)^2\varrho_{n-2}$ with $\varrho_0=1$, $\varrho_{-1}=0$. Then for every integer $N\ge1$
+\[
+\varrho_{N-1}(-N)=2N^2\,\tilde s_N .
+\]
+\end{lemma}
+\begin{proof}
+Put $y_n=\varrho_n(-N)$ for $-1\le n\le N-1$ (the denominators $(n-N)^2$ do not vanish) and $W_M=c^{M+1}y_{N-1-M}$ for $0\le M\le N$, so that $W_N=0$ and $W_{N-1}=c^N$. The recurrence of $y$ at $n=N+1-M$, where $n-N=1-M$, reads $(M-1)^2y_{N+1-M}=\bigl(aM(M-1)+b\bigr)y_{N-M}-cM^2y_{N-1-M}$; multiplied by $c^M$ it is $M^2W_M=\bigl(aM(M-1)+b\bigr)W_{M-1}-c(M-1)^2W_{M-2}$, for $2\le M\le N$. On $0\le M\le N$ the solutions of this recurrence form a space of dimension two spanned by $u$ and $\tilde s$, so $W=W_0u+\beta\tilde s$ for some $\beta$. Eliminating $\beta$ from $W_N=0$ and $W_{N-1}=c^N$ gives $W_0(u_{N-1}\tilde s_N-u_N\tilde s_{N-1})=c^N\tilde s_N$, and the Casoratian $u_N\tilde s_{N-1}-u_{N-1}\tilde s_N=-c^{N-1}/(2N^2)$ gives $W_0=2cN^2\tilde s_N$. Since $W_0=c\,\varrho_{N-1}(-N)$, this is the claim.
+\end{proof}
+
+At $N=p$ the lemma gives $\varrho_{p-1}(-p)=2p^2\tilde s_p=2p^2s_p/\binom{2p}p$, where $\varrho_{p-1}(-p)$ is $p$-integral (the denominators $(n-p)^2$, $n<p$, are units); since $\binom{2p}p\equiv2\pmod{p^3}$, $p^2s_p\equiv\varrho_{p-1}(-p)\pmod{p^3}$ for every C-family. So (N2) concerns the deformed sequence one step below the lattice $p\Z$ on which (DL$_p$) lives, and the binomial interpolations of $\varrho$ make it explicit.
+
+\begin{corollary}[(N2) as one single sum]\label{cor:NNtwo}
+Let $p\ge7$, $\chi=\chi_{-3}(p)$, $L=L(3-p,\chi_{-3})$ and $m=\lfloor p/3\rfloor$.
+\begin{enumerate}
+\item For $(10,3,9)$, (N2) is equivalent to
+\[
+\text{(N2$'_{1039}$)}\qquad\sum_{j=0}^{p-1}\frac{p\,j!^2}{(2j+1)!}\equiv\chi+\tfrac32\,p^2L\pmod{p^3}.
+\]
+\item For L9, (N2) is equivalent to
+\[
+\text{(N2$'_{\rm L9}$)}\qquad3^{p-1}\sum_{s=0}^{m}G_s\bigl(-\tfrac p3\bigr)\equiv\chi+\tfrac32\,p^2L\pmod{p^3},\qquad G_s(x)=\frac{(\frac13+x)_s(\frac23+x)_s}{(1+x)_s^2}
+\]
+as in Remark~\ref{rem:leg54V}; the sum terminates at $s=m$, since one of $\frac{1-p}3$, $\frac{2-p}3$ is $-m$.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:interp}(1), resp.\ Lemma~\ref{lem:interpL8}(2), $\varrho_{p-1}(v)\equiv T_{p-1}(v)\pmod{v^3}$ with $T_{p-1}(v)=\sum_k\binom{p-1+v}{k+v}^{\circ\,2}\Gamma_2(2k)/\Gamma_1(k)^2$, resp.\ $T_{p-1}(v)=\sum_{3k\le p-1}(-1)^k3^{p-1-3k}\Gamma_1(p-1)/(\Gamma_{1/3}(k)^3(p-1-3k)!)$. Both sides are rational functions of $v$ whose denominators are products of factors $i+v$, $i+\frac v3$ with $p\nmid i$, so their Taylor coefficients at $0$ are $p$-integral, the series converge at $v=-p$, and $\varrho_{p-1}(-p)\equiv T_{p-1}(-p)\pmod{p^3}$. With the remark before the corollary, (N2) is equivalent to $T_{p-1}(-p)\equiv\chi+\frac32p^2L\pmod{p^3}$.
+(1) At $v=-p$, $\binom{p-1+v}{k+v}^\circ=\prod_{i=k+1}^{p-1}(i-p)/(p-1-k)!=(-1)^{p-1-k}$ and $\Gamma_2(2k)/\Gamma_1(k)^2=\prod_{i\le2k}(2p-i)/\prod_{i\le k}(p-i)^2$, so, with $j=p-1-k$ and $(2p-1)!/(p-1)!^2=p\binom{2p-1}{p-1}$,
+\[
+T_{p-1}(-p)=\sum_{k=0}^{p-1}\frac{\binom{2k}k\binom{2p-1}{2k}}{\binom{p-1}k^2}=\binom{2p-1}{p-1}\sum_{j=0}^{p-1}\frac{p\,j!^2}{(2j+1)!},
+\]
+and $\binom{2p-1}{p-1}\equiv1\pmod{p^3}$.
+(2) At $v=-p$, $\Gamma_1(p-1)=(p-1)!$ and $\Gamma_{1/3}(k)^3=(-1)^k\prod_{i\le k}(\frac p3-i)^3$, so the $k$-th term is $3^{p-1-3k}\prod_{t\le3k}(p-t)\big/\prod_{i\le k}(\frac p3-i)^3$. Grouping $\prod_{t\le3k}(p-t)$ in threes gives $(-27)^k(\frac{1-p}3)_k(\frac{2-p}3)_k(\frac{3-p}3)_k$, and $\prod_{i\le k}(\frac p3-i)=(-1)^k(\frac{3-p}3)_k$, so the term is $3^{p-1}G_k(-\frac p3)$.
+\end{proof}
+By Sheppard's transformation of a terminating ${}_3F_2(1)$, the sum in (N2$'_{\rm L9}$) is also $\sum_{s=0}^m\frac p{3s+r}\prod_{i<s}\frac{3i+r-p}{3i+3-p}$ with $r=p-3m$ (an exact identity, checked for $p<60$). In this form both single sums have the same structure: the terms before the middle index ($j<\frac{p-1}2$, resp.\ $s<m$) are divisible by $p$, and the middle term ($2j+1=p$, resp.\ $3s+r=p$) is a $p$-adic unit, $1/\binom{p-1}{(p-1)/2}$, resp.\ $m!/(\frac13)_m$ or $m!/(\frac23)_m$.
+
+\begin{lemma}[a double sum with a free parameter]\label{lem:Unsid}
+For integers $n\ge0$ and $s\ge1$,
+\[
+U(n,s):=\sum_{0\le i\le k\le n}(-1)^{k-i}\,\frac{\binom nk\binom{s+i}i^2}{\binom ni\binom{s+k}k^2(s+i)^2}=\frac{2\,(H_{n+s}-H_{s-1})}{n+2s}.
+\]
+\end{lemma}
+\begin{proof}
+Since $\binom{s+i}i/\binom{s+k}k=\frac{k!}{i!}\prod_{l=i+1}^k(s+l)^{-1}$, the left side is $\sum_{i\le k}w(i,k)\prod_{l=i}^k(s+l)^{-2}$ with $w(i,k)=(-1)^{k-i}\binom nk(k!)^2/(\binom ni(i!)^2)$. As a rational function of a complex variable $s$ it vanishes at $\infty$ and has poles only at $s=-j$, $0\le j\le n$. The right side $R(s)=\frac2{n+2s}\sum_{l=0}^n\frac1{s+l}$ also vanishes at $\infty$, and for odd $n$ its residue at $s=-\frac n2$ is $\sum_l(l-\frac n2)^{-1}=0$. So it suffices to compare the principal parts at $s=-j$. For $R$: if $2j\ne n$, a simple pole with residue $\frac2{n-2j}$; if $2j=n$, the principal part $(s+j)^{-2}+(s+j)^{-1}\sum_{l\ne j}(l-j)^{-1}=(s+j)^{-2}$.
+On the left, a term with $i\le j\le k$ is $(s+j)^{-2}w(i,k)g(s)$ with $g(-j)=((j-i)!(k-j)!)^{-2}$ and $g'(-j)/g(-j)=-2(H_{k-j}-H_{j-i})$, and $w(i,k)/((j-i)!(k-j)!)^2=A_kB_i$ with $A_k=(-1)^k\binom nk\binom kj^2$ and $B_i=(-1)^i\binom ji^2/\binom ni$. Hence the coefficients of $(s+j)^{-2}$ and $(s+j)^{-1}$ are $\alpha\beta$ and $-2(\alpha'\beta-\alpha\beta')$, where $\alpha=\sum_{k=j}^nA_k$, $\alpha'=\sum_kA_kH_{k-j}$, $\beta=\sum_{i=0}^jB_i$, $\beta'=\sum_iB_iH_{j-i}$. We evaluate them.
+(i) For integers $J\ge0$, $N\ge1$: $\sum_l(-1)^l\binom Nl\binom{J+l}l=(-1)^N\binom JN$, by Vandermonde's identity with $\binom{J+l}l=(-1)^l\binom{-J-1}l$; and if $J<N$, $\sum_l(-1)^l\binom Nl\binom{J+l}lH_l=(-1)^{J+1}/((N-J)\binom NJ)$. For the latter write $H_l=\sum_{r\ge1}(-1)^{r-1}\binom lr/r$; Vandermonde gives $\sum_l(-1)^l\binom Nl\binom{J+l}l\binom lr=(-1)^N\binom Nr\binom{J+r}N$, so the sum is $(-1)^N\sum_{r=1}^N(-1)^{r-1}\binom NrQ(r)$ with $Q(r)=\binom{J+r}N/r$, a polynomial of degree $N-1$ since $\binom JN=0$. Its $N$-th difference vanishes, so the sum is $(-1)^NQ(0)$, and $Q(0)=\frac d{dx}\binom xN\big|_{x=J}=(-1)^{N-1-J}J!\,(N-1-J)!/N!=(-1)^{N-1-J}/((N-J)\binom NJ)$.
+(ii) With $l=k-j$ and $\binom nk\binom kj=\binom nj\binom{n-j}l$, $\alpha=(-1)^j\binom nj\sum_l(-1)^l\binom{n-j}l\binom{j+l}l$, and $\alpha'$ is the same with the weight $H_l$.
+(iii) $\binom ji^2/\binom ni=\binom ji\binom{n-i}{j-i}/\binom nj$, and $\sum_i(-1)^i\binom ji\binom{n-i}{j-i}=[x^j](1+x)^n\sum_i\binom ji\bigl(\frac{-x}{1+x}\bigr)^i=[x^j](1+x)^{n-j}=\binom{n-j}j$; so $\beta=\binom{n-j}j/\binom nj$. With $l=j-i$, $\binom{n-i}{j-i}=\binom{n-j+l}l$, so $\beta'=(-1)^j\Psi/\binom nj$ with $\Psi=\sum_l(-1)^l\binom jl\binom{n-j+l}lH_l$.
+If $2j<n$, (i) with $(N,J)=(n-j,j)$ gives $\alpha=0$ and $\alpha'=-\binom nj/((n-2j)\binom{n-j}j)$, so the coefficients are $0$ and $-2\alpha'\beta=\frac2{n-2j}$. If $2j>n$, then $\beta=0$, (i) with $(N,J)=(n-j,j)$ gives $\alpha=(-1)^n\binom nj\binom j{n-j}$, and (i) with $(N,J)=(j,n-j)$ gives $\Psi=(-1)^{n-j+1}/((2j-n)\binom j{n-j})$; so the coefficients are $0$ and $2\alpha\beta'=\frac2{n-2j}$. If $2j=n$, then $\alpha=\binom{2j}j$, $\beta=1/\binom{2j}j$, and $\Psi$ is the sum in $\alpha'$, so $\alpha'\beta=(-1)^j\Psi=\alpha\beta'$; the coefficients are $1$ and $0$. These are the principal parts of $R$.
+\end{proof}
+
+\begin{theorem}[(N1) and $\alpha_p$ for L9]\label{thm:L9NN1}
+Let $\chi=\chi_{-3}(p)$ and $L=L(3-p,\chi_{-3})$. For L9:
+\begin{enumerate}
+\item for every prime $p\ge7$, (N1) holds, $s_{p-1}/p\equiv-\frac\chi2L\pmod p$, granted the identity $T(n)=H^{(2)}_n-H^{(2)}_{\lfloor n/2\rfloor}$ of Remark~\ref{rem:leg54NN}(2); this identity is the one input from there;
+\item for every prime $p\ge5$, $\alpha_p=(v_p-v_1)/p^2\equiv27\chi L\pmod p$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1) By Proposition~\ref{prop:NNred}(1), (N1) is $\sum_{j<p}e_j\equiv\chi L\pmod p$, where $j^2e_j-(j-1)(j-2)e_{j-3}=-\frac13$. Split by $r\equiv j\pmod3$ and put $x=\frac r3$. Since $G_k(x)/G_{k-1}(x)=(k+x-\frac23)(k+x-\frac13)/(k+x)^2$ for the $G_k(x)$ of Corollary~\ref{cor:NNtwo}, the recurrence gives, with $e_{-1}=e_{-2}=e_0=0$,
+\[
+e_{3k+r}=-\frac1{27}\,G_k(x)\sum_{i=i_0}^k\frac1{(i+x)^2G_i(x)}\qquad(i_0=1\text{ for }r=0,\ i_0=0\text{ for }r=1,2).
+\]
+Let $m=\lfloor p/3\rfloor$ and $r_p=p-3m\in\{1,2\}$. For $3k+r<p$ every factor $\frac{3i+c}3$ in these Pochhammer symbols has $3i+c<p$, so it is a $p$-adic unit, and modulo $p$ we may replace each rational parameter by an integer congruent to it, provided the integer factors do not vanish. For $r=0$ this is Proposition~\ref{prop:NNred}(1): the class sum is $\equiv-\frac1{27}T(m)$.
+For $r=r_p$ (the class of $p$), $k\le m-1$, and $(\frac13+x,\frac23+x,1+x,x)\equiv(-2m,1,1-m,-m)$ up to the order of the first two entries (for $p=3m+1$, $\frac23\equiv-2m$, $\frac43\equiv1-m$, $\frac13\equiv-m$; for $p=3m+2$, $\frac43\equiv-2m$, $\frac53\equiv1-m$, $\frac23\equiv-m$). So the class sum is $\equiv-\frac1{27}D$ with $D=\sum_{0\le i\le k\le m-1}(G_k/G_i)(i-m)^{-2}$, $G_k=(-2m)_kk!/(1-m)_k^2=(-1)^k\binom{2m}k/\binom{m-1}k^2$. With $\binom{m-1}i/(m-i)=\binom mi/m$, $\binom{m-1}k=\binom mk\frac{m-k}m$, the substitution $(i,k)\mapsto(m-k,m-i)$ and $\binom{2m}{m-k}=\binom{2m}m\binom mk/\binom{m+k}k$, $D$ becomes term by term the double sum $T(m)$ of Proposition~\ref{prop:NNred}(1).
+For the third class $r=3-r_p$, $(\frac13+x,\frac23+x,1+x,x)\equiv(1,-n,s+1,s)$, again up to the order of the first two entries, with $s=m+1$ and $n=m-1$ if $p=3m+1$ (where $\frac43\equiv1-m$, $\frac53\equiv m+2$, $\frac23\equiv m+1$), $n=m$ if $p=3m+2$ (where $\frac23\equiv-m$, $\frac43\equiv m+2$, $\frac13\equiv m+1$), and $k\le n$ in both cases. Then $G_k=(-n)_kk!/(s+1)_k^2=(-1)^k\binom nk/\binom{s+k}k^2$, and the class sum is $\equiv-\frac1{27}U(n,m+1)$. By Lemma~\ref{lem:Unsid}, $U(n,m+1)=2(H_{n+m+1}-H_m)/(n+2m+2)=2(H_{p-1-m}-H_m)/p$, and $H_{p-1-m}=H_{p-1}-\sum_{t\le m}\frac1{p-t}\equiv H_m+pH^{(2)}_m\pmod{p^2}$; so $U\equiv2H^{(2)}_m\pmod p$.
+Adding the three classes, $\sum_{j<p}e_j\equiv-\frac1{27}\bigl(2T(m)+2H^{(2)}_m\bigr)$. With the identity for $T$, $\lfloor m/2\rfloor=\lfloor p/6\rfloor$, $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi L$ and $H^{(2)}_{\lfloor p/6\rfloor}\equiv\frac{45}2\chi L$ (proof of Theorem~\ref{thm:legalpha}), $T(m)\equiv-18\chi L$, so the sum is $-\frac1{27}(-36+9)\chi L=\chi L$.
+(2) Let $p\ge11$, $q=q_p(3)$ (so $3^{p-1}=1+pq$), $M=m$ and $L'=p-1-M$, and let $G_r=\frac{(3r)!}{27^rr!^3}$, $S_0,S_1,S_2$ and $W'$ be as in Lemma~\ref{lem:L9toLeg54} (full harmonic numbers). Remark~\ref{rem:alphaothers} gives, exactly modulo $p$, $\alpha_p\equiv2\bigl(\frac{3q-A_0}p-qA_0+A_1\bigr)$ with $A_0=\sum_{r\le M}\frac{G_r}r$ and $A_1=\sum_{r\le M}\frac{G_r}rH_{3r-1}$; put also $A_2=\sum_{r\le M}\frac{G_r}rH_r$ and $B_0=\sum_{M<r\le L'}\frac{G_r}{pr}$. Since $v_p(G_r)$ is $0$, $1$, $2$ for $r\le M$, $M<r\le L'$, $L'<r<p$, and for $M<r\le L'$ exactly one multiple of $p$ lies below $3r$, we have $S_0\equiv A_0+pB_0\pmod{p^2}$, $S_1\equiv A_1+B_0$ and $S_2\equiv A_2\pmod p$. By (M1) modulo $p^2$ \cite[Theorem~5.2(i)]{SunZHBE} (the identity $\sum_rv_r/r\equiv3q-\frac32pq^2$ in the proof of Theorem~\ref{thm:L1leg54}), $\frac{3q-A_0}p\equiv\frac32q^2+B_0\pmod p$ and $A_0\equiv3q$. By the proof of Lemma~\ref{lem:L9toLeg54}(3), $W'=2qX_1-\frac23X_3-3q^2$ with $X_1,X_3$ the left sides of (M1), (M3), so $W'\equiv0\pmod p$ by (M1) and (M3) (Proposition~\ref{prop:leg54M345}); that is, $A_1+B_0\equiv qA_0+A_2-\frac32q^2\equiv A_2+\frac32q^2$. Hence $\alpha_p\equiv2\bigl(\frac32q^2+B_0-3q^2+A_1\bigr)\equiv2A_2$. Finally $G_r\equiv t(M,r)$ for $r\le M$, so $A_2\equiv\frac{3\epsilon}2B_{p-2}(\frac13)$ by Lemma~\ref{lem:leg54M2}(2), with $\epsilon=\chi$, and $B_{p-2}(\frac13)\equiv9L$ (proof of Theorem~\ref{thm:legalpha}): $\alpha_p\equiv27\chi L$. For $p=5,7$ the congruence is checked directly.
+\end{proof}
+So the identities behind the classes $r=1,2$ of Observation~\ref{obs:NNfour}(2) are the identity for $T(m)$ itself (for the class of $p$, after the substitution above) and Lemma~\ref{lem:Unsid} (for the class $-p$); and the second digits of $S'_1$ and $S'_2$ in Remark~\ref{rem:alphaothers}, which have no law separately, cancel because of the proved (M1) and (M3).
+
+\begin{proposition}[Franel forms of (N1) and (N2) for $(10,3,9)$]\label{prop:NN1039forms}
+Let $f$, $\sigma$ be the two solutions of the Franel recurrence of Lemma~\ref{lem:franelrefl}, and $G$ as in Lemma~\ref{lem:fourcomp}(4).
+\begin{enumerate}
+\item For all $n\ge0$, $G_n=\sigma_n\sum_{i<n}f_i8^{-i}-f_n\sum_{i<n}\sigma_i8^{-i}$.
+\item For every prime $p\ge7$, (N1) is equivalent to $\displaystyle\sum_{n=0}^{p-2}8^{-n}\sum_{i+j=n}f_i\sigma_j\equiv-\frac\chi2L\pmod p$.
+\item For every prime $p\ge7$, $p^2\sigma_p\equiv1\pmod{p^3}$, and (N2) is equivalent to $\displaystyle\sum_{k<p}\frac{f_k}{8^k}-2p^2\sum_{k<p}\frac{\sigma_k}{8^k}\equiv\chi+\tfrac32p^2L\pmod{p^3}$; its weak form $p^2s_p\equiv\chi\pmod{p^2}$ is $\sum_{k<p}f_k8^{-k}\equiv\chi\pmod{p^2}$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Write $P_n=\sum_{i<n}f_i8^{-i}$, $Q_n=\sum_{i<n}\sigma_i8^{-i}$ and $Y_n=\sigma_nP_n-f_nQ_n$. Then $Y_{n-1}=\sigma_{n-1}P_n-f_{n-1}Q_n$ (the added terms cancel) and $Y_{n-2}=\sigma_{n-2}P_n-f_{n-2}Q_n+8^{1-n}(f_{n-2}\sigma_{n-1}-f_{n-1}\sigma_{n-2})$, so the Franel operator applied to $Y$ at $n\ge2$ leaves $-8(n-1)^2\cdot8^{1-n}(-8)^{n-2}/(n-1)^2=(-1)^{n-1}$, by the Casoratian in the proof of Lemma~\ref{lem:franelrefl}; and $Y_0=0$, $Y_1=1$. So $Y=G$.
+(2) By Proposition~\ref{prop:NNred}(2), (N1) is $\sum_{k<p}(-1)^kG_k\equiv\chi L$, and by (1) $\sum_k(-1)^kG_k=\sum_{i<k<p}(-1)^k(\sigma_kf_i-f_k\sigma_i)8^{-i}$. By Lemma~\ref{lem:franelrefl} and $\sigma_{p-1}\equiv0\pmod p$ (Proposition~\ref{prop:sigmap1}), $(-1)^kf_k\equiv8^{-j}f_j$ and $(-1)^k\sigma_k\equiv-8^{-j}\sigma_j$ with $j=p-1-k$; so the term is $-(\sigma_jf_i+f_j\sigma_i)8^{-i-j}$ over $i+j\le p-2$, and the sum is $-2\sum_{i+j\le p-2}f_i\sigma_j8^{-i-j}$.
+(3) By Lemma~\ref{lem:fourcomp}(4) at $n=p$, $2\tilde s_p=G_p+\sum_{0<k<p}\binom pkG_k$, and $p^3\mid p^2\binom pkG_k$; so $p^2s_p\equiv2p^2\tilde s_p\equiv p^2G_p\pmod{p^3}$. The Casoratian at $n=p-1$ gives $f_{p-1}\,p^2\sigma_p-p^2f_p\sigma_{p-1}=(-8)^{p-1}$, with $f_{p-1}\equiv8^{p-1}\pmod{p^3}$ (Theorem~\ref{thm:NN6AL5}) and $\sigma_{p-1}\equiv0\pmod p$, so $p^2\sigma_p\equiv1\pmod{p^3}$; with $f_p\equiv2\pmod{p^3}$, $p^2G_p\equiv P_p-2p^2Q_p$.
+\end{proof}
+
+\begin{observation}[the single sums]\label{obs:NNsingle}
+(N2$'_{1039}$), (N2$'_{\rm L9}$) and the two congruences $u_{p-1}\equiv\chi c^{p-1}(1+\frac32\chi p^2L)\pmod{p^3}$ of Proposition~\ref{prop:NNred}(3) (that is, $\sum_{k<p}\binom{p-1}k^2\binom{2k}k\equiv\chi9^{p-1}(1+\frac32\chi p^2L)$ and $\sum_{3k<p}\frac{(3k)!}{27^kk!^3}\prod_{i\le3k}(1-\frac pi)\equiv\chi9^{p-1}(1+\frac32\chi p^2L)$) hold at all $165$ primes $7\le p<1000$, and the two congruences of Proposition~\ref{prop:NN1039forms}(2), (3) at $7\le p<300$. The proofs above are checked step by step: Lemma~\ref{lem:NNrefl} exactly for the four families and $N\le30$; the closed forms of $T_{p-1}(-p)$, Sheppard's form and $\varrho_{p-1}(-p)\equiv T_{p-1}(-p)\pmod{p^3}$ for $p<60$; Lemma~\ref{lem:Unsid} for $n,s\le12$ and the four auxiliary sums for $n\le14$; the integer forms of the three class sums of L9 (exactly, $m\le30$) and their values modulo $p$ ($7\le p<400$); the steps of (2) of Theorem~\ref{thm:L9NN1} at $11\le p<400$; and Proposition~\ref{prop:NN1039forms}(1) for $n<40$ (\repofile{scripts/NN\_four/nn\_four\_proofs.py}, \repofile{data/anomalous/outside/NN\_four.txt}).
+\end{observation}
+
+So for L9 the inputs of Theorem~\ref{thm:T1four} reduce to (N2), that is, to the single congruence (N2$'_{\rm L9}$), or equivalently, now that (N1) is proved, to the congruence for $u_{p-1}$ modulo $p^3$ in Observation~\ref{obs:NNsingle}, which is a terminating ${}_3F_2(\frac{1-p}3,\frac{2-p}3,\frac{3-p}3;1,1;1)$. For $(10,3,9)$, (N2) is the single congruence (N2$'_{1039}$), and given (N2), (N1) is the congruence $\sum_{k<p}\binom{p-1}k^2\binom{2k}k\equiv\chi9^{p-1}(1+\frac32\chi p^2L)\pmod{p^3}$ (Proposition~\ref{prop:NNred}(3)); modulo $p$, (N2$'_{1039}$) reduces to $\sum_{k\le(p-1)/2}\binom{2k}k\equiv\chi\pmod p$ (the terms $j>\frac{p-1}2$ are $\binom{2i}i$ times $1+O(p)$, $i=p-1-j$, and the middle term is $\equiv\binom{p-1}{(p-1)/2}$), so both are refinements modulo $p^3$ of congruences for truncated central binomial sums. We have not proved them.
+
 \begin{theorem}[the $T_1$ law for the rational $(10,3,9)$ and L9 series, given (N1) and (N2)]\label{thm:T1four}
 Let $(A+Bn,z)$ be one of the eight series of $(10,3,9)$ with $k=\Q$ or one of the three of L9 with $k=\Q$ (Table~\ref{tab:main}; $D_z=-3$ for all eleven), with $X_p=\sum_\ell c_\ell q_p(\ell)$, $X^\lambda_p=\sum_\ell c_\ell\lambda_\ell$, $\lambda_\ell=\frac1p\log_p(\ell^{p-1})$, and $c_z$ as there. Let $p\equiv1\pmod3$ be a prime allowed in Theorem~\ref{thm:eisL} and in (G1$_z$) (Corollary~\ref{cor:G1zeight}, resp.\ Corollary~\ref{cor:G1zL8L9}), with $F(\tau_z)$ a $p$-adic unit. Assume (N1) and (N2) at $p$ and, for L9, $\alpha_p\equiv27L\pmod p$. Then
 \[
@@ -5839,6 +5933,7 @@ T_1=\sum_{k<p}(A+Bk)\,s_kz^k\equiv\frac{X^\lambda_p}{4cz}+p\Bigl(\frac{c_z}{2b}+
 \begin{proof}
 This is the proof of Theorems~\ref{thm:leg8748T1} and~\ref{thm:legT1five}, with $(a,b,c)=(10,3,9)$, resp.\ $(9,3,27)$, and $\chi=\chi_{-3}$; we list where its inputs come from. The $U$-law of Proposition~\ref{prop:leg54U}: Lemma~\ref{lem:hform}, Theorem~\ref{thm:clausen}, Proposition~\ref{prop:rhored}(1), the column divisibility (proof of Theorem~\ref{thm:rhoall}), the first-row congruence with the vector $(1,3,2)$ (Corollaries~\ref{cor:rhoall}(1) and~\ref{cor:L1vL9F}), $Uh\equiv h\pmod{p^3}$ (Lemma~\ref{lem:hform}), and $\alpha_p\equiv cL$ (Theorem~\ref{thm:alpha1039}; the hypothesis for L9); in $U(hx^{p+1})$ the input $v_{p-1}\equiv-\chi p\pmod{p^2}$ is Proposition~\ref{prop:NNred}(3) with the weak form of (N2). The top of the companion (Lemma~\ref{lem:leg54ep}): $\Psi_\chi$ is $p$-integral by Proposition~\ref{prop:asd}, resp.\ Proposition~\ref{prop:asdfam}, and Bol's identity and the vanishing of $s_k$ for $\frac{p+1}2\le k<p$ are in Theorem~\ref{thm:wronskian}, which covers both families. Then Proposition~\ref{prop:leg54Gamma} holds verbatim, and with (N1), (N2) and $\alpha_p\equiv cL$ it gives $\Gamma\equiv\frac L2\,h(12cx^2-2bx)$, i.e.\ $\gamma=\frac L2$. (E2$_z$) holds by the proof of Proposition~\ref{prop:L8E2z}, with Lemma~\ref{lem:ramrel}, resp.\ Lemma~\ref{lem:ramrelfam}, for $A+Be_z=0$. The two values: Proposition~\ref{prop:katzeis} gives $\kappa(\theta^{-2}h^\flat)(\tau_z)\equiv-\frac cbc_zL$, and Proposition~\ref{prop:fident} with $\eta_p=1$ (here $m=D_uD_z=9$ is a square) and (G1$_z$) in the form $\kappa\mathcal L(\tau_z)=\log_pW_z$ give $\kappa(\theta h)(\tau_z)=X^\lambda_p$. As in Theorem~\ref{thm:leg8748T1}, $4czT_1\equiv X^\lambda_p-p\bigl(2z\kappa(\theta^{-2}h^\flat)(\tau_z)-2cAz\gamma\bigr)$, which is the claim.
 \end{proof}
+For the three L9 series the hypotheses (N1) and $\alpha_p\equiv27L$ are now proved (Theorem~\ref{thm:L9NN1}, granted the identity for $T(n)$), so for them Theorem~\ref{thm:T1four} holds at every admissible $p$ at which the single congruence (N2$'_{\rm L9}$) of Corollary~\ref{cor:NNtwo} holds; no series is yet covered unconditionally.
 
 \begin{theorem}[Conjecture~\ref{conj:B} for the eleven series, given the $T_1$ law]\label{thm:conjBfour}
 Let $(A+Bn,z)$ be one of the eleven series of Theorem~\ref{thm:T1four}, and let $p\ge11$ be prime to $6\,\mathrm{num}(z)\mathrm{den}(z)AB$ and to the numerator and denominator of $c_z$, such that (N1), (N2) and the $T_1$ law of Theorem~\ref{thm:T1four} hold at $p$ (with $\chi_{-3}(p)$ in front of the $L$-term when $p\equiv2\pmod3$), and, for L9, $\alpha_p\equiv27\chi L$. Write $\chi=\chi_{-3}(p)$, $L=L(3-p,\chi_{-3})$ and $q_p(x)=q_p(\mathrm{num}\,x)-q_p(\mathrm{den}\,x)$. Then
@@ -5875,7 +5970,7 @@ with $q_\ell=q_p(\ell)\bmod p$. For $\frac1{324}$ and $\frac1{54}$ these are the
 
 \begin{remark}[what is proved, and what is left]\label{rem:d2four}
 (1) \emph{Proved.} The closed companions of Lemma~\ref{lem:fourcomp}; (N1), (N2) and $u_{p-1}\equiv c^{p-1}\pmod{p^3}$ for 6A and L5 at every prime (Theorem~\ref{thm:NN6AL5}); the reductions of Proposition~\ref{prop:NNred}; and Theorems~\ref{thm:T1four} and~\ref{thm:conjBfour} as implications.
-(2) \emph{What is left for $(10,3,9)$ and L9.} (N1) and (N2) (Observation~\ref{obs:NNfour}; for L9 three class congruences, one of which is the identity for $T(n)$; for $(10,3,9)$ one congruence for the alternating Franel-side sum $\sum_{k<p}(-1)^kG_k$, whose summand has no closed form we know), $\alpha_p$ for L9 (Remark~\ref{rem:alphaothers}), and the congruences for $\hat Y$ of Observation~\ref{obs:Yhatfour}, which are of second order exactly as for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3)). Granted (N1), (N2), and $\alpha_p$ for L9, Conjecture~\ref{conj:B} for the eleven series is equivalent at split ordinary primes to the congruence for $\hat Y$ alone.
+(2) \emph{What is left for $(10,3,9)$ and L9.} (N1) and (N2) (Observation~\ref{obs:NNfour}), where for L9 (N1) and $\alpha_p$ are now proved given the identity for $T(n)$ (Theorem~\ref{thm:L9NN1}) and (N2) is the single congruence (N2$'_{\rm L9}$) of Corollary~\ref{cor:NNtwo}, while for $(10,3,9)$ (N2) is (N2$'_{1039}$) and, given it, (N1) is the congruence for $u_{p-1}$ modulo $p^3$ of Proposition~\ref{prop:NNred}(3) (Observation~\ref{obs:NNsingle}), and the congruences for $\hat Y$ of Observation~\ref{obs:Yhatfour}, which are of second order exactly as for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3)). Granted (N1), (N2), and $\alpha_p$ for L9, Conjecture~\ref{conj:B} for the eleven series is equivalent at split ordinary primes to the congruence for $\hat Y$ alone.
 (3) \emph{6A and L5.} Here the $U$-part of the $T_1$ law vanishes, but every series has quadratic $k$, and the second digit of $T_1$ needs the twisted Coleman value modulo $p^2$; neither the $T_1$ law nor the law for $\hat Y$ is known there, even numerically in a closed form.
 \end{remark}
 
