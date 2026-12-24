@@ -3711,8 +3711,55 @@ The first part is Proposition~\ref{prop:alphaharm} with \cite[Corollary~2.5]{Tau
 So (d) comes down to the single explicit double sum $\Theta_p$ of weight three, a harmonic Franel sum at the singular point $-1$ with the index shifted by one; it holds at every prime $11\le p<200$ and is not proved. (With the symmetric weights $\binom{k+w}{j+w/2}^{\circ}$ in place of $\binom{k+w}j$ the same holds with $-\frac{q^3}6+\frac{15}4B_{p-3}$.) The sums of this kind proved so far are those with the unshifted index, through the $(10,3,9)$ route (Theorem~\ref{thm:f1039route}). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/i_iii.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/theta.py}.)
 
 \begin{remark}[toward $\Theta_p$]\label{rem:thetaroute}
-$\Theta_p$ lies on the chain $i\ge1$ at $-1$, where Proposition~\ref{prop:defkernel} applies. That kernel identity holds for every sequence in place of $y_k$, so modulo $(p,u^5)$ any $Y_k(u)\equiv y_k(u)\pmod{u^3}$ may replace $y_k$, provided the term $k=p-1$ is corrected by $\alpha_p$, which is now known modulo $(p,w^4)$. The round~8 method would then evaluate $\sum_{m<p}(2m+2u+1)\sum_kW(m,k,u)Y_k(u)$ by a deformed Strehl identity, the continuous Gosper telescoping of Proposition~\ref{prop:afromI} in $m$, and the boundary term at $m=p$. What blocks it is the form of $Y$. The closed form of Lemma~\ref{lem:interp6A4} uses cubes, and Strehl's identity does not hold termwise for cubes even at $u=0$. The MacMahon form $\binom kj^2\binom{2j}k$ admits only the deformation $j\mapsto j+\frac u2$ without terms of order $u$, and then $M_k=\sum_j\binom{k+u}{j+u/2}^{\circ2}\binom{2j+u}{k+u}^{\circ}\equiv y_k\pmod{u^2}$, with $[u^2](M_k-y_k)=2\sigma_k-\varepsilon_k$, where $\varepsilon_k$ ($\varepsilon_1=\frac12$, $\varepsilon_2=\frac38$, $\varepsilon_3=\frac{19}{18}$) solves the Franel recurrence with a forcing from the boundary terms. The corresponding deformed Strehl identity also holds only modulo $u^2$. The deformation $\binom{k+u}j\binom{k+u}{j+u}\binom{2j+u}{k+u}$, which has no boundary terms at all, does not help: it is not a shift of the summand in its two arguments, and its sum is not a solution of the deformed recurrence (its difference from $y_k$ has coefficient $\frac{23}2$ of $u^2$ at $k=2$, where a solution would give $2\sigma_2=8$). So this route needs closed forms for $\varepsilon_k$, for the $u^2$ term of the deformed Strehl identity, and for the inhomogeneous Ap\'ery sequences that these produce, none of which we have. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/theta_route.py}.)
+$\Theta_p$ lies on the chain $i\ge1$ at $-1$, where Proposition~\ref{prop:defkernel} applies. That kernel identity holds for every sequence in place of $y_k$, so modulo $(p,u^5)$ any $Y_k(u)\equiv y_k(u)\pmod{u^3}$ may replace $y_k$, provided the term $k=p-1$ is corrected by $\alpha_p$, which is now known modulo $(p,w^4)$. The round~8 method would then evaluate $\sum_{m<p}(2m+2u+1)\sum_kW(m,k,u)Y_k(u)$ by a deformed Strehl identity, the continuous Gosper telescoping of Proposition~\ref{prop:afromI} in $m$, and the boundary term at $m=p$. Several natural choices of $Y$ fail. The closed form of Lemma~\ref{lem:interp6A4} uses cubes, and Strehl's identity does not hold termwise for cubes even at $u=0$. The MacMahon form $\binom kj^2\binom{2j}k$ admits only the deformation $j\mapsto j+\frac u2$ without terms of order $u$, and then $M_k=\sum_j\binom{k+u}{j+u/2}^{\circ2}\binom{2j+u}{k+u}^{\circ}\equiv y_k\pmod{u^2}$, with $[u^2](M_k-y_k)=2\sigma_k-\varepsilon_k$, where $\varepsilon_k$ ($\varepsilon_1=\frac12$, $\varepsilon_2=\frac38$, $\varepsilon_3=\frac{19}{18}$) solves the Franel recurrence with a forcing from the boundary terms. The corresponding deformed Strehl identity also holds only modulo $u^2$. The deformation $\binom{k+u}j\binom{k+u}{j+u}\binom{2j+u}{k+u}$, which has no boundary terms at all, does not help: it is not a shift of the summand in its two arguments, and its sum is not a solution of the deformed recurrence (its difference from $y_k$ has coefficient $\frac{23}2$ of $u^2$ at $k=2$, where a solution would give $2\sigma_2=8$). The fully shifted MacMahon sum, which keeps the terms with $2j<k$ (of order $u$), does work, apart from one identity that we have not proved (Theorem~\ref{thm:dfromM} below). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/theta_route.py}.)
 \end{remark}
+
+For $k\ge0$ let
+\[
+M_k(w)=\sum_{j=0}^k\binom{k+w}{j+w}^{\!\circ2}\binom{2j+2w}{k+w}^{\!\circ},
+\]
+the MacMahon form $f_k=\sum_j\binom kj^2\binom{2j}k$ with every index shifted by $w$ (Gamma binomials normalized as in Lemma~\ref{lem:interp6A4}; the terms with $2j<k$ are of order $w$), and let $W(m,k,u)$ and $E_k(u)$ be as in Proposition~\ref{prop:defkernel}.
+
+\begin{observation}[the shifted MacMahon form]\label{obs:Mrep}
+$M_k(w)\equiv y_k(w)\pmod{w^3}$, exactly over $\mathbb Q$ for $k\le12$, and modulo $(p,w^3)$ for all $k<p$ at every prime $11\le p<100$. We have not proved it. The argument of Lemma~\ref{lem:interp6A4}(1) does not apply as it stands: the terms with $j<0$ of the bilateral sum are of order $w^2$, not $w^3$, and we have found no certificate of order two for the summand $\binom kj^2\binom{2j}k$ with which to control them.
+\end{observation}
+
+\begin{lemma}[shifted Strehl identity]\label{lem:shstrehl}
+For integers $0\le j\le m$, exactly, $\sum_{k=j}^mW(m,k,u)\binom{k+u}{j+u}^{\!\circ2}\binom{2j+2u}{k+u}^{\!\circ}=W(m,j,u)^2$.
+\end{lemma}
+\begin{proof}
+With $M=m+u$, $J=j+u$ and $k=j+i$, the summand is a Gamma multiple of the term of ${}_3F_2(-(m-j),M+J+1,-J;1,J+1;1)$, which terminates and is balanced. Pfaff--Saalsch\"utz evaluates it, and the result is $W(m,j,u)^2$ (checked exactly for $m\le7$, modulo $u^6$).
+\end{proof}
+
+\begin{proposition}\label{prop:Mkernel}
+For $n\ge1$, $\sum_{m<n}(2m+2u+1)\sum_{k\le m}W(m,k,u)M_k(u)=\sum_{j<n}\Bigl[\frac{(1+2u)_{n+j}}{(1+u)_j^2(n-1-j)!}\Bigr]^2\frac1{2j+1+2u}$. For $p\ge11$ the value at $n=p$ is $\equiv2u+12B_{p-3}u^4\pmod{(p,u^5)}$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:shstrehl} the inner sum is $\sum_{j\le m}W(m,j,u)^2$. The continuous Gosper identity of Proposition~\ref{prop:afromI}, at $m+u$ and $x=j+u$, sums $\sum_{j\le m<n}(2m+2u+1)W(m,j,u)^2$ to the stated term, since its value at $m=j$ vanishes. Modulo $(p,u^{p-1})$, for $j\ne n=\frac{p-1}2$: $(1+2u)_{p+j}\equiv-2u(1+2u)_j$ and $(p-1-j)!\equiv(-1)^{j+1}/j!$, so the term is $4u^2E_j(u)^2/(2j+1+2u)$; for $j=n$ the factor $p+2u$ of $(1+2u)_{p+n}$ cancels the denominator once, and the term is $\equiv2uE_n(u)^2$. With $E_j=1-H^{(2)}_ju^2+2H^{(3)}_ju^3+O(u^4)$, $H^{(2)}_n\equiv0$, $H^{(3)}_n\equiv-2B$, $\sum_{j\ne n}(2j+1)^{-s}\equiv\sum_{r<p}r^{-s}\equiv0$ ($s=1,2,3$), $H^{(2)}_{p-1-j}\equiv-H^{(2)}_j$ and Lemma~\ref{lem:halfH}(3), the coefficients of $u,\dots,u^4$ are $2$, $0$, $0$ and $8H^{(3)}_n-8\cdot2\sum_{j<n}H^{(2)}_j/(2j+1)\equiv-16B+28B$.
+\end{proof}
+
+\begin{theorem}[(d) from the shifted MacMahon form]\label{thm:dfromM}
+Let $p\ge11$. If $M_k(w)\equiv y_k(w)\pmod{(p,w^3)}$ for $0\le k\le p-2$, then (d) of Observation~\ref{obs:f72Cclosed} holds at $p$. In particular (d) holds at every prime $p$ for which Observation~\ref{obs:Mrep} holds; this requires no hypothesis beyond the cited congruences of Tauraso.
+\end{theorem}
+\begin{proof}
+The proof of Proposition~\ref{prop:defkernel}(2) uses nothing about $y$, so it holds for $M$ in place of $y$. Comparing coefficients of $u^4$ with Proposition~\ref{prop:Mkernel}, and using the hypothesis for $k\le p-2$ and Proposition~\ref{prop:ivproved}, gives $\lambda_2\equiv6B+\frac12B-[w^3]M_{p-1}$. To evaluate $[w^3]M_{p-1}$, reduce each Gamma binomial modulo $(p,w^{p-1})$ by $(1+cw)_{p-1}\equiv-1$, Wilson's theorem and $i\mapsto p-i$. With $n=\frac{p-1}2$,
+\[
+M_{p-1}\equiv\prod_{i\le n}\Bigl(1+\frac wi\Bigr)^{-2}+\sum_{j<n}\frac w{2j+1}\bigl(P_j(w)-2Q_j(w)\bigr),
+\]
+where the terms $j<n$ and $j>n$ of $M_{p-1}$ give $P_j=\prod_{i\le2j}(1+\frac{2w}i)\big/\bigl(\prod_{s\le2j+1}(1+\frac ws)\prod_{i\le j}(1+\frac wi)^2\bigr)$ and (with $j\mapsto p-1-j$) $Q_j=\prod_{s\le2j}(1-\frac ws)\prod_{s\le j}(1-\frac ws)^2\big/\prod_{s\le2j+1}(1-\frac{2w}s)$. The first term contributes $-\frac43H_n^3-\frac23H^{(3)}_n\equiv\frac{32}3q_p(2)^3+\frac43B$ to the coefficient of $w^3$. With $g_j=H_{2j}-2H_j$, $e_j=3H^{(2)}_{2j}-2H^{(2)}_j$ and $t=\frac1{2j+1}$, the rest contributes
+\[
+W_p=\sum_{j<n}t\Bigl(-\frac12g_j^2-5g_jt-7t^2-\frac32e_j\Bigr).
+\]
+Put $k=2j+1$, $H_j=H_{k-1}+\bar H_{k-1}$ and $H^{(2)}_j=2H^{(2)}_{k-1}+2\bar H^{(2)}_{k-1}$, with $\bar H^{(s)}_m=\sum_{i\le m}(-1)^i/i^s$, and sum over odd $k$ with $\frac12(1-(-1)^k)$. In the notation of \cite{TauAMHS} this gives
+\begin{align*}
+W_p={}&\tfrac72H(-3)-\tfrac72H(3)+\tfrac52H(1,2)-\tfrac12H(2,1)+5H(-1,2)-\tfrac52H(1,-2)+2H(-2,1)+\tfrac12H(2,-1)\\
+&-5H(-1,-2)-2H(-2,-1)+2H(-1,-1,-1)-2H(-1,-1,1)+H(-1,1,-1)-H(-1,1,1)\\
+&+H(1,-1,-1)-H(1,-1,1)+\tfrac12H(1,1,-1)-\tfrac12H(1,1,1),
+\end{align*}
+all at $p-1$. Here $H(3)\equiv H(1,1,1)\equiv0$, $H(-3)\equiv-\frac12B$, $H(1,2)\equiv-H(2,1)\equiv B$, and the other values are \cite[Corollaries~2.4 and~2.5]{TauAMHS}. They give $W_p\equiv-\frac{37}6q_p(2)^3+\frac{89}{48}B$, so $[w^3]M_{p-1}\equiv\frac92q_p(2)^3+\frac{51}{16}B=\frac16q^3+\frac{51}{16}B$ and $\lambda_2\equiv-\frac16q^3+\frac{53}{16}B$. By Proposition~\ref{prop:dLambda}, whose hypotheses are now all proved, this is (d).
+\end{proof}
+
+So (d) rests on one identity over $\mathbb Q$, independent of $p$: the fully shifted MacMahon sum agrees with the Frobenius coefficients of the Franel equation to second order. Every other step is proved, given Tauraso's congruences for alternating harmonic sums of weight three. (Every step is checked numerically: Lemma~\ref{lem:shstrehl}, the Gosper sum, Proposition~\ref{prop:Mkernel} at all primes $11\le p<200$ and against the defining sum for $p\le31$, the decomposition of $M_{p-1}$, $W_p$ and its expression above; \repofile{scripts/conjB_E_interp/f72_DL_reduction/d_proof.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/d_mhs.py}.)
 
 
 
