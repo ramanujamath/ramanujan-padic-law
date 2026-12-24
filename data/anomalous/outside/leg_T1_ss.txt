@@ -1,0 +1,10 @@
+# python3 scripts/leg_T1_ss/dwork_t1_leg.py Leg54 5 11 13 17 19 23
+({'p': 17, 'chi': -1, 'prec': 5, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/300', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '-1/1350', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '1/326700', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}])
+({'p': 19, 'chi': 1, 'prec': 5, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/300', 'Hz': 11, 'nu': 1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '-1/1350', 'Hz': 12, 'nu': 1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '1/8748', 'Hz': 1, 'nu': 1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '1/326700', 'Hz': 8, 'nu': 1, 'vp_r1': 99, 'vp_r2': 99}])
+({'p': 23, 'chi': -1, 'prec': 5, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/300', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '-1/1350', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '1/8748', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}, {'z': '1/326700', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}])
+# python3 scripts/leg_T1_ss/dwork_t1_leg.py Leg32 5 7 11 13 17 19
+({'p': 7, 'chi': -1, 'prec': 5, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/576', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}])
+({'p': 11, 'chi': -1, 'prec': 4, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/576', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}])
+({'p': 13, 'chi': 1, 'prec': 5, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/576', 'Hz': 10, 'nu': 1, 'vp_r1': 99, 'vp_r2': 4}])
+({'p': 17, 'chi': 1, 'prec': 5, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/576', 'Hz': 4, 'nu': 1, 'vp_r1': 99, 'vp_r2': 4}])
+({'p': 19, 'chi': -1, 'prec': 5, 'tau_cons': True, 'vp_tau': 2}, [{'z': '1/576', 'Hz': 0, 'nu': -1, 'vp_r1': 99, 'vp_r2': 4}])
