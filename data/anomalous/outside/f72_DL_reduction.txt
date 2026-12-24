@@ -184,3 +184,7 @@ at 58 primes 11<=p<300: (2) Apery sum mod p^5: True; (3) p^2 sigma_p mod p^4 and
 (2) f_{p-1}==8^{p-1} mod p^3, sigma_{p-1}==0 mod p, p^2 sigma_p==1 mod p^3, at 58 primes 11<=p<300: True
 (3) S == q_p(8) - (41/24) p^2 B mod p^3: True
 (4) a_0 + p(a_2-a_1) == -8^{1-p} S - (9/8)p^2 B + (9/2)p^2 q_p(2)^3 mod p^3: True
+
+== round 23: e_reflect.py 300 (2026-12-24) ==
+(1) at 58 primes 11<=p<300, failures of a_1 == (5/4)H2, the structural (e), and its form given (d): [0, 0, 0]
+(2) failures of the reflection formula for the six coefficients: 0

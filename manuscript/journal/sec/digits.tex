@@ -3450,7 +3450,7 @@ With $x_p,y_p$ as above, $q=q_p(8)$, $B=B_{p-3}$, the following hold at all $665
 \item[(d)] $\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa}\equiv\frac14B-\frac92q_p(2)^3$;
 \item[(e)] $7\mathfrak b_{KK}+\mathfrak b_{aK}-9\mathfrak b_{aa}\equiv\frac{49}4B+\frac{81}2q_p(2)^3+30\,q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$.
 \end{enumerate}
-They were found by a lattice search over $60$ primes $17\le p<400$ among $\mathfrak b_{KK}$, $\mathfrak b_{aK}$, $\mathfrak b_{aa}$, $\mathfrak s$, $x_p$, $y_p$, $B$, the cubic monomials in $q_p(2)$, $q_p(3)$, and $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$, $q_p(3)H^{(2)}_{\lfloor p/3\rfloor}$; every relation found is a combination of (a)--(e). (C0), (C3), (C1$'$), (C2$'$) are linear combinations of (a)--(e), and together with (b) they span the same space. So, granted the logarithmic congruence modulo $p^3$, the four remaining congruences say exactly that the sum of the second Franel solution in (a), and the second digit of $\mathfrak a_2-\mathfrak a_1$ in (c), have the closed forms shown, and that the three weight-three sums $\mathfrak b_{KK},\mathfrak b_{aK},\mathfrak b_{aa}$ satisfy the two relations (d), (e). The space they span leaves one combination free, which carries $\kappa_p=p^3(16\mathfrak b_{KK}-\frac{401}9B)$; this matches Remark~\ref{rem:f72Elimit}(2), where no closed form for $\kappa_p$ was found. (a) is proved in Corollary~\ref{cor:aproved} below, and (d) in Theorem~\ref{thm:dfromM}; (b), (c) and (e) are not, but (b) and (c) are equivalent (Theorem~\ref{thm:Sproved}). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/closed_forms.py}, which also checks the span statements symbolically.)
+They were found by a lattice search over $60$ primes $17\le p<400$ among $\mathfrak b_{KK}$, $\mathfrak b_{aK}$, $\mathfrak b_{aa}$, $\mathfrak s$, $x_p$, $y_p$, $B$, the cubic monomials in $q_p(2)$, $q_p(3)$, and $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$, $q_p(3)H^{(2)}_{\lfloor p/3\rfloor}$; every relation found is a combination of (a)--(e). (C0), (C3), (C1$'$), (C2$'$) are linear combinations of (a)--(e), and together with (b) they span the same space. So, granted the logarithmic congruence modulo $p^3$, the four remaining congruences say exactly that the sum of the second Franel solution in (a), and the second digit of $\mathfrak a_2-\mathfrak a_1$ in (c), have the closed forms shown, and that the three weight-three sums $\mathfrak b_{KK},\mathfrak b_{aK},\mathfrak b_{aa}$ satisfy the two relations (d), (e). The space they span leaves one combination free, which carries $\kappa_p=p^3(16\mathfrak b_{KK}-\frac{401}9B)$; this matches Remark~\ref{rem:f72Elimit}(2), where no closed form for $\kappa_p$ was found. (a) is proved in Corollary~\ref{cor:aproved} below, and (d) in Theorem~\ref{thm:dfromM}; (b), (c) and (e) are not, but (b) and (c) are equivalent (Theorem~\ref{thm:Sproved}), and the term $30q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$ of (e) is $24q_p(2)\mathfrak a_1$ (Proposition~\ref{prop:estruct}). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/closed_forms.py}, which also checks the span statements symbolically.)
 \end{observation}
 
 \begin{lemma}[reflection for the two Franel solutions]\label{lem:franelrefl}
@@ -3834,6 +3834,38 @@ So the point $t=1$ is settled: (b) and (c) are equivalent, and of the three cond
 \Psi_p(2p)=8^{1-p}p\Bigl(Z_p(p)\sum_{r<p}\frac{(-1)^r\varrho^{\rm6A}_r(p)}{p+1+r}-\varrho^{\rm6A}_p(p)\sum_{r<p}\frac{(-1)^rZ_r(p)}{p+1+r}\Bigr),
 \]
 in which $\varrho^{\rm6A}_p(p)$ has a pole of order $2$ in $p$ and $Z_r(p)=O(p^2)$. Modulo $p^4$ this needs $\Lambda_p(p)$ modulo $p^3$, that is $\lambda_1$ modulo $p^2$ beyond the values found here, $\alpha_p(p)$ modulo $p^4$, that is $\alpha_1,\alpha_2$ modulo $p^3,p^2$, and the coefficients of $w^2,w^3,w^4$ of $Z_r(w)$ to matching precision; these are of the same depth as (b). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/psi_reflect.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/s_proof.py}, which checks every step at all primes $11\le p<300$.)
+
+For (e), which is needed modulo $p$ only, the reflection of Proposition~\ref{prop:dLambda} extends off the line $N=0$.
+
+\begin{lemma}[reflection of the block sum]\label{lem:Phirefl}
+Let $p\ge11$ and let $\Phi(X,Y)$ be the block sum of the proof of Proposition~\ref{prop:Nzero}. Modulo $p$, in the coefficients of $X^aY^b$ with $a\ge1$, $a+b\le3$,
+\[
+\Phi(X,Y)-1\equiv X\sum_{k=0}^{p-2}(-1)^k\frac{(1-Y)_k}{(1+X)_{k+1}}\Bigl(\alpha_p(Y)\varrho^{\rm6A}_k(-Y)+\beta_p(Y)S_k(-Y)\Bigr),
+\]
+with $\alpha_p,\beta_p$ and $S_k$ as in Lemma~\ref{lem:franelreflw}; here $\alpha_p(Y)\equiv e^{qY}$ and $\beta_p(Y)\equiv-7Y^2\pmod{Y^3}$ (Proposition~\ref{prop:alphaharm}, Corollary~\ref{cor:iiiproved} and Proposition~\ref{prop:iproved}).
+\end{lemma}
+\begin{proof}
+The term $r$ of $\Phi$ is $8^{-r}\frac{\Gamma(1+X)\Gamma(1+Y)}{\Gamma(1+X-r)\Gamma(1+Y+r)}\varrho^{\rm6A\pm}_r(Y)$ with $\varrho^{\rm6A\pm}_r=(-1)^r\varrho^{\rm6A}_r$. Put $r=p-1-k$. Modulo $(p,X^{p-1})$, $\Gamma(1+X)/\Gamma(1+X-r)=(-1)^r(-X)_r\equiv(-1)^{r+k+1}X/(1+X)_{k+1}$, since $(-X)_p\equiv X-X^p$; and $1/(1+Y)_r\equiv(-1)^{k+1}(1-Y)_k$, as in the proof of Proposition~\ref{prop:alphaharm}. Finally $8^{-r}\equiv8^k$, and Lemma~\ref{lem:franelreflw} gives $(-8)^k\varrho^{\rm6A}_{p-1-k}(Y)\equiv\alpha_p(Y)\varrho^{\rm6A}_k(-Y)+\beta_p(Y)S_k(-Y)$.
+\end{proof}
+
+On $Y=-X$ the weight is $1/(k+1+X)$, which is Proposition~\ref{prop:dLambda}. At $Y=0$ and in the limit $X\to0$ the lemma gives
+\[
+\mathfrak b_{aa}\equiv\sum_{k\le p-2}\frac{(-1)^kf_k}{k+1}\cdot\frac{H_{k+1}^2+H^{(2)}_{k+1}}2,\qquad\mathfrak b_{KK}\equiv\sum_{k\le p-2}\frac{(-1)^k}{k+1}\Bigl(y_k''+(H_k-q)y_k'+\bigl(\tfrac{H_k^2-H^{(2)}_k}2-qH_k+\tfrac{q^2}2\bigr)f_k-7\sigma_k\Bigr),
+\]
+with $\varrho^{\rm6A}_k(w)=f_k+y'_kw+y''_kw^2+O(w^3)$.
+
+\begin{proposition}[the form of (e)]\label{prop:estruct}
+For $p\ge11$, (e) of Observation~\ref{obs:f72Cclosed} is equivalent to
+\[
+7\mathfrak b_{KK}+\mathfrak b_{aK}-9\mathfrak b_{aa}\equiv24\,q_p(2)\,\mathfrak a_1+\frac{81}2q_p(2)^3+\frac{49}4B_{p-3}\pmod p,
+\]
+and, since (d) holds, to $\mathfrak b_{KK}-\mathfrak b_{aa}\equiv3q_p(2)\mathfrak a_1+\frac92q_p(2)^3+\frac{25}{16}B_{p-3}$. In the coordinates $X$, $Z=X+Y$ the cubic part of $\Phi$ is $X(c_0X^2+c_1XZ+c_2Z^2)$ with $c_0=\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa}$ and $c_1=\mathfrak b_{aK}-2\mathfrak b_{KK}$; (d) is the value of $c_0$, and given it (e) is the value of $c_1$, the first derivative of $\Phi$ off the line $N=0$.
+\end{proposition}
+\begin{proof}
+$\mathfrak a_1\equiv\frac{45}8\chi_{-3}(p)L(3-p,\chi_{-3})$ (Theorem~\ref{thm:f72Clow}(2)) and $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi_{-3}(p)L(3-p,\chi_{-3})$ give $30q_p(2)H^{(2)}_{\lfloor p/3\rfloor}\equiv24q_p(2)\mathfrak a_1$. Adding (d) to (e) gives $8(\mathfrak b_{KK}-\mathfrak b_{aa})$, and $\mathfrak b_{KK}-\mathfrak b_{aa}=-c_0-c_1$.
+\end{proof}
+
+So the $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$ term of (e) is $3q_p(2)\mathfrak a_1$ up to the factor $8$: with $L=\frac1p\log_p8^{p-1}$, (b)--(e) say that the cubic part of $\Phi$ is that of $e^{-LX}\bigl(1+\mathfrak a_1XZ+CXZ^2\bigr)$, with one free constant $C$, up to the multiples of $B_{p-3}$ in (d) and (e). In Lemma~\ref{lem:Phirefl} with the shifted MacMahon sum of Proposition~\ref{prop:Mrep} in place of $\varrho^{\rm6A}_k(-Y)$, the sum over $k$ for fixed $j$ is a truncated ${}_3F_2(j+1-Y,j+1-Y,Y-j;\,j+2+X,1;\,1)$, whose excess is $1+X+Y$: it is balanced exactly on the line $N=0$, where (d) holds, and (e) needs its first derivative in the excess. We have not carried this out. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_reflect.py} checks Lemma~\ref{lem:Phirefl} for all six coefficients (the displayed forms of $\mathfrak b_{aa}$, $\mathfrak b_{KK}$ are two of them) and Proposition~\ref{prop:estruct} at all primes $11\le p<300$.)
 
 
 
