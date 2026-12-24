@@ -482,3 +482,6 @@ NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/156
   (5) conj:P3: thm:P3twoall PROVED (Diff-at-2 proportional to a_n(6.4.a.a) log 2 for all n prime to 6, -1/12, 1/100); prop:P3Clocal (C_z <=> rho_2 = 1/2 under (H1)-(H3)), obs:P3twobig, rem:P3Cleft. Not proved: rho_2 = 1/2.
   (6) -1/39168 of (17,6,72): rem:f72split2, prop:f72kappa317, prop:f72kappa2, thm:f72y39168: y = 0 given (Mot_pole) alone, in our reading of BLY (K_z < 3e115).
   Pointers updated: rem:f72yleft(2), rem:f72stillopen(2), rem:L8otherthree(2) and end, rem:motz17672 L8 part, obs:NNfour, thm:L9NN1, rem:d2four(2); intro (67 of 74 series, 1/800 item, seven left, -1/39168), abstract (67 of 74), open.tex. PDF 509 pages, 0 errors, 0 undefined refs. Claims RELEASED.
+
+### 2026-12-24 04:10 UTC (thread "Finish the anomalous-series paper", round 3: factor-2 calibration) — TAKING
+- Check of the constant of thm:L8archlog2 against the BEYinv normalization (Phi^1 = -2G_4) vs BLY (2.40) used in lem:L8archinput(c); rem:L8archcal, obs:P3gammacal paragraph after it, thm:L8archlog2 and its proof, lem:L8archinput(c), cor:L8y0 proof constants, thm:f72arch64/cor:f72cfix, prop:L8m800seesaw constant. EDITING only those places in sec/digits.tex, sec/families.tex, sec/cycles.tex if a correction is needed; open.tex one sentence.
