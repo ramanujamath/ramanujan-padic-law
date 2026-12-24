@@ -1,0 +1,86 @@
+PREC 80 s mod 2^20 = 206569
+[L_2 : L^-] = 4
+v2 Gram L^-_1: [[1, 2], [2, 2]]  det v2: 3
+v2 Gram L^-_2: [[1, 2], [2, 2]]  det v2: 3
+A1 |A| = 8  level = 8  Q values: [Fraction(0, 1), Fraction(1, 4), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(3, 4)]
+  solutions (sign of B, gamma = zeta_8^g): [(1, 4)]
+A2 |A| = 8  level = 8  Q values: [Fraction(0, 1), Fraction(1, 4), Fraction(3, 8), Fraction(1, 2), Fraction(5, 8), Fraction(3, 4)]
+  solutions (sign of B, gamma = zeta_8^g): [(1, 4)]
+A1 homomorphism failures 0 of 40 ; K(8) right-invariance failures of row 0: 0
+A2 homomorphism failures 0 of 40 ; K(8) right-invariance failures of row 0: 0
+(0, 0) support [(0, 0), (2, 2), (4, 4), (6, 6)]  value at (1,1): Cy(1,0,0,0,0,0,0,0)
+(0, 1) support [(1, 3), (3, 1), (5, 7), (7, 5)]  value at (1,1): Cy(0,0,0,0,0,0,0,0)
+(1, 0) support [(1, 1), (3, 3), (5, 5), (7, 7)]  value at (1,1): Cy(0,0,0,0,0,0,0,0)
+(1, 1) support [(0, 2), (2, 0), (4, 6), (6, 4)]  value at (1,1): Cy(0,0,0,0,0,0,0,0)
+equivariance checks: 200 failures: 0
+B = 4 nonzero test sections: 195 of 200  rank on the 144 coset pairs: 144 time 0.008287906646728516
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT 1 PSI 1 CONST 6 : worst denominator 1
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT 1 PSI 1 CONST 3/4 : worst denominator 1
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT 1 PSI -1 CONST 6 : worst denominator 1
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT 1 PSI -1 CONST 3/4 : worst denominator 1
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT -1 PSI 1 CONST 6 : worst denominator 1
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT -1 PSI 1 CONST 3/4 : worst denominator 1
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT -1 PSI -1 CONST 6 : worst denominator 1
+NT 400 common denominator of test sections 8192 rank 144
+lattice rank 144  |det| = 5986310706507378352962293074805895248510699696029696
+mu (0, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (0, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 0)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+mu (1, 1)  denominators over the integral span (per zeta-coordinate): [1, 1, 1, 1, 1, 1, 1, 1]
+ORIENT -1 PSI -1 CONST 3/4 : worst denominator 1
+(a) maximal lattice, trivial rho, |n|<=3: F(1) = 11/4  expected 11/4 (-> 3 = (1-1/4) L(1,1)^2)
+(b) (1, 3, 0, 3) (5, 9) (1, 0, 6, 1) (1, 0, 4, 1)  grid count 0  formula 0
+(b) (0, 7, 5, 3) (3, 1) (1, 0, 2, 1) (1, 0, 3, 1)  grid count -1/8192  formula -1/8192
+(b) (5, 4, 5, 2) (6, 11) (0, -1, 1, 2) (1, 0, 0, 1)  grid count -1/8192  formula -1/8192
+(b) (7, 1, 0, 2) (10, 13) (1, 0, 4, 1) (1, 0, 4, 1)  grid count 0  formula 0
+(b) (5, 4, 0, 7) (11, 15) (1, 0, 5, 1) (1, 0, 5, 1)  grid count 1/8192  formula 1/8192
+(b) (1, 2, 4, 7) (5, 13) (1, 0, 2, 1) (0, -1, 1, 6)  grid count 1/8192  formula 1/8192
+(b) (6, 5, 3, 4) (5, 3) (1, 0, 5, 1) (0, -1, 1, 2)  grid count 0  formula 0
+(b) (3, 3, 0, 7) (1, 3) (1, 0, 7, 1) (1, 0, 4, 1)  grid count 1/8192  formula 1/8192
+(b) (0, 6, 7, 4) (14, 7) (0, -1, 1, 4) (0, -1, 1, 6)  grid count -1/8192  formula -1/8192
+(b) (2, 0, 0, 5) (14, 9) (1, 0, 1, 1) (0, -1, 1, 6)  grid count -1/8192  formula -1/8192
+(b) (0, 7, 5, 7) (15, 5) (1, 0, 6, 1) (1, 0, 3, 1)  grid count 1/8192  formula 1/8192
+(b) (2, 0, 7, 2) (6, 14) (1, 0, 0, 1) (1, 0, 2, 1)  grid count -1/8192  formula -1/8192
+(b) mismatches: 0
