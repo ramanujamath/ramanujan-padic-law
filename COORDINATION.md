@@ -533,3 +533,6 @@ NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/156
 ### 2026-12-24 06:50 UTC (thread "rho_2 = 1/2 for conj:P3", round 1) — TAKING
 - sec/cycles.tex: prop:P3Clocal (the wording of (H1)/(H2) and its proof), rem:P3Cleft, and NEW material right after rem:P3Cleft (before "\emph{What this gives.}" and cor:P3threeD). One clause of open.tex's conj:P3 item on the cusp-form constant if it mentions rho_2. Scripts scripts/p3_rho2/.
 - NOT touching lem:P3bigloc, prop:P3gammalocal, obs:P3bigE, cor:P3threeD, the paragraphs after thm:P3archEisall, abstract, intro, thm:L8archlog2.
+
+### 2026-12-24 06:00 UTC (thread "Certify X_inf(-1/12)", round 2, wording only, on AJ's yes) — TAKING
+- sec/cycles.tex: the -1/12 clause of the paragraph after prop:P3arch's statement ("That equality is not proved ..."), the sentence "The values at f=1 ..." in "What this gives" after thm:P3archEisall, and the sentence "Now the only input is ..." near the C_z discussion. sec/intro.tex: only the clause "it is certified to 10^-162 for 1/100 ... checked to about 80 digits for -1/12". NOT rem:P3Cleft (rho_2 thread holds it).
