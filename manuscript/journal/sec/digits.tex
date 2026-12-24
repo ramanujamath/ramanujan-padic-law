@@ -6221,9 +6221,80 @@ for $1\le h<43$. The homogeneous equation has the double characteristic root $\f
 \begin{remark}[what is left for (H$_z$) at $\frac1{576}$]\label{rem:leg576microleft}
 (1) \emph{Proved.} Proposition~\ref{prop:legmicro} and Theorem~\ref{thm:leg576micro}(1), (2) hold at every prime $p\ge5$ without hypothesis; Theorem~\ref{thm:leg576micro}(3) needs only the $T_1$ law modulo $p^2$, which Theorem~\ref{thm:legT1five} proves at split ordinary primes. They replace $\Pi_A$, $\Pi_3$, $\Pi_4$ (and $Q_1$, $Q_2$, $Q_3$) by the single number $\delta_p$: the truncation effects $\Pi_3$, $\Pi_4$, for which Remark~\ref{rem:leggoodleft}(2)(b) asked a certificate, are absorbed by the second digit of $T_1$, and the partial sums are removed by the WZ pair with $K=h+1$, where $e_j\mathsf G(j,k)$ has no partial sums for every $k$, not only for $k\le j$. In particular, by Proposition~\ref{prop:leggoodwmodp}(3) and Theorem~\ref{thm:leg576micro}(2), $\Pi_3+\Pi_4\equiv\frac2p\bigl(T_1+\frac9{32}\frac{1-3^{1-p}}p\bigr)-\frac38\delta_p-2T_1-\Pi_A\pmod p$, so separate closed forms for $Q_1$, $Q_2$, $Q_3$ and $\Pi_3+\Pi_4$, which by Observation~\ref{obs:leggoodpieces} do not exist in the small basis anyway, are not needed.
 
-(2) \emph{What remains.} Exactly $(\mathcal D_p)$: a congruence modulo $p$ for the explicit double sum of Theorem~\ref{thm:leg576micro}(1), the derivative of the exact double sum of Proposition~\ref{prop:legmicro}(4) (Step~3 of the proof of Theorem~\ref{thm:leg576}) in the parameter $b$ of the factor $(b)_{j-1}/(b)_{j-k}$, at $b=1$. Its first digit, $\mathcal U_p\equiv-\frac32q_p(3)\pmod p$, is Theorem~\ref{thm:leg576}. The generating function of Step~3 does not extend directly: by Observation~\ref{obs:leg576micro}(3), $\Omega_h$ is a particular solution plus a solution of a second-order homogeneous equation of Ap\'ery shape, and the term $\chi_{-4}(p)L$ of $(\mathcal D_p)$ presumably comes from the latter (in the dual form of Observation~\ref{obs:leg576micro}(3), from the partial sums of the divergent series). A proof of $(\mathcal D_p)$ would prove (H$_z$), hence Conjecture~\ref{conj:B}, for this series at the primes of Theorem~\ref{thm:legT1five}.
+(2) \emph{What remains.} Exactly $(\mathcal D_p)$: a congruence modulo $p$ for the explicit double sum of Theorem~\ref{thm:leg576micro}(1), the derivative of the exact double sum of Proposition~\ref{prop:legmicro}(4) (Step~3 of the proof of Theorem~\ref{thm:leg576}) in the parameter $b$ of the factor $(b)_{j-1}/(b)_{j-k}$, at $b=1$. Its first digit, $\mathcal U_p\equiv-\frac32q_p(3)\pmod p$, is Theorem~\ref{thm:leg576}. The generating function of Step~3 does not extend directly: by Observation~\ref{obs:leg576micro}(3), $\Omega_h$ is a particular solution plus a solution of a second-order homogeneous equation of Ap\'ery shape, and the term $\chi_{-4}(p)L$ of $(\mathcal D_p)$ presumably comes from the latter (in the dual form of Observation~\ref{obs:leg576micro}(3), from the partial sums of the divergent series). A proof of $(\mathcal D_p)$ would prove (H$_z$), hence Conjecture~\ref{conj:B}, for this series at the primes of Theorem~\ref{thm:legT1five}. Lemma~\ref{lem:leg576dual} below proves the dual form for every $m$, and Proposition~\ref{prop:leg576W} turns $(\mathcal D_p)$ into a congruence modulo $p^2$ for one binomial sum weighted by the partial sums of $\sum(3k+1)\binom{2k}k^3(-8)^{-k}$.
 
 (3) \emph{Leg54.} Proposition~\ref{prop:legmicro}(1), (2) hold for the four Leg54 series, so at the primes of Theorem~\ref{thm:legconjB} their (H$_z$) is equivalent to a congruence modulo $p^2$ for the terminating sum $(1-p)(1-\lambda z)^h\sum_{k\le h}(\alpha+\beta(k-\frac p2))w_0^k\hat Z_k(-\frac p2)$, with no truncation terms; what is missing there is a WZ pair (Remark~\ref{rem:legroutes}(1)).
+\end{remark}
+
+\subsubsection*{The dual form, and $(\mathcal D_p)$ as a congruence modulo $p^2$}
+The dual form of Observation~\ref{obs:leg576micro}(3) holds for every $m$. Write
+\[
+F(m,r)=\frac{2^r(-m)_r(m+\frac32)_r}{(m+2)_r^2},\qquad s_m=\sum_{r=0}^mF(m,r),\qquad \tau_k=\frac{(3k+1)\binom{2k}k^3}{(-8)^k},\qquad Z_m=\sum_{k=0}^m\tau_k,
+\]
+so that $\mathsf u_m=2s_m/(m+1)^2$ in Proposition~\ref{prop:legmicro}, and put $e_M=\frac{16^M}{M^2\binom{2M}M^2}$, $E_M=\sum_{j\le M}e_j$, as in the proof of Theorem~\ref{thm:leg576}.
+
+\begin{lemma}[the dual form of $\mathsf u_m$]\label{lem:leg576dual}
+For every $m\ge0$,
+\[
+\mathsf u_m=-\frac{2(-8)^{m+1}Z_m}{(m+1)^3\binom{2m+2}{m+1}^3},\qquad\text{that is,}\qquad s_m=-\sigma_mZ_m,\quad\sigma_m=\frac{(-8)^{m+1}}{(m+1)\binom{2m+2}{m+1}^3}.
+\]
+\end{lemma}
+\begin{proof}
+Let $P_0=-(m+1)(m+2)^2(m+3)^2(3m+7)$, $P_1=-(m+3)^2(21m^4+142m^3+354m^2+387m+157)$, $P_2=(m+2)^2(2m+5)^3(3m+4)$, and
+\[
+R(m,r)=-\frac{r(m+1)(m+2)^2(m+3)^2\,N(m,r)}{(2m+3)(r-m-1)(r-m-2)(m+r+2)^2},
+\]
+with $N(m,r)=18m^4r+3m^4+24m^3r^2+126m^3r+24m^3+6m^2r^3+128m^2r^2+324m^2r+70m^2+23mr^3+222mr^2+362mr+88m+21r^3+126r^2+148r+40$. With $G(m,r)=R(m,r)F(m,r)$ one has
+\[
+P_0F(m,r)+P_1F(m+1,r)+P_2F(m+2,r)=G(m,r+1)-G(m,r),
+\]
+a rational identity after division by $F(m,r)$, since $F(m+1,r)/F(m,r)=\frac{(m+1)(m+r+\frac32)(m+2)^2}{(m+1-r)(m+\frac32)(m+r+2)^2}$ and $F(m,r+1)/F(m,r)=\frac{2(r-m)(m+r+\frac32)}{(m+r+2)^2}$. Because $(-m)_r/\bigl((r-m-1)(r-m-2)\bigr)=(-m-2)_r/\bigl((m+1)(m+2)\bigr)$, $G(m,r)$ is a polynomial in $m$ and $r$ times $2^r(-m-2)_r(m+\frac32)_r/\bigl((2m+3)(m+r+2)^2(m+2)_r^2\bigr)$; so all terms are continuous in $m\ge0$, the identity holds at integers $m\ge0$ and all $r\ge0$, $G(m,0)=0$ and $G(m,r)=0$ for $r\ge m+3$. Summing over $0\le r\le m+2$ gives $P_0s_m+P_1s_{m+1}+P_2s_{m+2}=0$ for $m\ge0$. Next, $\sigma_{m+1}/\sigma_m=-8\frac{m+1}{m+2}\bigl(\frac{m+2}{2(2m+3)}\bigr)^3$ and $\tau_{m+2}/\tau_{m+1}=-\frac{3m+7}{8(3m+4)}\bigl(\frac{2(2m+3)}{m+2}\bigr)^3$ give, as rational identities, $P_0\sigma_m+P_1\sigma_{m+1}+P_2\sigma_{m+2}=0$ and $P_1\sigma_{m+1}\tau_{m+1}+P_2\sigma_{m+2}(\tau_{m+1}+\tau_{m+2})=0$; with $Z_{m+1}=Z_m+\tau_{m+1}$, $Z_{m+2}=Z_m+\tau_{m+1}+\tau_{m+2}$ this says that $\sigma_mZ_m$ satisfies the same recurrence. Since $P_2(m)\ne0$ for $m\ge0$ and $s_0=1=-\sigma_0Z_0$, $s_1=\frac49=-\sigma_1Z_1$, the lemma follows.
+\end{proof}
+
+\begin{lemma}[a finite-dilogarithm relation]\label{lem:leg576dilog}
+For a prime $p\ge5$ and $x\in\F_p^\times$, $\Li_{2,p}(x^2)\equiv2(1+x)\Li_{2,p}(x)+2(1-x)\Li_{2,p}(-x)$. In particular $\Li_{2,p}(4)\equiv-2\Li_{2,p}(-2)-6q_p(2)^2\pmod p$, and the right side of $(\mathcal D_p)$ is $\frac12\bigl(\Li_{2,p}(-2)-q_p(2)^2\bigr)-4\chi_{-4}(p)L(3-p,\chi_{-4})$.
+\end{lemma}
+\begin{proof}
+With $j\mapsto p-j$ and Fermat, $\Li_{2,p}(1/x)\equiv x^{-1}\Li_{2,p}(x)$. Next $\Li_{2,p}(x)+\Li_{2,p}(-x)=\frac12\sum_{j\le h}x^{2j}/j^2$, $h=\frac{p-1}2$, and, splitting $\Li_{2,p}(x^2)=\sum_{j<p}x^{2j}/j^2$ at $h$ and reflecting the upper half, $\Li_{2,p}(x^2)\equiv\sum_{j\le h}x^{2j}/j^2+x^2\sum_{j\le h}x^{-2j}/j^2=2\bigl(\Li_{2,p}(x)+\Li_{2,p}(-x)\bigr)+2x^2\bigl(\Li_{2,p}(\tfrac1x)+\Li_{2,p}(-\tfrac1x)\bigr)$, which gives the first statement. At $x=2$ it gives $\Li_{2,p}(4)\equiv6\Li_{2,p}(2)-2\Li_{2,p}(-2)$, and $\Li_{2,p}(2)\equiv-q_p(2)^2$ \cite{Gra04}. Insert this in $(\mathcal D_p)$.
+\end{proof}
+
+\begin{proposition}[$(\mathcal D_p)$ as a congruence modulo $p^2$]\label{prop:leg576W}
+Let $O_M=\sum_{j=1}^M\frac1{2j-1}$ and, for $h\ge1$,
+\[
+\mathcal W(h)=\sum_{M=1}^h\binom hM\frac{(-64)^M}{M^2\binom{2M}M^3}\,Z_{M-1}.
+\]
+\begin{enumerate}
+\item For every $h\ge1$, $\sum_{m=0}^{h-1}\binom{h-1}m8^m\mathsf u_m=-\mathcal W(h)/(4h)$.
+\item Let $p\ge5$ be prime, $h=\frac{p-1}2$, and $\mathcal U_p$, $\mathcal U^\natural_p$, $\delta_p$ be as in Theorem~\ref{thm:leg576micro}. Then $\mathcal U_p=\mathcal W(h)/(2(1-p))$, the $M$-th term of $\mathcal W(h)$ is $\Pi_Me_MZ_{M-1}$ with $\Pi_M=\prod_{j=1}^M\bigl(1-\frac p{2j-1}\bigr)$, every term is $p$-integral, and $\mathcal W(h)\equiv\sum_{M\le h}(1-pO_M)e_MZ_{M-1}\pmod{p^2}$.
+\item With $\tilde q_3=(3^{p-1}-1)/p$, $\delta_p\equiv\bigl(\mathcal W(h)+3\tilde q_3\bigr)/(2p)\pmod p$. Hence $(\mathcal D_p)$, and so (H$_z$) at $\frac1{576}$ at the primes of Theorem~\ref{thm:legT1five}, is equivalent to
+\[
+(\mathcal W_p)\qquad\mathcal W(h)\equiv-3\tilde q_3+p\Bigl(\Li_{2,p}(-2)-q_p(2)^2-8\chi_{-4}(p)L(3-p,\chi_{-4})\Bigr)\pmod{p^2}.
+\]
+\item Let $\mathsf F(x;h)=\sum_{m<h}\binom{h-1}m8^m\frac2{(m+1)^2}\sum_{r\le m}\frac{2^r(-m)_r(m+1-h+x)_r}{(m+2)_r^2}$. Then $\mathsf F(0;h)=\mathcal U^\natural_p$, $\mathsf F(\frac p2;h)=\mathcal U_p$, and $\delta_p\equiv\frac12\,\partial_x\mathsf F(x;h)|_{x=0}\pmod p$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) By Lemma~\ref{lem:leg576dual} with $M=m+1$, $8^{M-1}\mathsf u_{M-1}=-\frac14(-64)^MZ_{M-1}/(M^3\binom{2M}M^3)$, and $\binom{h-1}{M-1}=\frac Mh\binom hM$. (2) $-4h=2(1-p)$. For $M\le h$, $\binom hM=\prod_{j\le M}\frac{p-(2j-1)}{2j}=(-\frac14)^M\binom{2M}M\Pi_M$, which gives the form of the terms; $\binom{2M}M$ and $(-8)^k$ are units and $Z_{M-1}$ is $p$-integral, and $\Pi_M\equiv1-pO_M\pmod{p^2}$. (3) $\mathcal U^\natural_p=-\frac{3\tilde q_3}{2(1-p)}$ (Proposition~\ref{prop:legmicro}(4)), so $2(1-p)p\,\delta_p=\mathcal W(h)+3\tilde q_3$; $\delta_p$ is $p$-integral (Theorem~\ref{thm:leg576micro}(1)). The equivalence is Lemma~\ref{lem:leg576dilog}. (4) $(m+1-h+\frac p2)_r=(m+\frac32)_r$. $\mathsf F$ is a polynomial in $x$ whose coefficients have denominators dividing $(m+1)^2(m+2)_r^2$, units since $m+r+1<p$; so $\mathsf F(\frac p2)-\mathsf F(0)\equiv\frac p2\mathsf F'(0)\pmod{p^2}$.
+\end{proof}
+
+\begin{observation}[$(\mathcal W_p)$, and the shape of its pieces]\label{obs:leg576dual}
+(1) $(\mathcal W_p)$ holds at every prime $5\le p<5000$ ($667$ primes), with $\mathcal W(h)$ computed modulo $p^2$ from its definition; so $(\mathcal D_p)$ holds for $p<5000$. Lemma~\ref{lem:leg576dual} and its certificate, Proposition~\ref{prop:leg576W}(1) for $h<60$, $\mathcal U_p\equiv\mathcal W(h)/(2(1-p))\pmod{p^2}$ against the definition of $\mathcal U_p$ for $p<300$, Lemma~\ref{lem:leg576dilog} for $p<5000$, and Proposition~\ref{prop:leg576W}(4) for $p<200$ are checked as well.
+
+(2) \emph{Pieces.} At every prime $7\le p<600$: $E_h\equiv-16L(3-p,\chi_{-4})\pmod p$ and $Z_h\equiv\chi_{-4}(p)\,p\pmod{p^2}$ (a congruence of Z.-W. Sun's type for the divergent series $\sum\tau_k$). Summation by parts gives $\sum_{M\le h}e_MZ_{M-1}=E_hZ_h-\sum_{k=0}^h\tau_kE_k$, so with these two congruences $(\mathcal W_p)$ reads
+\[
+\sum_{k=0}^h\frac{(3k+1)\binom{2k}k^3}{(-8)^k}E_k+p\,\mathcal W_1\equiv3\tilde q_3-p\bigl(\Li_{2,p}(-2)-q_p(2)^2\bigr)-8p\,\chi_{-4}(p)L(3-p,\chi_{-4})\pmod{p^2},\qquad\mathcal W_1=\sum_{M\le h}O_Me_MZ_{M-1},
+\]
+which also holds for $7\le p<600$. The first sum is the good-side sum of Theorem~\ref{thm:leg576} with Ramanujan's series $\sum(6k+1)\binom{2k}k^3(-512)^{-k}$ replaced by the divergent series $\sum(3k+1)\binom{2k}k^3(-8)^{-k}$, now needed modulo $p^2$. Modulo $p$ the first sum is $3q_p(3)$, by Theorem~\ref{thm:leg576}. Neither $\mathcal W_1\bmod p$ nor the second digit $\bigl(\sum_{k\le h}\tau_kE_k-3\tilde q_3\bigr)/p\bmod p$ alone is an integer combination of small height (the smallest relation found has height above $10^6$) of $\Li_{2,p}(x)$ for $x\in\{-2,3,9,\frac19,-\frac18,\frac14,\pm\frac13,\frac98,\frac89,-8,\frac1{16}\}$, $q_p(2)^2$, $q_p(3)^2$, $q_p(2)q_p(3)$, $q_p(2)$, $q_p(3)$, $1$, $L(3-p,\chi_{-4})$ and $\chi_{-4}(p)L(3-p,\chi_{-4})$ (lattice reduction over the primes $11\le p<200$); only the combination is.
+
+(3) \emph{The derivative in $x$.} The numbers $\mathsf G(h)=\partial_x\mathsf F(x;h)|_{x=0}$, $1\le h\le90$, satisfy a linear recurrence of order $5$ with coefficients of degree $10$ in $h$, whose characteristic polynomial has the factor $(t-9)(t-1)(t^2-11t-1)$. The roots $\frac{11\pm5\sqrt5}2$ are those of Ap\'ery's recurrence for $\zeta(2)$, so the $x$-derivative of the generating function of Step~3 of the proof of Theorem~\ref{thm:leg576} is not a combination of the logarithms there, and $\mathsf G(h)$ is not a combination of single sums of geometric type; this is the obstruction met in Remark~\ref{rem:leg576microleft}(2).
+
+(\repofile{scripts/leg\_hatY\_576/leg576\_dual.py}, \repofile{data/anomalous/outside/leg\_hatY\_576\_dual.txt}.)
+\end{observation}
+
+\begin{remark}[what is left for $(\mathcal D_p)$]\label{rem:leg576dualleft}
+(1) \emph{Proved.} The dual form (Lemma~\ref{lem:leg576dual}), the relation $\Li_{2,p}(4)\equiv-2\Li_{2,p}(-2)-6q_p(2)^2$ (Lemma~\ref{lem:leg576dilog}) and the equivalence of $(\mathcal D_p)$ with $(\mathcal W_p)$ (Proposition~\ref{prop:leg576W}), at every prime $p\ge5$.
+
+(2) \emph{What remains.} Exactly $(\mathcal W_p)$, a congruence modulo $p^2$ for the single binomial sum $\mathcal W(h)$ weighted by the partial sums $Z_{M-1}$. Its first digit, $\mathcal W(h)\equiv-3q_p(3)\pmod p$, is Theorem~\ref{thm:leg576}. A proof would prove $(\mathcal D_p)$ at every $p\ge5$, hence (H$_z$) and Conjecture~\ref{conj:B} for Leg32 at $\frac1{576}$ at the primes of Theorem~\ref{thm:legT1five}. Two routes seem open: a WZ pair for the divergent series $\sum\tau_k$ playing the role of the pair of Theorem~\ref{thm:leg576}, which would remove the partial sums $Z_{M-1}$ as that pair removed $E_k$, now keeping the factor $\Pi_M$ exactly; or a $q$-analogue of $\mathcal W(h)$ with Guo and Zudilin's creative microscoping, in which $\Pi_M=(\frac{1-p}2)_M/(\frac12)_M$ is the natural deformation parameter. By Observation~\ref{obs:leg576dual}(3) a direct generating-function evaluation in the style of Step~3 of Theorem~\ref{thm:leg576} would have to handle an Ap\'ery-type component.
 \end{remark}
 
 

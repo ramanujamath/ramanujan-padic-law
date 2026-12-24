@@ -1,0 +1,13 @@
+(1) Zeilberger certificate: rational identity True; recurrence of s_m exact for m<80: True
+(2) sigma_m and sigma_m Z_m solve the recurrence (rational identities): True
+(3) dual form of u_m exact for m<200: True
+(4) -4hU(h) = W(h) exactly for 1<=h<60: True
+(5) (W_p) mod p^2 at 667/667 primes 5<=p<5000; exceptions []
+(6) Li2(2) == -q2^2 and Li2(4) == -2Li2(-2)-6q2^2 mod p at all primes 5<=p<5000: True
+(5b) U_p == W/(2(1-p)) mod p^2 (definition of U_p) at all primes 5<=p<300: True
+(8) E_h == -16L(3-p,chi_-4), Z_h == chi_-4(p)p mod p^2, and the rewritten form of (W_p), at all primes 7<=p<600: True
+(9) second digit of sum tau_k E_k: smallest relation with the 20-element basis has height 2972520 (primes 11<=p<200)
+(9) W_1 mod p: smallest relation with the 20-element basis has height 2541591 (primes 11<=p<200)
+(7) delta_p == G(h)/2 == (D_p) right side mod p at all primes 5<=p<200: True
+(7) recurrence of order 5, degree 10 for G(h) from h<=90 (nullity 2): characteristic 1235776711590037824218713267115792*(t - 9)*(t - 1)*(t**2 - 11*t - 1)/272064824125605707782503308904467
+(7) recurrence of order 5, degree 10 for G(h) from h<=90 (nullity 2): characteristic (t - 9)*(t - 1)*(272064824125605707782503308904467*t - 47710055311409626252762837476645799)*(t**2 - 11*t - 1)/272064824125605707782503308904467
