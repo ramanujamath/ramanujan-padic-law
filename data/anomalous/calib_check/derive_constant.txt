@@ -1,0 +1,48 @@
+One normalization: avg_{Z(W_alpha)} Phi^1_BEY - avg_{Z(W_alpha^vee)} Phi^1_BEY = (1/Lambda) sum (lam-lam') tW log N(p),
+  tW = 4 prod_{v|2,3} N'_v * (raw counts), N'_v = |D_E/D_F|_p^{-1/2} L(1,chi_v) vol(O_{F,v}); lam - lam' = 2 b sqrt3,
+  Phi^1_BEY = -2 G_4 = 4 G_2 per point.  So avg G_2(Z_alpha) - avg G_2(Z_alpha^vee) = (2 sqrt3 N'_2 N'_3 / Lambda) S_raw.
+
+(1) P1 = (tau_3, tau_e), E = Q(sqrt-2, sqrt-6), F = Q(sqrt3), D_E = 2304, D_E/D_F = 192, Lambda(0,chi) = 2
+    N'_2 = |192|_2^{-1/2} * 1 * 1/2 = 4.0    N'_3 = |192|_3^{-1/2} * 3/2 * 3^{-1/2} = 1.5
+    b = -1/4  Diff = [2]  raw tW = 1/3
+    b = -1/6  Diff = [2]  raw tW = 1/3
+    b = -1/12  Diff = [2]  raw tW = 1/3
+    b = 0  Diff = [2]  raw tW = 2/3
+    b = 1/12  Diff = [2]  raw tW = 1/3
+    b = 1/6  Diff = [2]  raw tW = 1/2
+    b = 1/4  Diff = [2]  raw tW = 1/3
+    S_raw = sum b * raw tW * log N(p) = (1/36) log 2
+    (the tilde W of thm:L8archlog2(d) is 4 N'_2 N'_3 raw = 24 raw: sum b tW = 2/3 )
+    predicted avg G_2(Z_alpha) - avg G_2(Z_alpha^vee) = (2 sqrt3 N'_2N'_3/Lambda) S_raw = 0.28867513459481287 * log 2  =  1/(2 sqrt3) log 2 : 0.2886751345948129
+    numerical avg difference (lem:L8archeichler, dps 70 ) minus prediction: -1.3584e-71
+    integral = 2 sqrt3 * (avg difference); predicted integral = 2 sqrt3 * prediction = 0.693147180559945309417232121458  = log 2: 0.0
+    numerical integral (sqrt3/2)(O(P2)-O(P1)) - log 2 = -4.5278e-71
+    with the factors of prop:P3gamma read literally (|D_E/D_F|_p^{-1}): N_2N_3/Lambda = 41.56921938165304  vs 2 sqrt3 N'_2N'_3/Lambda = 10.392304845413264  ratio 3.9999999999999987
+    (the extra factor is |N(d_{E/F})|_2^{-1/2} = 4: E/F is ramified above 2 with relative discriminant p^4)
+
+(2) (rho, i/2), E = F(i) = Q(zeta_12), D_E/D_F = 12, Lambda(0,chi) = 1/6; N'_2 = 0.6666666666666666  N'_3 = 0.75
+    b = -1/4  Diff = [3]  raw tW = 0
+    b = -1/6  Diff = [2]  raw tW = 1/2
+    b = -1/12  Diff = [(11, 1)]  raw tW = 1/3
+    b = 0  Diff = [3]  raw tW = 0
+    b = 1/12  Diff = [(11, 1)]  raw tW = 0
+    b = 1/6  Diff = [2]  raw tW = 1/2
+    b = 1/4  Diff = [3]  raw tW = 1/3
+    S_raw = (1/12) log 3 + (-1/36) log 11
+    gamma = 2 sqrt3 N'_2N'_3/Lambda = 10.392304845413263761 (= 6 sqrt3 = N_2N_3/Lambda of prop:P3gamma, since E/F is unramified)
+    predicted G_2 difference = 0.259213410277010795433029476972 ; numerical -(G_4(rho,i/2)-G_4(rho'',i/2))/2 = 0.259213410277010795433029476972
+    difference: 4.5278e-72 ;  sqrt3 (G_4 diff) - log(11/27) = 2.7167e-71
+
+(3) (u_+, i/sqrt2) on X_0(6)^2 (thm:f72arch64): same E, F, alpha, Lambda = 2, D_E/D_F = 192, so the same N'_2 = 4, N'_3 = 3/2.
+    The script scripts/f17672_y0/arch_m64_eisenstein.py uses exactly these factors (W*_2 = 8 * 1/2 * count, W*_3 = 3/2 * count)
+    and the lattice volumes vol(L_2) = 1/2, vol(L_3) = 1/3; its output: sum c(-m,mu) b tW = 8 (all terms log 2).
+    data file contains sum = 8: True
+    Phi^1_BEY = 4 G^eps per point (lem:f72ginput(b) gives 8 G^eps for the BLY sum); G^eps is +G on Z(W_alpha), -G on Z(W_alpha^vee):
+    8 G^eps = (1/2) * 2 sqrt3 * 8 log 2, so G^eps(tau', u_+) = sqrt3 log 2 and X_inf(-1/64) = sqrt3 G^eps = 3 log 2 = log W_{-1/64}.
+    (obs:f72ynum: X_inf(-1/64; p_0) = log 8 to 10^{-401}.)
+
+(4) the pairs of prop:P3gamma: gamma = 2 sqrt(d_F) N'_2 N'_3 / Lambda against c_z/sqrt(3|D_z|):
+    z = -1/12: gamma = 10.392304845413, c_z/sqrt(3|D_z|) = 10.392304845413, prop:P3gamma literal = 10.392304845413
+    z = 1/100: gamma = 14.696938456699, c_z/sqrt(3|D_z|) = 14.696938456699, prop:P3gamma literal = 14.696938456699
+    For these pairs D_E/D_F = D_F = 4 d_F (E/F unramified), so prod_p |D_E/D_F|_p^{-1/2} = 2 sqrt(d_F) = the weight lam-lam' per unit of b,
+    and the rule of prop:P3gamma coincides with the normalization above.
