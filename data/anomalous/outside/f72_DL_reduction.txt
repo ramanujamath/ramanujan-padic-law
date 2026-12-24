@@ -167,3 +167,9 @@ W = (7/2)H(-3,) + (-2)H(-2, -1) + (2)H(-2, 1) + (-5)H(-1, -2) + (2)H(-1, -1, -1)
 (b) F_k M_k = -R(k,0)H(k,0), k<=12, mod w^8: True ; forcing O(w^3) with [w^3] = 3(-1)^k/k: True
 (c) M_k == y_k mod w^3, k<=12: True
     [w^3](M_k - y_k) solves Franel with forcing 3(-1)^(k-1)/k, k<=12: True
+
+== round 20: psi_reflect.py 300 (2026-12-24) ==
+(1) exact reflection formula at x=p,2p,3p, p=11,13: True
+(2) f_{p-1}==8^{p-1} mod p^3, sigma_{p-1}==0 mod p, p^2 sigma_p==1 mod p^3, at 58 primes 11<=p<300: True
+(3) S == q_p(8) - (41/24) p^2 B mod p^3: True
+(4) a_0 + p(a_2-a_1) == -8^{1-p} S - (9/8)p^2 B + (9/2)p^2 q_p(2)^3 mod p^3: True

@@ -3776,6 +3776,41 @@ all at $p-1$. Here $H(3)\equiv H(1,1,1)\equiv0$, $H(-3)\equiv-\frac12B$, $H(1,2)
 
 So (d) of Observation~\ref{obs:f72Cclosed}, and with it congruence (ii) of Corollary~\ref{cor:dfour} and the congruence for $\Theta_p$ in Corollary~\ref{cor:iiiproved}, are proved at every prime $p\ge11$, given Tauraso's congruences for alternating harmonic sums of weight three (Corollary~2.5 of \cite{TauAMHS} is used as stated). Of the five closed forms, (b), (c) and (e) remain, with the $v^3$ coefficient of (G$_{p,j}$). (Every step is checked numerically: Proposition~\ref{prop:Mrep} and its certificate, Lemma~\ref{lem:shstrehl}, the Gosper sum, Proposition~\ref{prop:Mkernel} at all primes $11\le p<200$ and against the defining sum for $p\le31$, the decomposition of $M_{p-1}$, $W_p$ and its expression above; \repofile{scripts/conjB_E_interp/f72_DL_reduction/d_proof.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/d_mhs.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/mrep_proof.py}.)
 
+For (b) and (c), which are needed modulo $p^3$ and $p^2$, put $x=pt$ in Proposition~\ref{prop:Nzero}. The coefficients of $\Psi_p$ are $p$-integral, so (b), (c), (d) together say that $\Psi_p(pt)\equiv8^{-(p-1)t}+p^3B\bigl(\frac7{12}t^2+\frac14t^3\bigr)\pmod{p^4}$ for every $t\in\Z_p$. A congruence of the form $1+c_1pt+c_2p^2t^2+c_3p^3t^3$ modulo $p^4$ is fixed by its values at three nonzero integers $t$ (the Vandermonde determinant is a unit for $p\ge5$). At an integer $x\ge p$ the deformed Franel coefficients at $w=-x$ are Franel solutions read backwards, and $\Psi_p(x)$ has an exact closed form.
+
+\begin{lemma}[reflection at $w=-x$]\label{lem:Psirefl}
+Let $\sigma$ be the second Franel solution ($\sigma_0=0$, $\sigma_1=1$). For integers $x\ge p$, exactly,
+\[
+\Psi_p(x)=\sum_{r=0}^{p-1}\frac x{x-r}\,8^{-r}\varrho^{\rm6A}_r(-x)=8^{1-x}x^3\sum_{i=x-p+1}^{x}\frac{(-1)^i}i\bigl(f_x\sigma_{i-1}-\sigma_xf_{i-1}\bigr).
+\]
+\end{lemma}
+\begin{proof}
+At $w=-x$ the deformed recurrence is Franel's recurrence $n^2u_n=(7n(n-1)+2)u_{n-1}+8(n-1)^2u_{n-2}$ in $n=r-x$, for $u_n=\varrho^{\rm6A}_{n+x}(-x)$, with $u_{-x}=1$, $u_{-x-1}=0$; it is valid for $-x<n<0$, where $n^2\ne0$. Substituting $n=1-m$ in the recurrence for $u$ shows that $U_m=(-8)^{m+1}u_{-m-1}$ satisfies Franel's recurrence for $2\le m\le x$, with $U_x=0$ and $U_{x-1}=(-8)^x$. The Casoratian $f_{m-1}\sigma_m-f_m\sigma_{m-1}=(-8)^{m-1}/m^2$ (proof of Lemma~\ref{lem:franelrefl}) shows that $8x^2(f_x\sigma_m-\sigma_xf_m)$ satisfies the same recurrence and has the same values at $m=x,x-1$; so it equals $U_m$ for $0\le m\le x$. Substituting $\varrho^{\rm6A}_r(-x)=(-8)^{r-x}U_{x-1-r}$ and $i=x-r$ gives the formula.
+\end{proof}
+
+\begin{proposition}[the point $x=p$]\label{prop:PsiN1}
+Let $p\ge11$ and $S_p=\sum_{i=1}^{p-1}(-1)^if_{i-1}/i$ $(=-\Lambda_p(0))$.
+\begin{enumerate}
+\item $p^2\sigma_p\equiv1\pmod{p^3}$.
+\item $\Psi_p(p)\equiv1-\frac78p^3B_{p-3}-8^{1-p}pS_p\pmod{p^4}$.
+\item Hence, exactly as a consequence of (d), $\mathfrak a_0+p(\mathfrak a_2-\mathfrak a_1)\equiv-8^{1-p}S_p-\frac98p^2B_{p-3}+\frac92p^2q_p(2)^3\pmod{p^3}$, and the combination of (b) and (c) that this determines is equivalent to
+\[
+S_p=\sum_{i=1}^{p-1}\frac{(-1)^if_{i-1}}i\equiv q_p(8)-\frac{41}{24}p^2B_{p-3}\pmod{p^3}.
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) The Casoratian at $m=p$ gives $f_{p-1}\,p^2\sigma_p=8^{p-1}+p^2f_p\sigma_{p-1}$. Here $f_{p-1}\equiv8^{p-1}\pmod{p^3}$ (Lemma~\ref{lem:franelblock}) and $\sigma_{p-1}\equiv0\pmod p$ (Proposition~\ref{prop:sigmap1}).
+(2) In Lemma~\ref{lem:Psirefl} at $x=p$ the term $i=p$ is $-\frac1p(f_p\sigma_{p-1}-\sigma_pf_{p-1})=\frac1p\cdot\frac{8^{p-1}}{p^2}$ by the Casoratian, so it contributes $1$, and
+\[
+\Psi_p(p)=1+8^{1-p}p^3\Bigl(f_p\sum_{i<p}\frac{(-1)^i\sigma_{i-1}}i-\sigma_pS_p\Bigr).
+\]
+The first sum is $\equiv-\frac7{16}B_{p-3}\pmod p$, which is (a) (Corollary~\ref{cor:aproved} and Lemma~\ref{lem:franelrefl}), and $f_p\equiv2\pmod p$. The second term is $8^{1-p}p\,(p^2\sigma_p)S_p$, and (1) applies.
+(3) By Proposition~\ref{prop:Nzero}, $\Psi_p(p)\equiv1+p\mathfrak a_0+p^2(\mathfrak a_2-\mathfrak a_1)+p^3(\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa})\pmod{p^4}$, and (d) is Theorem~\ref{thm:dfromM}. With $-L+\frac p2L^2-\frac{p^2}6L^3=(8^{1-p}-1)/p$, $L=\frac1p\log_p8^{p-1}\equiv3q_p(2)\pmod p$, the values of (b) and (c) give $(8^{1-p}-1)/p+\frac92p^2q_p(2)^3+\frac7{12}p^2B_{p-3}$ for the left side, which is the stated congruence for $S_p$.
+\end{proof}
+
+So, of the three conditions that fix $\Psi_p(pt)$ modulo $p^4$, (d) is proved and the point $t=1$ turns one combination of (b) and (c) into a single Franel sum at $-1$ with the index shifted, needed modulo $p^3$; Lemma~\ref{lem:franelblock} gives it modulo $p^2$, $pS_p\equiv f_{p-1}-1\pmod{p^3}$. The proof of that lemma, carried one order further, needs the congruence $\sum_{n<p}(2n+1)A_n\equiv p+\frac76p^4B_{p-3}\pmod{p^5}$ for the Ap\'ery numbers (one order beyond the congruence of Y.~Zhang used there; we have not proved it), $f_{p-1}$ modulo $p^4$, and the weight-three sum $\sum_{k\le p-2}(-1)^kf_kH^{(2)}_k/(k+1)$ modulo $p$; the last is $\equiv p^{-3}(f_{p-1}-8^{p-1})-\frac18B_{p-3}$ exactly when the congruence for $S_p$ holds, given the first. The points $t=2,3$ (or $t=-1$) involve $f$ and $\sigma$ up to the index $3p$ (or $2p$), that is, Lucas congruences for both solutions modulo $p^4$, which we have not proved. The congruence for $S_p$ holds at every prime $11\le p<300$, and the congruence for the Ap\'ery numbers holds for $p<80$. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/psi_reflect.py}.)
+
 
 
 
