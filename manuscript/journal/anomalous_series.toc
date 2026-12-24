@@ -69,26 +69,26 @@
 \contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{285}{section.7}%
 \contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{285}{subsection.7.1}%
 \contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{287}{subsection.7.2}%
-\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{291}{subsection.7.3}%
-\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{296}{subsection.7.4}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{290}{subsection.7.3}%
+\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{295}{subsection.7.4}%
 \contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{296}{subsection.7.5}%
 \contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{302}{subsection.7.6}%
 \contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{304}{subsection.7.7}%
 \contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{334}{section.8}%
-\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{337}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{336}{subsection.8.1}%
 \contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{348}{subsection.8.2}%
-\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{400}{subsection.8.3}%
-\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{401}{section.9}%
-\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{412}{subsection.9.1}%
-\contentsline {section}{\tocsection {}{10}{The other five C-families}}{417}{section.10}%
-\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{422}{subsection.10.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{431}{section*.62}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{465}{section*.63}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{473}{section*.64}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{477}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{484}{section*.65}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{497}{section.11}%
-\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{508}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{511}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{513}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{513}{section*.66}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{401}{subsection.8.3}%
+\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{402}{section.9}%
+\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{413}{subsection.9.1}%
+\contentsline {section}{\tocsection {}{10}{The other five C-families}}{418}{section.10}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{423}{subsection.10.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{432}{section*.62}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{466}{section*.63}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{474}{section*.64}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{478}{subsection.10.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{485}{section*.65}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{498}{section.11}%
+\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{509}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{512}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{514}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{514}{section*.66}%

@@ -515,7 +515,35 @@ where $I_{ji}=\sum_kr_k^{(j)}x^{k+1}/(k+1)^i$ and $E_1=2I_{01}$. The imaginary p
 
 (c) Insert (a) and (b) into $y\,b_\infty(\mathfrak u_m)=(c-1)r_zb_\infty(W_z)+c\,(X_\infty(z)-r_zb_\infty(W_z))$ and divide by $b_\infty(\mathfrak u_m)$, in interval arithmetic.
 \end{proof}
-The point $-\frac1{12}$ lies outside the disc of convergence and is not covered. It is not needed: (b) uses one rational series, and the five quadratic series all have $|z|\le\frac1{45}$.
+The point $-\frac1{12}$ lies outside the disc of convergence and is not covered by this proof. It is not needed for (b) and (c): (b) uses one rational series, and the five quadratic series all have $|z|\le\frac1{45}$. It is certified separately, by analytic continuation along the negative real axis, in Proposition~\ref{prop:xinfcertm12}.
+
+\begin{proposition}[certified Green value at $-\frac1{12}$]\label{prop:xinfcertm12}
+Let $z=-\frac1{12}$, so that $W_z=2^2$, $B=8$, $P(z)=\frac{16}3$ and $\tau_z=\frac{1+i}2$, and define $V$ and $X_\infty(z)$ as in Observation~\ref{obs:arch}, with $p_0$ of Lemma~\ref{lem:p0conifold}. Then
+\[
+\bigl|X_\infty(-\tfrac1{12})-\log 4\bigr|<10^{-168}.
+\]
+This is a proved bound, not an estimate; like Proposition~\ref{prop:xinfcert}(a), it does not prove the equality $X_\infty(-\frac1{12})=\log W_z$. The width of the enclosure comes from that of $p_0$.
+\end{proposition}
+\begin{proof}
+\emph{Real solutions and the formula for $V$.} On $x<0$ put $l=\log|x|$ and
+\[
+Y_0=F_0,\qquad Y_1=F_0l+F_1,\qquad Y_2=F_0l^2+2F_1l+2F_2,
+\]
+with $F_j$ as in the proof of Proposition~\ref{prop:xinfcert}. These are the real parts of the Frobenius solutions $F_0$, $F_0\log x+F_1$, $F_0\log^2x+2F_1\log x+2F_2$ (with $\log x=l+i\pi$ the second equals $Y_1+i\pi F_0$ and the third $Y_2+2\pi iY_1-\pi^2F_0$), so they are real solutions on $x<0$ of the operator $\theta^3-xP(\theta)+x^2Q(\theta)$ of $(10,3,9)$, $P(\theta)=2(2\theta+1)(10\theta^2+10\theta+3)$, $Q(\theta)=36(\theta+1)(2\theta+1)(2\theta+3)$, whose singular points are $0,\frac1{36},\frac14,\infty$. Put $J_i=2\int_0^xY_i\,dx$ and $\hat L=Y_1/Y_0$. Along $\tau=\frac12+iy$ the $q$-series $E_1,E_2,E_3$ are real, and taking real parts in $E_1=J_0$, $E_2=J_0L-J_1$, $E_3=\frac12(J_0L^2-2J_1L+J_2)$ (proof of Lemma~\ref{lem:p0conifold}, with $L=\hat L+i\pi$) gives
+\[
+E_2=J_0\hat L-J_1,\qquad E_3=\tfrac12\bigl(J_0\hat L^2-2J_1\hat L+J_2\bigr),\qquad V=E_2-\frac{E_3-p_0}{\hat L},\quad \hat L=\log|q|;
+\]
+the imaginary parts cancel identically. For $|x|<\frac1{36}$ these are the formulas of Proposition~\ref{prop:xinfcert}, since $\int_0^xs^k\log^n|s|\,ds=x^{k+1}\sum_m\binom nm l^{n-m}(-1)^m m!/(k+1)^{m+1}$.
+
+\emph{The mirror map along the segment.} Let $x_2=-\frac1{12}-\frac1{1000}$. We show below that $Y_0\ge0.74$ on $[x_2,0)$ and $\hat L(x_2)>-\pi$. Then $q(x)=-e^{\hat L(x)}$ is the analytic continuation of $x\exp(F_1/F_0)$ along $(x_2,0)$, $\tau(x)=\frac1{2\pi i}\log q(x)$ lies on the line $\operatorname{Re}\tau=\frac12$, and $x(\tau(x))=x$ there by analytic continuation of the identity near $0$. As $x\to0^-$, $\operatorname{Im}\tau(x)\to\infty$, and $\operatorname{Im}\tau(x_2)<\frac12$; so $\tau((x_2,0))$ contains the whole ray $\{\frac12+iy:y>\operatorname{Im}\tau(x_2)\}$, which contains $\frac{1+i}2$. Since $x(\frac{1+i}2)=-\frac1{12}$ (Table~\ref{tab:ramcorr} and the proof of Corollary~\ref{cor:G2apery}) and $x\circ\tau=\mathrm{id}$, $\tau(-\frac1{12})=\frac{1+i}2$. So $V(\tau_z)$ is the value of the displayed formula at $x=-\frac1{12}$, with the $Y_i$, $J_i$ continued along the segment. As a check, the enclosure below gives $|\hat L(-\frac1{12})+\pi|<10^{-208}$.
+
+\emph{Continuation.} The vector $Z=(J,y,\theta y,\theta^2y)$ satisfies $Z'=A(x)Z$:
+\[
+J'=2y,\quad y'=\frac{\theta y}x,\quad(\theta y)'=\frac{\theta^2y}x,\quad(\theta^2y)'=\frac{(6-108x)y+(32-396x)\theta y+(60-432x)\theta^2y}{(1-4x)(1-36x)}.
+\]
+Expand around $c=-\frac1{12}$, $t=x-c$. The poles of $A$ are at $t=\frac1{12}$ ($x=0$), $\frac19$ ($x=\frac1{36}$) and $\frac13$ ($x=\frac14$), all simple. After conjugating by $W=\mathrm{diag}(1,\frac16,\frac16,\frac1{36})$, every entry of $WAW^{-1}$ is coefficientwise majorized by $m_{ij}/(1-12t)$, with $m_{ij}$ read off exactly from the partial fractions; the row sums are $12,12,72,\frac{41}2$, so $\mu=72$. If $\Phi$ is the fundamental matrix with $\Phi(c)=I$, then by the Cauchy majorant argument ($(N+1)\Phi_{N+1}=\sum_kA_k\Phi_{N-k}$) the $t^N$-coefficients of $W\Phi W^{-1}$ are bounded by those of $(1-12t)^{-\mu/12}$, that is by $\binom{N+5}{N}12^N$. The coefficients $\Phi_N$ are computed by the recurrence of length five that comes from clearing the denominator $x(1-4x)(1-36x)$, for $N\le1800$, in ball arithmetic at $4500$ bits (the radii grow by about $0.4$ digits per step, so this precision is needed; the final enclosure is limited by $p_0$, not by it); at $|t|\le\frac1{16}$ the tail is below $10^{-210}$ (ratio $\frac34$). At $x_1=-\frac1{48}$, i.e.\ $t_1=\frac1{16}$, the values $Y_i,\theta Y_i,\theta^2Y_i,J_i$ come from the $x$-series ($k\le2200$, ratio $36|x_1|=\frac34$) with the tail bound $\|r_k\|\le36^{k+1-K}N_K/32$ ($K=200$) of Proposition~\ref{prop:xinfcert}, rechecked by exact Sturm sequences, times $k^2$ for $\theta^2$; the error is below $10^{-269}$. Then $Z_i(c)=\Phi(t_1)^{-1}Z_i(x_1)$. The bound $Y_0\ge0.74$ comes from enclosing $Y_0$ on $160$ subintervals of $[x_1,0]$ (by the $x$-series) and $160$ of $[x_2,x_1]$ (by the expansion at $c$, whose majorant holds for $|t|\le\frac1{16}$), and $\hat L(x_2)=-3.13470\ldots$ is enclosed in the same way. Finally $X_\infty=\frac{2cBz}{\sqrt{P(z)}}V=-3\sqrt3\,V$ with $V=-0.2667924741895430\ldots$, and $X_\infty-\log4$ is enclosed in a ball of radius below $10^{-168}$ that contains $0$. The script is \repofile{scripts/x_inf_m12/xinf_m12_certified.py} (python-flint); its output is \repofile{data/anomalous/x_inf_m12_certified.txt}.
+\end{proof}
+As a check of the continuation formulas, the same script with \texttt{XZ=-1/45} reproduces the value of Proposition~\ref{prop:xinfcert}(a) at $-\frac1{45}$ to the width of that enclosure. Independently, summing the exact $q$-series of $g$ to $520$ terms at $q=-e^{-\pi}$ in floating point gives the same $V$ to about $130$ digits (\repofile{scripts/x_inf_m12/qseries_check.gp}, output \repofile{data/anomalous/x_inf_m12_qseries_check.txt}).
 
 \begin{proposition}[what fixes the unit exponent]\label{prop:unitexp}
 Let $z$ be one of the five series.
