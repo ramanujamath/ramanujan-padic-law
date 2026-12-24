@@ -161,3 +161,9 @@ W = (7/2)H(-3,) + (-2)H(-2, -1) + (2)H(-2, 1) + (-5)H(-1, -2) + (2)H(-1, -1, -1)
 107 True True
 109 True True
 113 True True
+
+== round 19: mrep_proof.py (2026-12-24) ==
+(a) certificate identity: True
+(b) F_k M_k = -R(k,0)H(k,0), k<=12, mod w^8: True ; forcing O(w^3) with [w^3] = 3(-1)^k/k: True
+(c) M_k == y_k mod w^3, k<=12: True
+    [w^3](M_k - y_k) solves Franel with forcing 3(-1)^(k-1)/k, k<=12: True
