@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798088687.58169 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798088691.88424 0
+["pdflatex"] 1798088967.06464 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798088971.25465 0
   "/etc/texmf/web2c/texmf.cnf" 1798007165.92422 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk" 1798007215.5261 22480 6a1f7920c759c03f9924c586fea0939d ""
   "/root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk" 1798007219.95482 28952 2d813ea5b6deefbaf98a33203cae74ca ""
@@ -175,10 +175,10 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1798007170.67391 165012 f177baa1c39a3ebd62c3096a43521a0d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1798007175 6831280 5036c1737ce598b1fba7340e02e9cd3a ""
-  "anomalous_series.aux" 1798088691.4871 105271 fbded4c42b4d6e6a7e1281ca1e105393 "pdflatex"
-  "anomalous_series.out" 1798088691.4951 13390 174fcc631d4b31a9da2f6b5d9afb5fe4 "pdflatex"
+  "anomalous_series.aux" 1798088970.87511 105348 8a4ce209672e9020634376eb964e37ed "pdflatex"
+  "anomalous_series.out" 1798088970.87911 13390 174fcc631d4b31a9da2f6b5d9afb5fe4 "pdflatex"
   "anomalous_series.tex" 1798088546.87109 6591 34a441b3b0320da40860333f439d54a1 ""
-  "anomalous_series.toc" 1798088691.4951 10245 3ccd1b108f70f87eeeda17d821668076 "pdflatex"
+  "anomalous_series.toc" 1798088970.88311 10245 e112b4abb30b6a9d8aaf0577ae35fabf "pdflatex"
   "sec/anomalous_table.tex" 1798006129.25788 8453 bfc6562d094017ad9248b149ac0da70e ""
   "sec/app_numerics.tex" 1798006129.26119 11467 c1f982d2a0e2a0ee6f895b92abcc2fbe ""
   "sec/app_repro.tex" 1798006129.26119 873 e387a55b15725ce8add51e3e8d6fc642 ""
@@ -187,7 +187,7 @@
   "sec/biblio.tex" 1798088682.65791 24141 e6e48cebc17e04c56cd83eb89104a4e9 ""
   "sec/conj.tex" 1798006129.26119 12749 ab68153dd86b4c5ae440e038463ed6c9 ""
   "sec/cycles.tex" 1798088106.25108 234623 9bb0e16bc292230dab17e84a93519fdb ""
-  "sec/digits.tex" 1798088682.65583 1151162 d4c4308936b6309a43461aaa38cba305 ""
+  "sec/digits.tex" 1798088962.83351 1152709 afd3e91eadd5a9ff837fabdd98bac2d3 ""
   "sec/families.tex" 1798088106.25908 396303 76038a85aa9896e664b1f233faba59b8 ""
   "sec/form.tex" 1798006129.26588 29739 99cf96be1533a9aed99be7bcc19b14f2 ""
   "sec/inert.tex" 1798017412.24294 76817 d995508263a00d05ab131e3169672d2f ""

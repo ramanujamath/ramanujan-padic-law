@@ -497,3 +497,5 @@ NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/156
 
 ### 2026-12-24 05:15 UTC (conj:P3 archimedean thread, round 2: Hensel at 2 for the five h=4 series) — TAKING
 - sec/cycles.tex: lem:P3bigloc and the paragraph right after it ("The factor 1-chi/q ... does not reach down into the computed range."), to add a part (d) at 2 with proof; plus the paragraph after thm:P3archEisall (my round-1 text) to fix the prop:xinfcert citation for -1/12 flagged by the intro thread. Scripts scripts/p3_threeD/hensel2_solutions.py (new). NOT touching prop:P3gammalocal, obs:P3bigE, cor:P3threeD, abstract, intro, thm:L8archlog2.
+- 2026-12-24 05:25 UTC ((E) for (17,6,72) thread, round 16, on AJ's word "Start round 16"): TAKING NEW material (one remark) after the paragraph that ends with theta.py in sec/digits.tex.
+- 2026-12-24 05:35 UTC ((E) for (17,6,72) thread, round 16) DONE: rem:thetaroute (why the round 8 method doesn't yet reach Theta_p: cube Strehl fails termwise; half-shifted MacMahon form and Strehl only mod u^2). No new proof. Script f72_DL_reduction/theta_route.py. Released.
