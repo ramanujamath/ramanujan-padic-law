@@ -1,0 +1,5 @@
+p=11 (a) True (b) q-series identity through q^1116: True (c) U phi == phi: True; 1/64: Omega(Psi)/s - Omega(Phi)/s == -(Theta V(U phi))/s: True, (Theta V(U phi))/s = 0, T0 = 9; -1/128: Omega(Psi)/s - Omega(Phi)/s == -(Theta V(U phi))/s: True, (Theta V(U phi))/s = 1, T0 = 7; -1/768: Omega(Psi)/s - Omega(Phi)/s == -(Theta V(U phi))/s: True, (Theta V(U phi))/s = 2, T0 = 2
+p=13 (a) True (b) q-series identity through q^1404: True (c) U phi == phi: True; 1/1600: Omega(Psi)/s - Omega(Phi)/s == -(Theta V(U phi))/s: True, (Theta V(U phi))/s = 8, T0 = 8; -1/128: Omega(Psi)/s - Omega(Phi)/s == -(Theta V(U phi))/s: True, (Theta V(U phi))/s = 3, T0 = 11
+p=17 (a) True (b) q-series identity through q^630: True (c) U phi == phi: True
+p=19 (a) True (b) q-series identity through q^708: True (c) U phi == phi: True
+p=23 (a) True (b) q-series identity through q^888: True (c) U phi == phi: True
