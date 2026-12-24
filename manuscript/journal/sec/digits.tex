@@ -3829,7 +3829,11 @@ We use $H_{p-1}\equiv-\frac13p^2B\pmod{p^3}$, $H^{(2)}_{p-1}\equiv\frac23pB$ and
 with $X=\sum_{k\le p-2}(-1)^kH^{(2)}_kf_k/(k+1)\equiv\frac12B$ (Proposition~\ref{prop:ivproved}). With (1) and (2), $p^2S_p\equiv p(8^{p-1}-1)+(\frac58-\frac76-\frac12-\frac23)p^4B$, which is (3).
 \end{proof}
 
-So the point $t=1$ is settled: (b) and (c) are equivalent, and of the three conditions that fix $\Psi_p(pt)$ modulo $p^4$ one more is needed, for instance (b) itself, the logarithmic congruence modulo $p^3$ attributed to Mao above (which, if correct, gives (c) by Theorem~\ref{thm:Sproved}). The points $t=2,3$ (or $t=-1$) of Lemma~\ref{lem:Psirefl} involve $f$ and $\sigma$ up to the index $3p$ (or $2p$), that is, Lucas congruences for both solutions modulo $p^4$, which we have not proved. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/psi_reflect.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/s_proof.py}, which checks every step at all primes $11\le p<300$.)
+So the point $t=1$ is settled: (b) and (c) are equivalent, and of the three conditions that fix $\Psi_p(pt)$ modulo $p^4$ one more is needed, for instance (b) itself, the logarithmic congruence modulo $p^3$ attributed to Mao above (which, if correct, gives (c) by Theorem~\ref{thm:Sproved}). The other integer points do not give it. At $t=-1$ nothing new arises: past the index $p$ the second solution continues as $p^2\sigma_{p+r}=p^2\sigma_p\varrho^{\rm6A}_r(p)+p^2\sigma_{p-1}Z_r(p)$, where $Z$ is the deformed solution with $Z_0=0$, $Z_{-1}=1$, so the evaluation at $w=+p$ is the definition of $\Psi_p(-p)$ again. At $t=2$, Lemma~\ref{lem:Psirefl} and the same continuation of $f$ and $\sigma$ give exactly
+\[
+\Psi_p(2p)=8^{1-p}p\Bigl(Z_p(p)\sum_{r<p}\frac{(-1)^r\varrho^{\rm6A}_r(p)}{p+1+r}-\varrho^{\rm6A}_p(p)\sum_{r<p}\frac{(-1)^rZ_r(p)}{p+1+r}\Bigr),
+\]
+in which $\varrho^{\rm6A}_p(p)$ has a pole of order $2$ in $p$ and $Z_r(p)=O(p^2)$. Modulo $p^4$ this needs $\Lambda_p(p)$ modulo $p^3$, that is $\lambda_1$ modulo $p^2$ beyond the values found here, $\alpha_p(p)$ modulo $p^4$, that is $\alpha_1,\alpha_2$ modulo $p^3,p^2$, and the coefficients of $w^2,w^3,w^4$ of $Z_r(w)$ to matching precision; these are of the same depth as (b). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/psi_reflect.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/s_proof.py}, which checks every step at all primes $11\le p<300$.)
 
 
 

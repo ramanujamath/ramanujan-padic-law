@@ -3,6 +3,8 @@
      where Psi_p(x) = sum_{r<p} x/(x-r) 8^{-r} rho6A_r(-x) evaluated at the integer x.
  (2) mod p^3, 11<=p<hi: f_{p-1} == 8^{p-1}, sigma_{p-1} == 0 (mod p), p^2 sigma_p == 1.
  (3) mod p^3, 11<=p<hi: S = sum_{i=1}^{p-1} (-1)^i f_{i-1}/i == q_p(8) - (41/24) p^2 B_{p-3}   (not proved).
+ (5) exact, p=11,13: Psi_p(2p) = 8^{1-p} p [Z_p(p) A - rho_p(p) A'], A = sum_{r<p}(-1)^r rho_r(p)/(p+1+r), A' the same with Z,
+     where Z is the deformed solution with Z_0=0, Z_{-1}=1; and Psi_p(-p) is unchanged by the continuation p^2 sigma_{p+r} = p^2 sigma_p rho_r(p) + p^2 sigma_{p-1} Z_r(p).
  (4) mod p^3, 11<=p<hi: a_0 + p(a_2 - a_1) == -8^{1-p} S - (9/8) p^2 B + (9/2) p^2 q_p(2)^3, given (d)
      (the identity of prop:PsiN1(3), checked with the one-block sums of thm:f72DLred).
 Usage: python3 psi_reflect.py hi"""
@@ -31,6 +33,20 @@ for p in (11, 13):
         Psi = sum(Fr(x, x - r) * y[r] / 8**r for r in range(p))
         ok1 &= Psi == Fr(x**3, 8**(x - 1)) * sum(Fr((-1)**i, i) * (f[x] * s[i - 1] - s[x] * f[i - 1]) for i in range(x - p + 1, x + 1))
 print('(1) exact reflection formula at x=p,2p,3p, p=11,13:', ok1)
+def zdef(w, n):
+    z = [Fr(0)]
+    for k in range(1, n + 1):
+        z.append(((7 * (k + w) * (k + w - 1) + 2) * z[k - 1] + 8 * (k + w - 1)**2 * (z[k - 2] if k >= 2 else 1)) / (k + w)**2)
+    return z
+ok5 = True
+for p in (11, 13):
+    x = 2 * p; y = ydef(Fr(-x), p - 1); Psi = sum(Fr(x, x - r) * y[r] / 8**r for r in range(p))
+    yp = ydef(Fr(p), p); zp = zdef(Fr(p), p)
+    A = sum(Fr((-1)**r, p + 1 + r) * yp[r] for r in range(p)); A2 = sum(Fr((-1)**r, p + 1 + r) * zp[r] for r in range(p))
+    ok5 &= Psi == Fr(p, 8**(p - 1)) * (zp[p] * A - yp[p] * A2)
+    f, s_ = franel(2 * p)
+    ok5 &= all(p * p * s_[p + r] == p * p * s_[p] * yp[r] + p * p * s_[p - 1] * zp[r] for r in range(p))
+print('(5) exact formula for Psi_p(2p) and the continuation of sigma past p, p=11,13:', ok5)
 ok2 = ok3 = ok4 = True; n = 0
 for p in primes(11, hi):
     n += 1; Q = p**3; I = lambda z: pow(z % Q, -1, Q)

@@ -177,3 +177,10 @@ W = (7/2)H(-3,) + (-2)H(-2, -1) + (2)H(-2, 1) + (-5)H(-1, -2) + (2)H(-1, -1, -1)
 == round 21: s_proof.py 300 (2026-12-24) ==
 (1) exact identities, N<=12: True
 at 58 primes 11<=p<300: (2) Apery sum mod p^5: True; (3) p^2 sigma_p mod p^4 and sigma_{p-1} mod p^2: True; (4) f_{p-1} mod p^4: True; (5) X == B/2: True; (6) S_p mod p^3: True
+
+== round 22: psi_reflect.py 300 (2026-12-24) ==
+(1) exact reflection formula at x=p,2p,3p, p=11,13: True
+(5) exact formula for Psi_p(2p) and the continuation of sigma past p, p=11,13: True
+(2) f_{p-1}==8^{p-1} mod p^3, sigma_{p-1}==0 mod p, p^2 sigma_p==1 mod p^3, at 58 primes 11<=p<300: True
+(3) S == q_p(8) - (41/24) p^2 B mod p^3: True
+(4) a_0 + p(a_2-a_1) == -8^{1-p} S - (9/8)p^2 B + (9/2)p^2 q_p(2)^3 mod p^3: True
