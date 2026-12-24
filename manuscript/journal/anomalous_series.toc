@@ -45,54 +45,54 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{127}{section*.34}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{127}{section*.35}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The digit expansion of the twisted transform}}{139}{section*.36}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law at supersingular primes: Dwork's lift}}{197}{section*.39}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{204}{section*.42}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{206}{section*.43}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$ at the five series, and its archimedean twin}}{208}{section*.44}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{Conjecture\nonbreakingspace \ref {conj:B} for the five rational L8 series}}{210}{section*.45}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The congruence for $\hat Y$ as an identity in $\mathbb {F}_p$}}{212}{section*.46}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The first-order test: $T_1$ as a character sum}}{214}{section*.47}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The second-order value: splitting off the truncation}}{215}{section*.48}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The term of order zero}}{216}{section*.49}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{217}{section*.50}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law for Leg54 at $\frac 1{8748}$ at ordinary primes}}{227}{section*.52}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(N1) and (N2) for Leg32 and Leg54: the companion in Pfaff form}}{231}{section*.53}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The identity (H$_z$) on the good side, and the deformed WZ pair at $\frac 1{576}$}}{239}{section*.54}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The deformation parameter $w=-\frac p2$, and (H$_z$) at $\frac 1{576}$ as one congruence}}{242}{section*.55}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The companion and $d_2$ for $(10,3,9)$, 6A, L5 and L9}}{252}{section*.56}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{266}{section*.57}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{271}{section*.58}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{275}{section*.59}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{290}{section*.60}%
-\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{292}{section.5}%
-\contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{293}{subsection.5.1}%
-\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{294}{subsection.5.2}%
-\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{295}{subsection.5.3}%
-\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{299}{section.6}%
-\contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{301}{subsection.6.1}%
-\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{302}{section.7}%
-\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{302}{subsection.7.1}%
-\contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{304}{subsection.7.2}%
-\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{307}{subsection.7.3}%
-\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{312}{subsection.7.4}%
-\contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{313}{subsection.7.5}%
-\contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{319}{subsection.7.6}%
-\contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{321}{subsection.7.7}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{353}{section.8}%
-\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{356}{subsection.8.1}%
-\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{367}{subsection.8.2}%
-\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{420}{subsection.8.3}%
-\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{421}{section.9}%
-\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{433}{subsection.9.1}%
-\contentsline {section}{\tocsection {}{10}{The other five C-families}}{437}{section.10}%
-\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{443}{subsection.10.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{451}{section*.66}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{485}{section*.67}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{493}{section*.68}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{498}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{505}{section*.69}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{517}{section.11}%
-\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{529}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{532}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{533}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{533}{section*.70}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law at supersingular primes: Dwork's lift}}{198}{section*.40}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{205}{section*.43}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{207}{section*.44}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$ at the five series, and its archimedean twin}}{209}{section*.45}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{Conjecture\nonbreakingspace \ref {conj:B} for the five rational L8 series}}{211}{section*.46}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The congruence for $\hat Y$ as an identity in $\mathbb {F}_p$}}{213}{section*.47}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The first-order test: $T_1$ as a character sum}}{215}{section*.48}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The second-order value: splitting off the truncation}}{216}{section*.49}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The term of order zero}}{217}{section*.50}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{218}{section*.51}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law for Leg54 at $\frac 1{8748}$ at ordinary primes}}{228}{section*.53}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(N1) and (N2) for Leg32 and Leg54: the companion in Pfaff form}}{232}{section*.54}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The identity (H$_z$) on the good side, and the deformed WZ pair at $\frac 1{576}$}}{240}{section*.55}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The deformation parameter $w=-\frac p2$, and (H$_z$) at $\frac 1{576}$ as one congruence}}{243}{section*.56}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The companion and $d_2$ for $(10,3,9)$, 6A, L5 and L9}}{253}{section*.57}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Coleman chain for Leg32 and Leg54}}{267}{section*.58}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre-type series at inert primes}}{272}{section*.59}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of the Legendre-type series}}{276}{section*.60}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(L1$_v$) for L9 and $(17,6,72)$}}{291}{section*.61}%
+\contentsline {section}{\tocsection {}{5}{The anomaly as an Eichler integral}}{293}{section.5}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{The truncated companion and the depleted Eichler integral}}{294}{subsection.5.1}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{The Wronskian theorem}}{295}{subsection.5.2}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Two-term congruences}}{296}{subsection.5.3}%
+\contentsline {section}{\tocsection {}{6}{The archimedean identity}}{300}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The cusp-form obstruction}}{302}{subsection.6.1}%
+\contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{303}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{303}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{305}{subsection.7.2}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{308}{subsection.7.3}%
+\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{313}{subsection.7.4}%
+\contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{314}{subsection.7.5}%
+\contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{320}{subsection.7.6}%
+\contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{322}{subsection.7.7}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{354}{section.8}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{357}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{368}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{421}{subsection.8.3}%
+\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{422}{section.9}%
+\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{434}{subsection.9.1}%
+\contentsline {section}{\tocsection {}{10}{The other five C-families}}{438}{section.10}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{444}{subsection.10.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{452}{section*.67}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{486}{section*.68}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{494}{section*.69}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{499}{subsection.10.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{506}{section*.70}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{518}{section.11}%
+\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{530}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{533}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{534}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{534}{section*.71}%

@@ -215,3 +215,10 @@ elawj:     (p, last j reached by the chain): [(11, 6), (13, 6), (17, 7), (19, 7)
 elawj: (4) p=17: sigma-law for all j<p: True; A-law for j<=(p-1)/2: True
 elawj: (4) p=19: sigma-law for all j<p: True; A-law for j<=(p-1)/2: True
 elawj: identity D_j = L_j (and the constant parts) for 1<=j<=400: True []
+laws_closed.py: (1) kappa_j closed form, j<=150: True
+laws_closed.py: (2) identity, j<=2000: True
+laws_closed.py: (3) d_j closed form, j<=40: True
+laws_closed.py: (4) p=11, all j<p: A-law True, sigma-law True, S-law True
+laws_closed.py: (4) p=13, all j<p: A-law True, sigma-law True, S-law True
+laws_closed.py: (4) p=17, all j<p: A-law True, sigma-law True, S-law True
+laws_closed.py: (5) block relation, eps-part with closed forms, identically zero: True
