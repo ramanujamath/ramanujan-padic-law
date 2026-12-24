@@ -120,3 +120,5 @@ lem:Tj exact, j<=14: True
 ## i_iii.py (prop:iproved, prop:alphaharm)
 (0) Lemma interp6A4(1), finite sums, n<=10, mod v^4: True
 (1)-(3) at all primes 11<=p<400: True
+## theta.py (cor:iiiproved)
+Theta_p closed forms at all primes 11<=p<200: True
