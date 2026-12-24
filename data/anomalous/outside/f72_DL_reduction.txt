@@ -210,3 +210,8 @@ elaw1.py: (2) at 58 primes 11<=p<300: p^3E_p: True; p^2 sigma_p: True; A_{p-1}: 
 elaw2.py: (1) exact identity, p=5,7,11, p<=x<=3p: True
 elaw2.py: (2)-(4) at 26 primes 11<=p<120: binom True, p2sigma2p True, pA_p True, p3S_p True, Psi(p) True, Psi(2p) True, p3E2p True, A2p True
 a2p.py: at 21 primes 11<=p<100: L2p True, identity True, alpha2 True, beta2 True, A2p True, sigma3p True, g3p True, Psi3p True, E3p True
+elawj: (1) sigma-law: True; (2) A-law: True; (3) chain = v^3 law: True; at 11 primes 11<=p<50 (j checked up to min((p+1)/2,7))
+elawj:     (p, last j reached by the chain): [(11, 6), (13, 6), (17, 7), (19, 7), (23, 7), (29, 7), (31, 7), (37, 7), (41, 7), (43, 7), (47, 7)]
+elawj: (4) p=17: sigma-law for all j<p: True; A-law for j<=(p-1)/2: True
+elawj: (4) p=19: sigma-law for all j<p: True; A-law for j<=(p-1)/2: True
+elawj: identity D_j = L_j (and the constant parts) for 1<=j<=400: True []
