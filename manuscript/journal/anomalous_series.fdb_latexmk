@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798093082.69171 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798093087.79985 0
+["pdflatex"] 1798093590.23711 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798093594.67525 0
   "/etc/texmf/web2c/texmf.cnf" 1798007165.92422 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk" 1798007215.5261 22480 6a1f7920c759c03f9924c586fea0939d ""
   "/root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk" 1798007219.95482 28952 2d813ea5b6deefbaf98a33203cae74ca ""
@@ -175,10 +175,10 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1798007170.67391 165012 f177baa1c39a3ebd62c3096a43521a0d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1798007175 6831280 5036c1737ce598b1fba7340e02e9cd3a ""
-  "anomalous_series.aux" 1798093087.40726 107791 165bed453ff61a105e5b65b76416606f "pdflatex"
-  "anomalous_series.out" 1798093087.41126 13390 a34dcdea1fba473fe98836560430c3da "pdflatex"
+  "anomalous_series.aux" 1798093594.29128 107866 ace8481fc57c4507fae9a1286a995736 "pdflatex"
+  "anomalous_series.out" 1798093594.29527 13390 a34dcdea1fba473fe98836560430c3da "pdflatex"
   "anomalous_series.tex" 1798088546.87109 6591 34a441b3b0320da40860333f439d54a1 ""
-  "anomalous_series.toc" 1798093087.41126 10381 08b9f941c8749e81aa12578b602c7083 "pdflatex"
+  "anomalous_series.toc" 1798093594.29527 10381 608bcb43a90f9f92ea0780535e97b239 "pdflatex"
   "sec/anomalous_table.tex" 1798006129.25788 8453 bfc6562d094017ad9248b149ac0da70e ""
   "sec/app_numerics.tex" 1798006129.26119 11467 c1f982d2a0e2a0ee6f895b92abcc2fbe ""
   "sec/app_repro.tex" 1798006129.26119 873 e387a55b15725ce8add51e3e8d6fc642 ""
@@ -187,7 +187,7 @@
   "sec/biblio.tex" 1798089938.31914 23972 60634486e59a17e1d1341157f7b82efe ""
   "sec/conj.tex" 1798006129.26119 12749 ab68153dd86b4c5ae440e038463ed6c9 ""
   "sec/cycles.tex" 1798093045.00326 250070 914eba6728ce409f2f8db6e115716fe5 ""
-  "sec/digits.tex" 1798093076.3434 1197566 79b5fab978377ab21c568d0d181ec11f ""
+  "sec/digits.tex" 1798093585.55615 1200378 504acaaf2694918ead894254882af24f ""
   "sec/families.tex" 1798089938.32714 396433 315978fa3153e53d7471114e45a2e0f7 ""
   "sec/form.tex" 1798006129.26588 29739 99cf96be1533a9aed99be7bcc19b14f2 ""
   "sec/inert.tex" 1798017412.24294 76817 d995508263a00d05ab131e3169672d2f ""

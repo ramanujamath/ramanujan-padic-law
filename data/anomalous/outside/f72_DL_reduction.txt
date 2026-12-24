@@ -188,3 +188,7 @@ at 58 primes 11<=p<300: (2) Apery sum mod p^5: True; (3) p^2 sigma_p mod p^4 and
 == round 23: e_reflect.py 300 (2026-12-24) ==
 (1) at 58 primes 11<=p<300, failures of a_1 == (5/4)H2, the structural (e), and its form given (d): [0, 0, 0]
 (2) failures of the reflection formula for the six coefficients: 0
+
+== round 24: e_first.py 300 (2026-12-24) ==
+(1) Gosper kernel identity (N<=7) and Pfaff-Saalschutz value of T_j (j<=7): True
+at 58 primes 11<=p<300, failures of (2), (3), (4): [0, 0, 0]

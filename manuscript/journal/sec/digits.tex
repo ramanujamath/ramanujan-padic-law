@@ -3867,6 +3867,26 @@ $\mathfrak a_1\equiv\frac{45}8\chi_{-3}(p)L(3-p,\chi_{-3})$ (Theorem~\ref{thm:f7
 
 So the $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$ term of (e) is $3q_p(2)\mathfrak a_1$ up to the factor $8$: with $L=\frac1p\log_p8^{p-1}$, (b)--(e) say that the cubic part of $\Phi$ is that of $e^{-LX}\bigl(1+\mathfrak a_1XZ+CXZ^2\bigr)$, with one free constant $C$, up to the multiples of $B_{p-3}$ in (d) and (e). In Lemma~\ref{lem:Phirefl} with the shifted MacMahon sum of Proposition~\ref{prop:Mrep} in place of $\varrho^{\rm6A}_k(-Y)$, the sum over $k$ for fixed $j$ is a truncated ${}_3F_2(j+1-Y,j+1-Y,Y-j;\,j+2+X,1;\,1)$, whose excess is $1+X+Y$: it is balanced exactly on the line $N=0$, where (d) holds, and (e) needs its first derivative in the excess. We have not carried this out. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_reflect.py} checks Lemma~\ref{lem:Phirefl} for all six coefficients (the displayed forms of $\mathfrak b_{aa}$, $\mathfrak b_{KK}$ are two of them) and Proposition~\ref{prop:estruct} at all primes $11\le p<300$.)
 
+\begin{proposition}[(e) as one weighted sum]\label{prop:eQ}
+Let $p\ge11$, $q=q_p(8)$, $\varrho^{\rm6A}_k(w)=f_k+y'_kw+O(w^2)$, and
+\[
+Q_p=\sum_{k=0}^{p-2}(-1)^k\Bigl(H_{k+1}\Bigl(\frac{y'_k}{k+1}-\frac{f_k}{(k+1)^2}-\frac{qf_k}{k+1}\Bigr)-\frac{H^{(2)}_{k+1}f_k}{k+1}\Bigr),
+\]
+the coefficient of $u$ in $\sum_k(-1)^kH_{k+1}(u)\,\alpha_p(-u)\varrho^{\rm6A}_k(u)/(k+1+u)$, with $H_{k+1}(u)=\sum_{i\le k+1}\frac1{i+u}$. Then $Q_p\equiv(\mathfrak b_{KK}-\mathfrak b_{aa})-(\mathfrak b_{KK}-\mathfrak b_{aK}+\mathfrak b_{aa})\pmod p$, so (e) is equivalent to
+\[
+Q_p\equiv3q_p(2)\,\mathfrak a_1+9q_p(2)^3+\frac{21}{16}B_{p-3}\pmod p .
+\]
+\end{proposition}
+\begin{proof}
+Write the sum of Lemma~\ref{lem:Phirefl} as $G(u,Z)$ with $u=X-Z$, $Z=X+Y$: $G(u,Z)=\sum_k(-1)^k\frac{(1+u)_k}{(1+u+Z)_{k+1}}\bigl(\alpha_p(-u)\varrho^{\rm6A}_k(u)+\beta_p(-u)S_k(u)\bigr)$. Then $\Phi-1=X\,G(X-Z,Z)$, and the coefficient $c_1$ of $X^2Z$ in $\Phi$ is $-2[u^2]G(u,0)+[u]\partial_ZG(u,0)=-2c_0-Q_p$, since $\partial_Z(1+u+Z)_{k+1}^{-1}=-H_{k+1}(u)/(1+u)_{k+1}$ at $Z=0$, $\beta_p=O(u^2)$, and $G(u,0)$ is the sum on the line $N=0$. With $\mathfrak b_{KK}-\mathfrak b_{aa}=-c_0-c_1$ this is the identity, and Proposition~\ref{prop:estruct} with (d) gives the rest.
+\end{proof}
+
+Along the line $N=0$ the weight $1/(k+1+u)$ is reached by a kernel: for all $a$ and $N>k$, exactly,
+\[
+\sum_{m=k}^{N-1}(2m+1+a)\frac{(1+a)_{m+k}}{(m-k)!}=\Bigl(N+\frac a2\Bigr)\frac{(1+a)_{N+k}}{(k+1+\frac a2)(N-1-k)!},
+\]
+which for $a=2u$, divided by $(1+u)_k^2$, is the Gosper sum behind Proposition~\ref{prop:defkernel}. Dividing instead by $(1+b)_k(1+c)_k$ gives, modulo $p$, the weights $(-1)^k\frac{a^2}2\frac{k!\,(1+a)_k}{(1+b)_k(1+c)_k(k+1+a/2)}$, whose logarithmic derivative has the term $(a-b-c)H_k$; with $(a,b,c)=(2X,X,X+Z)$ they agree with the weights of Lemma~\ref{lem:Phirefl} to first order in $Z$, up to a factor $1+O(X^2,Z^2)$. The shifted Strehl identity, however, needs a shifted MacMahon sum adapted to these weights, and in the shifts we tried (Lemma~\ref{lem:shstrehl} with $j+w$ and $k+w$ moved independently) none agrees with $\varrho^{\rm6A}_k(X-Z)$ to first order in $Z$, already for $k\le5$. The same obstruction appears inside $Q_p$: by Pfaff--Saalsch\"utz, $\sum_{i\le j}(-1)^i\binom ji\binom{j+i}i\frac1{i+j+1+x}=(-1)^j\frac{(1+x)_j}{(j+1+x)_{j+1}}$, so with Strehl's form of $f_k$ the sums $\sum_k(-1)^kf_k/(k+1+x)$ are explicit (for instance $\sum_{k\le p-2}(-1)^kf_k/(k+1)^3\equiv-\frac3{16}B_{p-3}-\frac92q_p(2)^3$, which holds at every prime $11\le p<300$; we have not written out its proof), but the weight $H_{k+1}$ replaces the ${}_3F_2$ by one of excess $1+\varepsilon$, the derivative in $\varepsilon$ that Proposition~\ref{prop:estruct} describes. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_first.py}.)
+
 
 
 
