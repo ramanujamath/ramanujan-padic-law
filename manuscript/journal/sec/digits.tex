@@ -5255,9 +5255,40 @@ both checked for $11\le p<120$. (N1) is a truncation at the singular point $27w=
 \[
 T(n)=\sum_{1\le j\le k\le n}(-1)^{k-j}\frac{\binom nk\binom{n+k}k}{j^2\binom nj\binom{n+j}j}=\sum_{i=1}^n\frac{2(-1)^{i-1}-1}{i^2}
 \]
-(exact for $n\le11$, not proved), so $A\equiv C\equiv-18\chi L$ by the values of $H^{(2)}_{\lfloor p/3\rfloor}$ and $H^{(2)}_{\lfloor p/6\rfloor}$ in the proof of Theorem~\ref{thm:legalpha}. The middle block, where the recurrence for $K_k$ restarts at $m_1+1$, satisfies $B\equiv9\chi L$ numerically; we found no closed form for it. (This route is not needed: Theorem~\ref{thm:legNN} below proves (N1) through the Pfaff form of the companion, Lemma~\ref{lem:legpfaffs}.)
+(Lemma~\ref{lem:Tnident}), so $A\equiv C\equiv-18\chi L$ by the values of $H^{(2)}_{\lfloor p/3\rfloor}$ and $H^{(2)}_{\lfloor p/6\rfloor}$ in the proof of Theorem~\ref{thm:legalpha}. The middle block, where the recurrence for $K_k$ restarts at $m_1+1$, satisfies $B\equiv9\chi L$ numerically; we found no closed form for it. (This route is not needed: Theorem~\ref{thm:legNN} below proves (N1) through the Pfaff form of the companion, Lemma~\ref{lem:legpfaffs}.)
 (3) \emph{What the recurrence gives.} The Casoratian $v_ns_{n-1}-v_{n-1}s_n=-c^{n-1}\binom{2n}n\binom{2n-2}{n-1}/(2n^2)$, with $v_{p-1}$ modulo $p^2$ (Lemma~\ref{lem:legup1}), gives $p^2s_p\equiv\chi\pmod{p^2}$ again, but it leaves one scalar free: (N1) does not follow from the recurrence. Given (N1), the Casoratian at $n=p$ makes (N2) equivalent to the value of $v_{p-1}$ modulo $p^3$, one digit beyond Lemma~\ref{lem:legup1}, which the three-group computation of the proof of Theorem~\ref{thm:legalpha} should give. So the $T_1$ law for Leg54 at $\frac1{8748}$ at ordinary primes rests on (N1) and (N2), two congruences for the companion alone that do not involve $z$. Theorem~\ref{thm:legNN} below proves both, for Leg32 and Leg54 at every prime $p\ge5$, and Theorem~\ref{thm:legT1five} gives the $T_1$ law at split primes for all five Legendre-type series with rational $W$; the supersingular primes and the law for $Y$ are not touched.
 \end{remark}
+
+\begin{lemma}[the double sum $T(n)$]\label{lem:Tnident}
+For every $n\ge1$, with $a_k=a_k(n)=\binom nk\binom{n+k}k$,
+\[
+T(n)=\sum_{1\le j\le k\le n}(-1)^{k-j}\frac{a_k}{j^2a_j}=\sum_{i=1}^n\frac{2(-1)^{i-1}-1}{i^2}=H^{(2)}_n-H^{(2)}_{\lfloor n/2\rfloor}.
+\]
+\end{lemma}
+\begin{proof}
+Put $a_k(n)=0$ for $k>n$, $A_n=\sum_{m=1}^n(-1)^{m-1}/m^2$, and, for $0\le k\le n$, let
+\[
+c_{n,k}=2A_n+(-1)^n\sum_{m=1}^k\frac{(-1)^{m-1}}{m^2a_m(n)},\qquad V(n)=\sum_{k=0}^n(-1)^ka_k(n)\,c_{n,k}
+\]
+(the $c_{n,k}$ are the numbers of Ap\'ery's proof for $\zeta(2)$ \cite{vdP79}); $V(0)=c_{0,0}=0$. Fix $n\ge1$.
+
+\emph{Step 1.} Let $G(0)=0$ and $G(k)=2(-1)^{k-1}\binom{n-1}{k-1}\binom{n+k-1}{k-1}$ for $k\ge1$, so $G(n+1)=0$. Then $(-1)^k\bigl(a_k(n)+a_k(n-1)\bigr)=G(k+1)-G(k)$ for $0\le k\le n$. Indeed, with $Q=\frac{(n+k-1)!}{k!^2(n-k)!}$ one has $a_k(n)=(n+k)Q$, $a_k(n-1)=(n-k)Q$, $\binom{n-1}k\binom{n+k}k=\frac{(n+k)(n-k)}nQ$ and $\binom{n-1}{k-1}\binom{n+k-1}{k-1}=\frac{k^2}nQ$, and both sides are $(-1)^k\,2nQ$. Summing over $k$ gives $\sum_{k=0}^n(-1)^ka_k(n)=-\sum_{k=0}^{n-1}(-1)^ka_k(n-1)$, so $\sum_{k=0}^n(-1)^ka_k(n)=(-1)^n$.
+
+\emph{Step 2.} For $0\le k\le n-1$,
+\[
+c_{n,k}-c_{n-1,k}=e(n,k):=\frac{2(-1)^{n+k-1}\,k!^2\,(n-k-1)!}{n\,(n+k)!}.
+\]
+For $k=0$ both sides are $2(A_n-A_{n-1})=2(-1)^{n-1}/n^2$. For $1\le k\le n-1$ put $R=\frac{k!^2(n-k-1)!}{(n+k)!}$; then $1/a_k(n)=(n-k)R$ and $1/a_k(n-1)=(n+k)R$, so the left side increases from $k-1$ to $k$ by $\frac{(-1)^{n+k-1}}{k^2}\bigl(\frac1{a_k(n)}+\frac1{a_k(n-1)}\bigr)=\frac{2n(-1)^{n+k-1}R}{k^2}$, and the right side by $\frac{2(-1)^{n+k-1}R}n\bigl(1+\frac{(n-k)(n+k)}{k^2}\bigr)$, which is the same.
+
+\emph{Step 3.} $V(n)+V(n-1)=(-1)^n/n^2$. Write $V(n-1)=\sum_{k<n}(-1)^ka_k(n-1)c_{n,k}-\sum_{k<n}(-1)^ka_k(n-1)e(n,k)$ by Step~2. Since $a_n(n-1)=0$, Step~1 and summation by parts, with $G(0)=G(n+1)=0$ and $c_{n,k}-c_{n,k-1}=(-1)^{n+k-1}/(k^2a_k(n))$, give
+\[
+V(n)+V(n-1)=-\sum_{k=1}^nG(k)\frac{(-1)^{n+k-1}}{k^2a_k(n)}-\sum_{k=0}^{n-1}(-1)^ka_k(n-1)e(n,k).
+\]
+Since $G(k)/a_k(n)=2(-1)^{k-1}\frac kn\cdot\frac k{n+k}$ and $a_k(n-1)\,e(n,k)=\frac{2(-1)^{n+k-1}}{n(n+k)}$, this is $\frac{2(-1)^n}n\bigl(\sum_{k=0}^{n-1}\frac1{n+k}-\sum_{k=1}^n\frac1{n+k}\bigr)=\frac{2(-1)^n}n\bigl(\frac1n-\frac1{2n}\bigr)=\frac{(-1)^n}{n^2}$.
+
+\emph{Conclusion.} By Step~3 and $V(0)=0$, $(-1)^nV(n)=H^{(2)}_n$. On the other hand $(-1)^{k-j}=(-1)^{k-1}(-1)^{j-1}$ gives $T(n)=-\sum_{k=0}^n(-1)^ka_k(n)\bigl((-1)^nc_{n,k}-2(-1)^nA_n\bigr)=-(-1)^nV(n)+2A_n$ by Step~1. So $T(n)=2A_n-H^{(2)}_n=\sum_{i\le n}\frac{2(-1)^{i-1}-1}{i^2}$, and $2A_n=2H^{(2)}_n-H^{(2)}_{\lfloor n/2\rfloor}$ since the even $i\le n$ contribute $\frac14H^{(2)}_{\lfloor n/2\rfloor}$.
+\end{proof}
+Each step of the proof and the identity itself were checked in exact rational arithmetic (Steps 1 to 3 for $n\le80$, the double sum for $n\le40$; \repofile{scripts/Tn\_identity/verify\_Tn.py}, \repofile{data/anomalous/outside/Tn\_identity.txt}). With Lemma~\ref{lem:Tnident}, the class $r=0$ congruence of Observation~\ref{obs:NNfour}(2) for L9, $\sum_{3k<p}e_{3k}\equiv\frac23\chi L\pmod p$, is proved at every prime $p\ge7$ (through Proposition~\ref{prop:NNred}(1) and the values of $H^{(2)}_{\lfloor p/3\rfloor}$, $H^{(2)}_{\lfloor p/6\rfloor}$ in the proof of Theorem~\ref{thm:legalpha}), and so are the block values $A\equiv C\equiv-18\chi L$ of Remark~\ref{rem:leg54NN}(2); the classes $r=1,2$ for L9, the middle block $B$, and hence (N1) for L9, remain unproved.
 
 \subsubsection*{(N1) and (N2) for Leg32 and Leg54: the companion in Pfaff form}
 The two scalars of Proposition~\ref{prop:leg54Gamma} can be computed from a closed form of the companion that has no double sum. It comes from Pfaff's transformation, which turns the inhomogeneous good-side equation of Remark~\ref{rem:legclassical}(1) into an equation whose right side is a single hypergeometric term.
@@ -5795,7 +5826,7 @@ Let $p\ge7$ be prime, $\chi=\chi_{-3}(p)$ and $L=L(3-p,\chi_{-3})$.
 \[
 \sum_{\substack{j<p\\ j\equiv r\ (3)}}e_j\equiv\tfrac23\,\chi L\quad(r\not\equiv-p),\qquad\sum_{\substack{j<p\\ j\equiv-p\ (3)}}e_j\equiv-\tfrac13\,\chi L\pmod p .
 \]
-For $r=0$ this follows from Proposition~\ref{prop:NNred}(1) and the identity $T(n)=\sum_{i=1}^n\frac{2(-1)^{i-1}-1}{i^2}=H^{(2)}_n-H^{(2)}_{\lfloor n/2\rfloor}$, exact for $n<25$ but not proved (it is the identity of Remark~\ref{rem:leg54NN}(2)): with $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi L$ and $H^{(2)}_{\lfloor p/6\rfloor}\equiv\frac{45}2\chi L$ (proof of Theorem~\ref{thm:legalpha}) it gives $-\frac1{27}T(m)\equiv\frac23\chi L$. The classes $r=1,2$ reduce in the same way to double sums of the shape of $T$ with $\binom{m_1+k}k/\bigl((m_1-k)^2\binom{m_1}k^2\bigr)$ in place of $\binom nk\binom{n+k}k$; these satisfy the expected congruences, but we found no exact identity for them.
+For $r=0$ this follows from Proposition~\ref{prop:NNred}(1) and the identity $T(n)=\sum_{i=1}^n\frac{2(-1)^{i-1}-1}{i^2}=H^{(2)}_n-H^{(2)}_{\lfloor n/2\rfloor}$, proved in Lemma~\ref{lem:Tnident}: with $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi L$ and $H^{(2)}_{\lfloor p/6\rfloor}\equiv\frac{45}2\chi L$ (proof of Theorem~\ref{thm:legalpha}) it gives $-\frac1{27}T(m)\equiv\frac23\chi L$. The classes $r=1,2$ reduce in the same way to double sums of the shape of $T$ with $\binom{m_1+k}k/\bigl((m_1-k)^2\binom{m_1}k^2\bigr)$ in place of $\binom nk\binom{n+k}k$; these satisfy the expected congruences, but we found no exact identity for them.
 (\repofile{scripts/d2\_four/nn\_check.py}, \repofile{scripts/d2\_four/casoratian.py}, \repofile{scripts/d2\_four/closed\_forms.py}.)
 \end{observation}
 
