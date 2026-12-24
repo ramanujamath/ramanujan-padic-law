@@ -1,0 +1,8 @@
+(1) p=5: True
+(1) p=7: True
+(2) Lucas failures: []
+(3) p=11 z=1/64: (V(phi)/(F s))(tau_z) = 10, eps/H(z) = 10
+(3) p=11 z=-1/128: (V(phi)/(F s))(tau_z) = 3, eps/H(z) = 3
+(3) p=11 z=-1/768: (V(phi)/(F s))(tau_z) = 7, eps/H(z) = 7
+(3) p=13 z=1/1600: (V(phi)/(F s))(tau_z) = 5, eps/H(z) = 5
+(3) p=13 z=-1/128: (V(phi)/(F s))(tau_z) = 11, eps/H(z) = 11
