@@ -1,0 +1,9 @@
+C = theta_N(-1) - sigma^* theta_N(-1): 234 nonzero components; constant terms: 0
+8C - 8P_6 C - 8P_2 C: 0 nonzero components up to q^40
+U_1 = [(1, 0), (5, 3), (11, 3), (17, 0), (31, 0), (37, 3), (43, 3), (47, 0)] (x + y sqrt-8); omega_6 = [1, -1, 1, -1, -1, 1, -1, 1], omega_2 = [1, -1, -1, 1, 1, -1, -1, 1]
+F = Q(sqrt6), L = (8 O_F, Nm/8): |L*/L| = 1536, eps_L = eps^8; A has 2944 nonzero entries, denominators [16, 32], uses vartheta(tau, sL) for s in [1]
+  exact check A rho(S) = rho_N(-1)(S) A in Q(zeta_96): agrees at all 280800 positions with a nonzero term; T-compatibility failures: 0
+  components where P C - A vartheta != 0 up to q^40: 0
+F = Q(sqrt2), L = (12 O_F, Nm/12): |L*/L| = 1152, eps_L = eps^4; A has 7056 nonzero entries, denominators [8, 16, 32], uses vartheta(tau, sL) for s in [-1, 1]
+  exact check A rho(S) = rho_N(-1)(S) A in Q(zeta_96): agrees at all 527472 positions with a nonzero term; T-compatibility failures: 0
+  components where P C - A vartheta != 0 up to q^40: 0
