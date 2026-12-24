@@ -515,3 +515,6 @@ NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/156
 ### 2026-12-24 05:30 UTC (thread "Certify X_inf(-1/12) in the anomaly paper", round 1) — TAKING
 - sec/ordinary.tex: prop:xinfcert (statement, proof) and the sentence right after it ("The point -1/12 lies outside the disc..."), plus NEW material right after it (certified continuation to -1/12). sec/arch.tex: the clause "for every series but -1/12 (Proposition prop:xinfcert)" in the Status paragraph only. New scripts scripts/x_inf_m12/.
 - NOT touching cycles.tex (the -1/12 citations there belong to the conj:P3 archimedean thread and the small-fixes thread; I will leave them a note when done), abstract, intro, thm:L8archlog2.
+### 2026-12-24 05:45 UTC (thread "(N1) and (N2) for (10,3,9) and L9", round 1) — TAKING
+- sec/digits.tex: NEW material right after obs:NNsingle (before the paragraph "So for L9 the inputs of Theorem~\ref{thm:T1four} reduce to (N2)..."), that paragraph itself, the paragraph after thm:T1four's proof ("For the three L9 series..."), rem:d2four(2), and the (10,3,9)/L9 (N1)/(N2) clause of open.tex's p^3 item if there is one. Scripts under scripts/NN_four/.
+- NOT touching abstract, intro, thm:L8archlog2, cor:NNtwo / prop:NN1039forms / thm:L9NN1 statements and proofs.
