@@ -505,3 +505,6 @@ NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/156
 - NOT touching: thm:L8archlog2 and what rests on it, the 67 count, abstract, intro, new material of any running thread.
 - 2026-12-24 05:45 UTC ((E) for (17,6,72) thread, round 17, on AJ's word "Start round 17"): TAKING rem:thetaroute in sec/digits.tex (one added sentence).
 - 2026-12-24 05:50 UTC ((E) for (17,6,72) thread, round 17) DONE: one sentence in rem:thetaroute (boundary-free deformation is not a solution). No new proof. Released.
+
+### 2026-12-24 (thread "T1 law for Leg54 at 1/8748", round 2: T1 at p == 2 mod 3 / inert primes for the five rational Leg series)
+- ~05:30 UTC STARTED. EDITING sec/digits.tex only locally: NEW material right after the paragraph that follows thm:legT1five (before thm:legconjB), plus one clause in that paragraph. Not touching abstract, intro, open.tex, thm:L8archlog2 or anything AJ holds. Scripts scripts/leg_T1_ss/.
