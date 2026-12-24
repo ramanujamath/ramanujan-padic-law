@@ -126,3 +126,4 @@ Theta_p closed forms at all primes 11<=p<200: True
 (1) cube Strehl fails at u=0: True
 (2) M == y mod u^2: True  eps_k = ['0', '1/2', '3/8', '19/18']
 (3) half-shifted Strehl holds mod u^2: True  fails at u^2: True
+(4) [u^2](M0-y)_2 = 23/2  2*sigma_2 = 8

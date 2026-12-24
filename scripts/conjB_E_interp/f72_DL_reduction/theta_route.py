@@ -1,6 +1,7 @@
 """Round 16 for (17,6,72) (E): rem:thetaroute in sec/digits.tex (negative/structural checks, exact over Q).
 (1) termwise Strehl for cubes with all indices shifted by u fails already at u=0: sum_k W(m,k,u) C(k+u,j+u)^3 != W(m,j,u)^2.
 (2) half-shifted MacMahon sum M_k = sum_j C(k+u,j+u/2)^2 C(2j+u,k+u) equals y_k mod u^2; its u^2 discrepancy is 2 sigma_k - eps_k with eps_1=1/2, eps_2=3/8.
+(4) the boundary-free deformation M0_k = sum_j C(k+u,j) C(k+u,j+u) C(2j+u,k+u) is not a solution: [u^2](M0-y)_2 = 23/2, not 2 sigma_2 = 8.
 (3) the half-shifted Strehl identity sum_k W(m,k,u) C(k+u,j+u/2)^2 C(2j+u,k+u) = C(m+u,j+u/2)^2 C(m+j+3u/2,j+u/2)^2 holds mod u^2 and fails at u^2."""
 from fractions import Fraction as Fr
 N = 4
@@ -45,3 +46,7 @@ for m in range(6):
         d = add(L, mul(mul(c1, c1), mul(c2, c2)), -1)
         ok3 = ok3 and d[:2] == [0, 0]; fail3 = fail3 or d[2] != 0
 print('(3) half-shifted Strehl holds mod u^2:', ok3, ' fails at u^2:', fail3)
+
+M0 = Z
+for j in (1, 2): M0 = add(M0, mul(mul(Cb(2, 1, j, 0), Cb(2, 1, j, 1)), Cb(2 * j, 1, 2, 1)))
+print('(4) [u^2](M0-y)_2 =', add(M0, y[2], -1)[2], ' 2*sigma_2 =', 2 * sig[2])
