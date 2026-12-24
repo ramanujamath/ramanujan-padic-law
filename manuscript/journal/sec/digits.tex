@@ -3885,7 +3885,31 @@ Along the line $N=0$ the weight $1/(k+1+u)$ is reached by a kernel: for all $a$ 
 \[
 \sum_{m=k}^{N-1}(2m+1+a)\frac{(1+a)_{m+k}}{(m-k)!}=\Bigl(N+\frac a2\Bigr)\frac{(1+a)_{N+k}}{(k+1+\frac a2)(N-1-k)!},
 \]
-which for $a=2u$, divided by $(1+u)_k^2$, is the Gosper sum behind Proposition~\ref{prop:defkernel}. Dividing instead by $(1+b)_k(1+c)_k$ gives, modulo $p$, the weights $(-1)^k\frac{a^2}2\frac{k!\,(1+a)_k}{(1+b)_k(1+c)_k(k+1+a/2)}$, whose logarithmic derivative has the term $(a-b-c)H_k$; with $(a,b,c)=(2X,X,X+Z)$ they agree with the weights of Lemma~\ref{lem:Phirefl} to first order in $Z$, up to a factor $1+O(X^2,Z^2)$. The shifted Strehl identity, however, needs a shifted MacMahon sum adapted to these weights, and in the shifts we tried (Lemma~\ref{lem:shstrehl} with $j+w$ and $k+w$ moved independently) none agrees with $\varrho^{\rm6A}_k(X-Z)$ to first order in $Z$, already for $k\le5$. The same obstruction appears inside $Q_p$: by Pfaff--Saalsch\"utz, $\sum_{i\le j}(-1)^i\binom ji\binom{j+i}i\frac1{i+j+1+x}=(-1)^j\frac{(1+x)_j}{(j+1+x)_{j+1}}$, so with Strehl's form of $f_k$ the sums $\sum_k(-1)^kf_k/(k+1+x)$ are explicit (for instance $\sum_{k\le p-2}(-1)^kf_k/(k+1)^3\equiv-\frac3{16}B_{p-3}-\frac92q_p(2)^3$, which holds at every prime $11\le p<300$; we have not written out its proof), but the weight $H_{k+1}$ replaces the ${}_3F_2$ by one of excess $1+\varepsilon$, the derivative in $\varepsilon$ that Proposition~\ref{prop:estruct} describes. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_first.py}.)
+which for $a=2u$, divided by $(1+u)_k^2$, is the Gosper sum behind Proposition~\ref{prop:defkernel}. Dividing instead by $(1+b)_k(1+c)_k$ gives, modulo $p$, the weights $(-1)^k\frac{a^2}2\frac{k!\,(1+a)_k}{(1+b)_k(1+c)_k(k+1+a/2)}$, whose logarithmic derivative has the term $(a-b-c)H_k$; with $(a,b,c)=(2X,X,X+Z)$ they agree with the weights of Lemma~\ref{lem:Phirefl} to first order in $Z$, up to a factor $1+O(X^2,Z^2)$. The shifted Strehl identity, however, needs a shifted MacMahon sum adapted to these weights, and in the shifts we tried (Lemma~\ref{lem:shstrehl} with $j+w$ and $k+w$ moved independently) none agrees with $\varrho^{\rm6A}_k(X-Z)$ to first order in $Z$, already for $k\le5$. The same obstruction appears inside $Q_p$: by Pfaff--Saalsch\"utz, $\sum_{i\le j}(-1)^i\binom ji\binom{j+i}i\frac1{i+j+1+x}=(-1)^j\frac{(1+x)_j}{(j+1+x)_{j+1}}$, so with Strehl's form of $f_k$ the sums $\sum_k(-1)^kf_k/(k+1+x)$ are explicit (Proposition~\ref{prop:W3} below), but the weight $H_{k+1}$ replaces the ${}_3F_2$ by one of excess $1+\varepsilon$, the derivative in $\varepsilon$ that Proposition~\ref{prop:estruct} describes. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_first.py}.)
+
+\begin{proposition}\label{prop:W3}
+For $p\ge11$, with $q_2=q_p(2)$ and $B=B_{p-3}$, $\sum_{k=0}^{p-2}(-1)^kf_k/(k+1)^3\equiv-\frac3{16}B-\frac92q_2^3\pmod p$.
+\end{proposition}
+\begin{proof}
+As in the proof of Proposition~\ref{prop:ivproved}, write $f_k=\sum_j\binom{2j}j\binom ji\binom{j+i}i$ with $k=j+i$; modulo $p$ the terms $j>n=\frac{p-1}2$ vanish, every $i\le j$ occurs for $j<n$, and for $j=n$ the term $i=n$ is missing. The sum is the coefficient of $x^2$ in $\sum_{k\le p-2}(-1)^kf_k/(k+1+x)$, and Pfaff--Saalsch\"utz gives $\sum_{i\le j}(-1)^i\binom ji\binom{j+i}i\frac1{i+j+1+x}=(-1)^j\frac{(1+x)_j}{(j+1+x)_{j+1}}$. For $j<n$ the contribution is $\frac1{2j+1}\prod_{i\le j}(1+\frac xi)\big/\prod_{i=j+1}^{2j+1}(1+\frac xi)$, whose coefficient of $x^2$ is $t(g_j^2-e_j)/2$ with $t=\frac1{2j+1}$, $g_j=2H_j-H_{2j+1}$, $e_j=2H^{(2)}_j-H^{(2)}_{2j+1}$. With $k=2j+1$ as in the proof of Theorem~\ref{thm:dfromM}, $P=\sum_{j<n}t(g_j^2-e_j)/2$ is
+\[
+\tfrac12H(3)-\tfrac12H(-3)-\tfrac12H(1,2)+\tfrac12H(2,1)+H(-1,-2)-H(-1,2)+\tfrac12H(1,-2)-\tfrac12H(2,-1)-2H(-1,-1,-1)+2H(-1,-1,1)-H(-1,1,-1)+H(-1,1,1)-H(1,-1,-1)+H(1,-1,1)-\tfrac12H(1,1,-1)+\tfrac12H(1,1,1),
+\]
+and the values of \cite[Corollaries~2.4 and~2.5]{TauAMHS} quoted there give $P\equiv\frac{37}6q_2^3+\frac{55}{48}B$. For $j=n$: $\binom{2n}n\equiv(-1)^n$, $\binom ni\binom{n+i}i\equiv(-1)^i\binom ni^2$ (both binomials are $\binom{-1/2}i$ and $\binom{i-1/2}i$ modulo $p$) and $n+i+1\equiv-(n-i)$, so the coefficient of $x^2$ is $-\sum_{m=1}^n\binom nm^2/m^3\equiv-\sum_{m=1}^n(-1)^m\binom nm\binom{n+m}m/m^3$. Partial fractions give, exactly, $\sum_{m=0}^n\frac{(-1)^m\binom nm\binom{n+m}m}{x+m}=\frac1x\prod_{i=1}^n\frac{1-x/i}{1+x/i}$, so $\sum_{m=1}^n(-1)^m\binom nm\binom{n+m}m/m^3=-\frac43H_n^3-\frac23H^{(3)}_n\equiv\frac{32}3q_2^3+\frac43B$, by $H_n\equiv-2q_2$ and $H^{(3)}_n\equiv-2B$. The total is $(\frac{37}6-\frac{32}3)q_2^3+(\frac{55}{48}-\frac43)B$.
+\end{proof}
+
+\begin{corollary}[(e) as one sum with $y'$]\label{cor:eR}
+For $p\ge11$, $\sum_{k\le p-2}(-1)^kH_{k+1}f_k/(k+1)\equiv-\mathfrak a_2\equiv-\mathfrak a_1-\frac92q_p(2)^2\pmod p$, and (e) of Observation~\ref{obs:f72Cclosed} is equivalent to
+\[
+R_p=\sum_{k=0}^{p-2}(-1)^kH_{k+1}\Bigl(\frac{y'_k}{k+1}-\frac{f_k}{(k+1)^2}\Bigr)\equiv\frac{13}8B_{p-3}-9q_p(2)^3\pmod p,
+\]
+the coefficient of $u$ in $\sum_k(-1)^kH_{k+1}\varrho^{\rm6A}_k(u)/(k+1+u)$; the term $q_p(2)\mathfrak a_1$ cancels.
+\end{corollary}
+\begin{proof}
+Substitute $k=p-1-r$: $(-1)^kf_k\equiv8^{-r}f_r$ (Lemma~\ref{lem:franelrefl}), $\frac1{k+1}\equiv-\frac1r$ and $H_{k+1}=H_{p-r}\equiv H_{r-1}$, so the first sum is $-\sum_{0<r<p}f_rH_{r-1}/(r8^r)=-\mathfrak a_2$, and Theorem~\ref{thm:f72Clow}(3) gives $\mathfrak a_2\equiv\mathfrak a_1+\frac{q^2}2$. With $H^{(2)}_{k+1}=H^{(2)}_k+(k+1)^{-2}$, $Q_p=R_p-q\sum_k(-1)^kH_{k+1}f_k/(k+1)-\text{(iv)}-\sum_k(-1)^kf_k/(k+1)^3$; Propositions~\ref{prop:ivproved}, \ref{prop:W3} and~\ref{prop:eQ} give the rest.
+\end{proof}
+
+So (e) rests on the single sum $R_p$, the analogue for (e) of the sum $\Theta_p$ for (d): the Franel coefficients and their first deformation at $-1$, with the weight $H_{k+1}$ that the ${}_3F_2$ route does not reach. It holds at every prime $11\le p<200$. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_pieces.py}, which also rechecks Tauraso's values used.)
 
 
 
