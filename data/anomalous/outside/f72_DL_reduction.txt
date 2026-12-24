@@ -198,3 +198,10 @@ at 58 primes 11<=p<300, failures of (2), (3), (4): [0, 0, 0]
     P = (-1/2)H(-3,) + (1)H(-1, -2) + (-2)H(-1, -1, -1) + (2)H(-1, -1, 1) + (-1)H(-1, 1, -1) + (1)H(-1, 1, 1) + (-1)H(-1, 2) + (1/2)H(1, -2) + (-1)H(1, -1, -1) + (1)H(1, -1, 1) + (-1/2)H(1, 1, -1) + (1/2)H(1, 1, 1) + (-1/2)H(1, 2) + (-1/2)H(2, -1) + (1/2)H(2, 1) + (1/2)H(3,)
     Tauraso evaluation of P: (37/6) q^3 + (55/48) B
 at 42 primes 11<=p<200: (2) True; (3) True; (4) True, Tauraso table rechecked True; (5) True; (6) True; (7) True
+
+== round 26: r_kernel_eps.py 160 (2026-12-24) ==
+11 exact LHS==RHS: True
+  mod p kernel form, coefficients u^a e^b (a<=4,b<=1): True
+13 exact LHS==RHS: True
+  mod p kernel form, coefficients u^a e^b (a<=4,b<=1): True
+(3) at 33 primes 11<=p<160, failures for C, D: [0, 0]

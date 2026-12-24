@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.23)  24 DEC 2026 06:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.23)  24 DEC 2026 06:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1201,12 +1201,20 @@ OML/cmm/m/it/10.95 H\OT1/cmr/m/n/10.95 (1\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.
  []
 
 [158]
-Overfull \hbox (38.12613pt too wide) detected at line 3930
+Underfull \hbox (badness 2564) in paragraph at lines 3915--3917
+[]\T1/cmr/m/it/10.95 Remark \T1/cmr/m/n/10.95 4.191 (to-ward $\OML/cmm/m/it/10.
+95 R[]$\T1/cmr/m/n/10.95 )\T1/cmr/m/it/10.95 . \T1/cmr/m/n/10.95 (1) The pieces
+ of $\OML/cmm/m/it/10.95 R[]$ \T1/cmr/m/n/10.95 with $\OML/cmm/m/it/10.95 y[]$ 
+\T1/cmr/m/n/10.95 alone have closed forms:
+ []
+
+[159]
+Overfull \hbox (38.12613pt too wide) detected at line 3935
 []
  []
 
-[159] [160] [161]
-Overfull \hbox (170.37448pt too wide) detected at line 3999
+[160] [161]
+Overfull \hbox (170.37448pt too wide) detected at line 4004
 \OML/cmm/m/it/10.95 s[] \OT1/cmr/m/n/10.95 + 2\OML/cmm/m/it/10.95 s[] \OT1/cmr/
 m/n/10.95 = [] \OML/cmm/m/it/10.95 t\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 n; 
 k\OT1/cmr/m/n/10.95 )[]\OML/cmm/m/it/10.95 E[][][]O[] \OT1/cmr/m/n/10.95 + []\O
@@ -1222,7 +1230,7 @@ it/10.95 N[] \OT1/cmr/m/n/10.95 + [](\OML/cmm/m/it/10.95 N[] \OMS/cmsy/m/n/10.9
  []
 
 [162]
-Overfull \hbox (34.44041pt too wide) detected at line 4027
+Overfull \hbox (34.44041pt too wide) detected at line 4032
 \OT1/cmr/m/n/10.95 (\OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 1)[]\OML/cmm/m/it
 /10.95 K[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 k\OT1/cmr/m/n/10.95 ) = \OML/
 cmm/m/it/10.95 K[]\OT1/cmr/m/n/10.95 (0) \OMS/cmsy/m/n/10.95 ^^@ []\OT1/cmr/m/n
@@ -1234,7 +1242,7 @@ it/10.95 ;  J[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 j\OT1/cmr/m/n/10.95 ) =
  []
 
 [163]
-Overfull \hbox (31.97604pt too wide) detected at line 4047
+Overfull \hbox (31.97604pt too wide) detected at line 4052
 \OML/cmm/m/it/10.95 T[] \OMS/cmsy/m/n/10.95 ^^Q [] []\OT1/cmr/m/n/10.95 (1 + 6\
 OML/cmm/m/it/10.95 n\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 z[] [] t\OT1/cmr/m/
 n/10.95 (\OML/cmm/m/it/10.95 n; k\OT1/cmr/m/n/10.95 ) \OML/cmm/m/it/10.95 g[]\O
@@ -1245,15 +1253,15 @@ n; k\OT1/cmr/m/n/10.95 )([]\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 )\OML/cmm/m/
 it/10.95 :
  []
 
-[164]
-Underfull \hbox (badness 10000) in paragraph at lines 4086--4087
-[]\T1/cmr/m/it/10.95 Remark \T1/cmr/m/n/10.95 4.204 (the el-lip-tic in-te-gral)
+[164] [165]
+Underfull \hbox (badness 10000) in paragraph at lines 4091--4092
+[]\T1/cmr/m/it/10.95 Remark \T1/cmr/m/n/10.95 4.205 (the el-lip-tic in-te-gral)
 \T1/cmr/m/it/10.95 . \T1/cmr/m/n/10.95 Nu-mer-i-cally ([]$\T1/cmtt/m/n/10.95 sc
 ripts / conjB _ L8 _ archimedean _
  []
 
-[165]
-Overfull \hbox (54.10535pt too wide) detected at line 4111
+[166]
+Overfull \hbox (54.10535pt too wide) detected at line 4116
 \OML/cmm/m/it/10.95 B\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 x; k\OT1/cmr/m/n/1
 0.95 ) = \OML/cmm/m/it/10.95 b\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 x\OT1/cmr
 /m/n/10.95 )[][][][][]\OML/cmm/m/it/10.95 ;  F\OT1/cmr/m/n/10.95 (\OML/cmm/m/it
@@ -1265,8 +1273,8 @@ OT1/cmr/m/n/10.95 + 2\OML/cmm/m/it/10.95 k \OT1/cmr/m/n/10.95 + 1)\OML/cmm/m/it
 m/m/it/10.95 :
  []
 
-[166] [167]
-Overfull \hbox (1.91776pt too wide) detected at line 4158
+[167]
+Overfull \hbox (1.91776pt too wide) detected at line 4163
 [][] \OML/cmm/m/it/10.95 f\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 v\OT1/cmr/m/n
 /10.95 )\OML/cmm/m/it/10.95 K\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 v\OT1/cmr/
 m/n/10.95 ) \OML/cmm/m/it/10.95 dv \OT1/cmr/m/n/10.95 = [] \OMS/cmsy/m/n/10.95 
@@ -1277,23 +1285,23 @@ OMS/cmsy/m/n/10.95 ^^@ [] ^^A []\OML/cmm/m/it/10.95 :
  []
 
 [168]
-Underfull \hbox (badness 3364) in paragraph at lines 4172--4174
+Underfull \hbox (badness 3364) in paragraph at lines 4177--4179
 \T1/cmr/m/it/10.95 which is $[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 a \OT1/c
 mr/m/n/10.95 + []\OML/cmm/m/it/10.95 #[]\OT1/cmr/m/n/10.95 )\OMS/cmsy/m/n/10.95
  G$ \T1/cmr/m/it/10.95 at $\OMS/cmsy/m/n/10.95 ^^F\OML/cmm/m/it/10.95 s$ \T1/cm
-r/m/it/10.95 in the no-ta-tion of Ob-ser-va-tion []4.207[]. To $\OT1/cmr/m/n/10
+r/m/it/10.95 in the no-ta-tion of Ob-ser-va-tion []4.208[]. To $\OT1/cmr/m/n/10
 .95 60$ \T1/cmr/m/it/10.95 dig-its
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 4172--4174
+Underfull \hbox (badness 10000) in paragraph at lines 4177--4179
 \T1/cmr/m/it/10.95 ([]$\T1/cmtt/m/it/10.95 scripts / conjB _ L8 _ archimedean _
  family . py$[]\T1/cmr/m/it/10.95 , []$\T1/cmtt/m/it/10.95 data / anomalous / o
 utside / conjB _ L8 _
  []
 
 [169]
-Overfull \hbox (99.262pt too wide) detected at line 4199
+Overfull \hbox (99.262pt too wide) detected at line 4204
 \OML/cmm/m/it/10.95 Y[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 N\OT1/cmr/m/n/10
 .95 ) + \OML/cmm/m/it/10.95 Y[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 N\OT1/cm
 r/m/n/10.95 ) = [] \OML/cmm/m/it/10.95 S[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.
@@ -1307,7 +1315,7 @@ m/n/10.95 ^^@\OT1/cmr/m/n/10.95 1)[]\OML/cmm/m/it/10.95 ;
  []
 
 
-Overfull \hbox (127.60098pt too wide) detected at line 4204
+Overfull \hbox (127.60098pt too wide) detected at line 4209
 \OML/cmm/m/it/10.95 Y[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 N\OT1/cmr/m/n/10
 .95 ) + \OML/cmm/m/it/10.95 Y[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 N\OT1/cm
 r/m/n/10.95 ) = \OMS/cmsy/m/n/10.95 ^^@[][]\OML/cmm/m/it/10.95 G[]\OT1/cmr/m/n/
@@ -1319,11 +1327,8 @@ r/m/n/10.95 ) = \OMS/cmsy/m/n/10.95 ^^@[][]\OML/cmm/m/it/10.95 G[]\OT1/cmr/m/n/
 m/it/10.95 G[][][]; [][][]:
  []
 
-[170] [171]
-Underfull \vbox (badness 6859) has occurred while \output is active []
-
-[172] [173]
-Underfull \hbox (badness 3792) in paragraph at lines 4283--4284
+[170] [171] [172] [173]
+Underfull \hbox (badness 3792) in paragraph at lines 4288--4289
 []\T1/cmr/m/n/10.95 The lat-tice sums give in ad-di-tion $\OML/cmm/m/it/10.95 G
 []\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 a[]; b[]\OT1/cmr/m/n/10.95 ) = \OML/c
 mm/m/it/10.95 G[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 a; b\OT1/cmr/m/n/10.95
@@ -1332,7 +1337,7 @@ mm/m/it/10.95 G[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 a; b\OT1/cmr/m/n/10.95
  []
 
 
-Underfull \hbox (badness 3108) in paragraph at lines 4283--4284
+Underfull \hbox (badness 3108) in paragraph at lines 4288--4289
 \OML/cmm/m/it/10.95 G[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 a[]; b\OT1/cmr/m
 /n/10.95 ) = \OML/cmm/m/it/10.95 G[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 a; 
 b[]\OT1/cmr/m/n/10.95 ) = \OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 0\OML/cmm/m
@@ -1344,14 +1349,14 @@ L/cmm/m/it/10.95 a; b\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it
  []
 
 [174]
-Underfull \hbox (badness 6775) in paragraph at lines 4315--4316
+Underfull \hbox (badness 6775) in paragraph at lines 4320--4321
 []\T1/cmr/m/it/10.95 Check \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.95 scripts / c
 onjB _ L8 _ archimedean _ kappa . py$[]\T1/cmr/m/n/10.95 , []$\T1/cmtt/m/n/10.9
 5 data / anomalous / outside / conjB _ L8 _
  []
 
 [175] [176] [177]
-Overfull \hbox (42.74625pt too wide) detected at line 4389
+Overfull \hbox (42.74625pt too wide) detected at line 4394
 \OT1/cmr/m/n/10.95 ^^H[](\OML/cmm/m/it/10.95 Z\OT1/cmr/m/n/10.95 (\OML/cmm/m/it
 /10.95 W[]\OT1/cmr/m/n/10.95 )) \OMS/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 ^^H[
 ](\OML/cmm/m/it/10.95 Z\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 W[]\OT1/cmr/m/n/
@@ -1364,14 +1369,14 @@ sy/m/n/10.95 f\U/euf/m/n/10.95 p\OMS/cmsy/m/n/10.95 g\OML/cmm/m/it/10.95 :
  []
 
 [178] [179] [180] [181] [182] [183] [184]
-Underfull \hbox (badness 10000) in paragraph at lines 4533--4534
+Underfull \hbox (badness 10000) in paragraph at lines 4538--4539
 \T1/cmr/m/it/10.95 Checked in []$\T1/cmtt/m/it/10.95 scripts / conjB _ L8 _ com
 panion / t1 _ uniform . py$[] \T1/cmr/m/it/10.95 ([]$\T1/cmtt/m/it/10.95 data /
  anomalous / outside /
  []
 
-[185] [186] [187] [188] [189] [190]
-Overfull \hbox (6.21834pt too wide) detected at line 4735
+[185] [186] [187] [188] [189] [190] [191]
+Overfull \hbox (6.21834pt too wide) detected at line 4740
 \OML/cmm/m/it/10.95 U\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 hG\OT1/cmr/m/n/10.
 95 (\OML/cmm/m/it/10.95 x[]\OT1/cmr/m/n/10.95 )) \OMS/cmsy/m/n/10.95 ^^Q \OML/c
 mm/m/it/10.95 hG \OT1/cmr/m/n/10.95 + [][]\OML/cmm/m/it/10.95 ^^RG \OMS/cmsy/m/
@@ -1383,8 +1388,8 @@ mm/m/it/10.95 F[]PA[][]\OT1/cmr/m/n/10.95 ([]\OML/cmm/m/it/10.95 p[]\OT1/cmr/m/
 n/10.95 )\OML/cmm/m/it/10.95 ;
  []
 
-[191] [192] [193] [194]
-Underfull \hbox (badness 10000) in paragraph at lines 4823--4824
+[192] [193] [194]
+Underfull \hbox (badness 10000) in paragraph at lines 4828--4829
 []\T1/cmr/m/it/10.95 Step 2: the trans-port terms can-cel. \T1/cmr/m/n/10.95 By
  (R), $\OML/cmm/m/it/10.95 W\OT1/cmss/m/n/10.95 E\OT1/cmr/m/n/10.95 (\OMS/cmsy/
 m/n/10.95 ^^@\OML/cmm/m/it/10.95 ^^N\OT1/cmr/m/n/10.95 )[]\OML/cmm/m/it/10.95 R
@@ -1393,7 +1398,7 @@ S/cmsy/m/n/10.95 ^^Q
  []
 
 
-Overfull \hbox (32.42357pt too wide) detected at line 4830
+Overfull \hbox (32.42357pt too wide) detected at line 4835
 \OT1/cmr/m/n/10.95 ^^B \OMS/cmsy/m/n/10.95 ^^Q \OT1/cmr/m/n/10.95 2\OML/cmm/m/i
 t/10.95 ^^_p Vx \OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 X \OMS/cmsy/m/n/10.95 ^
 ^@ \OML/cmm/m/it/10.95 VX\OT1/cmr/m/n/10.95 ) + \OML/cmm/m/it/10.95 V\OT1/cmr/m
@@ -1404,8 +1409,8 @@ cmr/m/n/10.95 2\OML/cmm/m/it/10.95 p [] \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10.9
  \OMS/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 ^^_p xX:
  []
 
-
-Overfull \hbox (41.23865pt too wide) detected at line 4836
+[195]
+Overfull \hbox (41.23865pt too wide) detected at line 4841
 \OML/cmm/m/it/10.95 G \OT1/cmr/m/n/10.95 := \OML/cmm/m/it/10.95 p[]w[] \OMS/cms
 y/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 ^^_[] \OMS/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/
 10.95 2\OML/cmm/m/it/10.95 px[]^^X \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 
@@ -1417,8 +1422,8 @@ ML/cmm/m/it/10.95 ^^_^^L[];  c[] \OT1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 ^^_^^
 L[] \OMS/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 pu:
  []
 
-[195] [196]
-Underfull \hbox (badness 1259) in paragraph at lines 4880--4882
+[196]
+Underfull \hbox (badness 1259) in paragraph at lines 4885--4887
 \T1/cmr/m/n/10.95 By The-o-rem []4.94[](1), $\OML/cmm/m/it/10.95 `[]\OT1/cmr/m/
 n/10.95 (\OML/cmm/m/it/10.95 ^^X[]\OT1/cmr/m/n/10.95 ) = 2\OML/cmm/m/it/10.95 c
 z \OMS/cmsy/m/n/10.95 ^^A []^^@[][]\OML/cmm/m/it/10.95 L[]\OT1/cmr/m/n/10.95 (2
@@ -1427,8 +1432,11 @@ z \OMS/cmsy/m/n/10.95 ^^A []^^@[][]\OML/cmm/m/it/10.95 L[]\OT1/cmr/m/n/10.95 (2
 0.95 ; ^^_[]![]\OT1/cmr/m/n/10.95 )$\T1/cmr/m/n/10.95 , and
  []
 
-[197] [198] [199]
-Overfull \hbox (40.7162pt too wide) detected at line 4952
+[197]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[198] [199]
+Overfull \hbox (40.7162pt too wide) detected at line 4957
 [] \OML/cmm/m/it/10.95 ^^[[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 w\OT1/cmr/m
 /n/10.95 ) \OML/cmm/m/it/10.95 x[] \OT1/cmr/m/n/10.95 = (1 \OMS/cmsy/m/n/10.95 
 ^^@ \OT1/cmr/m/n/10.95 4\OML/cmm/m/it/10.95 w[]\OT1/cmr/m/n/10.95 ) \OML/cmm/m/
@@ -1441,7 +1449,7 @@ m/n/10.95 (\OML/cmm/m/it/10.95 ^^R[] \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10.95 w
  []
 
 
-Overfull \hbox (72.37453pt too wide) detected at line 4958
+Overfull \hbox (72.37453pt too wide) detected at line 4963
 [] \OML/cmm/m/it/10.95 ^^[[]\OT1/cmr/m/n/10.95 (0) \OML/cmm/m/it/10.95 x[] \OT1
 /cmr/m/n/10.95 = \OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 3\OML/cmm/m/it/10.95
  F ^^R[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 xh\OT1/cmr/m/n/10.95 ) + \OML/c
@@ -1457,7 +1465,7 @@ m/n/10.95 )\OML/cmm/m/it/10.95 ;
  []
 
 [200] [201]
-Overfull \hbox (65.00018pt too wide) detected at line 5009
+Overfull \hbox (65.00018pt too wide) detected at line 5014
 \OML/cmm/m/it/10.95 e\OT1/cmr/m/n/10.95 (0) \OMS/cmsy/m/n/10.95 ^^Q \OML/cmm/m/
 it/10.95 ^^_[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 ) \OM
 L/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 ([]\OML/cmm/m/it/10.95 p[]\OT1/cmr/m/n/10.
@@ -1471,7 +1479,7 @@ t/10.95 p\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 :
  []
 
 [202] [203] [204] [205] [206] [207] [208] [209] [210]
-Overfull \hbox (9.18427pt too wide) detected at line 5264
+Overfull \hbox (9.18427pt too wide) detected at line 5269
 \OML/cmm/m/it/10.95 T[] \OMS/cmsy/m/n/10.95 ^^Q \OML/cmm/m/it/10.95 U[]G[] \OMS
 /cmsy/m/n/10.95 ^^@ [] [] \OML/cmm/m/it/10.95 G[][] \OT1/cmr/m/n/10.95 + [] [](
 \OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 1)[]\OML/cmm/m/it/10.95 Y[] [] r[][]A
@@ -1483,7 +1491,7 @@ OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 ;
  []
 
 [211]
-Overfull \hbox (32.58922pt too wide) detected at line 5277
+Overfull \hbox (32.58922pt too wide) detected at line 5282
 \OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 k \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10
 .95 ^^W\OT1/cmr/m/n/10.95 )[]\OML/cmm/m/it/10.95 Z[] \OMS/cmsy/m/n/10.95 ^^@ \O
 ML/cmm/m/it/10.95 R\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 k \OMS/cmsy/m/n/10.9
@@ -1497,7 +1505,7 @@ S/cmsy/m/n/10.95 ^^U \OT1/cmr/m/n/10.95 0)\OML/cmm/m/it/10.95 ;
  []
 
 [212]
-Overfull \hbox (59.95514pt too wide) detected at line 5304
+Overfull \hbox (59.95514pt too wide) detected at line 5309
 \OML/cmm/m/it/10.95 []^^L[] \OMS/cmsy/m/n/10.95 ^^Q \OML/cmm/m/it/10.95 p\OT1/
 cmr/m/n/10.95 (1 \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 e\OT1/cmr/m/n/10.9
 5 )[][](\OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 1)[]\OML/cmm/m/it/10.95 m[]\O
@@ -1511,8 +1519,8 @@ m/n/10.95 ! [][]([]\OML/cmm/m/it/10.95 p[]\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.
 95 :
  []
 
-
-Overfull \hbox (103.84152pt too wide) detected at line 5330
+[213]
+Overfull \hbox (103.84152pt too wide) detected at line 5335
 [] [] [][] \OT1/cmr/m/n/10.95 = \OMS/cmsy/m/n/10.95 ^^@\OML/cmm/m/it/10.95 H[];
   [] [] [][]H[] \OT1/cmr/m/n/10.95 = []\OML/cmm/m/it/10.95 ;  [] [] [][]H[] \OT
 1/cmr/m/n/10.95 = \OMS/cmsy/m/n/10.95 ^^@\OML/cmm/m/it/10.95 H[] \OT1/cmr/m/n/1
@@ -1520,8 +1528,8 @@ Overfull \hbox (103.84152pt too wide) detected at line 5330
 
  []
 
-[213] [214]
-Overfull \hbox (51.63553pt too wide) detected at line 5370
+[214] [215]
+Overfull \hbox (51.63553pt too wide) detected at line 5375
 \OML/cmm/m/it/10.95 [] \OMS/cmsy/m/n/10.95 ^^Q \OT1/cmr/m/n/10.95 18[][] \OMS/
 cmsy/m/n/10.95 ^^@ []\OML/cmm/m/it/10.95 ^^_[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it
 /10.95 p\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 L\OT1/cmr/m/n/10.95 (3 \OMS/cms
@@ -1531,8 +1539,8 @@ y/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 p; ^^_[]\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/
 mr/m/n/10.95 = [] []  []  \OML/cmm/m/it/10.95 p:
  []
 
-[215] [216] [217]
-Overfull \hbox (9.2666pt too wide) detected at line 5435
+[216] [217]
+Overfull \hbox (9.2666pt too wide) detected at line 5440
 \OT1/cmr/m/n/10.95 (E[])  [][]\OMS/cmsy/m/n/10.95 L\OT1/cmr/m/n/10.95 (\OML/cmm
 /m/it/10.95 y\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.95 ^^@ L\OT1/cmr/m/n/10.95 (
 1 \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 y\OT1/cmr/m/n/10.95 ) + \OML/cmm/
@@ -1547,7 +1555,7 @@ mr/m/n/10.95 (\OML/cmm/m/it/10.95 b\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 ;
  []
 
 [218]
-Overfull \hbox (89.01654pt too wide) detected at line 5455
+Overfull \hbox (89.01654pt too wide) detected at line 5460
 \OML/cmm/m/it/10.95 T[] \OMS/cmsy/m/n/10.95 ^^Q ^^@[]\OT1/cmr/m/n/10.95 (\OML/c
 mm/m/it/10.95 ^^U[] \OT1/cmr/m/n/10.95 + 2\OML/cmm/m/it/10.95 ^^U[]\OT1/cmr/m/n
 /10.95 ) + [] \OML/cmm/m/it/10.95 p ^^_\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 
@@ -1562,50 +1570,44 @@ cmm/m/it/10.95 q[] \OT1/cmr/m/n/10.95 + []\OML/cmm/m/it/10.95 q[] \OMS/cmsy/m/n
 cmr/m/n/10.95 )\OML/cmm/m/it/10.95 :
  []
 
-[219]
-Underfull \hbox (badness 1205) in paragraph at lines 5506--5507
-[]\T1/cmr/m/n/10.95 As in Propo-si-tion []4.242[]: by Lemma []4.296[] and Propo
--si-tion []4.295[], $\OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 e[]U\OT1/cmr/m/n/1
+[219] [220]
+Underfull \hbox (badness 1205) in paragraph at lines 5511--5512
+[]\T1/cmr/m/n/10.95 As in Propo-si-tion []4.243[]: by Lemma []4.297[] and Propo
+-si-tion []4.296[], $\OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 e[]U\OT1/cmr/m/n/1
 0.95 (\OML/cmm/m/it/10.95 hx[]\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.95 ^^Q
  []
 
-[220] [221] [222] [223] [224] [225] [226]
-Underfull \hbox (badness 1033) in paragraph at lines 5688--5689
-[]\T1/cmr/bx/n/10.95 Observation 4.306 \T1/cmr/m/n/10.95 (the Dwork--side com-p
+[221] [222] [223] [224] [225] [226]
+Underfull \hbox (badness 1033) in paragraph at lines 5693--5694
+[]\T1/cmr/bx/n/10.95 Observation 4.307 \T1/cmr/m/n/10.95 (the Dwork--side com-p
 u-ta-tion for Leg32 and Leg54)\T1/cmr/bx/n/10.95 . []$\T1/cmtt/m/it/10.95 scrip
 ts / leg _
  []
 
-
-Underfull \vbox (badness 1661) has occurred while \output is active []
-
-[227] [228]
-Overfull \hbox (48.15479pt too wide) detected at line 5759
+[227] [228] [229]
+Overfull \hbox (48.15479pt too wide) detected at line 5764
 []
  []
 
-[229] [230] [231] [232] [233] [234] [235] [236] [237]
-Underfull \hbox (badness 3407) in paragraph at lines 5997--5998
+[230] [231]
+Underfull \vbox (badness 5403) has occurred while \output is active []
+
+[232] [233] [234] [235] [236] [237]
+Underfull \hbox (badness 3407) in paragraph at lines 6002--6003
 []\T1/cmr/m/it/10.95 ([]$\T1/cmtt/m/it/10.95 scripts / leg _ hatY _ 576 / leg57
 6 _ micro . py$[]\T1/cmr/m/it/10.95 , []$\T1/cmtt/m/it/10.95 data / anomalous /
  outside / leg _ hatY _ 576 .
  []
 
-
-Underfull \vbox (badness 3590) has occurred while \output is active []
-
-[238]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-[239]
-Underfull \hbox (badness 2644) in paragraph at lines 6037--6038
+[238] [239]
+Underfull \hbox (badness 2644) in paragraph at lines 6042--6043
 []\T1/cmr/m/it/10.95 What does not work \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.9
 5 notes / survey / leg _ goodside _ literature . md$[]\T1/cmr/m/n/10.95 , []$\T
 1/cmtt/m/n/10.95 scripts / leg _
  []
 
 [240]
-Overfull \hbox (53.08429pt too wide) detected at line 6065
+Overfull \hbox (53.08429pt too wide) detected at line 6070
 \OT1/cmr/m/n/10.95 ^^F[] \OMS/cmsy/m/n/10.95 ^^Q \OT1/cmr/m/n/10.95 8 [] [] [] 
 [][]\OMS/cmsy/m/n/10.95 ^^@[][][][] \OT1/cmr/m/n/10.95 = 8 [] [] [\OML/cmm/m/it
 /10.95 y[]\OT1/cmr/m/n/10.95 ] (1 \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/it/10.95 y
@@ -1614,17 +1616,17 @@ L/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 :
  []
 
 
-Underfull \hbox (badness 1087) in paragraph at lines 6075--6076
+Underfull \hbox (badness 1087) in paragraph at lines 6080--6081
 \OML/cmm/m/it/10.95 ^^_[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/
 10.95 )[][][]\OML/cmm/m/it/10.95 ^^_[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 p
-\OT1/cmr/m/n/10.95 ) = 1$\T1/cmr/m/n/10.95 , Propo-si-tion []4.281[](3) and Cor
-ol-lary []4.378[] give $\OML/cmm/m/it/10.95 S[] \OMS/cmsy/m/n/10.95 ^^Q \OML/cm
+\OT1/cmr/m/n/10.95 ) = 1$\T1/cmr/m/n/10.95 , Propo-si-tion []4.282[](3) and Cor
+ol-lary []4.379[] give $\OML/cmm/m/it/10.95 S[] \OMS/cmsy/m/n/10.95 ^^Q \OML/cm
 m/m/it/10.95 ^^_[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 )
 \OML/cmm/m/it/10.95 p \OT1/cmr/m/n/10.95 +
  []
 
 [241] [242] [243]
-Overfull \hbox (127.26985pt too wide) detected at line 6143
+Overfull \hbox (127.26985pt too wide) detected at line 6148
 \OT1/cmr/m/n/10.95 ^^F[] \OMS/cmsy/m/n/10.95 ^^Q [] [] \OML/cmm/m/it/10.95 T\OT
 1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 j; k\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.
 95 ^^@ \OML/cmm/m/it/10.95 E[] [] F\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 n \O
@@ -1634,21 +1636,21 @@ m/m/it/10.95 j; k\OT1/cmr/m/n/10.95 ) = []\OML/cmm/m/it/10.95 ;
  []
 
 [244] [245]
-Underfull \hbox (badness 1867) in paragraph at lines 6195--6197
+Underfull \hbox (badness 1867) in paragraph at lines 6200--6202
 \T1/cmr/m/n/10.95 for ev-ery power se-ries $\OMS/cmsy/m/n/10.95 G$ \T1/cmr/m/n/
 10.95 (same script). The re-cur-rence for $\OML/cmm/m/it/10.95 G$ \T1/cmr/m/n/1
 0.95 says $\OML/cmm/m/it/10.95 L[] [][] G[]y[] \OT1/cmr/m/n/10.95 =
  []
 
 [246] [247] [248]
-Underfull \hbox (badness 2635) in paragraph at lines 6289--6290
+Underfull \hbox (badness 2635) in paragraph at lines 6294--6295
 []\T1/cmr/m/n/10.95 By Shep-pard's trans-for-ma-tion of a ter-mi-nat-ing $[][]\
 OML/cmm/m/it/10.95 F[]\OT1/cmr/m/n/10.95 (1)$\T1/cmr/m/n/10.95 , the sum in (N2
 $[]$) is also
  []
 
 [249] [250] [251]
-Overfull \hbox (10.39581pt too wide) detected at line 6359
+Overfull \hbox (10.39581pt too wide) detected at line 6364
 [][]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 z \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/
 m/it/10.95 z[]\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 P[]\OT1/cmr/m/n/10.95 (\O
 ML/cmm/m/it/10.95 z\OT1/cmr/m/n/10.95 )[] = [][]\OML/cmm/m/it/10.95 w[] \OMS/cm
@@ -1660,7 +1662,7 @@ m/it/10.95 n \OT1/cmr/m/n/10.95 + 2[] = [][][] \OMS/cmsy/m/n/10.95 ^^@ [][]\OML
  []
 
 
-Overfull \hbox (25.47147pt too wide) detected at line 6374
+Overfull \hbox (25.47147pt too wide) detected at line 6379
 \OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 p\OT1/cmr/m/n/10.95 ^^F + 1 \OMS/cmsy/m
 /n/10.95 ^^Q \OML/cmm/m/it/10.95 ^^_ \OMS/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95
  2\OML/cmm/m/it/10.95 p[] [] []\OT1/cmr/m/n/10.95 ([]\OML/cmm/m/it/10.95 p[]\OT
@@ -1674,7 +1676,7 @@ Overfull \hbox (25.47147pt too wide) detected at line 6374
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 [257]
-Underfull \hbox (badness 10000) in paragraph at lines 6520--6521
+Underfull \hbox (badness 10000) in paragraph at lines 6525--6526
 []\T1/cmr/m/it/10.95 Evaluation \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.95 script
 s / leg _ g1z _ local . py$[]\T1/cmr/m/n/10.95 , []$\T1/cmtt/m/n/10.95 scripts 
 / leg54 _ g1z _ at2 . py$[]\T1/cmr/m/n/10.95 ; out-put []$\T1/cmtt/m/n/10.95 da
@@ -1682,14 +1684,14 @@ ta /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 6520--6521
+Underfull \hbox (badness 10000) in paragraph at lines 6525--6526
 \T1/cmtt/m/n/10.95 anomalous / outside / leg _ g1z _ local . json$[]\T1/cmr/m/n
 /10.95 , []$\T1/cmtt/m/n/10.95 data / anomalous / outside / leg54 _ g1z _ at2 .
  json$[]\T1/cmr/m/n/10.95 ).
  []
 
 [258]
-Overfull \hbox (18.36256pt too wide) detected at line 6542
+Overfull \hbox (18.36256pt too wide) detected at line 6547
 \OML/cmm/m/it/10.95 j \OT1/cmr/m/n/10.95 = 8\OML/cmm/m/it/10.95 w \OT1/cmr/m/n/
 10.95 + 744 + [] + [] []\OML/cmm/m/it/10.95 ;  [][]a[] \OMS/cmsy/m/n/10.95 ^^U 
 \OT1/cmr/m/n/10.95 13\OML/cmm/m/it/10.95 ;  [] j \OT1/cmr/m/n/10.95 = [] + [] [
@@ -1698,28 +1700,28 @@ L/cmm/m/it/10.95 :
  []
 
 [259]
-Underfull \hbox (badness 3281) in paragraph at lines 6553--6554
+Underfull \hbox (badness 3281) in paragraph at lines 6558--6559
 []\T1/cmr/m/it/10.95 Evaluation of the discs and the pro-jec-tion \T1/cmr/m/n/1
 0.95 ([]$\T1/cmtt/m/n/10.95 scripts / leg _ level _ prime . py$[]\T1/cmr/m/n/10
 .95 , []$\T1/cmtt/m/n/10.95 scripts /
  []
 
 
-Underfull \hbox (badness 1681) in paragraph at lines 6553--6554
+Underfull \hbox (badness 1681) in paragraph at lines 6558--6559
 \T1/cmtt/m/n/10.95 leg _ level _ transport . py$[]\T1/cmr/m/n/10.95 ; out-put [
 ]$\T1/cmtt/m/n/10.95 data / anomalous / outside / leg _ level _ prime . json$[]
 \T1/cmr/m/n/10.95 , []$\T1/cmtt/m/n/10.95 data /
  []
 
 [260] [261] [262] [263] [264] [265]
-Underfull \hbox (badness 10000) in paragraph at lines 6706--6707
+Underfull \hbox (badness 10000) in paragraph at lines 6711--6712
 []\T1/cmr/m/it/10.95 Checks \T1/cmr/m/n/10.95 ([]$\T1/cmtt/m/n/10.95 scripts / 
 leg _ unit _ arch . py$[]\T1/cmr/m/n/10.95 , []$\T1/cmtt/m/n/10.95 data / anoma
 lous / outside / leg _ unit _ arch . txt$[]\T1/cmr/m/n/10.95 ;
  []
 
 [266] [267]
-Underfull \hbox (badness 2384) in paragraph at lines 6747--6748
+Underfull \hbox (badness 2384) in paragraph at lines 6752--6753
 []\T1/cmr/m/it/10.95 Leg32: the two de-gen-er-acy maps. \T1/cmr/m/n/10.95 Let $
 \OML/cmm/m/it/10.95 ^^Y[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 E; C[]\OT1/cmr
 /m/n/10.95 ) = (\OML/cmm/m/it/10.95 E; C[]\OT1/cmr/m/n/10.95 [2])$ \T1/cmr/m/n/
@@ -1728,22 +1730,22 @@ C[]\OT1/cmr/m/n/10.95 ) =
  []
 
 [268] [269] [270] [271] [272] [273] [274] [275] [276]
-Underfull \hbox (badness 6526) in paragraph at lines 6960--6961
-[]\T1/cmr/bx/n/10.95 Corollary 4.371 \T1/cmr/m/n/10.95 (the unit ex-po-nents of
+Underfull \hbox (badness 6526) in paragraph at lines 6965--6966
+[]\T1/cmr/bx/n/10.95 Corollary 4.372 \T1/cmr/m/n/10.95 (the unit ex-po-nents of
  the six re-al-quadratic Leg-en-dre--type se-
  []
 
 
-Underfull \hbox (badness 4416) in paragraph at lines 6960--6961
+Underfull \hbox (badness 4416) in paragraph at lines 6965--6966
 \T1/cmr/m/n/10.95 ries)\T1/cmr/bx/n/10.95 . \T1/cmr/m/it/10.95 Granted (Mot$[]$
-) (The-o-rem []4.361[]), the unit ex-po-nents of the five Leg54 se-ries
+) (The-o-rem []4.362[]), the unit ex-po-nents of the five Leg54 se-ries
  []
 
 [277] [278]
 Underfull \vbox (badness 1360) has occurred while \output is active []
 
 [279]
-Overfull \hbox (74.26924pt too wide) detected at line 7030
+Overfull \hbox (74.26924pt too wide) detected at line 7035
 []\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 m \OMS/cmsy/m/n/10.95 ^^@ \OML/cmm/m/
 it/10.95 j\OT1/cmr/m/n/10.95 )[][]\OML/cmm/m/it/10.95 ^^U[]x[] \OT1/cmr/m/n/10.
 95 = (\OML/cmm/m/it/10.95 m \OT1/cmr/m/n/10.95 + \OML/cmm/m/it/10.95 v\OT1/cmr/
@@ -1755,7 +1757,7 @@ OMS/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 1 + \OML/cmm/m/it/10.95 v\OT1/cmr/m/n
  []
 
 [280]
-Overfull \hbox (7.80096pt too wide) detected at line 7043
+Overfull \hbox (7.80096pt too wide) detected at line 7048
 [][] \OMS/cmsy/m/n/10.95 ^^Q [][][][]\OT1/cmr/m/n/10.95 1 + \OML/cmm/m/it/10.95
  p[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 j \OT1/cmr/m/n/10.95 + \OML/cmm/m/i
 t/10.95 v\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 H[] \OMS/cmsy/m/n/10.95 ^^@ \O
@@ -2129,7 +2131,7 @@ t/10.95 Q[]\OT1/cmr/m/n/10.95 ([] \OML/cmm/m/it/10.95 d\OT1/cmr/m/n/10.95 (\OML
 [445] [446] [447] [448] [449]
 Underfull \hbox (badness 2875) in paragraph at lines 606--607
 []\T1/cmr/m/n/10.95 (1) \T1/cmr/m/it/10.95 The con-stant $\OML/cmm/m/it/10.95 c
-$\T1/cmr/m/it/10.95 . \T1/cmr/m/n/10.95 The-o-rem []4.224[] and Lemma []4.217[]
+$\T1/cmr/m/it/10.95 . \T1/cmr/m/n/10.95 The-o-rem []4.225[] and Lemma []4.218[]
  give $\OMS/cmsy/m/n/10.95 ^^@[] []\OML/cmm/m/it/10.95 G[]\OT1/cmr/m/n/10.95 (\
 OML/cmm/m/it/10.95 a; b\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.95 ^^@
  []
@@ -2477,10 +2479,10 @@ Package rerunfilecheck Info: File `anomalous_series.out' has not changed.
 (rerunfilecheck)             Checksum: A34DCDEA1FBA473FE98836560430C3DA;13390.
  ) 
 Here is how much of TeX's memory you used:
- 14559 strings out of 476106
- 208910 string characters out of 5793932
+ 14561 strings out of 476106
+ 208935 string characters out of 5793932
  2049975 words of memory out of 5000000
- 34453 multiletter control sequences out of 15000+600000
+ 34454 multiletter control sequences out of 15000+600000
  588504 words of font info for 123 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
  75i,15n,79p,20821b,733s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -2526,10 +2528,10 @@ pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb>
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb><
 /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></
 usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (528 pages, 4746237 bytes).
+Output written on anomalous_series.pdf (528 pages, 4748486 bytes).
 PDF statistics:
- 13832 PDF objects out of 15390 (max. 8388607)
- 12413 compressed objects within 125 object streams
- 1726 named destinations out of 1728 (max. 500000)
+ 13837 PDF objects out of 15390 (max. 8388607)
+ 12418 compressed objects within 125 object streams
+ 1727 named destinations out of 1728 (max. 500000)
  433 words of extra memory for PDF output out of 10000 (max. 10000000)
 
