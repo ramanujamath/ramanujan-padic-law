@@ -1,0 +1,3 @@
+(1) Newton coefficients j<=40: True
+(2) lem:Tpm1 steps at the 75 primes 7<=p<400: {'D': 75, 'MT43': 75, 'classes': 75, 'lehmer': 75, 'T': 75}
+(3),(4) at the 59 primes 7<=p<300: {'MT36': 59, 'MT41': 59, 'rel': 59, 'X1': 59, 'A2a': 59, 'A2b': 59, 'uT': 59, 'ulaw': 59}
