@@ -1068,8 +1068,98 @@ So the factor $-\frac12$ of \eqref{eq:L8m800seesaw} is the right one (with $-\fr
 \end{observation}
 
 \begin{remark}[what Theorem~\ref{thm:L8m800y0} rests on]\label{rem:L8m800rests}
-(1) The finite computations (the gluing, the splitting of $C$, the equivariance of $A_6,A_2$, and the value of $S$) are exact. (2) \cite[Theorem~5.5]{BEYinv} is stated with the remark that it is proved as their Theorem~5.4, so its single-point form at our lattice is our reading; its constant $-\frac12$ is derived from \cite[(4.2), Proposition~4.7]{BEYinv} and confirmed by Observation~\ref{obs:L8m800seesawnum}. It is also forced: with another nonzero algebraic constant the non-unit part $-\frac23\log\frac{\sqrt6+1}{\sqrt6-1}$, which Proposition~\ref{prop:L8arch} gives exactly, would not be matched, and Baker's theorem for the three logarithms of $\varepsilon_F$, $\frac{\sqrt6+1}{\sqrt6-1}$ and $3+2\sqrt2$ would give a contradiction. (3) From \cite{CL20} we use that $\Theta(\tau,L)$ is a harmonic Maass form for $\mathrm{SL}_2(\Z)$ of type $\rho_{-L}$ with $\xi_1\Theta=\vartheta$, the explicit part of its holomorphic coefficients, and that all remaining coefficients, including those at exponents $\le0$, are in $\frac1{\kappa_L}\Z\log\varepsilon_L$ (their Theorem~4.5 and Proposition~5.5); the bound $w\in\frac1{147456}\Z$ could be weakened by many orders of magnitude without effect, since any bound $\mathrm{den}(y)<5\cdot10^{345}$ suffices. (4) As for $\frac1{160}$ and $\frac1{156832}$, the step from the Green value to $y$ uses Theorem~\ref{thm:L8mot} and the constant $c=1$ of Theorem~\ref{thm:L8archlog2}. Unlike those two series, $\frac1{800}$ needs no matching sections and no bound for $\kappa$ of \cite{BLY}: Lemma~\ref{lem:L8m800CL} is not used either, since $\vartheta(\tau,L_6)$ already contains $g,\bar g$.
+(1) The finite computations (the gluing, the splitting of $C$, the equivariance of $A_6,A_2$, and the value of $S$) are exact. (2) \cite[Theorem~5.5]{BEYinv} is stated with the remark that it is proved as their Theorem~5.4; Proposition~\ref{prop:L8m800smallcm} below supplies the form used here with a complete proof, both the single-point form and directly the difference \eqref{eq:L8m800seesaw}, which needs no preimage of $\theta_{N(-1)}$, so this is no longer a reading, and Theorem~\ref{thm:L8m800y0} rests only on \cite{CL20} as in (3), on Theorem~\ref{thm:L8mot} and on $c=1$ as in (4); its constant $-\frac12$ is derived from \cite[(4.2), Proposition~4.7]{BEYinv} and confirmed by Observation~\ref{obs:L8m800seesawnum}, and $\Phi^1(\cdot,F)=-2G_4$ is confirmed from the definition of $\Phi^1$ by Observation~\ref{obs:L8m800lift}. It is also forced: with another nonzero algebraic constant the non-unit part $-\frac23\log\frac{\sqrt6+1}{\sqrt6-1}$, which Proposition~\ref{prop:L8arch} gives exactly, would not be matched, and Baker's theorem for the three logarithms of $\varepsilon_F$, $\frac{\sqrt6+1}{\sqrt6-1}$ and $3+2\sqrt2$ would give a contradiction. (3) From \cite{CL20} we use that $\Theta(\tau,L)$ is a harmonic Maass form for $\mathrm{SL}_2(\Z)$ of type $\rho_{-L}$ with $\xi_1\Theta=\vartheta$, the explicit part of its holomorphic coefficients, and that all remaining coefficients, including those at exponents $\le0$, are in $\frac1{\kappa_L}\Z\log\varepsilon_L$ (their Theorem~4.5 and Proposition~5.5); the bound $w\in\frac1{147456}\Z$ could be weakened by many orders of magnitude without effect, since any bound $\mathrm{den}(y)<5\cdot10^{345}$ suffices. (4) As for $\frac1{160}$ and $\frac1{156832}$, the step from the Green value to $y$ uses Theorem~\ref{thm:L8mot} and the constant $c=1$ of Theorem~\ref{thm:L8archlog2}. Unlike those two series, $\frac1{800}$ needs no matching sections and no bound for $\kappa$ of \cite{BLY}: Lemma~\ref{lem:L8m800CL} is not used either, since $\vartheta(\tau,L_6)$ already contains $g,\bar g$.
 \end{remark}
+
+\begin{proposition}[the single small CM point formula at $\frac1{800}$]\label{prop:L8m800smallcm}
+Let $L$ and $F$ be as in Proposition~\ref{prop:L8m800seesaw}, write $\langle x,y\rangle=\sum_\mu x_\mu y_\mu$ for the bilinear pairing, $R_k=2i\partial_\tau+kv^{-1}$, $L_k=-2iv^2\partial_{\bar\tau}$, $\xi_k G=v^{k-2}\overline{L_kG}$, $D=q\frac{d}{dq}$, and let
+\[
+\Theta_L(\tau,z)=v\sum_{\lambda\in L'}e\bigl(Q(\lambda_{z^\perp})\tau+Q(\lambda_z)\bar\tau\bigr)\mathfrak e_{\lambda+L},\qquad \Phi^1(z,F)=\frac1{4\pi}\int^{\rm reg}_{\mathcal F}\bigl\langle R_{-2}F(\tau),\Theta_L(\tau,z)\bigr\rangle\,\frac{du\,dv}{v^2},
+\]
+with $\lambda_z$ the projection to the negative definite plane $z$, and $\int^{\rm reg}_{\mathcal F}g\,d\mu$ the constant term at $s=0$ of $\lim_{T\to\infty}\int_{\mathcal F_T}g\,v^{-s}d\mu$, where $\mathcal F_T=\{|u|\le\frac12,\ |\tau|\ge1,\ v\le T\}$ (this is $\Phi^1$ of \cite[(5.1)]{BEYinv}, with their Siegel theta function and Borcherds' regularization \cite{Bor98}). For $Q\in\{Q_1,Q_1'\}$ let $U=U_Q$, $N=N_Q$, $P=P_Q$, $M=N\oplus P$, $H=H_Q$, $\pi=\pi_Q$ be as in Lemma~\ref{lem:L8m800glue}, and $F_M=\sum_{(\alpha,\beta)\in H^\perp}F_{\pi(\alpha,\beta)}\mathfrak e_{(\alpha,\beta)}$.
+\begin{itemize}
+\item[(a)] Let $G\colon\mathfrak H\to\mathbb C[N'/N]$ be smooth, of weight $1$ and type $\rho_N$, with $G(\tau)=O(e^{cv})$ as $v\to\infty$ for some $c$, and with $\xi_1G=\theta_{N(-1)}$. Then $G=G^++G^-$, with $G^+$ holomorphic, each $G^+_\alpha$ a Laurent series in $q^{1/96}$ with finitely many negative exponents, and
+\begin{equation}\label{eq:L8m800Gminus}
+G^-_\alpha(\tau)=\overline{b_\alpha(0)}\log v-\sum_{n>0}\overline{b_\alpha(n)}\,\Gamma(0,4\pi nv)\,e(-n\tau),\qquad \theta_{N(-1)}=\sum_{\alpha}\sum_{n\ge0}b_\alpha(n)q^n\mathfrak e_\alpha,
+\end{equation}
+and
+\[
+\Phi^1(w(Q),F)=\mathrm{CT}\,\bigl\langle F_M,[\theta_P,G^+]_1\bigr\rangle=\mathrm{CT}\sum_{(\alpha,\beta)\in H^\perp}F_{\pi(\alpha,\beta)}\,[\theta_{P,\beta},G^+_\alpha]_1,\qquad [g,h]_1=(Dg)h-g\,Dh .
+\]
+\item[(b)] With $\sigma$, $\theta$ and $C=\theta-\sigma^*\theta$ as in Proposition~\ref{prop:L8m800seesaw}, for every $G'$ as in (a) with $\xi_1G'=C$ in place of $\xi_1G=\theta_{N(-1)}$,
+\[
+\Phi^1(w(Q_1),F)-\Phi^1(w(Q_1'),F)=\mathrm{CT}\sum_{(\alpha,\beta)\in H_{Q_1}^\perp}F_{\pi_{Q_1}(\alpha,\beta)}\,[\theta_\beta,G'^+_\alpha]_1 .
+\]
+\end{itemize}
+So (a) is the single-point form of \cite[Theorem~5.5]{BEYinv} used in the proof of Proposition~\ref{prop:L8m800seesaw}, and (b), with $\Phi^1(\cdot,F)=-2G_4$, is \eqref{eq:L8m800seesaw} itself, for every preimage $G'$ of $C$, without a preimage of $\theta_{N(-1)}$.
+\end{proposition}
+
+\begin{proof}
+\emph{Step 0: conventions.} $\rho_L$ is the Weil representation of \cite[\S2]{BEYinv}: $\rho_L(T)\mathfrak e_\mu=e(Q(\mu))\mathfrak e_\mu$, $\rho_L(S)\mathfrak e_\mu=e(\frac{b^--b^+}8)|L'/L|^{-1/2}\sum_\nu e(-(\mu,\nu))\mathfrak e_\nu$ for signature $(b^+,b^-)$; it is unitary, so $\langle\bar\rho(\gamma)x,\rho(\gamma)y\rangle=\langle x,y\rangle$, and $\rho_{N\oplus P}=\rho_N\otimes\rho_P$. By \cite[Theorem~4.1]{Bor98}, $\Theta_L(\cdot,z)$ has weight $0$ and type $\rho_L$, $\theta_P$ weight $1$ and type $\rho_P$, $\theta_{N(-1)}$ weight $1$ and type $\rho_{N(-1)}=\bar\rho_N$, and therefore $\Theta_N:=v\,\overline{\theta_{N(-1)}}=v\sum_{\lambda\in N'}e(Q(\lambda)\bar\tau)\mathfrak e_{\lambda+N}$ has weight $-1$ and type $\rho_N$. We use: $R$ and $L$ commute with the slash operators (raising, resp.\ lowering the weight by $2$); they are derivations, $R_{k+l}(ab)=(R_ka)b+a(R_lb)$, $L(ab)=(La)b+a(Lb)$; $-\Delta_k=L_{k+2}R_k+k=R_{k-2}L_k$ and $\Delta_k=-\xi_{2-k}\xi_k$; $L$ kills holomorphic functions; $R_{-1}(v\bar h)=0$ for holomorphic $h$ \cite[\S3.1]{BEYinv}. For a smooth $\varphi$ and $\psi$,
+\[
+d(\varphi\,d\tau)=-(L_2\varphi)\,d\mu,\qquad d(v^{-2}\psi\,d\bar\tau)=-(R_{-2}\psi)\,d\mu,\qquad d\mu=\frac{du\wedge dv}{v^2},
+\]
+since $d\bar\tau\wedge d\tau=2i\,du\wedge dv$ and $v^2\partial_\tau(v^{-2}\psi)=\partial_\tau\psi+iv^{-1}\psi$; the forms are $\mathrm{SL}_2(\Z)$-invariant when $\varphi$ has weight $2$ and $\psi$ weight $-2$.
+
+\emph{Step 1: restriction to $M$.} We have $M\subset L\subset L'\subset M'=N'\oplus P'$, and $H^\perp=L'/M$. For $y$ of type $\rho_M$ put $y^L=\sum_{\alpha\in L'/M}y_\alpha\mathfrak e_{\alpha+L}$. Then $\langle x,y^L\rangle=\langle x_M,y\rangle$ for $x\in\mathbb C[L'/L]$, with $(x_M)_\alpha=x_{\alpha+L}$ on $L'/M$ and $0$ elsewhere, and $y\mapsto y^L$ intertwines $\rho_M$ with $\rho_L$: for $T$ because $Q(\alpha)=Q(\alpha+L)$, and for $S$ because $\sum_{\delta\in L/M}e(-(\alpha,\delta))$ is $|L/M|$ if $\alpha\in L'$ and $0$ otherwise, and $|M'/M|=|L/M|^2|L'/L|$ (the factors $e(\frac{b^--b^+}8)$ agree). By unitarity $x\mapsto x_M$ intertwines $\bar\rho_L$ with $\bar\rho_M$ (this is \cite[Lemma~3.7]{BEYinv}). So $F_M$ is weakly holomorphic of weight $-2$ and type $\bar\rho_M$, with the same coefficients as $F$; in the coordinates of Lemma~\ref{lem:L8m800glue} it is the vector of the proposition. At $z=w(Q)=U$, every $\lambda\in L'$ is $\lambda_N+\lambda_P$ with $\lambda_N=\lambda_z\in N'$ and $\lambda_P=\lambda_{z^\perp}\in P'$, and $L'$ is the union of the cosets $\alpha+M$, $\alpha\in L'/M$; splitting the sum defining $\Theta_L$ accordingly,
+\[
+\Theta_L(\tau,w(Q))=\bigl(\theta_P(\tau)\otimes\Theta_N(\tau)\bigr)^L,\qquad \bigl\langle R_{-2}F,\Theta_L(\tau,w(Q))\bigr\rangle=\bigl\langle R_{-2}F_M,\theta_P\otimes\Theta_N\bigr\rangle .
+\]
+This is an identity of functions on $\mathfrak H$ (all sums converge absolutely), so the regularized integrals agree.
+
+From now on let $h\in M_{1,\bar\rho_N}$ be holomorphic, $h=\sum_\alpha\sum_{n\ge0}b_\alpha(n)q^n\mathfrak e_\alpha$, and $G$ as in (a) with $\xi_1G=h$; put $\bar h_0=\sum_\alpha\overline{b_\alpha(0)}\mathfrak e_\alpha$, $n_1>0$ the smallest positive exponent of $h$, and
+\[
+g_h(\tau)=\bigl\langle R_{-2}F_M,\theta_P\otimes v\bar h\bigr\rangle,\qquad A_h=\mathrm{CT}\,\bigl\langle F_M,(D\theta_P)\otimes\bar h_0\bigr\rangle .
+\]
+For $h=\theta_{N(-1)}$, $v\bar h=\Theta_N$, $\bar h_0=\mathfrak e_0$ and $A_h=\sum_{\lambda}Q(\lambda)c_{\lambda+L}(-Q(\lambda))$, the sum over $\lambda\in L'\cap U^\perp$ (these are the $\lambda_P$ with $(0,\lambda_P+P)\in H^\perp$); here $c_\mu(m)$ are the coefficients of $F$.
+
+\emph{Step 2: the preimage.} $\Delta_1G=-\xi_1\xi_1G=-\xi_1h=0$, so $G$ is harmonic, and $L_1G=v\bar h$, because $\overline{L_1G}=v\,\xi_1G$. For $n>0$, $\xi_1\bigl(\Gamma(0,4\pi nv)e(-n\tau)\bigr)=-q^n$ and $\xi_1(\log v)=1$, and $\xi_1$ is antilinear, so $G^-$ defined by \eqref{eq:L8m800Gminus} (the series converges absolutely, $b_\alpha(n)$ growing polynomially) satisfies $\xi_1G^-=h$ and $G^-=O(\log v)$. Hence $G^+=G-G^-$ is holomorphic; it has type $\rho_N$ under $T$ because $G$ and $G^-$ do ($b_\alpha(n)\ne0$ only for $n\equiv-Q(\alpha)\bmod1$), so $G^+_\alpha e(-Q(\alpha)\tau)$ is a holomorphic function of $q$ on $0<|q|<1$, and $G^+=O(e^{c'v})$ leaves only finitely many negative exponents.
+
+\emph{Step 3: the integrand is exact.} Put $X=(R_1\theta_P)\otimes G-\theta_P\otimes R_1G$, of weight $4$ and type $\rho_M$; the terms $v^{-1}\theta_P\otimes G$ cancel, so $X=2i(\partial_\tau\theta_P\otimes G-\theta_P\otimes\partial_\tau G)$. Since $L_3R_1\theta_P=-\Delta_1\theta_P-\theta_P=-\theta_P$ and $L_3R_1G=-G$,
+\[
+L_4X=-\theta_P\otimes G+R_1\theta_P\otimes L_1G+\theta_P\otimes G=R_1\theta_P\otimes v\bar h .
+\]
+Let $\psi=\langle F_M,\theta_P\otimes v\bar h\rangle$, of weight $-2$. As $R_{-1}(v\bar h)=0$, $R_{-2}\psi=g_h+\langle F_M,R_1\theta_P\otimes v\bar h\rangle=g_h+L_2\langle F_M,X\rangle$, because $L F_M=0$. With Step~0 this gives the identity of invariant forms
+\begin{equation}\label{eq:L8m800omega}
+g_h\,d\mu=d\omega,\qquad \omega=\langle F_M,X\rangle\,d\tau-v^{-2}\langle F_M,\theta_P\otimes v\bar h\rangle\,d\bar\tau .
+\end{equation}
+
+\emph{Step 4: the zero modes.} Insert the expansions $F_\mu=\sum c_\mu(m)q^m$ (with $c_\mu(m)=O(e^{4\pi\sqrt{|m|}})$, $c_\mu(m)=0$ for $m<-1$, and $c_\mu(-1)=\delta_{\mu,0}$), $\theta_{P,\beta}=\sum r_\beta(a)q^a$ and $h$; $R_{-2}(q^m)=(-4\pi m-2v^{-1})q^m$, and a product $q^mq^a\overline{q^n}$ has $u$-frequency $m+a-n$ and modulus $e^{-2\pi v(m+a+n)}$. So, for $v\ge1$,
+\[
+\int_{-1/2}^{1/2}g_h(u+iv)\,du=\sum_{(\alpha,\beta)\in H^\perp}\sum_{a,n\ge0}c_{\pi(\alpha,\beta)}(n-a)\,r_\beta(a)\,\overline{b_\alpha(n)}\,\bigl(4\pi(a-n)v-2\bigr)e^{-4\pi nv}=4\pi vA_h-2\,\mathrm{CT}\langle F_M,\theta_P\otimes\bar h_0\rangle+O(e^{-4\pi n_1v}),
+\]
+the sum over $n>0$ converging absolutely and uniformly on $v\ge1$ (the number of $a\le n+1$ and the sizes of $r_\beta(a)$, $b_\alpha(n)$ grow polynomially, $c(n-a)=O(e^{4\pi\sqrt n})$). In the same way the zero mode of $\psi$ at height $v$ is $v\,\mathrm{CT}\langle F_M,\theta_P\otimes\bar h_0\rangle+O(ve^{-4\pi n_1v})$, and that of $\langle F_M,X\rangle$ at height $T$ is
+\[
+-4\pi\,\mathrm{CT}\langle F_M,[\theta_P,G^+]_1\rangle-4\pi\log T\cdot A_h-T^{-1}\mathrm{CT}\langle F_M,\theta_P\otimes\bar h_0\rangle+O(e^{-4\pi n_1T}),
+\]
+from $X=X^++X^-$: on $G^+$, $2i\partial_\tau=-4\pi D$, so $\langle F_M,X^+\rangle=-4\pi\langle F_M,[\theta_P,G^+]_1\rangle$, a Laurent series in $q$ (its exponents are integers by the type), whose $u$-integral is its constant term; the term $\bar h_0\log v$ of $G^-$ gives $2i(\partial_\tau\theta_P\otimes\bar h_0\log v-\theta_P\otimes\bar h_0\,\frac1{2iv})$; and the terms with $n>0$ have modulus $O(e^{-4\pi nT})$ after pairing at frequency $0$.
+
+\emph{Step 5: the regularized integral is a limit.} Assume $A_h=0$. By Fubini on $[-\frac12,\frac12]\times[1,T]$, $\int_{\mathcal F_T}g_hv^{-s}d\mu=\int_{\mathcal F_1}g_hv^{-s}d\mu+\int_1^Ta_0(v)v^{-2-s}dv$, with $a_0(v)$ the zero mode of Step~4, which is a constant plus $O(e^{-4\pi n_1v})$. So the limit $T\to\infty$ exists and is holomorphic for $\mathrm{Re}\,s>-1$, and its value at $s=0$ is $\lim_{T\to\infty}\int_{\mathcal F_T}g_h\,d\mu$. (In general a term $4\pi vA_h$ remains, and \cite[Lemma~5.1]{BEYinv} subtracts $A_h\log T$.)
+
+\emph{Step 6: Stokes.} $\omega$ is smooth on $\mathfrak H$ and $\mathrm{SL}_2(\Z)$-invariant, so in $\int_{\partial\mathcal F_T}\omega$ the two vertical sides cancel (they are exchanged by $T$ with opposite orientations), as do the two halves of the arc $|\tau|=1$ (exchanged by $S$), and only the top side, traversed from $\frac12+iT$ to $-\frac12+iT$, remains. On it $d\tau=d\bar\tau=du$. By \eqref{eq:L8m800omega} and Step~4,
+\[
+\int_{\mathcal F_T}g_h\,d\mu=-\int_{-1/2}^{1/2}\Bigl(\langle F_M,X\rangle-T^{-2}\psi\Bigr)(u+iT)\,du=4\pi\,\mathrm{CT}\langle F_M,[\theta_P,G^+]_1\rangle+4\pi A_h\log T+O(T^{-1}).
+\]
+So if $A_h=0$, then $\frac1{4\pi}\int^{\rm reg}_{\mathcal F}g_h\,d\mu=\mathrm{CT}\langle F_M,[\theta_P,G^+]_1\rangle$.
+
+\emph{Step 7: the two cases.} (a) Take $h=\theta_{N(-1)}$. A vector $0\ne\lambda\in L'\cap U^\perp$ has $Q(\lambda)>0$, and $c_{\lambda+L}(-Q(\lambda))\ne0$ would need $Q(\lambda)=1$ and $\lambda\in L$, i.e.\ $\lambda\in P$ with $Q(\lambda)=1$; but $Q(P)\subset3\Z$. So $A_h=0$, and Steps~1, 5 and~6 give (a). (b) $\sigma$ is an isometry of the discriminant form of $N$, so $\sigma^*$ commutes with $\rho_N$ (the formulas for $\rho_N(T)$, $\rho_N(S)$ only involve $Q$ and $(\ ,\ )$), and $C\in M_{1,\bar\rho_N}$ has no constant term (Proposition~\ref{prop:L8m800seesaw}), so $\bar h_0=0$ and $A_h=0$ for $h=C$. By Step~1 at $Q_1'$ in the coordinates of Lemma~\ref{lem:L8m800glue}, in which $N_{Q_1'}(-1)$ and $P_{Q_1'}$ have the same theta function $\theta$ as for $Q_1$, and with the substitution $(\alpha,\beta)=(\sigma\alpha_0,\beta_0)$, $(\sigma\times1)(H_{Q_1}^\perp)=H_{Q_1'}^\perp$ ($\sigma\times1$ is an isometry mapping $H_{Q_1}$ onto $H_{Q_1'}$) and $\pi_{Q_1'}\circ(\sigma\times1)=\pi_{Q_1}$ (Lemma~\ref{lem:L8m800glue}),
+\[
+\bigl\langle R_{-2}F,\Theta_L(\tau,w(Q_1'))\bigr\rangle=\sum_{(\alpha_0,\beta_0)\in H_{Q_1}^\perp}(R_{-2}F)_{\pi_{Q_1}(\alpha_0,\beta_0)}\,\theta_{\beta_0}\,v\,\overline{\theta_{\sigma\alpha_0}}=\bigl\langle R_{-2}F_{M_{Q_1}},\theta_P\otimes v\,\overline{\sigma^*\theta}\bigr\rangle .
+\]
+So the difference of the integrands at $w(Q_1)$ and $w(Q_1')$ is $g_C$ for $M=M_{Q_1}$. Both regularized integrals are limits of truncated integrals by Step~5 (with $h=\theta$ and $h=\sigma^*\theta$, both with $A_h=0$ by the argument of (a)), so their difference is $\lim_T\int_{\mathcal F_T}g_C\,d\mu$, and Step~6 with $h=C$, $G=G'$ gives (b).
+\end{proof}
+
+The formula does not depend on the choice of $G$: two choices differ by a weakly holomorphic form $W$ of weight $1$ and type $\rho_N$, and $\langle F_M,[\theta_P,W]_1\rangle$ is a weakly holomorphic modular form of weight $2$ for $\mathrm{SL}_2(\Z)$, whose constant term is $0$. Preimages $G$ as in (a) exist (\cite[\S3.3]{BEYinv}, and \cite{CL20} for the cuspidal part), but (b) only uses the one constructed in the proof of Theorem~\ref{thm:L8m800y0}. Step~6 is the argument of the proof of \cite[Theorem~5.4]{BEYinv}, written for one point: there the integrand is first moved by the self-adjointness of $R$ and then written as $L$ of a Rankin--Cohen bracket of $\theta_P$ with $E'_N$; here, with $j=1$, the form $\omega$ of \eqref{eq:L8m800omega} does both at once, and the only boundary term is the constant term.
+
+\begin{observation}[the lift at $\frac1{800}$ from its definition]\label{obs:L8m800lift}
+Build $F$ as $\sum_{\gamma\in\Gamma_0(4)\backslash\mathrm{SL}_2(\Z)}(f|_{-2}\gamma)\,\bar\rho_L(\gamma)^{-1}\mathfrak e_0$, $f=\eta(2\tau)^4/\eta(4\tau)^8$, with $\rho_L$ as in Step~0; it satisfies the transformation laws under $S$ and $T$ to $10^{-36}$, has principal part $q^{-1}\mathfrak e_0$, and its $489$ nonzero coefficients up to $q^{30}$ are integers to $10^{-30}$. Computing $\Phi^1(z,F)$ from its definition, as $\frac1{4\pi}$ times the integral over $\mathcal F_1$ (Gauss--Legendre, $20^2$ and $32^2$ nodes) plus $\int_1^\infty a_0(v)v^{-2}dv$ in closed form with exponential integrals (the zero mode of Step~4, about $2\cdot10^4$ lattice vectors), gives
+\[
+\Phi^1(w(Q_1),F)=2.0560872405920,\qquad \Phi^1(w(Q_1'),F)=1.3115509518187,
+\]
+equal to $-2G_4(Q_1)$, $-2G_4(Q_1')$ of Observation~\ref{obs:L8m800} to $3\cdot10^{-13}$, and at the two non-CM points $(0.17+1.33i,\,-0.29+0.71i)$ and $(-0.41+1.12i,\,0.08+0.93i)$ it equals $-2G_4$ (from Lemma~\ref{lem:L8archeichler}) to $2\cdot10^{-13}$. The identity \eqref{eq:L8m800omega} was also checked symbolically, in exact arithmetic at three points, for a scalar example with $G$ containing the terms $\log v$ and $\Gamma(0,4\pi nv)e(-n\tau)$ of \eqref{eq:L8m800Gminus}.
+\end{observation}
+
+The computation is \repofile{scripts/l8_800/smallcm_lift_800.py}, output \repofile{data/anomalous/families/motz/l8_800_smallcm.txt}; the values are floating point, not interval-certified. It confirms the normalization $\Phi^1(\cdot,F)=-2G_4$ of Proposition~\ref{prop:L8m800seesaw} and Remark~\ref{rem:L8archcal}(1) directly from the definition of $\Phi^1$, independently of \cite[(4.2) and Proposition~4.7]{BEYinv}.
 
 \begin{observation}[the averages to $17$ digits]\label{obs:L8hpvals}
 We ran the route of Remark~\ref{rem:L8hp} with one path integral per point: we take $\tau$, $W_8\tau$, $\tau/(8\tau+1)$ or $W_8$ of the latter, whichever has its vertical path at distance more than $0.02$ from the $\Gamma_0(8)$-images of $u_\pm$. It gives $F(n)=\frac{\sqrt n}8V(n)$ for all $22$ values $n\equiv2,3\pmod4$ with $n\le43$, to about $17$ digits (\texttt{scripts/l8\_m32/hp\_avg.py}, \texttt{data/anomalous/families/motz/l8\_hp\_avg.txt}). Here $L_p=\log\frac{x+y\sqrt2}{x-y\sqrt2}$, where $x^2-2y^2=\pm p$ with $y\ge1$ minimal, and $u=\log(1+\sqrt2)$.
