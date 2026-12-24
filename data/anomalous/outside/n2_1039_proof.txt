@@ -1,0 +1,3 @@
+(1) lem:MTident symbolic n<16: True ; at t=1 exact n<80: True
+(2) steps of thm:N21039 and (N2'_1039), 5<=p<400: 76 / 76
+(3) at the 164 primes 11<=p<1000: {'A0': 164, 'A1': 164, 'A2a': 164, 'A2b': 164, 'u': 164, 'law': 164}

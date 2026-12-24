@@ -6130,7 +6130,67 @@ Let $f$, $\sigma$ be the two solutions of the Franel recurrence of Lemma~\ref{le
 (N2$'_{1039}$), (N2$'_{\rm L9}$) and the two congruences $u_{p-1}\equiv\chi c^{p-1}(1+\frac32\chi p^2L)\pmod{p^3}$ of Proposition~\ref{prop:NNred}(3) (that is, $\sum_{k<p}\binom{p-1}k^2\binom{2k}k\equiv\chi9^{p-1}(1+\frac32\chi p^2L)$ and $\sum_{3k<p}\frac{(3k)!}{27^kk!^3}\prod_{i\le3k}(1-\frac pi)\equiv\chi9^{p-1}(1+\frac32\chi p^2L)$) hold at all $165$ primes $7\le p<1000$, and the two congruences of Proposition~\ref{prop:NN1039forms}(2), (3) at $7\le p<300$. The proofs above are checked step by step: Lemma~\ref{lem:NNrefl} exactly for the four families and $N\le30$; the closed forms of $T_{p-1}(-p)$, Sheppard's form and $\varrho_{p-1}(-p)\equiv T_{p-1}(-p)\pmod{p^3}$ for $p<60$; Lemma~\ref{lem:Unsid} for $n,s\le12$ and the four auxiliary sums for $n\le14$; the integer forms of the three class sums of L9 (exactly, $m\le30$) and their values modulo $p$ ($7\le p<400$); the steps of (2) of Theorem~\ref{thm:L9NN1} at $11\le p<400$; and Proposition~\ref{prop:NN1039forms}(1) for $n<40$ (\repofile{scripts/NN\_four/nn\_four\_proofs.py}, \repofile{data/anomalous/outside/NN\_four.txt}).
 \end{observation}
 
-So for L9 the inputs of Theorem~\ref{thm:T1four} reduce to (N2), that is, to the single congruence (N2$'_{\rm L9}$), or equivalently, now that (N1) is proved, to the congruence for $u_{p-1}$ modulo $p^3$ in Observation~\ref{obs:NNsingle}, which is a terminating ${}_3F_2(\frac{1-p}3,\frac{2-p}3,\frac{3-p}3;1,1;1)$. For $(10,3,9)$, (N2) is the single congruence (N2$'_{1039}$), and given (N2), (N1) is the congruence $\sum_{k<p}\binom{p-1}k^2\binom{2k}k\equiv\chi9^{p-1}(1+\frac32\chi p^2L)\pmod{p^3}$ (Proposition~\ref{prop:NNred}(3)); modulo $p$, (N2$'_{1039}$) reduces to $\sum_{k\le(p-1)/2}\binom{2k}k\equiv\chi\pmod p$ (the terms $j>\frac{p-1}2$ are $\binom{2i}i$ times $1+O(p)$, $i=p-1-j$, and the middle term is $\equiv\binom{p-1}{(p-1)/2}$), so both are refinements modulo $p^3$ of congruences for truncated central binomial sums. We have not proved them.
+So for L9 the inputs of Theorem~\ref{thm:T1four} reduce to (N2), that is, to the single congruence (N2$'_{\rm L9}$), or equivalently, now that (N1) is proved, to the congruence for $u_{p-1}$ modulo $p^3$ in Observation~\ref{obs:NNsingle}, which is a terminating ${}_3F_2(\frac{1-p}3,\frac{2-p}3,\frac{3-p}3;1,1;1)$. For $(10,3,9)$, (N2) is the single congruence (N2$'_{1039}$), which we now prove; given (N2), (N1) is the congruence $\sum_{k<p}\binom{p-1}k^2\binom{2k}k\equiv\chi9^{p-1}(1+\frac32\chi p^2L)\pmod{p^3}$, which reduces to one congruence modulo $p$ (Proposition~\ref{prop:N11039red}).
+
+\noindent\emph{(N2) for $(10,3,9)$.} Up to a shift of the index, the sum in (N2$'_{1039}$) is the truncation at $t=1$ of $\sum_kt^k/(k\binom{2k}k)$, and for these truncations Mattarei and Tauraso have an exact identity \cite[Theorem~5.2]{MT11}; we include a short proof.
+
+\begin{lemma}[an inverse central binomial sum]\label{lem:MTident}
+Let $u_k(x)$ be the Lucas sequence $u_0=0$, $u_1=1$, $u_k=xu_{k-1}-u_{k-2}$. For every $n\ge1$, as polynomials in $t$,
+\[
+\binom{2n}n\sum_{k=1}^n\frac{t^{k-1}}{k\binom{2k}k}=\sum_{k=1}^n\binom{2n}{n-k}\frac{u_k(t-2)}k .
+\]
+In particular, since $u_k(-1)=\bigl(\frac k3\bigr)$, $\binom{2n}n\sum_{k=1}^n\frac1{k\binom{2k}k}=\sum_{k=1}^n\binom{2n}{n-k}\bigl(\frac k3\bigr)\frac1k$.
+\end{lemma}
+\begin{proof}
+Write $t=\alpha+2+\alpha^{-1}$, so that $u_k(t-2)=(\alpha^k-\alpha^{-k})/(\alpha-\alpha^{-1})$, and put $C_n=\binom{2n}n$ and $P_n(z)=(z+2+z^{-1})^n=\sum_{k=-n}^n\binom{2n}{n-k}z^k$. For a Laurent polynomial $g(z)$ without a term $z^{-1}$, let $\int_1^\alpha g$ be the value at $\alpha$ of its primitive that vanishes at $z=1$. Since $\int_1^\alpha(z^{k-1}+z^{-k-1})=(\alpha^k-\alpha^{-k})/k$, the right side times $\alpha-\alpha^{-1}$ is $R_n=\int_1^\alpha(P_n(z)-C_n)\,z^{-1}$. With $w=z^{1/2}+z^{-1/2}$ and $d=z^{1/2}-z^{-1/2}$, so that $P_n=w^{2n}$, $z-z^{-1}=wd$ and $w^2-d^2=4$,
+\[
+\frac d{dz}\Bigl[(z-z^{-1})P_{n-1}(z)\Bigr]=\frac{w^{2n-2}}z\bigl(w^2-2+(n-1)d^2\bigr)=\frac{w^{2n-2}}z\bigl(nw^2-4n+2\bigr)=\frac{nC_n}z\Bigl(\frac{P_n(z)}{C_n}-\frac{P_{n-1}(z)}{C_{n-1}}\Bigr),
+\]
+since $nC_n/C_{n-1}=4n-2$. The bracket on the right has no constant term, so integrating from $1$ to $\alpha$ gives $R_n/C_n-R_{n-1}/C_{n-1}=(\alpha-\alpha^{-1})P_{n-1}(\alpha)/(nC_n)$, and $P_{n-1}(\alpha)=t^{n-1}$. Hence $D_n=R_n/((\alpha-\alpha^{-1})C_n)$ satisfies $D_n-D_{n-1}=t^{n-1}/(nC_n)$ and $D_0=0$, which is the claim. For $t=1$, $\alpha$ is a primitive cube root of unity, and $u_k(-1)$ runs through $0,1,-1$ periodically.
+\end{proof}
+
+\begin{theorem}[(N2) for $(10,3,9)$]\label{thm:N21039}
+For every prime $p\ge5$, with $\chi=\chi_{-3}(p)$ and $L=L(3-p,\chi_{-3})$,
+\[
+\sum_{j=0}^{p-1}\frac{p\,j!^2}{(2j+1)!}\equiv\chi+\tfrac32\,p^2L\pmod{p^3}.
+\]
+So (N2$'_{1039}$) holds, and by Corollary~\ref{cor:NNtwo}(1) (N2), $p^2s_p\equiv\chi+\frac32p^2L\pmod{p^3}$, holds for $(10,3,9)$ at every prime $p\ge7$. In particular $u_{p-1}\equiv\chi9^{p-1}\pmod{p^2}$ (Proposition~\ref{prop:NNred}(3)).
+\end{theorem}
+\begin{proof}
+Let $S$ be the sum. With $k=j+1$, $k\binom{2k}k=2(2j+1)!/j!^2$, so $S=2p\sum_{k=1}^p\frac1{k\binom{2k}k}=2p\Sigma+\frac2{\binom{2p}p}$ with $\Sigma=\sum_{k=1}^{p-1}\frac1{k\binom{2k}k}$; here $p\Sigma$ is $p$-integral, since $v_p\binom{2k}k\le1$ for $k<p$. Multiply Lemma~\ref{lem:MTident} at $n=p$, $t=1$ by $p$. The term $k=p$ on the left is $1$ and on the right $\chi$. For $0<k<p$, $\binom{2p}{p-k}=\frac{2p}{p-k}\binom{2p-1}{p-k-1}$ and $\binom{2p-1}i\equiv(-1)^i\pmod p$, so $\binom{2p}{p-k}\equiv-2p(-1)^k/k\pmod{p^2}$. With $\binom{2p}p\equiv2\pmod{p^3}$,
+\[
+2p\Sigma+1\equiv\chi-2p^2\sum_{k=1}^{p-1}\frac{(-1)^k(\frac k3)}{k^2}\pmod{p^3},\qquad\text{so}\qquad S\equiv\chi+2p^2E\pmod{p^3},\quad E=-\sum_{k=1}^{p-1}\frac{(-1)^k(\frac k3)}{k^2}.
+\]
+The weight $-(-1)^k(\frac k3)$ is $1,1,0,-1,-1,0$ for $k\equiv1,\dots,6\pmod6$, so $E=A_1+A_2-A_4-A_5$ with $A_a=\sum_{0<k<p,\,k\equiv a\,(6)}k^{-2}$. The map $k\mapsto p-k$ preserves $k^{-2}$ modulo $p$ and sends the class $a$ to $p-a$: for $p\equiv1\pmod6$ it gives $A_1\equiv A_0$, $A_2\equiv A_5$, $A_4\equiv A_3$, so $E\equiv A_0-A_3$, and for $p\equiv5\pmod6$ it gives $A_1\equiv A_4$, $A_2\equiv A_3$, $A_5\equiv A_0$, so $E\equiv A_3-A_0$. Since $A_0=\frac1{36}H^{(2)}_{\lfloor p/6\rfloor}$ and $A_0+A_3=\frac19H^{(2)}_{\lfloor p/3\rfloor}$, with $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac92\chi L$ and $H^{(2)}_{\lfloor p/6\rfloor}\equiv\frac{45}2\chi L$ (proof of Theorem~\ref{thm:legalpha}),
+\[
+E\equiv\chi\Bigl(\tfrac1{18}H^{(2)}_{\lfloor p/6\rfloor}-\tfrac19H^{(2)}_{\lfloor p/3\rfloor}\Bigr)\equiv\bigl(\tfrac54-\tfrac12\bigr)L=\tfrac34L\pmod p .
+\]
+So $S\equiv\chi+\frac32p^2L$. The last statement is Proposition~\ref{prop:NNred}(3), whose weak form needs only (N2).
+\end{proof}
+
+With (N2) proved, the Casoratian $p^2u_p\tilde s_{p-1}-u_{p-1}\,p^2\tilde s_p=-\frac12c^{p-1}$ (proof of Theorem~\ref{thm:NN6AL5}), in which $u_p\equiv3\pmod p$ and $p^2\tilde s_p$ is a known unit modulo $p^3$, determines $\tilde s_{p-1}$ modulo $p$ from $u_{p-1}$ modulo $p^3$ and conversely; so (N1) is equivalent to the congruence for $u_{p-1}$ above, and its first two digits are already proved.
+
+\begin{proposition}[(N1) for $(10,3,9)$ as one congruence modulo $p$]\label{prop:N11039red}
+Let $p\ge7$, $\chi=\chi_{-3}(p)$, $L=L(3-p,\chi_{-3})$, $q_3=q_p(3)$, $\lambda_3=\frac1p\log_p(3^{p-1})$, and
+\[
+A_1=\sum_{k=0}^{p-1}\binom{2k}kH_k,\qquad A_2=\sum_{k=0}^{p-1}\binom{2k}k\bigl(2H_k^2-H^{(2)}_k\bigr).
+\]
+Then $A_1\equiv-\chi\lambda_3\pmod p$, and (N1) for $(10,3,9)$ at $p$ is equivalent to
+\[
+\text{(N1$'_{1039}$)}\qquad A_2-\frac2p\bigl(A_1+\chi\lambda_3\bigr)\equiv2\chi q_3^2+\tfrac92L\pmod p .
+\]
+\end{proposition}
+\begin{proof}
+Since $\binom{p-1}k^2=\prod_{i\le k}(1-\frac pi)^2\equiv1-2pH_k+p^2(2H_k^2-H^{(2)}_k)\pmod{p^3}$, $u_{p-1}\equiv A_0-2pA_1+p^2A_2\pmod{p^3}$ with $A_0=\sum_{k<p}\binom{2k}k\equiv\chi-\frac{p^2}3B_{p-2}(\frac13)\equiv\chi-3p^2L\pmod{p^3}$ \cite[Section~8]{MT11}. By the paragraph before the proposition, (N1) is equivalent to $u_{p-1}\equiv\chi9^{p-1}+\frac32p^2L\pmod{p^3}$, and $9^{p-1}=\exp(2p\lambda_3)\equiv1+2p\lambda_3+2p^2q_3^2\pmod{p^3}$. So (N1) is equivalent to $-2pA_1+p^2A_2\equiv2p\chi\lambda_3+p^2(2\chi q_3^2+\frac92L)\pmod{p^3}$. Modulo $p^2$ this is $A_1\equiv-\chi\lambda_3\pmod p$, which holds because $u_{p-1}\equiv\chi9^{p-1}\pmod{p^2}$ (Theorem~\ref{thm:N21039}); dividing the rest by $p^2$ gives (N1$'_{1039}$).
+\end{proof}
+
+\begin{observation}[the three sums separately]\label{obs:N11039sums}
+At all $164$ primes $11\le p<1000$,
+\[
+A_1\equiv-\chi\lambda_3-2pL\pmod{p^2},\qquad\sum_{k<p}\binom{2k}kH_k^2\equiv\chi q_3^2-\tfrac12L,\qquad\sum_{k<p}\binom{2k}kH^{(2)}_k\equiv-\tfrac32L\pmod p ,
+\]
+so $A_2\equiv2\chi q_3^2+\frac12L$, and these give (N1$'_{1039}$), hence (N1) and $u_{p-1}\equiv\chi9^{p-1}(1+\frac32\chi p^2L)\pmod{p^3}$, at those primes. Each of the three is a weight-two statement about central binomial sums at the argument $1$, of the kind evaluated by finite polylogarithms at sixth roots of unity in \cite{MT11}; we have not proved them. For L9 the analogous decomposition, $u_{p-1}=3^{p-1}\sum_{k\le p/3}\frac{(3k)!}{27^kk!^3}\prod_{i\le3k}(1-\frac pi)$ expanded in $p$, does not split this way: lattice reduction finds no law for the second digit of $\sum_{k\le p/3}\frac{(3k)!}{27^kk!^3}$, for $\sum_{k\le p/3}\frac{(3k)!}{27^kk!^3}H_{3k}$ modulo $p$, or for the two weight-two sums modulo $p$, in the span of $1,q_2,q_3,q_2^2,q_3^2,q_2q_3,L$ and $\chi$ times these ($58$ primes $11\le p<300$), in line with Remark~\ref{rem:alphaothers}. (\repofile{scripts/NN\_four/n2\_1039\_proof.py}, \repofile{data/anomalous/outside/n2\_1039\_proof.txt}: Lemma~\ref{lem:MTident} symbolically for $n<16$ and at $t=1$ exactly for $n<80$; each step of the proof of Theorem~\ref{thm:N21039} at $5\le p<400$; the expansion of $u_{p-1}$ and the laws above at $11\le p<1000$; the L9 search in \repofile{scripts/NN\_four/l9\_pieces\_nolaw.py}.)
+\end{observation}
 
 \begin{theorem}[the $T_1$ law for the rational $(10,3,9)$ and L9 series, given (N1) and (N2)]\label{thm:T1four}
 Let $(A+Bn,z)$ be one of the eight series of $(10,3,9)$ with $k=\Q$ or one of the three of L9 with $k=\Q$ (Table~\ref{tab:main}; $D_z=-3$ for all eleven), with $X_p=\sum_\ell c_\ell q_p(\ell)$, $X^\lambda_p=\sum_\ell c_\ell\lambda_\ell$, $\lambda_\ell=\frac1p\log_p(\ell^{p-1})$, and $c_z$ as there. Let $p\equiv1\pmod3$ be a prime allowed in Theorem~\ref{thm:eisL} and in (G1$_z$) (Corollary~\ref{cor:G1zeight}, resp.\ Corollary~\ref{cor:G1zL8L9}), with $F(\tau_z)$ a $p$-adic unit. Assume (N1) and (N2) at $p$ and, for L9, $\alpha_p\equiv27L\pmod p$. Then
@@ -6141,7 +6201,7 @@ T_1=\sum_{k<p}(A+Bk)\,s_kz^k\equiv\frac{X^\lambda_p}{4cz}+p\Bigl(\frac{c_z}{2b}+
 \begin{proof}
 This is the proof of Theorems~\ref{thm:leg8748T1} and~\ref{thm:legT1five}, with $(a,b,c)=(10,3,9)$, resp.\ $(9,3,27)$, and $\chi=\chi_{-3}$; we list where its inputs come from. The $U$-law of Proposition~\ref{prop:leg54U}: Lemma~\ref{lem:hform}, Theorem~\ref{thm:clausen}, Proposition~\ref{prop:rhored}(1), the column divisibility (proof of Theorem~\ref{thm:rhoall}), the first-row congruence with the vector $(1,3,2)$ (Corollaries~\ref{cor:rhoall}(1) and~\ref{cor:L1vL9F}), $Uh\equiv h\pmod{p^3}$ (Lemma~\ref{lem:hform}), and $\alpha_p\equiv cL$ (Theorem~\ref{thm:alpha1039}; the hypothesis for L9); in $U(hx^{p+1})$ the input $v_{p-1}\equiv-\chi p\pmod{p^2}$ is Proposition~\ref{prop:NNred}(3) with the weak form of (N2). The top of the companion (Lemma~\ref{lem:leg54ep}): $\Psi_\chi$ is $p$-integral by Proposition~\ref{prop:asd}, resp.\ Proposition~\ref{prop:asdfam}, and Bol's identity and the vanishing of $s_k$ for $\frac{p+1}2\le k<p$ are in Theorem~\ref{thm:wronskian}, which covers both families. Then Proposition~\ref{prop:leg54Gamma} holds verbatim, and with (N1), (N2) and $\alpha_p\equiv cL$ it gives $\Gamma\equiv\frac L2\,h(12cx^2-2bx)$, i.e.\ $\gamma=\frac L2$. (E2$_z$) holds by the proof of Proposition~\ref{prop:L8E2z}, with Lemma~\ref{lem:ramrel}, resp.\ Lemma~\ref{lem:ramrelfam}, for $A+Be_z=0$. The two values: Proposition~\ref{prop:katzeis} gives $\kappa(\theta^{-2}h^\flat)(\tau_z)\equiv-\frac cbc_zL$, and Proposition~\ref{prop:fident} with $\eta_p=1$ (here $m=D_uD_z=9$ is a square) and (G1$_z$) in the form $\kappa\mathcal L(\tau_z)=\log_pW_z$ give $\kappa(\theta h)(\tau_z)=X^\lambda_p$. As in Theorem~\ref{thm:leg8748T1}, $4czT_1\equiv X^\lambda_p-p\bigl(2z\kappa(\theta^{-2}h^\flat)(\tau_z)-2cAz\gamma\bigr)$, which is the claim.
 \end{proof}
-For the three L9 series the hypotheses (N1) and $\alpha_p\equiv27L$ are now proved (Theorem~\ref{thm:L9NN1}, with Lemma~\ref{lem:Tnident}), so for them Theorem~\ref{thm:T1four} holds at every admissible $p$ at which the single congruence (N2$'_{\rm L9}$) of Corollary~\ref{cor:NNtwo} holds; no series is yet covered unconditionally.
+For the three L9 series the hypotheses (N1) and $\alpha_p\equiv27L$ are now proved (Theorem~\ref{thm:L9NN1}, with Lemma~\ref{lem:Tnident}), so for them Theorem~\ref{thm:T1four} holds at every admissible $p$ at which the single congruence (N2$'_{\rm L9}$) of Corollary~\ref{cor:NNtwo} holds. For the eight $(10,3,9)$ series (N2) is proved (Theorem~\ref{thm:N21039}), so Theorem~\ref{thm:T1four} holds at every admissible $p$ at which the single congruence (N1$'_{1039}$) of Proposition~\ref{prop:N11039red} holds. No series is yet covered unconditionally.
 
 \begin{theorem}[Conjecture~\ref{conj:B} for the eleven series, given the $T_1$ law]\label{thm:conjBfour}
 Let $(A+Bn,z)$ be one of the eleven series of Theorem~\ref{thm:T1four}, and let $p\ge11$ be prime to $6\,\mathrm{num}(z)\mathrm{den}(z)AB$ and to the numerator and denominator of $c_z$, such that (N1), (N2) and the $T_1$ law of Theorem~\ref{thm:T1four} hold at $p$ (with $\chi_{-3}(p)$ in front of the $L$-term when $p\equiv2\pmod3$), and, for L9, $\alpha_p\equiv27\chi L$. Write $\chi=\chi_{-3}(p)$, $L=L(3-p,\chi_{-3})$ and $q_p(x)=q_p(\mathrm{num}\,x)-q_p(\mathrm{den}\,x)$. Then
@@ -6178,7 +6238,7 @@ with $q_\ell=q_p(\ell)\bmod p$. For $\frac1{324}$ and $\frac1{54}$ these are the
 
 \begin{remark}[what is proved, and what is left]\label{rem:d2four}
 (1) \emph{Proved.} The closed companions of Lemma~\ref{lem:fourcomp}; (N1), (N2) and $u_{p-1}\equiv c^{p-1}\pmod{p^3}$ for 6A and L5 at every prime (Theorem~\ref{thm:NN6AL5}); the reductions of Proposition~\ref{prop:NNred}; and Theorems~\ref{thm:T1four} and~\ref{thm:conjBfour} as implications.
-(2) \emph{What is left for $(10,3,9)$ and L9.} (N1) and (N2) (Observation~\ref{obs:NNfour}), where for L9 (N1) and $\alpha_p$ are now proved (Theorem~\ref{thm:L9NN1}, Lemma~\ref{lem:Tnident}) and (N2) is the single congruence (N2$'_{\rm L9}$) of Corollary~\ref{cor:NNtwo}, while for $(10,3,9)$ (N2) is (N2$'_{1039}$) and, given it, (N1) is the congruence for $u_{p-1}$ modulo $p^3$ of Proposition~\ref{prop:NNred}(3) (Observation~\ref{obs:NNsingle}), and the congruences for $\hat Y$ of Observation~\ref{obs:Yhatfour}, which are of second order exactly as for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3)). Granted (N1), (N2), and $\alpha_p$ for L9, Conjecture~\ref{conj:B} for the eleven series is equivalent at split ordinary primes to the congruence for $\hat Y$ alone.
+(2) \emph{What is left for $(10,3,9)$ and L9.} (N1) and (N2) (Observation~\ref{obs:NNfour}), where for L9 (N1) and $\alpha_p$ are now proved (Theorem~\ref{thm:L9NN1}, Lemma~\ref{lem:Tnident}) and (N2) is the single congruence (N2$'_{\rm L9}$) of Corollary~\ref{cor:NNtwo}, while for $(10,3,9)$ (N2) is now proved (Theorem~\ref{thm:N21039}, through the identity of Lemma~\ref{lem:MTident}) and (N1) is the single congruence (N1$'_{1039}$) modulo $p$ of Proposition~\ref{prop:N11039red} (true for $11\le p<1000$, Observation~\ref{obs:N11039sums}), and the congruences for $\hat Y$ of Observation~\ref{obs:Yhatfour}, which are of second order exactly as for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3)). Granted (N1), (N2), and $\alpha_p$ for L9, Conjecture~\ref{conj:B} for the eleven series is equivalent at split ordinary primes to the congruence for $\hat Y$ alone.
 (3) \emph{6A and L5.} Here the $U$-part of the $T_1$ law vanishes, but every series has quadratic $k$, and the second digit of $T_1$ needs the twisted Coleman value modulo $p^2$; neither the $T_1$ law nor the law for $\hat Y$ is known there, even numerically in a closed form.
 \end{remark}
 
