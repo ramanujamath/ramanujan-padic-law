@@ -548,3 +548,6 @@ NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/156
 - 2026-12-24 (E)-thread (17,6,72) round 26: R_p not proved. rem:Rroute after cor:eR: closed forms for sum y'/(k+1)^2 and y''/(k+1) (checked); eps-shifted Strehl identity and kernel (checked as series at p=11,13) reach weight H_j, not H_{k+1}. Script r_kernel_eps.py.
 - 2026-12-24 (E)-thread (17,6,72) round 27: reflected MacMahon form fails (Strehl not termwise even at u=0); one sentence in rem:Rroute. R_p still open.
 - DONE 2026-12-24 (E) (17,6,72) round 28: prop:Elaw1 in sec/digits.tex proves the start-up case j=1 of the v^3 Lucas law, p^3E_p == 8 + (20/3)p^3B mod p^4, from thm:Sproved and the sigma sum in prop:PsiN1; j>=2 needs the block quantities at w=pj. Script scripts/conjB_E_interp/f72_DL_reduction/elaw1.py.
+
+### 2026-12-24 (thread "d2 and Conjecture B", round 3, on AJ's word "Start all three") — TAKING
+- ~07:10 UTC STARTED: elementary proof of the first-order T1 law for L8 at 1/64 through prop:L8Yhatmodp (test of the route). EDITING sec/digits.tex locally: NEW material right after rem:L8Yhatmodp (before "\subsubsection*{The Legendre anomaly on the good side}"); possibly one clause of rem:L8Yhatmodp(3) and the L8 clause of open.tex's p^3 item. Same exclusions as rounds 1-2.
