@@ -1,0 +1,16 @@
+-1/12 delta 2 min ordF Q(L^#) = -4  min ordF Q(O_E^#) = -3
+1/100 delta 3 min ordF Q(L^#) = -5  min ordF Q(O_E^#) = -4
+-1/108 delta 2 min ordF Q(L^#) = -4  min ordF Q(O_E^#) = -3
+1/324 delta 3 min ordF Q(L^#) = -5  min ordF Q(O_E^#) = -4
+-1/2700 delta 2 min ordF Q(L^#) = -4  min ordF Q(O_E^#) = -3
+-1/24300 delta 2 min ordF Q(L^#) = -4  min ordF Q(O_E^#) = -3
+1/39204 delta 3 min ordF Q(L^#) = -5  min ordF Q(O_E^#) = -4
+-1/12 rigorous lower bounds: L^# -4  O_E^# -3
+1/100 rigorous lower bounds: L^# -5  O_E^# -4
+-1/108 rigorous lower bounds: L^# -4  O_E^# -3
+1/324 rigorous lower bounds: L^# -5  O_E^# -4
+-1/2700 rigorous lower bounds: L^# -4  O_E^# -3
+-1/24300 rigorous lower bounds: L^# -4  O_E^# -3
+1/39204 rigorous lower bounds: L^# -5  O_E^# -4
+
+[exited with code 0]

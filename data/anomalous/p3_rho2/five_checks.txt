@@ -1,0 +1,21 @@
+-1/12 kappa classes (ordF lambda, dens_psi, Wprime/log2):  (np.float64(0.0), {(-1, np.float64(3.0), np.float64(2.0)): 1024})
+-1/12 K0(2) covariance mismatches L_2, O_E: (0, 40) (0, 40)
+-1/12 unit-similitude mismatches L_2: {-1: 0, 3: 0, 5: 0, 7: 0}  O_E: {-1: 0, 3: 0, 5: 0, 7: 0}
+1/100 kappa classes (ordF lambda, dens_psi, Wprime/log2):  (np.float64(0.0), {(-2, np.float64(3.0), np.float64(2.0)): 1024})
+1/100 K0(2) covariance mismatches L_2, O_E: (0, 40) (0, 40)
+1/100 unit-similitude mismatches L_2: {-1: 0, 3: 0, 5: 0, 7: 0}  O_E: {-1: 0, 3: 0, 5: 0, 7: 0}
+-1/108 kappa classes (ordF lambda, dens_psi, Wprime/log2):  (np.float64(0.0), {(-1, np.float64(3.0), np.float64(2.0)): 1024})
+-1/108 K0(2) covariance mismatches L_2, O_E: (0, 40) (0, 40)
+-1/108 unit-similitude mismatches L_2: {-1: 0, 3: 0, 5: 0, 7: 0}  O_E: {-1: 0, 3: 0, 5: 0, 7: 0}
+1/324 kappa classes (ordF lambda, dens_psi, Wprime/log2):  (np.float64(0.0), {(-2, np.float64(3.0), np.float64(2.0)): 1024})
+1/324 K0(2) covariance mismatches L_2, O_E: (0, 40) (0, 40)
+1/324 unit-similitude mismatches L_2: {-1: 0, 3: 0, 5: 0, 7: 0}  O_E: {-1: 0, 3: 0, 5: 0, 7: 0}
+-1/2700 kappa classes (ordF lambda, dens_psi, Wprime/log2):  (np.float64(0.0), {(-1, np.float64(3.0), np.float64(2.0)): 1024})
+-1/2700 K0(2) covariance mismatches L_2, O_E: (0, 40) (0, 40)
+-1/2700 unit-similitude mismatches L_2: {-1: 0, 3: 0, 5: 0, 7: 0}  O_E: {-1: 0, 3: 0, 5: 0, 7: 0}
+-1/24300 kappa classes (ordF lambda, dens_psi, Wprime/log2):  (np.float64(0.0), {(-1, np.float64(3.0), np.float64(2.0)): 1024})
+-1/24300 K0(2) covariance mismatches L_2, O_E: (0, 40) (0, 40)
+-1/24300 unit-similitude mismatches L_2: {-1: 0, 3: 0, 5: 0, 7: 0}  O_E: {-1: 0, 3: 0, 5: 0, 7: 0}
+1/39204 kappa classes (ordF lambda, dens_psi, Wprime/log2):  (np.float64(0.0), {(-2, np.float64(3.0), np.float64(2.0)): 1024})
+1/39204 K0(2) covariance mismatches L_2, O_E: (0, 40) (0, 40)
+1/39204 unit-similitude mismatches L_2: {-1: 0, 3: 0, 5: 0, 7: 0}  O_E: {-1: 0, 3: 0, 5: 0, 7: 0}
