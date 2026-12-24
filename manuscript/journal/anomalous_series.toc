@@ -46,7 +46,7 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{127}{section*.35}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The digit expansion of the twisted transform}}{139}{section*.36}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law at supersingular primes: Dwork's lift}}{187}{section*.39}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{193}{section*.42}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$: the deformed companion on the $q$-side}}{194}{section*.42}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Wronskian argument for $Y$}}{196}{section*.43}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$ at the five series, and its archimedean twin}}{198}{section*.44}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{Conjecture\nonbreakingspace \ref {conj:B} for the five rational L8 series}}{200}{section*.45}%
@@ -69,12 +69,12 @@
 \contentsline {section}{\tocsection {}{7}{Heegner cycles and a $p$-adic Gross--Zagier formula}}{280}{section.7}%
 \contentsline {subsection}{\tocsubsection {}{7.1}{A $p$-adic route to (G3)}}{280}{subsection.7.1}%
 \contentsline {subsection}{\tocsubsection {}{7.2}{The motivic framework and a $p$-adic computation}}{282}{subsection.7.2}%
-\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{285}{subsection.7.3}%
-\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{290}{subsection.7.4}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{Conjecture\nonbreakingspace \ref {conj:P3} for $(10,3,9)$ under a Coleman--Gross hypothesis}}{286}{subsection.7.3}%
+\contentsline {subsection}{\tocsubsection {}{7.4}{The theorem under Hypothesis\nonbreakingspace (CG)}}{291}{subsection.7.4}%
 \contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{291}{subsection.7.5}%
 \contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{297}{subsection.7.6}%
 \contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{299}{subsection.7.7}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{328}{section.8}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{329}{section.8}%
 \contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{331}{subsection.8.1}%
 \contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{343}{subsection.8.2}%
 \contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{394}{subsection.8.3}%
