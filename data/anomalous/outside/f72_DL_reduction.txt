@@ -207,3 +207,5 @@ at 42 primes 11<=p<200: (2) True; (3) True; (4) True, Tauraso table rechecked Tr
 (3) at 33 primes 11<=p<160, failures for C, D: [0, 0]
 elaw1.py: (1) variation of constants, k<=15: True
 elaw1.py: (2) at 58 primes 11<=p<300: p^3E_p: True; p^2 sigma_p: True; A_{p-1}: True; S_{p-1}: True
+elaw2.py: (1) exact identity, p=5,7,11, p<=x<=3p: True
+elaw2.py: (2)-(4) at 26 primes 11<=p<120: binom True, p2sigma2p True, pA_p True, p3S_p True, Psi(p) True, Psi(2p) True, p3E2p True, A2p True
