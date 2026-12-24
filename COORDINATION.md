@@ -557,3 +557,4 @@ NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/156
 ### 2026-12-24 ~07:40 UTC (thread "(N1) and (N2) for (10,3,9) and L9", round 2, on AJ's word) — TAKING
 - sec/digits.tex: NEW material right after obs:N11039sums (L9 (N2) proof), the paragraph starting "So for L9 the inputs of Theorem~\ref{thm:T1four} reduce to (N2)", the paragraph after thm:T1four's proof, rem:d2four(2), and my clause of open.tex's p^3 item. Scripts scripts/NN_four/.
 - NOT touching abstract, intro, thm:L8archlog2, cor:NNtwo / thm:L9NN1 statements and proofs.
+- DONE 2026-12-24 (E) (17,6,72) round 30: prop:A2p proves A_{2p} == -28p^2B mod p^3 (Strehl/Apery identity at N=2p + kernel form + Lucas); cor:Elaw3: (b) implies the v^3 law for j=1,2,3. Numerically pA_{jp} == A_j + d_j p^3B (j<=5); same identity at N=jp should give all j (not done). Script a2p.py; elaw2.py made importable.
