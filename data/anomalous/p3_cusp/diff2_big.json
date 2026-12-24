@@ -1,0 +1,27 @@
+{
+ "-1/108": {
+  "n_tested": 83,
+  "N": 250,
+  "mismatches": []
+ },
+ "1/324": {
+  "n_tested": 83,
+  "N": 250,
+  "mismatches": []
+ },
+ "-1/2700": {
+  "n_tested": 66,
+  "N": 250,
+  "mismatches": []
+ },
+ "-1/24300": {
+  "n_tested": 66,
+  "N": 250,
+  "mismatches": []
+ },
+ "1/39204": {
+  "n_tested": 76,
+  "N": 250,
+  "mismatches": []
+ }
+}

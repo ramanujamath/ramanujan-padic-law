@@ -1,0 +1,17 @@
+{
+ "closed": {
+  "N": 1000,
+  "cases": 666,
+  "mismatches": []
+ },
+ "shimura": {
+  "-1/12": {
+   "cases": 133,
+   "mismatches": []
+  },
+  "1/100": {
+   "cases": 133,
+   "mismatches": []
+  }
+ }
+}
