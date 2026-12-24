@@ -1,0 +1,26 @@
+hat Y from the deformation parameter w=-p/2 (sec/digits.tex: prop:legmicro, thm:leg576micro, obs:leg576micro).
+Checks
+ (0) for all five rational Leg32/Leg54 series: hat Z_k(-p/2)=0 for h<k<p and
+     g(-p/2) = (1-p)(1-lam z)^h sum_{k<=h}(alpha+beta(k-p/2)) w0^k hat Z_k(-p/2) exactly, and
+     g(-p/2) == T_1 - (p/2) hat Y (mod p^2);
+ (1) g(-p/2), computed from the definition (deformed companion of lem:d2exact at w=-p/2, exact rationals),
+     equals (3/2)(1-p)(8/9)^h sum_{k<=h} a_k E_k  =  -(3/2)(1-p)(8/9)^h psi(h)  =  (3/16)(1-p)3^(1-p) B(h-1)  exactly;
+ (2) g(-p/2) == T_1 - (p/2) hatY  (mod p^2), T_1 and hatY from their definitions;
+ (3) the exact identity sum_m binom(n-1,m) 8^m u^nat(m) = 3(9^n-1)/(4n(2n+1)) (the case b=1, thm:leg576);
+ (4) the congruence (B_p): delta_p == (2/3)Li2(-2)+(1/12)Li2(4)-4 chi L (mod p), equivalent to (H_z);
+ (5) the dual form u(m) = -2(-8)^(m+1) Z_m/((m+1)^3 binom(2m+2,m+1)^3), Z_m = sum_{k<=m}(3k+1)binom(2k,k)^3(-8)^(-k);
+ (6) the order-two inhomogeneous recurrence of psi(n);
+ (7) the explicit formula for delta_p mod p (d_{m,r}).
+Usage: python3 leg576_micro.py [PMAX]   (default 2000 for (4)).
+(0) Leg32 at 1/576: exact good-side form of g(-p/2) at 12/12, g(-p/2) == T_1-(p/2)hatY mod p^2 at 12/12 primes 5<=p<44
+(0) Leg54 at 1/300: exact good-side form of g(-p/2) at 11/11, g(-p/2) == T_1-(p/2)hatY mod p^2 at 11/11 primes 5<=p<44
+(0) Leg54 at -1/1350: exact good-side form of g(-p/2) at 11/11, g(-p/2) == T_1-(p/2)hatY mod p^2 at 11/11 primes 5<=p<44
+(0) Leg54 at 1/8748: exact good-side form of g(-p/2) at 12/12, g(-p/2) == T_1-(p/2)hatY mod p^2 at 12/12 primes 5<=p<44
+(0) Leg54 at 1/326700: exact good-side form of g(-p/2) at 10/10, g(-p/2) == T_1-(p/2)hatY mod p^2 at 10/10 primes 5<=p<44
+(1) g(-p/2) from the definition = good-side sum = -(3/2)(1-p)(8/9)^h psi(h) = (3/16)(1-p)3^(1-p)B(h-1), exactly, at 13/13 primes 5<=p<48
+(2) g(-p/2) == T_1 - (p/2) hatY mod p^2 at 59/59 primes 7<=p<300
+(3) sum_m binom(n-1,m)8^m u_(n+1)(m) = 3(9^n-1)/(4n(2n+1)) exactly for 1<=n<40: True
+(4) B(N) == 3(3^(p-1)-1)/(2p(p-1)) mod p at all primes, and delta_p == (2/3)Li2(-2)+(1/12)Li2(4)-4chi L mod p at 301/301 primes 5<=p<2000; exceptions []
+(5) dual form of u(m) exact for m<150: True
+(6) 16n(n+1)(2n+1)psi(n)-64(n+1)(8n^2+16n+9)psi(n+1)+256(2n+3)^3psi(n+2) = -3(8n+11)(9/8)^n for 1<=n<43: True
+(7) explicit formula for delta_p mod p (d_(m,r)) at every prime 5<=p<200: True

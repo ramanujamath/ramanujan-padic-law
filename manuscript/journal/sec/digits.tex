@@ -5583,7 +5583,103 @@ Lemma~\ref{lem:leggoodw} is checked exactly ($n\le15$, three values of $w$, both
 \frac32\Bigl(\frac2p\Bigr)(Q_1-Q_2-Q_3)+\Pi_3+\Pi_4\equiv-\frac14\Li_{2,p}(-2)-\frac1{32}\Li_{2,p}(4)-\frac9{32}q_p(3)^2+\frac32\chi L+\frac9{16}q_p(3)\pmod p,
 \]
 in which $Q_2$ and $Q_3$ are double sums of hypergeometric terms without partial sums.
-(2) \emph{What is missing.} Two things. (a) $Q_2$ and $Q_3$ should be evaluated by generating functions, as in Step~3 of the proof of Theorem~\ref{thm:leg576}, where the $w$-derivative turns the Beta integral into one with a logarithmic weight; the terms with $j+k-1>h$, which vanished at $w=0$, now enter at first order. We have not done this. (b) $\Pi_3$ and $\Pi_4$ still contain the partial sums $\sum_{j\le k}e_j$ (in $\Pi_4$ through their upper block $h<j\le k$), and by Observation~\ref{obs:leggoodpieces} they cannot be evaluated separately from $\Pi_A$. Removing them would need a WZ-type identity for the partial sums of $\sum_kY_k\epsilon_k$, whose weight $\epsilon_k$ is a truncated finite logarithm and not a hypergeometric term; no such certificate is known. For the four Leg54 series no WZ pair is known at all (Remark~\ref{rem:legroutes}(1)), so for them only Proposition~\ref{prop:leggoodwmodp} applies. The other route remains the second-order Coleman integral of Remark~\ref{rem:L8Ytarget}.
+(2) \emph{What is missing.} Two things. (a) $Q_2$ and $Q_3$ should be evaluated by generating functions, as in Step~3 of the proof of Theorem~\ref{thm:leg576}, where the $w$-derivative turns the Beta integral into one with a logarithmic weight; the terms with $j+k-1>h$, which vanished at $w=0$, now enter at first order. We have not done this. (b) $\Pi_3$ and $\Pi_4$ still contain the partial sums $\sum_{j\le k}e_j$ (in $\Pi_4$ through their upper block $h<j\le k$), and by Observation~\ref{obs:leggoodpieces} they cannot be evaluated separately from $\Pi_A$. Removing them would need a WZ-type identity for the partial sums of $\sum_kY_k\epsilon_k$, whose weight $\epsilon_k$ is a truncated finite logarithm and not a hypergeometric term; no such certificate is known (Theorem~\ref{thm:leg576micro} below makes it unnecessary, by evaluating $g$ at $w=-\frac p2$). For the four Leg54 series no WZ pair is known at all (Remark~\ref{rem:legroutes}(1)), so for them only Proposition~\ref{prop:leggoodwmodp} applies. The other route remains the second-order Coleman integral of Remark~\ref{rem:L8Ytarget}.
+\end{remark}
+
+\subsubsection*{The deformation parameter $w=-\frac p2$, and (H$_z$) at $\frac1{576}$ as one congruence}
+Proposition~\ref{prop:leggoodwmodp} reads off $\hat Y=g'(0)$ at $w=0$, where the truncation at $n<p$ produces $\Pi_3$ and $\Pi_4$. Since the Taylor coefficients of $g$ are $p$-integral, $\hat Y$ can also be read off from the value of $g$ at a point of size $p$, provided the second digit of $T_1=g(0)$ is known. At $w=-\frac p2$ we have $\frac12+w=-h$: the good-side terms with $k>h$ vanish, the truncation disappears, and $g$ becomes the deformed good-side sum of Proposition~\ref{prop:legtransport}(2) at a terminating value of the parameter. For Leg32 at $\frac1{576}$ the WZ pair of Proposition~\ref{prop:leg576wz}, taken with $K=h+1$ columns instead of $m$, then removes the partial sums exactly.
+
+\begin{proposition}[the deformed companion at $w=-\frac p2$]\label{prop:legmicro}
+Let $(A+Bn,z)$ be a series of Leg32 or Leg54, $p\ge5$ a prime not dividing $\mathrm{num}(z)\,\mathrm{den}(z)$, $h=\frac{p-1}2$ and $\epsilon=-\frac p2$, and let $g$, $\hat Z_k$, $\lambda$, $w_0$, $\alpha$, $\beta$ be as in Lemma~\ref{lem:leggoodw} and Proposition~\ref{prop:legtransport}.
+\begin{enumerate}
+\item $\hat Z_k(\epsilon)=0$ for $h<k<p$, and, exactly,
+\[
+g(\epsilon)=(1-p)(1-\lambda z)^h\sum_{k=1}^h\bigl(\alpha+\beta(k+\epsilon)\bigr)\,w_0^k\,\hat Z_k(\epsilon).
+\]
+\item $g(\epsilon)\equiv T_1-\frac p2\,\hat Y\pmod{p^2}$, that is, $\hat Y\equiv\frac2p\bigl(T_1-g(\epsilon)\bigr)\pmod p$.
+\end{enumerate}
+Now let $(A+Bn,z)=(1+8n,\frac1{576})$, let $a_k(w)$, $e_j(w)$, $A_m(w)$, $\mathsf F$, $\mathsf G$ be as in Proposition~\ref{prop:leg576wz}, and put
+\[
+\mathsf u_m=\frac2{(m+1)^2}\sum_{r=0}^m\frac{2^r(-m)_r(m+\frac32)_r}{(m+2)_r^2},\qquad\mathsf u^\natural_m=\frac2{(m+1)^2}\sum_{r=0}^m\frac{2^r(-m)_r(m+1-h)_r}{(m+2)_r^2},
+\]
+$\mathcal U_p=\sum_{m=0}^{h-1}\binom{h-1}m8^m\mathsf u_m$ and $\mathcal U^\natural_p=\sum_{m=0}^{h-1}\binom{h-1}m8^m\mathsf u^\natural_m$. ($\mathsf u_m=\frac2{(m+1)^2}\,{}_3F_2(-m,m+\frac32,1;m+2,m+2;2)$ does not depend on $p$.)
+\begin{enumerate}\setcounter{enumi}{2}
+\item Exactly,
+\[
+\sum_{k=1}^ha_k(\epsilon)\sum_{j=1}^ke_j(\epsilon)=-\sum_{\substack{j,k\ge1\\ j+k\le h+1}}\mathcal T(j,k),
+\]
+where
+\[
+\mathcal T(j,k)=-\frac18\Bigl(-\frac18\Bigr)^j(-2)^k\frac{(\frac12-h)_{j-1}\,(1-h)_{j+k-2}}{(j-1)!\,(j-k-h)_k^2\,(\frac12-h)_{j-k}},
+\]
+with $(x)_{-r}=1/\prod_{i=1}^r(x-i)$, and $\sum_{j,k}\mathcal T(j,k)=-8^{-h-1}\mathcal U_p$; hence $g(\epsilon)=\frac3{16}(1-p)\,3^{1-p}\,\mathcal U_p$.
+\item $\mathcal U^\natural_p=\dfrac{3(3^{p-1}-1)}{2p(p-1)}$ exactly.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) In the recurrence $(k+w)^3\hat Z_k=R(k-1+w)\hat Z_{k-1}+\hat f_k$ of Lemma~\ref{lem:leggoodw}, $R(h+\epsilon)=0$, since $2t+1$ divides $R(t)$ in both families and $2(h+\epsilon)+1=0$; $\hat f_k(\epsilon)=-\lambda^{k-1}(1-h)_{k-1}/(k-1)!=0$ for $k>h$; and $k+\epsilon\ne0$. So $\hat Z_{h+1}(\epsilon)=0$, and $\hat Z_k(\epsilon)=0$ for $h<k<p$ by induction. For $k\le h$ and $n\ge k$ we have $n+\epsilon-\frac12=n-h-1$, so $\binom{n+\epsilon-\frac12}{n-k}$ vanishes for $n>h$ and equals $(-1)^{n-k}\binom{h-k}{n-k}$ for $n\le h$; hence $\mathcal E_k(\epsilon)$ is $(A+B(\theta+\epsilon))[x^k(1-\lambda x)^{h-k}]$ at $x=z$, with no truncation. With $y=\lambda z$, $\theta[x^k(1-\lambda x)^{h-k}]=x^k(1-\lambda x)^{h-k}\bigl(k-(h-k)\frac{\lambda x}{1-\lambda x}\bigr)$, $h-k=-(k+\frac12+\epsilon)$, $\alpha=A+\frac{By}{2(1-y)}$ and $\beta=\frac B{1-y}$, this gives $\mathcal E_k(\epsilon)=(-1)^k(1-y)^hw_0^k\bigl(\alpha+\beta(k+\epsilon)\bigr)$. Insert this in the formula for $g$ of Lemma~\ref{lem:leggoodw}, whose terms are regular at $\epsilon$, with $1+2\epsilon=1-p$.
+
+(2) By Lemma~\ref{lem:d2exact}(1), $g\in\Z_{(p)}[[w]]$; $g$ is a rational function whose denominator is a product of factors $i+w$, $1\le i<p$, so its Taylor series converges at $\epsilon$ ($|\epsilon|_p<1$) to $g(\epsilon)$, and $g(\epsilon)=\sum_mg_m\epsilon^m\equiv g_0+\epsilon g_1\pmod{p^2}$ with $g_0=T_1$, $g_1=\hat Y$.
+
+(3) Here $y=\frac19$, $\alpha+\beta(k+w)=\frac32(6(k+w)+1)$, $\hat Z_k=P_k\sum_{j\le k}e_j$ and $(\alpha+\beta(k+w))w_0^kP_k=\frac32a_k$, so (1) reads $g(\epsilon)=\frac32(1-p)(\frac89)^h\sum_{k\le h}a_k(\epsilon)E_k(\epsilon)$, $E_k=\sum_{j\le k}e_j$. Summing the WZ identity of Proposition~\ref{prop:leg576wz}(1) over $0\le n<m$ and $1\le k\le K$ gives, as rational functions of $w$, $A_{m-1}=\sum_{k=1}^K(\mathsf G(m,k)-\mathsf G(0,k))+\sum_{n<m}\mathsf F(n,K)$ for all $m,K\ge1$. Written as in the proof of Proposition~\ref{prop:leg576wz}(2), $\mathsf G=8(n+w)^2(-\frac18)^n(-2)^k(\frac12+w)_{n+k-1}(\frac12+w)_{n-k}^2/\bigl((1+w)_n^2(1+w)_{n-k}\bigr)$ and $\mathsf F$ are products of Pochhammer symbols whose denominators ($(1+w)_n$ and the factors $\frac12+w-i$, $i\ge1$) do not vanish at $\epsilon$; and at $\epsilon$, $\frac12+\epsilon=-h$, so $\mathsf F(n,k)$ contains $(-h)_{n+k}$ and $\mathsf G(n,k)$ contains $(-h)_{n+k-1}$. With $K=h+1$ therefore $\mathsf F(n,h+1)(\epsilon)=0$ for all $n\ge0$ and $\mathsf G(h+1,k)(\epsilon)=0$ for $k\ge1$, so $A_h(\epsilon)=-\sum_{k\le h+1}\mathsf G(0,k)(\epsilon)$ and $A_{j-1}(\epsilon)=\sum_{k\le h+1}(\mathsf G(j,k)-\mathsf G(0,k))(\epsilon)$ for $1\le j\le h$. In the summation by parts $\sum_{k\le h}a_kE_k=A_hE_h-\sum_{j\le h}e_jA_{j-1}$ the terms with $\mathsf G(0,k)$ cancel, and
+\[
+\sum_{k\le h}a_k(\epsilon)E_k(\epsilon)=-\sum_{j=1}^h\sum_{k=1}^{h+1}e_j(\epsilon)\,\mathsf G(j,k)(\epsilon).
+\]
+From the definitions, for all $j,k\ge1$,
+\[
+e_j\mathsf G(j,k)=-\frac18\Bigl(-\frac18\Bigr)^j(-2)^k\frac{(1+w)_{j-1}(\frac32+w)_{j+k-2}}{(j-1)!\,(\frac12+w+j-k)_k^2\,(1+w)_{j-k}}
+\]
+(this is Proposition~\ref{prop:leg576wz}(3), with $(\frac12+w)_{j+k-1}=(\frac12+w)(\frac32+w)_{j+k-2}$ and $(\frac12+w)_{j-k}/(\frac12+w)_j=1/(\frac12+w+j-k)_k$, now for $k>j$ too); at $\epsilon$, where $1+\epsilon=\frac12-h$ and $\frac32+\epsilon=1-h$, it is $\mathcal T(j,k)$, which vanishes for $j+k\ge h+2$. Put $j=h-m$, $0\le m\le h-1$. Then $(\frac12-h)_{j-1}/(\frac12-h)_{j-k}=(\frac12-m-k)_{k-1}=(-1)^{k-1}(m+\frac32)_{k-1}$, $(1-h)_{j+k-2}=(-1)^{h-m+k}(h-1)!/(m-k+1)!$, $(j-k-h)_k=(-1)^k(m+k)!/m!$, and $m!/(m-k+1)!=(-1)^{k-1}(-m)_{k-1}$, so
+\[
+\mathcal T(h-m,k)=-8^{m-h-1}\binom{h-1}m\frac{2^k(-m)_{k-1}(m+\frac32)_{k-1}}{(m+1)_k^2},
+\]
+and with $k=r+1$, $(m+1)_{r+1}=(m+1)(m+2)_r$, the sum over $k$ is $-8^{m-h-1}\binom{h-1}m\mathsf u_m$. So $\sum_{k\le h}a_kE_k=8^{-h-1}\mathcal U_p$ at $\epsilon$, and $g(\epsilon)=\frac32(1-p)(\frac89)^h8^{-h-1}\mathcal U_p$, with $9^{-h}=3^{1-p}$.
+
+(4) Let $\mathcal T^\natural(j,k)$ be $\mathcal T(j,k)$ with $(\frac12-h)_{j-1}/(\frac12-h)_{j-k}$ replaced by $(1)_{j-1}/(1)_{j-k}$. The substitution $j=h-m$ of (3), with $(1)_{j-1}/(1)_{j-k}=(h-m-k+1)_{k-1}=(-1)^{k-1}(m+1-h)_{k-1}$, gives $\sum_{j,k}\mathcal T^\natural(j,k)=-8^{-h-1}\mathcal U^\natural_p$. On the other hand, the substitution $i=h-j+k$ gives $\mathcal T^\natural(j,k)=-\frac{8^{-h}}{8h}\binom hi8^i\frac{(i-k)!^2}{4^k\,i!\,(i-2k+1)!}$, so $\sum_{j,k}\mathcal T^\natural(j,k)=-\frac1{64h}R(h)$ with $R$ the double sum of Step~2 of the proof of Theorem~\ref{thm:leg576} (there it arises modulo $p$, by replacing $(\frac12)_x$ by $(-h)_x$; here the identity is exact). Step~3 there proves $R(h)=8^{1-h}\frac{3^p-3}{4p}$ exactly, so $\mathcal U^\natural_p=\frac{8^{h+1}}{64h}R(h)=\frac{3^p-3}{4hp}$.
+\end{proof}
+
+So Proposition~\ref{prop:legmicro}(1), (2) remove $\Pi_3$ and $\Pi_4$ for all five series: $\hat Y$ is the second digit of the terminating deformed good-side sum, once the second digit of $T_1$ is known. At $\frac1{576}$, (3) and (4) turn it into the second digit of one explicit binomial sum, whose first digit is Theorem~\ref{thm:leg576}.
+
+\begin{theorem}[(H$_z$) at $\frac1{576}$ as one congruence]\label{thm:leg576micro}
+For Leg32 at $\frac1{576}$ and a prime $p\ge5$, let $h$, $\mathcal U_p$ and $\mathcal U^\natural_p$ be as in Proposition~\ref{prop:legmicro}, and $\delta_p=(\mathcal U_p-\mathcal U^\natural_p)/p$.
+\begin{enumerate}
+\item $\delta_p\in\Z_{(p)}$, and
+\[
+\delta_p\equiv\sum_{m=0}^{h-1}\binom{h-1}m\frac{2\cdot8^m}{(m+1)^2}\sum_{r=0}^m\frac{2^r(-m)_r}{(m+2)_r^2}\,d_{m,r}\pmod p,
+\]
+where $d_{m,r}=\frac12(m+\frac32)_r\sum_{s<r}\frac1{m+\frac32+s}$ if $m+r<h$, and $d_{m,r}=\frac12\prod_{s<r,\,s\ne h-1-m}(m+\frac32+s)$ if $m+r\ge h$.
+\item $\hat Y\equiv\frac2p\Bigl(T_1+\frac9{32}\cdot\frac{1-3^{1-p}}p\Bigr)-\frac38\,\delta_p\pmod p$.
+\item If $T_1\equiv-\frac9{32}\lambda_3\pmod{p^2}$, which holds at the primes of Theorem~\ref{thm:legT1five}, then $\hat Y\equiv-\frac9{32}q_p(3)^2-\frac38\delta_p\pmod p$, and (H$_z$) holds at $p$ if and only if
+\[
+(\mathcal D_p)\qquad\delta_p\equiv\frac23\Li_{2,p}(-2)+\frac1{12}\Li_{2,p}(4)-4\chi_{-4}(p)\,L(3-p,\chi_{-4})\pmod p .
+\]
+\end{enumerate}
+So, at the primes of Theorem~\ref{thm:legconjB}, Conjecture~\ref{conj:B} for the Leg32 series at $\frac1{576}$ is equivalent to $(\mathcal D_p)$.
+\end{theorem}
+\begin{proof}
+(1) $\mathsf u_m$ and $\mathsf u^\natural_m$ differ only in $(m+\frac32)_r$ against $(m+1-h)_r=(m+\frac32-\frac p2)_r$. The other factors are $p$-integral: $\binom{h-1}m8^m\in\Z$, and $(m+1)^2(m+2)_r^2$ is a unit since $m+r+1\le2h-1<p$. If $m+r<h$, the factors $m+\frac32+s$, $s<r$, have numerators $2m+3+2s\le p-2$ and are units, so $(m+\frac32-\frac p2)_r\equiv(m+\frac32)_r\bigl(1-\frac p2\sum_{s<r}\frac1{m+\frac32+s}\bigr)\pmod{p^2}$ and the difference is $\equiv p\,d_{m,r}$. If $m+r\ge h$, $(m+1-h)_r=0$ (the factor $s=h-1-m$), and $(m+\frac32)_r$ contains that factor as $\frac p2$, its other factors being units ($2m+3+2s\le4h-3<2p$ and $\ne p$); so the difference is $p\,d_{m,r}$. (2) By Proposition~\ref{prop:legmicro}(3), (4), $g(\epsilon)=\frac3{16}(1-p)3^{1-p}\bigl(\mathcal U^\natural_p+p\delta_p\bigr)=-\frac9{32}\cdot\frac{1-3^{1-p}}p+\frac3{16}(1-p)3^{1-p}p\,\delta_p$, and $(1-p)3^{1-p}\equiv1\pmod p$; then use Proposition~\ref{prop:legmicro}(2). (3) Write $3^{p-1}=1+pQ$. Then $\frac{1-3^{1-p}}p=\frac Q{1+pQ}\equiv Q-pQ^2$ and $\lambda_3=\frac1p\log_p(1+pQ)\equiv Q-\frac p2Q^2\pmod{p^2}$, so $T_1+\frac9{32}\cdot\frac{1-3^{1-p}}p\equiv-\frac9{64}pQ^2\pmod{p^2}$, and (2) gives the formula for $\hat Y$, with $Q\equiv q_p(3)$. (H$_z$) is congruence~(2) of Theorem~\ref{thm:legconjB} with the $Q_z$ of Observation~\ref{obs:legYhat}, that is, $\hat Y\equiv-\frac14\Li_{2,p}(-2)-\frac1{32}\Li_{2,p}(4)-\frac9{32}q_p(3)^2+\frac32\chi_{-4}(p)L$, which is $(\mathcal D_p)$. The last statement is Corollary~\ref{cor:legYhatexplicit}.
+\end{proof}
+
+\begin{observation}[the congruence $(\mathcal D_p)$, and the shape of $\mathcal U_p$]\label{obs:leg576micro}
+(1) $(\mathcal D_p)$ holds at every prime $5\le p<2000$ ($301$ primes), with $\mathcal U_p$ computed modulo $p^2$ from its definition; so, at the primes of Theorem~\ref{thm:legT1five}, (H$_z$) at $\frac1{576}$ holds for $p<2000$.
+
+(2) \emph{Checks.} Proposition~\ref{prop:legmicro}(1), (2) for all five series at every prime $5\le p<44$ prime to the data, (1) exactly with $g(\epsilon)$ computed from the deformed recurrence of Lemma~\ref{lem:d2exact} and (2) with $T_1$ and $\hat Y$ from their definitions; (3) exactly at every prime $5\le p<48$, and the congruence $g(\epsilon)\equiv T_1-\frac p2\hat Y\pmod{p^2}$ at $\frac1{576}$ for $7\le p<300$; (4) exactly as an identity in $h$ for $1\le h<40$; Theorem~\ref{thm:leg576micro}(1) at every prime $5\le p<200$.
+
+(3) \emph{Shape.} The sequence $\Omega_h=\sum_{j+k\le h+1}\mathcal T(j,k)=-8^{-h-1}\mathcal U_p$, a rational function of $h$, satisfies
+\[
+16h(h+1)(2h+1)\Omega_h-64(h+1)(8h^2+16h+9)\Omega_{h+1}+256(2h+3)^3\Omega_{h+2}=-3(8h+11)\bigl(\tfrac98\bigr)^h
+\]
+for $1\le h<43$. The homogeneous equation has the double characteristic root $\frac18$; we found no hypergeometric solution of it of small degree, and no representation of $8^hh(2h+1)\Omega_h$ as a linear combination of $1$, $9^h$, the sums $\sum_{k\le h}c^k/(2k-1)^j$ and their products with $9^h$ (separately for $j=1$ and $j=2$; $c\in\{\pm1,\pm2,\pm3,\pm4,\pm8,\pm9,\pm\frac14,\pm\frac18,\pm\frac19,\frac98,\frac89\}$; exact values for $h\le60$). Finally, $\mathsf u_m=-2(-8)^{m+1}Z_m/\bigl((m+1)^3\binom{2m+2}{m+1}^3\bigr)$ with $Z_m=\sum_{k\le m}(3k+1)\binom{2k}k^3(-8)^{-k}$ (exactly for $m<150$), and $\mathcal U_p\equiv\frac12\sum_{M=1}^h\frac{16^M}{M^2\binom{2M}M^2}Z_{M-1}\pmod p$ at every prime $5\le p<200$: in the dual form the roles of Ramanujan's series $\sum(6k+1)\binom{2k}k^3(-512)^{-k}$ and of the inverse binomial sums are exchanged, the partial sums now being those of the divergent series $\sum(3k+1)\binom{2k}k^3(-8)^{-k}$.
+
+(\repofile{scripts/leg\_hatY\_576/leg576\_micro.py}, \repofile{data/anomalous/outside/leg\_hatY\_576.txt}.)
+\end{observation}
+
+\begin{remark}[what is left for (H$_z$) at $\frac1{576}$]\label{rem:leg576microleft}
+(1) \emph{Proved.} Proposition~\ref{prop:legmicro} and Theorem~\ref{thm:leg576micro}(1), (2) hold at every prime $p\ge5$ without hypothesis; Theorem~\ref{thm:leg576micro}(3) needs only the $T_1$ law modulo $p^2$, which Theorem~\ref{thm:legT1five} proves at split ordinary primes. They replace $\Pi_A$, $\Pi_3$, $\Pi_4$ (and $Q_1$, $Q_2$, $Q_3$) by the single number $\delta_p$: the truncation effects $\Pi_3$, $\Pi_4$, for which Remark~\ref{rem:leggoodleft}(2)(b) asked a certificate, are absorbed by the second digit of $T_1$, and the partial sums are removed by the WZ pair with $K=h+1$, where $e_j\mathsf G(j,k)$ has no partial sums for every $k$, not only for $k\le j$. In particular, by Proposition~\ref{prop:leggoodwmodp}(3) and Theorem~\ref{thm:leg576micro}(2), $\Pi_3+\Pi_4\equiv\frac2p\bigl(T_1+\frac9{32}\frac{1-3^{1-p}}p\bigr)-\frac38\delta_p-2T_1-\Pi_A\pmod p$, so separate closed forms for $Q_1$, $Q_2$, $Q_3$ and $\Pi_3+\Pi_4$, which by Observation~\ref{obs:leggoodpieces} do not exist in the small basis anyway, are not needed.
+
+(2) \emph{What remains.} Exactly $(\mathcal D_p)$: a congruence modulo $p$ for the explicit double sum of Theorem~\ref{thm:leg576micro}(1), the derivative of the exact double sum of Proposition~\ref{prop:legmicro}(4) (Step~3 of the proof of Theorem~\ref{thm:leg576}) in the parameter $b$ of the factor $(b)_{j-1}/(b)_{j-k}$, at $b=1$. Its first digit, $\mathcal U_p\equiv-\frac32q_p(3)\pmod p$, is Theorem~\ref{thm:leg576}. The generating function of Step~3 does not extend directly: by Observation~\ref{obs:leg576micro}(3), $\Omega_h$ is a particular solution plus a solution of a second-order homogeneous equation of Ap\'ery shape, and the term $\chi_{-4}(p)L$ of $(\mathcal D_p)$ presumably comes from the latter (in the dual form of Observation~\ref{obs:leg576micro}(3), from the partial sums of the divergent series). A proof of $(\mathcal D_p)$ would prove (H$_z$), hence Conjecture~\ref{conj:B}, for this series at the primes of Theorem~\ref{thm:legT1five}.
+
+(3) \emph{Leg54.} Proposition~\ref{prop:legmicro}(1), (2) hold for the four Leg54 series, so at the primes of Theorem~\ref{thm:legconjB} their (H$_z$) is equivalent to a congruence modulo $p^2$ for the terminating sum $(1-p)(1-\lambda z)^h\sum_{k\le h}(\alpha+\beta(k-\frac p2))w_0^k\hat Z_k(-\frac p2)$, with no truncation terms; what is missing there is a WZ pair (Remark~\ref{rem:legroutes}(1)).
 \end{remark}
 
 
