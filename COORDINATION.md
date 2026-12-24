@@ -474,3 +474,11 @@ New material only, each in its own spot; open.tex is edited once at the end by t
 - (5) conj:P3 cusp-form constant C_z: sec/cycles.tex NEW material right after rem:P3Cuniform (before cor:P3threeD).
 - (6) (17,6,72) at -1/39168, BLY at the split prime 2: sec/families.tex NEW material right after rem:f72stillopen.
 NOT touching AJ's regions ((E)/(DL_p) for (17,6,72), L8 Y law, L8 -1/32 / -1/1568, Nekovar material).
+- DONE (2026-12-24, "Finish the paper" thread, round 2). All six merged:
+  (1) lem:Tnident PROVED (T(n) = H2_n - H2_{floor(n/2)}, via Apery's zeta(2) numbers); L9 class r=0 and Leg54 blocks A, C now proved.
+  (2) thm:L9NN1: (N1) and alpha_p for L9 PROVED (with lem:Tnident, lem:Unsid); lem:NNrefl, cor:NNtwo: (N2) for L9 and (10,3,9) <=> one single-sum congruence mod p^3 each; prop:NN1039forms: (N1) for (10,3,9) <=> sum binom(p-1,k)^2 binom(2k,k) congruence; obs:NNsingle (p<1000). Not proved: those three single sums.
+  (3) 1/800 of L8: lem:L8m800glue, prop:L8m800seesaw, lem:L8m800cusp, thm:L8m800y0: y = 0 in our reading of BEYinv Thm 5.5 and CL20 Thms 4.5/5.1 (den(y) | 294912). NOTE: BEYinv normalization Phi^1 = -2G_4 is half of BLY (2.40) used in lem:L8archinput(c); the calibration -2 of rem:L8archcal / thm:L8archlog2 has not been re-examined against this.
+  (4) Leg32 at 1/576: prop:legmicro (w = -p/2 removes truncation terms, all five Leg series), thm:leg576micro (Conj B <=> (D_p), one second-digit congruence), obs:leg576micro (p<2000), rem:leg576microleft. Not proved: (D_p).
+  (5) conj:P3: thm:P3twoall PROVED (Diff-at-2 proportional to a_n(6.4.a.a) log 2 for all n prime to 6, -1/12, 1/100); prop:P3Clocal (C_z <=> rho_2 = 1/2 under (H1)-(H3)), obs:P3twobig, rem:P3Cleft. Not proved: rho_2 = 1/2.
+  (6) -1/39168 of (17,6,72): rem:f72split2, prop:f72kappa317, prop:f72kappa2, thm:f72y39168: y = 0 given (Mot_pole) alone, in our reading of BLY (K_z < 3e115).
+  Pointers updated: rem:f72yleft(2), rem:f72stillopen(2), rem:L8otherthree(2) and end, rem:motz17672 L8 part, obs:NNfour, thm:L9NN1, rem:d2four(2); intro (67 of 74 series, 1/800 item, seven left, -1/39168), abstract (67 of 74), open.tex. PDF 509 pages, 0 errors, 0 undefined refs. Claims RELEASED.
