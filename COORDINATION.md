@@ -593,3 +593,11 @@ NOT touching AJ's or other running threads' regions ((E)/(DL_p) for (17,6,72), L
   (B) conj:P3, five h=4 series: lem:P3hfeis, prop:P3hfcount, lem:P3hfselect, thm:P3hfell ((B_{z,p}) PROVED at every l != 3, every admissible p), obs:P3hfpadic (51 local terms), rem:P3hfthree (l = 3 open); 1/54: prop:P3smallobstr, constant reduced to (Z_0) + rho_2 = 1/2 at two small CM pairs (not proved).
   (C) 1/800: prop:L8m800smallcm PROVES the single small CM point formula (BEYinv Thm 5.5 case) for our lattice; obs:L8m800lift (Phi^1 = -2G_4 from the definition, numerically). thm:L8m800y0 now rests on CL20, thm:L8mot, c = 1.
   Wording: thm:L8m800y0 statement, rem:L8otherthree(2), the sentence before list (i)-(iii) after cor:P3threeD, intro (two places), open.tex (three clauses). PDF 554 pp, 0 errors, 0 undefined refs, no duplicate labels. Claims RELEASED.
+
+### 2026-12-24 10:15 UTC (thread "Finish the anomalous-series paper", round 5) — TAKING
+New material only:
+- (A) (W_p) for Leg32 at 1/576: sec/digits.tex right after obs:leg576dual (and any remark directly following it from round 4); one forward clause there.
+- (B) P3 local term at l = 3 for the five h=4 series: sec/cycles.tex right after rem:P3hfthree (before prop:P3smallobstr); one forward clause in rem:P3hfthree.
+- (C) 1/54 cusp-form constant: (Z_0), rho_2 = 1/2 at the two small CM pairs, BEY Thm 5.4 global factor: sec/cycles.tex right after the paragraph that follows prop:P3smallobstr ("... We have not done (1)--(3)."); that sentence may be replaced.
+- open.tex: one clause per item at the end, by this thread.
+NOT touching other running threads' regions.
