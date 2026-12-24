@@ -588,3 +588,8 @@ New material only:
 - (C) 1/800 of L8: a proof of BEYinv Theorem 5.5 (single small CM point) in our setting, so thm:L8m800y0 rests on less: sec/families.tex NEW material right after rem:L8m800rests; one clause in rem:L8m800rests(2).
 - open.tex: one clause per item at the end, by this thread.
 NOT touching AJ's or other running threads' regions ((E)/(DL_p) for (17,6,72), L8 hat Y / Omega, (N1)/(N2), rho_2, L8 -1/32 / -1/1568).
+- DONE (2026-12-24, "Finish the paper" thread, round 4). Merged:
+  (A) Leg32 1/576: lem:leg576dual (dual form of u_m PROVED, Zeilberger certificate), lem:leg576dilog (Li2(x^2) relation PROVED), prop:leg576W ((D_p) <=> one mod-p^2 congruence (W_p)), obs:leg576dual (p<5000). (W_p) NOT proved.
+  (B) conj:P3, five h=4 series: lem:P3hfeis, prop:P3hfcount, lem:P3hfselect, thm:P3hfell ((B_{z,p}) PROVED at every l != 3, every admissible p), obs:P3hfpadic (51 local terms), rem:P3hfthree (l = 3 open); 1/54: prop:P3smallobstr, constant reduced to (Z_0) + rho_2 = 1/2 at two small CM pairs (not proved).
+  (C) 1/800: prop:L8m800smallcm PROVES the single small CM point formula (BEYinv Thm 5.5 case) for our lattice; obs:L8m800lift (Phi^1 = -2G_4 from the definition, numerically). thm:L8m800y0 now rests on CL20, thm:L8mot, c = 1.
+  Wording: thm:L8m800y0 statement, rem:L8otherthree(2), the sentence before list (i)-(iii) after cor:P3threeD, intro (two places), open.tex (three clauses). PDF 554 pp, 0 errors, 0 undefined refs, no duplicate labels. Claims RELEASED.
