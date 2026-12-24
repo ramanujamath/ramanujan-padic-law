@@ -205,3 +205,5 @@ at 42 primes 11<=p<200: (2) True; (3) True; (4) True, Tauraso table rechecked Tr
 13 exact LHS==RHS: True
   mod p kernel form, coefficients u^a e^b (a<=4,b<=1): True
 (3) at 33 primes 11<=p<160, failures for C, D: [0, 0]
+elaw1.py: (1) variation of constants, k<=15: True
+elaw1.py: (2) at 58 primes 11<=p<300: p^3E_p: True; p^2 sigma_p: True; A_{p-1}: True; S_{p-1}: True
