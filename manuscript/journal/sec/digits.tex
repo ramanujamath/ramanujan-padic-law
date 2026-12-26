@@ -6395,6 +6395,14 @@ Summation by parts with $Z_{M-1}=\sum_{k<M}\tau_k$ gives exactly $\mathcal W(h)=
 At every prime $7\le p<300$: Lemma~\ref{lem:leg576Eh}, the reduction $E_h\equiv4\sum_j\binom{h-1}j^{-2}$, \cite[(2.3)]{MaoSun2} as quoted, and $2L(3-p,\chi_{-4})\equiv E_{p-3}$ with $L$ computed from generalized Bernoulli numbers ($59$ of $59$ primes for each). At every prime $7\le p<1000$ ($165$ primes): $(\mathcal W_p)$ and the congruence of Corollary~\ref{cor:leg576single}, both modulo $p^2$ from the definitions. (\repofile{scripts/leg\_hatY\_576/leg576\_Eh\_single.py}.)
 \end{observation}
 
+\begin{observation}[a search for a two-endpoint deformation]\label{obs:leg576microscope}
+Write $\mathcal W(h)=\sum_{0\le j<M\le h}\Pi_MT(M,j)$ as in Proposition~\ref{prop:leg576Wdouble}(2), and deform it to
+\[
+g(u)=\sum_{0\le j<M\le h}T(M,j)\,\frac{(\frac12+\lambda_0(u)\frac p2)_M}{(\frac12)_M}\prod_i\Bigl(\frac{(a_i+m_i(2u-1)\frac p2)_{n_i}}{(a_i)_{n_i}}\Bigr)^{\pm1},\qquad\lambda_0(u)=-1+m_0(2u-1),
+\]
+so that $g(\frac12)=\mathcal W(h)$. If $g$ is a polynomial in $up$ with $p$-integral coefficients, then $g(\frac12)\equiv\frac12(g(0)+g(1))\pmod{p^2}$, and closed forms in $h$ for both endpoints would prove $(\mathcal W_p)$; this is the classical shadow of creative microscoping, with the parameter placed on the side of $\Pi_M$. We searched $m_0\in\{-2,\dots,2\}$ and up to three factors with $a_i\in\{\frac12,1,\frac32\}$, $m_i\in\{\pm1,\pm2\}$, $n_i\in\{M,j,M-1-j,M-1,h-M,h-j,2M-1-j\}$, in numerator or denominator: $70{,}985$ candidates with at most two factors and $3{,}881{,}080$ with three. For each, $g(0)$ and $g(1)$ were computed for $h\le30$ modulo $2^{61}-1$ and tested for a first-order recurrence of degree $\le6$ (a hypergeometric closed form) and for a recurrence of order $2$ and degree $\le4$. No candidate has a hypergeometric endpoint, and none has both endpoints of order $\le2$; $27$ candidates with three factors have $g(0)$ of order $2$, and for each of them $g(1)$ is not of order $\le2$. The tests accept $\binom{2h}h$, $2^h+3^h$ and $(9^h-1)/(2h+1)$. So no deformation of this shape gives the second digit; a $q$-analogue, where the cyclotomic factors are tracked exactly, is not excluded. (\repofile{scripts/leg\_hatY\_576/microscope\_search.c}, \repofile{scripts/leg\_hatY\_576/microscope\_verify.gp}.)
+\end{observation}
+
 
 
 So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone: by Corollary~\ref{cor:rholeg} it is equivalent to the mod $p$ evaluation of $4c\,\varepsilon_pz\bigl(\frac{1-\lambda z}p\bigr)\sum_{k\le(p-1)/2}(\alpha+\beta k)g_kw_0^k\sum_{j\le k}c_j$, a hypergeometric sum weighted by the partial sums of $\sum c_j$, which are inverse-binomial sums of Ap\'ery's $\zeta(2)$ type. For Leg54 at $\frac1{8748}$ ($4c/54=54$) the statement is
