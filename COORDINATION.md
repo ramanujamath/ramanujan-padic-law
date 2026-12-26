@@ -632,3 +632,4 @@ NOT touching other running threads' regions.
 - DONE (2026-12-26): prop:leg576Fp — midpoint congruence and g(0) mod p^2 proved; (W_p) for Leg32 1/576 reduced to one F_p congruence for A_p (checked 11<=p<400). scripts/leg_hatY_576/leg576_Fp_reduction.py.
 - DONE (2026-12-26): A_p split into A' (H_{M-1}) and A'' (H_j) with separate laws; L-value lies wholly in A''. Fit 13<=p<260, checked p=7,11 and 260<p<600. scripts/leg_hatY_576/leg576_pieces_fit.py. Both unproved.
 - NOTE (2026-12-26): U_M=sum_{j<M}T(M,j) satisfies an order-2 recurrence (roots 1,-8), no hypergeometric solutions; recorded in remark after prop:leg576Fp. A' law still open.
+- DONE (2026-12-26): WZ pair (F,G) proving sum_{j<M}T(M,j)=e_M Z_{M-1}; A' == -1/2 sum_k tau_k Ehat_k mod p (Ehat_k=sum_{M<=k} e_M H_{M-1}). Constant-term/single-sum splits: no laws. Next: parametric WZ pair for H_{M-1}. scripts leg576_wz_UM.sage.py, leg576_tau_fit.py.

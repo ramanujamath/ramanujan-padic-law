@@ -6452,6 +6452,17 @@ found by lattice reduction over the primes $13\le p<260$ in a basis of $17$ valu
 M(2M+1)^2(3M-2)U_{M+1}+4(21M^4-26M^3+6M^2+3M-1)\,U_M-16(M-1)^2(2M-1)(3M+1)U_{M-1}=0\quad(M\ge2),
 \]
 with characteristic roots $1$ and $-8$ and apparent singularities from the factors $3M-2$, $3M+1$; it has no hypergeometric solution, and $MU_M$ modulo $p$ is not a combination of two or three of $1$, $(\pm2)^M$, $(\pm8)^M$, $\binom{2M}M^{\pm1}$ times powers of $4$, or $\binom hM^{\pm1}$ ($61\le p\le79$). (\repofile{scripts/leg\_hatY\_576/leg576_pieces_fit.py}.)
+
+
+\emph{The piece $\mathcal A_p'$ in Ramanujan form.} Put $F(M,j)=T(M,j)/e_M=2M\binom{2M}M4^{-M}\binom{2M-1}j\binom{2j}j(-\frac12)^j$ and $G(M,j)=-\frac{j^2}{(2M-j)(2M+1-j)}F(M,j)$. Then $(F,G)$ is a WZ pair, $F(M+1,j)-F(M,j)=G(M,j+1)-G(M,j)$ (creative telescoping in $j$ returns exactly the telescoper $S_M-1$ with this certificate), and $F(M+1,M)-\frac M{M+1}F(M,M)=\tau_M$ is an identity of hypergeometric terms. Summing over $0\le j<M$ gives, for every $M\ge1$,
+\[
+U_M=\sum_{j<M}T(M,j)=e_M\,Z_{M-1},\qquad Z_{M-1}=\sum_{k<M}\tau_k,
+\]
+which is the term-by-term form of Proposition~\ref{prop:leg576Wdouble}(2). With $\Pi_M\equiv1$, $Z_h\equiv0\pmod p$ and summation by parts,
+\[
+\mathcal A_p'\equiv\frac12\sum_{M\le h}e_MH_{M-1}Z_{M-1}\equiv-\frac12\sum_{k=0}^h\tau_k\hat E_k\pmod p,\qquad \hat E_k=\sum_{M\le k}e_MH_{M-1},
+\]
+with $\tau_k\equiv(3k+1)8^k\binom hk^3$ and $e_M\equiv(M\binom hM)^{-2}$ modulo $p$. So the law for $\mathcal A_p'$ is the harmonic analogue, modulo $p$, of the congruence of Corollary~\ref{cor:leg576single}, with the weight $H_{M-1}$ inside the partial sums of $E_h$. The single sums $\sum_k\tau_kH_k$, $\sum_k\tau_kH_{2k}$, $\sum_k\tau_kO_k$ ($O_k=\sum_{i\le k}\frac1{2i-1}$), $\sum_Me_MH_{M-1}$ and $\sum_Me_MO_M$ have no law in the basis above together with $\Li_{2,p}$ at $-\frac12,\frac14,\frac19$ (lattice reduction, $13\le p<300$), so $\mathcal A_p'$ does not split into single sums with laws; the inner sum $\sum_{j<M}T(M,j)H_j$ of $\mathcal A_p''$ is not of the form $e_M\sum_{k<M}\tau_kf(k)$ for $f$ among $1,H_k,H_{2k},O_k,\frac1{3k+1}$ together with $H_{M-1}Z_{M-1}$, $H_{2M-1}Z_{M-1}$, $O_MZ_{M-1}$; and neither one-factor deformation endpoint ($\sum T\Pi_Mj!/(-2h)_j$, $\sum T\Pi_M(\frac12-h)_{M-1}/(M-1)!$) satisfies a recurrence of order $\le4$ found from $45$ terms. A proof of the law for $\mathcal A_p'$ along the lines of Mao--Sun would need a WZ pair with a free parameter that reduces to $(F,G)$ and produces the weight $H_{M-1}$ on differentiation; we have not found one. (\repofile{scripts/leg\_hatY\_576/leg576_tau_fit.py}, \repofile{scripts/leg\_hatY\_576/leg576_wz_UM.sage.py}.)
 \end{remark}
 
 
