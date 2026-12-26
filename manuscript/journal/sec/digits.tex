@@ -6291,7 +6291,7 @@ Let $O_M=\sum_{j=1}^M\frac1{2j-1}$ and, for $h\ge1$,
 \begin{observation}[$(\mathcal W_p)$, and the shape of its pieces]\label{obs:leg576dual}
 (1) $(\mathcal W_p)$ holds at every prime $5\le p<5000$ ($667$ primes), with $\mathcal W(h)$ computed modulo $p^2$ from its definition; so $(\mathcal D_p)$ holds for $p<5000$. Lemma~\ref{lem:leg576dual} and its certificate, Proposition~\ref{prop:leg576W}(1) for $h<60$, $\mathcal U_p\equiv\mathcal W(h)/(2(1-p))\pmod{p^2}$ against the definition of $\mathcal U_p$ for $p<300$, Lemma~\ref{lem:leg576dilog} for $p<5000$, and Proposition~\ref{prop:leg576W}(4) for $p<200$ are checked as well.
 
-(2) \emph{Pieces.} At every prime $7\le p<600$: $E_h\equiv-16L(3-p,\chi_{-4})\pmod p$ and $Z_h\equiv\chi_{-4}(p)\,p\pmod{p^2}$ (a congruence of Z.-W. Sun's type for the divergent series $\sum\tau_k$). Summation by parts gives $\sum_{M\le h}e_MZ_{M-1}=E_hZ_h-\sum_{k=0}^h\tau_kE_k$, so with these two congruences $(\mathcal W_p)$ reads
+(2) \emph{Pieces.} At every prime $7\le p<600$: $E_h\equiv-16L(3-p,\chi_{-4})\pmod p$ and $Z_h\equiv\chi_{-4}(p)\,p\pmod{p^2}$ (both now proved: Lemmas~\ref{lem:leg576Eh} and~\ref{lem:leg576divwz}(3)) (a congruence of Z.-W. Sun's type for the divergent series $\sum\tau_k$). Summation by parts gives $\sum_{M\le h}e_MZ_{M-1}=E_hZ_h-\sum_{k=0}^h\tau_kE_k$, so with these two congruences $(\mathcal W_p)$ reads
 \[
 \sum_{k=0}^h\frac{(3k+1)\binom{2k}k^3}{(-8)^k}E_k+p\,\mathcal W_1\equiv3\tilde q_3-p\bigl(\Li_{2,p}(-2)-q_p(2)^2\bigr)-8p\,\chi_{-4}(p)L(3-p,\chi_{-4})\pmod{p^2},\qquad\mathcal W_1=\sum_{M\le h}O_Me_MZ_{M-1},
 \]
@@ -6361,10 +6361,39 @@ Lemma~\ref{lem:leg576divwz}(1) as a rational identity and exactly for $n\le30$, 
 \end{observation}
 
 \begin{remark}[what is left for $(\mathcal W_p)$]\label{rem:leg576divwzleft}
-(1) \emph{Proved.} The partial sums $Z_{M-1}$ are gone: $(\mathcal W_p)$ is a congruence modulo $p^2$ for an explicit double sum of hypergeometric terms with the factor $\Pi_M=(\frac{1-p}2)_M/(\frac12)_M$, and of the two pieces of Observation~\ref{obs:leg576dual}(2) the congruence for $Z_h$ is proved. The congruence $E_h\equiv-16L(3-p,\chi_{-4})\pmod p$ is still numerical; with it and Lemma~\ref{lem:leg576divwz}(3), $-8p\chi_{-4}(p)L\equiv\frac12E_hZ_h\pmod{p^2}$, so $(\mathcal W_p)$ can be written as $\frac12\sum_{M\le h}\Pi_Me_MZ_{M-1}-\frac12\sum_{k\le h}\tau_kE_k+\frac12\sum_{M\le h}(\Pi_M-1)e_MZ_{M-1}\equiv-3\tilde q_3+\frac p2\sum_{j\le h}\frac{4^j}{j^2}\pmod{p^2}$, by $\Li_{2,p}(x)+\Li_{2,p}(-x)\equiv\frac12\sum_{j\le h}x^{2j}/j^2$ and $\Li_{2,p}(2)\equiv-q_p(2)^2$.
+(1) \emph{Proved.} The partial sums $Z_{M-1}$ are gone: $(\mathcal W_p)$ is a congruence modulo $p^2$ for an explicit double sum of hypergeometric terms with the factor $\Pi_M=(\frac{1-p}2)_M/(\frac12)_M$, and of the two pieces of Observation~\ref{obs:leg576dual}(2) the congruence for $Z_h$ is proved. The congruence $E_h\equiv-16L(3-p,\chi_{-4})\pmod p$ is proved as well (Lemma~\ref{lem:leg576Eh}, from a congruence of Mao and Sun); with it and Lemma~\ref{lem:leg576divwz}(3), $-8p\chi_{-4}(p)L\equiv\frac12E_hZ_h\pmod{p^2}$, so $(\mathcal W_p)$ can be written as $\frac12\sum_{M\le h}\Pi_Me_MZ_{M-1}-\frac12\sum_{k\le h}\tau_kE_k+\frac12\sum_{M\le h}(\Pi_M-1)e_MZ_{M-1}\equiv-3\tilde q_3+\frac p2\sum_{j\le h}\frac{4^j}{j^2}\pmod{p^2}$, by $\Li_{2,p}(x)+\Li_{2,p}(-x)\equiv\frac12\sum_{j\le h}x^{2j}/j^2$ and $\Li_{2,p}(2)\equiv-q_p(2)^2$.
 
 (2) \emph{The obstruction.} The first digit of the double sum is Theorem~\ref{thm:leg576}; the second is the derivative, at the natural point, of a deformation that interpolates between the double sum and an exactly summable one, and for every deformation we tried that derivative has no closed form. (a) In the form of Proposition~\ref{prop:leg576W}(4), $\delta_p\equiv\frac12U'(0)\pmod p$ with $U(y)=\sum_{m<h}\binom{h-1}m8^m\frac2{(m+1)^2}\sum_r\frac{2^r(-m)_r(m+\frac32+y)_r}{(m+2)_r^2}$, since $\mathsf F(x;h)=U(x-\frac p2)$; so $\delta_p$ is, modulo $p$, a binomial sum of a sequence that does not depend on $p$. But the deformed sums $s_m(y)$ satisfy a recurrence of order $3$ (checked at $y=\frac17$: degree $9$, none of order $2$ and degree $\le9$) without hypergeometric solutions, so the structure of Lemma~\ref{lem:leg576dual} does not survive the deformation. (b) In the form of Proposition~\ref{prop:legmicro}(3), $\sum_{j,k}\mathcal T(j,k)$ is a polynomial $D(b)$ in the parameter $b$ of $(b+j-k)_{k-1}$, with $p$-integral coefficients, $b=1-\frac p2$ giving $\mathcal U_p$ and $b=1$ giving $\mathcal U^\natural_p$. Since $1-\frac p2$ is the midpoint of $1$ and $1-p=-2h$, $D(1-\frac p2)\equiv\frac12(D(1)+D(-2h))\pmod{p^2}$; but $D(-2h)$, a double sum of factorial ratios in $h$, has no closed form in $h$ of the type of Step~3 of the proof of Theorem~\ref{thm:leg576} (exact values for $h\le11$). (c) Replacing every $(\frac12)_x$ by $(-h)_x$ in Proposition~\ref{prop:leg576Wdouble}(2), as in Step~2 of the proof of Theorem~\ref{thm:leg576}, gives a double sum without closed form either. So the elementary routes stop at the second digit, where the $x$-derivative of Observation~\ref{obs:leg576dual}(3) brings in Ap\'ery's recurrence for $\zeta(2)$. What would still be needed is a deformation symmetric under $y\mapsto-y$ whose terms stay $p$-integral, as in Guo and Zudilin's creative microscoping; in the classical setting every symmetric deformation of $(m+\frac32)_r$ we tried has $(m+\frac32)_r$ in a denominator, which is divisible by $p$ for $m+r\ge h$.
 \end{remark}
+
+\begin{lemma}[the piece $E_h$]\label{lem:leg576Eh}
+Let $p\ge5$ be prime, $h=\frac{p-1}2$, $e_M=\frac{16^M}{M^2\binom{2M}M^2}$ and $E_h=\sum_{M=1}^he_M$. Then
+\[
+E_h\equiv-8E_{p-3}=-16\,L(3-p,\chi_{-4})\pmod p ,
+\]
+where $E_{p-3}$ is the Euler number.
+\end{lemma}
+\begin{proof}
+For $0\le M\le h$, $\binom{2M}M\equiv(-4)^M\binom hM\pmod p$, so $e_M\equiv1/(M^2\binom hM^2)$, and $M\binom hM=h\binom{h-1}{M-1}$ with $h\equiv-\frac12$ gives $E_h\equiv4\sum_{j=0}^{h-1}\binom{h-1}j^{-2}\pmod p$. Mao and Sun \cite[(2.3)]{MaoSun2} show, by the same reduction, an identity of Sury, Wang and Zhao and Sun's congruence $\sum_{k=1}^h4^k/(k^2\binom{2k}k)\equiv(-1)^h4E_{p-3}$ \cite[(1.4)]{SunEul}, that
+\[
+\sum_{M=\lfloor h/2\rfloor+1}^{h}e_M\equiv4\sum_{j=\lfloor h/2\rfloor}^{h-1}\binom{h-1}j^{-2}\equiv-4E_{p-3}+\frac{1-(-1)^h}{\binom{h-1}{\lfloor h/2\rfloor}^2}\pmod p .
+\]
+The terms of $\sum_{j=0}^{h-1}\binom{h-1}j^{-2}$ are symmetric under $j\mapsto h-1-j$. If $h$ is even, this symmetry exchanges the ranges $j<\frac h2$ and $j\ge\frac h2$, so the whole sum is twice the upper half and $E_h\equiv-8E_{p-3}$. If $h$ is odd, the upper range $j\ge\frac{h-1}2$ is the mirror of the lower range together with the middle term $j=\frac{h-1}2$, so $4\sum_j\binom{h-1}j^{-2}=2\bigl(-4E_{p-3}+2\binom{h-1}{(h-1)/2}^{-2}\bigr)-4\binom{h-1}{(h-1)/2}^{-2}=-8E_{p-3}$. Finally $L(-m,\chi_{-4})=\frac12E_m$ for even $m\ge0$.
+\end{proof}
+
+\begin{corollary}[$(\mathcal W_p)$ as one congruence for one sum]\label{cor:leg576single}
+Let $p\ge5$, $h=\frac{p-1}2$, $\tau_k=(3k+1)\binom{2k}k^3(-8)^{-k}$ and $\tilde E_k=\sum_{M=1}^k\binom hM\frac{(-64)^M}{M^2\binom{2M}M^3}$, the partial sums of the terms of $\mathcal W(h)$ without the factor $Z_{M-1}$. Then $(\mathcal W_p)$, and hence $(\mathcal D_p)$ and, at the primes of Theorem~\ref{thm:legT1five}, (H$_z$) and Conjecture~\ref{conj:B} for Leg32 at $\frac1{576}$, is equivalent to
+\[
+\sum_{k=0}^h\tau_k\tilde E_k\equiv3\tilde q_3-p\Bigl(\Li_{2,p}(-2)-q_p(2)^2+8\chi_{-4}(p)L(3-p,\chi_{-4})\Bigr)\pmod{p^2}.
+\]
+\end{corollary}
+\begin{proof}
+Summation by parts with $Z_{M-1}=\sum_{k<M}\tau_k$ gives exactly $\mathcal W(h)=\tilde E_hZ_h-\sum_{k=0}^h\tau_k\tilde E_k$. Each term of $\tilde E_h$ is $p$-integral and $\tilde E_h\equiv E_h\pmod p$, since its $M$-th term is $\Pi_Me_M$ with $\Pi_M\equiv1\pmod p$ (Proposition~\ref{prop:leg576W}(2)). By Lemma~\ref{lem:leg576divwz}(3), $Z_h\equiv\chi_{-4}(p)\,p\pmod{p^2}$, so by Lemma~\ref{lem:leg576Eh} $\tilde E_hZ_h\equiv-16\chi_{-4}(p)\,p\,L(3-p,\chi_{-4})\pmod{p^2}$. Insert this in $(\mathcal W_p)$.
+\end{proof}
+
+\begin{observation}[checks]\label{obs:leg576single}
+At every prime $7\le p<300$: Lemma~\ref{lem:leg576Eh}, the reduction $E_h\equiv4\sum_j\binom{h-1}j^{-2}$, \cite[(2.3)]{MaoSun2} as quoted, and $2L(3-p,\chi_{-4})\equiv E_{p-3}$ with $L$ computed from generalized Bernoulli numbers ($59$ of $59$ primes for each). At every prime $7\le p<1000$ ($165$ primes): $(\mathcal W_p)$ and the congruence of Corollary~\ref{cor:leg576single}, both modulo $p^2$ from the definitions. (\repofile{scripts/leg\_hatY\_576/leg576\_Eh\_single.py}.)
+\end{observation}
 
 
 
