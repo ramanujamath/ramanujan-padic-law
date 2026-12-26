@@ -1,0 +1,27 @@
+PREC 2400 bits, KT 200
+== L8 (a,b,c)=(12,4,32), P(z)=(1-16z)(1-32z); Sturm: Lam(s) <= 32 for s >= 201 (Lam(201) = 31.763363); N_KT ~ 10^297.7; K = 1300
+  check tau: |log|q(tau_z)| - exact| < 10^-394.3 at z = 1/64
+  p0 from X_inf(1/64; p0) = log W = {2: Fraction(-1, 1)} (c = 1): radius 10^-394.0; |p0 - L(chi_-4,2)/2 (Catalan/2)| < 10^-394.0
+        1/64 rational : |X_inf - log W_z| < 10^-393.3   [min F0 on segment > 1.000, |q| < 0.0225, tail < 10^-394]
+      -1/128 rational : |X_inf - log W_z| < 10^-393.6   [min F0 on segment > 0.929, |q| < 0.0092, tail < 10^-786]
+       1/160 quadratic (m=5): |y| < 10^-393.6   [min F0 on segment > 1.000, |q| < 0.0070, tail < 10^-912]
+      -1/768 rational : |X_inf - log W_z| < 10^-394.1   [min F0 on segment > 0.989, |q| < 0.0013, tail < 10^-1799]
+       1/800 quadratic (m=6): |y| < 10^-395.1   [min F0 on segment > 1.000, |q| < 0.0013, tail < 10^-1822]
+     -1/1568 quadratic (m=2): X_inf = 0.42187567462072924618 (no unit bound printed)   [min F0 on segment > 0.995, |q| < 0.0006, tail < 10^-2202]
+      1/1600 rational : |X_inf - log W_z| < 10^-393.6   [min F0 on segment > 1.000, |q| < 0.0006, tail < 10^-2213]
+   -1/156800 rational : |X_inf - log W_z| < 10^-394.1   [min F0 on segment > 1.000, |q| < 0.0000, tail < 10^-4804]
+    1/156832 quadratic (m=29): |y| < 10^-394.6   [min F0 on segment > 1.000, |q| < 0.0000, tail < 10^-4804]
+== (17,6,72) (a,b,c)=(17,6,72), P(z)=(1-32z)(1-36z); Sturm: Lam(s) <= 36 for s >= 201 (Lam(201) = 35.728309); N_KT ~ 10^307.8; K = 1400
+  check tau: |log|q(tau_z)| - exact| < 10^-352.0 at z = -1/64
+  p0 from X_inf(-1/64; p0) = log W = {2: Fraction(3, 1)} (c = 1): radius 10^-351.9; |p0 - (5/8) L(chi_-3,2)| < 10^-351.9
+       -1/64 rational : |X_inf - log W_z| < 10^-351.0   [min F0 on segment > 0.709, |q| < 0.0364, tail < 10^-352]
+        1/81 rational : |X_inf - log W_z| < 10^-350.4   [min F0 on segment > 1.000, |q| < 0.0186, tail < 10^-496]
+       1/144 quadratic (m=3): |y| < 10^-351.5   [min F0 on segment > 1.000, |q| < 0.0084, tail < 10^-846]
+      -1/288 quadratic (m=2): |y| < 10^-352.1   [min F0 on segment > 0.955, |q| < 0.0038, tail < 10^-1268]
+       1/432 rational : |X_inf - log W_z| < 10^-351.3   [min F0 on segment > 1.000, |q| < 0.0024, tail < 10^-1514]
+      -1/864 rational : |X_inf - log W_z| < 10^-351.6   [min F0 on segment > 0.986, |q| < 0.0012, tail < 10^-1936]
+      1/2736 quadratic (m=57): |y| < 10^-352.1   [min F0 on segment > 1.000, |q| < 0.0004, tail < 10^-2638]
+    -1/10368 rational : |X_inf - log W_z| < 10^-351.3   [min F0 on segment > 0.999, |q| < 0.0001, tail < 10^-3448]
+     1/24336 quadratic (m=3): |y| < 10^-351.9   [min F0 on segment > 1.000, |q| < 0.0000, tail < 10^-3967]
+    -1/39168 quadratic (m=17): |y| < 10^-352.1   [min F0 on segment > 1.000, |q| < 0.0000, tail < 10^-4257]
+   1/1123632 rational : |X_inf - log W_z| < 10^-351.3   [min F0 on segment > 1.000, |q| < 0.0000, tail < 10^-6299]

@@ -88,12 +88,12 @@
 \contentsline {section}{\tocsection {}{10}{The other five C-families}}{450}{section.10}%
 \contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{455}{subsection.10.1}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{464}{section*.68}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{501}{section*.69}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{509}{section*.70}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{513}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{520}{section*.71}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{533}{section.11}%
-\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{545}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{548}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{549}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{549}{section*.72}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{502}{section*.69}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{510}{section*.70}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{515}{subsection.10.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{522}{section*.71}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{535}{section.11}%
+\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{547}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{549}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{551}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{551}{section*.72}%
