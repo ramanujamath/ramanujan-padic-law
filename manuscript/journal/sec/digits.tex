@@ -6447,7 +6447,11 @@ The two harmonic pieces of $\mathcal A_p$ have laws of their own. Write $\mathca
 \[
 \mathcal A_p'\equiv2q_p(2)^2-3\Li_{2,p}(-2)-3\Li_{2,p}(\tfrac23),\qquad \mathcal A_p''\equiv2q_p(2)^2-4\Li_{2,p}(-2)-6\Li_{2,p}(\tfrac23)+8\chi_{-4}(p)L(3-p,\chi_{-4})\pmod p,
 \]
-found by lattice reduction over the primes $13\le p<260$ in a basis of $17$ values (Fermat quotients of $2$ and $3$, finite dilogarithms at $-2,\frac23,\frac13,\frac34,-\frac13,-\frac18$, and $L$-values of the quadratic characters of conductor $3,4,8,12$), and checked at $p=7,11$ and every prime $260<p<600$. Their difference is part~(3). So the $L$-value comes entirely from the factor $(1+(2u-1)p)_j^{-1}$, and the piece $\mathcal A_p'$, which comes from the factor $(1+(2u-1)\frac p2)_{M-1}$, has a law in Fermat quotients and dilogarithms alone. Neither law is proved. (\repofile{scripts/leg\_hatY\_576/leg576_pieces_fit.py}.)
+found by lattice reduction over the primes $13\le p<260$ in a basis of $17$ values (Fermat quotients of $2$ and $3$, finite dilogarithms at $-2,\frac23,\frac13,\frac34,-\frac13,-\frac18$, and $L$-values of the quadratic characters of conductor $3,4,8,12$), and checked at $p=7,11$ and every prime $260<p<600$. Their difference is part~(3). So the $L$-value comes entirely from the factor $(1+(2u-1)p)_j^{-1}$, and the piece $\mathcal A_p'$, which comes from the factor $(1+(2u-1)\frac p2)_{M-1}$, has a law in Fermat quotients and dilogarithms alone. Neither law is proved. Toward $\mathcal A_p'$: modulo $p$, $\mathcal A_p'\equiv\frac12\sum_{M\le h}U_MH_{M-1}=\frac12\bigl(Z_hH_{h-1}-\sum_{k<h}Z_k/k\bigr)$ with $U_M=\sum_{j<M}T(M,j)$ and $Z_k=\sum_{M\le k}U_M$, where $Z_h\equiv-3q_p(3)$ is the first digit. Over $\mathbb Q$, $U_M$ satisfies (guessed from $90$ terms)
+\[
+M(2M+1)^2(3M-2)U_{M+1}+4(21M^4-26M^3+6M^2+3M-1)\,U_M-16(M-1)^2(2M-1)(3M+1)U_{M-1}=0\quad(M\ge2),
+\]
+with characteristic roots $1$ and $-8$ and apparent singularities from the factors $3M-2$, $3M+1$; it has no hypergeometric solution, and $MU_M$ modulo $p$ is not a combination of two or three of $1$, $(\pm2)^M$, $(\pm8)^M$, $\binom{2M}M^{\pm1}$ times powers of $4$, or $\binom hM^{\pm1}$ ($61\le p\le79$). (\repofile{scripts/leg\_hatY\_576/leg576_pieces_fit.py}.)
 \end{remark}
 
 
