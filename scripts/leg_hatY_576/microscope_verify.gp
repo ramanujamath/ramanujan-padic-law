@@ -34,16 +34,19 @@ g(u, h, m0, facs) =
   s;
 }
 
-\\ is G[1..#G] hypergeometric: A(h) G(h+1) = B(h) G(h), deg <= d ?  returns [A, B] or 0
-guesshyp(G, d) =
+\\ recurrence of order r, degree d for G[1..#G]: sum_{t=0..r} P_t(h) G(h+t) = 0, fitted on the first terms and
+\\ checked on all of them; returns [P_0,...,P_r] or 0
+guessrec(G, r, d) =
 {
-  my(n = #G - 1, rows = vector(n, i, my(h = i);
-       concat(vector(d + 1, e, h^(e - 1) * G[i + 1]), vector(d + 1, e, -h^(e - 1) * G[i]))));
-  my(K = matker(Mat(rows~)~));
-  if (#K == 0 || n < 2*d + 6, return(0));
+  my(nc = (r + 1)*(d + 1), n = #G - r);
+  if (n < nc + 6, return(0));
+  my(A = matrix(nc + 4, nc, i, k, my(t = (k - 1) \ (d + 1), e = (k - 1) % (d + 1)); i^e * G[i + t]));
+  my(K = matker(A)); if (#K != 1, return(0));
   my(c = K[, 1]);
-  [Pol(Vecrev(c[1 .. d + 1]), 'h), Pol(Vecrev(c[d + 2 .. 2*d + 2]), 'h)];
+  for (i = 1, n, if (sum(k = 1, nc, my(t = (k - 1) \ (d + 1), e = (k - 1) % (d + 1)); c[k] * i^e * G[i + t]) != 0, return(0)));
+  vector(r + 1, t, Pol(Vecrev(c[(t - 1)*(d + 1) + 1 .. t*(d + 1)]), 'h));
 }
+guesshyp(G, d) = guessrec(G, 1, d);
 
 Wp_rhs(p) =
 {
