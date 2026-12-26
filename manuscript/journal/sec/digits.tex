@@ -6413,8 +6413,36 @@ g(1)=\sum_{0\le j<M\le h}T(M,j)\,\Pi_M\,\frac{(h+\frac32)_{M-1}}{(M-1)!}\,\frac{
 The same search around $g(1)$, and around the open endpoints of the four other deformations ($3{,}881{,}080$ candidates with three factors and $506{,}520$ with two, for each), finds no deformation with two closed endpoints, only further deformations with one. The identity for $g(0)$ is certified by creative telescoping in two steps. Put $M=j+1+i$; the summand $H(h,j,i)$ is hypergeometric in $(h,j,i)$, the sums over $j\ge0$ and $i\ge0$ have natural boundaries except at $i=0$, and the factor $(-h)_M$ ends both at $M=h$. Telescoping in $i$ gives two operators $P$ in $(S_h,S_j)$ with $P\,\tilde G=w_P(h,j)H(h,j,0)$ for $\tilde G(h,j)=\sum_iH(h,j,i)$ and rational $w_P$; multiplying each by the first-order annihilators of its right side gives an annihilating ideal of $\tilde G$, and telescoping that ideal in $j$ gives \[
 -(h+2)(2h+3)^2g(0)_{h+2}+(20h^3+96h^2+149h+77)g(0)_{h+1}-4(2h+1)(2h^2+7h+5)\,g(0)_h=8,
 \]
-the right side being the lower boundary term in $j$, which the single-sum certificate of its own summand evaluates to the constant $8$. The operator on the left is a left multiple of the recurrence of $G_h$ plus $-(2h+1)(S_h-4)$, which sends $G_h$ to $8$; so $G_h$ satisfies the same inhomogeneous recurrence, whose leading coefficient does not vanish for $h\ge1$, and $g(0)_h=G_h$ follows from $h=1,2$. The rational certificates have their poles in the summation range only on $M=h+1$ and $j=h+1$, just outside the support; there the telescoping relations, the boundary values and the recurrence were checked exactly for $h\le40$. This does not prove the congruence for $g(0)$ modulo $p^2$ stated above, which is a statement about the truncated sum $\sum_{j<h}4^{-j}/(2j+1)$ and is only checked numerically. (\repofile{scripts/leg\_hatY\_576/g0\_certify.sage.py}, \repofile{scripts/leg\_hatY\_576/microscope\_search.c}, \repofile{scripts/leg\_hatY\_576/microscope\_search.c}, \repofile{scripts/leg\_hatY\_576/microscope\_search2.c}, \repofile{scripts/leg\_hatY\_576/microscope\_verify.gp}, \repofile{scripts/leg\_hatY\_576/survivor\_identify.gp}, \repofile{scripts/leg\_hatY\_576/survivors\_all.gp}.)
+the right side being the lower boundary term in $j$, which the single-sum certificate of its own summand evaluates to the constant $8$. The operator on the left is a left multiple of the recurrence of $G_h$ plus $-(2h+1)(S_h-4)$, which sends $G_h$ to $8$; so $G_h$ satisfies the same inhomogeneous recurrence, whose leading coefficient does not vanish for $h\ge1$, and $g(0)_h=G_h$ follows from $h=1,2$. The rational certificates have their poles in the summation range only on $M=h+1$ and $j=h+1$, just outside the support; there the telescoping relations, the boundary values and the recurrence were checked exactly for $h\le40$. The congruence for $g(0)$ modulo $p^2$ and the midpoint congruence are proved in Proposition~\ref{prop:leg576Fp} below. (\repofile{scripts/leg\_hatY\_576/g0\_certify.sage.py}, \repofile{scripts/leg\_hatY\_576/microscope\_search.c}, \repofile{scripts/leg\_hatY\_576/microscope\_search2.c}, \repofile{scripts/leg\_hatY\_576/microscope\_verify.gp}, \repofile{scripts/leg\_hatY\_576/survivor\_identify.gp}, \repofile{scripts/leg\_hatY\_576/survivors\_all.gp}.)
 \end{observation}
+
+\begin{proposition}[the second digit of Leg32 at $\frac1{576}$ as one congruence in $\F_p$]\label{prop:leg576Fp}
+Let $p\ge7$, $h=\frac{p-1}2$, and let $g$ be the deformation of Observation~\ref{obs:leg576microscope} with the factors $(1+(2u-1)p)_j^{-1}$ and $(1+(2u-1)\frac p2)_{M-1}$. Then:
+\begin{enumerate}
+\item $g(\frac12)=\mathcal W(h)$ and $\mathcal W(h)\equiv\frac12\bigl(g(0)+g(1)\bigr)\pmod{p^2}$;
+\item $g(0)\equiv-3\tilde q_3+p\bigl(2\Li_{2,p}(\frac12)-3\Li_{2,p}(\frac23)\bigr)\equiv-3\tilde q_3-p\bigl(q_p(2)^2+3\Li_{2,p}(\frac23)\bigr)\pmod{p^2}$;
+\item $(\mathcal W_p)$ is equivalent to the congruence in $\F_p$
+\[
+\mathcal A_p:=\sum_{0\le j<M\le h}\frac{2(-1)^M2^j}{M\binom hM}\binom{2M-1}j\binom hj\Bigl(\frac{H_{M-1}}2-H_j\Bigr)\equiv\Li_{2,p}(-2)+3\Li_{2,p}(\tfrac23)-8\chi_{-4}(p)L(3-p,\chi_{-4})\pmod p .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) Put $\varepsilon=2u-1$. The two factors are $\prod_{t\le j}(1+\varepsilon p/t)^{-1}$ and $\prod_{t<M}(1+\varepsilon p/(2t))$ with $t<p$, and $T(M,j)$, $\Pi_M$ are $p$-integral for $M\le h$ (the factorials in $T$ stop at $(2h-1)!$, and $(\frac12)_M$ has odd factors $\le p-2$). So $g=\sum_{k\ge0}a_k(\varepsilon p)^k$ with $p$-integral $a_k$, and $g(0)+g(1)-2g(\frac12)=2\sum_{k\ge2\text{ even}}a_kp^k\equiv0\pmod{p^2}$.
+
+(2) By the identity of Observation~\ref{obs:leg576microscope}, $g(0)=-2^{p}Y$ with $Y=\sum_{j<h}4^{-j}/(2j+1)=\mathcal L(\frac12)-\mathcal L(-\frac12)$, where $\mathcal L(x)=\sum_{k<p}x^k/k$. Since $\binom pk/p\equiv(-1)^{k-1}(1-pH_{k-1})/k\pmod{p^2}$,
+\[
+\mathcal L(x)\equiv\frac{1-x^p-(1-x)^p}p+p\sum_{k<p}\frac{H_{k-1}x^k}k\pmod{p^2},
+\]
+and $\sum_{k<p}H_{k-1}x^k/k\equiv-\Li_{2,p}(1-x)\pmod p$: with $D=x\frac d{dx}$, $(1-x)D\bigl(\sum_kH_{k-1}x^k/k\bigr)=x\sum_{m\le p-2}x^m/m-H_{p-2}x^p$, and $H_{p-2}\equiv1$, $\sum_{k<p}(1-x)^k/k\equiv\sum_{k<p}x^k/k$ in $\F_p[x]$, so both sides have the same image under $(1-x)D$; hence they differ by a combination of $1,x^p,\dots$, which is $0$ since both have degree $<p$, no constant term on the left, and $\Li_{2,p}(1)=0$. Thus $Y\equiv3\cdot2^{-p}\tilde q_3-p\bigl(\Li_{2,p}(\frac12)-\Li_{2,p}(\frac32)\bigr)$. Finally $\Li_{2,p}(1/x)=x^{-1}\Li_{2,p}(x)$ (replace $k$ by $p-k$) and $\Li_{2,p}(2)\equiv-q_p(2)^2$ \cite{Granville}, so $\Li_{2,p}(\frac12)\equiv-\frac12q_p(2)^2$ and $\Li_{2,p}(\frac32)=\frac32\Li_{2,p}(\frac23)$.
+
+(3) By (1), $\mathcal W(h)=a_0\equiv g(0)+pa_1\pmod{p^2}$, and $a_1=\sum T(M,j)\Pi_M(\frac12H_{M-1}-H_j)$. Modulo $p$, $\Pi_M\equiv1$ (as $-h\equiv\frac12$), $T(M,j)=\frac{2\cdot4^M}{M\binom{2M}M}\binom{2M-1}j\binom{2j}j(-\frac12)^j$, and $\binom{2n}n\equiv(-4)^n\binom hn$ for $n\le h$, which gives $a_1\equiv\mathcal A_p$. Comparing with (2) and $(\mathcal W_p)$ gives (3).
+\end{proof}
+
+\begin{remark}
+Part (3) holds numerically at every prime $11\le p<400$ ($74$ primes), as it must since $(\mathcal W_p)$ does. Unlike the earlier forms of $(\mathcal W_p)$, it is a congruence modulo $p$ only: everything at the level $p^2$ is now proved, and the second digit of Leg32 at $\frac1{576}$ is this one identity in $\F_p$, of the same kind as the identities (H$_z$) for the Legendre series. The inner sums over $j$ are truncated halves of $\sum_{j\le2M-1}\binom{2M-1}j\binom{2j}j(-\frac12)^j=0$ and are not hypergeometric in $M$. (\repofile{scripts/leg\_hatY\_576/leg576_Fp_reduction.py}.)
+\end{remark}
 
 
 
