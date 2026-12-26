@@ -1,0 +1,642 @@
+{
+ "-1/108": {
+  "K": "-2",
+  "K_Phi3_1": "2",
+  "ord3W": "2",
+  "conductor_one_y0": [
+   -2
+  ],
+  "rows": [
+   {
+    "p": 19,
+    "termwise": true,
+    "gamma_S3": "164",
+    "K(Phi(p)+pPhi(1))": "164",
+    "exponent_of_3": "88",
+    "orbits": 144,
+    "colliding_orbits": 36
+   },
+   {
+    "p": 31,
+    "termwise": true,
+    "gamma_S3": "1224",
+    "K(Phi(p)+pPhi(1))": "1224",
+    "exponent_of_3": "1100",
+    "orbits": 240,
+    "colliding_orbits": 60
+   },
+   {
+    "p": 37,
+    "termwise": true,
+    "gamma_S3": "624",
+    "K(Phi(p)+pPhi(1))": "624",
+    "exponent_of_3": "476",
+    "orbits": 288,
+    "colliding_orbits": 72
+   },
+   {
+    "p": 103,
+    "termwise": true,
+    "gamma_S3": "4000",
+    "K(Phi(p)+pPhi(1))": "4000",
+    "exponent_of_3": "3588",
+    "orbits": 816,
+    "colliding_orbits": 204
+   },
+   {
+    "p": 109,
+    "termwise": true,
+    "gamma_S3": "-1428",
+    "K(Phi(p)+pPhi(1))": "-1428",
+    "exponent_of_3": "-1864",
+    "orbits": 864,
+    "colliding_orbits": 216
+   },
+   {
+    "p": 139,
+    "termwise": true,
+    "gamma_S3": "8008",
+    "K(Phi(p)+pPhi(1))": "8008",
+    "exponent_of_3": "7452",
+    "orbits": 1104,
+    "colliding_orbits": 276
+   },
+   {
+    "p": 193,
+    "termwise": true,
+    "gamma_S3": "-1324",
+    "K(Phi(p)+pPhi(1))": "-1324",
+    "exponent_of_3": "-2096",
+    "orbits": 1536,
+    "colliding_orbits": 384
+   },
+   {
+    "p": 199,
+    "termwise": true,
+    "gamma_S3": "-18868",
+    "K(Phi(p)+pPhi(1))": "-18868",
+    "exponent_of_3": "-19664",
+    "orbits": 1584,
+    "colliding_orbits": 396
+   },
+   {
+    "p": 223,
+    "termwise": true,
+    "gamma_S3": "-12044",
+    "K(Phi(p)+pPhi(1))": "-12044",
+    "exponent_of_3": "-12936",
+    "orbits": 1776,
+    "colliding_orbits": 444
+   },
+   {
+    "p": 271,
+    "termwise": true,
+    "gamma_S3": "5632",
+    "K(Phi(p)+pPhi(1))": "5632",
+    "exponent_of_3": "4548",
+    "orbits": 2160,
+    "colliding_orbits": 540
+   },
+   {
+    "p": 277,
+    "termwise": true,
+    "gamma_S3": "-21988",
+    "K(Phi(p)+pPhi(1))": "-21988",
+    "exponent_of_3": "-23096",
+    "orbits": 2208,
+    "colliding_orbits": 552
+   },
+   {
+    "p": 283,
+    "termwise": true,
+    "gamma_S3": "16524",
+    "K(Phi(p)+pPhi(1))": "16524",
+    "exponent_of_3": "15392",
+    "orbits": 2256,
+    "colliding_orbits": 564
+   }
+  ],
+  "ok": true
+ },
+ "1/324": {
+  "K": "1",
+  "K_Phi3_1": "1",
+  "ord3W": "1",
+  "conductor_one_y0": [
+   1
+  ],
+  "rows": [
+   {
+    "p": 13,
+    "termwise": true,
+    "gamma_S3": "2",
+    "K(Phi(p)+pPhi(1))": "2",
+    "exponent_of_3": "-24",
+    "orbits": 96,
+    "colliding_orbits": 24
+   },
+   {
+    "p": 31,
+    "termwise": true,
+    "gamma_S3": "116",
+    "K(Phi(p)+pPhi(1))": "116",
+    "exponent_of_3": "54",
+    "orbits": 240,
+    "colliding_orbits": 60
+   },
+   {
+    "p": 37,
+    "termwise": true,
+    "gamma_S3": "107",
+    "K(Phi(p)+pPhi(1))": "107",
+    "exponent_of_3": "33",
+    "orbits": 288,
+    "colliding_orbits": 72
+   },
+   {
+    "p": 43,
+    "termwise": true,
+    "gamma_S3": "-605",
+    "K(Phi(p)+pPhi(1))": "-605",
+    "exponent_of_3": "-691",
+    "orbits": 336,
+    "colliding_orbits": 84
+   },
+   {
+    "p": 67,
+    "termwise": true,
+    "gamma_S3": "-1103",
+    "K(Phi(p)+pPhi(1))": "-1103",
+    "exponent_of_3": "-1237",
+    "orbits": 528,
+    "colliding_orbits": 132
+   },
+   {
+    "p": 79,
+    "termwise": true,
+    "gamma_S3": "602",
+    "K(Phi(p)+pPhi(1))": "602",
+    "exponent_of_3": "444",
+    "orbits": 624,
+    "colliding_orbits": 156
+   },
+   {
+    "p": 151,
+    "termwise": true,
+    "gamma_S3": "-117",
+    "K(Phi(p)+pPhi(1))": "-117",
+    "exponent_of_3": "-419",
+    "orbits": 1200,
+    "colliding_orbits": 300
+   },
+   {
+    "p": 157,
+    "termwise": true,
+    "gamma_S3": "-1667",
+    "K(Phi(p)+pPhi(1))": "-1667",
+    "exponent_of_3": "-1981",
+    "orbits": 1248,
+    "colliding_orbits": 312
+   },
+   {
+    "p": 163,
+    "termwise": true,
+    "gamma_S3": "-551",
+    "K(Phi(p)+pPhi(1))": "-551",
+    "exponent_of_3": "-877",
+    "orbits": 1296,
+    "colliding_orbits": 324
+   },
+   {
+    "p": 199,
+    "termwise": true,
+    "gamma_S3": "-3667",
+    "K(Phi(p)+pPhi(1))": "-3667",
+    "exponent_of_3": "-4065",
+    "orbits": 1584,
+    "colliding_orbits": 396
+   },
+   {
+    "p": 241,
+    "termwise": true,
+    "gamma_S3": "-7327",
+    "K(Phi(p)+pPhi(1))": "-7327",
+    "exponent_of_3": "-7809",
+    "orbits": 1920,
+    "colliding_orbits": 480
+   },
+   {
+    "p": 271,
+    "termwise": true,
+    "gamma_S3": "-2174",
+    "K(Phi(p)+pPhi(1))": "-2174",
+    "exponent_of_3": "-2716",
+    "orbits": 2160,
+    "colliding_orbits": 540
+   },
+   {
+    "p": 277,
+    "termwise": true,
+    "gamma_S3": "561",
+    "K(Phi(p)+pPhi(1))": "561",
+    "exponent_of_3": "7",
+    "orbits": 2208,
+    "colliding_orbits": 552
+   },
+   {
+    "p": 283,
+    "termwise": true,
+    "gamma_S3": "-3800",
+    "K(Phi(p)+pPhi(1))": "-3800",
+    "exponent_of_3": "-4366",
+    "orbits": 2256,
+    "colliding_orbits": 564
+   }
+  ],
+  "ok": true
+ },
+ "-1/2700": {
+  "K": "-2",
+  "K_Phi3_1": "-4",
+  "ord3W": "-4",
+  "conductor_one_y0": [
+   4
+  ],
+  "rows": [
+   {
+    "p": 31,
+    "termwise": true,
+    "gamma_S3": "-2132",
+    "K(Phi(p)+pPhi(1))": "-2132",
+    "exponent_of_3": "-1884",
+    "orbits": 240,
+    "colliding_orbits": 60
+   },
+   {
+    "p": 61,
+    "termwise": true,
+    "gamma_S3": "988",
+    "K(Phi(p)+pPhi(1))": "988",
+    "exponent_of_3": "1476",
+    "orbits": 480,
+    "colliding_orbits": 120
+   },
+   {
+    "p": 67,
+    "termwise": true,
+    "gamma_S3": "4212",
+    "K(Phi(p)+pPhi(1))": "4212",
+    "exponent_of_3": "4748",
+    "orbits": 528,
+    "colliding_orbits": 132
+   },
+   {
+    "p": 73,
+    "termwise": true,
+    "gamma_S3": "-6688",
+    "K(Phi(p)+pPhi(1))": "-6688",
+    "exponent_of_3": "-6104",
+    "orbits": 576,
+    "colliding_orbits": 144
+   },
+   {
+    "p": 79,
+    "termwise": true,
+    "gamma_S3": "-5236",
+    "K(Phi(p)+pPhi(1))": "-5236",
+    "exponent_of_3": "-4604",
+    "orbits": 624,
+    "colliding_orbits": 156
+   },
+   {
+    "p": 103,
+    "termwise": true,
+    "gamma_S3": "-11696",
+    "K(Phi(p)+pPhi(1))": "-11696",
+    "exponent_of_3": "-10872",
+    "orbits": 816,
+    "colliding_orbits": 204
+   },
+   {
+    "p": 127,
+    "termwise": true,
+    "gamma_S3": "2688",
+    "K(Phi(p)+pPhi(1))": "2688",
+    "exponent_of_3": "3704",
+    "orbits": 1008,
+    "colliding_orbits": 252
+   },
+   {
+    "p": 151,
+    "termwise": true,
+    "gamma_S3": "-17268",
+    "K(Phi(p)+pPhi(1))": "-17268",
+    "exponent_of_3": "-16060",
+    "orbits": 1200,
+    "colliding_orbits": 300
+   },
+   {
+    "p": 157,
+    "termwise": true,
+    "gamma_S3": "25324",
+    "K(Phi(p)+pPhi(1))": "25324",
+    "exponent_of_3": "26580",
+    "orbits": 1248,
+    "colliding_orbits": 312
+   },
+   {
+    "p": 211,
+    "termwise": true,
+    "gamma_S3": "-37300",
+    "K(Phi(p)+pPhi(1))": "-37300",
+    "exponent_of_3": "-35612",
+    "orbits": 1680,
+    "colliding_orbits": 420
+   },
+   {
+    "p": 223,
+    "termwise": true,
+    "gamma_S3": "21796",
+    "K(Phi(p)+pPhi(1))": "21796",
+    "exponent_of_3": "23580",
+    "orbits": 1776,
+    "colliding_orbits": 444
+   },
+   {
+    "p": 229,
+    "termwise": true,
+    "gamma_S3": "-25460",
+    "K(Phi(p)+pPhi(1))": "-25460",
+    "exponent_of_3": "-23628",
+    "orbits": 1824,
+    "colliding_orbits": 456
+   },
+   {
+    "p": 277,
+    "termwise": true,
+    "gamma_S3": "32640",
+    "K(Phi(p)+pPhi(1))": "32640",
+    "exponent_of_3": "34856",
+    "orbits": 2208,
+    "colliding_orbits": 552
+   }
+  ],
+  "ok": true
+ },
+ "-1/24300": {
+  "K": "-2",
+  "K_Phi3_1": "6",
+  "ord3W": "6",
+  "conductor_one_y0": [
+   -2
+  ],
+  "rows": [
+   {
+    "p": 43,
+    "termwise": true,
+    "gamma_S3": "-752",
+    "K(Phi(p)+pPhi(1))": "-752",
+    "exponent_of_3": "-1268",
+    "orbits": 336,
+    "colliding_orbits": 84
+   },
+   {
+    "p": 79,
+    "termwise": true,
+    "gamma_S3": "2060",
+    "K(Phi(p)+pPhi(1))": "2060",
+    "exponent_of_3": "1112",
+    "orbits": 624,
+    "colliding_orbits": 156
+   },
+   {
+    "p": 97,
+    "termwise": true,
+    "gamma_S3": "-2844",
+    "K(Phi(p)+pPhi(1))": "-2844",
+    "exponent_of_3": "-4008",
+    "orbits": 768,
+    "colliding_orbits": 192
+   },
+   {
+    "p": 109,
+    "termwise": true,
+    "gamma_S3": "-5160",
+    "K(Phi(p)+pPhi(1))": "-5160",
+    "exponent_of_3": "-6468",
+    "orbits": 864,
+    "colliding_orbits": 216
+   },
+   {
+    "p": 127,
+    "termwise": true,
+    "gamma_S3": "2776",
+    "K(Phi(p)+pPhi(1))": "2776",
+    "exponent_of_3": "1252",
+    "orbits": 1008,
+    "colliding_orbits": 252
+   },
+   {
+    "p": 139,
+    "termwise": true,
+    "gamma_S3": "9224",
+    "K(Phi(p)+pPhi(1))": "9224",
+    "exponent_of_3": "7556",
+    "orbits": 1104,
+    "colliding_orbits": 276
+   },
+   {
+    "p": 151,
+    "termwise": true,
+    "gamma_S3": "3852",
+    "K(Phi(p)+pPhi(1))": "3852",
+    "exponent_of_3": "2040",
+    "orbits": 1200,
+    "colliding_orbits": 300
+   },
+   {
+    "p": 157,
+    "termwise": true,
+    "gamma_S3": "-10488",
+    "K(Phi(p)+pPhi(1))": "-10488",
+    "exponent_of_3": "-12372",
+    "orbits": 1248,
+    "colliding_orbits": 312
+   },
+   {
+    "p": 193,
+    "termwise": true,
+    "gamma_S3": "-14116",
+    "K(Phi(p)+pPhi(1))": "-14116",
+    "exponent_of_3": "-16432",
+    "orbits": 1536,
+    "colliding_orbits": 384
+   },
+   {
+    "p": 199,
+    "termwise": true,
+    "gamma_S3": "-8024",
+    "K(Phi(p)+pPhi(1))": "-8024",
+    "exponent_of_3": "-10412",
+    "orbits": 1584,
+    "colliding_orbits": 396
+   },
+   {
+    "p": 223,
+    "termwise": true,
+    "gamma_S3": "6188",
+    "K(Phi(p)+pPhi(1))": "6188",
+    "exponent_of_3": "3512",
+    "orbits": 1776,
+    "colliding_orbits": 444
+   },
+   {
+    "p": 271,
+    "termwise": true,
+    "gamma_S3": "10272",
+    "K(Phi(p)+pPhi(1))": "10272",
+    "exponent_of_3": "7020",
+    "orbits": 2160,
+    "colliding_orbits": 540
+   }
+  ],
+  "ok": true
+ },
+ "1/39204": {
+  "K": "1/2",
+  "K_Phi3_1": "-5/2",
+  "ord3W": "-5/2",
+  "conductor_one_y0": [
+   -5
+  ],
+  "rows": [
+   {
+    "p": 37,
+    "termwise": true,
+    "gamma_S3": "-324",
+    "K(Phi(p)+pPhi(1))": "-324",
+    "exponent_of_3": "-139",
+    "orbits": 288,
+    "colliding_orbits": 72
+   },
+   {
+    "p": 61,
+    "termwise": true,
+    "gamma_S3": "-2635/2",
+    "K(Phi(p)+pPhi(1))": "-2635/2",
+    "exponent_of_3": "-2025/2",
+    "orbits": 480,
+    "colliding_orbits": 120
+   },
+   {
+    "p": 103,
+    "termwise": true,
+    "gamma_S3": "-4095",
+    "K(Phi(p)+pPhi(1))": "-4095",
+    "exponent_of_3": "-3580",
+    "orbits": 816,
+    "colliding_orbits": 204
+   },
+   {
+    "p": 109,
+    "termwise": true,
+    "gamma_S3": "-711/2",
+    "K(Phi(p)+pPhi(1))": "-711/2",
+    "exponent_of_3": "379/2",
+    "orbits": 864,
+    "colliding_orbits": 216
+   },
+   {
+    "p": 127,
+    "termwise": true,
+    "gamma_S3": "-2861",
+    "K(Phi(p)+pPhi(1))": "-2861",
+    "exponent_of_3": "-2226",
+    "orbits": 1008,
+    "colliding_orbits": 252
+   },
+   {
+    "p": 139,
+    "termwise": true,
+    "gamma_S3": "-13271/2",
+    "K(Phi(p)+pPhi(1))": "-13271/2",
+    "exponent_of_3": "-11881/2",
+    "orbits": 1104,
+    "colliding_orbits": 276
+   },
+   {
+    "p": 151,
+    "termwise": true,
+    "gamma_S3": "761",
+    "K(Phi(p)+pPhi(1))": "761",
+    "exponent_of_3": "1516",
+    "orbits": 1200,
+    "colliding_orbits": 300
+   },
+   {
+    "p": 163,
+    "termwise": true,
+    "gamma_S3": "8237/2",
+    "K(Phi(p)+pPhi(1))": "8237/2",
+    "exponent_of_3": "9867/2",
+    "orbits": 1296,
+    "colliding_orbits": 324
+   },
+   {
+    "p": 181,
+    "termwise": true,
+    "gamma_S3": "-4749",
+    "K(Phi(p)+pPhi(1))": "-4749",
+    "exponent_of_3": "-3844",
+    "orbits": 1440,
+    "colliding_orbits": 360
+   },
+   {
+    "p": 211,
+    "termwise": true,
+    "gamma_S3": "-14239",
+    "K(Phi(p)+pPhi(1))": "-14239",
+    "exponent_of_3": "-13184",
+    "orbits": 1680,
+    "colliding_orbits": 420
+   },
+   {
+    "p": 223,
+    "termwise": true,
+    "gamma_S3": "12951/2",
+    "K(Phi(p)+pPhi(1))": "12951/2",
+    "exponent_of_3": "15181/2",
+    "orbits": 1776,
+    "colliding_orbits": 444
+   },
+   {
+    "p": 271,
+    "termwise": true,
+    "gamma_S3": "13233/2",
+    "K(Phi(p)+pPhi(1))": "13233/2",
+    "exponent_of_3": "15943/2",
+    "orbits": 2160,
+    "colliding_orbits": 540
+   },
+   {
+    "p": 277,
+    "termwise": true,
+    "gamma_S3": "-2387/2",
+    "K(Phi(p)+pPhi(1))": "-2387/2",
+    "exponent_of_3": "383/2",
+    "orbits": 2208,
+    "colliding_orbits": 552
+   },
+   {
+    "p": 283,
+    "termwise": true,
+    "gamma_S3": "-2117",
+    "K(Phi(p)+pPhi(1))": "-2117",
+    "exponent_of_3": "-702",
+    "orbits": 2256,
+    "colliding_orbits": 564
+   }
+  ],
+  "ok": true
+ }
+}
