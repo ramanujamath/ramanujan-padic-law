@@ -6294,7 +6294,65 @@ which also holds for $7\le p<600$. The first sum is the good-side sum of Theorem
 \begin{remark}[what is left for $(\mathcal D_p)$]\label{rem:leg576dualleft}
 (1) \emph{Proved.} The dual form (Lemma~\ref{lem:leg576dual}), the relation $\Li_{2,p}(4)\equiv-2\Li_{2,p}(-2)-6q_p(2)^2$ (Lemma~\ref{lem:leg576dilog}) and the equivalence of $(\mathcal D_p)$ with $(\mathcal W_p)$ (Proposition~\ref{prop:leg576W}), at every prime $p\ge5$.
 
-(2) \emph{What remains.} Exactly $(\mathcal W_p)$, a congruence modulo $p^2$ for the single binomial sum $\mathcal W(h)$ weighted by the partial sums $Z_{M-1}$. Its first digit, $\mathcal W(h)\equiv-3q_p(3)\pmod p$, is Theorem~\ref{thm:leg576}. A proof would prove $(\mathcal D_p)$ at every $p\ge5$, hence (H$_z$) and Conjecture~\ref{conj:B} for Leg32 at $\frac1{576}$ at the primes of Theorem~\ref{thm:legT1five}. Two routes seem open: a WZ pair for the divergent series $\sum\tau_k$ playing the role of the pair of Theorem~\ref{thm:leg576}, which would remove the partial sums $Z_{M-1}$ as that pair removed $E_k$, now keeping the factor $\Pi_M$ exactly; or a $q$-analogue of $\mathcal W(h)$ with Guo and Zudilin's creative microscoping, in which $\Pi_M=(\frac{1-p}2)_M/(\frac12)_M$ is the natural deformation parameter. By Observation~\ref{obs:leg576dual}(3) a direct generating-function evaluation in the style of Step~3 of Theorem~\ref{thm:leg576} would have to handle an Ap\'ery-type component.
+(2) \emph{What remains.} Exactly $(\mathcal W_p)$, a congruence modulo $p^2$ for the single binomial sum $\mathcal W(h)$ weighted by the partial sums $Z_{M-1}$. Its first digit, $\mathcal W(h)\equiv-3q_p(3)\pmod p$, is Theorem~\ref{thm:leg576}. A proof would prove $(\mathcal D_p)$ at every $p\ge5$, hence (H$_z$) and Conjecture~\ref{conj:B} for Leg32 at $\frac1{576}$ at the primes of Theorem~\ref{thm:legT1five}. Two routes seem open: a WZ pair for the divergent series $\sum\tau_k$ playing the role of the pair of Theorem~\ref{thm:leg576}, which would remove the partial sums $Z_{M-1}$ as that pair removed $E_k$, now keeping the factor $\Pi_M$ exactly; or a $q$-analogue of $\mathcal W(h)$ with Guo and Zudilin's creative microscoping, in which $\Pi_M=(\frac{1-p}2)_M/(\frac12)_M$ is the natural deformation parameter. By Observation~\ref{obs:leg576dual}(3) a direct generating-function evaluation in the style of Step~3 of Theorem~\ref{thm:leg576} would have to handle an Ap\'ery-type component. The first route is carried out in Lemma~\ref{lem:leg576divwz} and Proposition~\ref{prop:leg576Wdouble} below; it removes the partial sums but leaves the second digit (Remark~\ref{rem:leg576divwzleft}).
+\end{remark}
+
+\subsubsection*{A terminating WZ pair for the divergent series}
+The first route of Remark~\ref{rem:leg576dualleft}(2) can be carried out: the divergent series $\sum\tau_k$ has a WZ pair that terminates in $k$, and it removes the partial sums $Z_{M-1}$ from $\mathcal W(h)$ while keeping $\Pi_M$ exactly. It is not the pair of \cite{GZdiv}, whose $k$-parameter enters as $(\frac12+k)_n$ and does not terminate.
+
+\begin{lemma}[a WZ pair for $\sum(3k+1)\binom{2k}k^3(-8)^{-k}$]\label{lem:leg576divwz}
+For integers $n,k\ge0$ put $H(n,k)=(-8)^n(-\frac12)^k\frac{(\frac12)_n^2(\frac12)_{n-k}}{(n+k)!\,(n-k)!^2}$ if $k\le n$ and $H(n,k)=0$ if $k>n$, and $F=(3n-k+1)H$, $G=(n+k)H$. Let $A_M=\sum_{j=0}^{M-1}\binom{2M-1}j\binom{2j}j(-\frac12)^j$, and $\tau_k$, $Z_m$, $s_m$ be as in Lemma~\ref{lem:leg576dual}.
+\begin{enumerate}
+\item $F(n,k-1)-F(n,k)=G(n+1,k)-G(n,k)$ for $n\ge0$, $k\ge1$; $F(n,0)=\tau_n$ and $G(0,k)=0$.
+\item For every $M\ge1$,
+\[
+Z_{M-1}=\sum_{k=1}^MG(M,k)=\frac{2M\binom{2M}M}{4^M}\,A_M .
+\]
+\item Let $p\ge5$ be prime and $h=\frac{p-1}2$. Then $Z_h\equiv p\binom{2h}h4^{-h}\equiv\chi_{-4}(p)\,p\pmod{p^2}$.
+\item $s_{M-1}=-2(-2)^MA_M/\binom{2M}M^2$ for $M\ge1$: the terminating ${}_3F_2$ values at $2$ of Lemma~\ref{lem:leg576dual} are lower halves of binomial sums.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) For $1\le k\le n$, $H(n,k-1)/H(n,k)=-2\frac{(n-k+\frac12)(n+k)}{(n-k+1)^2}$ and $H(n+1,k)/H(n,k)=-8\frac{(n+\frac12)^2(n-k+\frac12)}{(n+k+1)(n-k+1)^2}$, and after division by $H(n,k)$ the identity is
+\[
+-2(3n-k+2)\frac{(n-k+\frac12)(n+k)}{(n-k+1)^2}-(3n-k+1)=-8\frac{(n+\frac12)^2(n-k+\frac12)}{(n-k+1)^2}-(n+k),
+\]
+a rational identity. For $k=n+1$ it reads $(2n+1)H(n,n)=(2n+2)H(n+1,n+1)$, which follows from $H(n+1,n+1)/H(n,n)=\frac{4(n+\frac12)^2}{(2n+2)(2n+1)}$; for $k>n+1$ both sides vanish. $F(n,0)=(3n+1)(-8)^n(\frac12)_n^3/n!^3=\tau_n$, and $H(0,k)=0$ for $k\ge1$.
+
+(2) Summing (1) over $0\le n<M$ and $1\le k\le M$ gives $\sum_{n<M}F(n,0)-\sum_{n<M}F(n,M)=\sum_{k=1}^M(G(M,k)-G(0,k))$, and $F(n,M)=0$ for $n<M$. With $j=M-k$, $(\frac12)_M=\binom{2M}MM!/4^M$ and $(\frac12)_j=\binom{2j}jj!/4^j$,
+\[
+G(M,M-j)=\frac{\binom{2M}M^2M!^2}{4^M(2M-1)!}\binom{2M-1}j\binom{2j}j\Bigl(-\frac12\Bigr)^j,
+\]
+and $M!^2/(2M-1)!=2M/\binom{2M}M$.
+
+(3) By (2), $Z_h=\sum_{k=1}^{h+1}G(h+1,k)$. Here $(\frac12)_{h+1}=\frac p2(\frac12)_h$ with $(\frac12)_h$ a unit. For $k\le h$ the other factors of $G(h+1,k)$, $(\frac12)_{h+1-k}$, $(h+k)!$ and $(h+1-k)!$, are units, so $G(h+1,k)\equiv0\pmod{p^2}$. The last term is $G(h+1,h+1)=4^{h+1}(\frac12)_{h+1}^2/p!=p\,4^h(\frac12)_h^2/(p-1)!=p\binom{2h}h4^{-h}$, and $\binom{2h}h4^{-h}=(-1)^h\binom{-1/2}h\equiv(-1)^h\binom hh=\chi_{-4}(p)\pmod p$.
+
+(4) Lemma~\ref{lem:leg576dual} says $s_{M-1}=-\sigma_{M-1}Z_{M-1}$ with $\sigma_{M-1}=(-8)^M/(M\binom{2M}M^3)$; insert (2).
+\end{proof}
+Part~(3) is the congruence $Z_h\equiv\chi_{-4}(p)p\pmod{p^2}$ of Observation~\ref{obs:leg576dual}(2); Guillera and Zudilin prove the stronger $\sum_{k<p}\tau_k\equiv\chi_{-4}(p)p\pmod{p^3}$ with their pair \cite[(12)]{GZdiv} ($\tau_k\equiv0\pmod{p^3}$ for $h<k<p$). Part~(2) is the analogue for $\sum\tau_k$ of Lemma~\ref{lem:leg4032red}(1): the partial sums of the divergent series are, up to a hypergeometric factor, the lower halves of the binomial sums $\sum_{j=0}^{2M-1}\binom{2M-1}j\binom{2j}j(-\frac12)^j=[x^{2M-1}](1-x^2)^{-1/2}=0$.
+
+\begin{proposition}[$(\mathcal W_p)$ without partial sums]\label{prop:leg576Wdouble}
+\begin{enumerate}
+\item For every $h\ge1$, $\mathcal W(h)=2\sum_{M=1}^h\binom hM\frac{(-16)^M}{M\binom{2M}M^2}A_M$.
+\item Let $p\ge5$ be prime, $h=\frac{p-1}2$ and $\Pi_M$ as in Proposition~\ref{prop:leg576W}. Then, exactly,
+\[
+\mathcal W(h)=\sum_{0\le j<M\le h}\Pi_M\,\frac{4^M(M-1)!^2}{j!\,(2M-1-j)!}\binom{2j}j\Bigl(-\frac12\Bigr)^j,
+\]
+every term is $p$-integral, and $(\mathcal W_p)$, hence $(\mathcal D_p)$ and, at the primes of Theorem~\ref{thm:legT1five}, (H$_z$) and Conjecture~\ref{conj:B} for Leg32 at $\frac1{576}$, is equivalent to the congruence modulo $p^2$ of this double sum with $-3\tilde q_3+p\bigl(\Li_{2,p}(-2)-q_p(2)^2-8\chi_{-4}(p)L(3-p,\chi_{-4})\bigr)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Insert Lemma~\ref{lem:leg576divwz}(2) in the definition of $\mathcal W(h)$: $\frac{(-64)^M}{M^2\binom{2M}M^3}\cdot\frac{2M\binom{2M}M}{4^M}=\frac{2(-16)^M}{M\binom{2M}M^2}$. (2) $\binom hM=(-\frac14)^M\binom{2M}M\Pi_M$ (proof of Proposition~\ref{prop:leg576W}(2)) turns the $M$-th term of (1) into $\Pi_M\frac{2\cdot4^M}{M\binom{2M}M}A_M$, and $\frac{2\cdot4^M}{M\binom{2M}M}\binom{2M-1}j=\frac{4^M(M-1)!^2}{j!(2M-1-j)!}$. All factorials have arguments $\le2M-1\le p-2$, and $\binom{2j}j2^{-j}$ is $p$-integral.
+\end{proof}
+
+\begin{observation}[checks]\label{obs:leg576divwz}
+Lemma~\ref{lem:leg576divwz}(1) as a rational identity and exactly for $n\le30$, $1\le k\le n+3$; (2) exactly for $M<200$; (3) at every prime $5\le p<2000$, and $\sum_{k<p}\tau_k\equiv\chi_{-4}(p)p\pmod{p^3}$ for $p<400$; (4) exactly for $M<150$; Proposition~\ref{prop:leg576Wdouble}(1) exactly for $h<60$, (2) exactly for $p<90$, and $(\mathcal W_p)$ through the double sum at every prime $5\le p<1000$. The kernel of Lemma~\ref{lem:leg576divwz} is the only one that the scan of \repofile{scripts/wz\_scan} (program \texttt{wz3}, good side $(\frac12)^3/(1)^3$ at $-8$ with weight $3n+1$, one $k$-only factor) finds; the program \texttt{wz} and the cut-off scan \texttt{wz\_cutoff} find none. (\repofile{scripts/leg\_hatY\_576/leg576\_divwz.py}, \repofile{data/anomalous/outside/leg\_hatY\_576\_divwz.txt}.)
+\end{observation}
+
+\begin{remark}[what is left for $(\mathcal W_p)$]\label{rem:leg576divwzleft}
+(1) \emph{Proved.} The partial sums $Z_{M-1}$ are gone: $(\mathcal W_p)$ is a congruence modulo $p^2$ for an explicit double sum of hypergeometric terms with the factor $\Pi_M=(\frac{1-p}2)_M/(\frac12)_M$, and of the two pieces of Observation~\ref{obs:leg576dual}(2) the congruence for $Z_h$ is proved. The congruence $E_h\equiv-16L(3-p,\chi_{-4})\pmod p$ is still numerical; with it and Lemma~\ref{lem:leg576divwz}(3), $-8p\chi_{-4}(p)L\equiv\frac12E_hZ_h\pmod{p^2}$, so $(\mathcal W_p)$ can be written as $\frac12\sum_{M\le h}\Pi_Me_MZ_{M-1}-\frac12\sum_{k\le h}\tau_kE_k+\frac12\sum_{M\le h}(\Pi_M-1)e_MZ_{M-1}\equiv-3\tilde q_3+\frac p2\sum_{j\le h}\frac{4^j}{j^2}\pmod{p^2}$, by $\Li_{2,p}(x)+\Li_{2,p}(-x)\equiv\frac12\sum_{j\le h}x^{2j}/j^2$ and $\Li_{2,p}(2)\equiv-q_p(2)^2$.
+
+(2) \emph{The obstruction.} The first digit of the double sum is Theorem~\ref{thm:leg576}; the second is the derivative, at the natural point, of a deformation that interpolates between the double sum and an exactly summable one, and for every deformation we tried that derivative has no closed form. (a) In the form of Proposition~\ref{prop:leg576W}(4), $\delta_p\equiv\frac12U'(0)\pmod p$ with $U(y)=\sum_{m<h}\binom{h-1}m8^m\frac2{(m+1)^2}\sum_r\frac{2^r(-m)_r(m+\frac32+y)_r}{(m+2)_r^2}$, since $\mathsf F(x;h)=U(x-\frac p2)$; so $\delta_p$ is, modulo $p$, a binomial sum of a sequence that does not depend on $p$. But the deformed sums $s_m(y)$ satisfy a recurrence of order $3$ (checked at $y=\frac17$: degree $9$, none of order $2$ and degree $\le9$) without hypergeometric solutions, so the structure of Lemma~\ref{lem:leg576dual} does not survive the deformation. (b) In the form of Proposition~\ref{prop:legmicro}(3), $\sum_{j,k}\mathcal T(j,k)$ is a polynomial $D(b)$ in the parameter $b$ of $(b+j-k)_{k-1}$, with $p$-integral coefficients, $b=1-\frac p2$ giving $\mathcal U_p$ and $b=1$ giving $\mathcal U^\natural_p$. Since $1-\frac p2$ is the midpoint of $1$ and $1-p=-2h$, $D(1-\frac p2)\equiv\frac12(D(1)+D(-2h))\pmod{p^2}$; but $D(-2h)$, a double sum of factorial ratios in $h$, has no closed form in $h$ of the type of Step~3 of the proof of Theorem~\ref{thm:leg576} (exact values for $h\le11$). (c) Replacing every $(\frac12)_x$ by $(-h)_x$ in Proposition~\ref{prop:leg576Wdouble}(2), as in Step~2 of the proof of Theorem~\ref{thm:leg576}, gives a double sum without closed form either. So the elementary routes stop at the second digit, where the $x$-derivative of Observation~\ref{obs:leg576dual}(3) brings in Ap\'ery's recurrence for $\zeta(2)$. What would still be needed is a deformation symmetric under $y\mapsto-y$ whose terms stay $p$-integral, as in Guo and Zudilin's creative microscoping; in the classical setting every symmetric deformation of $(m+\frac32)_r$ we tried has $(m+\frac32)_r$ in a denominator, which is divisible by $p$ for $m+r\ge h$.
 \end{remark}
 
 

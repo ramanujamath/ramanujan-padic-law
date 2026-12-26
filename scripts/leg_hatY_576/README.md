@@ -12,3 +12,6 @@ Scripts for sec/digits.tex: prop:legmicro, thm:leg576micro, obs:leg576micro, rem
   (4) the congruence (D_p) for delta_p = (U_p - U^nat_p)/p at all primes 5 <= p < PMAX;
   (5) the dual form of u_m (exact, m < 150); (6) the inhomogeneous recurrence of Omega_h; (7) the explicit formula for delta_p mod p.
 Uses scripts/leg_hatY/yhat_modp.py (hat Y from its definition).
+* `leg576_divwz.py [PMAX] [OUTFILE]`: the terminating WZ pair for sum (3k+1)C(2k,k)^3(-8)^(-k) (lem:leg576divwz), the
+  half-binomial form of its partial sums, Z_h == chi p mod p^2, the double-sum form of (W_p) (prop:leg576Wdouble) and
+  the negative checks of rem:leg576divwzleft. Output: data/anomalous/outside/leg_hatY_576_divwz.txt.
