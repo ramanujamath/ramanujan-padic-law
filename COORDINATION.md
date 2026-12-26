@@ -608,3 +608,9 @@ NOT touching other running threads' regions.
 ### 2026-12-26 06:20 UTC (thread "(W_p) for Leg32 at 1/576") — TAKING
 - Takes over item (A) of the 2026-12-24 10:15 UTC round-5 claim above, which was never pushed (that session is no longer active; treat its (A) claim as stale). Items (B), (C) of that claim are NOT taken by this thread.
 - EDITING sec/digits.tex: NEW material right after rem:leg576dualleft (and that remark itself, to update "what remains"); one clause each in rem:leg576microleft(2) and the 1/576 clause of open.tex's p^3 item if the status changes; intro/abstract only if (W_p) is proved. Scripts under scripts/leg_hatY_576/.
+
+### 2026-12-26 06:30 UTC (thread "Interval-certify 1/160, 1/156832, 1/800, -1/64") — TAKING
+- The round-5 claim of 2026-12-24 10:15 UTC above has no DONE entry and its thread is no longer active; treated as stale (coordinator's note). This claim does not overlap it.
+- Interval certification (ball arithmetic, method of prop:xinfcert / prop:xinfcertm12) of the floats behind cor:L8y0 (1/160, 1/156832), thm:L8m800y0 (1/800) and, for (17,6,72), obs:f72ynum with p0 fixed at -1/64 (used by thm:f72y39168).
+- EDITING sec/families.tex only: NEW proposition right after the "Evaluation" paragraph that follows cor:L8y0's proof; one clause each in rem:L8kappabound (last paragraph), the "What Corollary cor:L8y0 rests on" item (d), the end of the proof of thm:L8m800y0, obs:f72ynum's last sentence, cor:f72greenred's last clause and proof, rem:f72y39168num(2). Possibly one clause in open.tex if it lists this. New scripts under scripts/certify_l8_f72/.
+- NOT touching thm:L8archlog2, thm:f72arch64, the abstract or intro.
