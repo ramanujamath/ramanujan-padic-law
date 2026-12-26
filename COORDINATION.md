@@ -601,3 +601,7 @@ New material only:
 - (C) 1/54 cusp-form constant: (Z_0), rho_2 = 1/2 at the two small CM pairs, BEY Thm 5.4 global factor: sec/cycles.tex right after the paragraph that follows prop:P3smallobstr ("... We have not done (1)--(3)."); that sentence may be replaced.
 - open.tex: one clause per item at the end, by this thread.
 NOT touching other running threads' regions.
+
+### 2026-12-26 06:20 UTC (thread "P3 overall constant via Bruinier–Li–Yang", on AJ's ask to finish the open items) — TAKING
+- sec/cycles.tex: the paragraph "\emph{The overall constant.}" before prop:P3gamma, prop:P3gamma and its proof, the paragraph after it ("So $\gamma_z$ is not a free constant ..."), obs:P3gammacal and the paragraph after it; the one sentence of the paragraph after prop:P3gammalocal's proof that says the global factor is the same for every pair (not the 1/54 clause); the "overall constant" clause of open.tex's conj:P3 item and of the subsec:P3 summary item. New material right after obs:P3gammacal's following paragraph. Scripts scripts/p3_gamma_bly/.
+- NOT touching: the 1/54 constant (round-5 claim of the "Finish" thread), rem:P3hfthree region, rem:L8archcal, thm:L8archlog2, abstract, intro.
