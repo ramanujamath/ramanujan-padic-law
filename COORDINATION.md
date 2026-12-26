@@ -630,3 +630,4 @@ NOT touching other running threads' regions.
 
 - DONE (2026-12-26): g(0) identity of deformation A certified by two-step creative telescoping (SageMath 10.10 + ore_algebra); text in obs:leg576microscope; script scripts/leg_hatY_576/g0_certify.sage.py. The mod p^2 congruence for g(0) and (W_p) itself remain open.
 - DONE (2026-12-26): prop:leg576Fp — midpoint congruence and g(0) mod p^2 proved; (W_p) for Leg32 1/576 reduced to one F_p congruence for A_p (checked 11<=p<400). scripts/leg_hatY_576/leg576_Fp_reduction.py.
+- DONE (2026-12-26): A_p split into A' (H_{M-1}) and A'' (H_j) with separate laws; L-value lies wholly in A''. Fit 13<=p<260, checked p=7,11 and 260<p<600. scripts/leg_hatY_576/leg576_pieces_fit.py. Both unproved.

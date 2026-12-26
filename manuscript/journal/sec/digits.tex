@@ -6442,6 +6442,12 @@ and $\sum_{k<p}H_{k-1}x^k/k\equiv-\Li_{2,p}(1-x)\pmod p$: with $D=x\frac d{dx}$,
 
 \begin{remark}
 Part (3) holds numerically at every prime $11\le p<400$ ($74$ primes), as it must since $(\mathcal W_p)$ does. Unlike the earlier forms of $(\mathcal W_p)$, it is a congruence modulo $p$ only: everything at the level $p^2$ is now proved, and the second digit of Leg32 at $\frac1{576}$ is this one identity in $\F_p$, of the same kind as the identities (H$_z$) for the Legendre series. The inner sums over $j$ are truncated halves of $\sum_{j\le2M-1}\binom{2M-1}j\binom{2j}j(-\frac12)^j=0$ and are not hypergeometric in $M$. (\repofile{scripts/leg\_hatY\_576/leg576_Fp_reduction.py}.)
+
+The two harmonic pieces of $\mathcal A_p$ have laws of their own. Write $\mathcal A_p=\mathcal A_p'-\mathcal A_p''$, with $\frac12H_{M-1}$ in $\mathcal A_p'$ and $H_j$ in $\mathcal A_p''$. Then, numerically,
+\[
+\mathcal A_p'\equiv2q_p(2)^2-3\Li_{2,p}(-2)-3\Li_{2,p}(\tfrac23),\qquad \mathcal A_p''\equiv2q_p(2)^2-4\Li_{2,p}(-2)-6\Li_{2,p}(\tfrac23)+8\chi_{-4}(p)L(3-p,\chi_{-4})\pmod p,
+\]
+found by lattice reduction over the primes $13\le p<260$ in a basis of $17$ values (Fermat quotients of $2$ and $3$, finite dilogarithms at $-2,\frac23,\frac13,\frac34,-\frac13,-\frac18$, and $L$-values of the quadratic characters of conductor $3,4,8,12$), and checked at $p=7,11$ and every prime $260<p<600$. Their difference is part~(3). So the $L$-value comes entirely from the factor $(1+(2u-1)p)_j^{-1}$, and the piece $\mathcal A_p'$, which comes from the factor $(1+(2u-1)\frac p2)_{M-1}$, has a law in Fermat quotients and dilogarithms alone. Neither law is proved. (\repofile{scripts/leg\_hatY\_576/leg576_pieces_fit.py}.)
 \end{remark}
 
 
