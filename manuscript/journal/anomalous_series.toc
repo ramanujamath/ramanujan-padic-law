@@ -79,21 +79,21 @@
 \contentsline {subsection}{\tocsubsection {}{7.5}{Hypothesis\nonbreakingspace (CG) at every ordinary CM point}}{318}{subsection.7.5}%
 \contentsline {subsection}{\tocsubsection {}{7.6}{The Gross--Zagier step in rational form}}{324}{subsection.7.6}%
 \contentsline {subsection}{\tocsubsection {}{7.7}{Conjecture\nonbreakingspace \ref {conj:P3} at every ordinary point, and its Kummer half}}{326}{subsection.7.7}%
-\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{367}{section.8}%
-\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{370}{subsection.8.1}%
-\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{381}{subsection.8.2}%
-\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{434}{subsection.8.3}%
-\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{435}{section.9}%
-\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{447}{subsection.9.1}%
-\contentsline {section}{\tocsection {}{10}{The other five C-families}}{451}{section.10}%
-\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{457}{subsection.10.1}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{465}{section*.68}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{503}{section*.69}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{512}{section*.70}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{516}{subsection.10.2}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{523}{section*.71}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{536}{section.11}%
-\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{548}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{551}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{553}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{553}{section*.72}%
+\contentsline {section}{\tocsection {}{8}{The family $(10,3,9)$ at ordinary primes}}{371}{section.8}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{Kummer theory}}{374}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{The five series with quadratic $W_z$}}{386}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{The congruence at ordinary primes}}{439}{subsection.8.3}%
+\contentsline {section}{\tocsection {}{9}{The family $(10,3,9)$ at inert primes}}{440}{section.9}%
+\contentsline {subsection}{\tocsubsection {}{9.1}{The inputs (B), (I1), (I2) and (I4)}}{451}{subsection.9.1}%
+\contentsline {section}{\tocsection {}{10}{The other five C-families}}{456}{section.10}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{(G1$_z$) in the five families}}{461}{subsection.10.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{470}{section*.68}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{508}{section*.69}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{516}{section*.70}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{521}{subsection.10.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{528}{section*.71}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{541}{section.11}%
+\contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{553}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{555}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{557}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{557}{section*.72}%
