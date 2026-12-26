@@ -6462,7 +6462,25 @@ which is the term-by-term form of Proposition~\ref{prop:leg576Wdouble}(2). With 
 \[
 \mathcal A_p'\equiv\frac12\sum_{M\le h}e_MH_{M-1}Z_{M-1}\equiv-\frac12\sum_{k=0}^h\tau_k\hat E_k\pmod p,\qquad \hat E_k=\sum_{M\le k}e_MH_{M-1},
 \]
-with $\tau_k\equiv(3k+1)8^k\binom hk^3$ and $e_M\equiv(M\binom hM)^{-2}$ modulo $p$. So the law for $\mathcal A_p'$ is the harmonic analogue, modulo $p$, of the congruence of Corollary~\ref{cor:leg576single}, with the weight $H_{M-1}$ inside the partial sums of $E_h$. The single sums $\sum_k\tau_kH_k$, $\sum_k\tau_kH_{2k}$, $\sum_k\tau_kO_k$ ($O_k=\sum_{i\le k}\frac1{2i-1}$), $\sum_Me_MH_{M-1}$ and $\sum_Me_MO_M$ have no law in the basis above together with $\Li_{2,p}$ at $-\frac12,\frac14,\frac19$ (lattice reduction, $13\le p<300$), so $\mathcal A_p'$ does not split into single sums with laws; the inner sum $\sum_{j<M}T(M,j)H_j$ of $\mathcal A_p''$ is not of the form $e_M\sum_{k<M}\tau_kf(k)$ for $f$ among $1,H_k,H_{2k},O_k,\frac1{3k+1}$ together with $H_{M-1}Z_{M-1}$, $H_{2M-1}Z_{M-1}$, $O_MZ_{M-1}$; and neither one-factor deformation endpoint ($\sum T\Pi_Mj!/(-2h)_j$, $\sum T\Pi_M(\frac12-h)_{M-1}/(M-1)!$) satisfies a recurrence of order $\le4$ found from $45$ terms. A proof of the law for $\mathcal A_p'$ along the lines of Mao--Sun would need a WZ pair with a free parameter that reduces to $(F,G)$ and produces the weight $H_{M-1}$ on differentiation; we have not found one. (\repofile{scripts/leg\_hatY\_576/leg576_tau_fit.py}, \repofile{scripts/leg\_hatY\_576/leg576_wz_UM.sage.py}.)
+with $\tau_k\equiv(3k+1)8^k\binom hk^3$ and $e_M\equiv(M\binom hM)^{-2}$ modulo $p$. So the law for $\mathcal A_p'$ is the harmonic analogue, modulo $p$, of the congruence of Corollary~\ref{cor:leg576single}, with the weight $H_{M-1}$ inside the partial sums of $E_h$. The single sums $\sum_k\tau_kH_k$, $\sum_k\tau_kH_{2k}$, $\sum_k\tau_kO_k$ ($O_k=\sum_{i\le k}\frac1{2i-1}$), $\sum_Me_MH_{M-1}$ and $\sum_Me_MO_M$ have no law in the basis above together with $\Li_{2,p}$ at $-\frac12,\frac14,\frac19$ (lattice reduction, $13\le p<300$), so $\mathcal A_p'$ does not split into single sums with laws; the inner sum $\sum_{j<M}T(M,j)H_j$ of $\mathcal A_p''$ is not of the form $e_M\sum_{k<M}\tau_kf(k)$ for $f$ among $1,H_k,H_{2k},O_k,\frac1{3k+1}$ together with $H_{M-1}Z_{M-1}$, $H_{2M-1}Z_{M-1}$, $O_MZ_{M-1}$; and neither one-factor deformation endpoint ($\sum T\Pi_Mj!/(-2h)_j$, $\sum T\Pi_M(\frac12-h)_{M-1}/(M-1)!$) satisfies a recurrence of order $\le4$ found from $45$ terms. A proof of the law for $\mathcal A_p'$ along the lines of Mao--Sun would need a WZ pair with a free parameter that reduces to $(F,G)$ and produces the weight $H_{M-1}$ on differentiation; we have not found one.
+
+\emph{A parametric WZ pair, and the weight $H_{2M-1-j}$.} Among the one-factor deformations $F_a=F\cdot\bigl((\alpha+ca)_L/(\alpha)_L\bigr)^{\pm1}$ with $\alpha\in\{\frac12,1\}$, $c\in\{\pm1,\pm2\}$ and $L\in\{M,M-1,2M,j,2M-1-j,M-1-j\}$, the only ones that depend on $j$ and keep a first-order telescoper in $M$ are $F_a=F\cdot(2M-1-j)!/(1+ca)_{2M-1-j}$; the pairs of factors in $j$ that we tested (for instance with $(1\pm a)_j^{-1}$ added) give telescopers of order $2$. For $c=1$, creative telescoping gives the certificate $(2M+1)^2j^2/((2M+a-j)(2M+1+a-j))$ and, with $X_M(a)=\sum_{j<M}F_a(M,j)$,
+\[
+X_{M+1}(a)=\Bigl(\frac{2M+1}{2M+1+a}\Bigr)^2X_M(a)+\tau_M\,\frac{3M+1+a}{3M+1}\Bigl(\frac{2M+1}{2M+1+a}\Bigr)^2\frac{M!}{(1+a)_M}\qquad(M\ge0),
+\]
+the boundary term being identified by its ratio in $M$ and its value at $M=1$ (the poles of the certificate lie at $j=2M+a,2M+1+a$, outside $j<M$). Differentiating at $a=0$, where $X_M(0)=Z_{M-1}$,
+\[
+\sum_{j<M}F(M,j)H_{2M-1-j}=\sum_{k<M}\Bigl(\frac{2Z_{k-1}}{2k+1}+\tau_k\Bigl(H_k+\frac2{2k+1}-\frac1{3k+1}\Bigr)\Bigr)=:Y_M .
+\]
+So $\mathcal A_p''':=\sum_{0\le j<M\le h}T(M,j)H_{2M-1-j}\equiv\sum_{M\le h}e_MY_M\pmod p$, a double sum of the same type as the form of $\mathcal A_p'$ above. Numerically, at every prime $7\le p<600$ ($106$ primes),
+\[
+\mathcal A_p'''-\mathcal A_p''\equiv q_p(2)^2-\Li_{2,p}(-2)\pmod p,\tag{R}
+\]
+which we have not proved; it concerns only the weight $H_{2M-1-j}-H_j=\frac{d}{d\varepsilon}\log\bigl(\Gamma(1+j+\varepsilon)\Gamma(2M-j-\varepsilon)\bigr)^{-1}$ on the binomial $\binom{2M-1}j$ of the half sum. Granting (R), part~(3) of Proposition~\ref{prop:leg576Fp} becomes a congruence between sums built from $\tau_k$ and $e_M$ alone:
+\[
+\sum_{M\le h}e_M\Bigl(\frac12H_{M-1}Z_{M-1}-Y_M\Bigr)\equiv2\Li_{2,p}(-2)+3\Li_{2,p}(\tfrac23)-q_p(2)^2-8\chi_{-4}(p)L(3-p,\chi_{-4})\pmod p,
+\]
+in which the $L$-value can enter through $E_h=\sum_{M\le h}e_M\equiv-16L(3-p,\chi_{-4})$ (Lemma~\ref{lem:leg576Eh}) after summation by parts. (\repofile{scripts/leg\_hatY\_576/leg576_wz_param_search.sage.py}, \repofile{scripts/leg\_hatY\_576/leg576_A3_relation.py}.) (\repofile{scripts/leg\_hatY\_576/leg576_tau_fit.py}, \repofile{scripts/leg\_hatY\_576/leg576_wz_UM.sage.py}.)
 \end{remark}
 
 
