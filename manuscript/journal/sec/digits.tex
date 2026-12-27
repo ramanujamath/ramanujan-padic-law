@@ -6509,8 +6509,27 @@ The factors of $g_C$ are $p$-integral for $M\le h$ ($2M-1-j\le p-2$), so as in P
 Finally Granville's functional equation $G(x)\equiv G(1-x)+x^pG(1-\frac1x)$ for $G=\Li_{2,p}$ \cite[(4)]{Granville}, at $x=3$, gives $\Li_{2,p}(3)\equiv\Li_{2,p}(-2)+3\Li_{2,p}(\frac23)$, that is, $3\Li_{2,p}(\frac13)-3\Li_{2,p}(\frac23)\equiv\Li_{2,p}(-2)$. The last statement follows from the $\tau$--$e$ forms of $\mathcal A_p'$ and $\mathcal A_p'''$ and part~(3) of Proposition~\ref{prop:leg576Fp}. (\repofile{scripts/leg\_hatY\_576/gC\_certify.sage.py}, \repofile{scripts/leg\_hatY\_576/leg576_A3_relation.py}.)
 \end{proof}
 
+\begin{proposition}[the law for $\mathcal A_p'$ as one single-sum supercongruence]\label{prop:leg576D}
+Let $p\ge7$ and $h=\frac{p-1}2$, and put
+\[
+S_h=\sum_{s=0}^{h-1}\frac{8s+5}{s+1}\binom{4s+1}{2s}\Bigl(\frac9{16}\Bigr)^s .
+\]
+Then $S_h\equiv-2p\tilde q_3\pmod{p^2}$, and the law $\mathcal A_p'\equiv2q_p(2)^2-3\Li_{2,p}(-2)-3\Li_{2,p}(\frac23)\pmod p$ is equivalent to
+\[
+S_h\equiv-\frac{2p\,\tilde q_3}{4^{p-1}}-\frac43p^2\bigl(q_p(2)^2-\Li_{2,p}(-2)\bigr)\pmod{p^3}.\tag{S}
+\]
+\end{proposition}
+
+\begin{proof}
+Let $g_D$ be survivor D of the second search: $m_0=0$ and the factors $(1+(2u-1)p)_{M-1}$, $(1+(2u-1)p)_{2M-1-j}^{-1}$. Its endpoint at $u=0$ is
+\[
+g_D(0)=\sum_{0\le j<M\le h}T(M,j)\,\Pi_M\frac{(-2h)_{M-1}}{(M-1)!}\,\frac{(2M-1-j)!}{(-2h)_{2M-1-j}}=\frac32\cdot\frac{16^h}{(4h+1)\binom{4h}{2h}}\,S_h .
+\]
+This is certified as before: the two-step creative telescoping gives the homogeneous recurrence $-(4h+7)(4h+9)(8h+5)G_{h+2}+(1280h^3+4704h^2+5488h+1995)G_{h+1}-(1152h^3+3600h^2+3384h+936)G_h=0$ for $g_D(0)$ (lower boundary term $0$); writing the right side as $c_hq_h$ with $c_h=16^h/((4h+1)\binom{4h}{2h})$, $q_{h+1}-q_h=\frac32(8h+5)u_h$, $u_h=(\frac9{16})^h\binom{4h+1}{2h}/(h+1)$, the coefficients of $c_hq_h$ and $c_hu_h$ in the recurrence vanish identically, and the two sides agree at $h=1,2$. (Its operator has the right factor of the hypergeometric term $c_h$, which is why the earlier test against sums of powers of $9$ failed.) The factors of $g_D$ are $p$-integral for $M\le h$, and the linear coefficient is $2\mathcal A_p'-\mathcal A_p'''$; comparing with survivor C (proof of Proposition~\ref{prop:leg576R}) gives $p\mathcal A_p'\equiv g_C(0)-g_D(0)\pmod{p^2}$, with $g_C(0)\equiv-3\tilde q_3-3p\Li_{2,p}(\frac13)$. Here $(4h+1)\binom{4h}{2h}=p\binom{2p-1}{p-1}\equiv p\pmod{p^4}$ and $16^h=4^{p-1}$, so $g_D(0)\equiv\frac32\,4^{p-1}S_h/p\pmod{p^2}$. Thus the law for $\mathcal A_p'$, with $3\Li_{2,p}(\frac13)-3\Li_{2,p}(\frac23)\equiv\Li_{2,p}(-2)$, is $g_D(0)\equiv-3\tilde q_3-2p(q_p(2)^2-\Li_{2,p}(-2))\pmod{p^2}$, which is (S). Modulo $p^2$, (S) holds because $g_D(0)\equiv\mathcal W(h)\equiv-3\tilde q_3\pmod p$ (Proposition~\ref{prop:leg576W}). (\repofile{scripts/leg\_hatY\_576/gD\_certify.sage.py}.)
+\end{proof}
+
 \begin{remark}
-The second search also gave survivor D, with $(1+(2u-1)p)_{M-1}$ in place of $(1+(2u-1)\frac p2)_{M-1}$, whose linear coefficient is $2\mathcal A_p'-\mathcal A_p'''$; together with C it would give $\mathcal A_p'$ itself. But its endpoint $g_D(0)$, though it satisfies a recurrence of order $2$ (characteristic roots $1$ and $9$), is not a combination of $1$, $9^h$, $4^h$, $9^h(O_h,H_h,O_h^2)$ and partial sums of $9^s$, $4^s$ times $\frac1s,\frac1{2s\pm1},\frac1{(2s\pm1)^2}$, and $9^{h-s}$ times $\frac1s,\frac1{2s\pm1}$ (exact linear algebra on $34$ terms). Survivors B and E differ from A and C by the factor $(\frac32+(2u-1)\frac p2)_{h-M}$, whose contribution is known modulo $p$, so they give no new relation.
+(S) holds at every prime $7\le p<700$ ($122$ primes). So the second digit of Leg32 at $\frac1{576}$ now rests on two congruences modulo $p$ for explicit sums: (S), a single sum of hypergeometric terms with $\binom{4s+1}{2s}(\frac9{16})^s$, which is not Gosper-summable; and the law for $\mathcal A_p''$ (equivalently, by Proposition~\ref{prop:leg576R}, for $\mathcal A_p'''=\sum_Me_MY_M$), which carries the $L$-value. Survivors B and E differ from A and C by the factor $(\frac32+(2u-1)\frac p2)_{h-M}$, whose contribution is known modulo $p$, so they give no further relation; and none of the twelve three-factor deformations with one endpoint of order $\le2$ in the first search ($m\in\{\pm1,\pm2\}$, $776{,}216$ candidates) adds a new combination: four of them reduce to A or C modulo known terms, and the other eight contain $(\frac12\pm\frac p2)_{h-j}$, which brings in a further unknown weight.
 \end{remark}
 
 
