@@ -3973,6 +3973,26 @@ The reflection of Lemma~\ref{lem:Psirefl} also evaluates $\Phi$ at integer point
 since the Gamma quotient becomes $\binom{i-1}{p-1}/\binom{x-1}{p-1}$ with $i=x-r$ (checked exactly for $p=5,7$ and $2p\le x<4p$). At $x=jp$, in the coordinates $X$, $Z=X+Y=-p$ of Proposition~\ref{prop:estruct}, the cubic part contributes $p^3\bigl((j-1)^3c_0-(j-1)^2c_1+(j-1)c_2\bigr)$, so the values $\Phi((j-1)p,-jp)$ modulo $p^4$ for a few $j$ would fix $c_1$, and with it (e). Two inputs are missing. First, the quadratic part contributes $-(j-1)p^2\mathfrak a_1$ through $XZ$, so $\mathfrak a_1$ is needed modulo $p^2$, while only $\mathfrak a_2-\mathfrak a_1$ is known modulo $p^2$ ((c), Theorem~\ref{thm:bproved}) and $\mathfrak a_1$ only modulo $p$ (Theorem~\ref{thm:f72Clow}). Second, for $i=(j-1)p+s$ the weight is $\binom{i-1}{p-1}=\pm\frac{(j-1)p}{s\binom{p-1}s}\bigl(1+(j-1)p(H_{s-1}-H_{p-1-s})+O(p^2)\bigr)$, and $\binom{p-1}s\equiv(-1)^s(1-pH_s)\pmod{p^2}$, so the block sums that appear carry the harmonic weights $H_{s-1}$, $H^{(2)}_{s-1},\dots$ in place of the plain weight $1/i$ of $A$ and $S^\pm$, and the Lucas laws of Proposition~\ref{prop:sigAjp}, Theorem~\ref{thm:Elawall} and Proposition~\ref{prop:jpm1} do not cover them. On the line $N=0$ the weight is exactly $x/i$, which is why (b)--(d) close and (e) does not. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/phi_offline.py}.)
 \end{remark}
 
+\begin{proposition}[(e) and $\mathfrak a_1$ modulo $p^2$]\label{prop:ea1}
+Let $p\ge11$, $q=q_p(8)$, $q_2=q_p(2)$, $B=B_{p-3}$, and $v_0=\sum_{k\le p-2}(-1)^kH_{k+1}f_k/(k+1)$. Then
+\[
+\mathfrak a_2\equiv-v_0+p\bigl(R_p-X-W\bigr)\pmod{p^2},
+\]
+with $R_p$ as in Corollary~\ref{cor:eR}, $X=\sum_{k\le p-2}(-1)^kH^{(2)}_kf_k/(k+1)$ and $W=\sum_{k\le p-2}(-1)^kf_k/(k+1)^3$. Consequently (e) is equivalent to
+\[
+\mathfrak a_1+v_0\equiv-\frac{q^2}2+p\Bigl(9q_2^3+\frac{35}{48}B\Bigr)\pmod{p^2}.
+\]
+\end{proposition}
+\begin{proof}
+Put $r=p-1-k$. By Proposition~\ref{prop:breduce}(1), $f_r8^{-r}\equiv(-1)^k\varphi_k(-p)\pmod{p^2}$; $\frac1r=-\frac1{k+1+\varepsilon}$ at $\varepsilon=-p$; and $H_{r-1}=H_{p-1}+\sum_{j\le k+1}\frac1{j-p}\equiv H_{k+1}(-p)\pmod{p^2}$, with $H_m(\varepsilon)=\sum_{j\le m}\frac1{j+\varepsilon}$. So $\mathfrak a_2=\sum_rf_rH_{r-1}/(r8^r)\equiv-V(-p)$, where $V(\varepsilon)=\sum_{k\le p-2}(-1)^k\varphi_k(\varepsilon)H_{k+1}(\varepsilon)/(k+1+\varepsilon)=v_0+v_1\varepsilon+\cdots$. Since $\varphi_k\equiv\varrho^{\rm6A}_k\pmod{\varepsilon^2}$ and $H'_{k+1}(0)=-H^{(2)}_{k+1}=-H^{(2)}_k-(k+1)^{-2}$, $v_1=R_p-X-W$. For the equivalence, $\mathfrak a_2-\mathfrak a_1\equiv\frac{q^2}2+p(\frac7{12}B-\frac{27}2q_2^3)\pmod{p^2}$ by (c) (Theorem~\ref{thm:bproved}), $X\equiv\frac12B$ (Proposition~\ref{prop:ivproved}) and $W\equiv-\frac3{16}B-\frac92q_2^3$ (Proposition~\ref{prop:W3}); so $R_p\equiv\frac{13}8B-9q_2^3$ is the displayed congruence.
+\end{proof}
+
+So the input $\mathfrak a_1\bmod p^2$ that Remark~\ref{rem:phioff} asks for is, given $v_0\bmod p^2$, the same as (e): the route off the line does not split the difficulty. Numerically both sums have closed forms without Fermat quotients beyond $q_2^3$ (the one for $\mathfrak a_1$ at all $75$ primes $17\le p<420$, the one for $v_0$, and the equivalence, at all $56$ primes $17\le p<300$):
+\[
+\mathfrak a_1\equiv\frac54H^{(2)}_{\lfloor p/3\rfloor}-\frac{71}{16}pB,\qquad v_0\equiv-\frac{L^2}2-\frac54H^{(2)}_{\lfloor p/3\rfloor}-p\Bigl(\frac92q_2^3-\frac{31}6B\Bigr)\pmod{p^2},
+\]
+with $L=\frac1p\log_p8^{p-1}$ (found by lattice reduction over $B$, the cubic monomials in $q_p(2)$, $q_p(3)$, $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$, $q_p(3)H^{(2)}_{\lfloor p/3\rfloor}$, $H^{(3)}_{\lfloor p/3\rfloor}$ and $H^{(3)}_{\lfloor p/6\rfloor}$, and simplified by $H^{(3)}_{\lfloor p/3\rfloor}\equiv-4B$, $H^{(3)}_{\lfloor p/6\rfloor}\equiv-30B\pmod p$, which hold at the same primes). The first refines Theorem~\ref{thm:f72Clow}(2), whose proof reads $\mathfrak a_1\bmod p$ off (L1$_v$) for $(17,6,72)$; at the next power of $p$ that comparison involves the coefficients of (DL$_p$) for $(17,6,72)$ itself, so it does not give $\mathfrak a_1\bmod p^2$ independently. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/a1_mod_p2.py}.)
+
 \begin{proposition}\label{prop:W3}
 For $p\ge11$, with $q_2=q_p(2)$ and $B=B_{p-3}$, $\sum_{k=0}^{p-2}(-1)^kf_k/(k+1)^3\equiv-\frac3{16}B-\frac92q_2^3\pmod p$.
 \end{proposition}

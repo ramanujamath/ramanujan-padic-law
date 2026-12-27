@@ -250,3 +250,6 @@ e_strehl2.py: (1) two-parameter symmetric Strehl identity exact: True; (2) D_k n
 
 == round 39 (phi_offline.py), 2026-12-27 ==
 phi_offline.py: exact block formula for Phi(x-p,-x), p=5,7, 2p<=x<4p: True
+
+== round 40 (a1_mod_p2.py 300), 2026-12-27 ==
+a1_mod_p2.py at 56 primes 17<=p<300: (1) True (2) True (3) True (4) True
