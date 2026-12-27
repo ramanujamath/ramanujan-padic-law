@@ -3965,6 +3965,14 @@ makes $\sum_kW(m,k;a,b,c)T(k,j)$ a balanced terminating ${}_3F_2$, which Pfaff--
 This does not reach (e): it is even under $(b,c)=(u+Z,u-Z)\mapsto(u-Z,u+Z)$, and the weights of Lemma~\ref{lem:Phirefl} need $a-b-c=-Z$ to first order. Keeping $\mathsf B=-j-u$, $\mathsf D=1$ and taking $(a,b,c)=(2u,u,u+Z)$ multiplies $T$ by $\prod_{i=j+1}^k(1+\frac Z{i+u})$; to first order in $Z$ the resulting identity evaluates $\sum_k(-1)^kE_k(u)\frac{\sum_jT_0(k,j)H_j(u)}{k+1+u}$ modulo $p$, with $T_0$ the summand of $M_k$, and not the sum $\sum_k(-1)^kH_{k+1}(u)\varrho^{\rm6A}_k(u)/(k+1+u)$ behind $R_p$ (Corollary~\ref{cor:eR}). The two differ by the weights $\sum_j\binom kj^2\binom{2j}k(H_k-H_j)$ ($0,2,12,81,550,\dots$), which are not a rational combination of $F'_k$, $f_kH_k$ and $f_k$ ($k\le9$). The other one-parameter directions, $\mathsf B$ and $\mathsf D$, put $H_{2j-k}-H_k$ and $H_k-H_j-H_{k-j}$ on $T_0$, so no combination of the three isolates $H_k$. So (e) is still open. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_strehl2.py}.)
 \end{remark}
 
+\begin{remark}[the block sum off the line $N=0$]\label{rem:phioff}
+The reflection of Lemma~\ref{lem:Psirefl} also evaluates $\Phi$ at integer points off the line $N=0$. On the line $X+Y=-p$, for every integer $x\ge2p$, exactly,
+\[
+\Phi(x-p,-x)=1+\frac{x^2}{8^{x-1}}\sum_{i=x-p+1}^{x-1}(-1)^i\,\frac{\binom{i-1}{p-1}}{\binom{x-1}{p-1}}\bigl(f_x\sigma_{i-1}-\sigma_xf_{i-1}\bigr),
+\]
+since the Gamma quotient becomes $\binom{i-1}{p-1}/\binom{x-1}{p-1}$ with $i=x-r$ (checked exactly for $p=5,7$ and $2p\le x<4p$). At $x=jp$, in the coordinates $X$, $Z=X+Y=-p$ of Proposition~\ref{prop:estruct}, the cubic part contributes $p^3\bigl((j-1)^3c_0-(j-1)^2c_1+(j-1)c_2\bigr)$, so the values $\Phi((j-1)p,-jp)$ modulo $p^4$ for a few $j$ would fix $c_1$, and with it (e). Two inputs are missing. First, the quadratic part contributes $-(j-1)p^2\mathfrak a_1$ through $XZ$, so $\mathfrak a_1$ is needed modulo $p^2$, while only $\mathfrak a_2-\mathfrak a_1$ is known modulo $p^2$ ((c), Theorem~\ref{thm:bproved}) and $\mathfrak a_1$ only modulo $p$ (Theorem~\ref{thm:f72Clow}). Second, for $i=(j-1)p+s$ the weight is $\binom{i-1}{p-1}=\pm\frac{(j-1)p}{s\binom{p-1}s}\bigl(1+(j-1)p(H_{s-1}-H_{p-1-s})+O(p^2)\bigr)$, and $\binom{p-1}s\equiv(-1)^s(1-pH_s)\pmod{p^2}$, so the block sums that appear carry the harmonic weights $H_{s-1}$, $H^{(2)}_{s-1},\dots$ in place of the plain weight $1/i$ of $A$ and $S^\pm$, and the Lucas laws of Proposition~\ref{prop:sigAjp}, Theorem~\ref{thm:Elawall} and Proposition~\ref{prop:jpm1} do not cover them. On the line $N=0$ the weight is exactly $x/i$, which is why (b)--(d) close and (e) does not. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/phi_offline.py}.)
+\end{remark}
+
 \begin{proposition}\label{prop:W3}
 For $p\ge11$, with $q_2=q_p(2)$ and $B=B_{p-3}$, $\sum_{k=0}^{p-2}(-1)^kf_k/(k+1)^3\equiv-\frac3{16}B-\frac92q_2^3\pmod p$.
 \end{proposition}

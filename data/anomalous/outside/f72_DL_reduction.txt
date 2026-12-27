@@ -247,3 +247,6 @@ b_proof.py at 25 primes 11<=p<110: (1) True (2) True (3) True (4) True (5) True
 
 == round 38 (e_strehl2.py), 2026-12-27 ==
 e_strehl2.py: (1) two-parameter symmetric Strehl identity exact: True; (2) D_k not a combination: True
+
+== round 39 (phi_offline.py), 2026-12-27 ==
+phi_offline.py: exact block formula for Phi(x-p,-x), p=5,7, 2p<=x<4p: True
