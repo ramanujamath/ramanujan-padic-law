@@ -651,3 +651,4 @@ NOT touching other running threads' regions.
 - DONE (2026-12-27): L8 1/64 micro form (prop:L8micro64): Conj B <=> (G64) mod p^2 for a terminating double sum (checked 11<=p<200). Microscope search (micro64.c, m in -2..2, 10 groups) negative.
 - DONE (2026-12-27): L8 1/64: inner r-sum has first-order telescoper; g(eps) = Ramanujan-form double sum with partial sums of (8i+1)v_i, (8i+5)v'_i (prop:L8micro64R), analog of W(h) at 1/576. Next: microscope search on this form.
 - NOTE (2026-12-27): L8 1/64 Ramanujan form: deformation (11 groups, m in -2..2) and insertion (<=3 factors, 2.3M combos) searches negative.
+- NOTE (2026-12-27): (N) reciprocal-binomial lattice test negative; L8 1/64 quarter-base insertion (<=2 factors) negative.
