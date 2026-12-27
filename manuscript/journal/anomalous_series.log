@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  27 DEC 2026 15:34
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  27 DEC 2026 15:37
 entering extended mode
 **anomalous_series.tex
 (./anomalous_series.tex
@@ -2742,7 +2742,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [571])
-(./sec/app_numerics.tex [572]
+(./sec/app_numerics.tex [572] [573]
 Overfull \hbox (2.0936pt too wide) detected at line 34
 []\OT1/cmr/m/n/10.95 (87662 + 1500006 \OML/cmm/m/it/10.95 n\OT1/cmr/m/n/10.95 )
 [][][][][][] \OMS/cmsy/m/n/10.95 ^^Q \OT1/cmr/m/n/10.95 87662[]\OML/cmm/m/it/10
@@ -2752,7 +2752,11 @@ Overfull \hbox (2.0936pt too wide) detected at line 34
 ([]\OML/cmm/m/it/10.95 p[]\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 ;
  []
 
-[573]) (./sec/app_table.tex (./sec/anomalous_table.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [574])
+(./sec/app_table.tex (./sec/anomalous_table.tex
 Overfull \hbox (3.21713pt too wide) in alignment at lines 3--7
  [] [] [] [] [] [] [] [] [] 
  []
@@ -2767,7 +2771,11 @@ Overfull \hbox (3.21713pt too wide) in alignment at lines 10--82
  [] [] [] [] [] [] [] [] [] 
  []
 
-[574] [575])) (./sec/app_repro.tex) (./sec/biblio.tex [576]
+[575])) (./sec/app_repro.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [576]
+(./sec/biblio.tex
 Underfull \hbox (badness 1237) in paragraph at lines 19--20
 []\T1/cmr/m/n/9 F. Beuk-ers, Su-per-con-gru-ences us-ing mod-u-lar forms, \T1/c
 mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
@@ -2780,10 +2788,7 @@ Underfull \hbox (badness 3525) in paragraph at lines 23--24
 o-log-i-cal ap-proach to con-gru-ences of mero-mor-phic mod-u-lar forms,
  []
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [577]
+[577]
 Underfull \hbox (badness 1655) in paragraph at lines 57--58
 []\T1/cmr/m/n/9 S. K. Jha, Ra-tio-nal Ra-manu-jan se-ries for $\OT1/cmr/m/n/9 1
 \OML/cmm/m/it/9 =^^Y$ \T1/cmr/m/n/9 mod-ulo fourth pow-ers of primes, preprint 
@@ -2797,15 +2802,15 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [579]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [580]
 Underfull \hbox (badness 2772) in paragraph at lines 145--146
 []\T1/cmr/m/n/9 S. Mattarei and R. Tauraso, Con-gru-ences for cen-tral bi-no-mi
 al sums and fi-nite poly-log-a-rithms,
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [580]
 Underfull \hbox (badness 2772) in paragraph at lines 168--169
 []\T1/cmr/m/n/9 S. Mattarei and R. Tauraso, Con-gru-ences for cen-tral bi-no-mi
 al sums and fi-nite poly-log-a-rithms,
@@ -2820,10 +2825,10 @@ Package rerunfilecheck Info: File `anomalous_series.out' has not changed.
 (rerunfilecheck)             Checksum: 5FDA367A961E926B5B65AB8DFD653B93;13390.
  ) 
 Here is how much of TeX's memory you used:
- 14827 strings out of 476003
- 212123 string characters out of 5790135
- 2051975 words of memory out of 5000000
- 34551 multiletter control sequences out of 15000+600000
+ 14830 strings out of 476003
+ 212151 string characters out of 5790135
+ 2049975 words of memory out of 5000000
+ 34553 multiletter control sequences out of 15000+600000
  588504 words of font info for 123 fonts, out of 8000000 for 9000
  248 hyphenation exceptions out of 8191
  75i,15n,79p,23505b,789s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -2867,10 +2872,10 @@ ts/type1/public/amsfonts/euler/eufm7.pfb></usr/share/texlive/texmf-dist/fonts/t
 ype1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/ty
 pe1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/public/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (581 pages, 5230928 bytes).
+Output written on anomalous_series.pdf (581 pages, 5234529 bytes).
 PDF statistics:
- 15118 PDF objects out of 15390 (max. 8388607)
- 13620 compressed objects within 137 object streams
- 1910 named destinations out of 2073 (max. 500000)
+ 15133 PDF objects out of 15390 (max. 8388607)
+ 13635 compressed objects within 137 object streams
+ 1911 named destinations out of 2073 (max. 500000)
  433 words of extra memory for PDF output out of 10000 (max. 10000000)
 

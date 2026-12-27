@@ -95,6 +95,6 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{547}{section*.80}%
 \contentsline {section}{\tocsection {}{11}{Open problems}}{560}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{572}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{574}{appendix.B}%
-\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{576}{appendix.C}%
-\contentsline {section}{\tocsection {Appendix}{}{References}}{576}{section*.81}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{575}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{577}{appendix.C}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{577}{section*.81}%

@@ -652,3 +652,4 @@ NOT touching other running threads' regions.
 - DONE (2026-12-27): L8 1/64: inner r-sum has first-order telescoper; g(eps) = Ramanujan-form double sum with partial sums of (8i+1)v_i, (8i+5)v'_i (prop:L8micro64R), analog of W(h) at 1/576. Next: microscope search on this form.
 - NOTE (2026-12-27): L8 1/64 Ramanujan form: deformation (11 groups, m in -2..2) and insertion (<=3 factors, 2.3M combos) searches negative.
 - NOTE (2026-12-27): (N) reciprocal-binomial lattice test negative; L8 1/64 quarter-base insertion (<=2 factors) negative.
+- DONE (2026-12-27): Open problems: summary item for the three remaining second-digit congruences ((N) at 1/576, (H_z) at 1/8748, (G64) at 1/64).
