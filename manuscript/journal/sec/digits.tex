@@ -3835,6 +3835,33 @@ So the point $t=1$ is settled: (b) and (c) are equivalent, and of the three cond
 \]
 in which $\varrho^{\rm6A}_p(p)$ has a pole of order $2$ in $p$ and $Z_r(p)=O(p^2)$. Modulo $p^4$ this needs $\Lambda_p(p)$ modulo $p^3$, that is $\lambda_1$ modulo $p^2$ beyond the values found here, $\alpha_p(p)$ modulo $p^4$, that is $\alpha_1,\alpha_2$ modulo $p^3,p^2$, and the coefficients of $w^2,w^3,w^4$ of $Z_r(w)$ to matching precision; these are of the same depth as (b). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/psi_reflect.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/s_proof.py}, which checks every step at all primes $11\le p<300$.)
 
+Pushing the reflection of Lemma~\ref{lem:franelreflp2} one order further turns (b) into a sum at $-1$, where the first two digits are known.
+
+\begin{proposition}[(b) as one digit of a sum at $-1$]\label{prop:breduce}
+Let $p\ge11$, $q=q_p(8)$, $L=\frac1p\log_p8^{p-1}$, $B=B_{p-3}$, let $\varphi_k(\varepsilon)=\sum_{b\le k}\binom{k+\varepsilon}b^3$ as in Lemma~\ref{lem:franeleps}, and put
+\[
+U(\varepsilon)=\sum_{k=0}^{p-2}\frac{(-1)^k\varphi_k(\varepsilon)}{k+1+\varepsilon}=u_0+u_1\varepsilon+u_2\varepsilon^2+O(\varepsilon^3),
+\]
+whose coefficients are $p$-integral.
+\begin{enumerate}
+\item $(-8)^kf_{p-1-k}\equiv8^{p-1}\varphi_k(-p)-6p^2\sigma_k\pmod{p^3}$ for $0\le k\le p-1$.
+\item $(-8)^k\sigma_{p-1-k}\equiv-\sigma_k\pmod p$ for $0\le k\le p-1$, and $\sum_{k\le p-2}(-1)^k\sigma_k/(k+1)\equiv\frac7{16}B\pmod p$.
+\item $\displaystyle\sum_{0<r<p}\frac{f_r}{r\,8^r}\equiv-U(-p)+\frac{21}8p^2B\pmod{p^3}$.
+\item $u_0\equiv-q+\frac{41}{24}p^2B\pmod{p^3}$ and $u_1\equiv-\frac{q^2}2\pmod p$. Hence (b) is equivalent to the single congruence
+\[
+\frac1p\Bigl(u_1+\frac{q^2}2\Bigr)-u_2\equiv\frac{q^3}3-\frac{11}{12}B\pmod p .\tag{b$'$}
+\]
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) By Lemma~\ref{lem:franeleps}, which holds modulo $\varepsilon^3$, the defect of Franel's recurrence for $\varphi$ at $n=k$, $1\le k\le p-2$, is a polynomial in $\varepsilon$ with coefficients in $\Z_{(p)}$ divisible by $\varepsilon^3$; so, as in the proof of Lemma~\ref{lem:franelreflp2}(a), $\chi_k=\varphi_k(-p)$ satisfies the recurrence (R) at $N=k-p$ modulo $p^3$, and $\psi_k=(-8)^kf_{p-1-k}$ satisfies it exactly. The leading coefficient $(k+1-p)^2$ is a unit, so $\psi\equiv\psi_0\chi+(\psi_1-\psi_0\chi_1)\zeta\pmod{p^3}$, with $\zeta$ the solution of (R) with $\zeta_0=0$, $\zeta_1=1$; modulo $p$, (R) is Franel's recurrence, so $\zeta\equiv\sigma\pmod p$. Here $\chi_0=1$, $\chi_1=1+(1-p)^3$, $\psi_0=f_{p-1}\equiv8^{p-1}\pmod{p^3}$ (Lemma~\ref{lem:franelblock}), and Franel's recurrence at $n=p$ with $f_p\equiv2\pmod{p^3}$ gives $\psi_1=-8f_{p-2}=\bigl((7p^2-7p+2)f_{p-1}-p^2f_p\bigr)/(p-1)^2\equiv8^{p-1}(2-3p-p^2)-2p^2$. So $\psi_1-\psi_0\chi_1\equiv-4p^28^{p-1}-2p^2\equiv-6p^2\pmod{p^3}$.
+(2) The proof of Lemma~\ref{lem:franelreflw} at $w=0$ uses only the recurrence, so it applies to $\sigma$: $z_k=(-8)^k\sigma_{p-1-k}$ satisfies Franel's recurrence modulo $p$, with $z_0=\sigma_{p-1}\equiv0$ (Proposition~\ref{prop:sigmap1}) and $z_1=-8\sigma_{p-2}\equiv-1$, by the recurrence at $n=p$ and $p^2\sigma_p\equiv1$ (Lemma~\ref{lem:franelrefl}). So $z\equiv-\sigma$. Putting $r=p-1-k$ turns $\sum_{0<r<p}\sigma_r/(r8^r)$ into $\sum_{k\le p-2}(-1)^k\sigma_k/(k+1)$ modulo $p$, and Proposition~\ref{prop:Xivals} gives the value.
+(3) Put $r=p-1-k$, $0\le k\le p-2$: $f_r/(r8^r)=(-1)^k\psi_k/(8^{p-1}(p-1-k))$. By (1) this is $\equiv(-1)^k\chi_k/(p-1-k)+6p^2(-1)^k\sigma_k/(k+1)\pmod{p^3}$, and $p-1-k$ is $-(k+1+\varepsilon)$ at $\varepsilon=-p$. Sum over $k$ and use (2).
+(4) $u_0=\sum_{k\le p-2}(-1)^kf_k/(k+1)=-S_p$ in the notation of Theorem~\ref{thm:Sproved}(3), which gives its value. By (3), $\sum_rf_r/(r8^r)\equiv-u_0+pu_1-p^2u_2+\frac{21}8p^2B\pmod{p^3}$, and $L\equiv q-\frac p2q^2+\frac{p^2}3q^3$. So (b), that is $\sum_rf_r/(r8^r)\equiv L\pmod{p^3}$, is equivalent to $u_1-pu_2\equiv-\frac{q^2}2+\frac p3q^3-\frac{11}{12}pB\pmod{p^2}$. Modulo $p$ this is congruence (I) of Proposition~\ref{prop:L1franel}, proved in Theorem~\ref{thm:L1franel}, so $u_1\equiv-\frac{q^2}2\pmod p$, and what is left is (b$'$).
+\end{proof}
+
+So (b) is now one weight-three congruence modulo $p$ for sums at $-1$, the setting where Theorem~\ref{thm:Sproved} and Proposition~\ref{prop:ivproved} evaluate the lower digits. Writing $\varphi_k(\varepsilon)=f_k+3\varepsilon F'_k+\varepsilon^2F''_k+O(\varepsilon^3)$ with $F''_k=\sum_b\binom kb^3\bigl(\frac92e_1^2-\frac32e_2\bigr)$, $e_1=H_k-H_{k-b}$, $e_2=H^{(2)}_k-H^{(2)}_{k-b}$, the coefficients are $u_1=\sum_{k\le p-2}(-1)^k\bigl(\frac{3F'_k}{k+1}-\frac{f_k}{(k+1)^2}\bigr)$ and $u_2=\sum_{k\le p-2}(-1)^k\bigl(\frac{F''_k}{k+1}-\frac{3F'_k}{(k+1)^2}+\frac{f_k}{(k+1)^3}\bigr)$. Numerically, separately, $u_1\equiv-\frac{q^2}2+p\bigl(\frac{q^3}6+\frac{199}{48}B\bigr)\pmod{p^2}$ and $u_2\equiv-\frac{q^3}6+\frac{81}{16}B\pmod p$, and (1)--(4) and (b$'$) hold at all $30$ primes $11\le p<140$ (\repofile{scripts/conjB_E_interp/f72_DL_reduction/b_reduce.py}). We have not proved (b$'$): the second digit of $u_1$ and the value of $u_2$ are weight-three alternating sums of the kind that, at $\frac18$, appear as $\mathfrak b_{KK}$, $\mathfrak b_{aK}$, $\mathfrak b_{aa}$, and the Ap\'ery--Franel transform used for $u_0$ (Theorem~\ref{thm:Sproved}(3)) would have to be carried to the Gamma-deformed numbers $\varphi_k(\varepsilon)$ modulo $\varepsilon^3$.
+
 For (e), which is needed modulo $p$ only, the reflection of Proposition~\ref{prop:dLambda} extends off the line $N=0$.
 
 \begin{lemma}[reflection of the block sum]\label{lem:Phirefl}
@@ -4146,7 +4173,7 @@ so the left side of ($*$) is $\equiv\varepsilon\bigl(-\frac7{12}+\frac7{48}\bigr
 \emph{Step 5.} Proposition~\ref{prop:Elawclosed}(3) turns the laws for $\sigma$, $A$, $f_{jp}$ and $S^\pm$ at $j$ into the congruence for $p^3E_{jp}$, without dividing by $g_{jp}$.
 \end{proof}
 
-So, given (b), the $v^3$ law of Observation~\ref{obs:interp1767} holds for every $1\le j<p$ at every prime $p\ge11$, and Theorem~\ref{thm:Elawall} supersedes Theorem~\ref{thm:Elawhalf}. The proof uses (b) in two places: through $\Psi_p(jp)$ in Lemma~\ref{lem:Eblock}, and through Proposition~\ref{prop:Elawclosed}(4) for the start-up values $j=2,3,4$. The second function $\Xi_p$ needs no new input: its one relevant coefficient is fixed by the block ending at $p$. The laws (L$^-_j$) refine Lemma~\ref{lem:svanish} at $v=0$ from $p^3$ to $p^4$. Numerically, Lemma~\ref{lem:Psi2block}(2) holds exactly for $p=5,7$ and $p\le x\le3p$; $\Xi_p(jp)\equiv-\frac72j^3p^3B$ and (L$^-_j$) hold for every $1\le j<p$ at the $13$ primes $11\le p<60$; and (RT) and the congruence of Proposition~\ref{prop:Xivals} hold at all $74$ primes $11\le p<400$, by exact computation of the Taylor coefficients of $\varrho^{\rm6A}_{p-1}$ and $Z_{p-1}$ (\repofile{scripts/conjB_E_interp/f72_DL_reduction/psi2.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/rt_check.py}, \repofile{data/anomalous/outside/f72_DL_reduction.txt}).
+So, given (b), the $v^3$ law of Observation~\ref{obs:interp1767} holds for every $1\le j<p$ at every prime $p\ge11$, and Theorem~\ref{thm:Elawall} supersedes Theorem~\ref{thm:Elawhalf}. Proposition~\ref{prop:breduce} reduces (b) to one congruence (b$'$) modulo $p$. The proof uses (b) in two places: through $\Psi_p(jp)$ in Lemma~\ref{lem:Eblock}, and through Proposition~\ref{prop:Elawclosed}(4) for the start-up values $j=2,3,4$. The second function $\Xi_p$ needs no new input: its one relevant coefficient is fixed by the block ending at $p$. The laws (L$^-_j$) refine Lemma~\ref{lem:svanish} at $v=0$ from $p^3$ to $p^4$. Numerically, Lemma~\ref{lem:Psi2block}(2) holds exactly for $p=5,7$ and $p\le x\le3p$; $\Xi_p(jp)\equiv-\frac72j^3p^3B$ and (L$^-_j$) hold for every $1\le j<p$ at the $13$ primes $11\le p<60$; and (RT) and the congruence of Proposition~\ref{prop:Xivals} hold at all $74$ primes $11\le p<400$, by exact computation of the Taylor coefficients of $\varrho^{\rm6A}_{p-1}$ and $Z_{p-1}$ (\repofile{scripts/conjB_E_interp/f72_DL_reduction/psi2.py}, \repofile{scripts/conjB_E_interp/f72_DL_reduction/rt_check.py}, \repofile{data/anomalous/outside/f72_DL_reduction.txt}).
 
 \begin{observation}[the companion block at second order]\label{obs:companion}
 Expanding $\varsigma_k(p)=p\psi_k(p)$ as in Remark~\ref{rem:nat}(1) gives exactly the congruence

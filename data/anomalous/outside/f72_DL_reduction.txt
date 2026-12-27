@@ -238,3 +238,6 @@ kappa_proof.py: (3) the eps^0 and eps^2 sums vanish for j<=25: True
 (a): True
 (b) rho: True  Z: True
     Casoratian to first order: True
+
+== round 36 (b_reduce.py 140), 2026-12-27 ==
+b_reduce.py at 30 primes 11<=p<140: (1) True (2) True (3) True (4) True, (b) and its reduced form True; fitted u1,u2 True
