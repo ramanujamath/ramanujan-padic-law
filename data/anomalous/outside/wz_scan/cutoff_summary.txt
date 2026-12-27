@@ -2,3 +2,5 @@ wz_cutoff.c, kmaxnz=2, family 54
  z=1/2 alpha,beta=1,6: tests 31967227 found 0
  z=-9/16 alpha,beta=1,5: tests 31967227 found 0
  z=2/27 alpha,beta=2,15: tests 31967227 found 0
+wz_cutoff.c, kmaxnz=2, family 54, z=-1/80 alpha,beta=1,9 (1/8748): tests 31967227 found 0 (24 min)
+wz2.c, kmaxnz=2, family 54, z=-1/80 alpha,beta=1,9 (1/8748): tests 16512000 found 0 (43 min)
