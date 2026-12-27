@@ -230,3 +230,11 @@ round33: kappa closed form for 1<=j<=400: True
 kappa_proof.py: (1) Gosper certificate W(x+1)F(x+1)Q(x+1)/(F(x)Q(x)) - W(x) - 1 = 0
 kappa_proof.py: (2) termwise identity, difference = 0
 kappa_proof.py: (3) the eps^0 and eps^2 sums vanish for j<=25: True
+
+== round 35 (psi2.py 60; rt_check.py 11 400; psi2_sym.py), 2026-12-27 ==
+(1) exact block formula, p=5,7, p<=x<=3p: True
+(2) Psi2(jp) == -(7/2) j^3 eps, all j<p: True; (3) laws for f_{jp-1}, p^2 sigma_{jp-1}, all j<p: True; at 13 primes 11<=p<60
+(R) at 74 primes 11<=p<400: True;  (T): True;  (O): True
+(a): True
+(b) rho: True  Z: True
+    Casoratian to first order: True
