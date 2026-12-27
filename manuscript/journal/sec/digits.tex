@@ -6545,6 +6545,29 @@ By $\Li_{2,p}(3)=3\Li_{2,p}(\frac13)$ and Granville's (4) at $x=3$ ($\Li_{2,p}(-
 (S) also holds numerically at every prime $7\le p<700$ ($122$ primes). With Propositions~\ref{prop:leg576Fp}, \ref{prop:leg576R} and~\ref{prop:leg576D}, the second digit $(\mathcal W_p)$ of Leg32 at $\frac1{576}$ is now equivalent to the law for $\mathcal A_p''$ alone, $\mathcal A_p''\equiv2q_p(2)^2-4\Li_{2,p}(-2)-6\Li_{2,p}(\frac23)+8\chi_{-4}(p)L(3-p,\chi_{-4})\pmod p$, or equivalently (Proposition~\ref{prop:leg576R}) to the law $\mathcal A_p'''\equiv3q_p(2)^2-5\Li_{2,p}(-2)-6\Li_{2,p}(\frac23)+8\chi_{-4}(p)L(3-p,\chi_{-4})$ for $\mathcal A_p'''=\sum_{M\le h}e_MY_M$, a double sum built from $\tau_k$ and $e_M$; this is the piece that carries the $L$-value. It does not split further in the obvious ways: neither $Y_h=\sum_{k<h}y_k$ nor the remainder $\sum_{k<h}y_kE_k$ of the summation by parts $\sum_Me_MY_M=E_hY_h-\sum_{k<h}y_kE_k$ ($y_k=Y_{k+1}-Y_k$, $E_k=\sum_{M\le k}e_M$) has a law, nor do the four double sums $\sum_Me_M\sum_{k<M}f_k$ with $f_k=Z_{k-1}/(2k+1)$, $\tau_kH_k$, $\tau_k/(2k+1)$, $\tau_k/(3k+1)$ or the pairwise combinations tried (lattice reduction in the basis above, $13\le p<300$); and the inner sum $\sum_{M=j+1}^h2(-1)^M\binom{2M-1}j/(M\binom hM)$ of $\mathcal A_p''$ taken in the other order is not, modulo $p$, a combination of up to three of the simple terms $\binom hj^{\pm1}$, $(\pm2)^{-j}$, $(\pm4)^{-j}$, $\frac1{2j+1}$, $\frac1{j+1}$, $H_j$, $O_j$ and their products tried ($p=101$). (\repofile{scripts/leg\_hatY\_576/leg576_A3_parts.py}, \repofile{scripts/leg\_hatY\_576/leg576_A3_split.py}.) Survivors B and E differ from A and C by the factor $(\frac32+(2u-1)\frac p2)_{h-M}$, whose contribution is known modulo $p$, so they give no further relation; and none of the twelve three-factor deformations with one endpoint of order $\le2$ in the first search ($m\in\{\pm1,\pm2\}$, $776{,}216$ candidates) adds a new combination: four of them reduce to A or C modulo known terms, and the other eight contain $(\frac12\pm\frac p2)_{h-j}$, which brings in a further unknown weight.
 \end{remark}
 
+\begin{proposition}[the $L$-value of $\mathcal A_p''$ in one classical sum]\label{prop:leg576K}
+Let $p\ge7$, $h=\frac{p-1}2$ and $K_p=\sum_{k=1}^h\binom hk^2\frac{H_k}k$, so that $K_p\equiv\sum_{k=1}^h\binom{2k}k^2\frac{H_k}{k\,16^k}\pmod p$. Then
+\[
+K_p\equiv4\Bigl(\frac{-1}p\Bigr)E_{p-3}\equiv8\chi_{-4}(p)L(3-p,\chi_{-4})\pmod p .
+\]
+Consequently $(\mathcal W_p)$ is equivalent to the congruence, free of $L$-values,
+\[
+\mathcal A_p''-K_p\equiv2q_p(2)^2+2q_p(3)^2-2\Li_{2,p}(-2)+2\Li_{2,p}(\tfrac13)-\Li_{2,p}(\tfrac19)\pmod p .\tag{N}
+\]
+\end{proposition}
+
+\begin{proof}
+For every $n\ge1$,
+\[
+\sum_{k=1}^n\binom nk\binom{n+k}k(-1)^k\frac{H_k}k=2\sum_{k=1}^n\frac{(-1)^k}{k^2}.
+\]
+The summand is the hypergeometric term $c(n,k)=\binom nk\binom{n+k}k(-1)^k$ times $H_k/k$, which satisfies $(k+2)^2g_{k+2}-(k+1)(2k+3)g_{k+1}+k(k+1)g_k=0$; creative telescoping in $k$ over this holonomic ideal gives the recurrence $(n+2)^2S_{n+2}-(2n+3)S_{n+1}-(n+1)^2S_n=b_n$, whose right side is the lower boundary term of the certificate, and both sides satisfy it with the same $b_n$ (checked exactly for $2\le n<40$; the certificate has a pole only at $n=1$) and agree at $n=1,2,3$. At $n=h$, $c(h,k)=\binom hk\binom{-h-1}k\equiv\binom hk^2\pmod p$ since $-h-1\equiv h$, and $H_k/k$ is $p$-integral for $k\le h$, so $K_p\equiv2\sum_{k=1}^h(-1)^k/k^2\equiv2\sum_{k=0}^h(-1)^kk^{p-3}$. With the Euler polynomials, $\sum_{k=0}^{n-1}(-1)^kk^m=\frac12(E_m(0)-(-1)^nE_m(n))$; for $m=p-3$, $E_m(0)=0$, and $E_m(x)=\sum_j\binom mjE_j2^{-j}(x-\frac12)^{m-j}$ gives $E_m(\frac{p+1}2)\equiv2^{-m}E_{p-3}\equiv4E_{p-3}\pmod p$. Hence $K_p\equiv2(-1)^h\cdot2E_{p-3}=4(\frac{-1}p)E_{p-3}$, and $E_{p-3}\equiv2L(3-p,\chi_{-4})$. The last statement is the law for $\mathcal A_p''$ of the remark above with $K_p$ subtracted. (\repofile{scripts/leg\_hatY\_576/K\_identity.sage.py}, \repofile{scripts/leg\_hatY\_576/leg576_A2_K.py}.)
+\end{proof}
+
+\begin{remark}
+(N) holds at every prime $7\le p<700$ ($122$ primes); it was found by lattice reduction of $\mathcal A_p''$ against the law basis together with $38$ single sums of central binomial type ($\sum_k\binom hk^2f_k$ and $\sum_Me_Mf_M$ with harmonic weights $f$, and sums with $\tau_k$, $\binom hk^{\pm1}$, $\binom hk^3$), of which only $K_p$ and $\sum_k\binom hk^2/k^2$ have laws. So the second digit of Leg32 at $\frac1{576}$ is now equivalent to one congruence in $\mathbb F_p$ with no $L$-value, between the double sum $\mathcal A_p''$, the single sum $K_p$, Fermat quotients of $2,3$ and finite dilogarithms at rational points: the kind of statement that Granville's polynomial congruences and the theorems of Mattarei and Tauraso prove.
+\end{remark}
+
 
 
 So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone: by Corollary~\ref{cor:rholeg} it is equivalent to the mod $p$ evaluation of $4c\,\varepsilon_pz\bigl(\frac{1-\lambda z}p\bigr)\sum_{k\le(p-1)/2}(\alpha+\beta k)g_kw_0^k\sum_{j\le k}c_j$, a hypergeometric sum weighted by the partial sums of $\sum c_j$, which are inverse-binomial sums of Ap\'ery's $\zeta(2)$ type. For Leg54 at $\frac1{8748}$ ($4c/54=54$) the statement is
