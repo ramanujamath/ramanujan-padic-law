@@ -3953,6 +3953,18 @@ Along the line $N=0$ the weight $1/(k+1+u)$ is reached by a kernel: for all $a$ 
 \]
 which for $a=2u$, divided by $(1+u)_k^2$, is the Gosper sum behind Proposition~\ref{prop:defkernel}. Dividing instead by $(1+b)_k(1+c)_k$ gives, modulo $p$, the weights $(-1)^k\frac{a^2}2\frac{k!\,(1+a)_k}{(1+b)_k(1+c)_k(k+1+a/2)}$, whose logarithmic derivative has the term $(a-b-c)H_k$; with $(a,b,c)=(2X,X,X+Z)$ they agree with the weights of Lemma~\ref{lem:Phirefl} to first order in $Z$, up to a factor $1+O(X^2,Z^2)$. The shifted Strehl identity, however, needs a shifted MacMahon sum adapted to these weights, and in the shifts we tried (Lemma~\ref{lem:shstrehl} with $j+w$ and $k+w$ moved independently) none agrees with $\varrho^{\rm6A}_k(X-Z)$ to first order in $Z$, already for $k\le5$. The same obstruction appears inside $Q_p$: by Pfaff--Saalsch\"utz, $\sum_{i\le j}(-1)^i\binom ji\binom{j+i}i\frac1{i+j+1+x}=(-1)^j\frac{(1+x)_j}{(j+1+x)_{j+1}}$, so with Strehl's form of $f_k$ the sums $\sum_k(-1)^kf_k/(k+1+x)$ are explicit (Proposition~\ref{prop:W3} below), but the weight $H_{k+1}$ replaces the ${}_3F_2$ by one of excess $1+\varepsilon$, the derivative in $\varepsilon$ that Proposition~\ref{prop:estruct} describes. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_first.py}.)
 
+\begin{remark}[Pfaff--Saalsch\"utz and the first derivative off $N=0$]\label{rem:ePS}
+Shifted Strehl identities exist for every choice of weights. With $W(m,k;a,b,c)=\frac{(1+a)_{m+k}}{(m-k)!(1+b)_k(1+c)_k}$ and $k=j+i$, every
+\[
+T(k,j)=\frac{(1+b)_k(1+c)_k}{(1+b)_j(1+c)_j}\cdot\frac{(-1)^i(\mathsf B)_i}{i!\,(\mathsf D)_i(\mathsf E)_i},\qquad\mathsf E=2+a+2j+\mathsf B-\mathsf D,
+\]
+makes $\sum_kW(m,k;a,b,c)T(k,j)$ a balanced terminating ${}_3F_2$, which Pfaff--Saalsch\"utz evaluates; Lemma~\ref{lem:shstrehl} is $a=2u$, $b=c=u$, $\mathsf B=-j-u$, $\mathsf D=1$. For instance, with $a=b+c$, $t=\frac{b+c}2$ and $T(k,j)=\binom{k+b}{j+b}^{\!\circ}\binom{k+c}{j+c}^{\!\circ}\binom{2j+b+c}{k+t}^{\!\circ}$, exactly
+\[
+\sum_{k=j}^mW(m,k;b+c,b,c)\,T(k,j)=W(m,j;b+c,b,c)^2\,\frac{(1+b)_j(1+c)_j}{(1+t)_j^2}.
+\]
+This does not reach (e): it is even under $(b,c)=(u+Z,u-Z)\mapsto(u-Z,u+Z)$, and the weights of Lemma~\ref{lem:Phirefl} need $a-b-c=-Z$ to first order. Keeping $\mathsf B=-j-u$, $\mathsf D=1$ and taking $(a,b,c)=(2u,u,u+Z)$ multiplies $T$ by $\prod_{i=j+1}^k(1+\frac Z{i+u})$; to first order in $Z$ the resulting identity evaluates $\sum_k(-1)^kE_k(u)\frac{\sum_jT_0(k,j)H_j(u)}{k+1+u}$ modulo $p$, with $T_0$ the summand of $M_k$, and not the sum $\sum_k(-1)^kH_{k+1}(u)\varrho^{\rm6A}_k(u)/(k+1+u)$ behind $R_p$ (Corollary~\ref{cor:eR}). The two differ by the weights $\sum_j\binom kj^2\binom{2j}k(H_k-H_j)$ ($0,2,12,81,550,\dots$), which are not a rational combination of $F'_k$, $f_kH_k$ and $f_k$ ($k\le9$). The other one-parameter directions, $\mathsf B$ and $\mathsf D$, put $H_{2j-k}-H_k$ and $H_k-H_j-H_{k-j}$ on $T_0$, so no combination of the three isolates $H_k$. So (e) is still open. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/e_strehl2.py}.)
+\end{remark}
+
 \begin{proposition}\label{prop:W3}
 For $p\ge11$, with $q_2=q_p(2)$ and $B=B_{p-3}$, $\sum_{k=0}^{p-2}(-1)^kf_k/(k+1)^3\equiv-\frac3{16}B-\frac92q_2^3\pmod p$.
 \end{proposition}

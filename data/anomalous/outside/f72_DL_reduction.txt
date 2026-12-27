@@ -244,3 +244,6 @@ b_reduce.py at 30 primes 11<=p<140: (1) True (2) True (3) True (4) True, (b) and
 
 == round 37 (b_proof.py 110), 2026-12-27 ==
 b_proof.py at 25 primes 11<=p<110: (1) True (2) True (3) True (4) True (5) True
+
+== round 38 (e_strehl2.py), 2026-12-27 ==
+e_strehl2.py: (1) two-parameter symmetric Strehl identity exact: True; (2) D_k not a combination: True
