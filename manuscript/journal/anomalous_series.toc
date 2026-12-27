@@ -51,7 +51,7 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The law for $Y$ at the five series, and its archimedean twin}}{218}{section*.49}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{Conjecture\nonbreakingspace \ref {conj:B} for the five rational L8 series}}{220}{section*.50}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The congruence for $\hat Y$ as an identity in $\mathbb {F}_p$}}{222}{section*.51}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The first-order test: $T_1$ as a character sum}}{225}{section*.53}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The first-order test: $T_1$ as a character sum}}{226}{section*.53}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The second-order value: splitting off the truncation}}{227}{section*.54}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The term of order zero}}{228}{section*.55}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The Legendre anomaly on the good side}}{229}{section*.56}%

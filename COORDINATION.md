@@ -649,3 +649,4 @@ NOT touching other running threads' regions.
 - DONE 2026-12-27 (E) (17,6,72) round 40: a_1 mod p^2 NOT proved; numerically a_1 == (5/4)H2_{[p/3]} - (71/16)pB. prop:ea1 (proved): a_2 == -v_0 + p(R_p - X - W) mod p^2, so (e) <=> a_1 + v_0 == -q^2/2 + p(9q2^3+(35/48)B) mod p^2: the off-line route's input a_1 mod p^2 is as hard as (e) given v_0. Script a1_mod_p2.py.
 - DONE (2026-12-27): L8 1/64 micro form (prop:L8micro64): Conj B <=> (G64) mod p^2 for a terminating double sum (checked 11<=p<200). Microscope search (micro64.c, m in -2..2, 10 groups) negative.
 - DONE (2026-12-27): L8 1/64: inner r-sum has first-order telescoper; g(eps) = Ramanujan-form double sum with partial sums of (8i+1)v_i, (8i+5)v'_i (prop:L8micro64R), analog of W(h) at 1/576. Next: microscope search on this form.
+- NOTE (2026-12-27): L8 1/64 Ramanujan form: deformation (11 groups, m in -2..2) and insertion (<=3 factors, 2.3M combos) searches negative.
