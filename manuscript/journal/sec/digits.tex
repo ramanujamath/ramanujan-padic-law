@@ -5552,6 +5552,27 @@ g(\epsilon)\equiv-\frac{\tilde q_2}2+p\Bigl(\frac38q_p(2)^2-\frac14\chi_{-4}(p)E
 In the formula $g(w)=\frac12\sum_{n<p}\phi_n(w)4^{-n}I_n(w)$ of the proof of Proposition~\ref{prop:L8Yhatmodp}, at $w=\epsilon$ the factor $(\frac12+\epsilon)_n=(-h)_n$ vanishes for $n>h$, and for $n\le h$ the factor $(\frac12+n+\epsilon)_j=(n-h)_j$ vanishes for $j>h-n$; the other factors ($\phi_n$, with denominators $(n+\epsilon)^2$, and $(1+\epsilon)_n$) are regular there. Summing $\sum_{j\le h-n}(A+B(n+j+\epsilon))\frac{(n-h)_j}{j!}y^j$ with $\sum_j\frac{(n-h)_j}{j!}y^j=(1-y)^{h-n}$ and $\sum_jj\frac{(n-h)_j}{j!}y^j=(n-h)y(1-y)^{h-n-1}$, $n-h=n+\epsilon+\frac12$, gives the formula. As in Proposition~\ref{prop:legmicro}(2), $g\in\Z_{(p)}[[w]]$ (Lemma~\ref{lem:d2exact}(1)) and its denominators are products of factors $i+w$, $1\le i<p$, so $g(\epsilon)\equiv g(0)+\epsilon g'(0)=T_1-\frac p2\hat Y\pmod{p^2}$. At $\frac1{64}$, $4cz=2$, $c_z+2A=-4$ and $X_p^\lambda=-\lambda_2$, so the $T_1$ law reads $T_1\equiv-\frac{\lambda_2}2-\frac p4\chi_{-4}(p)E_{p-3}\pmod{p^2}$, with $\lambda_2\equiv\tilde q_2-\frac p2q_p(2)^2$; and Conjecture~\ref{conj:B} is $\hat Y\equiv-\frac14q_p(2)^2$ (Theorem~\ref{thm:L8conjB} with $c_z+B=0$).
 \end{proof}
 
+\begin{proposition}[the double sum of (G$_{64}$) in Ramanujan form]\label{prop:L8micro64R}
+With the notation of Proposition~\ref{prop:L8micro64},
+\[
+g(\epsilon)=-2\Bigl(\frac34\Bigr)^h\sum_{m=1}^h\frac{m\binom hm}{3^m(2m-p)^3}\,R\Bigl(\frac{m-h}2\Bigr),
+\]
+where, for $k\ge0$,
+\[
+R(-k)=-\frac1{v_k}\sum_{i=0}^k(8i+1)\,v_i,\qquad R(-\tfrac12-k)=-\frac1{v'_k}\sum_{i=0}^k(8i+5)\,v'_i,\qquad v_i=\frac{9^i(\frac14)_i^3}{i!\,(\frac12)_i(\frac34)_i},\quad v'_i=\frac{9^i(\frac34)_i^3}{i!\,(\frac32)_i(\frac54)_i}.
+\]
+\end{proposition}
+
+\begin{proof}
+In the formula of Proposition~\ref{prop:L8micro64}, the bracket is $2(1-y)^{h-n}\bigl(4(n+\epsilon)+1\bigr)$ at $y=\frac14$, so the $n$-th term is $\phi_n(\epsilon)K_n$ with $K_n=2(\frac34)^h\frac{(-h)_n}{(\frac12-h)_n}12^{-n}(4(n-h)-1)$. Writing $\phi_n=\sum_{m\le n,\,m\equiv n\,(2)}\frac{f_m}{(m+\epsilon)^2}\prod_{l}\frac{16(l-1+\epsilon)^2}{(l+\epsilon)^2}$ ($l=m+2,\dots,n$, $f_m=(-4)^{m-1}(1+\epsilon)_{m-1}/(m-1)!$) and exchanging the sums, the sum over $n=m+2r$ becomes $\frac{K_m}{8c-1}R(c)$ with $c=\frac{m-h}2$ and
+\[
+R(c)=\sum_{r\ge0}\frac{(c+\frac14)_r(c)_r(c+\frac12)_r}{(c+\frac34)_r^3}\,\frac{8r+8c-1}{9^r},
+\]
+which terminates since $c$ or $c+\frac12$ is a non-positive integer. Creative telescoping in $r$ gives the first-order telescoper $8c(2c+1)(4c+1)S_c-9(4c+3)^3$ with polynomial certificate $9(4c+3)^3$, so $8c(2c+1)(4c+1)R(c+1)-9(4c+3)^3R(c)=-9(4c+3)^3(8c-1)$; with $R(0)=-1$ and $R(-\frac12)=-5$ this gives the two closed forms. The remaining factors combine to $-2(\frac34)^h\,m\binom hm3^{-m}(2m-p)^{-3}$, using $(m+\epsilon)=\frac{2m-p}2$ and $(1+\epsilon)_{m-1}(m-\frac12-h)=(\frac12-h)_m$.
+\end{proof}
+
+So (G$_{64}$) is a statement about a double sum of the same shape as $\mathcal W(h)=\sum_M\Pi_Me_MZ_{M-1}$ at $\frac1{576}$ (Theorem~\ref{thm:leg576}): a binomial-type outer sum against partial sums of a Ramanujan-type series, here $\sum(8i+1)v_i$ and $\sum(8i+5)v'_i$, which are the mirror images ($k\mapsto-\frac14-k$ type) of Ramanujan's level-$4$ series $\sum(8k+1)\frac{(\frac14)_k(\frac12)_k(\frac34)_k}{k!^3}9^{-k}=\frac{2\sqrt3}\pi$. Neither partial sum is Gosper-summable, nor is the inner sum after exchanging the order. The identity was checked exactly for $p\le37$, and the closed forms of $R$ for $k<15$ (\repofile{scripts/L8\_micro/l8\_micro64.py}). The next step, as at $\frac1{576}$, is the microscope search on this form.
+
 \begin{remark}[checks, and the microscope search]\label{rem:L8micro64}
 (G$_{64}$) holds at every prime $11\le p<200$ ($42$ primes) with $g(\epsilon)$ computed exactly from the displayed sum (\repofile{scripts/L8\_micro/l8\_micro64.py}). So for L8 at $\frac1{64}$, as for Leg32 at $\frac1{576}$ in Proposition~\ref{prop:legmicro}, the truncation disappears and the second digit becomes that of one terminating double sum (with $\phi_{2s}$ and $\phi_{2s+1}$ the partial sums of Lemma~\ref{lem:L8compbinom}: hypergeometric terms against $\sum_i16^i/(i^2\binom{2i}i^2)$ and $\sum_i\binom{2i}i^216^{-i}$). Deforming each of the ten occurrences of $\epsilon$ in it ($(\frac12+\epsilon)_n$, $(1+\epsilon)_n$, the linear factors, $(1+\epsilon)_{m-1}$ in the source term of $\phi$, the two factors $\frac1{m+\epsilon}$ and the two copies each of $(\frac{m+1+\epsilon}2)_r$, $(\frac{m+2+\epsilon}2)_r$ in the product over $l$) by $\epsilon_i=(1+m_i(2u-1))\epsilon$, $m_i\in\{-2,\dots,2\}$, gives no endpoint with a recurrence of order $\le2$ (degree $\le4$) or a hypergeometric one (degree $\le6$) on $h\le22$ (\repofile{scripts/L8\_micro/micro64.c}). As at $\frac1{576}$, the deformation method presumably needs the double sum first rewritten by a WZ pair, here one that evaluates the partial sums of $\sum_i\binom{2i}i^216^{-i}$ and $\sum_i16^i/(i^2\binom{2i}i^2)$ against the weights $\frac{(-h)_n}{(1+\epsilon)_n}$.
 \end{remark}

@@ -37,3 +37,18 @@ if __name__ == '__main__':
         n += 1
         if red(v, P2) != rhs: bad.append(p)
     print(n, 'primes, (G64) failures:', bad)
+
+# ---- Ramanujan form (prop:L8micro64R):  g(eps) = -2 (3/4)^h sum_m m C(h,m) 3^{-m} R((m-h)/2)/(2m-p)^3,
+#      8c(2c+1)(4c+1) R(c+1) - 9(4c+3)^3 R(c) = -9(4c+3)^3 (8c-1),  R(0) = -1, R(-1/2) = -5.
+def R_c(c, _cache={}):
+    if c == 0: return Fr(-1)
+    if c == Fr(-1, 2): return Fr(-5)
+    if c not in _cache:
+        _cache[c] = (8*c*(2*c+1)*(4*c+1)*R_c(c+1)+9*(4*c+3)**3*(8*c-1))/(9*(4*c+3)**3)
+    return _cache[c]
+def g_ramanujan(p):
+    from math import comb
+    h = (p-1)//2
+    return -2*Fr(3, 4)**h*sum(Fr(1, 3**m)*m*comb(h, m)*R_c(Fr(m-h, 2))/Fr(2*m-p)**3 for m in range(1, h+1))
+def check_ramanujan(primes=(11, 13, 17, 19, 23, 29, 31, 37)):
+    return all(g_ramanujan(p) == g_eps(p) for p in primes)
