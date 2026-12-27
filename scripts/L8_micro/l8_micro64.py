@@ -1,0 +1,39 @@
+# L8 at z = 1/64 (series 1+6n, y = 16z = 1/4): the deformed companion g(w) of Lemma d2exact in the binomial form of
+# Proposition prop:L8Yhatmodp, evaluated at w = eps = -p/2, where it terminates:
+#   g(eps) = 1/2 sum_{n<=h} phi_n(eps) 4^{-n} (-h)_n/(1+eps)_n y^n sum_{j<=h-n} (A+B(n+j+eps)) (n-h)_j/j! y^j,
+#   (n+w)^2 phi_n = 16(n-1+w)^2 phi_{n-2} + (-4)^{n-1} (1+w)_{n-1}/(n-1)!.
+# Since g has p-integral Taylor coefficients, g(eps) == T_1 - (p/2) Yhat (mod p^2).  With the T_1 law
+# (4cz T_1 == X^lambda - (1/2) chi p E, X^lambda = -lambda_2 at 1/64) and the target Yhat == -q2^2/4 (cor:L8Yhat64):
+#   (G64)  g(eps) == -qt2/2 + p (3/8 q2^2 - 1/4 chi_{-4}(p) E_{p-3})   (mod p^2),   qt2 = (2^{p-1}-1)/p.
+import sys
+from fractions import Fraction as Fr
+from math import factorial
+from sympy import primerange, euler
+A, B, y = 1, 6, Fr(1, 4)
+def poch(a, n):
+    r = Fr(1)
+    for t in range(n): r *= a+t
+    return r
+def g_eps(p):
+    h = (p-1)//2; e = Fr(-p, 2)
+    phi = {-1: Fr(0), 0: Fr(0)}
+    for n in range(1, h+1):
+        phi[n] = (16*(n-1+e)**2*phi[n-2]+Fr(-4)**(n-1)*poch(1+e, n-1)/factorial(n-1))/(n+e)**2
+    S = Fr(0)
+    for n in range(1, h+1):
+        inner = sum((A+B*(n+j+e))*poch(Fr(n-h), j)/factorial(j)*y**j for j in range(h-n+1))
+        S += phi[n]*Fr(1, 4**n)*poch(Fr(-h), n)/poch(1+e, n)*y**n*inner
+    return S/2
+def red(x, m): return x.numerator*pow(x.denominator, -1, m) % m
+if __name__ == '__main__':
+    PMAX = int(sys.argv[1]) if len(sys.argv) > 1 else 200
+    bad = []; n = 0
+    for p in primerange(11, PMAX):
+        P2 = p*p; v = g_eps(p)
+        if v.denominator % p == 0: bad.append(('nonint', p)); continue
+        qt2 = ((pow(2, p-1, p**3)-1)//p) % P2; q2 = qt2 % p
+        chi = 1 if p % 4 == 1 else -1; E = int(euler(p-3)) % p
+        rhs = (-qt2*pow(2, -1, P2)+p*(3*q2*q2*pow(8, -1, p)-chi*E*pow(4, -1, p))) % P2
+        n += 1
+        if red(v, P2) != rhs: bad.append(p)
+    print(n, 'primes, (G64) failures:', bad)
