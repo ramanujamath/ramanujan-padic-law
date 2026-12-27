@@ -227,3 +227,6 @@ round33: (2) Franel representation: certificate -k**2*(2*k - 3*n)*(2*k - n + 1)*
 round33: (3) WZ identity R(i+1)t(i+1)/t(i) - R(i) - 1 = 0 ; numeric: True
 round33: (4) Gosper certificate i**4*(3*i**2 - 5*j**2)/(6*i**5 - 6*i**4*j**2 + 3*i**4 - 12*i**3*j**2 + 13*i**2*j**4 - 6*i**2*j**2 + 6*i*j**4 - 5*j**6 + 3*j**4) ; check: 0 ; numeric j<=30: True
 round33: kappa closed form for 1<=j<=400: True
+kappa_proof.py: (1) Gosper certificate W(x+1)F(x+1)Q(x+1)/(F(x)Q(x)) - W(x) - 1 = 0
+kappa_proof.py: (2) termwise identity, difference = 0
+kappa_proof.py: (3) the eps^0 and eps^2 sums vanish for j<=25: True
