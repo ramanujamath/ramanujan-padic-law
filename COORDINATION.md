@@ -677,3 +677,7 @@ NOT touching other running threads' regions.
 - Proposed: T1 law at p == 2 mod 3 for the 11 rational (10,3,9)/L9 series by porting the Dwork-lift proof of thm:legT1all / thm:L8T1ss.
 - Weak lead for (H_z) 1/8748 and other good-side WZ pairs: Hou-Mu, arXiv:2604.22377 (WZ seed construction).
 - No new route seen for the other open items. Notes: .task-notes/cmsg_01YUW8f7SzG4zRgGRMV92qcd11W6MccqobhudrrQZzs2PD/working-notes.md (project folder). Nothing claimed.
+
+### 2026-12-28 ~06:00 UTC (thread "T1 at inert primes for (10,3,9) and L9", round 1) — TAKING
+- sec/digits.tex: NEW material right after the paragraph that follows thm:T1four ("For the three L9 series all the hypotheses ...") and before thm:conjBfour: prop:L9inertchain ((Ext) and (G1_z^D) for L9) and thm:T1fourall (T_1 law at every good prime on Dwork's lift), plus a check observation. One clause each in thm:conjBfour's hypothesis, obs:Yhatfour (first sentence), rem:d2four(2); open.tex: the "T_1 law ... inert in Q(sqrt-3)" bullet of "What is open, in brief". Scripts under scripts/T1_inert_four/.
+- NOT touching: intro, abstract, the (e) / (17,6,72) regions, the (H_z) 1/8748 regions, anything of the Ŷ dual-sum subsection.
