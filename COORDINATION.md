@@ -667,3 +667,6 @@ NOT touching other running threads' regions.
 ### 2026-12-28 ~05:20 UTC (thread "Ŷ law for L9 and (10,3,9)", round 2, on AJ's word) — TAKING
 - sec/digits.tex: obs:Yhatdual and rem:Yhatdualleft (my round-1 region) only. Scripts under scripts/yhat_L9/.
 - DONE (round 2, 2026-12-28, "Ŷ law for L9 and (10,3,9)" thread). (D_z) NOT proved. sec/digits.tex: obs:Yhatdual (3) rewritten: complete Abramov search shows NO hypergeometric telescoping identity sum_{M<n} F(M) y_M = G y_n + H y_{n-1} + const over Zagier solutions for any of the six series (so (D_z) cannot follow from (N1),(N2) that way; nor for weights in span{1,M,M^2,1/(M+1),1/(2M+3),1/(M+1)^2}); new (4): exact class decomposition D(st) = 1/2 sum (-3)^{i-1} T_i/(i^2 h_i) with T_0 = D(u) (the proved half); inner sums I_j have an order-2 recurrence but are not hypergeometric mod p; class tails have no short recurrence mod p. rem:Yhatdualleft(2) one sentence. Scripts abramov_search.py, image_search.py, class_tails.py, class_tails_rec.py, inner_modp.py; data/anomalous/outside/yhat_L9_round2.txt. PDF 587 pp, 0 errors. Claim RELEASED.
+
+### 2026-12-28 ~05:00 UTC (thread "Refresh the anomalous paper's intro") — TAKING
+- EDITING: anomalous_series.tex (abstract only), sec/intro.tex (whole), sec/open.tex (one new closing summary item, wording only). No body theorems touched. No other paper thread is running.
