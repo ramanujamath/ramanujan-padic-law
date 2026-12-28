@@ -1,0 +1,22 @@
+# round 2 (2026-12-28)
+## abramov_search.py (complete rational-certificate search, denominator prod_{k=-3}^{3}(M+k)^4)
+L9 -1/54 lead -196 none
+L9 -1/243 lead -2527 none
+1039 1/324 lead -10240 none
+1039 1/54 lead -100 none
+1039 -1/108 lead -1792 none
+1039 -1/12 lead -256/3 none
+## image_search.py (weights in span{1,M,M^2,1/(M+1),1/(2M+3),1/(M+1)^2})
+L9 -1/54 telescoping weights: []
+L9 -1/243 telescoping weights: []
+1039 1/324 telescoping weights: []
+1039 1/54 telescoping weights: []
+## class decomposition D(st) = 1/2 sum (-3)^(i-1) T_i/(i^2 h_i), T_0 = D(u)
+-1/54 exact decomposition and T_0==D(u) mod p^3: True primes 9
+-1/243 exact decomposition and T_0==D(u) mod p^3: True primes 9
+## recurrences mod p=151 (L9 -1/54)
+class 0 len 51 recurrences found: []
+class 1 len 50 recurrences found: []
+class 2 len 50 recurrences found: []
+I_j: order 2 deg 2 nullity 1
+I_j: order 3 deg 1 nullity 1
