@@ -1,0 +1,90 @@
+== Apery (17,5,1,0) = Almkvist (gamma): N=6, Gamma = Gamma_0(6)+<6>
+ (a) t = q + -12 q^2 + ..., Theta = 1 + 5 q + ...: ok
+ (b) Theta = F(+t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 1 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 36 square
+ (d) W_6 = [[6,5],[6,6]]: exponents invariant t:True Theta:True; t|W = 1*t, Theta|W = -1*Theta (chi(W_6) = -1), numerical error 5.86e-60
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=1, ord Theta=0, d=2(1): ord t=-1, ord Theta=1, d=3(1): ord t=-1, ord Theta=1, d=6(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 2 (= [Gamma:Gamma_0(N)] = 2: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 2 (valence psi(N)/6 = 2: True); r = 1; eta product: yes
+ => Assumption (II) holds; congruence from Thm 1.13
+
+== (7,3,81,0) = Almkvist-Zudilin (delta): N=6, Gamma = Gamma_0(6)+<2>
+ (a) t = q + 4 q^2 + ..., Theta = 1 + -3 q + ...: ok
+ (b) Theta = F(-t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 6561 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 4/9 square
+ (d) W_2 = [[4,1],[6,2]]: exponents invariant t:True Theta:True; t|W = 1*t, Theta|W = -1*Theta (chi(W_2) = -1), numerical error 3.51e-60
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=-1, ord Theta=1, d=2(1): ord t=-1, ord Theta=1, d=3(1): ord t=1, ord Theta=0, d=6(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 2 (= [Gamma:Gamma_0(N)] = 2: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 2 (valence psi(N)/6 = 2: True); r = 1; eta product: yes
+ => Assumption (II) holds; congruence from Thm 1.13
+
+== Domb (10,4,64,0) = Almkvist (alpha): N=6, Gamma = Gamma_0(6)+<3>
+ (a) t = q + 6 q^2 + ..., Theta = 1 + -4 q + ...: ok
+ (b) Theta = F(-t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 4096 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 9/16 square
+ (d) W_3 = [[3,1],[6,3]]: exponents invariant t:True Theta:True; t|W = 1*t, Theta|W = -1*Theta (chi(W_3) = -1), numerical error 1.59e-60
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=-1, ord Theta=1, d=2(1): ord t=1, ord Theta=0, d=3(1): ord t=-1, ord Theta=1, d=6(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 2 (= [Gamma:Gamma_0(N)] = 2: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 2 (valence psi(N)/6 = 2: True); r = 1; eta product: yes
+ => Assumption (II) holds; congruence from Thm 1.13
+
+== (12,4,16,0) = Almkvist (epsilon): N=8, Gamma = Gamma_0(8)+<8>
+ (a) t = q + -8 q^2 + ..., Theta = 1 + 4 q + ...: ok
+ (b) Theta = F(+t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 1 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 64 square
+ (d) W_8 = [[8,7],[8,8]]: exponents invariant t:True Theta:True; t|W = 1*t, Theta|W = -1*Theta (chi(W_8) = -1), numerical error 6.88e-61
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=1, ord Theta=0, d=2(1): ord t=-1, ord Theta=1, d=4(1): ord t=-1, ord Theta=1, d=8(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 2 (= [Gamma:Gamma_0(N)] = 2: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 2 (valence psi(N)/6 = 2: True); r = 1; eta product: yes
+ => Assumption (II) holds; congruence from Thm 1.13
+
+== (9,3,-27,0) = Almkvist (zeta): N=9, Gamma = Gamma_0(9)+<9>
+ (a) t = q + -6 q^2 + ..., Theta = 1 + 3 q + ...: ok
+ (b) Theta = F(+t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 1 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 81 square
+ (d) W_9 = [[9,8],[9,9]]: exponents invariant t:True Theta:True; t|W = 1*t, Theta|W = -1*Theta (chi(W_9) = -1), numerical error 1.22e-59
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=1, ord Theta=0, d=3(2): ord t=-1, ord Theta=1, d=9(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 2 (= [Gamma:Gamma_0(N)] = 2: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 2 (valence psi(N)/6 = 2: True); r = 1; eta product: yes
+ => Assumption (II) holds; congruence from Thm 1.13
+
+== (16,8,256,0), g_n = sum C(2k,k)^2 C(2n-2k,n-k)^2: N=4, Gamma = Gamma_0(4)
+ (a) t = q + -8 q^2 + ..., Theta = 1 + 8 q + ...: ok
+ (b) Theta = F(+t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 256 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 16 square
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=0, ord Theta=0, d=2(1): ord t=-1, ord Theta=1, d=4(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 1 (= [Gamma:Gamma_0(N)] = 1: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 1 (valence psi(N)/6 = 1: True); r = 1; eta product: yes
+ => Assumption (II) holds; congruence from Thm 1.13
+
+== (32,8,0,0) = C(2n,n)^3, F(1/2,1/2,1/2|64t): N=4, Gamma = Gamma_0(4)+<4>
+ (a) t = q + -24 q^2 + ..., Theta = 1 + 8 q + ...: ok
+ (b) Theta = F(+t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 1 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 16 square
+ (d) W_4 = [[4,3],[4,4]]: exponents invariant t:True Theta:True; t|W = 1*t, Theta|W = -1*Theta (chi(W_4) = -1), numerical error 6.98e-60
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=1, ord Theta=0, d=2(1): ord t=-2, ord Theta=1, d=4(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 2 (= [Gamma:Gamma_0(N)] = 2: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 1 (valence psi(N)/6 = 1: True); r = 1/2; eta product: yes
+ => Assumption (II) holds; congruence from Thm 1.13
+
+== (11,5,125,0) = Almkvist (eta): N=5, Gamma = Gamma_0(5)
+ (a) t = q + 6 q^2 + ..., Theta = 1 + -5 q + ...: ok
+ (b) Theta = F(-t) to O(q^400): ok
+ (c) t: weight 0, sums mod 24 = 0,0, prod d^r = 15625 square
+     Theta: weight 2, sums mod 24 = 0,0, prod d^r = 1/5 NOT square (nontrivial character)
+ (e) cusps 1/d (number of cusps with denominator d): d=1(1): ord t=-1, ord Theta=1, d=5(1): ord t=1, ord Theta=0
+     pole degree of t on X_0(N) = 1 (= [Gamma:Gamma_0(N)] = 1: Hauptmodul); zeros of Theta only at poles of t: True
+     zero degree of Theta = 1 (valence psi(N)/6 = 1: True); r = 1; eta product: yes
+ => Assumption (II) FAILS (character of Theta nontrivial on Gamma_0(N): part (2) fails); congruence from lem:L5eta (not Thm 1.13)
+
+== (128,24,0,0) = F(1/4,1/2,3/4|256t): Theta = (N E2(N tau) - E2(tau))/(N-1), N=2, t = h/(1+64h)^2: Theta = F(t) to O(q^200): ok
+== (54,12,0,0) = F(1/3,1/2,2/3|108t): Theta = (N E2(N tau) - E2(tau))/(N-1), N=3, t = h/(1+27h)^2: Theta = F(t) to O(q^200): ok
+
+ALL Thm-1.13 families pass: True

@@ -626,7 +626,7 @@ These were checked to $q^{28}$ for 6A, $(10,3,9)$, L5, L8 and $(17,6,72)$; the s
 \subsection{Further numerical structure}
 
 \begin{observation}[Beukers' congruence on these families]\label{obs:beukers}
-$F(t)\equiv F_p(t)F(t^\sigma)$ holds modulo $p^3$ for all seven good families of Theorem~\ref{thm:pullbacks}, and only modulo $p^2$ for all eight C-families ($p=7,11$; \repofile{scripts/g1_beukers_check.py}). This agrees with \cite[Theorem~1.13, Remark~1.14]{Beu}.
+$F(t)\equiv F_p(t)F(t^\sigma)$ holds modulo $p^3$ for all seven good families of Theorem~\ref{thm:pullbacks}, and only modulo $p^2$ for all eight C-families ($p=7,11$; \repofile{scripts/g1_beukers_check.py}). This agrees with \cite[Theorem~1.13, Remark~1.14]{Beu}; for the good families the congruence is proved (Lemmas~\ref{lem:beuII} and~\ref{lem:L5eta}).
 \end{observation}
 
 \begin{observation}[twisted law at algebraic points]\label{obs:twisted}
@@ -856,7 +856,7 @@ In all four L5 series $\alpha+\bar\alpha\in\Z$ and $5\mid c$, so $d'\equiv d\pmo
 
 \emph{Checks} (\repofile{scripts/l5_twisted_beukers_check.py}, pure Python, a few seconds). (1) For $p=7,11,13,17,19,23$ the $T_{p,s}$ were computed from $q$-expansions. Each is a polynomial in $t$ with integer coefficients of the stated degree, with $T_{p,p+1}=\chi(p)$, $p^3\mid T_{p,s}$ for $s<p$, and $T_{p,p}\equiv-\chi(p)F_p\pmod{p^3}$. Without $\chi(p)$, all but two of the $T_{p,s}$ fail to be polynomials in $t$ when $\chi(p)=-1$. (2) At $\alpha=\frac{1+\sqrt{-19}}{10}$, where $(\frac p5)=-1$ is possible: here $t(\alpha)=-\frac{7+2\sqrt{-19}}{125}$ and $\delta(\alpha)=-\frac12-\frac{\sqrt{-19}}{57}$ (to $90$ digits). With $c=5$ we have $p=d^2+d+5$ and $d'=d+1$. At $(p,d)=(7,-2)$, $(17,3)$, $(17,-4)$, $(47,6)$, $(47,-7)$ the observed sign in (b) and in (a) is $(\frac d5)$, which is opposite to $(\frac{d'}5)$; at $p=11$ the two agree. At $(p,d)=(7,1)$, $\delta(\alpha)$ is not a $7$-adic unit, and the lemma does not apply.
 
-\emph{Numerical checks} (\repofile{scripts/g2_beukers_split.gp}, \repofile{data/anomalous/g2/beukers_split.txt}). The families above are the ones that Beukers' Theorem~1.13 covers \cite[Remark~1.14]{Beu}. They carry $37$ series: ten each of 6A, $(10,3,9)$ and L8, four of L5 and three of L9.
+\emph{Numerical checks} (\repofile{scripts/g2_beukers_split.gp}, \repofile{data/anomalous/g2/beukers_split.txt}). The good families above satisfy Beukers' Assumption~(II) (Lemma~\ref{lem:beuII}), except $(\eta)$, which is treated by Lemma~\ref{lem:L5eta}. They carry $37$ series: ten each of 6A, $(10,3,9)$ and L8, four of L5 and three of L9.
 \begin{itemize}
 \item For all $37$ series, $\alpha$ was computed from the mirror map and recognized as a quadratic irrationality, and $\delta(\alpha)$ agrees with $-A'(w_0)/B'(w_0)$ to between $80$ and $166$ digits. This confirms Lemma~\ref{lem:Bdelta} independently.
 \item At the $577$ primes $7\le p<400$ that split in $\Q(\alpha)$ and in $k$, with $A'B'(w_0)$ a unit, the congruence $T_p\equiv\pm pA'(w_0)\pmod{p^3}$ holds in both embeddings of $w_0$ ($1154$ of $1154$ cases). Every one of these primes satisfies the hypotheses of Theorem~1.22 or of Theorem~1.24 at $\alpha$.
@@ -865,7 +865,7 @@ In all four L5 series $\alpha+\bar\alpha\in\Z$ and $5\mid c$, so $d'\equiv d\pmo
 
 \emph{Leg32 and Leg54.} By Proposition~\ref{prop:legpull}(1), the good families are the hypergeometric families of \cite{Jha} at levels $2$ and $3$, and $w_0$ is rational: $108w_0$ (resp.\ $64w_0$) is the parameter $z$ of \cite{Jha} (for example $108\cdot(-\frac1{192})=-\frac9{16}$ for Leg54 at $\frac1{300}$, Row~$5$). The nine Leg54 series become Rows $5$--$10$, $23$, $24$ and $25$ (Leg54 at $\frac1{27000108}$ is Row~$25$, Remark~\ref{rem:row25}), and the three Leg32 series become Rows $2$--$4$. So $T_p$ is the truncated sum $S_p$ of \cite{Jha}, and \cite[Theorem~1.1]{Jha} gives $T_p\equiv\chi(p)pA'(w_0)\pmod{p^3}$ (indeed modulo $p^4$ with its correction term). This holds at every prime $p\ge5$ not dividing the denominator of $z$, split or inert. This is (G2) for these $12$ series.
 
-\emph{$(17,6,72)$ and the two remaining $(10,3,9)$ series.} Their pull-backs from Domb or $(7,3,81,0)$ are of no use here, since Beukers excludes these good families \cite[Remark~1.14]{Beu}. Through the pair $(17,6,72)$ over Ap\'ery in Theorem~\ref{thm:pullbacks}, and the pair $(10,3,9)$ over Ap\'ery, all of them come from Ap\'ery's family.
+\emph{$(17,6,72)$ and the two remaining $(10,3,9)$ series.} Their pull-backs from Domb or $(7,3,81,0)$ would also do, since these good families satisfy Assumption~(II) (Lemma~\ref{lem:beuII}); we use Ap\'ery's family instead. Through the pair $(17,6,72)$ over Ap\'ery in Theorem~\ref{thm:pullbacks}, and the pair $(10,3,9)$ over Ap\'ery, all of them come from Ap\'ery's family.
 
 \begin{corollary}\label{cor:G2apery}
 Proposition~\ref{prop:G2split} holds, with $N=6$ and Beukers' $t=w$, for the eleven series of $(17,6,72)$, with $Q=1-34w+w^2$, and for the two series of $(10,3,9)$ at $1/54$ and at $-1/12$. At $-1/12$ the conclusion $B'(w_0)/A'(w_0)=-1/\delta(\alpha)$ of Lemma~\ref{lem:Bdelta} follows from Lemma~\ref{lem:ramrel}, with $\alpha=\tau_z=(1+i)/2$, and no transcendence result is used.
