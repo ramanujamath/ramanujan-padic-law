@@ -4,3 +4,4 @@ wz_cutoff.c, kmaxnz=2, family 54
  z=2/27 alpha,beta=2,15: tests 31967227 found 0
 wz_cutoff.c, kmaxnz=2, family 54, z=-1/80 alpha,beta=1,9 (1/8748): tests 31967227 found 0 (24 min)
 wz2.c, kmaxnz=2, family 54, z=-1/80 alpha,beta=1,9 (1/8748): tests 16512000 found 0 (43 min)
+wzg2.c (Guillera ansatz, T=3, qmode 1, minimal degrees), family 54, z=-1/80 alpha,beta=1,9: kernels 2803188, tests 22215908, nontrivial found 0 (71 min, 2 cores); calibration: recovers Guillera pairs at z=1/2, -1/16, -9/16

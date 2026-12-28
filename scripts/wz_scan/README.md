@@ -21,3 +21,14 @@ wz_cutoff.c (2026-12-20): wz.c without the termination condition (kernels need n
 that are cut off modulo p as in lem:leg4032red and lem:leg1836red; kernels with no k-dependence are skipped.
 Run with up to two k-only factors for Leg54 at 108w0 = 1/2 (1+6k), -9/16 (1+5k), 2/27 (2+15k):
 31,967,227 candidates each, no pair (data/anomalous/outside/wz_scan/cutoff_summary.txt).
+
+wzg2.c (2026-12-28): Guillera's ansatz (Ramanujan J. 22 (2010), Sect. 3): G = z^n y^k B R, R = [(a+bn)Pr(n,0)+kU]/Pr,
+F = z^n y^k B nV/Qs, with B = phi(k) prod (c)_{sn+tk}/(c)_{tk}, Pr/Qs read off from the ratios of B (qmode 1: Qs keeps only
+factors involving n), y free (linearized). Six kernel configurations (C1: (1/2)(1/3)(2/3)/(1)^3 with shifts; C2, C3: plus a
+balanced pair (1/2)/(1/2) or (1)/(1); C4: (1/2)^2(1/3)(2/3)/((1)_{2n}(1)^2); C7: (1)_{3n}; C9: (1)_{2n}), shifts t in [-3,3],
+eleven k-factors phi. Recovers Guillera's s=1/3 pairs at z=1/2 (6n+1), -1/16 (51n+7) and -9/16 (5n+1), the last one in
+single-kernel mode (WZC=1 WZT=-1,1,1,0,1,3,3,0).
+    gcc -O3 -o wzg2 wzg2.c;  WZD0=1 ./wzg2 zn zd a b part nparts maxdeg T confmask phimask qmode smax
+At z=-1/80 (9n+1, the Leg54 good side at 1/8748): 2,803,188 kernels, 22,215,908 tests (minimal degrees), no pair
+other than the trivial ones whose k-dependence cancels (71 min on 2 cores).
+wz4.c: wz_cutoff.c with shifts in [-2,2]; at z=-1/80 only the trivial pure-shift pair.
