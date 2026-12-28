@@ -1,0 +1,21 @@
+lem:L9compw exact k<25 w = 0 True
+lem:L9compw exact k<25 w = 1/7 True
+lem:L9compw exact k<25 w = -2/5 True
+lem:L9compw exact k<25 w = 3/11 True
+lem:compreflect (7, 2, -8) 2<=N<=12 True
+lem:compreflect (10, 3, 9) 2<=N<=12 True
+lem:compreflect (11, 3, -1) 2<=N<=12 True
+lem:compreflect (9, 3, 27) 2<=N<=12 True
+lem:compreflect (8, 4, 32) 2<=N<=12 True
+lem:compreflect (17, 6, 72) 2<=N<=12 True
+lem:compreflect (8, 4, 16) 2<=N<=12 True
+lem:compreflect (12, 4, 16) 2<=N<=12 True
+lem:compreflect (5, 2, -3) 2<=N<=12 True
+L9 -1/54 D_u==(B-A)p mod p^2: 163 / 163  D_s law mod p^2: 163 / 163  p < 1000  hatY==(T1-g(-p))/p: 57/57 (p<300)
+L9 -1/243 D_u==(B-A)p mod p^2: 162 / 162  D_s law mod p^2: 162 / 162  p < 1000  hatY==(T1-g(-p))/p: 56/56 (p<300)
+1039 1/324 D_u==(B-A)p mod p^2: 163 / 163  D_s law mod p^2: 163 / 163  p < 1000 
+1039 1/54 D_u==(B-A)p mod p^2: 163 / 163  D_s law mod p^2: 163 / 163  p < 1000 
+1039 -1/108 D_u==(B-A)p mod p^2: 163 / 163  D_s law mod p^2: 163 / 163  p < 1000 
+1039 -1/12 D_u==(B-A)p mod p^2: 164 / 164  D_s law mod p^2: 164 / 164  p < 1000 
+L9 -1/54 hat Y law (obs:Yhatfour) from the deformed recurrence: 58 / 58 p<300
+L9 -1/243 hat Y law (obs:Yhatfour) from the deformed recurrence: 56 / 56 p<300

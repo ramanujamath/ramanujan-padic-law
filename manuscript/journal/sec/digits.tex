@@ -7366,8 +7366,103 @@ with $q_\ell=q_p(\ell)\bmod p$. For $\frac1{324}$ and $\frac1{54}$ these are the
 
 \begin{remark}[what is proved, and what is left]\label{rem:d2four}
 (1) \emph{Proved.} The closed companions of Lemma~\ref{lem:fourcomp}; (N1), (N2) and $u_{p-1}\equiv c^{p-1}\pmod{p^3}$ for 6A and L5 at every prime (Theorem~\ref{thm:NN6AL5}); the reductions of Proposition~\ref{prop:NNred}; and Theorems~\ref{thm:T1four} and~\ref{thm:conjBfour} as implications.
-(2) \emph{What is left for $(10,3,9)$ and L9.} (N1), (N2) and $\alpha_p$ are proved for both families (Theorems~\ref{thm:L9NN1}, \ref{thm:N2L9}, \ref{thm:N11039}, \ref{thm:N21039} and~\ref{thm:alpha1039}), so Theorem~\ref{thm:T1four} holds for all eleven series with no hypotheses beyond the conditions on $p$ in its statement. What is left is the congruences for $\hat Y$ of Observation~\ref{obs:Yhatfour}, which are of second order exactly as for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3)); by Theorem~\ref{thm:conjBfour}, Conjecture~\ref{conj:B} for the eleven series is equivalent at split ordinary primes to the congruence for $\hat Y$ alone.
+(2) \emph{What is left for $(10,3,9)$ and L9.} (N1), (N2) and $\alpha_p$ are proved for both families (Theorems~\ref{thm:L9NN1}, \ref{thm:N2L9}, \ref{thm:N11039}, \ref{thm:N21039} and~\ref{thm:alpha1039}), so Theorem~\ref{thm:T1four} holds for all eleven series with no hypotheses beyond the conditions on $p$ in its statement. What is left is the congruences for $\hat Y$ of Observation~\ref{obs:Yhatfour}, which are of second order exactly as for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3)); by Theorem~\ref{thm:conjBfour}, Conjecture~\ref{conj:B} for the eleven series is equivalent at split ordinary primes to the congruence for $\hat Y$ alone. Below, a reflection of the deformed companion at $w=-p$ turns that congruence into one modulo $p^2$ for a dual sum of the undeformed companion (Theorem~\ref{thm:conjBdual}), which for the two L9 series at $-\frac1{54}$ and $-\frac1{243}$ has no quadratic term (Corollary~\ref{cor:L9dual}); it is not proved.
 (3) \emph{6A and L5.} Here the $U$-part of the $T_1$ law vanishes, but every series has quadratic $k$, and the second digit of $T_1$ needs the twisted Coleman value modulo $p^2$; neither the $T_1$ law nor the law for $\hat Y$ is known there, even numerically in a closed form.
+\end{remark}
+
+\subsubsection*{$\hat Y$ for $(10,3,9)$ and L9: the deformed companion at $w=-p$}
+For the eleven series of Theorem~\ref{thm:conjBfour}, Conjecture~\ref{conj:B} at the primes there is equivalent to the congruence for $\hat Y$ of Observation~\ref{obs:Yhatfour}. Two exact facts are added here. First, the deformed L9 companion has a closed binomial form (Lemma~\ref{lem:L9compw}), the deformed version of Lemma~\ref{lem:fourcomp}(3). Second, for every C-family the deformed solutions at $w=-N$ are combinations of the undeformed $u$ and $\tilde s$ read backwards (Lemma~\ref{lem:wminusN}). At $N=p$ this writes $g(-p)\equiv T_1-p\hat Y\pmod{p^2}$ through undeformed sums only, and with the proved first block (Lemma~\ref{lem:Sr}) it shows that the congruence for $\hat Y$ is equivalent to a congruence modulo $p^2$ for one dual sum of the companion (Theorem~\ref{thm:conjBdual}). For the two L9 series at $-\frac1{54}$ and $-\frac1{243}$ the right side of that congruence has no quadratic term: it is an exact Fermat quotient of $W_z=-1/(cz)$ plus an $L$-value (Corollary~\ref{cor:L9dual}). We have not proved it.
+
+\begin{lemma}[the deformed L9 companion]\label{lem:L9compw}
+For L9 let $\hat\sigma_k(w)$ be as in Lemma~\ref{lem:d2exact}. Define $\varepsilon_j(w)$ by $\varepsilon_j=0$ for $j\le0$ and
+\[
+(j+w)^3\varepsilon_j+\varepsilon_{j-3}=\frac{(-1)^{j-1}}{3\,(j-1)!}\qquad(j\ge1),
+\]
+so that $\varepsilon_j(w)=\sum_{i}(-1)^{(j-i)/3+i-1}\big/\bigl(3(i-1)!\prod_{l}(l+w)^3\bigr)$, the sum over $1\le i\le j$ with $i\equiv j\pmod3$ and the product over $l=i,i+3,\dots,j$. Then, as rational functions of $w$, for every $k\ge1$
+\[
+\hat\sigma_k(w)=\frac12\,12^k\Bigl(\frac12+w\Bigr)_k\sum_{j=1}^k\frac{\varepsilon_j(w)}{(k-j)!}.
+\]
+At $w=0$ this is Lemma~\ref{lem:fourcomp}(3), with $\kappa_j=3^jj!\,\varepsilon_j(0)$.
+\end{lemma}
+\begin{proof}
+Put $\beta_k(w)=4^k(\frac12+w)_k/(1+w)_k=\prod_{i=1}^k\frac{2(2i+2w-1)}{i+w}$ and $\tilde y_k=\hat\sigma_k/\beta_k$. Dividing the recurrence at index $n=k+w$ by $\beta_k$, as in Lemma~\ref{lem:d2exact}(2), shows that $\tilde y$ satisfies Zagier's recurrence at index $k+w$ for $k\ge2$, with $\tilde y_0=0$ and $\tilde y_1=\frac1{2(1+w)^2}$. So $\tilde Y=\sum_k\tilde y_kt^k$ satisfies $t^{-w}L_2(t^w\tilde Y)=(1+w)^2\tilde y_1t=\frac t2$, that is, $L_2(t^w\tilde Y)=\frac12t^{1+w}$. The identity $L_2\bigl[(1-3t)^{-1}M(\tau)\bigr]=9(\mathcal DM)(\tau)$ of the proof of Lemma~\ref{lem:fourcomp}(3), with $\tau=t/(1-3t)$, is an identity of differential operators, so it holds for $M=\tau^wK(\tau)$ with $K$ a power series. Write $t^w\tilde Y=(1-3t)^{-1}\tau^wK(\tau)$, i.e.\ $\tilde Y=(1-3t)^{-1-w}K(\tau)$ (since $\tau^w=t^w(1-3t)^{-w}$), with $K=\sum_{j\ge1}\kappa_j\tau^j$. Since $\mathcal D(\tau^wK)=\tau^w\mathcal D_wK$ with $\mathcal D_w=(\frac{\theta_\tau+w}3)^2+27\tau^3\frac{\theta_\tau+w+1}3\cdot\frac{\theta_\tau+w+2}3$, and $t^{1+w}=\tau^{1+w}(1+3\tau)^{-1-w}$, the equation becomes
+\[
+(j+w)^2\kappa_j+27(j+w-1)(j+w-2)\kappa_{j-3}=\frac12(-3)^{j-1}\frac{(1+w)_{j-1}}{(j-1)!}\qquad(j\ge1),
+\]
+which determines $K$, and $[t^k](1-3t)^{-1-w}\tau^j=3^{k-j}(1+j+w)_{k-j}/(k-j)!$. With $(1+j+w)_{k-j}=(1+w)_k/(1+w)_j$ this gives $\hat\sigma_k=\beta_k\tilde y_k=4^k(\frac12+w)_k\sum_j3^{k-j}\kappa_j/\bigl((1+w)_j(k-j)!\bigr)$. Put $\varepsilon_j=2\kappa_j/(3^j(1+w)_j)$; dividing the recurrence for $\kappa$ by $\frac12\cdot3^j(1+w)_{j-3}$ and cancelling $(j-2+w)(j-1+w)$ gives the recurrence for $\varepsilon$ (for $j=1,2$ directly). The closed form for $\varepsilon_j$ follows by iterating it.
+\end{proof}
+
+\begin{lemma}[the deformed solutions at $w=-N$]\label{lem:wminusN}
+Let $(a,b,c)$ be a C-family, with $u$, $\tilde s$ the solutions of Zagier's recurrence with $(u_0,u_1)=(1,b)$, $(\tilde s_0,\tilde s_1)=(0,\frac12)$, let $r_k(w)$ be the deformed first solution of Lemma~\ref{lem:reflect}, $\hat\sigma_k(w)$ the deformed companion of Lemma~\ref{lem:d2exact}, and $\beta_k(w)=4^k(\frac12+w)_k/(1+w)_k$. Then for every integer $N\ge2$ and $0\le k\le N-1$
+\begin{align*}
+\hat\sigma_k(-N)&=c^{k+1-N}\beta_k(-N)\bigl(u_{N-1-k}\tilde s_{N-1}-\tilde s_{N-1-k}u_{N-1}\bigr),\\
+r_k(-N)&=2N^2c^{k+1-N}\beta_k(-N)\bigl(u_{N-1-k}\tilde s_N-\tilde s_{N-1-k}u_N\bigr).
+\end{align*}
+\end{lemma}
+\begin{proof}
+For $0\le k\le N-1$ the values $\beta_k(-N)$ are finite and non-zero and the denominators $(k-N)^3$ do not vanish. As in the proof of Lemma~\ref{lem:L9compw}, $y_k=\hat\sigma_k(-N)/\beta_k(-N)$ satisfies Zagier's recurrence at index $k-N$ for $2\le k\le N-1$, with $y_0=0$ and $y_1=\frac1{2(1-N)^2}$; and $y'_k=r_k(-N)/\beta_k(-N)$ satisfies it for $1\le k\le N-1$, with $y'_{-1}=0$, $y'_0=1$. As in the proof of Lemma~\ref{lem:NNrefl}, $W_M=c^{M+1}y_{N-1-M}$ ($0\le M\le N-1$) satisfies Zagier's recurrence at index $M$ for $2\le M\le N-1$, and $W'_M=c^{M+1}y'_{N-1-M}$ ($0\le M\le N$) for $2\le M\le N$. On these ranges both are combinations of $u$ and $\tilde s$. With $W_{N-1}=0$, $W_{N-2}=c^{N-1}/(2(N-1)^2)$ and the Casoratian $u_n\tilde s_{n-1}-u_{n-1}\tilde s_n=-c^{n-1}/(2n^2)$ at $n=N-1$ this gives $W_M=c\,(u_M\tilde s_{N-1}-\tilde s_Mu_{N-1})$; with $W'_N=0$, $W'_{N-1}=c^N$ and the Casoratian at $n=N$ it gives $W'_M=2N^2c\,(u_M\tilde s_N-\tilde s_Mu_N)$. Put $M=N-1-k$.
+\end{proof}
+
+At $N=p$ the factor $\beta_k(-p)$ becomes an inverse central binomial coefficient: with $M=p-1-k$, $(1-p)_k=(-1)^k(p-1)!/M!$ and $(\frac12-p)_k=(-1)^k(\frac12)_p/(\frac12)_{M+1}$, so
+\[
+\beta_{p-1-M}(-p)=\frac{p\binom{2p}p}{2(2M+1)\binom{2M}M}.
+\]
+For a series $(A+Bn,z)$ of the family and a sequence $y$ put
+\[
+\mathcal D(y)=\sum_{M=0}^{p-1}(BM+B-A)(cz)^{-M}\frac{p\,y_M}{(2M+1)\binom{2M}M},\qquad\mathcal N(w)=\sum_{k<p}\bigl(A+B(k+w)\bigr)z^kr_k(w),
+\]
+so that $\mathcal N(0)=S_p$ and $\mathcal N(p)=\mathcal S_r$ of Lemma~\ref{lem:natsplit}. The weights $p/((2M+1)\binom{2M}M)$ are $p$-integral for $M<p$ (exactly one factor $p$ in $\binom{2M}M$ for $\frac{p-1}2<M<p$, and $2M+1=p$ at $M=\frac{p-1}2$), so $\mathcal D(u)$ and $\mathcal D(\tilde s)$ are $p$-integral.
+
+\begin{proposition}[$\hat Y$ through the dual sums]\label{prop:Yhatdual}
+Let $(A+Bn,z)$ be a series of a C-family and $p\ge5$ prime to $c\,\mathrm{num}(z)\mathrm{den}(z)$.
+\begin{enumerate}
+\item Exactly, $g(-p)=-\frac12\binom{2p}p\,z^{p-1}\bigl(\tilde s_{p-1}\mathcal D(u)-u_{p-1}\mathcal D(\tilde s)\bigr)$ and $\mathcal N(-p)=-p^2\binom{2p}p\,z^{p-1}\bigl(\tilde s_p\mathcal D(u)-u_p\mathcal D(\tilde s)\bigr)$, with $g$ as in Lemma~\ref{lem:d2exact}.
+\item $p\hat Y\equiv T_1-g(-p)\pmod{p^2}$.
+\item If $\mathcal S_r\equiv\chi(p)p(A+B)$ and $S_p\equiv\chi(p)pA\pmod{p^2}$, and $p^2s_p\equiv\chi(p)\pmod{p^2}$, then $\mathcal D(u)\equiv(B-A)\,p\pmod{p^2}$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) Insert Lemma~\ref{lem:wminusN} with $N=p$ and the value of $\beta_{p-1-M}(-p)$; $A+B(k-p)=-(BM+B-A)$ and $z^k=z^{p-1}(cz)^{-M}c^{M}$, and $c^{k+1-p}c^M=1$. (2) The Taylor coefficients of $g$ at $0$ are $p$-integral (Lemma~\ref{lem:d2exact}(1)), so $g(-p)\equiv g(0)-pg'(0)$. (3) Likewise $r_k\in\Z_{(p)}[[w]]$ for $k<p$, so $\mathcal N(-p)\equiv2\mathcal N(0)-\mathcal N(p)\equiv\chi(p)p(A-B)\pmod{p^2}$. In (1), $p^2\binom{2p}p\tilde s_p=p^2s_p$ and $p^2\binom{2p}pu_p\mathcal D(\tilde s)\equiv0\pmod{p^2}$, so $\mathcal N(-p)\equiv-z^{p-1}p^2s_p\,\mathcal D(u)\equiv-\chi(p)z^{p-1}\mathcal D(u)\pmod{p^2}$. Hence $\mathcal D(u)\equiv0\pmod p$, and then $\mathcal D(u)\equiv(B-A)p\pmod{p^2}$, since $z^{p-1}\equiv1\pmod p$.
+\end{proof}
+
+\begin{theorem}[Conjecture~\ref{conj:B} for the eleven series as a dual congruence]\label{thm:conjBdual}
+Let $(A+Bn,z)$ and $p$ be as in Theorem~\ref{thm:conjBfour}, with the same notation. Then $\mathcal D(u)\equiv(B-A)p\pmod{p^2}$, and the following are equivalent:
+\begin{enumerate}
+\item Conjecture~\ref{conj:B} at $p$, in the form of Theorem~\ref{thm:conjBfour};
+\item $\hat Y\equiv Q_z+\frac14\bigl(\frac{4c_z}b+B\bigr)\chi L\pmod p$;
+\item $(\mathcal D_z)\qquad\mathcal D(\tilde s)\equiv\chi\,(cz)^{1-p}\Bigl(\dfrac{X^\lambda_p}{4cz}-p\,Q_z\Bigr)+p\Bigl(\dfrac{B-A}4-\dfrac{c_z}{2b}\Bigr)L\pmod{p^2}$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(1)$\iff$(2) is Theorem~\ref{thm:conjBfour}. The hypotheses of Proposition~\ref{prop:Yhatdual}(3) hold: $\mathcal S_r$ by Lemma~\ref{lem:Sr} (with (Frob$_C$) and (CM$_z$) from Theorem~\ref{thm:eisL}), $S_p\equiv\chi pA\pmod{p^2}$ by Theorem~\ref{thm:natural}, Lemma~\ref{lem:natsplit} and Lemma~\ref{lem:d2exact}(2) (which gives $d_2\equiv0\pmod{p^2}$; $d_1\equiv0\pmod{p^3}$ by Lemma~\ref{lem:Sr}), and $p^2s_p\equiv\chi$ by (N2). By (N1), $\tilde s_{p-1}\equiv\frac12\chi L\pmod p$ (proof of Proposition~\ref{prop:NNred}), and by Proposition~\ref{prop:NNred}(3), $u_{p-1}\equiv\chi c^{p-1}\pmod{p^2}$. With $\binom{2p}p\equiv2\pmod{p^3}$, Proposition~\ref{prop:Yhatdual}(1) and (3) give
+\[
+g(-p)\equiv-\frac{B-A}2\,\chi pL+\chi(cz)^{p-1}\mathcal D(\tilde s)\pmod{p^2},
+\]
+and by Proposition~\ref{prop:Yhatdual}(2), $\chi(cz)^{p-1}\mathcal D(\tilde s)\equiv T_1-p\hat Y+\frac{B-A}2\chi pL$. Insert the $T_1$ law of Theorem~\ref{thm:T1four}: (2) holds if and only if $\chi(cz)^{p-1}\mathcal D(\tilde s)\equiv\frac{X^\lambda_p}{4cz}-pQ_z+p\chi L\bigl(\frac{c_z}{2b}+\frac A4-\frac{c_z}b-\frac B4+\frac{B-A}2\bigr)$, which is (3).
+\end{proof}
+
+\begin{corollary}[the two L9 series]\label{cor:L9dual}
+For L9 at $-\frac1{54}$ ($A=2$, $B=7$) and at $-\frac1{243}$ ($A=26$, $B=133$) put $W=-1/(cz)$, that is $W=2$, resp.\ $W=9$; this is $W_z$ ($X_p=q_p(2)$, resp.\ $2q_p(3)$). At the primes of Theorem~\ref{thm:conjBfour}, Conjecture~\ref{conj:B} is equivalent to
+\[
+\mathcal D(\tilde s)\equiv\frac\chi{4cz}\cdot\frac{W^{p-1}-1}p+\kappa_z\,pL\pmod{p^2},\qquad4cz=-2,\ \kappa_z=\tfrac9{16},\quad\text{resp.}\quad4cz=-\tfrac49,\ \kappa_z=\tfrac{81}4 .
+\]
+\end{corollary}
+\begin{proof}
+Here $(cz)^{1-p}=W^{p-1}=1+p\tilde q_W$ with $\tilde q_W=(W^{p-1}-1)/p$, $X^\lambda_p=\lambda_W\equiv\tilde q_W-\frac p2q_p(W)^2\pmod{p^2}$, and the laws of Observation~\ref{obs:Yhatfour} are $Q_z=q_p(W)^2/(8cz)$ ($-\frac14q_2^2$ with $8cz=-4$; $-\frac92q_3^2$ with $8cz=-\frac89$ and $q_p(9)=2q_3$). So the first term of $(\mathcal D_z)$ is $\frac\chi{4cz}(1+p\tilde q_W)(\tilde q_W-pq_p(W)^2)\equiv\frac\chi{4cz}\tilde q_W$. And $\frac{B-A}4-\frac{c_z}{2b}=\frac54-\frac{11}{16}=\frac9{16}$, resp.\ $\frac{107}4-\frac{13}2=\frac{81}4$.
+\end{proof}
+
+So for these two series the second-order law for $\hat Y$ becomes, in the dual form, a law of first-order shape: $\mathcal D(\tilde s)$, the sum of the companion against the weights $(cz)^{-M}p/((2M+1)\binom{2M}M)$, is the exact Fermat quotient of the base $W=-1/(cz)$ of those weights, divided by $4cz$, plus an $L$-value. For the $(10,3,9)$ series $W_z\ne\pm1/(cz)$, and the finite dilogarithms of $Q_z$ stay in $(\mathcal D_z)$. Modulo $p$, $(\mathcal D_z)$ is the first digit of the $T_1$ law, which is proved; its second digit is the open statement.
+
+\begin{observation}[checks, and what was tried]\label{obs:Yhatdual}
+(1) Lemma~\ref{lem:L9compw} holds exactly for $k<25$ at $w=0,\frac17,-\frac25,\frac3{11}$, and Lemma~\ref{lem:wminusN} exactly for $2\le N\le12$ for the parameter triples of 6A, $(10,3,9)$, L5, L9, $(17,6,72)$ and four others. For the two L9 series, $\hat Y$ computed from the deformed recurrence satisfies the laws of Observation~\ref{obs:Yhatfour} and equals $(T_1-g(-p))/p$ with $g(-p)$ from Proposition~\ref{prop:Yhatdual}(1), at every admissible prime $11\le p<300$. For L9 at $-\frac1{54}$, $-\frac1{243}$ and $(10,3,9)$ at $\frac1{324}$, $\frac1{54}$, $-\frac1{108}$, $-\frac1{12}$, $\mathcal D(u)\equiv(B-A)p$ and $(\mathcal D_z)$ hold at every admissible prime $11\le p<1000$ ($162$ to $164$ primes per series).
+(2) \emph{Pieces.} Through Lemma~\ref{lem:L9compw}, $\hat Y\bmod p$ splits into four explicit finite sums (the terms with $B$, with the logarithmic derivative of $(\frac12+w)_k$ for $k\le\frac{p-1}2$, with $\varepsilon'_j(0)$, and the tail $\frac{p-1}2<k<p$, where $(\frac12+w)_k\equiv w\prod_{i\ne(p-1)/2}(\frac12+i)\pmod{p,w^2}$). They add up to $\hat Y$ at every prime checked, but none of them is a combination of $1$, $q_2$, $q_3$, $q_2^2$, $q_3^2$, $q_2q_3$, $\chi L$ and $\Li_{2,p}(-2)$ (lattice reduction, $23\le p<260$). In these sums the binomial theorem brings in powers of $1-12z$ ($\frac{11}9$ at $-\frac1{54}$, $\frac{85}{81}$ at $-\frac1{243}$), whose primes cancel only in the total.
+(3) \emph{Telescoping.} A rational certificate $G(M)=x^MR(M)/\binom{2M}M$, $x=1/(cz)$, with $\sum_{M<n}F(M)y_M=G(n)y_n+H(n)y_{n-1}+\mathrm{const}$ for every solution $y$ of Zagier's recurrence, $F(M)=(BM+B-A)x^M/((2M+1)\binom{2M}M)$, would give $(\mathcal D_z)$ from (N1) and (N2) at once, and the shape of Corollary~\ref{cor:L9dual} (a Fermat quotient of $x$) points that way. There is none with $R=P/Q$, $\deg P\le5$, $Q$ a product of at most two of the linear forms $M$, $M\pm1$, $M+2$, $2M\pm1$, $2M\pm3$, $3M\pm1$, $3M\pm2$, for any of the four series L9 at $-\frac1{54}$, $-\frac1{243}$, $(10,3,9)$ at $\frac1{324}$, $\frac1{54}$. Nor is the inner sum $\sum_M(BM+B-A)x^M\binom Mj3^{M-j}M!^2/(2M+1)!$ of $\mathcal D(\tilde s)$ written with Lemma~\ref{lem:fourcomp}(3) Gosper-summable in $M$ for $j\le3$ (certificates of degree $\le5$).
+(\repofile{scripts/yhat\_L9/run\_all.py}, \repofile{data/anomalous/outside/yhat\_L9\_dual.txt}; \repofile{scripts/yhat\_L9/direct.py}, \repofile{scripts/yhat\_L9/modp\_form.py}, \repofile{scripts/yhat\_L9/fit\_pieces.py}, \repofile{scripts/yhat\_L9/telescope\_search2.py}, \repofile{scripts/yhat\_L9/gosper\_inner.py}.)
+\end{observation}
+
+\begin{remark}[what is proved, and what is left]\label{rem:Yhatdualleft}
+(1) \emph{Proved.} Lemmas~\ref{lem:L9compw} and~\ref{lem:wminusN}, Proposition~\ref{prop:Yhatdual} for every C-family, the congruence $\mathcal D(u)\equiv(B-A)p\pmod{p^2}$ for the eleven series, and the equivalences of Theorem~\ref{thm:conjBdual} and Corollary~\ref{cor:L9dual}.
+(2) \emph{Left.} $(\mathcal D_z)$, that is, the second digit of the dual companion sum $\mathcal D(\tilde s)$. It is a repackaging of $\hat Y$, not a new constraint: the terms $\frac{p-1}2<M<p$ of $\mathcal D(\tilde s)$ are, after $M\mapsto p-1-M$, the companion sum read backwards, and the terms $M\le\frac{p-1}2$ are $p$ times the dual series $\sum(BM+B-A)x^M\tilde s_M/((2M+1)\binom{2M}M)$ truncated at $\frac{p-1}2$; the latter is the analogue, for the companion, of the divergent series $\sum(3k+1)\binom{2k}k^3(-8)^{-k}$ met at $\frac1{576}$ (Observation~\ref{obs:leg576dual}). Since $1/((2M+1)\binom{2M}M)=\int_0^1(t(1-t))^M\,dt$, $\mathcal D(\tilde s)/p$ is a truncated Euler transform of the companion's generating function; a proof would need either a certificate as in Observation~\ref{obs:Yhatdual}(3) of a wider shape, or the second-order Coleman input that is also missing for L8 and the Legendre-type series (Remark~\ref{rem:L8conjB}(3), Remark~\ref{rem:legYhatleft}). Lemma~\ref{lem:wminusN} and Proposition~\ref{prop:Yhatdual}(1), (2) hold for every C-family, so the same dual form exists for those series; we have not written it out.
 \end{remark}
 
 \subsubsection*{The Coleman chain for Leg32 and Leg54}
