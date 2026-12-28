@@ -653,3 +653,8 @@ NOT touching other running threads' regions.
 - NOTE (2026-12-27): L8 1/64 Ramanujan form: deformation (11 groups, m in -2..2) and insertion (<=3 factors, 2.3M combos) searches negative.
 - NOTE (2026-12-27): (N) reciprocal-binomial lattice test negative; L8 1/64 quarter-base insertion (<=2 factors) negative.
 - DONE (2026-12-27): Open problems: summary item for the three remaining second-digit congruences ((N) at 1/576, (H_z) at 1/8748, (G64) at 1/64).
+
+### 2026-12-28 04:30 UTC (thread "Beukers' assumption (II) for good families") — TAKING
+- Verifying Beukers' Assumption (II) [Beu, §1] for the good families (eta-quotient data of [Beu, App. C]); new lemma lem:beuII in sec/structure.tex just before prop:corrected.
+- EDITING: sec/structure.tex (remark after thm:pullbacks, the paragraph after prop:legpull's proof, prop:corrected statement, cor:outsidecong statement and the paragraph after it), sec/form.tex item (G1), sec/digits.tex obs:beukers (one clause) and the two sentences citing "Beukers excludes Domb/(7,3,81,0)" (before cor:G2apery and in "Numerical checks" after lem:L5char's discussion). Script scripts/beukers_II/.
+- NOT touching: intro, abstract, open.tex except possibly one clause, anything of the Ŷ (L9, (10,3,9)) thread.
