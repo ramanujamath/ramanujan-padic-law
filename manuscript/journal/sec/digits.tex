@@ -4022,6 +4022,46 @@ So (e) rests on the single sum $R_p$, the analogue for (e) of the sum $\Theta_p$
 (2) The shifted Strehl identity survives one asymmetric shift: with $W_\varepsilon(m,k)=\frac{(1+2u)_{m+k}}{(1+u)_k(1+u+\varepsilon)_k(m-k)!}$ and $\tilde M_k=\sum_j\binom{k+u}{j+u}^{\!\circ}\binom{k+u+\varepsilon}{j+u+\varepsilon}^{\!\circ}\binom{2j+2u}{k+u}^{\!\circ}$, the inner sum is $\frac{(1+u+\varepsilon)_j}{(1+u)_j}W_\varepsilon(m,j)^2$ (a balanced ${}_3F_2$ again), the Gosper sum of Proposition~\ref{prop:Mkernel} applies unchanged, and the kernel identity of Proposition~\ref{prop:defkernel} holds with the weights $\frac{k!(1+2u)_k}{(1+u)_k(1+u+\varepsilon)_k(k+1+u)}$, which carry $-\varepsilon H_k(u)$ (checked as series in $u,\varepsilon$ at $p=11,13$). The derivative of $\tilde M_k$ in $\varepsilon$ cancels that weight up to $-\sum_j(\cdots)H_j(u)$, so the coefficient of $\varepsilon$ evaluates sums with the weight $H_j$ of the index of the MacMahon summand, not $H_{k+1}$. The other balanced shifts (of $2j+2u$, of $k+u$ in the third binomial, of $j+u$ in the first) give further relations of the same kind; by our count of the weights $H_k,H_j,H_{k-j},H_{2j},H_{2j-k}$ (a bookkeeping argument, not checked numerically), they fix every combination except one involving $H_k$ and $H_{k-j}$, which is what $R_p$ needs. The other MacMahon form $f_k=\sum_j\binom kj^2\binom{2k-2j}k$, with the roles of $j$ and $k-j$ exchanged, does not supply it: Strehl's identity does not hold termwise for it, already at $u=0$ ($\sum_k\binom mk\binom{m+k}k\binom kj^2\binom{2k-2j}k$ is $1,5,49,605$ for $j=0$, $m=0,\dots,3$, where $\binom mj^2\binom{m+j}j^2=1$). (\repofile{scripts/conjB_E_interp/f72_DL_reduction/r_kernel_eps.py}.)
 \end{remark}
 
+The obstruction in Remarks~\ref{rem:ePS} and~\ref{rem:Rroute} is that every form of $f_k$ used so far puts the harmonic weight of the deformation on three binomials. There is a form of the first deformation that puts it on one.
+
+\begin{proposition}[one-binomial form of the first Franel deformation]\label{prop:onebinom}
+Let $a(n,k)=\binom{n+k}{3k}\binom{2k}k\binom{3k}k2^{n-2k}=\frac{(n+k)!\,2^{n-2k}}{(n-2k)!\,k!^3}$. For every $n\ge0$,
+\[
+\varrho^{\rm6A}_n(w)\equiv\sum_{0\le k\le n/2}a(n,k)\Bigl(1+\tfrac32\,w\,(H_{n+k}-H_k)\Bigr)\pmod{w^2};
+\]
+that is, $f_n=\sum_ka(n,k)$ and $y'_n=\frac32\sum_ka(n,k)(H_{n+k}-H_k)$.
+\end{proposition}
+\begin{proof}
+Put $G(n,k)=-24(3n+4)\frac{(n+k)!\,2^{n-2k}}{(n-2k+2)!\,(k-1)!^3}$. Then
+\[
+(n+2)^2a(n+2,k)-\bigl(7(n+1)(n+2)+2\bigr)a(n+1,k)-8(n+1)^2a(n,k)=G(n,k+1)-G(n,k),
+\]
+since after division by $a(n,k)$ both sides are the same rational function of $n,k$ (the quotients $a(n+i,k)/a(n,k)$, $G(n,k)/a(n,k)=-24k^3(3n+4)/((n-2k+1)(n-2k+2))$ and $a(n,k+1)/a(n,k)$ are rational). Define $a$ and $G$ for complex arguments by Gamma functions, $a(n,k)=\Gamma(n+k+1)2^{n-2k}/(\Gamma(n-2k+1)\Gamma(k+1)^3)$ and likewise for $G$; the identity then holds between meromorphic functions of $(n,k)\in\mathbb C^2$. Fix integers $n\ge0$, $k$ and restrict to $(n+w,k+\frac w2)$: on this line $n-2k$ is constant, and the line is not contained in any polar set ($n+k+\frac32w\in\mathbb Z_{<0}$ only at $w=0$). So with $F_w(n,k)=a(n+w,k+\frac w2)$ and $G_w(n,k)=G(n+w,k+\frac w2)$,
+\[
+(n+2+w)^2F_w(n+2,k)-\bigl(7(n+1+w)(n+2+w)+2\bigr)F_w(n+1,k)-8(n+1+w)^2F_w(n,k)=G_w(n,k+1)-G_w(n,k)
+\]
+as meromorphic functions of $w$. Now $F_w(m,k)=0$ exactly for $k>m/2$ (the factor $1/\Gamma(m-2k+1)$ does not move), and $G_w(n,k)=0$ for $2k\ge n+3$; for $-m\le k\le0$, $F_w(m,k)$ has the triple zero of $\Gamma(k+1+\frac w2)^{-3}$, and for $k<-m$ also the simple pole of $\Gamma(m+k+1+\frac32w)$, so $F_w(m,k)=O(w^2)$, and the same holds for $G_w(n,k)$ with $k\le0$. Summing over $-K\le k\le K$ for large $K$, the right side telescopes to $O(w^2)$. Hence $S_w(m)=\sum_{0\le k\le m/2}F_w(m,k)$ satisfies the deformed Franel recurrence $(m+w)^2y_m=(7(m+w)(m+w-1)+2)y_{m-1}+8(m+w-1)^2y_{m-2}$ modulo $w^2$ for all $m\ge2$. Since $S_w(0)=\Gamma(1+\frac32w)/\Gamma(1+\frac w2)^3=1+O(w^2)$ and $S_w(1)=2\Gamma(2+\frac32w)/\Gamma(1+\frac w2)^3=2+3w+O(w^2)=\varrho^{\rm6A}_1(w)+O(w^2)$, we get $S_w(m)\equiv\varrho^{\rm6A}_m(w)\pmod{w^2}$. Finally, for $0\le k\le m/2$, $\partial_w\log F_w(m,k)|_{w=0}=\frac32\psi(m+k+1)-\frac32\psi(k+1)=\frac32(H_{m+k}-H_k)$.
+\end{proof}
+
+At $w=0$ this is the expansion $f_n=\sum_ka(n,k)$, which the proof also gives. Modulo $p$ the binomial $\binom{n+k}{3k}$ becomes a full binomial in $n$:
+
+\begin{proposition}[the one-binomial form modulo $p$]\label{prop:onebinomp}
+Let $p\ge5$, $M_k=p-1-3k$ and $c_k=\binom{2k}k\binom{3k}k$. As polynomials in $t$, modulo $p$,
+\[
+\sum_{n<p}f_nt^n\equiv\sum_{0\le k\le\frac{p-1}3}c_k\,t^{2k}(1-2t)^{M_k},
+\]
+\[
+\sum_{n<p}y'_nt^n\equiv\frac32\sum_{0\le k\le\frac{p-1}3}c_k\,t^{2k}\Bigl((H_{3k}-H_k)(1-2t)^{M_k}-\sum_{i=1}^{M_k}\frac{(-2t)^i}{i}(1-2t)^{M_k-i}\Bigr)-\frac32\sum_{n<p}t^n\!\!\sum_{p-n\le k\le n/2}\!\frac{(n+k-p)!\,2^{n-2k}}{(n-2k)!\,k!^3}.
+\]
+\end{proposition}
+\begin{proof}
+Let $n<p$ and $k\le n/2$. If $n+k\ge p$, the factorials in the denominator of $a(n,k)$ are prime to $p$ and $(n+k)!$ is not, so $a(n,k)\equiv0$, $a(n,k)H_k\equiv0$ and $a(n,k)(H_{n+k}-\frac1p)\equiv0$, while $(n+k)!/p=(p-1)!\prod_{i\le n+k-p}(p+i)\equiv-(n+k-p)!$; this gives the last sum. If $n+k\le p-1$ then $k\le\frac{p-1}3$; with $m=n-2k\in[0,M_k]$, $\binom{n+k}{3k}=\prod_{i=1}^m\frac{3k+i}i\equiv(-1)^m\binom{M_k}m$ since $3k+i\equiv-(M_k+1-i)$, and $H_{n+k}=H_{p-1-(M_k-m)}\equiv H_{M_k-m}$, $H_{M_k}\equiv H_{3k}$. So the contribution of $k$ to the first series is $c_kt^{2k}\sum_m\binom{M_k}m(-2t)^m$, and to the second $\frac32c_kt^{2k}\bigl(\sum_j\binom{M_k}j(-2t)^{M_k-j}H_j-H_k(1-2t)^{M_k}\bigr)$. Finally $T_M=\sum_j\binom Mjx^jy^{M-j}H_j$ equals $(x+y)^MH_M-\sum_{i=1}^M(x+y)^{M-i}y^i/i$: both vanish at $M=0$, and both satisfy $T_{M+1}-(x+y)T_M=\sum_j\binom M{j-1}x^jy^{M+1-j}/j=((x+y)^{M+1}-y^{M+1})/(M+1)$.
+\end{proof}
+
+\begin{remark}[$R_p$ in the one-binomial form]\label{rem:Ronebinom}
+Inserting Proposition~\ref{prop:onebinomp} into Corollary~\ref{cor:eR} gives $R_p$ modulo $p$ in closed polynomial data: with the linear functional $\Lambda(t^n)=(-1)^nH_{n+1}/(n+1)$ on polynomials of degree $\le p-2$, $R_p\equiv\Lambda\bigl(\sum_ny'_nt^n\bigr)-\Lambda'\bigl(\sum_nf_nt^n\bigr)$, $\Lambda'(t^n)=(-1)^nH_{n+1}/(n+1)^2$, and the harmonic weight now sits on the single index of $(1-2t)^{M_k}$. This does not yet evaluate $R_p$. For fixed $k$ the inner sums are $\sum_m\binom{M_k}m2^m\,\frac{H_{m+2k+1}}{m+2k+1}\bigl(\cdots\bigr)$, truncated binomial sums with no closed form; the sums $\sum_n(-1)^na(n,k)/(n+c)$ for $c=1$, $k+1$, $1-2k$ are not Gosper-summable in $n$; and neither the part of $R_p$ from the terms with $n+k<p$ nor the part from the wrap-around terms (the last sum above) has a closed form on its own: lattice reduction over $17\le p<330$ finds no relation with small coefficients with $B_{p-3}$, the cubic monomials in $q_p(2),q_p(3)$, $q_p(2)H^{(2)}_{\lfloor p/3\rfloor}$, $q_p(3)H^{(2)}_{\lfloor p/3\rfloor}$ and $\sum_{0<j<p}x^j/j^3$ for twelve rational $x$ ($\pm2,\pm3,\frac32,-\frac12,\frac14,-\frac18,\frac98,\frac19,-\frac13,4$), and the contribution of each $k$, divided by $c_k27^{-k}$, is not a combination (with coefficients depending on $p$) of the sixteen functions $1$, $H_{ik}$, $H_{ik}H_{jk}$, $H^{(2)}_{ik}$ ($1\le i\le j\le3$), $1/k$, $H_k/k$, $1/k^2$, at $p=101,103$. Only the total is clean: $R_p\equiv\frac{13}8B_{p-3}-9q_p(2)^3$ at every prime $11\le p<150$ via this form, as before. So (e) is still open; what the form adds is that the deformation is now a single Gamma shift $(n,k)\mapsto(n+w,k+\frac w2)$ of one hypergeometric term, which is the input a creative-telescoping (kernel) identity in $n$ along the line of Proposition~\ref{prop:defkernel} would need. (\repofile{scripts/conjB_E_interp/f72_DL_reduction/franel_onebinom.py} checks the certificate symbolically, Proposition~\ref{prop:onebinom} exactly for $n<60$, Proposition~\ref{prop:onebinomp} for $5\le p<150$ and the value of $R_p$.)
+\end{remark}
+
 \begin{proposition}[the start-up case of the $v^3$ law]\label{prop:Elaw1}
 Let $E$ be as in Observation~\ref{obs:interp1767}. For every prime $p\ge11$, with $B=B_{p-3}$,
 \[
