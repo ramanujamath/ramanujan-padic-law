@@ -718,3 +718,4 @@ NOT touching other running threads' regions.
 - NOTE (2026-12-29): archimedean twin of (H_z) at 1/8748 found (obs:leg8748arch): kappa(0)=L(2,chi-3)/4-pi^2/81; f'(0) maps to Q_z under the L8 dictionary.
 - NOTE (2026-12-29): archimedean twins confirmed for Leg54 at 1/300, -1/1350, 1/8748 (obs:legarchtwins); Leg32 1/576 needs log-aware extrapolation.
 - DONE (2026-12-29): thm:legYred — Y law for the five rational Leg series reduced to Omega(tau_z) (same open statement as L8); lem:legepw proved uniformly (W-hat(0)=1/(12c)).
+- 2026-12-29 DONE: rem:rhoall(3): Leg54 good-side p^4 law at 1/8748 is Row 10 of main paper (proved); added Guillera extended-series archimedean twin (x^3 coeff pi|D|^{3/2}L(2,chi_D)).
