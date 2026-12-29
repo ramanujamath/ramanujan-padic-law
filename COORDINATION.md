@@ -706,3 +706,4 @@ NOT touching other running threads' regions.
 - NOTE (2026-12-29): (17,6,72) via Doran-Kerr row 4-1 (Gamma_0(6)^{+3}, Verrill/Domb, T=U+<6>): G^eps(tau,u)=2G^{(3)}(tau,u) at W6-fixed poles gives algebraicity of the four genus-twisted single-point values (no denominator); (Mot_pole) reduced to comparison (G) between S x_{W3} S and DK's rational total space. rem:f72dk.
 - NOTE (2026-12-29): Verrill/Domb fibres = SI partners of E_c x E_{1/(9c)} (W3: c->1/(9c), twist -3): x F(x) = omega(c) omega(1/9c)/(3 sqrt3), x=c/((9c+1)(c+1)), to O(c^79). scripts/f17672_dk/.
 - DONE (2026-12-29): prop:f72dkmot: (Mot_pole) for (17,6,72) from rationality of the DK row 4-1 total space (Verrill), via period identity + Morrison SI + Bloch-Srinivas; open/intro/families updated.
+- DONE (2026-12-29): cor:f72yall: y=0 for the five quadratic (17,6,72) series via integral chain (intchain/integralpole/torsW on the same Wbar') + lem:f72qz (|q_z|=1/(rho_z|D'|)), den(y)<10^59 vs |y|<10^-351.
