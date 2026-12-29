@@ -1,0 +1,3 @@
+D law: 73/73 primes 13<=p<400
+E law: 73/73 primes 13<=p<400
+D+E (H_z) law: 73/73 primes 13<=p<400

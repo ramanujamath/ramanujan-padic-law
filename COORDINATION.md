@@ -713,3 +713,4 @@ NOT touching other running threads' regions.
 - NOTE (2026-12-29): (N) at 1/576 — shifted-kernel sums: A''_1 = D_{H,1} has an L-free law; A''+A''_1-K == 6q2^2-4Li2(-2) (13<=p<700). scripts/leg_hatY_576/leg576_N_shift.py
 - DONE (2026-12-29): (N) at 1/576 — Lemma lem:leg576inner (inner sum over M in closed form, WZ-type certificates), Prop prop:leg576inner: D_1 == -3q_p(3) proved; A'' reduced to G_h, X(-1/2), X(1/8) (three single-sum laws, numerical).
 - DONE (2026-12-29): (N) at 1/576 PROVED (thm:leg576N): G_h==0, Lemma lem:leg576X (X(x) polynomial congruence), Granville relations close it. Second digit (W_p), (D_p), (H_z) and Conj B for Leg32 at 1/576 now proved (at primes of thm:legT1five).
+- NOTE (2026-12-29): (H_z) at 1/8748 splits: D (deformation) and E (good-side 2nd digit) each have laws with a common 5-part Phi_5 (73 primes <400). obs:leg8748split.
