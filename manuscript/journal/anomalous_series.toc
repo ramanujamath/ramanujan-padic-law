@@ -93,9 +93,9 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The ten series with real quadratic $W_z$}}{502}{section*.79}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The unit exponent of $(17,6,72)$ given (Mot$_z$)}}{541}{section*.80}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The local matching for $-\frac 1{39168}$ at $2$, $3$ and $17$}}{553}{section*.81}%
-\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{557}{subsection.10.2}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{The chain for Franel$^4$, Cooper\nonbreakingspace 7 and $(14,6,192,-12)$}}{558}{subsection.10.2}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{565}{section*.82}%
-\contentsline {section}{\tocsection {}{11}{Open problems}}{577}{section.11}%
+\contentsline {section}{\tocsection {}{11}{Open problems}}{578}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{591}{appendix.A}%
 \contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{594}{appendix.B}%
 \contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{595}{appendix.C}%
