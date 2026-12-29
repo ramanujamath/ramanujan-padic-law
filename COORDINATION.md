@@ -716,3 +716,4 @@ NOT touching other running threads' regions.
 - NOTE (2026-12-29): (H_z) at 1/8748 splits: D (deformation) and E (good-side 2nd digit) each have laws with a common 5-part Phi_5 (73 primes <400). obs:leg8748split.
 - NOTE (2026-12-29): (G64) at 1/64 — one-index form g(eps)=(p-1)4^-h sum C(h-1,t)3^t rho_t/(2t+1)^3 (exact); swap not Gosper; no D/E split; no polylog function law.
 - NOTE (2026-12-29): archimedean twin of (H_z) at 1/8748 found (obs:leg8748arch): kappa(0)=L(2,chi-3)/4-pi^2/81; f'(0) maps to Q_z under the L8 dictionary.
+- NOTE (2026-12-29): archimedean twins confirmed for Leg54 at 1/300, -1/1350, 1/8748 (obs:legarchtwins); Leg32 1/576 needs log-aware extrapolation.
