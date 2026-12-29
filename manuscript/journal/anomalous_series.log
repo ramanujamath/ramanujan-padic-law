@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  29 DEC 2026 11:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  29 DEC 2026 11:10
 entering extended mode
 **anomalous_series.tex
 (./anomalous_series.tex
@@ -2695,16 +2695,17 @@ tt/m/n/10.95 l8_hp_fit.txt \T1/cmr/m/n/10.95 and
  []
 
 [536] [537] [538] [539] [540] [541] [542] [543] [544] [545] [546] [547]
-[548] [549] [550] [551] [552]
+[548] [549] [550]
+Underfull \vbox (badness 1292) has occurred while \output is active []
+
+ [551]
+[552]
 Underfull \hbox (badness 2781) in paragraph at lines 1589--1590
 [][]\T1/cmr/m/it/10.95 At $\OML/cmm/m/it/10.95 p \OT1/cmr/m/n/10.95 = 17$\T1/cm
 r/m/it/10.95 , Propo-si-
  []
 
-[553] [554]
-Underfull \vbox (badness 2334) has occurred while \output is active []
-
- [555]
+[553] [554] [555]
 Underfull \hbox (badness 1028) in paragraph at lines 1647--1649
 \T1/cmr/m/n/10.95 with $\OML/cmm/m/it/10.95 ^^L\OT1/cmr/m/n/10.95 (\OML/cmm/m/i
 t/10.95 ^^U; ^^^[]\OT1/cmr/m/n/10.95 ) \OMS/cmsy/m/n/10.95 2 \OML/cmm/m/it/10.9
@@ -2792,10 +2793,7 @@ mr/m/n/10.95 192\OML/cmm/m/it/10.95 ; \OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95
 5 These were tried be-fore
  []
 
-[571] [572] [573] [574]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [575]
+[571] [572] [573] [574] [575]
 Underfull \hbox (badness 3590) in paragraph at lines 2120--2121
 []\T1/cmr/m/n/10.95 (a) Ex-act com-pu-ta-tion in the com-posi-tum ([]$\T1/cmtt/
 m/n/10.95 scripts / outside _ level _ az3 /
@@ -2873,13 +2871,16 @@ mr/m/it/9 Al-ge-bra Num-ber The-ory \T1/cmr/bx/n/9 20 \T1/cmr/m/n/9 (2026), 172
 7--1768;
  []
 
-
+[595]
 Underfull \hbox (badness 3525) in paragraph at lines 23--24
 []\T1/cmr/m/n/9 P. Bor-dignon, A $\OML/cmm/m/it/9 p$\T1/cmr/m/n/9 -adic co-ho-m
 o-log-i-cal ap-proach to con-gru-ences of mero-mor-phic mod-u-lar forms,
  []
 
-[595]
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [596]
 Underfull \hbox (badness 1655) in paragraph at lines 57--58
 []\T1/cmr/m/n/9 S. K. Jha, Ra-tio-nal Ra-manu-jan se-ries for $\OT1/cmr/m/n/9 1
 \OML/cmm/m/it/9 =^^Y$ \T1/cmr/m/n/9 mod-ulo fourth pow-ers of primes, preprint 
@@ -2887,9 +2888,6 @@ Underfull \hbox (badness 1655) in paragraph at lines 57--58
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [596]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [597]
@@ -2902,16 +2900,15 @@ al sums and fi-nite poly-log-a-rithms,
  []
 
 
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [599]
 Underfull \hbox (badness 2772) in paragraph at lines 175--176
 []\T1/cmr/m/n/9 S. Mattarei and R. Tauraso, Con-gru-ences for cen-tral bi-no-mi
 al sums and fi-nite poly-log-a-rithms,
  []
 
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [599])
-[600] (./anomalous_series.aux)
+) [600] (./anomalous_series.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -2922,7 +2919,7 @@ Package rerunfilecheck Info: File `anomalous_series.out' has not changed.
 Here is how much of TeX's memory you used:
  14919 strings out of 476003
  213128 string characters out of 5790135
- 2050975 words of memory out of 5000000
+ 2052975 words of memory out of 5000000
  34582 multiletter control sequences out of 15000+600000
  588504 words of font info for 123 fonts, out of 8000000 for 9000
  248 hyphenation exceptions out of 8191
@@ -2968,10 +2965,10 @@ pe1/public/amsfonts/euler/eufm10.pfb></usr/share/texlive/texmf-dist/fonts/type1
 lic/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
 ic/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
 c/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (600 pages, 5394517 bytes).
+Output written on anomalous_series.pdf (600 pages, 5395658 bytes).
 PDF statistics:
- 15725 PDF objects out of 18468 (max. 8388607)
- 14196 compressed objects within 142 object streams
+ 15727 PDF objects out of 18468 (max. 8388607)
+ 14198 compressed objects within 142 object streams
  1971 named destinations out of 2073 (max. 500000)
  433 words of extra memory for PDF output out of 10000 (max. 10000000)
 
