@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  28 DEC 2026 13:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  29 DEC 2026 10:29
 entering extended mode
 **anomalous_series.tex
 (./anomalous_series.tex
@@ -814,10 +814,7 @@ y/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 2) + []\OML/cmm/m/it/10.95 q[]\OT1/cmr/m/n/10
 /cmm/m/it/10.95 ;
  []
 
-[74] [75] [76]
-Underfull \vbox (badness 2913) has occurred while \output is active []
-
- [77]
+[74] [75] [76] [77] [78]
 Overfull \hbox (55.0pt too wide) detected at line 1848
 \OML/cmm/m/it/10.95 %[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 pv\OT1/cmr/m/n/1
 0.95 ) \OMS/cmsy/m/n/10.95 ^^Q [][]\OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 t[]\
@@ -833,11 +830,7 @@ m/it/10.95 B \OT1/cmr/m/n/10.95 ^^B[] \OMS/cmsy/m/n/10.95 ^^@ []\OML/cmm/m/it/1
 []
  []
 
-
-Underfull \vbox (badness 1189) has occurred while \output is active []
-
- [78]
-[79]
+[79] [80]
 Overfull \hbox (28.972pt too wide) detected at line 1882
 \OML/cmm/m/it/10.95 A[] \OMS/cmsy/m/n/10.95 ^^Q []\OML/cmm/m/it/10.95 B \OMS/cm
 sy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 4\OML/cmm/m/it/10.95 ^^_[]\OT1/cmr/m/n/10.9
@@ -851,13 +844,13 @@ m/n/10.95 (2) + []\OML/cmm/m/it/10.95 q[]\OT1/cmr/m/n/10.95 (2)[] \OMS/cmsy/m/n
 1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 ;
  []
 
-[80] [81] [82]
+[81] [82]
 Overfull \hbox (139.7684pt too wide) detected at line 1923
 [][]
  []
 
 
-Underfull \vbox (badness 1990) has occurred while \output is active []
+Underfull \vbox (badness 1264) has occurred while \output is active []
 
  [83]
 [84] [85] [86] [87] [88]
@@ -2966,10 +2959,10 @@ pe1/public/amsfonts/euler/eufm10.pfb></usr/share/texlive/texmf-dist/fonts/type1
 lic/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
 ic/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
 c/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (595 pages, 5354174 bytes).
+Output written on anomalous_series.pdf (595 pages, 5355728 bytes).
 PDF statistics:
- 15583 PDF objects out of 18468 (max. 8388607)
- 14060 compressed objects within 141 object streams
+ 15584 PDF objects out of 18468 (max. 8388607)
+ 14061 compressed objects within 141 object streams
  1957 named destinations out of 2073 (max. 500000)
  433 words of extra memory for PDF output out of 10000 (max. 10000000)
 

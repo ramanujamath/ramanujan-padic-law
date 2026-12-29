@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798446579.16583 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798446584.08616 0
+["pdflatex"] 1798520362.43042 "anomalous_series.tex" "anomalous_series.pdf" "anomalous_series" 1798520366.47115 0
   "/etc/texmf/tex/latex/sandbox/graphics.cfg" 1797688651 976 b9c872088b0e8d55cdc2b8771cca88d5 ""
   "/etc/texmf/web2c/texmf.cnf" 1797688651 1229 7706eb4027717dda55cce69422de04e0 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecbx0900.tfm" 1136768653 3584 1a7de6c99457381c64abc1a7c545505f ""
@@ -176,10 +176,10 @@
   "/var/lib/texmf/fonts/pk/ljfour/jknappen/ec/ectt0900.600pk" 1797688651 17492 a5360a4d3026971f806775a648eb1f05 ""
   "/var/lib/texmf/fonts/pk/ljfour/jknappen/ec/ectt1095.600pk" 1797688651 21952 34c640e57a9b7fe16458441053e6660d ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1797688651 6861028 1dc4e65addacc42d36c2003658946ebe ""
-  "anomalous_series.aux" 1798446583.40418 119862 28748ee5cd5849e3e995cb57e129f811 "pdflatex"
-  "anomalous_series.out" 1798446583.41218 13390 390d2f092b447ba6ee176bfa7d840be2 "pdflatex"
+  "anomalous_series.aux" 1798520366.0413 119881 9853efd2fd01a1182c846a6ccc3ed079 "pdflatex"
+  "anomalous_series.out" 1798520366.0453 13390 390d2f092b447ba6ee176bfa7d840be2 "pdflatex"
   "anomalous_series.tex" 1798437640.29564 6528 736233a6cd4ede86c7c713a02e3150a1 ""
-  "anomalous_series.toc" 1798446583.41218 11273 70158f43e95bb7fa9783b95c810d62bf "pdflatex"
+  "anomalous_series.toc" 1798520366.0453 11273 70158f43e95bb7fa9783b95c810d62bf "pdflatex"
   "sec/anomalous_table.tex" 1798271049.78721 8453 bfc6562d094017ad9248b149ac0da70e ""
   "sec/app_numerics.tex" 1798271049.78883 11467 c1f982d2a0e2a0ee6f895b92abcc2fbe ""
   "sec/app_repro.tex" 1798271049.78883 873 e387a55b15725ce8add51e3e8d6fc642 ""
@@ -188,7 +188,7 @@
   "sec/biblio.tex" 1798437640.29564 25257 1bf2630302da16e7019a510e3f87d4ec ""
   "sec/conj.tex" 1798271049.78883 12749 ab68153dd86b4c5ae440e038463ed6c9 ""
   "sec/cycles.tex" 1798437640.29964 319522 d2c95e2bba1516fe631a1fc655865dcb ""
-  "sec/digits.tex" 1798446573.95576 1404258 7e85da21e0982e8154af765e3d84d3b0 ""
+  "sec/digits.tex" 1798520357.1861 1405165 91c13b211657564bb5105cd87af2d3db ""
   "sec/families.tex" 1798271049.79121 419685 6383011a1a74aa839f8a5e33606fb593 ""
   "sec/form.tex" 1798437640.30364 29852 4b5bf7dac20d3f037e22cc5d3bd555d1 ""
   "sec/inert.tex" 1798271049.79121 76817 d995508263a00d05ab131e3169672d2f ""
