@@ -6860,6 +6860,40 @@ and (N) is equivalent, given it, to
 both at every prime $13\le p<700$ ($120$ primes). The unweighted sums have weight-one laws, $D_{1,0}\equiv-3q_p(3)$, $D_{1,1}\equiv-4q_p(2)+3q_p(3)$ and $D_{1/(j+1),0}\equiv-8q_p(2)$ ($13\le p<330$), so (N) is the harmonic ($\varepsilon$-derivative) layer of an unweighted family whose laws are of Fermat-quotient type. Among the $30$ sums $D_{w,s}$ with $s\in\{-1,0,1\}$ and $w\in\{1,H_j,H^{(2)}_j,H_j^2,\frac1j,\frac{H_j}j,O_j,H_{2j},\frac1{2j+1},\frac1{j+1}\}$, these five are the only ones with laws (\repofile{scripts/leg\_hatY\_576/leg576\_N\_shift.py}, output \repofile{data/anomalous/outside/leg576/N\_shift.txt}).
 \end{remark}
 
+\begin{lemma}[the inner sum of $\mathcal A_p''$ in closed form]\label{lem:leg576inner}
+For integers $0\le j\le N$ put $J_j(N)=\sum_{M=j+1}^N4^M(M-1)!^2/(2M-1-j)!$, $W_N=4^NN!^2/(2N)!$, $u_j=(-2)^j/\bigl((2j+1)\binom{2j}j\bigr)$, $e_i=12(-2)^i(2i+1)\binom{2i}i/(i+1)$ and $\delta_i(N)=-8N(-2)^i(\frac32)_i(2N-1)!/\bigl((2N-1-i)!\,(i+1)!^2\bigr)$. Then
+\[
+J_j(N)=j!\,u_j\Bigl[W_N\Bigl(4+\sum_{i<j}\delta_i(N)\Bigr)-4+\sum_{i<j}e_i\Bigr].
+\]
+\end{lemma}
+
+\begin{proof}
+Induction on $N$. Both sides vanish at $N=j$ (the right side by induction on $j$: its step from $j$ to $j+1$ is the identity $t(j+1,j)/(j!u_j)+W_{j+1}\delta_j(j+1)+e_j=0$ of hypergeometric terms, $t(M,j)=4^M(M-1)!^2/(2M-1-j)!$, which is a rational-function identity), and the step from $N$ to $N+1$ follows termwise from $W_{N+1}\delta_i(N+1)-W_N\delta_i(N)=T(i+1)-T(i)$ with $T(i)=t(N+1,i)/(i!u_i)$, again a rational-function identity, together with $T(0)=4(W_{N+1}-W_N)$. (Both certificates and the identity for $N<36$ are checked in \repofile{scripts/leg\_hatY\_576/leg576\_N\_inner.py}.)
+\end{proof}
+
+\begin{proposition}[the unweighted sum, and the reduction of $\mathcal A_p''$]\label{prop:leg576inner}
+Let $p\ge7$, $h=\frac{p-1}2$, $w_0,\dots,w_{h-1}$ $p$-integral, and $D_w=\sum_{M\le h}c_M\sum_{j<M}2^j\binom{2M-1}j\binom hjw_j$ with $c_M=\frac{2(-1)^M}{M\binom hM}$. Then
+\[
+D_w\equiv\sum_{j<h}\frac{w_j}{2j+1}\Bigl[(-1)^h\Bigl(4+\sum_{i<j}d_i\Bigr)-4+\sum_{i<j}e_i\Bigr]\pmod p,\qquad d_i=\frac{4(2i+1)\binom{2i}i}{2^i(i+1)} .
+\]
+In particular:
+\begin{enumerate}
+\item $D_1\equiv2\sum_{k\le h}\frac{2^k}k-\frac32\sum_{k\le h}\frac{(8/9)^k}k\equiv-3q_p(3)\pmod p$;
+\item with $O_m=\sum_{r<m}\frac1{2r+1}$, $G_m=\sum_{l\le m}\frac{O_l}l$ and $X(x)=\sum_{m<h}\binom hmx^mG_m$,
+\[
+\mathcal A_p''\equiv4\bigl(1-(-1)^h\bigr)G_h+6q_p(2)q_p(3)+\Bigl(\frac2p\Bigr)\bigl(3X(\tfrac18)-4X(-\tfrac12)\bigr)\pmod p .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Modulo $p$, $c_M\equiv\frac{2\cdot4^M}{M\binom{2M}M}$ and $2^j\binom hj\equiv(-\frac12)^j\binom{2j}j$, so $c_M\binom{2M-1}j\equiv t(M,j)/j!$ and $D_w\equiv\sum_{j<h}(-\frac12)^j\binom{2j}jw_jJ_j(h)/j!$. At $N=h$, $W_h\equiv(-1)^h$ and $\delta_i(h)\equiv d_i$ (as $2h\equiv-1$), all factors being $p$-integral for $i<j<h$, and $(-\frac12)^j\binom{2j}ju_j=\frac1{2j+1}$; Lemma~\ref{lem:leg576inner} gives the first formula. For (1) and (2), exchange the sums over $i$ and $j$; the tail $\sum_{j=i+1}^{h-1}\frac1{2j+1}$ is $\equiv-\frac12H_{h-1-i}$ by $j\mapsto h-1-j$, and $\sum_{j=i+1}^{h-1}\frac{H_j}{2j+1}\equiv q_p(2)H_{h-1-i}-\sum_{m<h-i}\frac{O_m}m$ by the same reflection and $H_{h-1-m}\equiv-2q_p(2)+2O_{m+1}$. With $i=h-k$, $\frac{2i+1}{i+1}\binom hi\equiv\frac{4k}{2k-1}\binom hk\equiv-2\binom h{k-1}$, so the sums become binomial transforms $\sum_m\binom hmx^mH_m$ (for (1)) and $\sum_m\binom hmx^mG_m$ (for (2)) at $x=-\frac12$ and $x=\frac18$, with $(-2)^h,8^h\equiv(\frac{\mp2}p)$. For (1), $\sum_{m\le n}\binom nmx^mH_m=(1+x)^n\bigl(H_n-\sum_{i\le n}\frac1{i(1+x)^i}\bigr)$, $H_h\equiv-2q_p(2)$ and $9^h\equiv1$ give $D_1\equiv2S(2)-\frac32S(\frac89)$, $S(y)=\sum_{k\le h}y^k/k$; the $(-1)^h$ terms cancel. Finally $S(y)=\pounds_1(\sqrt y)+\pounds_1(-\sqrt y)\equiv\bigl(2-(1-\sqrt y)^p-(1+\sqrt y)^p\bigr)/p$ in $\Z_{(p)}[\sqrt2]$, and $1\pm\sqrt2$, $3\pm2\sqrt2=(1\pm\sqrt2)^2$: with $L_p=(1+\sqrt2)^p+(1-\sqrt2)^p=2+p\lambda$ one gets $S(2)\equiv-\lambda$ and $S(\frac89)\equiv2q_p(3)-\frac43\lambda$, so $D_1\equiv-3q_p(3)$. Every step is checked numerically at all primes $13\le p<700$ (\repofile{scripts/leg\_hatY\_576/leg576\_N\_inner.py}, output \repofile{data/anomalous/outside/leg576/N\_inner.txt}).
+\end{proof}
+
+\begin{remark}
+By Proposition~\ref{prop:leg576inner}(2), (N) comes down to three congruences for explicit single sums, each checked at every prime $13\le p<700$ ($120$ primes): $G_h\equiv0$, $(\frac2p)X(-\frac12)\equiv-\frac14K_p$ (so the $L$-value of $\mathcal A_p''$ sits entirely in $X(-\frac12)$ and cancels against $K_p$), and $(\frac2p)X(\frac18)\equiv-\Li_{2,p}(\frac13)-\Li_{2,p}(-\frac13)$; together with $6q_p(2)q_p(3)-3\Li_{2,p}(\frac13)-3\Li_{2,p}(-\frac13)\equiv2q_p(2)^2+2q_p(3)^2-2\Li_{2,p}(-2)+2\Li_{2,p}(\frac13)-\Li_{2,p}(\frac19)$ (also checked), they give (N). The first is a statement about a finite multiple harmonic sum with odd denominators, the second and third about binomial transforms of it at $x=-\frac12$ and $x=\frac18$, the setting of the theorems of Mattarei and Tauraso.
+\end{remark}
+
 
 
 So for the twelve Legendre-type series of Proposition~\ref{prop:legpull}(1) Conjecture~\ref{conj:A} is a statement about the good side alone: by Corollary~\ref{cor:rholeg} it is equivalent to the mod $p$ evaluation of $4c\,\varepsilon_pz\bigl(\frac{1-\lambda z}p\bigr)\sum_{k\le(p-1)/2}(\alpha+\beta k)g_kw_0^k\sum_{j\le k}c_j$, a hypergeometric sum weighted by the partial sums of $\sum c_j$, which are inverse-binomial sums of Ap\'ery's $\zeta(2)$ type. For Leg54 at $\frac1{8748}$ ($4c/54=54$) the statement is
