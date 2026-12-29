@@ -52,7 +52,7 @@ RAT = {r['i']: r for r in json.load(open(os.path.join(ROOT, 'data/anomalous/fit_
 QUAD = {r['i']: r for r in json.load(open(os.path.join(ROOT, 'data/anomalous/fit_quadsub_all.json')))}
 # fundamental units u_m (as in the paper): m -> (c0, c1) with u = c0 + c1 sqrt m
 UNIT = {('L8', Fr(1, 160)): (5, Fr(1, 2), Fr(-1, 2)), ('L8', Fr(1, 800)): (6, 5, 2),
-        ('L8', Fr(1, 156832)): (29, Fr(5, 2), Fr(1, 2)), ('L8', Fr(-1, 1568)): None, ('L8', Fr(-1, 32)): None,
+        ('L8', Fr(1, 156832)): (29, Fr(5, 2), Fr(1, 2)), ('L8', Fr(-1, 1568)): (2, 1, 1), ('L8', Fr(-1, 32)): None,
         ('(17,6,72)', Fr(1, 144)): (3, 2, 1), ('(17,6,72)', Fr(1, 2736)): (57, -151, 20),
         ('(17,6,72)', Fr(1, 24336)): (3, 2, 1), ('(17,6,72)', Fr(-1, 288)): (2, 1, 1),
         ('(17,6,72)', Fr(-1, 39168)): (17, -4, 1)}

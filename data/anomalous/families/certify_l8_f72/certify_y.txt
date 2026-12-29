@@ -7,7 +7,7 @@ PREC 2400 bits, KT 200
        1/160 quadratic (m=5): |y| < 10^-393.6   [min F0 on segment > 1.000, |q| < 0.0070, tail < 10^-912]
       -1/768 rational : |X_inf - log W_z| < 10^-394.1   [min F0 on segment > 0.989, |q| < 0.0013, tail < 10^-1799]
        1/800 quadratic (m=6): |y| < 10^-395.1   [min F0 on segment > 1.000, |q| < 0.0013, tail < 10^-1822]
-     -1/1568 quadratic (m=2): X_inf = 0.42187567462072924618 (no unit bound printed)   [min F0 on segment > 0.995, |q| < 0.0006, tail < 10^-2202]
+     -1/1568 quadratic (m=2): |y| < 10^-393.9   [min F0 on segment > 0.995, |q| < 0.0006, tail < 10^-2202]
       1/1600 rational : |X_inf - log W_z| < 10^-393.6   [min F0 on segment > 1.000, |q| < 0.0006, tail < 10^-2213]
    -1/156800 rational : |X_inf - log W_z| < 10^-394.1   [min F0 on segment > 1.000, |q| < 0.0000, tail < 10^-4804]
     1/156832 quadratic (m=29): |y| < 10^-394.6   [min F0 on segment > 1.000, |q| < 0.0000, tail < 10^-4804]
