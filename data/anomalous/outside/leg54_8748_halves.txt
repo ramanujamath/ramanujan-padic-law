@@ -1,0 +1,5 @@
+T_lo: 118/118 primes 19 <= p < 700
+T_hi: 118/118 primes 19 <= p < 700
+S_lo: 118/118 primes 19 <= p < 700
+S_hi: 118/118 primes 19 <= p < 700
+Row 3 halves: 72/72 primes 17 <= p < 400
