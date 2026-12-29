@@ -1,0 +1,35 @@
+laws of single D_(w,s), 61 primes 13<=p<330 (row: coefficients of a relation that sums to 0 mod p):
+  1|s-1 none
+  H|s-1 none
+  H2|s-1 none
+  HH|s-1 none
+  1/j|s-1 none
+  H/j|s-1 none
+  O|s-1 none
+  H_2j|s-1 none
+  1/(2j+1)|s-1 none
+  1/(j+1)|s-1 none
+  1|s0 {'T': -1, 'q3': -3}
+  H|s0 {'T': 1, 'q2^2': -2, 'q3^2': -2, 'Li(-2)': 2, 'Li(1/3)': -2, 'Li(1/9)': 1, 'chi4L4': -8}
+  H2|s0 none
+  HH|s0 none
+  1/j|s0 none
+  H/j|s0 none
+  O|s0 none
+  H_2j|s0 none
+  1/(2j+1)|s0 none
+  1/(j+1)|s0 {'T': -1, 'q2': -8}
+  1|s1 {'T': 1, 'q2': 4, 'q3': -3}
+  H|s1 {'T': 1, 'q2^2': -4, 'q3^2': 2, 'Li(-2)': 2, 'Li(1/3)': 2, 'Li(1/9)': -1}
+  H2|s1 none
+  HH|s1 none
+  1/j|s1 none
+  H/j|s1 none
+  O|s1 none
+  H_2j|s1 none
+  1/(2j+1)|s1 none
+  1/(j+1)|s1 none
+  K {'T': -1, 'chi4L4': 8}
+  A''-K {'T': -1, 'q2^2': 2, 'q3^2': 2, 'Li(-2)': -2, 'Li(1/3)': 2, 'Li(1/9)': -1}
+  A''+A''_1-K {'T': 1, 'q2^2': -6, 'Li(-2)': 4}
+direct check 331<=p<700 (59 primes): A''_1 law 59/59, A''+A''_1-K law 59/59
