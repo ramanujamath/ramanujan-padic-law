@@ -704,3 +704,4 @@ NOT touching other running threads' regions.
 - NOTE (2026-12-28): WZ scan in Guillera's ansatz (scripts/wz_scan/wzg2.c) for the Leg54 good side at -1/80: 2.8M kernels, no nontrivial pair; recovers Guillera's s=1/3 pairs at 1/2, -1/16, -9/16.
 - NOTE (2026-12-29): WZ seeds (Au) cannot reach the Leg54 good side at -1/80: seed ratios lie in <m^m>*2^Z*3^Z, all with v_5 in 5Z, v_5(1/80)=-1. Recorded in rem:rhoall(3).
 - NOTE (2026-12-29): (17,6,72) via Doran-Kerr row 4-1 (Gamma_0(6)^{+3}, Verrill/Domb, T=U+<6>): G^eps(tau,u)=2G^{(3)}(tau,u) at W6-fixed poles gives algebraicity of the four genus-twisted single-point values (no denominator); (Mot_pole) reduced to comparison (G) between S x_{W3} S and DK's rational total space. rem:f72dk.
+- NOTE (2026-12-29): Verrill/Domb fibres = SI partners of E_c x E_{1/(9c)} (W3: c->1/(9c), twist -3): x F(x) = omega(c) omega(1/9c)/(3 sqrt3), x=c/((9c+1)(c+1)), to O(c^79). scripts/f17672_dk/.
