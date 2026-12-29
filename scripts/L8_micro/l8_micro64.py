@@ -52,3 +52,17 @@ def g_ramanujan(p):
     return -2*Fr(3, 4)**h*sum(Fr(1, 3**m)*m*comb(h, m)*R_c(Fr(m-h, 2))/Fr(2*m-p)**3 for m in range(1, h+1))
 def check_ramanujan(primes=(11, 13, 17, 19, 23, 29, 31, 37)):
     return all(g_ramanujan(p) == g_eps(p) for p in primes)
+
+# ---- one-index form (2026-12-29): with W_0=W_1=1, W_{t+2}/W_t = 9(2t+1)^3/(4(t+1)(t+2)(2t+3)),
+#      rho_t = R(-t/2) = -(1/W_t) sum_{s<=t, s==t mod 2} (4s+1) W_s,
+#      g(eps) = (p-1) 4^{-h} sum_{t<h} C(h-1,t) 3^t rho_t/(2t+1)^3   (exact).
+def rho_t(t):
+    W = {0: Fr(1), 1: Fr(1)}
+    for s in range(2, t+1): W[s] = W[s-2]*Fr(9*(2*s-3)**3, 4*(s-1)*s*(2*s-1))
+    return -sum((4*s+1)*W[s] for s in range(t % 2, t+1, 2))/W[t]
+def g_oneindex(p):
+    from math import comb
+    h = (p-1)//2
+    return (p-1)*Fr(1, 4**h)*sum(comb(h-1, t)*3**t*rho_t(t)/Fr((2*t+1)**3) for t in range(h))
+def check_oneindex(primes=(11, 13, 17, 19, 23, 29, 31, 37, 41, 43)):
+    return all(g_oneindex(p) == g_eps(p) and rho_t(t) == R_c(Fr(-t, 2)) for p in primes for t in range(12))
