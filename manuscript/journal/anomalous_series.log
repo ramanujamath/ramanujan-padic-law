@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  29 DEC 2026 11:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.24)  29 DEC 2026 11:14
 entering extended mode
 **anomalous_series.tex
 (./anomalous_series.tex
@@ -2965,10 +2965,10 @@ pe1/public/amsfonts/euler/eufm10.pfb></usr/share/texlive/texmf-dist/fonts/type1
 lic/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
 ic/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
 c/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (600 pages, 5395658 bytes).
+Output written on anomalous_series.pdf (600 pages, 5395791 bytes).
 PDF statistics:
- 15727 PDF objects out of 18468 (max. 8388607)
- 14198 compressed objects within 142 object streams
+ 15728 PDF objects out of 18468 (max. 8388607)
+ 14199 compressed objects within 142 object streams
  1971 named destinations out of 2073 (max. 500000)
  433 words of extra memory for PDF output out of 10000 (max. 10000000)
 
