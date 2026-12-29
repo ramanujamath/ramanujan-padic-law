@@ -1,0 +1,4 @@
+Leg32 e(0)==chi p: 43/43, e'(0)==2chi: 43/43, e1(0)==0: 43/43, e1'(0)==0: 43/43, W_{p-1}/p^2==1/(12c): 43/43 (7<=p<200)
+Leg32 Wronskian identity exact, p=5,7,11: [True, True, True]
+Leg54 e(0)==chi p: 43/43, e'(0)==2chi: 43/43, e1(0)==0: 43/43, e1'(0)==0: 43/43, W_{p-1}/p^2==1/(12c): 43/43 (7<=p<200)
+Leg54 Wronskian identity exact, p=5,7,11: [True, True, True]

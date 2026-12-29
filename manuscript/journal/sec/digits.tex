@@ -6061,6 +6061,39 @@ and $-\frac7{10}+\frac{17}4=\frac{71}{20}$.
 Checked in \repofile{scripts/leg54_T1/leg54_T1_check.py} (\repofile{data/anomalous/outside/leg54_T1_check.txt}).
 \end{observation}
 
+\subsubsection*{The law for $Y$ for the Legendre-type series reduced to one value at $\tau_z$}
+The Wronskian argument for $Y$ (Lemma~\ref{lem:L8epw}, Proposition~\ref{prop:L8Ywron}, Theorem~\ref{thm:L8Yred}) carries over to Leg32 and Leg54. Its only family-specific input, the derivative $e'(0)$ of the deformed truncation error, has a proof that uses nothing but the shape of the recurrence.
+
+\begin{lemma}[the deformed truncation error for Leg32 and Leg54]\label{lem:legepw}
+Let the family be Leg32 or Leg54, $\chi=\chi_{-4}(p)$, resp.\ $\chi_{-3}(p)$, $p\ge7$, and let $\sigma_k(w)$ be the deformed companion normalized by $\sigma_0=0$, $\sigma_1=(1-4w^2)/(1+w)^3$ (that is, $(1-2w)\hat s_k(w)$ with $\hat s_k$ as in Lemma~\ref{lem:legpfaffw}). With $e(w)=P(p+w)\sigma_{p-1}(w)-Q(p+w)\sigma_{p-2}(w)$ and $e_1(w)=Q(p+1+w)\sigma_{p-1}(w)$,
+\[
+e(0)\equiv\chi p\pmod{p^2},\qquad e'(0)\equiv2\chi\pmod p,\qquad e_1(0)\equiv0\pmod{p^2},\qquad e_1'(0)\equiv0\pmod p .
+\]
+\end{lemma}
+
+\begin{proof}
+$e(0)=-e_p$, $e_1(0)=e_{p+1}$, and Lemma~\ref{lem:leg54ep} (whose proof applies to Leg32 as well) gives the values at $w=0$; $e_1'(0)=Q'(p+1)s_{p-1}+Q(p+1)\sigma'_{p-1}(0)\equiv0$ since $p\mid s_{p-1}$ and $p\mid Q(p+1)$. For $e'(0)$ follow the proof of Lemma~\ref{lem:L8epw}: with $r_k(w)$ the deformed first solution and $W_k=\sigma_kr_{k-1}-\sigma_{k-1}r_k$, the identity $e\,r_{p-1}-\tilde R\,\sigma_{p-1}=Q(p+w)W_{p-1}$, $\tilde R=(p+w)^3r_p$, is exact, and the three facts used there hold for a reason that is now uniform. (i) $P(n+w)=2(2n-1+2w)(\dots)$ and $Q(n+w)=4c(n-1+w)(2n-1+2w)(2n-3+2w)$, so at $n=h+1$ both carry $p+2w$, and at $n=h+2$ so does $Q$; by induction every $r_k(w)$ with $h+1\le k\le p-1$ is $(p+2w)$ times an element of $\Z_{(p)}[[w]]$ (the denominators $(k+w)^3$ are units). So $r_{p-1}(0)=pa$ and $r'_{p-1}(0)\equiv2a$, with $a=v_{p-1}/p\equiv-\chi$ (Lemma~\ref{lem:legup1}). (ii) Likewise $\tilde R=P(p+w)r_{p-1}-Q(p+w)r_{p-2}=(p+2w)G(w)$ with $G\in\Z_{(p)}[[w]]$ and $G(0)=p^2v_p\equiv0\pmod p$, $v_p\in\Z$; so $\tilde R(0)\equiv0\pmod{p^3}$ and $\tilde R'(0)\equiv2G(0)\equiv0\pmod p$. (iii) $W_{p-1}=\sigma_1\prod_{k=2}^{p-1}Q(k+w)/(k+w)^3$ contains $p+2w$ from $k=h+1$ and $k=h+2$, so $W_{p-1}=(p+2w)^2\hat W$, and modulo $p$
+\[
+\hat W(0)=\frac{(4c)^{p-2}(p-2)!}{(p-1)!^3}\cdot\frac{\prod_{k=2}^{p-1}(2k-1)}p\cdot\frac{\prod_{k=2}^{p-1}(2k-3)}p\equiv\frac1{4c}\cdot\frac{1\cdot1\cdot(-\frac13)}{-1}=\frac1{12c},
+\]
+since the odd numbers $3,\dots,p-2$ and the residues $2,\dots,p-3$ of $p+2,\dots,2p-3$ make up $\{2,\dots,p-2\}$, and the odd numbers $1,\dots,p-2$ with the residues $2,\dots,p-5$ make up $\{1,\dots,p-2\}\setminus\{p-3\}$. Differentiating the exact identity at $w=0$ modulo $p^2$: the left side is $pa\,e'(0)+\chi p\cdot2a=pa\,e'(0)-2p$, and the right side is $Q(0)\cdot4p\hat W(0)=-12c\cdot\frac{4p}{12c}=-4p$. So $a\,e'(0)\equiv-2$ and $e'(0)\equiv2\chi$.
+\end{proof}
+
+\begin{theorem}[the law for $Y$ for Leg32 and Leg54 reduced to one value at $\tau_z$]\label{thm:legYred}
+Let $(A+Bn,z)$ be one of the five Legendre-type series with rational $W_z$ and $p$ a prime as in Theorem~\ref{thm:legT1five}; let $\kappa=2cBz/(1-\lambda z)$, $\phi=\theta_qx/x=F(1-\lambda x)$, $\Phi=2s_p/F$, $\mathcal C\Phi=3\phi\,\theta_q^2\Phi+3(\theta_q\phi)\theta_q\Phi+(\theta_q^2\phi)\Phi$ and $\Omega=\theta_q^{-2}\bigl((\mathcal C\Phi)^\flat\bigr)-\phi\,\Phi$. Then, with $L=L(3-p,\chi)$,
+\[
+Y\equiv\frac{\chi\,c_z}b\,L-\frac{\kappa\,\Omega(\tau_z)}{4cz}\pmod p .
+\]
+\end{theorem}
+
+\begin{proof}
+Proposition~\ref{prop:L8Ywron} is formal: it uses only Bol's identity $\theta_q^3(y/F)=h\,\mathcal Dy$ and the defining relation $x^{-w}\mathcal D(x^wC_{w,<p})=(1-4w^2)x+E_p(w)$, both of which hold for Leg32 and Leg54 with $h=F^2(1-\lambda x)$ (Lemma~\ref{lem:hform}). So $\theta_q^3(2s'_p/F)=2hE'_p-\mathcal C\Phi$, with $E'_p\equiv-2\chi x^p\pmod p$ by Lemma~\ref{lem:legepw}. Then run the proof of Theorem~\ref{thm:L8Yred}: $\theta_q(2s'_p/F)\equiv-4\chi\,Vx\cdot\theta_q^{-2}h^\flat-\theta_q^{-2}(\mathcal C\Phi)^\flat\pmod p$; at $\tau_z$, $\kappa\theta_q(2s'_p/F)(\tau_z)=4cz(Y-BT_0)$ by (E$2_z$) (proof of Theorem~\ref{thm:leg8748T1}), $(Vx)(\tau_z)=z$, $\kappa(\theta_q^{-2}h^\flat)(\tau_z)\equiv-\frac cbc_zL$ (Proposition~\ref{prop:katzeis}, as in that proof), and $\kappa(\phi\Phi)(\tau_z)=4czBT_0$ exactly. So $4czY\equiv\frac{4\chi czc_z}bL-\kappa\Omega(\tau_z)$.
+\end{proof}
+
+\begin{remark}[the target for $\Omega(\tau_z)$]\label{rem:legYtarget}
+With the laws of Observations~\ref{obs:legYhat} and~\ref{obs:leg8748comp}, Theorem~\ref{thm:legYred} says that $-\kappa\Omega(\tau_z)/(4cz)$ is congruent to $Y-\frac{\chi c_z}bL$, whose $L$-value part is $\frac B4\chi L$ for all five series, since the coefficient of $\chi L$ in the law for $\hat Y=Y+2T_1$ is $\frac14(\frac{4c_z}b+B)$ and $T_1\bmod p$ has none ($\frac1{8748}$: $\frac{193}5+\frac75=40=\frac{160}4$), exactly as for L8 (Observation~\ref{obs:L8Yfive}(iii), with $E_{p-3}=2L$). So for these series, as for L8, the law for $Y$ is equivalent to one congruence for the value at the CM point of a single depleted $p$-adic modular function built from the truncated companion alone, and Observations~\ref{obs:leg8748arch} and~\ref{obs:legarchtwins} give its archimedean counterpart. What is still missing, for both families, is a second-order analogue of (G1$_z$) and Proposition~\ref{prop:fident} that evaluates $\Omega(\tau_z)$ (Remark~\ref{rem:L8Yred}(2)). Lemma~\ref{lem:legepw}, the value $\hat W(0)\equiv\frac1{12c}$ and the identity of Proposition~\ref{prop:L8Ywron} for Leg32 and Leg54 (exactly, as power series in $x$, for $p=5,7,11$) are checked in \repofile{scripts/leg\_hatY/leg\_Yred\_checks.py} (\repofile{data/anomalous/outside/leg\_Yred\_checks.txt}).
+\end{remark}
+
 \begin{remark}[what (N1) and (N2) need]\label{rem:leg54NN}
 (1) \emph{Transport form.} By $\binom{n-1/2}{n-k}\binom{2k}k=4^{k-n}\binom nk\binom{2n}n$ and Remark~\ref{rem:legclassical}(1) ($Y_k=-\frac2\lambda\binom{2k}kK_k$), the transport of Proposition~\ref{prop:legtransport}(1) reads
 \[
