@@ -1,0 +1,7 @@
+# scripts/L8_micro/g64_round5.py 400  (2026-12-30, (G64) round 5)
+(1) reindexed form (term ratios, truncation): 74/74;  (2) truncated b-sum == 0 mod p: 74/74;  (5) 0 and -36 are roots: 73/74, largest irreducible factor degree 46   (11<=p<400)
+(4) composite 4m+1=45: B1 mod 45 = 9
+(4) composite 4m+1=49: B1 mod 49 = 29
+(3) sum (16k+5)... = 5.58362915461259759364731248189940452650722535  diff to 972^(1/4): 0.0
+    sum (16k+11)... = 12.4343092111009850691171986704543395354433885  diff to 81 sqrt2/(7 3^(1/4)): 0.0
+(Y) Y_p == -q2/2 mod p: 74/74;  Y_p identity mod p^2 with Yhat, Sigma_A, S_A/p: 74/74   (11<=p<400)
