@@ -50,5 +50,7 @@ not cited.
 - s = 4 rows other than 12: none. Note that a "half" version of the WZ-proved full congruences for Rows 11 and 13
   ((20k+3)(-1/4)^k, (28k+3)(-1/48)^k) would be false as stated: P_2 = -q_2 and (2/3)q_2 - (1/2)q_3 there.
 - Level one (26–36): none.
-- A natural next attempt: run Guillera's WZ pairs for Rows 11 and 13 (Zudilin 2009 style) with the n-sum cut at (p-1)/2,
-  where the boundary terms should produce the Fermat-quotient P_2.
+- Round 2 (2026-12-30): Zudilin's terminating WZ pair for Row 11 (JNT 129 (2009), proof of Thm 3; G needs 2^(4n-5))
+  cut at (p-1)/2 proves Row 11's P_2 = -q_2 (prop:halfsplitWZ): boundary terms G(h+1,k) sum to H_{(p-1)/2}.
+  Guillera's pair for Row 13 (Ramanujan J. 22 (2010), completed with (1/6)_k(5/6)_k/k!^2) does not terminate in k;
+  its pieces are only == 0 mod p, no p^2 digit (rem:halfsplitWZ(2)).
