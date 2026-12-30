@@ -6,3 +6,7 @@
 (F)  reduced law for (1/720) p Sigma_A - (1/1440)(1+p q_p(w0)) Sigma_B mod p^2 [fitted, open]: 127/127
      (the T_hi law of leg54_8748_halves.py on the same primes: 127/127)
 --fit: Sigma_A mod p in a 52-term basis, fitted on 102 primes: best candidate holds at 102/127 primes (no relation)
+--lo: Poly, Harm, Mid == 0 mod p and first digits sum to 18 chi_-15(p): 127/127 primes 19<=p<760
+--lo: first digit of Poly/p in the 16-term weight-one basis, fitted on 45 primes: best candidate 46/127 (no relation)
+--lo: first digit of Harm/p in the 16-term weight-one basis, fitted on 45 primes: best candidate 46/127 (no relation)
+--lo: first digit of Mid/p in the 16-term weight-one basis, fitted on 45 primes: best candidate 46/127 (no relation)

@@ -20,7 +20,12 @@ Checked here, each statement separately, with exact arithmetic:
       This is the open step; it is checked, not proved.                                       [19 <= p < PMAX]
  --fit: lattice test (needs fpylll) whether Sigma_A mod p alone lies in the span of
       {1, chi_{-3}, (5/p), chi_{-15}} x {q_l q_m, Li(-2), Li(1/5), Li(-1/5), L(3-p,chi_d), d = -15,-3,-20,-4}.
-Usage: python3 scripts/leg54_8748_Thi_proof.py [PMAX] [--fit]     (default PMAX = 400)"""
+--lo:  the lower half T_lo = Poly + Harm + Mid, with Poly the terminating sum over k <= floor(p/3) of
+      (18+162k) A'(k) (-1/80)^k, A'(k) = (-1)^k C(h,k) C(N_1,k) C(N_2,k), N_a in [0,p), N_a == -a mod p (a = 1/3, 2/3),
+      Harm = the same range with A(k) - A'(k), Mid = the terms floor(p/3) < k <= h.  Each piece is == 0 mod p and their
+      first digits add up to 18 chi_{-15}(p); lattice test (needs fpylll) whether each first digit alone lies in the span of
+      {1, chi_{-3}, (5/p), chi_{-15}} x {1, q_p(2), q_p(3), q_p(5)}.
+Usage: python3 scripts/leg54_8748_Thi_proof.py [PMAX] [--fit] [--lo]     (default PMAX = 400)"""
 import sys, os
 from fractions import Fraction as F
 from math import comb, factorial
@@ -166,3 +171,46 @@ if __name__ == '__main__':
             best = max(best, good)
         print(f'--fit: Sigma_A mod p in a {len(names)}-term basis, fitted on {nfit} primes: best candidate holds at {best}/{len(FP)} primes '
               f'({"no relation" if best < len(FP) else "relation found"})')
+
+    if '--lo' in sys.argv:
+        try:
+            from fpylll import IntegerMatrix, LLL
+        except ImportError:
+            print('--lo needs fpylll'); sys.exit()
+        def lo_pieces(p):
+            M = p**2; h = (p - 1) // 2; N1 = md(F(-1, 3), p); N2 = md(F(-2, 3), p); Ns = min(N1, N2)
+            out = [F(0), F(0), F(0)]
+            for k in range(h + 1):
+                A = Aex(k); Ap = (-1)**k * comb(h, k) * comb(N1, k) * comb(N2, k); t = (18 + 162*k) * F(-1, 80)**k
+                if k <= Ns: out[0] += t * Ap; out[1] += t * (A - Ap)
+                else: out[2] += t * A
+            return [md(x, M) for x in out]
+        LP = [p for p in primes(19, PMAX)]
+        dig = {}; ok0 = 0
+        for p in LP:
+            r = lo_pieces(p); ok0 += all(x % p == 0 for x in r) and sum(x // p for x in r) % p == 18 * jac(-3, p) * jac(5, p) % p
+            dig[p] = [x // p % p for x in r]
+        print(f'--lo: Poly, Harm, Mid == 0 mod p and first digits sum to 18 chi_-15(p): {ok0}/{len(LP)} primes 19<=p<{PMAX}')
+        def bas1(p):
+            ch = {'1': 1, 'c3': jac(-3, p), 'c5': jac(5, p), 'c15': jac(-3, p) * jac(5, p)}
+            qq = {'1': 1, 'q2': qp(2, p, p), 'q3': qp(3, p, p), 'q5': qp(5, p, p)}
+            return {f'{a}*{b}': ch[a] * qq[b] % p for a in ch for b in qq}
+        def crt2(rs, ms):
+            x, Mm = 0, 1
+            for r_, m in zip(rs, ms): t_ = ((r_ - x) * pow(Mm, -1, m)) % m; x += Mm * t_; Mm *= m
+            return x % Mm, Mm
+        for idx, nm in enumerate(('Poly', 'Harm', 'Mid')):
+            names = list(bas1(LP[0])); fp = LP[:45]; B = {p: bas1(p) for p in LP}
+            T, Mm = crt2([dig[p][idx] for p in fp], fp)
+            vec = [T] + [(-crt2([B[p][n] for p in fp], fp)[0]) % Mm for n in names]
+            k = len(vec)
+            rows = [[int(i == r_) for i in range(k)] + [vec[r_] * 10**8] for r_ in range(k)] + [[0] * k + [Mm * 10**8]]
+            Am = IntegerMatrix.from_matrix(rows); LLL.reduction(Am); best = 0
+            for i in range(Am.nrows):
+                r_ = list(Am[i])
+                if r_[-1] or not r_[0]: continue
+                sol = {n: F(c, r_[0]) for n, c in zip(names, r_[1:k]) if c}
+                best = max(best, sum(1 for p in LP if all(c.denominator % p for c in sol.values())
+                                     and sum(md(c, p) * B[p][n] for n, c in sol.items()) % p == dig[p][idx]))
+            print(f'--lo: first digit of {nm}/p in the 16-term weight-one basis, fitted on 45 primes: best candidate {best}/{len(LP)} '
+                  f'({"no relation" if best < len(LP) else "relation found"})')
