@@ -1,0 +1,5 @@
+halfsplit_wz_rows.py PMAX=400
+Row 12 pair: symbolic relation True; exact n,k<12: True; F(n,0) = (8n+1) a_n 9^-n: True
+Row 12 at all primes 5 <= p < 400 (76): (a) cut identity, F(h,h) = (16/27)^h F_11(h,h)/3, F(h,h) == (-1/p)p(16/27)^h mod p^4: 76/76; (b) v_p G(h+1,k) = 1, v_p(sum) >= 2: 76/76; (c) sum == chi_-3 p - (-1/p)p(16/27)^h mod p^3: 76/76; (e) single-sum form exact: 76/76
+Row 12 (d) observed, admissible 19 <= p < 400: sum == chi_-3 p + (1/4)p^3 L(3-p,chi_-3) - (-1/p)p(16/27)^h mod p^4: 71/71
+Scan summary: data/anomalous/outside/wz_scan/wz5_halfsplit_rows.txt

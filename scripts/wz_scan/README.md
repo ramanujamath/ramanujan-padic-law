@@ -32,3 +32,10 @@ single-kernel mode (WZC=1 WZT=-1,1,1,0,1,3,3,0).
 At z=-1/80 (9n+1, the Leg54 good side at 1/8748): 2,803,188 kernels, 22,215,908 tests (minimal degrees), no pair
 other than the trivial ones whose k-dependence cancels (71 min on 2 cores).
 wz4.c: wz_cutoff.c with shifts in [-2,2]; at z=-1/80 only the trivial pure-shift pair.
+
+wz5.c (2026-12-30, wave 5 task 2): terminating kernels (a factor 1/(n-k)!) with slots (b)_{s n + t k}, s in {1,2,3},
+t in [-1,1] (s=1) or [-2,2] (s=2,3), several representations of the half-split rows' terms (REP 21, 31, 32, 41, 42, 61),
+k-only factors (b)_k^e with |e| <= 2 (at most two bases). Recovers Zudilin's pair for Row 11 (REP 42, z=-1/4, 3+20k) and
+finds a new one for Row 12 (REP 42, z=1/9, 1+8k; lem:halfsplitWZ12). Rows 5-35: no other non-trivial pair
+(data/anomalous/outside/wz_scan/wz5_halfsplit_rows.txt).
+    gcc -O3 -o wz5 wz5.c;  ./wz5 REP zn zd alpha beta [kmaxnz]
