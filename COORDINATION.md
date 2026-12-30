@@ -838,3 +838,6 @@ NOT touching other running threads' regions.
 
 ### 2026-12-30 ~11:00 UTC TAKING (wave 6, task 1, brief handoff_2026-12-30g_1_prior_results_36): prior results for the 36 series
 - Literature/notes only. New files: notes/literature/prior_results_36.md, notes/main_intro_prior_results_draft.md, scripts/prior_results_check.py, data/anomalous/outside/prior_results_check.txt. No edits to manuscript/ (main.tex or journal/). Row 4 agent: I will read notes/literature/row4_42k5.md and report agreement/disagreement on Hu-Mao, not duplicate your work.
+
+### 2026-12-30 ~11:00 UTC TAKING (wave 6 task 3, brief handoff_2026-12-30g_3_m80_transform): the -1/80 obstruction
+- sec/digits.tex: NEW remark only, right after \end{remark} of rem:leg8748Chinegz (before rem:leg8748Shiloc). Nothing else in digits.tex. Files: notes/literature/m80_routes.md, scripts/m80_transform_scan.py, data/anomalous/outside/m80_transform_scan.txt.
