@@ -1,0 +1,1 @@
+Gamma law: 73/73;  Phi_5 via Li(1/25): 73/73  (primes 13<=p<398)

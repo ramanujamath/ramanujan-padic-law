@@ -1,0 +1,3 @@
+Apery telescoping identity (2<=n<14, k<n): True
+two-index kernel, Gosper in k (symbolic h,N,nu,x): None
+two-index kernel, Gosper in k (x=-1/80): None
