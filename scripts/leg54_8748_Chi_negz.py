@@ -11,7 +11,10 @@ For the rows of Table tab:series (main paper) with z < 0 and s = 3, 4 (Rows 5, 9
 (3) the WZ pair at z = -9/16 (Guillera's, recovered by scripts/wz_scan/wzg2.c, single kernel C2, t=(-1,1,1,0,1,3,3,0),
     phi = (1/6)_k(5/6)_k/k!^2, y = 1/4): exact identity G(n,k+1)-G(n,k) = F(n+1,k)-F(n,k) as rational functions, and the
     p-adic valuation of sum_{h<n<p} G(n,K) for 0 <= K <= 3p at 23 <= p < 60 (never >= 3: telescoping in k does not reach
-    the p^2 digit of T_hi).
+    the p^2 digit of T_hi);
+(4) at 23 <= p < 110 (exact rationals): G(n,p) == -(35/36) G(n,0) (mod p^3) for every h < n < p with v_p(G(n,0)) = 2, and
+    v_p(G(n,p)) >= 3 when v_p(G(n,0)) >= 3; hence T_hi (71/36) == sum_{k<p} (F(h+1,k) - F(p,k)) (mod p^3); both boundary sums
+    are == -(37/72) chi_{-3}(p) p (mod p^2).
 """
 import sys, os
 from fractions import Fraction as Fr
@@ -99,9 +102,45 @@ def wz_vals(p):
     h = (p - 1) // 2
     return max(v(sum(G(nn, K) for nn in range(h + 1, p))) for K in range(0, 3 * p + 1))
 
+def wz_lambda(p):
+    """part (4)"""
+    H = Fr(1, 2); T3 = Fr(1, 3); z = Fr(-9, 16); y = Fr(1, 4)
+    def poch(c, m):
+        r = Fr(1)
+        if m >= 0:
+            for j in range(m): r *= c + j
+        else:
+            for j in range(1, -m + 1): r /= c - j
+        return r
+    def B(nn, kk):
+        return (poch(Fr(1, 6), kk)*poch(Fr(5, 6), kk)/poch(Fr(1), kk)**2*poch(H, nn-kk)/poch(H, -kk)*poch(T3, nn+kk)/poch(T3, kk)
+                * poch(2*T3, nn+kk)/poch(2*T3, kk)/poch(Fr(1), nn)*poch(Fr(1), kk)/poch(Fr(1), nn+kk)*poch(Fr(1), 3*kk)/poch(Fr(1), nn+3*kk)
+                * poch(H, nn+3*kk)/poch(H, 3*kk)/poch(H, nn))
+    def G(nn, kk): return z**nn*y**kk*B(nn, kk)*((1+5*nn)*(nn+H)+kk*Fr(6*kk+16*nn+7, 2))/(nn+H)
+    def Fk(nn, kk):
+        V = Fr(324*kk**3+540*kk**2*nn+324*kk**2+252*kk*nn**2+432*kk*nn+75*kk+36*nn**3+108*nn**2+79*nn-1, 9)
+        return z**nn*y**kk*B(nn, kk)*nn*V/((nn-kk-H)*(nn+3*kk+1)*(nn+3*kk+2))
+    def v(x):
+        if x == 0: return 99
+        e = 0; a, b = x.numerator, x.denominator
+        while a % p == 0: a //= p; e += 1
+        while b % p == 0: b //= p; e -= 1
+        return e
+    h = (p - 1) // 2; ok = True
+    for nn in range(h + 1, p):
+        g0 = G(nn, 0); g1 = G(nn, p)
+        if v(g0) == 2: ok &= v(g1 + Fr(35, 36)*g0) >= 3
+        else: ok &= v(g0) >= 3 and v(g1) >= 3
+    T = sum(G(nn, 0) for nn in range(h + 1, p)); Sa = sum(Fk(h + 1, kk) for kk in range(p)); Sb = sum(Fk(p, kk) for kk in range(p))
+    ok &= v(T*Fr(71, 36) - (Sa - Sb)) >= 3
+    ch = kr(-3, p)
+    ok &= v(Sa + Fr(37, 72)*ch*p) >= 2 and v(Sb + Fr(37, 72)*ch*p) >= 2
+    return ok
+
 if __name__ == '__main__':
     print('WZ pair at -9/16 (exact rational identity):', wz_check())
     for p in primerange(23, 60): print(f'  p={p}: max over 0<=K<=3p of v_p(sum_(h<n<p) G(n,K)) = {wz_vals(p)}')
+    for p in primerange(23, 110): print(f'  p={p}: part (4) (G(n,p) == -35/36 G(n,0) on the upper half; boundary identity; boundary sums == -37/72 chi p):', wz_lambda(p), flush=True)
     for r, (s, A, B, z, D) in ROWS.items():
         rows = []; redok = True
         for p in primerange(19, PMAX):
