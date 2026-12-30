@@ -1,0 +1,1 @@
+E law (180E == 216q2+432q3-388q2^2+864q3^2-492q2q3-20Li(-2)+171chiL+Phi5): 73/73 primes 13<=p<398, failures []

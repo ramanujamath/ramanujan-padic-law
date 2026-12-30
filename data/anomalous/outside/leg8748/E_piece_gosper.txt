@@ -1,0 +1,6 @@
+a_k Gosper-summable: None
+f_j Gosper-summable: None
+Apery-form a_k (symbolic x): None
+Apery-form a_k (x=1/80): None
+Apery-form a_k (x=-1/80): None
+Apery-form f_j: None

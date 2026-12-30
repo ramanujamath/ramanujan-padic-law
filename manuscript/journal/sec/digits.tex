@@ -7165,6 +7165,27 @@ each piece has a law of its own:
 found on the $50$ primes $13\le p<260$ and checked at all $73$ primes $13\le p<400$; their sum is the law of (H$_z$), $10(D+E)\equiv12q_2^2+6q_3^2+6q_2q_3-6\Li_{2,p}(-2)-193\chi L$. So the prime $5$, which enters through $1-\lambda z=\frac{80}{81}$, appears in both pieces through the single combination $\Phi_5$ and cancels in the sum, and the weight-one parts are $\mp T_1$. Unlike $D+E$, the pieces are not symmetric under the $5$-adic obstruction of Remark~\ref{rem:leg8748houmu}: $E$ is the second digit of the undeformed good side $\sum_kG_k\sum_{j\le k}e_j$ alone, and its law contains $\Phi_5$. Splitting $D$ further, by the factor that carries the harmonic weight (the linear factor, $(\frac12)_k$, the two $(\cdot+j)_{k-j}$, $(1)_{j-1}$, $(1)_k$, and the terms with an explicit factor $p$), gives six pieces none of which has a law. (\repofile{scripts/leg\_hatY\_8748/leg8748\_split.py}, output \repofile{data/anomalous/outside/leg8748/split.txt}.)
 \end{observation}
 
+\begin{remark}[the piece $E$ alone, and why the inner-sum step of Theorem~\ref{thm:leg576N} does not start]\label{rem:leg8748Eroute}
+Write $g(0)=-\frac{1-p}{54}\bigl(\frac{80}{81}\bigr)^hG_0$ with
+\[
+G_0=\sum_{1\le j\le k\le h}a_kf_j,\qquad a_k=(18+162k)\Bigl(-\frac1{80}\Bigr)^k\frac{(\frac12)_k(\frac13)_k(\frac23)_k}{k!^3},\qquad f_j=\frac{(j-1)!^2}{(\frac13)_j(\frac23)_j}=\frac{27^j}{j^2\binom{3j}j\binom{2j}j}.
+\]
+At the primes of Theorem~\ref{thm:legT1all}, where $T_1$ is known modulo $p^2$, the law for $E$ in Observation~\ref{obs:leg8748split} is equivalent to a law for $G_0$ modulo $p^2$. Numerically, with $q_\ell=(\ell^{p-1}-1)/p$ taken modulo $p^2$ in the first term,
+\[
+\Bigl(\frac5p\Bigr)G_0\equiv\frac{324}5(q_2+2q_3)+p\,\Gamma\pmod{p^2},
+\]
+\[
+20\,\Gamma\equiv-912q_2^2-1296q_3^2+360q_2q_3+120\Li_{2,p}(-2)-4860\chi L-150q_5^2+72q_5(q_2+2q_3)-75\Li_{2,p}(\tfrac1{25})\pmod p
+\]
+at all $73$ primes $13\le p<400$, where the law for $E$ was also rechecked with $T_1$ computed from the companion. The first term is $18$ times the third congruence of Remark~\ref{rem:legclassical}(3), proved only through the Coleman chain (Corollary~\ref{cor:leggoodside}). By the distribution relation, $\Li_{2,p}(\frac1{25})\equiv\frac{12}5\Li_{2,p}(\frac15)+\frac85\Li_{2,p}(-\frac15)$, so
+\[
+\Phi_5=25q_5^2-120q_5(q_2+2q_3)+\tfrac{25}2\Li_{2,p}(\tfrac1{25}),
+\]
+and $-108$ of the coefficient $-120$ comes from $(\frac{80}{81})^h\equiv(\frac5p)\bigl(1+\frac p2(4q_2-4q_3+q_5)\bigr)$ times the first term; the $5$-adic part that belongs to $G_0$ itself is $-\frac{15}4\bigl(\Li_{2,p}(\frac1{25})+2q_5^2\bigr)+\frac{18}5q_5(q_2+2q_3)$. The finite dilogarithms at the points attached to $1-\lambda z=\frac{80}{81}$ and $1-\lambda w_0=\frac{81}{80}$, namely at $\frac{80}{81}$, $\frac1{81}$, $-\frac1{80}$, $\frac{81}{80}$, are congruent, modulo $q$-products and $\Li_{2,p}(-2)$, to multiples of $3\Li_{2,p}(\frac15)-4\Li_{2,p}(-\frac15)$, the other $5$-adic direction, which does not occur in $E$, $D$ or $\Gamma$.
+
+The method of Lemma~\ref{lem:leg576inner} has nothing to act on here. The kernel of $G_0$ factorizes, $a_kf_j\,[j\le k]$, so in either order of summation the inner sum is a partial sum of the single-index term $a_k$ or $f_j$, and neither is Gosper-summable; nor are their Ap\'ery forms modulo $p$ (Remark~\ref{rem:legclassical}(2)), $(18+162k)x^k\binom hk\binom Nk\binom{N+k}k$ and $(-1)^j/\bigl(j^2\binom Nj\binom{N+j}j\bigr)$, with $h$, $N$, $x$ free. At $\frac1{576}$ the two-index kernel $t(M,j)$ of Lemma~\ref{lem:leg576inner} was produced by the WZ pair of Theorem~\ref{thm:leg576}, which has no analogue at $\frac1{8748}$ (Remark~\ref{rem:leg8748houmu}). Ap\'ery's telescoping for the $\zeta(2)$ partial sums, $c_{n,k}-c_{n-1,k}=2(-1)^{n+k-1}k!^2(n-k-1)!/\bigl(n(n+k)!\bigr)$ with $c_{n,k}=2\sum_{m\le n}\frac{(-1)^{m-1}}{m^2}+\sum_{m\le k}\frac{(-1)^{n+m-1}}{m^2\binom nm\binom{n+m}m}$, does turn the Ap\'ery form of $G_0$ into a sum with a two-index kernel, but only modulo $p$, that is, for the first digit, and the inner sum $\sum_{k<\nu}(18+162k)x^k\binom hk\frac{(N+k)!\,(\nu-k-1)!}{(N-k)!\,(\nu+k)!}$ is not Gosper-summable either. The same factorization holds for every $w$-derivative of $g$, hence for $D$. Cutting $G_0$ at $N=\lfloor\frac p3\rfloor$, where $f_j$ acquires a pole and $a_k$ a zero, none of the three pieces ($k\le N$; $j\le N<k$, divided by $p$; $N<j$) has a first-digit law in $1,q_2,q_3,q_5$, also with the characters $\chi_{-3}$, $(\frac5\cdot)$, $\chi_{-15}$ allowed ($13\le p<260$). So the route leaves no single sums for the theorems of Mattarei and Tauraso: an elementary proof of $E$ along these lines would first need an elementary proof of the first digit of $G_0$, which Remark~\ref{rem:legclassical}(4) records as open. (\repofile{scripts/leg\_hatY\_8748/E\_piece/}, outputs \repofile{data/anomalous/outside/leg8748/}\texttt{E\_piece\_*.txt}.)
+\end{remark}
+
 \begin{observation}[the archimedean twin of (H$_z$) at $\frac1{8748}$]\label{obs:leg8748arch}
 Let $r_n(w)$ and $\rho_n(w)$ be the first solution ($r_0=1$, $r_{-1}=0$) and the companion ($\rho_0=0$, $\rho_1=1$) of the Leg54 recurrence with $n$ replaced by $n+w$, $\hat s_n(w)=\frac{1+2w}{(1+w)^3}\rho_n(w)$ as in Lemma~\ref{lem:legpfaffw}, $\kappa(w)=\lim_n\hat s_n(w)/r_n(w)$, and, as in Observation~\ref{obs:L8Yarch},
 \[
