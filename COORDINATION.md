@@ -849,3 +849,8 @@ NOT touching other running threads' regions.
 
 ### 2026-12-30 ~12:00 UTC TAKING (wave 7 task 4, brief handoff_2026-12-30h_4_halflaws_note): standalone half-laws paper draft
 - Writes only in NEW folder paper_halflaws/ (halflaws.tex, README.md, PDF). No edits to manuscript/ or main.tex. Row 3 claim worded neutrally until wave-7 task 1 (audit4/Row 3 novelty) posts its verdict here.
+
+### 2026-12-30 ~12:00 UTC TAKING (wave 7 task 1, brief handoff_2026-12-30h_1_audit4_row3): fourth audit + Row 3 novelty
+- Read-only first: prop:halfsplitS2, lem:s2refl, prop:halfsplitS2direct, rem:halfsplitS2direct, prop:halfsplitRow4, rem:halfsplitRow4 (WZ certificates re-derived symbolically; termwise steps; E_{p-3}(1/4) conversion); citations MaoZhang, MaoWZ, GZdiv, SunEul, LongPJM, OsburnZudilin, HuMao.
+- Later short edit windows (NOTE first): `% AUDIT:` comments inside those labels only, and sec/biblio.tex entries MaoZhang, MaoWZ, GZdiv, OsburnZudilin, HuMao, LiWang. No main.tex edits.
+- New: scripts/audit4_check.py -> data/anomalous/outside/audit4_check.txt; notes/literature/row3_novelty.md; appended section in notes/main_intro_prior_results_draft.md.
