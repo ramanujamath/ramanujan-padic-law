@@ -1,0 +1,7 @@
+exact V-form, p = 7, 11, 13, 17: True
+binomial-harmonic identities (n < 30): True
+(1) V-form of S_lo mod p^4: 75/75   (primes 7 <= p < 400)
+(2) K law: 75/75
+(3) Sigma law mod p^2: 75/75;  Gamprime == 2 q2: 75/75
+(4) (delta) law for D_V mod p^2: 75/75
+(5) LO mod p^3 (p^2 digit): 75/75
