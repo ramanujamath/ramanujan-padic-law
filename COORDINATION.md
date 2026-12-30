@@ -854,3 +854,5 @@ NOT touching other running threads' regions.
 - Read-only first: prop:halfsplitS2, lem:s2refl, prop:halfsplitS2direct, rem:halfsplitS2direct, prop:halfsplitRow4, rem:halfsplitRow4 (WZ certificates re-derived symbolically; termwise steps; E_{p-3}(1/4) conversion); citations MaoZhang, MaoWZ, GZdiv, SunEul, LongPJM, OsburnZudilin, HuMao.
 - Later short edit windows (NOTE first): `% AUDIT:` comments inside those labels only, and sec/biblio.tex entries MaoZhang, MaoWZ, GZdiv, OsburnZudilin, HuMao, LiWang. No main.tex edits.
 - New: scripts/audit4_check.py -> data/anomalous/outside/audit4_check.txt; notes/literature/row3_novelty.md; appended section in notes/main_intro_prior_results_draft.md.
+
+### 2026-12-30 ~12:05 UTC TAKING (wave 7 task 3, brief handoff_2026-12-30h_3_G64_Yp_partner): the Y_p law, partner-point / exact-identity attack. Agent D (brief e_1) has no TAKING after its round-9 DONE (10:44 UTC); the coordinator confirms it is idle. Edits only in the (G64) block of sec/digits.tex, right after rem:L8Ypderiv; open.tex / intro.tex / abstract only if (Y) is proved (and then after a NOTE for an audit). Scripts scripts/L8_micro/g64_Ypartner*.py.
