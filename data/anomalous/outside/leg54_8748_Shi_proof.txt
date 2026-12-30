@@ -1,9 +1,9 @@
 beta identity: 105 exact cases checked
-form1: 71/71 primes 19 <= p < 400
-ingr: 71/71 primes 19 <= p < 400
-form2: 71/71 primes 19 <= p < 400
-tform: 71/71 primes 19 <= p < 400
-lemma_s1: 71/71 primes 19 <= p < 400
-s1: 71/71 primes 19 <= p < 400
-D2: 71/71 primes 19 <= p < 400
-law: 71/71 primes 19 <= p < 400
+form1: 161/161 primes 19 <= p < 1000
+ingr: 161/161 primes 19 <= p < 1000
+form2: 161/161 primes 19 <= p < 1000
+tform: 161/161 primes 19 <= p < 1000
+lemma_s1: 161/161 primes 19 <= p < 1000
+s1: 161/161 primes 19 <= p < 1000
+D2: 161/161 primes 19 <= p < 1000
+law: 161/161 primes 19 <= p < 1000
