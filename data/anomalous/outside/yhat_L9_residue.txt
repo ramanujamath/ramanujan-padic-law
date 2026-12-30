@@ -1,0 +1,36 @@
+# round 3 (2026-12-30): reciprocal-binomial (residue / reflection) split of D(s~), L9 at -1/54, -1/243
+## pieces.py
+reflection of weights mod p^2: True
+## reflect_upper.py
+reflected upper range exact mod p^3: True
+## fitpieces3.py (156 primes 41<=p<1000; 'no relation' = no integer relation with heights < 10^4)
+-1/54 basis size 29 primes 156
+-1/54 ctrl mid+up {'c3q2': Fraction(-1, 2)}
+-1/54 lo/p no relation of small height
+-1/54 mid no relation of small height
+-1/54 lo/p+mid no relation of small height
+-1/243 basis size 33 primes 156
+-1/243 ctrl mid+up {'c3q3': Fraction(-9, 2)}
+-1/243 lo/p no relation of small height
+-1/243 mid no relation of small height
+-1/243 lo/p+mid no relation of small height
+## fitpieces4.py (basis also twisted by (x/p))
+-1/54 basis size 41
+-1/54 mid*(x/p) no relation of small height
+-1/54 lo/p*(x/p) no relation of small height
+-1/54 s~_n no relation of small height
+-1/54 s~_n*(x/p) no relation of small height
+-1/243 basis size 49
+-1/243 mid*(x/p) no relation of small height
+-1/243 lo/p*(x/p) no relation of small height
+-1/243 s~_n no relation of small height
+-1/243 s~_n*(x/p) no relation of small height
+## fitpieces2.py (basis twisted by chi_{-3}, chi_{-4}, chi_{12}; with E_{p-3}; 23<=p<700)
+-1/54 lo/p no relation of small height
+-1/54 mid no relation of small height
+-1/54 up no relation of small height
+-1/54 lo/p+mid no relation of small height
+-1/243 lo/p no relation of small height
+-1/243 mid no relation of small height
+-1/243 up no relation of small height
+-1/243 lo/p+mid no relation of small height
