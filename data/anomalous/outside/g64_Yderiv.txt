@@ -1,0 +1,2 @@
+# scripts/L8_micro/g64_Yderiv.py 400  (2026-12-30, (G64) Y_p round 9)
+(1) Y_p == prefactor (D(0)+pD'(0)) mod p^2: 74/74;  (2) D(0) == (3/p)q2/2 mod p: 74/74;  (3) rewritten Y_p law: 74/74   (11<=p<400)
