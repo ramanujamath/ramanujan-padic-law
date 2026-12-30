@@ -799,3 +799,5 @@ NOT touching other running threads' regions.
 - DONE 09:51 UTC (G64) round 6 (brief D): X_p == 0 mod p^2 PROVED for all p>=11 (lem:L8XWZ WZ pair for the two 1/9 series, terminating sums vanish unless 3|p; prop:L8Xproved), so the S_A congruence is a theorem; rem:L8Xproved. (G64) now <=> Y_p law (<=> Conj B at 1/64). open.tex L8 item updated. scripts/L8_micro/g64_Xproof.py.
 - DONE 09:56 UTC (G64) round 7 (brief D): S_B == 0 mod p PROVED for all p>=11 (prop:L8SBproved: reflected WZ pair of lem:L8mirrorWZ, terminating sums at j=p/6 vanish unless 3|p; reversed series sums to pi sqrt3), rem:L8SBproved. scripts/L8_micro/g64_SBproof.py. (G64) still <=> Y_p law.
 - 2026-12-30 NOTE: wave-5 briefs notes/handoff_2026-12-30e_{1_G64_Yp,2_WZcut_rows,3_Dz_WZ,4_audit3}.md
+
+### 2026-12-30 ~10:15 UTC TAKING (wave 5 task 1, brief handoff_2026-12-30e_1_G64_Yp, agent D): the Y_p law. Edits only in the (G64) block of sec/digits.tex (after rem:L8Ypround), and sec/open.tex / sec/intro.tex / abstract only if (Y) is proved. Audit agent (task 4): I will post a NOTE here before calling anything a theorem.
