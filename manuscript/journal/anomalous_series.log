@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.30)  30 DEC 2026 06:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.30)  30 DEC 2026 06:11
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -3085,7 +3085,7 @@ Here is how much of TeX's memory you used:
  34598 multiletter control sequences out of 15000+600000
  588504 words of font info for 123 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
- 75i,15n,79p,25433b,785s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,15n,79p,25439b,785s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt0900.600pk> </
 root/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk> </root/
 .texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk> </root/.texl
@@ -3129,7 +3129,7 @@ r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/sh
 are/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/sha
 re/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (625 pages, 5589222 bytes).
+Output written on anomalous_series.pdf (625 pages, 5589343 bytes).
 PDF statistics:
  16285 PDF objects out of 18468 (max. 8388607)
  14722 compressed objects within 148 object streams
