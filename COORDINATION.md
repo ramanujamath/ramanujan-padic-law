@@ -856,3 +856,7 @@ NOT touching other running threads' regions.
 - New: scripts/audit4_check.py -> data/anomalous/outside/audit4_check.txt; notes/literature/row3_novelty.md; appended section in notes/main_intro_prior_results_draft.md.
 
 ### 2026-12-30 ~12:05 UTC TAKING (wave 7 task 3, brief handoff_2026-12-30h_3_G64_Yp_partner): the Y_p law, partner-point / exact-identity attack. Agent D (brief e_1) has no TAKING after its round-9 DONE (10:44 UTC); the coordinator confirms it is idle. Edits only in the (G64) block of sec/digits.tex, right after rem:L8Ypderiv; open.tex / intro.tex / abstract only if (Y) is proved (and then after a NOTE for an audit). Scripts scripts/L8_micro/g64_Ypartner*.py.
+
+### 2026-12-30 ~12:00 UTC TAKING (wave 7 task 2, brief handoff_2026-12-30h_2_AGfree_s34): AG-free full laws for s = 3, 4
+- sec/digits.tex: NEW block only, placed right AFTER \end{table} of tab:halfsplitL1 (after obs:halfsplitL1/tab:halfsplitL1, as the brief says), before whatever follows it. Later, only if a row becomes a theorem: one clause in the half-split roadmap ("The two halves of the series of [Jha]"), sec/intro.tex, sec/open.tex. Nothing else.
+- Scripts scripts/halfsplit_s34_refl.py (+ helpers), data data/anomalous/outside/halfsplit_s34_refl.txt. Literature notes notes/literature/s34_fulllaws.md.
