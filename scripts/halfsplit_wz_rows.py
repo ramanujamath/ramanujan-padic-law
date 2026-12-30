@@ -18,7 +18,10 @@
          fitted lower-half law S_lo == chi_-3(p) p + (1/4) p^3 L(3-p,chi_-3) (Table tab:halfsplit, c_hi = -17/8);
      (e) the single-sum form: sum_k G(h+1,k) = K' T, T = sum_{j=1}^h ((1/2)_j/j!) (3/4)^j (-p/2)_j/(-3p/2)_j,
          K' = 18 36^-(h+1) (4/3)^(h+1) (1/2)_p R / h!^2, R = (p+1/2)_{h+1}/(1/2)_{h+1}  (exact).
-Usage: python3 scripts/halfsplit_wz_rows.py [PMAX]   output: data/anomalous/outside/halfsplit_wz_rows.txt"""
+Round 2 (--T): the single sum T expanded in a = -p/2 (B1 mod p^2, B2 mod p), the closed form of B1, the proof of
+   T/p mod p (hence P_2 = 0 for Row 12 from the pair alone), and the fitted laws of B1, B2 and of L(3-p,chi_-3).
+Usage: python3 scripts/halfsplit_wz_rows.py [PMAX]          output: data/anomalous/outside/halfsplit_wz_rows.txt
+       python3 scripts/halfsplit_wz_rows.py PMAX --T    output: data/anomalous/outside/halfsplit_wz_rows_T.txt"""
 import sys, os
 from fractions import Fraction as Fr
 from math import factorial as fa
@@ -83,5 +86,52 @@ def main():
     txt = "\n".join(out); print(txt)
     open(os.path.join(ROOT, 'data', 'anomalous', 'outside', 'halfsplit_wz_rows.txt'), 'w').write(txt + "\n")
 
-if __name__ == '__main__':
+if __name__ == '__main__' and not (len(sys.argv) > 2 and sys.argv[2] == '--T'):
     main()
+
+
+# ---------------- round 2 of brief e_2: the single sum T (Row 12), rem:halfsplitWZrows(2)-(4), prop:halfsplitWZ12p2 ----------------
+def T_pieces(p):
+    """T, B1, B2, X(x) = sum_{i<=h} x^i/i, Y3 = sum_{j<=h} (-3)^j/j^2 (exact rationals)."""
+    h = (p - 1) // 2; a = Fr(-p, 2); u = Fr(-3, 4)
+    T = sum(rf(-h - a, j) * rf(a, j) / (rf(Fr(1), j) * rf(3 * a, j)) * Fr(3, 4) ** j for j in range(1, h + 1))
+    Hs = [Fr(0)]; H2s = [Fr(0)]
+    for i in range(1, h + 1): Hs.append(Hs[-1] + Fr(1, i)); H2s.append(H2s[-1] + Fr(1, i * i))
+    from math import comb
+    B1 = sum(comb(h, j) * u ** j * (Hs[h] - Hs[h - j] - 2 * Hs[j - 1]) for j in range(1, h + 1))
+    B2 = sum(comb(h, j) * u ** j * (4 * H2s[j - 1] - Fr(1, 2) * (H2s[h] - H2s[h - j]) + Fr(1, 2) * (Hs[h] - Hs[h - j] - 2 * Hs[j - 1]) ** 2)
+             for j in range(1, h + 1))
+    X = lambda x: sum(Fr(x) ** i / i for i in range(1, h + 1))
+    Y3 = sum(Fr((-3) ** j, j * j) for j in range(1, h + 1))
+    return h, T, B1, B2, X, Y3, Hs[h]
+
+def T_checks(PMAX):
+    from fit_p3dilog import li2
+    import halfsplit_survey as hs
+    def q(l, p, k=1): return (pow(l, p - 1, p ** (k + 1)) - 1) // p % p ** k
+    ps = primes(5, PMAX); c = {x: 0 for x in 'ABCDEF'}; nf = 0; okf = 0
+    for p in ps:
+        h, T, B1, B2, X, Y3, Hh = T_pieces(p); M3 = p ** 3
+        c['A'] += (md(T, M3) - md(Fr(1, 3) * (Fr(1, 2 ** (p - 1)) - 1 - Fr(p, 2) * B1 + Fr(p * p, 4) * B2), M3)) % M3 == 0
+        c4 = Fr(1, 4) ** h
+        c['B'] += B1 == c4 * X(-3) - 2 * c4 * (Hh - X(4)) + 2 * X(Fr(1, 4)) - 2 * Hh
+        c['C'] += (md(X(-3), p) + 2 * q(2, p)) % p == 0 and (md(X(4), p) + 3 * q(3, p)) % p == 0 and \
+                  (md(X(Fr(1, 4)), p) - md(2 * q(2, p) - Fr(3, 2) * q(3, p), p)) % p == 0 and (md(B1, p) - (10 * q(2, p) - 9 * q(3, p))) % p == 0
+        R = rf(H + p, h + 1) / rf(H, h + 1); Kp = 18 * Fr(1, 36) ** (h + 1) * Fr(4, 3) ** (h + 1) * rf(H, p) * R / fa(h) ** 2
+        c['D'] += (md(Kp / p, p) - jacobi(-3, p)) % p == 0 and (md(T / p, p) - md(-2 * q(2, p) + Fr(3, 2) * q(3, p), p)) % p == 0
+        if p >= 19 and admissible(12, p):
+            nf += 1; q2, q3 = q(2, p), q(3, p); L2, L3, y3 = li2(-2, p), li2(-3, p), md(Y3, p); chiL = jacobi(-3, p) * hs.Lval(-3, p) % p
+            b1d = ((md(B1, p * p) - (10 * q(2, p, 2) - 9 * q(3, p, 2))) % (p * p)) // p
+            e1 = (b1d - md(Fr(-6 * q2 * q2 - 12 * q2 * q3 + 12 * q3 * q3 - 8 * L2 - 2 * L3 - y3, 2), p)) % p == 0
+            e2 = (md(B2, p) - md(Fr(46 * q2 * q2 + 12 * q2 * q3 + 36 * q3 * q3 + 44 * L2 + 21 * L3 - 3 * y3, 5), p)) % p == 0
+            e3 = (chiL - md(Fr(4 * q2 * q2 - 12 * q2 * q3 + 3 * q3 * q3 - 4 * L2 - 2 * L3 + 2 * y3, 15), p)) % p == 0
+            okf += e1 and e2 and e3
+    n = len(ps)
+    return (f"T (Row 12) at all primes 5 <= p < {PMAX} ({n}): (A) T == (1/3)(2^(1-p) - 1 - (p/2)B1 + (p^2/4)B2) mod p^3: {c['A']}/{n}; "
+            f"(B) closed form of B1 (exact): {c['B']}/{n}; (C) X(-3) == -2q2, X(4) == -3q3, X(1/4) == 2q2 - 3q3/2, B1 == 10q2 - 9q3 mod p: {c['C']}/{n}; "
+            f"(D) K'/p == chi_-3(p), T/p == -2q2 + 3q3/2 mod p: {c['D']}/{n}\n"
+            f"T fitted laws at admissible 19 <= p < {PMAX}: B1 second digit, B2 mod p, chi_-3 L(3-p,chi_-3) in the dilogarithm basis: {okf}/{nf}")
+
+if __name__ == '__main__' and len(sys.argv) > 2 and sys.argv[2] == '--T':
+    txt = T_checks(int(sys.argv[1])); print(txt)
+    open(os.path.join(ROOT, 'data', 'anomalous', 'outside', 'halfsplit_wz_rows_T.txt'), 'w').write(txt + "\n")

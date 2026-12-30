@@ -1,0 +1,2 @@
+T (Row 12) at all primes 5 <= p < 400 (76): (A) T == (1/3)(2^(1-p) - 1 - (p/2)B1 + (p^2/4)B2) mod p^3: 76/76; (B) closed form of B1 (exact): 76/76; (C) X(-3) == -2q2, X(4) == -3q3, X(1/4) == 2q2 - 3q3/2, B1 == 10q2 - 9q3 mod p: 76/76; (D) K'/p == chi_-3(p), T/p == -2q2 + 3q3/2 mod p: 76/76
+T fitted laws at admissible 19 <= p < 400: B1 second digit, B2 mod p, chi_-3 L(3-p,chi_-3) in the dilogarithm basis: 71/71
