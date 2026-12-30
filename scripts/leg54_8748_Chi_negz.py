@@ -14,7 +14,10 @@ For the rows of Table tab:series (main paper) with z < 0 and s = 3, 4 (Rows 5, 9
     the p^2 digit of T_hi);
 (4) at 23 <= p < 110 (exact rationals): G(n,p) == -(35/36) G(n,0) (mod p^3) for every h < n < p with v_p(G(n,0)) = 2, and
     v_p(G(n,p)) >= 3 when v_p(G(n,0)) >= 3; hence T_hi (71/36) == sum_{k<p} (F(h+1,k) - F(p,k)) (mod p^3); both boundary sums
-    are == -(37/72) chi_{-3}(p) p (mod p^2).
+    are == -(37/72) chi_{-3}(p) p (mod p^2);
+(5) Gamma_p round: at 29 <= p < 170, the valuations of the six sub-sums of each boundary sum over k in [j p/6, (j+1) p/6)
+    (j = 0..5): for F(h+1,k): 1,1,0,0,1,>=1; for F(p,k): 1,1,1,1,2,>=3; and (sympy) the first-order term
+    phi(k) 4^-k V(0,k)/((k+1/2)(3k+1)(3k+2)) of F(p,k)/p is not Gosper-summable in k.
 """
 import sys, os
 from fractions import Fraction as Fr
@@ -102,6 +105,31 @@ def wz_vals(p):
     h = (p - 1) // 2
     return max(v(sum(G(nn, K) for nn in range(h + 1, p))) for K in range(0, 3 * p + 1))
 
+def wz_ranges(p):
+    """part (5): valuations of the sixth-range sub-sums of the two boundary sums"""
+    H = Fr(1, 2); T3 = Fr(1, 3); z = Fr(-9, 16); y = Fr(1, 4)
+    def poch(c, m):
+        r = Fr(1)
+        if m >= 0:
+            for j in range(m): r *= c + j
+        else:
+            for j in range(1, -m + 1): r /= c - j
+        return r
+    def Fk(nn, kk):
+        Bv = (poch(Fr(1, 6), kk)*poch(Fr(5, 6), kk)/poch(Fr(1), kk)**2*poch(H, nn-kk)/poch(H, -kk)*poch(T3, nn+kk)/poch(T3, kk)
+              * poch(2*T3, nn+kk)/poch(2*T3, kk)/poch(Fr(1), nn)*poch(Fr(1), kk)/poch(Fr(1), nn+kk)*poch(Fr(1), 3*kk)/poch(Fr(1), nn+3*kk)
+              * poch(H, nn+3*kk)/poch(H, 3*kk)/poch(H, nn))
+        V = Fr(324*kk**3+540*kk**2*nn+324*kk**2+252*kk*nn**2+432*kk*nn+75*kk+36*nn**3+108*nn**2+79*nn-1, 9)
+        return z**nn*y**kk*Bv*nn*V/((nn-kk-H)*(nn+3*kk+1)*(nn+3*kk+2))
+    def v(x):
+        if x == 0: return 99
+        e = 0; a, b = x.numerator, x.denominator
+        while a % p == 0: a //= p; e += 1
+        while b % p == 0: b //= p; e -= 1
+        return e
+    h = (p - 1) // 2; br = [0] + [(j * p) // 6 + 1 for j in range(1, 6)] + [p]
+    return tuple(tuple(v(sum(Fk(N, kk) for kk in range(br[r], br[r + 1]))) for r in range(6)) for N in (h + 1, p))
+
 def wz_lambda(p):
     """part (4)"""
     H = Fr(1, 2); T3 = Fr(1, 3); z = Fr(-9, 16); y = Fr(1, 4)
@@ -141,6 +169,15 @@ if __name__ == '__main__':
     print('WZ pair at -9/16 (exact rational identity):', wz_check())
     for p in primerange(23, 60): print(f'  p={p}: max over 0<=K<=3p of v_p(sum_(h<n<p) G(n,K)) = {wz_vals(p)}')
     for p in primerange(23, 110): print(f'  p={p}: part (4) (G(n,p) == -35/36 G(n,0) on the upper half; boundary identity; boundary sums == -37/72 chi p):', wz_lambda(p), flush=True)
+    exp_a, exp_b = (1, 1, 0, 0, 1, None), (1, 1, 1, 1, 2, None)
+    okr = True
+    for p in primerange(29, 170):
+        a_, b_ = wz_ranges(p)
+        okr &= all(x == e for x, e in zip(a_[:5], exp_a[:5])) and a_[5] >= 1 and all(x == e for x, e in zip(b_[:5], exp_b[:5])) and b_[5] >= 3
+    kk = sp.symbols('k', integer=True, nonnegative=True)
+    from sympy.concrete.gosper import gosper_term
+    t = sp.rf(sp.Rational(1, 6), kk)*sp.rf(sp.Rational(5, 6), kk)/sp.factorial(kk)**2*sp.Rational(1, 4)**kk*(324*kk**3+324*kk**2+75*kk-1)/9/((kk+sp.Rational(1, 2))*(3*kk+1)*(3*kk+2))
+    print('part (5): sixth-range valuations as stated at 29<=p<170:', okr, '  Gosper term of the first-order F(p,k)/p term:', gosper_term(t, kk))
     for r, (s, A, B, z, D) in ROWS.items():
         rows = []; redok = True
         for p in primerange(19, PMAX):
