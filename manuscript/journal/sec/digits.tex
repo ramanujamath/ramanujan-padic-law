@@ -2031,6 +2031,28 @@ With Lemma~\ref{lem:leg8748s1} this is equivalent to $(S_{\rm hi}-t^hT_{\rm hi})
 so $D_2$ is the $p^2$-term sum of $T_{\rm hi}$, that is $(C_{\rm hi})$ modulo $p$, weighted by the partial sums $P_n$. Only the weight $11+18n$ of the Ramanujan series at $-\frac1{80}$ gives a law: the same sums with weight $1$ or $n$ in place of $11+18n$ have none in $\chi_{-3}(p)\{q_p(2),q_p(3),q_p(5),1\}$ at the primes $40\le p<400$ (\repofile{scripts/leg54_8748_Shi_proof.py} with \texttt{--D2}, \repofile{data/anomalous/outside/leg54_8748_Shi_D2.txt}), and exchanging the sums makes the inner sum over $s$ a truncated balanced ${}_4F_3(\frac56+v,\frac76+v,1+v,\frac12;\frac32+v,\frac32+v,\frac32+v;1)$, for which we found no contiguous relation in $v$ of the kind that proves Lemma~\ref{lem:leg8748s1}. So the law of $D_2$, like $(C_{\rm hi})$, appears to need an input specific to the Ramanujan series. The $p^2$ term of $S_{\rm hi}$ follows from $(C_{\rm hi})$ modulo $p$ (that is, the $p^2$ term of $T_{\rm hi}$) together with this congruence.
 \end{observation}
 
+\begin{remark}[the $p^2$ term of $T_{\rm hi}$ modulo $p$: a first attempt]\label{rem:leg8748Chi}
+Put $\Sigma=\sum_{n<h}(11+18n)\,b_n(-\frac1{80})^n$ with $b_n$ as in Observation~\ref{obs:leg8748Shi2}, so that $b_n=A(n+\frac12)/A(\frac12)$ and $\Sigma$ is the truncation at $n<h$ of Guillera's extended series at $x=\frac12$ (Remark~\ref{rem:rhoall}(3)). By the first display of Observation~\ref{obs:leg8748Shi2}, the $p^2$ term of $T_{\rm hi}$ in Remark~\ref{rem:rhoall}(3), that is $(C_{\rm hi})$ modulo $p$, is equivalent to
+\[
+\Sigma\equiv-40P_2=-48\,q_p(2)+216\,q_p(3)-120\,q_p(5)\pmod p,
+\]
+with no character; this holds at all $71$ primes $19\le p<400$ (\repofile{scripts/leg54\_8748\_Chi\_p2.py}, \repofile{data/anomalous/outside/leg54\_8748\_Chi\_p2.txt}, which checks every statement of this remark at these primes). It is not proved. Three facts about it are elementary.
+
+(1) $\Sigma$ is a short sum. Since $(\frac32)_n$ is a $p$-adic unit for $n<h$ while $(\frac56)_n(\frac76)_n$ has a factor $p$ once $n\ge\frac{p-1}6$, only $n<\frac{p-1}6$ contribute. With $m=\frac{p-5}6$ if $p\equiv5\pmod 6$ and $m=\frac{p-7}6$ if $p\equiv1\pmod6$, one of $\frac56,\frac76$ is $\equiv-m$ and the other $\equiv m+2\pmod p$, and $\frac32\equiv-(h-1)$, so
+\[
+b_n\equiv\binom mn\binom{m+n+1}n\Big/\binom{h-1}n^{\!3}\pmod p,\qquad h-1=3m+1,\ \text{resp. }3m+2 .
+\]
+So $(C_{\rm hi})$ modulo $p$ says that the rational numbers $F_\epsilon(m)=\sum_{n\le m}(11+18n)\binom mn\binom{m+n+1}n\binom{3m+\epsilon}n^{-3}80^{-n}$, which do not depend on $p$, satisfy $F_\epsilon(m)\equiv-40P_2$ modulo $p=6m+3+2\epsilon$ whenever that number is prime.
+
+(2) $\Sigma$ is the value of the Ramanujan functional on an inhomogeneous solution. Let $\theta=t\frac d{dt}$, $L=\theta^3-t(\theta+\frac12)(\theta+\frac13)(\theta+\frac23)$ and $L_{1/2}=(\theta+\frac12)^3-t(\theta+1)(\theta+\frac56)(\theta+\frac76)$, the operator $t^{-(h+1)}Lt^{h+1}$ in $\F_p[t]$. Then $Y=\sum_{n<h}b_nt^n$ satisfies $L_{1/2}Y=\frac18$ in $\F_p[t]$ (the recurrence of $b_n$ stops by itself at $n=\lceil\frac{p-1}6\rceil$), and $\Sigma=\bigl((11+18\theta)Y\bigr)(-\frac1{80})$. The polynomial $t^hY_0$, with $Y_0=\sum_{k<p}A(k)t^k$, solves $L_{1/2}y=0$, and $(11+18\theta)(t^hY_0)=2t^h(1+9\theta)Y_0$ vanishes at $t=-\frac1{80}$ modulo $p$, because $T_p\equiv18\chi_{-15}(p)p\pmod{p^2}$. So $\Sigma$ does not change when $Y$ is replaced by $Y+c(t^p)\,t^hY_0$: it depends only on the class of the inhomogeneous solution, and a proof along route (c) would need a second particular solution of $L_{1/2}y=\frac18$, for instance one built from finite polylogarithms, whose Ramanujan value can be computed. We did not find one.
+
+(3) The parameter argument of Lemma~\ref{lem:leg8748s1} does not extend directly. With $\tau_n(a)=\frac{(a)_n(2-a)_nn!}{(\frac32)_n^3}(-\frac1{80})^n$, so that $\Sigma=\sum_{n<h}(11+18n)\tau_n(\frac56)$, and $S_0(a)=\sum_{n<h}\tau_n(a)$, Zeilberger's algorithm in $a$ gives, for $a\in\F_p$ outside a set of at most five residues,
+\[
+\sum_{j=0}^3c_j(a)\,S_0(a+j)\equiv10(2a+1)\pmod p,
+\]
+$c_0=-5(a^2-1)(2a-1)^2$, $c_1=a^2(61a^2+61a-5)$, $c_2=-(a+1)^2(61a^2+61a-5)$, $c_3=5a(a+2)(2a+3)^2$, with certificate $80a(a^2-1)(2a+1)(n+\frac12)^3\tau_n(a)/((n+1-a)(n-a)(n-1-a))$, whose value at $n=h$ vanishes modulo $p$. No relation of order one or two with a certificate of this shape exists (numerator degree at most $7$ in $n$), the characteristic polynomial is $(r-1)(4r-5)(5r-4)$, and the recurrence has no hypergeometric solution. So there is no first-order relation to iterate from $a\equiv0$, where $S_0=1$, to $a=\frac56$, as there was for the ${}_3F_2$ at $1$ in Lemma~\ref{lem:leg8748s1}. The roots $\frac54,1,\frac45$ are those of a symmetric square, as one expects from Clausen's formula for $A(k)$, so a factorization of this operator over $\Q(\sqrt5)$ is not excluded; we did not find one.
+\end{remark}
+
 \begin{remark}[where the $L$-value of $S_{\rm hi}$ sits]\label{rem:leg8748Shiloc}
 With $f_k=(-1)^kg_kz^k$ and $I_k(u)=\sum_{m\le p-1-k}(17+160(k+m))(-\frac1{81})^m\binom um$ as in the proof of Lemma~\ref{lem:leg8748LO}, the proof of Proposition~\ref{prop:leg8748Shi2} works exactly at the point $u=h-k$, where $\binom{h-k}m(-1)^m=\binom{k-h-1+m}m$: for $j=p-k$ the beta identity and the complete sums give
 \[
