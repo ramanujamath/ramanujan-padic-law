@@ -1,0 +1,5 @@
+# scripts/L8_micro/g64_SBproof.py 400  (2026-12-30, (G64) round 7)
+(1) WZ identity (rational functions in k, j): True
+(2) sum_k H(k,0) - pi*sqrt(3) = 0.0 ;  H(k,0) is (8k+5)k!(3/4)_k(5/4)_k/((3/2)_k^3 9^k): True
+(3) Psi(M)=0 for 3∤M, M<=60: True;  six-step recurrence: True
+(4) S_B terms == u H(k,p/6) mod p termwise (u a unit): 74/74;  S_B == 0 mod p: 74/74   (11<=p<400)
