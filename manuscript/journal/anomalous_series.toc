@@ -12,12 +12,12 @@
 \contentsline {subsection}{\tocsubsection {}{1.5}{Organization}}{12}{subsection.1.5}%
 \contentsline {section}{\tocsection {}{2}{Notation and conjectures}}{12}{section.2}%
 \contentsline {subsection}{\tocsubsection {}{2.1}{The series}}{12}{subsection.2.1}%
-\contentsline {subsection}{\tocsubsection {}{2.2}{The conjectures}}{12}{subsection.2.2}%
+\contentsline {subsection}{\tocsubsection {}{2.2}{The conjectures}}{13}{subsection.2.2}%
 \contentsline {section}{\tocsection {}{3}{Relations between the families}}{15}{section.3}%
 \contentsline {subsection}{\tocsubsection {}{3.1}{A Clausen-type identity}}{15}{subsection.3.1}%
-\contentsline {subsection}{\tocsubsection {}{3.2}{Pull-backs from good families}}{15}{subsection.3.2}%
+\contentsline {subsection}{\tocsubsection {}{3.2}{Pull-backs from good families}}{16}{subsection.3.2}%
 \contentsline {subsection}{\tocsubsection {}{3.3}{The Frobenius twist}}{17}{subsection.3.3}%
-\contentsline {subsection}{\tocsubsection {}{3.4}{Finite dilogarithms}}{17}{subsection.3.4}%
+\contentsline {subsection}{\tocsubsection {}{3.4}{Finite dilogarithms}}{18}{subsection.3.4}%
 \contentsline {subsection}{\tocsubsection {}{3.5}{Dwork's Frobenius matrix of a symmetric square}}{18}{subsection.3.5}%
 \contentsline {subsection}{\tocsubsection {}{3.6}{The corrected Dwork congruence for Hadamard products}}{18}{subsection.3.6}%
 \contentsline {subsection}{\tocsubsection {}{3.7}{The three families outside the C-families}}{20}{subsection.3.7}%
@@ -29,20 +29,20 @@
 \contentsline {subsection}{\tocsubsection {}{4.5}{(G2) at split primes}}{37}{subsection.4.5}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The family $(\eta )$: Beukers' argument with a character}}{38}{section*.10}%
 \contentsline {subsection}{\tocsubsection {}{4.6}{(G2) at ordinary primes, split or inert in $k$}}{44}{subsection.4.6}%
-\contentsline {subsection}{\tocsubsection {}{4.7}{(G2) at all good primes: supersingular primes and the involution}}{46}{subsection.4.7}%
+\contentsline {subsection}{\tocsubsection {}{4.7}{(G2) at all good primes: supersingular primes and the involution}}{47}{subsection.4.7}%
 \contentsline {subsection}{\tocsubsection {}{4.8}{The passage from $\Phi $ to $S_p$}}{54}{subsection.4.8}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{Proof of (L1$_v$) for 6A and $(10,3,9)$}}{57}{section*.11}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the pull-back families}}{59}{section*.13}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the pull-back families}}{60}{section*.13}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The deformed Lucas values modulo $p^4$}}{67}{section*.14}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{($\rho $) in all degrees}}{70}{section*.16}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The $L$-value term for the C-families}}{109}{section*.20}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The $L$-value term for the C-families}}{110}{section*.20}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The link with Katz's $p$-adic Eisenstein series}}{120}{section*.23}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The natural truncation and the anomaly}}{124}{section*.25}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(E) from a deformed Lucas congruence}}{129}{section*.26}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L8}}{139}{section*.29}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9}}{142}{section*.31}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for Leg54}}{146}{section*.32}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{151}{section*.34}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{152}{section*.34}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{152}{section*.35}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The digit expansion of the twisted transform}}{164}{section*.36}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law at supersingular primes: Dwork's lift}}{235}{section*.44}%
@@ -100,6 +100,6 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the outside families}}{601}{section*.85}%
 \contentsline {section}{\tocsection {}{11}{Open problems}}{614}{section.11}%
 \contentsline {section}{\tocsection {Appendix}{A}{Numerical observations}}{628}{appendix.A}%
-\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{630}{appendix.B}%
+\contentsline {section}{\tocsection {Appendix}{B}{The seventy series with a standard fit}}{631}{appendix.B}%
 \contentsline {section}{\tocsection {Appendix}{C}{Reproducibility}}{632}{appendix.C}%
 \contentsline {section}{\tocsection {Appendix}{}{References}}{632}{section*.86}%
