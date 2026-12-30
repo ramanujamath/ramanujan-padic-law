@@ -17,7 +17,12 @@ For the rows of Table tab:series (main paper) with z < 0 and s = 3, 4 (Rows 5, 9
     are == -(37/72) chi_{-3}(p) p (mod p^2);
 (5) Gamma_p round: at 29 <= p < 170, the valuations of the six sub-sums of each boundary sum over k in [j p/6, (j+1) p/6)
     (j = 0..5): for F(h+1,k): 1,1,0,0,1,>=1; for F(p,k): 1,1,1,1,2,>=3; and (sympy) the first-order term
-    phi(k) 4^-k V(0,k)/((k+1/2)(3k+1)(3k+2)) of F(p,k)/p is not Gosper-summable in k.
+    phi(k) 4^-k V(0,k)/((k+1/2)(3k+1)(3k+2)) of F(p,k)/p is not Gosper-summable in k;
+(6) Clausen round (lem:halfmid at Row 10, w = 1/z = -80): for a in {1/3, 2/3} with N = (p-5)/6 (p = 5 mod 6, a = 1/3),
+    N = (p-7)/6 (p = 1 mod 6, a = 2/3), the coefficients of the 3F2(a,a,a; a+1/2, 2a; w) for n <= N are those of F_N^2,
+    F_N = truncation at N of 2F1(a/2,a/2; a+1/2; w), with f_i == (-1)^i C(M1,i)^2 / C(N,i) (mod p), a/2 == -M1; and none of
+    F_N(w), theta F_N(w), F_N(w)^2, T_N(F_N^2)(w), theta T_N(F_N^2)(w) has a law in chi_D(p){1,q2,q3,q5}, D in
+    {1,-15,5,-3,-1,15,3,-5}, at the primes 29 <= p < 500 (p = 1, resp. 5 mod 6 also separately).
 """
 import sys, os
 from fractions import Fraction as Fr
@@ -130,6 +135,43 @@ def wz_ranges(p):
     h = (p - 1) // 2; br = [0] + [(j * p) // 6 + 1 for j in range(1, 6)] + [p]
     return tuple(tuple(v(sum(Fk(N, kk) for kk in range(br[r], br[r + 1]))) for r in range(6)) for N in (h + 1, p))
 
+def clausen_checks():
+    """part (6)"""
+    from fit_p2 import lll_fit as LL
+    from sympy import jacobi_symbol as js
+    from math import comb as C
+    w = Fr(-80); ok_struct = True; data = {k: [] for k in ('F', 'thF', 'FF', 'TQ', 'TQth')}
+    def fr(x, p): return x.numerator * pow(x.denominator, -1, p) % p
+    for p in primerange(29, 500):
+        a = Fr(1, 3) if p % 6 == 5 else Fr(2, 3); N = (p - 5) // 6 if p % 6 == 5 else (p - 7) // 6
+        ok_struct &= fr(a + Fr(1, 2) + N, p) == 0 and all(fr(a + Fr(1, 2) + j, p) for j in range(N))
+        M1 = next(m for m in range(p) if fr(a / 2 + m, p) == 0); ww = fr(w, p)
+        f = [1]; c3 = [1]
+        for n in range(N):
+            f.append(f[-1] * fr((a/2 + n)**2 / ((n + 1)*(a + Fr(1, 2) + n)), p) % p)
+            c3.append(c3[-1] * fr((a + n)**3 / ((n + 1)*(a + Fr(1, 2) + n)*(2*a + n)), p) % p)
+        ok_struct &= all(f[i] == (-1)**i * C(M1, i)**2 * pow(C(N, i), -1, p) % p for i in range(N + 1))
+        sq = [0] * (N + 1)
+        for i in range(N + 1):
+            for j in range(N + 1 - i): sq[i + j] = (sq[i + j] + f[i] * f[j]) % p
+        ok_struct &= sq == c3
+        Fv = sum(f[n] * pow(ww, n, p) for n in range(N + 1)) % p
+        vals = {'F': Fv, 'thF': sum(n * f[n] * pow(ww, n, p) for n in range(N + 1)) % p, 'FF': Fv * Fv % p,
+                'TQ': sum(sq[n] * pow(ww, n, p) for n in range(N + 1)) % p, 'TQth': sum(n * sq[n] * pow(ww, n, p) for n in range(N + 1)) % p}
+        for k, v in vals.items(): data[k].append((p, v))
+    def haslaw(r0):
+        for Dd in (1, -15, 5, -3, -1, 15, 3, -5):
+            basis = [lambda p, Dd=Dd: js(Dd % p, p)] + [lambda p, l=l, Dd=Dd: js(Dd % p, p) * fq(l, p) for l in (2, 3, 5)]
+            feats = [[g(p) for p, _ in r0] for g in basis]
+            for vv in LL(r0[:30], feats):
+                c = [Fr(vv[i], vv[-1]) for i in range(4)]
+                try:
+                    if all((sum(ci.numerator * pow(ci.denominator, -1, p) * g(p) for ci, g in zip(c, basis)) - y) % p == 0 for p, y in r0): return True
+                except ValueError: pass
+        return False
+    laws = {k: (haslaw(r), haslaw([x for x in r if x[0] % 6 == 1]), haslaw([x for x in r if x[0] % 6 == 5])) for k, r in data.items()}
+    return ok_struct, laws
+
 def wz_lambda(p):
     """part (4)"""
     H = Fr(1, 2); T3 = Fr(1, 3); z = Fr(-9, 16); y = Fr(1, 4)
@@ -178,6 +220,8 @@ if __name__ == '__main__':
     from sympy.concrete.gosper import gosper_term
     t = sp.rf(sp.Rational(1, 6), kk)*sp.rf(sp.Rational(5, 6), kk)/sp.factorial(kk)**2*sp.Rational(1, 4)**kk*(324*kk**3+324*kk**2+75*kk-1)/9/((kk+sp.Rational(1, 2))*(3*kk+1)*(3*kk+2))
     print('part (5): sixth-range valuations as stated at 29<=p<170:', okr, '  Gosper term of the first-order F(p,k)/p term:', gosper_term(t, kk))
+    oks, laws = clausen_checks()
+    print('part (6): N, binomial form of f_i, 3F2 coefficients = F_N^2 coefficients for n <= N:', oks, '  laws found (all, p=1 mod 6, p=5 mod 6):', laws)
     for r, (s, A, B, z, D) in ROWS.items():
         rows = []; redok = True
         for p in primerange(19, PMAX):
