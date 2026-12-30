@@ -24,13 +24,13 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \numberwithin{equation}{section}
+\emergencystretch=2em
 
 % STATUS: draft for the author (wave 7, task 4). Not submitted anywhere.
 % Every result in a theorem, proposition, lemma or corollary environment has a complete proof below;
 % everything fitted is in Section 8 and is labelled as a conjecture or an observation.
-% TODO (Row 3 novelty): the full mod p^4 law of Row 3 by elementary means -- we could not find this in the
-% literature (statement: Jha's Theorem 1.1, conjectured by Cohen--Guillera #34). Wave-7 task 1 is checking;
-% until its verdict the text below words the Row 3 claim neutrally.
+% Row 3: the full mod p^4 law is published (Mao, Acta Math. Sin. 40 (2024), Theorem 1.5), as wave-7 task 1 (audit4)
+% found; the draft gives a second elementary proof and does not call it new.
 
 \begin{document}
 
@@ -43,7 +43,7 @@
 \keywords{Supercongruence, Ramanujan series, Wilf--Zeilberger pair, Euler numbers, finite polylogarithm}
 
 \begin{abstract}
-For each of the $36$ rational Ramanujan series $\sum_k(Ak+B)a_kz^k=\frac{\text{const}}\pi$ with $a_k=(\frac12)_k(\frac1s)_k(1-\frac1s)_k/k!^3$, $s\in\{2,3,4,6\}$, the truncation $S_p$ at $k<p$ satisfies $S_p\equiv B\chi(p)p+c\,p^3L(3-p,\chi)\pmod{p^4}$ for a rational constant $c$. We split $S_p$ at $k=\frac{p-1}2$ into a lower half $S_\lo$ and an upper half $S_\hi$. We prove that the terms of the upper half have $p$-adic valuation at least $2$, and that its top range is $p^3$ times the truncation of the ``upside-down'' series $\sum_j(Aj-B)z^{-j}/(j^3a_j)$ of Guillera and Rogers. For $s=2$ a reflection $j\mapsto\frac{p+1}2-j$ relates the upside-down sums at $z$ and at $\frac1z$. With it, and with Wilf--Zeilberger pairs cut at $\frac{p-1}2$ at the partner points $z=4$ and $z=-8$, we prove the laws of both halves modulo $p^4$ for the four series with $s=2$ from elementary inputs. This gives, among other things, $\sum_{k<p}(6k+1)\binom{2k}k^3(-512)^{-k}\equiv\leg{-2}pp+p^3L(3-p,\chi_{-8})\pmod{p^4}$ without the syntomic methods used so far for this series. We also give a short exact formula for the lower half of $\sum(42k+5)\binom{2k}k^3/4096^k$, prove the half laws of two series with $s=4$ (at $z=-\frac14$ and $z=\frac19$) by terminating WZ pairs and finite dilogarithm congruences over $\Q(\sqrt{-3})$, and record the fitted half laws of the other rows: wherever a law was found, the whole $L$-value can be placed in the upper half.
+For each of the $36$ rational Ramanujan series $\sum_k(Ak+B)a_kz^k=\frac{\text{const}}\pi$ with $a_k=(\frac12)_k(\frac1s)_k(1-\frac1s)_k/k!^3$, $s\in\{2,3,4,6\}$, the truncation $S_p$ at $k<p$ satisfies $S_p\equiv B\chi(p)p+c\,p^3L(3-p,\chi)\pmod{p^4}$ for a rational constant $c$. We split $S_p$ at $k=\frac{p-1}2$ into a lower half $S_\lo$ and an upper half $S_\hi$. We prove that the terms of the upper half have $p$-adic valuation at least $2$, and that its top range is $p^3$ times the truncation of the ``upside-down'' series $\sum_j(Aj-B)z^{-j}/(j^3a_j)$ of Guillera and Rogers. For $s=2$ a reflection $j\mapsto\frac{p+1}2-j$ relates the upside-down sums at $z$ and at $\frac1z$. With it, and with Wilf--Zeilberger pairs cut at $\frac{p-1}2$ at the partner points $z=4$ and $z=-8$, we prove the laws of both halves modulo $p^4$ for the four series with $s=2$ from elementary inputs. All of these laws were known, but this shows where their terms sit, and it gives in particular a second elementary proof of Mao's congruence $\sum_{k<p}(6k+1)\binom{2k}k^3(-512)^{-k}\equiv\leg{-2}pp+p^3L(3-p,\chi_{-8})\pmod{p^4}$. We also give a short exact formula for the lower half of $\sum(42k+5)\binom{2k}k^3/4096^k$, prove the half laws of two series with $s=4$ (at $z=-\frac14$ and $z=\frac19$) by terminating WZ pairs and finite dilogarithm congruences over $\Q(\sqrt{-3})$, and record the fitted half laws of the other rows: wherever a law was found, the whole $L$-value can be placed in the upper half.
 \end{abstract}
 
 \maketitle
@@ -63,7 +63,7 @@ Van Hamme and Zudilin observed that $S_p\equiv B\chi(p)p\pmod{p^3}$ for a quadra
 \begin{equation}\label{eq:law}
 S_p\equiv B\chi(p)\,p+c\,p^3L(3-p,\chi)\pmod{p^4}
 \end{equation}
-with a rational constant $c$ depending on the row; here $L(3-p,\chi)$ is the value of the Dirichlet $L$-function, a $p$-integral rational number for $p\nmid 6D$. Z.-W.~Sun conjectured \eqref{eq:law}, written with Euler and Bernoulli numbers, for many of the rows \cite{SunEul,SunOpen}, and Cohen and Guillera listed it for all $36$ rows, with the constants $c$ found numerically \cite[Sections~6.1 and~8]{CohGui}. It was proved for Row~1 by Sun \cite{SunVHM}, for Rows~2 and~11 by Mao and Wen \cite{MaoWen} and for Row~4 by Hu and Mao \cite{HuMao} (as reported in \cite{MaoZhang,LiWang}), by the Wilf--Zeilberger (WZ) method, and for all $36$ rows, at all primes outside a small explicit set, in \cite[Theorem~1.1]{Jha}, through the syntomic regulator of an Eisenstein class.
+with a rational constant $c$ depending on the row; here $L(3-p,\chi)$ is the value of the Dirichlet $L$-function, a $p$-integral rational number for $p\nmid 6D$. Z.-W.~Sun conjectured \eqref{eq:law}, written with Euler and Bernoulli numbers, for many of the rows \cite{SunEul,SunOpen}, and Cohen and Guillera listed it for all $36$ rows, with the constants $c$ found numerically \cite[Sections~6.1 and~8]{CohGui}. It was proved for Row~1 by Sun \cite{SunVHM}, for Rows~2 and~11 by Mao and Wen \cite{MaoWen}, for Row~3 by Mao \cite[Theorem~1.5]{MaoActa} and for Row~4 by Hu and Mao \cite{HuMao} (as reported in \cite{MaoZhang,LiWang}), by the Wilf--Zeilberger (WZ) method, and for all $36$ rows, at all primes outside a small explicit set, in \cite[Theorem~1.1]{Jha}, through the syntomic regulator of an Eisenstein class.
 
 This paper is about where the two terms of \eqref{eq:law} come from inside the truncated sum. Put $h=\frac{p-1}2$ and split
 \[
@@ -99,12 +99,10 @@ In particular
 \begin{equation}\label{eq:row3}
 \sum_{k=0}^{p-1}\frac{(6k+1)\binom{2k}k^3}{(-512)^k}\equiv\leg{-2}pp+p^3L(3-p,\chi_{-8})\pmod{p^4}.
 \end{equation}
-The proof uses congruences of Sun, Long, Mao and Mao--Zhang, two WZ pairs from the literature and classical congruences, and not \cite{Jha}.
+The proof given here uses congruences of Sun, Long, Mao and Mao--Zhang, two WZ pairs from the literature and classical congruences, and not \cite{Jha}.
 \end{mainthm}
 
-% TODO (Row 3 novelty, pending wave-7 task 1): "We could not find (eq:row3) with an elementary proof in the literature."
-% The statement itself is the case of Row 3 of [Jha, Theorem 1.1] and was conjectured by Cohen and Guillera [CohGui, #34].
-Congruence \eqref{eq:row3} is the case of Row~3 of \cite[Theorem~1.1]{Jha}, and its statement is among those listed by Cohen and Guillera \cite{CohGui}; the proof here is elementary. For the other three rows the full laws were known \cite{SunVHM,MaoWen,HuMao}, and the lower halves are the results of Sun, Long, Mao and Osburn--Zudilin cited above. What the theorem adds is the location of the terms: in Rows~2, 3 and~4 the whole $L$-value $c\,p^3L(3-p,\chi)$ of \eqref{eq:law} lies in the upper half, in Row~1 entirely in the lower half, and Row~3 moves an auxiliary value $\frac12\leg2pp^3L(3-p,\chi_{-4})$ between the halves. Along the way (Proposition~\ref{prop:partner}) we get $\sum_{k<p}(3k+1)\binom{2k}k^3/16^k\equiv p\pmod{p^4}$, which Guillera and Zudilin proved modulo $p^3$ \cite{GZdiv}. For Row~4 we give an exact formula for the lower half, which yields it modulo $p^6$ from Wolstenholme-type congruences alone (Proposition~\ref{prop:row4}).
+None of the congruences in Theorem~\ref{thm:A} is new. The full laws are those of Sun \cite{SunVHM}, Mao and Wen \cite{MaoWen}, Mao \cite[Theorem~1.5]{MaoActa} (which is \eqref{eq:row3}, conjectured by Sun \cite{SunOpen} and listed by Cohen and Guillera \cite{CohGui}) and Hu and Mao \cite{HuMao}, and the lower halves are the results of Sun, Long, Mao and Osburn--Zudilin cited above; the upper halves are their differences. Our proofs of the upper halves of Rows~2 and~3, and hence of the full law \eqref{eq:row3}, are different: they go through the reflection to the partner points. What the theorem adds is the location of the terms: in Rows~2, 3 and~4 the whole $L$-value $c\,p^3L(3-p,\chi)$ of \eqref{eq:law} lies in the upper half, in Row~1 entirely in the lower half, and Row~3 moves an auxiliary value $\frac12\leg2pp^3L(3-p,\chi_{-4})$ between the halves. Along the way (Proposition~\ref{prop:partner}) we reprove $\sum_{k<p}(3k+1)\binom{2k}k^3/16^k\equiv p\pmod{p^4}$, the case $a=1$ of a conjecture of Sun \cite[Conjecture~5.1(ii)]{SunEul}, which Sun records as proved in D.-W.~Hu's thesis \cite{SunOpen}; Guillera and Zudilin proved it modulo $p^3$ \cite{GZdiv}. For Row~4 we give an exact formula for the lower half, which yields it modulo $p^6$ from Wolstenholme-type congruences alone (Proposition~\ref{prop:row4}).
 
 \subsection*{Results for $s=4$}
 For Rows~11 and~12 there are WZ pairs that terminate at $k=n$ (Zudilin's for Row~11 \cite{Zud}, and a new one for Row~12), and cutting them at $\frac{p-1}2$ gives the lower halves.
@@ -249,7 +247,10 @@ So the upper half at $z$ is, up to a sign and a factor, the upper half at $\frac
 
 We use three congruences of Sun \cite[Theorem~1.1, (1.2)--(1.4)]{SunEul}, all proved there by combinatorial identities: for $p\ge5$,
 \begin{equation}\label{eq:sun}
-\sum_{k\le h}\frac{C_k}k\equiv-\leg{-1}p\frac83pE\pmod{p^2},\qquad\Sigma_1:=\sum_{k\le h}\frac1{k^2C_k}\equiv\leg{-1}p\frac43E,\qquad\sum_{k\le h}\frac{4^k}{k^2C_k}\equiv\leg{-1}p4E\pmod p,
+\begin{gathered}
+\sum_{k\le h}\frac{C_k}k\equiv-\leg{-1}p\frac83pE\pmod{p^2},\\
+\Sigma_1:=\sum_{k\le h}\frac1{k^2C_k}\equiv\leg{-1}p\frac43E\pmod p,\qquad\sum_{k\le h}\frac{4^k}{k^2C_k}\equiv\leg{-1}p4E\pmod p,
+\end{gathered}
 \end{equation}
 and Sun's congruence \cite[Theorem~1.4, (1.14)]{Tau10}
 \begin{equation}\label{eq:sun114}
@@ -347,7 +348,7 @@ The sum in (U$i$) is $U_p(z;A,B)$ for $(A,B,z)=(4,1,-1)$, $(6,1,\frac14)$, $(42,
 
 (2) The mechanism. Sun's proof of \eqref{eq:sun114} \cite[Theorem~1.4]{Tau10} works at the partner point $z=64$: full sum (from an exact identity) minus lower half \cite[(1.13)]{Tau10} is the upper half, that is, $p^3$ times the upside-down sum. Part (b) of Proposition~\ref{prop:partner} is the same at $z=-8$. Part (a) instead cuts Guillera and Zudilin's pair at $\frac{p-1}2$ and reaches the upper half directly: all three boundary sums are $p^3$ times sums of the type evaluated by Sun, and no lower-half law is needed. At $z=-8$ this cut does not work with either pair: for the Chen--Xie--He pair the boundary terms $G(h+1,k)$ have valuation $1$ (they sum to the lower half), and for Guillera and Zudilin's pair for their (12) the cut pieces have valuation $2$ only.
 
-(3) In the form of Lemma~\ref{lem:s2refl}(a), (U1)--(U4) are congruences for $\sum_{j\le h}(Aj-B)w^j/(j^3\binom hj^3)$ with $w=1,-4,-64,8$. We found no direct evaluation of (U1), (U2) or (U4) modulo $p$ in the literature.
+(3) In the form of Lemma~\ref{lem:s2refl}(a), (U1)--(U4) are congruences for $\sum_{j\le h}(Aj-B)w^j/(j^3\binom hj^3)$ with $w=1,-4,-64,8$. (U2) and (U4) also follow by subtraction from the published full and lower-half laws (\cite{MaoWen} with \cite{LongPJM}, and \cite[Theorems~1.1 and~1.5]{MaoActa}); we found no direct evaluation of (U1), (U2) or (U4) modulo $p$ in the literature.
 \end{remark}
 
 %======================================================================
@@ -363,7 +364,7 @@ Row & $A,B$ & $z$ & $\chi$ & $c$ & partner & full law known by\\
 \midrule
 1 & $4,1$ & $-1$ & $\chi_{-4}$ & $2$ & itself & Sun \cite{SunVHM}\\
 2 & $6,1$ & $\frac14$ & $\chi_{-4}$ & $-2$ & $z=4$, weight $(3,1)$ & Mao--Wen \cite{MaoWen}\\
-3 & $6,1$ & $-\frac18$ & $\chi_{-8}$ & $1$ & $z=-8$, weight $(3,1)$ & this paper; \cite{Jha}\\
+3 & $6,1$ & $-\frac18$ & $\chi_{-8}$ & $1$ & $z=-8$, weight $(3,1)$ & Mao \cite[Thm.~1.5]{MaoActa}\\
 4 & $42,5$ & $\frac1{64}$ & $\chi_{-4}$ & $-2$ & $z=64$, weight $(21,8)$ & Hu--Mao \cite{HuMao}\\
 \bottomrule
 \end{tabular}
@@ -380,8 +381,7 @@ The full laws are the sums of the two halves; \eqref{eq:row3} is the case of Row
 \begin{remark}\label{rem:rows14}
 (1) What the proof uses: Lemma~\ref{lem:halftop}, Lemma~\ref{lem:s2refl}, Sun's congruences \eqref{eq:sun} and \eqref{eq:sun114} (combinatorial identities), Staver's identity, the WZ pairs of Guillera--Zudilin and of Chen--Xie--He, the classical congruences of Section~\ref{subsec:classical}, and the lower halves of Sun, Long, Mao and Mao--Zhang (the last only for the corollary in Proposition~\ref{prop:partner}(a)), the last three proved by WZ pairs; for Row~4, Proposition~\ref{prop:row4}.
 
-(2) What is known and what is not. The full laws of Rows~1, 2 and~4 modulo $p^4$ were proved by Sun \cite{SunVHM}, Mao and Wen \cite[Theorem~1.1]{MaoWen} and Hu and Mao \cite{HuMao}; given those and the lower halves, the half laws of Rows~1, 2 and~4 follow by subtraction. The full law of Row~3 is \cite[Theorem~1.1]{Jha} and was conjectured by Cohen and Guillera \cite{CohGui}; Sun's list \cite[Conjecture~5.1(ii)]{SunEul} has only its lower half, proved by Mao \cite{MaoActa}. The corollary $\sum_{k<p}(3k+1)C_k^3/16^k\equiv p\pmod{p^4}$ of Proposition~\ref{prop:partner}(a) was proved modulo $p^3$ by Guillera and Zudilin \cite{GZdiv}; we did not find it stated modulo $p^4$.
-% TODO (pending wave-7 task 1): replace by the verdict on Row 3 ("new" / "known" / "conjectured").
+(2) What is known. The full laws of Rows~1--4 modulo $p^4$ were proved by Sun \cite{SunVHM}, Mao and Wen \cite[Theorem~1.1]{MaoWen}, Mao \cite[Theorem~1.5]{MaoActa} and Hu and Mao \cite{HuMao}; given those and the lower halves, all eight half laws follow by subtraction. Mao proves the full law of Row~3 by summing the Chen--Xie--He pair to $p-1$ at $z=-\frac18$; here it comes from the partner point $z=-8$ and the reflection, a second elementary proof. Sun's \cite[Conjecture~5.1(ii)]{SunEul}, last display, is equivalent to it given Mao's lower half at $-8$ (see \cite[Remark~1.2]{MaoWZ}). The corollary of Proposition~\ref{prop:partner}(a) is the case $a=1$ of \cite[Conjecture~5.1(ii)]{SunEul} (stated there modulo $p^5$), credited by Sun to Hu's thesis \cite{SunOpen}, and is listed by Cohen and Guillera \cite{CohGui}.
 \end{remark}
 
 \begin{proposition}[the lower half of Row~4]\label{prop:row4}
@@ -484,9 +484,9 @@ With $(\frac12)_h=(p-1)!/(4^hh!)$, $(\frac p2+1)_h\equiv h!(1+\frac p2H_h)\pmod{
 G(h+1,k)\equiv\frac K{h+1-k}\Bigl(1+2pO_k+\frac p2\bigl(H_h-H_{h-k}\bigr)\Bigr)\pmod{p^4}.
 \]
 Put $j=h+1-k$. Then $\sum_{j=1}^h\frac1j(H_h-H_{j-1})=\frac12(H_h^2+H^{(2)}_h)$, and $O_{h+1-j}$ is the sum of $\frac1o$ over odd $o\le p-2j$, which with $o=p-2m$ is $\equiv-\frac12(H_h-H_{j-1})\pmod p$, so $\sum_j\frac1jO_{h+1-j}\equiv-\frac14(H_h^2+H^{(2)}_h)$. Hence
-\[
-\sum_{k=1}^hG(h+1,k)\equiv K\Bigl(H_h-\frac p4H_h^2\Bigr)\equiv(-1)^{h+1}\frac{p^2}2\Bigl(H_h+\frac p4H_h^2\Bigr)\equiv(-1)^{h+1}\frac{p^2}2\bigl(-2q+2pq^2\bigr)\equiv\leg{-1}p\frac{p^2q}{2^{p-1}}\pmod{p^4},
-\]
+\begin{multline*}
+\sum_{k=1}^hG(h+1,k)\equiv K\Bigl(H_h-\frac p4H_h^2\Bigr)\equiv(-1)^{h+1}\frac{p^2}2\Bigl(H_h+\frac p4H_h^2\Bigr)\\\equiv(-1)^{h+1}\frac{p^2}2\bigl(-2q+2pq^2\bigr)\equiv\leg{-1}p\frac{p^2q}{2^{p-1}}\pmod{p^4},
+\end{multline*}
 using $H^{(2)}_h\equiv0$, Lehmer, and $q-pq^2\equiv q/(1+pq)=q/2^{p-1}\pmod{p^2}$. With $p^2q/2^{p-1}=p(1-2^{1-p})$ this gives $S_\lo\equiv\leg{-1}pp(3+1-2^{1-p})$.
 
 The upper half. Mao and Wen proved $S_p\equiv3\leg{-1}pp+3p^3E\pmod{p^4}$ \cite[Theorem~1.2]{MaoWen}; with $3p^3E=6p^3L_{-4}$, $S_\hi=S_p-S_\lo$ is as stated.
@@ -536,17 +536,17 @@ T=\sum_{j=1}^h\frac{(\frac12)_j}{j!}\Bigl(\frac34\Bigr)^j\frac{(-\frac p2)_j}{(-
 
 \begin{proof}
 Divided by $F(n,k)$ the relation is an identity of rational functions: $F(n,k-1)/F(n,k)$, $G(n+1,k)/F(n,k)$ and $G(n,k)/F(n,k)$ are
-\[
-\frac{3(8n-2k+3)(n-k+\frac12)(k-\frac12)}{4(8n-2k+1)(2n+k-\frac12)(n-k+1)},\qquad\frac{18(n-k+\frac12)(2n+k+\frac12)}{36(8n-2k+1)(n-k+1)},\qquad\frac{18n^2}{(8n-2k+1)(2n+k-\frac12)},
-\]
+\begin{gather*}
+\frac{3(8n-2k+3)(n-k+\frac12)(k-\frac12)}{4(8n-2k+1)(2n+k-\frac12)(n-k+1)},\qquad\frac{18(n-k+\frac12)(2n+k+\frac12)}{36(8n-2k+1)(n-k+1)},\\\frac{18n^2}{(8n-2k+1)(2n+k-\frac12)},
+\end{gather*}
 and the identity is checked by clearing denominators. At $k=0$, $(\frac12)_{2n}=4^n(\frac14)_n(\frac34)_n$. As $G(0,k)=0$ for $k\ge1$ and $F(n,k)=0$ for $n<k$, the cut \eqref{eq:cut} with $N=K=h$ gives the first identity. The two terms $F(h,h)$ differ only by $(\frac43)^h36^{-h}$ against $3\cdot16^{-h}$, which is the second identity, and $F_{11}(h,h)\equiv3\leg{-1}pp\pmod{p^4}$ was shown in the proof of Theorem~\ref{thm:row11}. For the single-sum form put $j=h+1-k$ and use $(\frac12)_{p+m}=(\frac12)_p(p+\frac12)_m$ and $(c)_{N-j}=(c)_N(-1)^j/(1-c-N)_j$ with $N=h+1$, $1-\frac12-N=-\frac p2$ and $1-(p+\frac12)-N=-\frac{3p}2$.
 \end{proof}
 
 \begin{proposition}[the $p^2$ digit from the WZ pair]\label{prop:row12p2}
 Put $u=-\frac34$, $X(x)=\sum_{i\le h}x^i/i$, and
-\[
-B_1=\sum_{j=1}^h\binom hju^j\bigl(H_h-H_{h-j}-2H_{j-1}\bigr),\quad B_2=\sum_{j=1}^h\binom hju^j\Bigl(4H^{(2)}_{j-1}-\tfrac12\bigl(H^{(2)}_h-H^{(2)}_{h-j}\bigr)+\tfrac12\bigl(H_h-H_{h-j}-2H_{j-1}\bigr)^2\Bigr).
-\]
+\begin{gather*}
+B_1=\sum_{j=1}^h\binom hju^j\bigl(H_h-H_{h-j}-2H_{j-1}\bigr),\\B_2=\sum_{j=1}^h\binom hju^j\Bigl(4H^{(2)}_{j-1}-\tfrac12\bigl(H^{(2)}_h-H^{(2)}_{h-j}\bigr)+\tfrac12\bigl(H_h-H_{h-j}-2H_{j-1}\bigr)^2\Bigr).
+\end{gather*}
 Then $T\equiv\frac13\bigl(2^{1-p}-1-\frac p2B_1+\frac{p^2}4B_2\bigr)\pmod{p^3}$, exactly $B_1=4^{-h}X(-3)-2\cdot4^{-h}\bigl(H_h-X(4)\bigr)+2X(\frac14)-2H_h$, and $B_1\equiv10q_2-9q_3\pmod p$. Consequently $\sum_{k=1}^hG(h+1,k)\equiv\leg{-3}pp^2(-2q_2+\frac32q_3)\pmod{p^3}$, and $S_\lo\equiv\leg{-3}pp\pmod{p^3}$ follows from Lemma~\ref{lem:row12WZ} alone, without \cite{GuoZudilinMicro}.
 \end{proposition}
 
@@ -560,13 +560,13 @@ Put $\alpha=-\frac p2$. Since $-h-\alpha=\frac12$, the $j$-th term of $T$ is $\f
 Let $w=\sqrt{-3}$ and $\mathcal O=\Z_p[w]$ (unramified at $p$). For a unit $x$ of $\mathcal O/p$, $x^p$ is its image under Frobenius.
 \begin{enumerate}
 \item For $y\in\mathcal O$ with $y$ and $1-y$ units, and $c=\frac y{y-1}$, as polynomials in $x$ over $\mathcal O/p$,
-\[
-\sum_{0<j<k<p}\frac{x^ky^j}{jk}\equiv-y^p\Li_{2,p}(1-x)+(y^p-1)\bigl(\Li_{2,p}(c(1-x))-\Li_{2,p}(c)\bigr)+\Li_{1,p}(y)\Li_{1,p}(x),\qquad\sum_{0<j<k<p}\frac{x^k}{jk}\equiv-\Li_{2,p}(1-x).
-\]
+\begin{gather*}
+\sum_{0<j<k<p}\frac{x^ky^j}{jk}\equiv-y^p\Li_{2,p}(1-x)+(y^p-1)\bigl(\Li_{2,p}(c(1-x))-\Li_{2,p}(c)\bigr)+\Li_{1,p}(y)\Li_{1,p}(x),\\\sum_{0<j<k<p}\frac{x^k}{jk}\equiv-\Li_{2,p}(1-x).
+\end{gather*}
 \item (A finite five-term relation.) For units $x,y$ of $\mathcal O/p$ with $1-x$, $1-y$ units, and $c_x=\frac x{x-1}$, $c_y=\frac y{y-1}$,
-\[
-\Li_{2,p}(xy)\equiv y^p\Li_{2,p}(1-x)+x^p\Li_{2,p}(1-y)+(1-y^p)\bigl(\Li_{2,p}(c_y(1-x))-\Li_{2,p}(c_y)\bigr)+(1-x^p)\bigl(\Li_{2,p}(c_x(1-y))-\Li_{2,p}(c_x)\bigr)-\Li_{1,p}(x)\Li_{1,p}(y).
-\]
+\begin{multline*}
+\Li_{2,p}(xy)\equiv y^p\Li_{2,p}(1-x)+x^p\Li_{2,p}(1-y)+(1-y^p)\bigl(\Li_{2,p}(c_y(1-x))-\Li_{2,p}(c_y)\bigr)\\+(1-x^p)\bigl(\Li_{2,p}(c_x(1-y))-\Li_{2,p}(c_x)\bigr)-\Li_{1,p}(x)\Li_{1,p}(y).
+\end{multline*}
 \item For a unit $x$: $\Li_{2,p}(x)\equiv x^p\Li_{2,p}(\frac1x)$ and $\Li_{2,p}(x)\equiv\Li_{2,p}(1-x)+x^p\Li_{2,p}(1-\frac1x)$.
 \item Let $x=\zeta_6^c2^aw^b$ with $1-x$ of the same form, and $\lambda(x)=aq_2+\frac b2q_3$. Then $x^p\equiv x^\sigma(1+p\lambda(x))\pmod{p^2}$, where $x^\sigma=x$ if $p\equiv1\pmod3$ and $x^\sigma=\bar x$ if $p\equiv2\pmod3$, and $\Li_{1,p}(x)\equiv-x^\sigma\lambda(x)-(1-x)^\sigma\lambda(1-x)\pmod p$.
 \end{enumerate}
@@ -600,11 +600,11 @@ which is $x\Li_{1,p}(xy)-x^p\Li_{1,p}(y)$. Both sides have degree $<p$ in $x$, a
 \begin{theorem}[the half laws of Row~12]\label{thm:row12}
 Let $L=L_{-3}$, $Y=\sum_{j\le h}(-3)^j/j^2$, and $B_1$, $B_2$ as in Proposition~\ref{prop:row12p2}. For every prime $p\ge11$, modulo $p$,
 \begin{align*}
-\text{(i)}&\quad\frac{B_1-(10q_2-9q_3)}p\equiv-\tfrac{17}3q_2^2+2q_2q_3+\tfrac92q_3^2-\tfrac43\Li_{2,p}(-2)-\tfrac12Y\quad\text{($q_\ell$ modulo $p^2$ in $10q_2-9q_3$)},\\
+\text{(i)}&\quad\frac{B_1-(10q_2-9q_3)}p\equiv-\tfrac{17}3q_2^2+2q_2q_3+\tfrac92q_3^2-\tfrac43\Li_{2,p}(-2)-\tfrac12Y,\\
 \text{(ii)}&\quad B_2\equiv\tfrac{102}5q_2^2-\tfrac{156}5q_2q_3+\tfrac{27}2q_3^2-\tfrac{12}5\Li_{2,p}(-2)-\tfrac35Y,\\
 \text{(iii)}&\quad45\leg{-3}pL\equiv-4q_2^2+12q_2q_3+4\Li_{2,p}(-2)+6Y.
 \end{align*}
-Consequently, for every prime $p\ge5$,
+with $q_\ell$ taken modulo $p^2$ in $10q_2-9q_3$ in (i). Consequently, for every prime $p\ge5$,
 \[
 S_\lo\equiv\leg{-3}pp+\frac14p^3L\pmod{p^4},
 \]
@@ -615,18 +615,18 @@ from Lemma~\ref{lem:row12WZ} and finite dilogarithms alone, and, with the law $S
 \emph{(iii).} With $n=p-2$, $L=-B_{n,\chi}/n$ and $B_{n,\chi}=3^{n-1}(B_n(\frac13)-B_n(\frac23))=2\cdot3^{n-1}B_n(\frac13)$, so $L\equiv\frac19B_{p-2}(\frac13)\pmod p$. Since $B_{p-2}(x)$ has $p$-integral coefficients, $\sum_{k\le\lfloor p/3\rfloor}k^{p-3}=(B_{p-2}(\lfloor\frac p3\rfloor+1)-B_{p-2})/(p-2)$ with $\lfloor\frac p3\rfloor+1\equiv\frac23$ or $\frac13$ for $p\equiv1$, $2\pmod3$, which gives $H^{(2)}_{\lfloor p/3\rfloor}\equiv\frac12\leg{-3}pB_{p-2}(\frac13)$ \cite{SunZH}. And $\Li_{2,p}(\zeta_3)+\Li_{2,p}(\zeta_3^{-1})=\sum_{k<p}(3[3\mid k]-1)/k^2\equiv\frac13H^{(2)}_{\lfloor p/3\rfloor}$. Hence $\leg{-3}pL\equiv\frac23\bigl(\Li_{2,p}(\zeta_3)+\Li_{2,p}(\zeta_3^{-1})\bigr)$, and $Y=2(\Li_{2,p}(w)+\Li_{2,p}(-w))$ (split $\sum_{m<p}(w^m+(-w)^m)/m^2$ by parity). The difference of the two sides of (iii) is thus a $\Q(w)$-linear combination of $\Li_{2,p}$ at units $\zeta_6^c2^aw^b$ and of $q_2^2,q_2q_3,q_3^2$, and it is a $\Q(w)$-linear combination of $51$ instances of Lemma~\ref{lem:FE}(2) and~(3) at arguments of this form, with $1-x$, $1-y$ of the same form and with $\Li_{1,p}$ evaluated by Lemma~\ref{lem:FE}(4). The instances depend on $p$ only through $\sigma$, so there is one identity for $p\equiv1$ and one for $p\equiv2\pmod3$. Both identities hold exactly over $\Q(w)$; their coefficients have denominators divisible only by $2,3,5,7$, so the combination is valid for $p\ge11$.
 
 \emph{(i).} The closed form of $B_1$ in Proposition~\ref{prop:row12p2} involves $X(x^2)=\Li_{1,p}(x)+\Li_{1,p}(-x)$ at $x=\pm2,\pm\frac12,\pm w$ and $H_h=X(1)$. By $\Li_{1,p}(x)\equiv Q(x)-p\Li_{2,p}(1-x)\pmod{p^2}$ with $Q(x)=(1-x^p-(1-x)^p)/p$ (which follows from $\binom pk/p\equiv(-1)^{k-1}(1-pH_{k-1})/k\pmod{p^2}$ and the second congruence of Lemma~\ref{lem:FE}(1)), and with $Q(2)+Q(-2)=-3q_3$, $Q(\frac12)+Q(-\frac12)=(2-2^{-p}(1+3^p))/p$, $Q(w)+Q(-w)=-2q_2$, $Q(1)+Q(-1)=-2q_2$, exactly, one gets
-\[
-\frac{B_1-(10q_2-9q_3)}p\equiv-6q_2^2+9q_2q_3-\Li_{2,p}(1-w)-\Li_{2,p}(1+w)+4\Li_{2,p}(2)-2\Li_{2,p}(3)-2\Li_{2,p}(\tfrac12)-2\Li_{2,p}(\tfrac32)\pmod p,
-\]
+\begin{multline*}
+\frac{B_1-(10q_2-9q_3)}p\equiv-6q_2^2+9q_2q_3-\Li_{2,p}(1-w)-\Li_{2,p}(1+w)\\+4\Li_{2,p}(2)-2\Li_{2,p}(3)-2\Li_{2,p}(\tfrac12)-2\Li_{2,p}(\tfrac32)\pmod p,
+\end{multline*}
 the quadratic part coming from $2^{1-p}\equiv1-pq_2$ in the rational terms. Its difference with the right side of (i) is a combination of $40$ instances of Lemma~\ref{lem:FE}(2) and~(3), as for (iii).
 
 \emph{(ii).} Write $B_2=4P_1+2P_2-\frac12P_3+\frac12P_4-2P_5$ with, at $n=h$ and $t=u=-\frac34$, $P_1=\sum_j\binom njt^jH^{(2)}_{j-1}$, $P_2=\sum_j\binom njt^jH_{j-1}^2$, $P_3=\sum_j\binom njt^j(H^{(2)}_n-H^{(2)}_{n-j})$, $P_4=\sum_j\binom njt^j(H_n-H_{n-j})^2$ and $P_5=H_n\sum_j\binom njt^jH_{j-1}-\Psi$, $\Psi=\sum_j\binom njt^jH_{j-1}H_{n-j}$. With $s=1+t$, $N_1(\alpha)=\sum_{m\le n}\alpha^m/m$, $N_2(\alpha)=\sum_{m\le n}\alpha^m/m^2$ and $N_{11}(\alpha,\beta)=\sum_{m\le n}\frac{\alpha^m}m\sum_{i\le m}\frac{\beta^i}i$, the Pascal recurrence $S_g(n)=sS_g(n-1)+t\sum_j\binom{n-1}jt^j(g(j+1)-g(j))$ for $S_g(n)=\sum_j\binom njt^jg(j)$, the identity $\sum_{k\ge1}\binom Nkt^k\phi(k)/k=\sum_{M\le N}\frac1M\sum_{k\ge1}\binom Mkt^k\phi(k)$, and the reflection $j\mapsto n-j$ give exact closed forms for all $n$ and $t$; for instance
 \[
 P_1=s^n\bigl(N_{11}(\tfrac1s,s)-N_{11}(\tfrac1s,1)\bigr)-N_{11}(1,s)+N_{11}(1,1),
 \]
-\[
-\Psi=s^n\bigl(2N_{11}(1,1)-N_{11}(1,\tfrac1s)-N_{11}(\tfrac1s,1)-N_{11}(\tfrac ts,1)-N_{11}(1,\tfrac ts)\bigr)-N_{11}(1,s)+2N_{11}(1,1)-N_{11}(s,1)+N_{11}(s,\tfrac ts)+N_2(t),
-\]
+\begin{multline*}
+\Psi=s^n\bigl(2N_{11}(1,1)-N_{11}(1,\tfrac1s)-N_{11}(\tfrac1s,1)-N_{11}(\tfrac ts,1)-N_{11}(1,\tfrac ts)\bigr)\\-N_{11}(1,s)+2N_{11}(1,1)-N_{11}(s,1)+N_{11}(s,\tfrac ts)+N_2(t),
+\end{multline*}
 and $P_3$, $P_4$ are $t^n$ times the corresponding sums at $\tau=\frac1t$, with $1+\tau=\frac st$. At $t=-\frac34$ the arguments $\alpha,\beta\in\{1,4,\frac14,-3,-\frac13,-\frac34\}$ are squares $A^2$, $B^2$ in $\Q(w)$, and doubling the indices gives exactly $N_1(A^2)=\Li_{1,p}(A)+\Li_{1,p}(-A)$, $N_2(A^2)=2(\Li_{2,p}(A)+\Li_{2,p}(-A))$ and $N_{11}(A^2,B^2)=N_2(A^2B^2)+\sum_{\pm,\pm}\sum_{0<j<k<p}(\pm A)^k(\pm B)^j/(kj)$. Lemma~\ref{lem:FE}(1) evaluates the double sums, (4) the values of $\Li_{1,p}$, and $s^h\equiv1$, $t^h\equiv\leg{-3}p$, $H_h\equiv-2q_2$, $H^{(2)}_h\equiv0\pmod p$. So $B_2$ modulo $p$ is an explicit combination of $\Li_{2,p}$ at units of $\Q(w)$ and of $q_2^2,q_2q_3,q_3^2$, and its difference with the right side of (ii) is a combination of $62$ instances of Lemma~\ref{lem:FE}(2) and~(3), as for (iii).
 
 \emph{The half laws.} By Lemma~\ref{lem:row12WZ}, $S_\lo=F(h,h)+K'T$ with $F(h,h)\equiv\leg{-1}pp(\frac{16}{27})^h=\leg{-3}pp\,(2^{p-1})^2(3^{p-1})^{-3/2}\pmod{p^4}$. For $K'$: $(\frac12)_p=\frac p2(\frac12)_h(1+\frac p2)_h$, $(p+\frac12)_{h+1}/(\frac12)_{h+1}=3\prod_{i<h}(1+\frac{2p}{2i+1})$, $(\frac12)_h/h!=(-4)^{-h}\prod_{k\le h}(1-\frac pk)$, and $\sum_{i<h}\frac1{2i+1}=H_{p-1}-\frac12H_h$, so $K'/p\equiv(-1)^h108^{-h}(1-\frac32pH_h)\equiv\leg{-3}p\bigl(1+p(2q_2-\frac32q_3)\bigr)\pmod{p^2}$. With $T\equiv\frac13(2^{1-p}-1-\frac p2B_1+\frac{p^2}4B_2)\pmod{p^3}$ (Proposition~\ref{prop:row12p2}) and (i), (ii), the coefficient of $p$ in $\leg{-3}pS_\lo/p$ vanishes, and the coefficient of $p^2$ is $-\frac83q_2^2+3q_2q_3-\frac38q_3^2-\frac16B_1'+\frac1{12}B_2=\frac1{90}(-2q_2^2+6q_2q_3+2\Li_{2,p}(-2)+3Y)$, with $B_1'$ the left side of (i); by (iii) this is $\frac14\leg{-3}pL$. This proves the law of $S_\lo$ for $p\ge11$; for $p=5,7$ it is checked directly. Subtracting it from \cite[Theorem~1.1]{Jha} gives $S_\hi$.
@@ -691,28 +691,28 @@ Row & $s$ & $A,B$ & $z$ & $\chi$ & $P_2$ & $c_\hi$ / $c$\\
 \end{table}
 
 \begin{conjecture}[the $L$-value lives in the upper half]\label{conj:upper}
-For each of the twelve unproved rows in the upper part of Table~\ref{tab:halfsplit} and every admissible prime $p$,
+For each of the ten unproved rows in the upper part of Table~\ref{tab:halfsplit} and every admissible prime $p$,
 \[
 S_\hi\equiv\chi(p)\bigl(P_2p^2+P_3p^3\bigr)+c\,p^3L(3-p,\chi)\pmod{p^4},\qquad S_\lo\equiv\chi(p)\bigl(Bp-P_2p^2-P_3p^3\bigr)\pmod{p^4},
 \]
-with $P_2$ as in the table (Fermat quotients taken modulo $p^2$ in the $p^2$ term) and $P_3$ a rational combination of products $q_\ell q_{\ell'}$ and of $\Li_{2,p}(-2)$, $\Li_{2,p}(-4)$, $\Li_{2,p}(-\frac32)$ and, where $S$ requires, finite dilogarithms at other $S$-units; the twelve $P_3$ are listed in \repofile{data/anomalous/outside/halfsplit_survey.txt}.
+with $P_2$ as in the table (Fermat quotients taken modulo $p^2$ in the $p^2$ term) and $P_3$ a rational combination of products $q_\ell q_{\ell'}$ and of $\Li_{2,p}(-2)$, $\Li_{2,p}(-4)$, $\Li_{2,p}(-\frac32)$ and, where $S$ requires, finite dilogarithms at other $S$-units; the ten $P_3$ are listed in \repofile{data/anomalous/outside/halfsplit_survey.txt}.
 \end{conjecture}
 
 The second congruence is equivalent to the first, given \eqref{eq:law}. In the six proved rows the picture is the same, with two variations: in Row~1 the upper half vanishes modulo $p^4$ and the whole $L$-value sits in the lower half, and in Row~3 the auxiliary value $\frac12\leg2pp^3L_{-4}$ moves between the halves. No other $L$-value of the basis moves in any row.
 
 \begin{conjecture}[the positive-$z$ rows]\label{conj:quad}
 For the nine rows in the lower part of Table~\ref{tab:halfsplit}, put $\lambda^\natural=\lambda\bigl(1+(1-\chi_m(p))p\bigr)\bmod p^2$ for each constant $\lambda=\lambda_m(\ell)$, and for $\xi\in\Q(\sqrt m)$ write $\Li_{2,p}(\xi)=\operatorname{Re}+\sqrt m\operatorname{Im}$ in $\F_p[t]/(t^2-m)$. Then $S_\hi\equiv\chi(p)(P_2^\natural p^2+P_3p^3)+c\,p^3L(3-p,\chi)\pmod{p^4}$, where $P_2^\natural$ is $P_2$ of the table written with the $\lambda^\natural$, and $P_3$ is a rational combination of $q_\ell q_{\ell'}$, of $\Li_{2,p}$ at rational $S$-units, of $\lambda q_\ell$, $\lambda\lambda'$, and of $\operatorname{Re}\Li_{2,p}(\xi)$ for $S$-units $\xi$ of $\Q(\sqrt m)$ with $1-\xi$ an $S$-unit. For example, for Row~14,
-\[
-P_3=\tfrac7{24}q_2^2-\tfrac34q_2q_3+\tfrac38q_3^2-\tfrac5{12}\Li_{2,p}(-2)+\lambda q_2+\tfrac32\lambda q_3+10\lambda^2+\tfrac14\operatorname{Re}\Li_{2,p}(-4+\sqrt{-2})-\tfrac12\operatorname{Re}\Li_{2,p}(-1+\sqrt{-2})+\tfrac14\operatorname{Re}\Li_{2,p}(\sqrt{-2}),
-\]
+\begin{multline*}
+P_3=\tfrac7{24}q_2^2-\tfrac34q_2q_3+\tfrac38q_3^2-\tfrac5{12}\Li_{2,p}(-2)+\lambda q_2+\tfrac32\lambda q_3+10\lambda^2\\+\tfrac14\operatorname{Re}\Li_{2,p}(-4+\sqrt{-2})-\tfrac12\operatorname{Re}\Li_{2,p}(-1+\sqrt{-2})+\tfrac14\operatorname{Re}\Li_{2,p}(\sqrt{-2}),
+\end{multline*}
 $\lambda=\lambda_{-2}(3)$; the others are in \repofile{data/anomalous/outside/halfsplit_quadlog.txt} (checked at all admissible $19\le p<1500$).
 \end{conjecture}
 
 \begin{remark}\label{rem:conv}
 (1) For the fields that occur, $L(3-p,\chi_K)$ is itself $\chi_K(p)$ times such a combination, for instance (checked, and for $K=\Q(\sqrt{-3})$ proved in Theorem~\ref{thm:row12}(iii))
-\[
-L_{-4}\equiv\chi_{-4}(p)\operatorname{Re}\Li_{2,p}(i),\qquad L_{-8}\equiv\chi_{-8}(p)\Bigl(\tfrac3{32}q_2^2-\tfrac3{32}\Li_{2,p}(-2)+\tfrac34\operatorname{Re}\Li_{2,p}(\sqrt{-2})+\tfrac1{16}\operatorname{Re}\Li_{2,p}(2\sqrt{-2})\Bigr)\pmod p .
-\]
+\begin{gather*}
+L_{-4}\equiv\chi_{-4}(p)\operatorname{Re}\Li_{2,p}(i),\\L_{-8}\equiv\chi_{-8}(p)\Bigl(\tfrac3{32}q_2^2-\tfrac3{32}\Li_{2,p}(-2)+\tfrac34\operatorname{Re}\Li_{2,p}(\sqrt{-2})+\tfrac1{16}\operatorname{Re}\Li_{2,p}(2\sqrt{-2})\Bigr)\pmod p .
+\end{gather*}
 So where $\chi$ is the character of $\Q(\sqrt m)$ (Rows~12, 14, 18, 19, 20) the coefficient of $L(3-p,\chi)$ in $S_\hi$ can be traded for dilogarithms over $\Q(\sqrt m)$. For Row~12 both $-\frac{17}8$ (no dilogarithms, Theorem~\ref{thm:row12}) and $-\frac{15}8=c$ (with the dilogarithms of Theorem~\ref{thm:row12}(iii)) are valid; in the second form Row~12 also has its whole $L$-value in the upper half. In the five other rows (6, 7, 8, 15, 16) $L(3-p,\chi)$ is not in the span of the basis, so $c_\hi=c$ is forced.
 
 (2) The constants. By Lemma~\ref{lem:halfmid} the $p^2$ digit is a truncated Clausen square at $w=\frac1z$. For $0<z<1$ the point $w>1$ lies beyond the singularity $w=1$, where the archimedean continuation of the upside-down series acquires an imaginary part \cite[Table~4]{GuilleraRogers}; for $z<0$ it does not, and there the $p^2$ digits are Fermat quotients, except in Row~16, which needs a real quadratic constant. For $s=4$ (Rows~14, 18, 19, 20) the field of $\lambda$ is the field of $\chi$ and $\ell$ runs over the primes dividing $z$; for Row~12 the same rule gives $\lambda_{-3}(3)=0$, as $3$ ramifies in $\Q(\sqrt{-3})$, which is why $P_2=0$ there (Proposition~\ref{prop:row12GZ}). For $s=3$ (Rows~6, 8) the field is $\Q(\sqrt{-N})$ with nome $e^{-\pi\sqrt{N/3}}$, $N=8,20$, and $\ell=3$. Rows~7 and~15, where these rules would give $\Q(i)$, in which $3$ is inert, have $\lambda_{-2}(3)$ instead; we have no explanation for them.
@@ -773,12 +773,12 @@ Claude (Anthropic) assisted in mathematical exploration and checking of proofs. 
 
 \begin{thebibliography}{99}
 \bibitem{CDLNS} S.~Chisholm, A.~Deines, L.~Long, G.~Nebe and H.~Swisher, $p$-adic analogues of Ramanujan type formulas for $1/\pi$, \emph{Mathematics} \textbf{1} (2013), 9--30.
-\bibitem{CohGui} H.~Cohen and J.~Guillera, Rational hypergeometric Ramanujan identities for $1/\pi^c$: survey and generalizations, preprint, arXiv:2101.12592 (2021).
+\bibitem{CohGui} H.~Cohen and J.~Guillera, Rational hypergeometric Ramanujan identities for $1/\pi^c$: survey and generalizations, arXiv:2101.12592 (2021).
 \bibitem{Gra04} A.~Granville, The square of the Fermat quotient, \emph{Integers} \textbf{4} (2004), A22.
 \bibitem{Gui02} J.~Guillera, Some binomial series obtained by the WZ-method, \emph{Adv. in Appl. Math.} \textbf{29} (2002), 599--603; arXiv:math/0503345.
 \bibitem{Gui09} J.~Guillera, On WZ-pairs which prove Ramanujan series, \emph{Ramanujan J.} \textbf{22} (2010), 249--259; arXiv:0904.0406.
 \bibitem{GuilleraRogers} J.~Guillera and M.~Rogers, Ramanujan series upside-down, \emph{J. Aust. Math. Soc.} \textbf{97} (2014), 78--106, doi:10.1017/S1446788714000147.
-\bibitem{GZdiv} J.~Guillera and W.~Zudilin, ``Divergent'' Ramanujan-type supercongruences, \emph{Proc. Amer. Math. Soc.} \textbf{140} (2012), 765--777; arXiv:1004.4337.
+\bibitem{GZdiv} J.~Guillera and W.~Zudilin, ``Divergent'' Ramanujan-type supercongruences, \emph{Proc. Amer. Math. Soc.} \textbf{140} (2012), 765--777, doi:10.1090/S0002-9939-2011-10950-X; arXiv:1004.4337.
 \bibitem{GuoZudilinMicro} V.~J.~W.~Guo and W.~Zudilin, A $q$-microscope for supercongruences, \emph{Adv. Math.} \textbf{346} (2019), 329--358, doi:10.1016/j.aim.2019.02.008; arXiv:1803.01830.
 \bibitem{HuMao} D.-W.~Hu and G.-S.~Mao, On an extension of a van Hamme supercongruence, \emph{Ramanujan J.} \textbf{42} (2017), 713--723 (not seen by us; cited after \cite{MaoZhang,LiWang}).
 \bibitem{Jha} S.~K.~Jha, Rational Ramanujan series for $1/\pi$ modulo fourth powers of primes, preprint (2026); \texttt{manuscript/main.pdf} in \cite{Repo}.
@@ -786,10 +786,10 @@ Claude (Anthropic) assisted in mathematical exploration and checking of proofs. 
 \bibitem{Leh} E.~Lehmer, On congruences involving Bernoulli numbers and the quotients of Fermat and Wilson, \emph{Ann. of Math. (2)} \textbf{39} (1938), 350--360.
 \bibitem{LiWang} S.-X.~Li and S.-D.~Wang, $q$-analogues of Van Hamme's (K.2) supercongruence and its refinement, arXiv:2612.20892 (2026).
 \bibitem{LongPJM} L.~Long, Hypergeometric evaluation identities and supercongruences, \emph{Pacific J. Math.} \textbf{249} (2011), 405--418, doi:10.2140/pjm.2011.249.405; arXiv:0912.0197.
-\bibitem{MaoWZ} G.-S.~Mao, Proof of two supercongruences by the Wilf--Zeilberger method, arXiv:1911.01790 (the arXiv record gives the published version as doi:10.1016/j.jsc.2021.04.001).
+\bibitem{MaoWZ} G.-S.~Mao, Proof of two supercongruences by the Wilf--Zeilberger method, \emph{J. Symbolic Comput.} (2021), doi:10.1016/j.jsc.2021.04.001; arXiv:1911.01790.
 \bibitem{MaoActa} G.-S.~Mao, Proof of two supercongruences of truncated hypergeometric series ${}_4F_3$, \emph{Acta Math. Sin. (Engl. Ser.)} \textbf{40} (2024), 1015--1028, doi:10.1007/s10114-023-1152-8; arXiv:1910.09983.
-\bibitem{MaoWen} G.-S.~Mao and C.-W.~Wen, Proof of two supercongruences conjectured by Z.-W.~Sun, arXiv:1910.00779.
-\bibitem{MaoZhang} G.-S.~Mao and T.~Zhang, Proof of Sun's conjectures on super congruences and the divisibility of certain binomial sums, \emph{Ramanujan J.} \textbf{50} (2019), 1--11; arXiv:1511.05553.
+\bibitem{MaoWen} G.-S.~Mao and C.-W.~Wen, Proof of two supercongruences conjectured by Z.-W.~Sun, \emph{Ramanujan J.} (2021), doi:10.1007/s11139-021-00400-3; arXiv:1910.00779.
+\bibitem{MaoZhang} G.-S.~Mao and T.~Zhang, Proof of Sun's conjectures on super congruences and the divisibility of certain binomial sums, \emph{Ramanujan J.} \textbf{50} (2019), 1--11, doi:10.1007/s11139-019-00138-z; arXiv:1511.05553.
 \bibitem{OsburnZudilin} R.~Osburn and W.~Zudilin, On the (K.2) supercongruence of Van Hamme, \emph{J. Math. Anal. Appl.} \textbf{433} (2016), 706--711, doi:10.1016/j.jmaa.2015.08.009; arXiv:1504.01976.
 \bibitem{SunEul} Z.-W.~Sun, Super congruences and Euler numbers, \emph{Sci. China Math.} \textbf{54} (2011), 2509--2535; arXiv:1001.4453.
 \bibitem{SunVHM} Z.-W.~Sun, A refinement of a congruence result by van Hamme and Mortenson, \emph{Illinois J. Math.} \textbf{56} (2012), 967--979; arXiv:1011.1902.
