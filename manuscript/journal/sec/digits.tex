@@ -6072,16 +6072,35 @@ Modulo $p$, $(p-1)4^{-h}\equiv-1$ and $\binom{h-1}t\equiv(-1)^t\frac{(3/2)_t}{t!
 (3) If $p\equiv1\pmod4$, $\Sigma_A$ is the sum over $t=2i$, $i\le m-1$, and $\frac34\equiv-3m$, $\frac54\equiv1-m$ give $\frac{(3/4)_i}{(5/4)_i}\equiv\binom{3m}{2m+1}/\binom{3m-i}{2m+1}$; with $j=3m-i=2m+1+r$, $\binom j{2m+1}=\binom{2m+1+r}r\equiv\frac{(3/2)_r}{r!}=\frac{(2r+1)\binom{2r}r}{4^r}$, and $\binom{3m}{2m+1}^2=\bigl(\frac m{2m+1}\bigr)^2\binom{3m}m^2\equiv-\frac14\Gamma_p(\frac14)^4$. If $p\equiv3\pmod4$, $\Sigma_A$ is the sum over $t=2i+1$, $i\le m-1$, and $\frac54\equiv m+2$, $\frac74\equiv1-m$ give the stated form.
 \end{proof}
 
-\begin{observation}[the two remaining laws, and the cancellation]\label{obs:L8gammasplit}
-At every prime $11\le p<400$ ($74$ primes), with $E=E_{p-3}$ and $\chi=\chi_{-4}(p)$,
+\begin{proposition}[the law for $\Sigma_A$]\label{prop:L8SigmaA}
+Let $p\ge11$, $E=E_{p-3}$ and $\chi=\chi_{-4}(p)$. Then $\mathcal T_p\equiv-E_{p-3}\pmod p$ for $p\equiv1\pmod4$, and
 \[
-\Sigma_A\equiv-\frac14\chi E\,\Gamma_p(\tfrac14)^4\ (p\equiv1\bmod4),\qquad \Sigma_A\equiv6\chi E\,\Gamma_p(\tfrac14)^{-4}-\frac34\ (p\equiv3\bmod4)\pmod p,
+\Sigma_A\equiv-\frac14\chi E\,\Gamma_p(\tfrac14)^4\ \ (p\equiv1\bmod4),\qquad \Sigma_A\equiv6\chi E\,\Gamma_p(\tfrac14)^{-4}-\frac34\ \ (p\equiv3\bmod4)\pmod p .
 \]
-so for $p\equiv1\pmod4$ the law is $\mathcal T_p\equiv-E_{p-3}\pmod p$, a congruence for a quarter-range sum of inverse squared central binomials; and
+\end{proposition}
+
+\begin{proof}
+Put $N=h-1=\frac{p-3}2$ and $A=\sum_{j=0}^N\binom Nj^{-2}$; the proof of Lemma~\ref{lem:leg576Eh} shows $A\equiv-2E\pmod p$. If $p\equiv1\pmod4$, $N=2m-1$. For $r\le N$, $\binom{2r}r\equiv(-4)^r\binom hr$ and $\binom hr=\frac h{h-r}\binom{h-1}r\equiv\frac1{2r+1}\binom Nr$ (as $h\equiv-\frac12$), so the $r$-th term of $\mathcal T_p$ is $\equiv\binom Nr^{-2}$; the terms $r<m$ are the lower half of $A$, which is symmetric under $r\mapsto N-r$ and has no middle term, so $\mathcal T_p\equiv\frac A2\equiv-E$, and Proposition~\ref{prop:L8gammasplit}(3) gives the law. If $p\equiv3\pmod4$, $N=2m$ and $\frac{(m+1+i)!\,(m-1-i)!}{(m+1)!\,(m-1)!}=\binom{2m}{m+1}\big/\binom{2m}{m+1+i}$, so by Proposition~\ref{prop:L8gammasplit}(3) $\Sigma_A\equiv\frac16\binom{2m}{m+1}^2\sum_{j=m+1}^{2m}\binom{2m}j^{-2}=\frac1{12}\binom{2m}{m+1}^2\bigl(A-\binom{2m}m^{-2}\bigr)$. Here $\binom{2m}{m+1}=\frac m{m+1}\binom{2m}m\equiv-3\binom{2m}m$, since $4m\equiv-3$; and $\binom{2m}m^2=(h-1)!^2/m!^4\equiv4\,\Gamma_p(\frac14)^{-4}$, since $h!^2\equiv1$, $h\equiv-\frac12$, and $\Gamma_p(\frac14)=\Gamma_p(m+1)=\pm m!$. So $\Sigma_A\equiv\frac34\bigl(-2E\binom{2m}m^2-1\bigr)\equiv-6E\,\Gamma_p(\frac14)^{-4}-\frac34$.
+\end{proof}
+
+\begin{remark}[a closed form behind $A\equiv-2E_{p-3}$]\label{rem:L8invbinom}
+The congruence for $A$ also follows from an exact identity. For $N\ge0$,
+\[
+\sum_{j=0}^N\binom Nj^{-2}=\frac{12(N+1)^2}{(N+3)\binom{2N+4}{N+1}}\sum_{K=1}^{N+1}\frac{\binom{2K}K}{2K}.
+\]
+Both sides equal $1$ at $N=0$ and satisfy $2(N+1)^2(2N+5)A(N+1)-(N+2)^3A(N)=6(N+1)^2(N+2)$: for the right side this is a check on the ratios of the prefactor, and for the left side, with $G(j)=(2j-3N-6)(N+1)^2\binom{N+1}j^{-2}$,
+\[
+2(2N+5)(N+1)^2\tbinom{N+1}j^{-2}-(N+2)^3\tbinom Nj^{-2}=G(j+1)-G(j)\qquad(0\le j\le N),
+\]
+which after division by $(N+1)^2\binom{N+1}j^{-2}$ is the polynomial identity $(2j-3N-4)(j+1)^2-(2j+N+4)(N+1-j)^2=-(N+2)^3$; summing over $j$ gives the recurrence. At $N=\frac{p-3}2$, $p$ times the prefactor is $\equiv-\frac32(-1)^{(p+1)/2}\pmod p$, since $N+1=h$, $h^2\equiv\frac14$, $h+2\equiv\frac32$ and $\binom{p+1}h/p\equiv-\frac43(-1)^{(p+1)/2}$; the sum is $\frac12\sum_{k=1}^h\binom{2k}k/k$, and Sun's congruence $\sum_{k=1}^h\binom{2k}k/k\equiv(-1)^{(p+1)/2}\frac83pE_{p-3}\pmod{p^2}$ \cite[Theorem~1.1, (1.2)]{SunEul} gives $A\equiv-2E_{p-3}$ again. The identity, the certificate, Sun's congruence and Proposition~\ref{prop:L8SigmaA} are checked in \repofile{scripts/L8\_micro/g64\_invbinom.py} (\repofile{data/anomalous/outside/g64\_invbinom.txt}; $11\le p<400$ for the proposition).
+\end{remark}
+
+\begin{observation}[the remaining law, and the cancellation]\label{obs:L8gammasplit}
+At every prime $11\le p<400$ ($74$ primes), with $E=E_{p-3}$ and $\chi=\chi_{-4}(p)$,
 \[
 Y_p\equiv-\frac{\tilde q_2}2+p\Bigl(\frac38q_p(2)^2-\frac{1-\chi}2\cdot\frac1{32}\Gamma_p(\tfrac14)^4\Bigr)\pmod{p^2}.
 \]
-With the $S_A$ congruence these give (G$_{64}$): $S_A\Sigma_A\equiv p\bigl(\frac14\chi E-\frac{1-\chi}2\cdot\frac1{32}\Gamma_p(\frac14)^4\bigr)$, and the $\Gamma_p$ terms cancel against those of $Y_p$. So the $p$-adic Gamma values of $S_A$ enter (G$_{64}$) only through $S_A\Sigma_A$; for $p\equiv1\pmod4$ they cancel inside that product, which carries the whole $L$-value term $-\frac p4\chi E$, while $Y_p$ carries the Fermat quotients. For $p\equiv3\pmod4$ the same holds up to the term $\frac p{32}\Gamma_p(\frac14)^4$, which appears in both pieces with the same sign and cancels in $Y_p-S_A\Sigma_A$. Thus (G$_{64}$) follows from three congruences, each with its own law: the $S_A$ congruence (equivalently $X_p\equiv0$, Observation~\ref{obs:L8SAX}), the law for $\Sigma_A$ (for $p\equiv1\pmod4$, $\mathcal T_p\equiv-E_{p-3}$), and the law for $Y_p$. All of them, the exact identity, the proved parts of Proposition~\ref{prop:L8gammasplit} and the cancellation are checked in \repofile{scripts/L8\_micro/g64\_gamma\_split.py} (\repofile{data/anomalous/outside/g64\_gamma\_split.txt}).
+With the $S_A$ congruence and Proposition~\ref{prop:L8SigmaA} this gives (G$_{64}$): $S_A\Sigma_A\equiv p\bigl(\frac14\chi E-\frac{1-\chi}2\cdot\frac1{32}\Gamma_p(\frac14)^4\bigr)$, and the $\Gamma_p$ terms cancel against those of $Y_p$. So the $p$-adic Gamma values of $S_A$ enter (G$_{64}$) only through $S_A\Sigma_A$; for $p\equiv1\pmod4$ they cancel inside that product, which carries the whole $L$-value term $-\frac p4\chi E$, while $Y_p$ carries the Fermat quotients. For $p\equiv3\pmod4$ the same holds up to the term $\frac p{32}\Gamma_p(\frac14)^4$, which appears in both pieces with the same sign and cancels in $Y_p-S_A\Sigma_A$. Thus (G$_{64}$) follows from two congruences that remain open, each with its own law: the $S_A$ congruence (equivalently $X_p\equiv0$, Observation~\ref{obs:L8SAX}) and the law for $Y_p$. Both, the exact identity, the proved parts of Proposition~\ref{prop:L8gammasplit} and the cancellation are checked in \repofile{scripts/L8\_micro/g64\_gamma\_split.py} (\repofile{data/anomalous/outside/g64\_gamma\_split.txt}).
 \end{observation}
 
 

@@ -1,0 +1,5 @@
+# scripts/L8_micro/g64_invbinom.py 400  (2026-12-30, brief D round 4)
+(1) closed form, N<=60: True
+    telescoping certificate, N<40: True
+(2) A((p-3)/2) == -2E_(p-3) mod p: 75/75;  Sun (1.2) mod p^2: 75/75   (7<=p<400)
+(3) Sigma_A law (now proved): 74/74;  T_p == -E_(p-3) (p==1 mod 4): 36  (11<=p<400)
