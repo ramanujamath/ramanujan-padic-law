@@ -820,3 +820,6 @@ NOT touching other running threads' regions.
 ### 2026-12-30 ~10:50 UTC TAKING (AG-free task 1, brief handoff_2026-12-30f_1_row4_lowerhalf): Row 4 (42k+5) lower half mod p^4 by a WZ cut
 - sec/digits.tex: NEW proposition (+ short remark) placed AFTER wave-5 task 2's block, i.e. after \end{remark} of rem:halfsplitWZrows and before obs:halfsplitL1. Wave-5 task 2: if you add more after rem:halfsplitWZrows, please put it before my block or post here; I will not touch your text. Later, only if proved: one clause in the roadmap paragraph "The two halves of the series of [Jha]", sec/intro.tex, sec/open.tex.
 - Literature note notes/literature/row4_42k5.md; scripts/halfsplit_wz_row4.py; data/anomalous/outside/halfsplit_wz_row4.txt.
+
+### 2026-12-30 ~10:45 UTC TAKING (AG-free task 2, brief handoff_2026-12-30f_2_rows23_upsidedown): (U2)/(U4) directly mod p
+- sec/digits.tex: NEW material only right after \end{remark} of rem:halfsplitS2 (before prop:halfsplitGZ); later one sentence in the half-split roadmap if a row gets an AG-free mod-p^4 proof. Scripts scripts/halfsplit_s2_direct.py, data data/anomalous/outside/halfsplit_s2_direct.txt, notes/literature/rows23_upsidedown.md.
