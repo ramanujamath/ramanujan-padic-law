@@ -1,0 +1,173 @@
+Half-split survey for Rows 1-25 of Table tab:series of the main paper (levels 4, 3, 2; families s = 2, 3, 4).
+PMAX=1200
+Row 1: s=2, (4n+1) z=-1, chi_-4, c=2;  S=[2, 3];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 53243 terms
+  hi: p^2 = chi*[0]
+         p^3 = chi*[0]  +  0    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 0 of c=2 (none); auxiliary L-terms moving: none; q/Li part moving: none
+Row 2: s=2, (6n+1) z=1/4, chi_-4, c=-2;  S=[2, 3];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 53243 terms
+  hi: p^2 = chi*[0]
+         p^3 = chi*[0]  +  (-2)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: -2 of c=-2 (all); auxiliary L-terms moving: none; q/Li part moving: none
+Row 3: s=2, (6n+1) z=-1/8, chi_-8, c=1;  S=[2, 3];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 53243 terms
+  hi: p^2 = chi*[0]
+         p^3 = chi*[0]  +  (1)*L(chi) + (-1/2)*chi8(p)L(chi-4)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 1 of c=1 (all); auxiliary L-terms moving: {'chi8(p)L(chi-4)': '-1/2'}; q/Li part moving: none
+Row 4: s=2, (42n+5) z=1/64, chi_-4, c=-2;  S=[2, 3, 7];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 53243 terms
+  hi: p^2 = chi*[0]
+         p^3 = chi*[0]  +  (-2)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: -2 of c=-2 (all); auxiliary L-terms moving: none; q/Li part moving: none
+Row 5: s=3, (5n+1) z=-9/16, chi_-3, c=5/2;  S=[2, 3, 5];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 35463 terms
+  hi: p^2 = chi*[(1/3)*q2 + (-1/2)*q3]
+         p^3 = chi*[(-5/9)*q2q2 + (1/2)*q2q3 + (3/8)*q3q3 + (2/9)*Li(-2)]  +  (5/2)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 5/2 of c=5/2 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(1/3)*q2 + (-1/2)*q3];  p^3: NO LAW (79/189) in 16 features
+  top: p^2 = chi*[0];  p^3: NO LAW (79/189) in 16 features
+Row 6: s=3, (6n+1) z=1/2, chi_-3, c=-15/4;  S=[2, 3];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 35463 terms
+  hi: p^2 = chi*[(6)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (65/189) in 11 features
+  mid: p^2 = chi*[(6)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (63/189) in 11 features
+  top: p^2 = chi*[0];  p^3: NO LAW (56/189) in 8 features
+Row 7: s=3, (15n+2) z=2/27, chi_-4, c=-20/9;  S=[2, 3, 5];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 35463 terms
+  hi: p^2 = chi*[(6)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (91/189) in 20 features
+  mid: p^2 = chi*[(6)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (91/189) in 20 features
+  top: p^2 = chi*[0];  p^3: NO LAW (79/189) in 16 features
+Row 8: s=3, (33n+4) z=4/125, chi_-3, c=-78/25;  S=[2, 3, 5, 11];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 35463 terms
+  hi: p^2 = chi*[(12)*lam[-5](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=3: (u,v,w)=(2, 1, 1), e=2, l=5: (u,v,w)=(0, 1, 1), e=1);  p^3: NO LAW (123/189) in 31 features
+  mid: p^2 = chi*[(12)*lam[-5](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=3: (u,v,w)=(2, 1, 1), e=2, l=5: (u,v,w)=(0, 1, 1), e=1);  p^3: NO LAW (123/189) in 31 features
+  top: p^2 = chi*[0];  p^3: NO LAW (108/189) in 26 features
+Row 9: s=3, (51n+7) z=-1/16, chi_-3, c=15/2;  S=[2, 3, 17];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 35463 terms
+  hi: p^2 = chi*[(-3)*q2 + (3/2)*q3]
+         p^3 = chi*[(5)*q2q2 + (-3/2)*q2q3 + (-15/8)*q3q3 + (-2)*Li(-2)]  +  (15/2)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 15/2 of c=15/2 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(-3)*q2 + (3/2)*q3];  p^3: NO LAW (76/189) in 15 features
+  top: p^2 = chi*[0];  p^3: NO LAW (76/189) in 15 features
+Row 10: s=3, (9n+1) z=-1/80, chi_-15, c=1/4;  S=[2, 3, 5];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 35463 terms
+  hi: p^2 = chi*[(1/15)*q2 + (-3/10)*q3 + (1/6)*q5]
+         p^3 = chi*[(1/75)*q2q2 + (23/50)*q2q3 + (-1/6)*q2q5 + (99/200)*q3q3 + (-1/4)*q3q5 + (-1/8)*q5q5 + (4/15)*Li(-2) + (-4/75)*Li(-4) + (-4/25)*Li(-3/2)]  +  (1/4)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 1/4 of c=1/4 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(1/15)*q2 + (-3/10)*q3 + (1/6)*q5];  p^3: NO LAW (79/189) in 16 features
+  top: p^2 = chi*[0];  p^3: NO LAW (79/189) in 16 features
+Row 11: s=4, (20n+3) z=-1/4, chi_-4, c=6;  S=[2, 3, 5];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 26573 terms
+  hi: p^2 = chi*[(-1)*q2]
+         p^3 = chi*[(1)*q2q2]  +  (6)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 6 of c=6 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(-1)*q2];  p^3: NO LAW (80/189) in 16 features
+  top: p^2 = chi*[0];  p^3: NO LAW (78/189) in 16 features
+Row 12: s=4, (8n+1) z=1/9, chi_-3, c=-15/8;  S=[2, 3];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 26573 terms
+  hi: p^2 = chi*[0]
+         p^3 = chi*[0]  +  (-17/8)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: -17/8 of c=-15/8 (part); auxiliary L-terms moving: none; q/Li part moving: none
+  mid: p^2 = chi*[0];  p^3: NO LAW (54/189) in 8 features
+  top: p^2 = chi*[0];  p^3: NO LAW (55/189) in 8 features
+Row 13: s=4, (28n+3) z=-1/48, chi_-3, c=15/8;  S=[2, 3, 7];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 26573 terms
+  hi: p^2 = chi*[(2/3)*q2 + (-1/2)*q3]
+         p^3 = chi*[(-13/9)*q2q2 + (1)*q2q3 + (3/8)*q3q3 + (4/9)*Li(-2)]  +  (15/8)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 15/8 of c=15/8 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(2/3)*q2 + (-1/2)*q3];  p^3: NO LAW (79/189) in 16 features
+  top: p^2 = chi*[0];  p^3: NO LAW (78/189) in 16 features
+Row 14: s=4, (10n+1) z=1/81, chi_-8, c=-1/3;  S=[2, 3, 5];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 26573 terms
+  hi: p^2 = chi*[(-1)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (90/189) in 20 features
+  mid: p^2 = chi*[(-1)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (90/189) in 20 features
+  top: p^2 = chi*[0];  p^3: NO LAW (80/189) in 16 features
+Row 15: s=4, (7n+1) z=32/81, chi_-4, c=-10/3;  S=[2, 3, 7];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 26573 terms
+  hi: p^2 = chi*[(-4)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (91/189) in 20 features
+  mid: p^2 = chi*[(-4)*lam[-2](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1);  p^3: NO LAW (91/189) in 20 features
+  top: p^2 = chi*[0];  p^3: NO LAW (79/189) in 16 features
+Row 16: s=4, (65n+8) z=-256/3969, chi_-7, c=20/3;  S=[2, 3, 5, 7, 13];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 26573 terms
+  hi: p^2 = chi*[(-12)*b7 + (32)*lam[7](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(3, 1, 1), e=1, l=3: (u,v,w)=(2, 1, 1), e=1, l=7: (u,v,w)=(0, 1, 1), e=1);  p^3: NO LAW (149/189) in 51 features
+  mid: p^2 = chi*[(-12)*b7 + (32)*lam[7](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(3, 1, 1), e=1, l=3: (u,v,w)=(2, 1, 1), e=1, l=7: (u,v,w)=(0, 1, 1), e=1);  p^3: NO LAW (149/189) in 51 features
+  top: p^2 = chi*[0];  p^3: NO LAW (148/189) in 39 features
+Row 17: s=4, (260n+23) z=-1/324, chi_-4, c=10/3;  S=[2, 3, 5, 13];  188 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 188/188 primes, 26568 terms
+  hi: p^2 = chi*[(3)*q2 + (-2)*q3]
+         p^3 = chi*[(-17/3)*q2q2 + (2)*q2q3 + (3)*q3q3 + (8/3)*Li(-2)]  +  (10/3)*L(chi)    (188/188)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 188/188
+  => L(3-p,chi) in hi: 10/3 of c=10/3 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(3)*q2 + (-2)*q3];  p^3: NO LAW (106/188) in 25 features
+  top: p^2 = chi*[0];  p^3: NO LAW (106/188) in 25 features
+Row 18: s=4, (40n+3) z=1/2401, chi_-3, c=-45/392;  S=[2, 3, 5, 7];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 26573 terms
+  hi: p^2 = chi*[(2/3)*lam[-3](7)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=3: (u,v,w)=(3, 1, 2), e=1, l=7: (u,v,w)=(5, 1, 2), e=1);  p^3: NO LAW (126/189) in 32 features
+  mid: p^2 = chi*[(2/3)*lam[-3](7)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=3: (u,v,w)=(3, 1, 2), e=1, l=7: (u,v,w)=(5, 1, 2), e=1);  p^3: NO LAW (126/189) in 32 features
+  top: p^2 = chi*[0];  p^3: NO LAW (112/189) in 27 features
+Row 19: s=4, (280n+19) z=1/9801, chi_-11, c=-5/24;  S=[2, 3, 5, 7, 11];  188 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 188/188 primes, 26569 terms
+  hi: p^2 = chi*[(8)*lam[-11](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=3: (u,v,w)=(1, 1, 2), e=1, l=5: (u,v,w)=(3, 1, 2), e=1, l=11: (u,v,w)=(0, 2, 2), e=1);  p^3: NO LAW (149/188) in 51 features
+  mid: p^2 = chi*[(8)*lam[-11](3)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=3: (u,v,w)=(1, 1, 2), e=1, l=5: (u,v,w)=(3, 1, 2), e=1, l=11: (u,v,w)=(0, 2, 2), e=1);  p^3: NO LAW (149/188) in 51 features
+  top: p^2 = chi*[0];  p^3: NO LAW (147/188) in 39 features
+Row 20: s=4, (26390n+1103) z=1/96059601, chi_-8, c=-5/1089;  S=[2, 3, 5, 7, 11, 13, 29];  187 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 187/187 primes, 26291 terms
+  hi: p^2 = chi*[(2)*lam[-2](3) + (-3)*lam[-2](11)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1, l=11: (u,v,w)=(3, 1, 1), e=1);  p^3: NO LAW (139/187) in 36 features
+  mid: p^2 = chi*[(2)*lam[-2](3) + (-3)*lam[-2](11)]  (lam[m](l) = (1/e) sqrt(m)-coefficient of log_p(alpha^(p^2-1))/(p(p+1)), alpha = (u+v sqrt m)/w of norm +-l^e: l=2: (u,v,w)=(0, 1, 1), e=1, l=3: (u,v,w)=(1, 1, 1), e=1, l=11: (u,v,w)=(3, 1, 1), e=1);  p^3: NO LAW (138/187) in 36 features
+  top: p^2 = chi*[0];  p^3: NO LAW (91/187) in 20 features
+Row 21: s=4, (21460n+1123) z=-1/777924, chi_-4, c=50/147;  S=[2, 3, 5, 7, 29, 37];  186 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 186/186 primes, 26277 terms
+  hi: p^2 = chi*[(-1)*q2 + (-10)*q3 + (6)*q7]
+         p^3 = chi*[(-41/7)*q2q2 + (278/7)*q2q3 + (-6)*q2q7 + (27)*q3q3 + (-12)*q3q7 + (-9)*q7q7 + (8)*Li(-2) + (-24/7)*Li(-6) + (24/7)*Li(-4/3)]  +  (50/147)*L(chi)    (186/186)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 186/186
+  => L(3-p,chi) in hi: 50/147 of c=50/147 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(-1)*q2 + (-10)*q3 + (6)*q7];  p^3: NO LAW (146/186) in 48 features
+  top: p^2 = chi*[0];  p^3: NO LAW (147/186) in 48 features
+Row 22: s=4, (644n+41) z=-1/25920, chi_-20, c=1/6;  S=[2, 3, 5, 7, 23];  187 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 187/187 primes, 26558 terms
+  hi: p^2 = chi*[(-9/5)*q2 + (2/5)*q3 + (1/2)*q5]
+         p^3 = chi*[(22/3)*q2q2 + (-22/25)*q2q3 + (-3/2)*q2q5 + (-9/25)*q3q3 + (-1)*q3q5 + (-3/8)*q5q5 + (-4/3)*Li(-2) + (-8/25)*Li(-4) + (-8/25)*Li(-3/2)]  +  (1/6)*L(chi)    (187/187)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 187/187
+  => L(3-p,chi) in hi: 1/6 of c=1/6 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(-9/5)*q2 + (2/5)*q3 + (1/2)*q5];  p^3: NO LAW (136/187) in 35 features
+  top: p^2 = chi*[0];  p^3: NO LAW (135/187) in 35 features
+Row 23: s=3, (615n+53) z=-1/1024, chi_-3, c=15/4;  S=[2, 3, 5, 41];  187 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 187/187 primes, 35433 terms
+  hi: p^2 = chi*[(-12)*q2 + (15/2)*q3]
+         p^3 = chi*[(46)*q2q2 + (-30)*q2q3 + (-75/8)*q3q3 + (-16)*Li(-2)]  +  (15/4)*L(chi)    (187/187)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 187/187
+  => L(3-p,chi) in hi: 15/4 of c=15/4 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(-12)*q2 + (15/2)*q3];  p^3: NO LAW (102/187) in 24 features
+  top: p^2 = chi*[0];  p^3: NO LAW (103/187) in 24 features
+Row 24: s=3, (165n+13) z=-1/3024, chi_-7, c=5/18;  S=[2, 3, 5, 7, 11];  189 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 189/189 primes, 35463 terms
+  hi: p^2 = chi*[(5/7)*q2 + (3/7)*q3 + (-1/2)*q7]
+         p^3 = chi*[(-29/21)*q2q2 + (-97/49)*q2q3 + (1/2)*q2q7 + (-75/49)*q3q3 + (3/2)*q3q7 + (3/8)*q7q7 + (8/21)*Li(-2) + (10/49)*Li(-6) + (-6/49)*Li(-4/3)]  +  (5/18)*L(chi)    (189/189)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 189/189
+  => L(3-p,chi) in hi: 5/18 of c=5/18 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(5/7)*q2 + (3/7)*q3 + (-1/2)*q7];  p^3: NO LAW (147/189) in 39 features
+  top: p^2 = chi*[0];  p^3: NO LAW (148/189) in 39 features
+Row 25: s=3, (14151n+827) z=-1/250000, chi_-3, c=39/50;  S=[2, 3, 5, 53, 89];  186 primes 19<=p<1200
+  lem:halftop (a_(p-j) == -mu_s p^3/(j^3 a_j) mod p^4, top range = 1<=j<=p/s): 186/186 primes, 35142 terms
+  hi: p^2 = chi*[(9)*q2 + (15/2)*q3 + (-9)*q5]
+         p^3 = chi*[(-247/5)*q2q2 + (-219/10)*q2q3 + (9)*q2q5 + (-807/40)*q3q3 + (27/2)*q3q5 + (18)*q5q5 + (-10)*Li(-2) + (36/5)*Li(-4) + (72/5)*Li(-3/2)]  +  (39/50)*L(chi)    (186/186)
+  lo: S_lo == B chi p - (hi law) + c p^3 L(3-p,chi): 186/186
+  => L(3-p,chi) in hi: 39/50 of c=39/50 (all); auxiliary L-terms moving: none; q/Li part moving: yes
+  mid: p^2 = chi*[(9)*q2 + (15/2)*q3 + (-9)*q5];  p^3: NO LAW (123/186) in 31 features
+  top: p^2 = chi*[0];  p^3: NO LAW (123/186) in 31 features
+Extras
+  Row 1: sum_(j<=h) (4j-1) (-64)^j/(j^3 C(2j,j)^3) == (8/z) * [S_hi/p^3 law]  (mod p): 189/189
+  Row 2: sum_(j<=h) (6j-1) (256)^j/(j^3 C(2j,j)^3) == (8/z) * [S_hi/p^3 law]  (mod p): 189/189
+  Row 3: sum_(j<=h) (6j-1) (-512)^j/(j^3 C(2j,j)^3) == (8/z) * [S_hi/p^3 law]  (mod p): 189/189
+  Row 4: sum_(j<=h) (42j-5) (4096)^j/(j^3 C(2j,j)^3) == (8/z) * [S_hi/p^3 law]  (mod p): 189/189
+  lam[-2](3) in span of eps(p) q_p(l) (48 features): best fit 174/189 primes -> no
