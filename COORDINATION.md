@@ -720,3 +720,11 @@ NOT touching other running threads' regions.
 - DONE (2026-12-29): thm:legYred — Y law for the five rational Leg series reduced to Omega(tau_z) (same open statement as L8); lem:legepw proved uniformly (W-hat(0)=1/(12c)).
 - 2026-12-29 DONE: rem:rhoall(3): Leg54 good-side p^4 law at 1/8748 is Row 10 of main paper (proved); added Guillera extended-series archimedean twin (x^3 coeff pi|D|^{3/2}L(2,chi_D)).
 - 2026-12-29 DONE: rem:rhoall(3) step (iii): S_p=F(-p/2) structure, exact F(0) lower-half identity; half-split p^4 laws for S_p,T_p at 1/8748 (L(3-p,chi_-15) lives in T_hi); Row 3 analogue. scripts/leg54_8748_halves.py
+
+### 2026-12-30 ~03:50 UTC (thread "scout literature and attack open items", task u9069e3e) — TAKING
+- Literature scout: notes/literature/scout_2026-12-30.md.
+- Three one-round attacks, each on its own branch, merged by this thread:
+  (A) L8 at 1/64: generating-function route for cor:L8Yhat64 / (G64); first test an elementary proof of T_1 == -q_p(2)/2 mod p. Region: NEW material after rem:L8micro64 in sec/digits.tex only.
+  (B) (H_z) at 1/8748: the good-side piece E of obs:leg8748split. Region: NEW material after obs:leg8748split in sec/digits.tex only.
+  (C) (D_z) for L9 at -1/54, -1/243 (cor:L9dual): residue-theorem route. Region: NEW material after obs:Yhatdual / rem:Yhatdualleft in sec/digits.tex only.
+- At the end: abstract, sec/intro.tex and sec/open.tex ("What is open, in brief" is stale: y=0 for L8 and (17,6,72), (N)/(W_p) at 1/576). Other threads: please leave those three files and the regions above alone until this note says RELEASED.
