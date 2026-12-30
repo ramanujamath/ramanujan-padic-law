@@ -1,0 +1,10 @@
+# scripts/L8_micro/g64_proof.py 11 400  (2026-12-30, brief D round 1)
+(1) WZ identity: symbolic [True, True] ; failures at random points: 0
+primes 11<=p<400: 74
+(2) S_A = T + X + sum G(m+1,k) exactly: 74/74
+(3) v_p(G(m+1,k)) >= 2 for all k: 74/74
+(4) T == Psi mod p^2 (perturbed Pfaff-Saalschutz): 74/74
+(5) Psi/p == Gamma_p law mod p: 74/74
+(6) X == 0 mod p^2 [numerical]: 74/74
+(7) S_A law mod p^2: 74/74
+(8) X_p/p == c * (binomial term), termwise mod p: 74/74;  binomial sum == 0 mod p [numerical]: 74/74
