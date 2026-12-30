@@ -1,0 +1,13 @@
+(W1) GZ pair for (10) symbolic WZ relation / F simplifies to 0: True
+(W1) GZ pair for (10) negative control (perturbed G) rejected: True
+(W3) Chen-Xie-He pair symbolic WZ relation / F simplifies to 0: True
+(W3) Chen-Xie-He pair negative control (perturbed G) rejected: True
+(W4) Guillera/Osburn-Zudilin pair for 42k+5 symbolic WZ relation / F simplifies to 0: True
+(W4) Guillera/Osburn-Zudilin pair for 42k+5 negative control (perturbed G) rejected: True
+(Gp) lem:leg4032red(1) Gosper relation / f simplifies to 0: True
+(Gp) negative control rejected: True
+(W3) exact on 0<=n<=60, 1<=k<=60 (binomials outside range = 0): True
+lem:leg4032red(1) P_(m-1) = 32 m C(2m,m) 16^-m u_m exactly for 1<=m<=40: True
+(M) E_n(1/4) = 4^-n L(-n,chi_-8) exactly for even 2<=n<=60: True
+primes 5 <= p < 400: 76
+Part 3: every check passed at every prime (tags: Sun 1.2-1.4, Staver, (*), (a) cut + A,B,C + S_hi + both forms, MaoZhang Thm 1.2, Sun 5.1(ii) a=1 mod p^5, (b) exact sum + G(p,h+1) + termwise + CXH + both forms, MaoWZ Thm 1.1, Long Thm 3, MaoActa Thms 1.1 and 1.5, Row 3 law with L(3-p,chi_-8), Row 2 law, Sun 5.1(ii) last display, (U2), (U4), conversion E_{p-3}(1/4) == 16 L vs data/lvals, Row 4 (1) three exact forms, (2), (3) mod p^6 and p^5, E_s mod p^3, A mod p^5, Row 4 full law)

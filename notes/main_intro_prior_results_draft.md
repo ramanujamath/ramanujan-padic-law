@@ -101,3 +101,63 @@ Journal (2021)") is titled "Proof of two supercongruences conjectured by Z.-W. S
 A narrow column "known" with entries p^4 (Rows 1, 2, 4, 11), p^3 (Row 12), and blank elsewhere, plus a footnote "all
 36 constants as conjectured in \cite{CohGui}". I'd leave the table as it is: the itemized list says the same thing,
 and the table is already at full width.
+
+---
+
+## Addendum (wave 7, task 1, audit4, 2026-12-30): Row 3's full law is published; Row 12 mod p^3
+
+Proposal only; main.tex is untouched. Evidence: `notes/literature/row3_novelty.md`, `scripts/audit4_check.py`,
+`data/anomalous/outside/audit4_check.txt` (every statement below checked as printed at the 76 primes 5 <= p < 400).
+
+**Finding.** The full mod-p^4 law of Row 3 was proved by Mao: G.-S. Mao, Acta Math. Sin. (Engl. Ser.) 40 (2024)
+1015-1028 (arXiv:1910.09983, first posted Oct 2019; the same paper as `\bibitem{MaoActa}`), **Theorem 1.5**:
+
+    sum_{n=0}^{p-1} (6n+1) C(2n,n)^3 / (-512)^n == p(-2/p) + (p^3/16) E_{p-3}(1/4)   (mod p^4),  p > 3,
+
+proved with the Chen-Xie-He WZ pair summed over n < p (Mao's Section 4). Since E_{p-3}(1/4) = 4^{3-p} L(3-p,chi_-8),
+this is our Row 3 with c = 1. It confirms Sun's conjecture (2.16) with n = 1 of Sun's 2019 list (Mao's Remark 1.6), and
+it is equivalent, given Mao's lower half at z = -8, to the last display of Sun's Conjecture 5.1(ii) in Sci. China Math.
+54 (2011) (`SunE`), as Mao notes in arXiv:1911.01790, Remark 1.2. So the wave-6 count above ("Four of these conjectures
+were proved"; "new ... for the remaining 31 series") is off by one: **five rows (1, 2, 3, 4, 11)** have published
+mod-p^4 proofs, and Theorem 1.1 of main.tex is new mod p^4 for **30** series.
+
+**Suggested changes to the proposed text above** (or, if the wave-6 text is not adopted, to main.tex's current list,
+which has Rows 1, 2, 11, 4, 20 and neither Row 3 nor Row 12):
+
+1. "Four of these conjectures were proved by the Wilf--Zeilberger method." -> "Five of these conjectures were proved
+   by the Wilf--Zeilberger method."
+2. Add, after the Row 2 item:
+
+```latex
+\item Row~3: Mao \cite[Theorem~1.5]{MaoActa} proved $S_p\equiv(\frac{-2}{p})p+\frac{p^3}{16}E_{p-3}(\frac14)\pmod{p^4}$,
+a conjecture of Sun \cite{SunOpen}; since $E_{p-3}(\frac14)=4^{3-p}L(3-p,\chi_{-8})$, this is the case $c=1$. The half
+sum modulo $p^4$ is \cite[Theorem~1.1]{MaoActa}, also conjectured by Sun \cite[Conjecture~5.1]{SunE}.
+```
+
+   (Main.tex's current wording "Row~2: Sun \cite{SunE} conjectured ..." can serve as the model if the wave-6 text is
+   not used.)
+3. Row 12: keep (or add to main.tex) "Modulo $p^3$ and for all primes, Guo and Zudilin \cite{GuoZud} proved the case of
+   Row~12 with their $q$-microscope." Precisely: Guo-Zudilin, Adv. Math. 346 (2019), eqs. (2)-(3) and Theorem 1.1 with
+   n = p, q -> 1, give the HALF sum sum_{k<=(p-1)/2}(8k+1)C(4k,2k)C(2k,k)^2/48^{2k} == p(-3/p) mod p^3 for p > 3; the
+   full sum agrees with it mod p^3 because the upper half is == 0 mod p^3 (prop:halfsplitGZ of the journal paper, or
+   Lemma halftop). So either say "proved the half sum modulo $p^3$, which is equivalent to the case of Row~12 modulo
+   $p^3$", or cite the full-sum form with that remark. Do not say mod p^4.
+4. "As far as we know, Theorem~\ref{thm:main} is new modulo $p^4$ for the remaining $31$ series, and modulo $p^3$ at the
+   inert primes for all series except Rows~1, 2, 4, 11 and~12." -> "... for the remaining $30$ series, and modulo $p^3$
+   at the inert primes for all series except Rows~1, 2, 3, 4, 11 and~12."
+5. The half-sum sentence ("Row~3 \cite{MaoActa}") stays as it is.
+
+**Bibliography.** `MaoActa` is already proposed above (Acta Math. Sin. (Engl. Ser.) 40(4) (2024) 1015-1028,
+doi:10.1007/s10114-023-1152-8, journal-ref and DOI from the arXiv record; Springer's page was not reachable from this
+machine, but arXiv v3 is the accepted version and has Theorem 1.5, and Mao's Nov 2019 preprint arXiv:1911.01790 already
+cites "[11, Theorem 1.5]" for it). `MaoWen`: the arXiv record gives "The Ramanujan Journal (2021)",
+doi:10.1007/s11139-021-00400-3, title "Proof of two supercongruences conjectured by Z.-W. Sun"; main.tex's title "On two
+supercongruences of truncated hypergeometric series ${}_4F_3$" looks like a mix-up with MaoActa's title and should be
+corrected. `HuMao` (Ramanujan J. 42 (2017) 713-723) is still unopened by every agent (Springer and zbMATH are blocked
+here); the attribution of Row 4's full law rests on Mao-Zhang (arXiv:1511.05553, p. 2), Sun's 2019 list (Remark 22(c):
+"(2.17): D.-W. Hu and Mao") and Li-Wang (arXiv:2612.20892).
+
+**Also known (for the journal paper, not main.tex).** sum_{k<p}(3k+1)C(2k,k)^3/16^k == p mod p^4 (the corollary of
+prop:halfsplitS2direct(a)) is the a = 1 case of the last congruence of Sun's Conjecture 5.1(ii) (SunE; stated mod p^5
+with + (7/6)p^4 B_{p-3}); Sun's 2019 list says Hu's thesis proves it mod p^4 (not seen); Cohen-Guillera formula (44),
+C_3 = 0. The journal paper's rem:halfsplitS2direct(1) now says so.
