@@ -1,0 +1,63 @@
+Third audit: WZ certificates of wave 4 (lem:L8mirrorWZ, lem:L8XWZ, prop:L8Xproved, prop:L8SBproved, prop:halfsplitWZ)
+PMAX = 1000, NMAX = 90, P6 = 400 (Row 11)
+  OK   negative control: the symbolic test rejects a perturbed certificate (72 -> 71 in lem:L8XWZ, 2^(4n-5) -> 2^(4n-4) in Row 11)
+
+[1] lem:L8mirrorWZ
+  OK   a=1/4: relation symbolic (gammasimp)
+  OK   a=1/4: relation exact, 1<=n,k<=8
+  OK   a=1/4: F_a(n,0) = (8n+1) v_n
+  OK   a=1/4: G_a(1,k) = 1 N_a(k)/(2k-1)
+  OK   a=3/4: relation symbolic (gammasimp)
+  OK   a=3/4: relation exact, 1<=n,k<=8
+  OK   a=3/4: F_a(n,0) = (8n+5) v_n
+  OK   a=3/4: G_a(1,k) = 5 N_a(k)/(2k-1)
+
+[2] lem:L8XWZ (1): j-shift pair for the two 1/9 series
+  OK   relation symbolic in (k,j) (gammasimp)
+  OK   relation as rational functions of j, each k = 0..14 (incl. k=0 with G(1,j) = 1/(b-1))
+  OK   G(1,j) from the general formula equals 1/(b-1)
+  OK   (2) F(k,0) and F(k,-1/2) are the summands of rem:L8Xalg (k<=15)
+
+[3] lem:L8XWZ (3): terminating sums Phi, Phi'
+  OK   Phi(N) = 0 exactly iff N != 2 mod 3, N <= 90
+  OK   Phi'(N) = 0 exactly iff N != 0 mod 3, N <= 90
+  OK   b = -2N at j_N; three-step recurrences Phi(N) = r(j-1)r(j-2)Phi(N-3) (both), no pole, b != 1 at j-1, j-2
+  OK   base values Phi(0) = 0, Phi(1) = -8 + 8, Phi'(1) = -12 + 12, Phi'(2) = 0
+  Phi(2), Phi(5), Phi'(0), Phi'(3) = -128/9 -229376/6561 -4 -17920/729
+
+[4] prop:L8Xproved: termwise reduction and B_p == 0 (mod p)
+  OK   exact binomial forms of a_(m-k), both classes, 11 <= p < 1000
+  OK   c is a p-adic unit for every p (p = 11 included)
+  p = 11: c = 1296/5 (unit mod 11: True)
+  OK   termwise a_(m-k) == -(c/4) F(k,j*) for k <= K, a_(m-k) == 0 for K < k (mod p)
+  OK   B_p == 0 (mod p) at every prime 11 <= p < 1000
+
+[5] prop:L8SBproved: pair, Psi(M), S_B == 0 (mod p)
+  OK   relation symbolic in (k,j) (gammasimp)
+  OK   relation as rational functions of j, each k = 0..14 (incl. k=0 with Gt(1,j) = 2/(c-1))
+  OK   Gt(1,j) from the general formula equals 2/(c-1)
+  OK   Psi(M) = 0 for every M < 270 prime to 3
+  OK   six-step recurrence for M >= 7, no pole, c != 1 at j-1, j-2
+  OK   base values Psi(1) = 0, Psi(2) = -2+2, Psi(4) = -6+4+2, Psi(5) = -8+0+8
+  OK   termwise T_(K-k) == u H(k,j*) == u H(k,0) (mod p), j* = p/6, 11 <= p < 1000
+  OK   S_B == 0 (mod p) at every prime 11 <= p < 1000
+
+[6] prop:halfsplitWZ: Zudilin's pair for Row 11
+  OK   relation symbolic in (n,k) (gammasimp), generic n >= k
+  OK   relation exact on 0 <= n < 40, 1 <= k < 40 with 1/m! = 0 for m < 0 (covers n < k, n = k-1, n = 0)
+  OK   F(n,0) = (20n+3) a_n (-1/4)^n, n < 40
+  OK   the normalization 2^(4n-5) is forced: with G halved or doubled the relation fails
+  OK   exact split identities for S_lo and S_hi, 5 <= p < 400
+  OK   valuations: v(F(n,h)) >= 3 (h<n<p), v(G(p,k)) >= 3, v(G(h+1,k)) = 2
+  OK   G(h+1,k)/p^2 == (-1)^(h+1)/(2(h+1-k)) (mod p)
+  OK   S_hi == -(-1/p) q_p(2) p^2 and S_lo == (-1/p)(3p + q_p(2) p^2) (mod p^3)
+  OK   F(h,h) = 3(3p-2)!/(16^(p-1)(3h)!h!(p-1)!) exactly and == 3(-1/p)p (mod p^4)
+  OK   sum_k G(h+1,k) == (-1/p) p^2 q_p(2)/2^(p-1) (mod p^4)
+  OK   S_lo == (-1/p)p(4-2^(1-p)), S_hi == -(-1/p)p(1-2^(1-p)) + 6p^3 L(3-p,chi_-4) (mod p^4), L = E_(p-3)/2 (p >= 7)
+
+[7] (G64) chain: R(c) of prop:L8micro64R and the folded sequence W_t
+  OK   R(-k), R(-1/2-k) from the terminating sum equal the closed forms, k < 40
+  OK   first-order recurrence 8c(2c+1)(4c+1)R(c+1) - 9(4c+3)^3R(c) = -9(4c+3)^3(8c-1) on both lattices
+  OK   W_(2i) = v_i, W_(2i+1) = v'_i, i < 40
+
+SUMMARY: all checks passed
