@@ -1,0 +1,8 @@
+(L1) exact reflection g_j g_(p-j) = g_p (-1)^j C(p,j)^3 A(j)/B_p(j), all 1<=j<p: 14/14 primes 7<=p<60
+(P1) exact T_hi = g_p w0^p sum_(j<=h) (18+162(p-j)) 80^j C(p,j)^3/B_p(j): 14/14 primes 7<=p<60
+(L2) j^3 g_j g_(p-j) == eps_j p^3 (1+p X_j) mod p^5 and valuations, all j<=h: 127/127 primes 19<=p<760
+(P1) the same identity mod p^4: 127/127
+(P2) T_hi == (p^3/720) Sigma_A - (p^2/1440)(1+p q_p(w0)) Sigma_B mod p^4: 127/127
+(F)  reduced law for (1/720) p Sigma_A - (1/1440)(1+p q_p(w0)) Sigma_B mod p^2 [fitted, open]: 127/127
+     (the T_hi law of leg54_8748_halves.py on the same primes: 127/127)
+--fit: Sigma_A mod p in a 52-term basis, fitted on 102 primes: best candidate holds at 102/127 primes (no relation)
