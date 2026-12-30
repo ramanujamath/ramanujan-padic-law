@@ -25,7 +25,7 @@ Read the (G_64) block of `sec/digits.tex`: eq:G64, prop:L8micro64R, prop:L8SAred
 
 1. **(X).** View each sum as the value at x = -36 of a polynomial P_m(x) in F_p[x]. Then:
    - find P_m's closed form or a recurrence in m mod p (a hypergeometric or Jacobi/Gegenbauer polynomial evaluated at a special point?);
-   - explain the root -36 (for example 1 - 4x... = 145 = 5·29? or a quadratic transformation to an argument where a Legendre-type polynomial of degree ~ p/4 vanishes mod p, as for Hasse invariants);
+   - explain the root -36 (for example a quadratic transformation to an argument where a Legendre-type polynomial of degree about p/4 vanishes mod p, as for Hasse invariants);
    - show it vanishes when 4m+1 or 4m+3 is prime.
    Hasse-invariant / supersingular-polynomial arguments (Deuring, Atkin–Morain, Kaneko–Zagier) are the natural tool if P_m is a truncated 2F1.
 2. **(Y).** Write Y_p mod p^2 as Fermat-quotient terms plus a polynomial sum to which the Sigma_B argument applies. Prove the q_p(2)^2 part first, then the Gamma_p part for p == 3 mod 4.
