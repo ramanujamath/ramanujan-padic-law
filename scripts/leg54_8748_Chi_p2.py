@@ -13,6 +13,10 @@ Checks, at all primes 19 <= p < PMAX (default 400), in exact arithmetic mod p:
  (5) in F_p[t]: Y = sum_{n<h} b_n t^n satisfies L_{1/2} Y = 1/8 with L_{1/2} = (th+1/2)^3 - t(th+1)(th+5/6)(th+7/6),
      th = t d/dt; Y_0 = sum_{k<p} A(k) t^k satisfies L Y_0 = 0, L = th^3 - t(th+1/2)(th+1/3)(th+2/3), so t^h Y_0 solves
      L_{1/2} y = 0; and (11+18 th)(t^h Y_0) at t = z equals 2 z^h (1+9th)Y_0(z) == T_p/9 == 0 (mod p);
+ (6) symbolically: the homogeneous recurrence of (3) is, up to the gauge 1/(a-1), the symmetric square of the Legendre
+     recurrence in degree nu = a-3/2 at x with x^2 = 81/80 = 1-z: for any solution F of
+     (a+1/2) F(a+2) = 2a x F(a+1) - (a-1/2) F(a), y(a) = F(a)^2/(a-1) satisfies sum_j c_j(a) y(a+j) = 0;
+     the Legendre recurrence has no hypergeometric solution (rsolve_hyper on its rational gauge form);
  (4) symbolically (sympy): the Zeilberger certificate G(n) = 80a(a^2-1)(2a+1)(n+1/2)^3 tau_n(a)/((n+1-a)(n-a)(n-1-a))
      of (3), G(0) = -10(2a+1); the characteristic polynomial (r-1)(20r^2-41r+20) of the recurrence (roots 1, 5/4, 4/5);
      no hypergeometric solution (sympy rsolve_hyper); the order 3 is minimal (no relation of order 1 or 2 with a
@@ -94,12 +98,23 @@ def symbolic():
     charpoly = factor(sum(lead[j] * r ** j for j in range(4)))
     from sympy.solvers.recurr import rsolve_hyper
     hyp = rsolve_hyper([expand(cj) for cj in c], 0, a)
-    return okc, G0, charpoly, hyp
+    # (6) symmetric square of the Legendre recurrence
+    x, v0, v1 = symbols('x v0 v1')
+    Al = lambda t: 2*t*x/(t + Rational(1, 2)); Bl = lambda t: -(t - Rational(1, 2))/(t + Rational(1, 2))
+    V = [v0, v1]; V.append(Al(a)*V[1] + Bl(a)*V[0]); V.append(Al(a + 1)*V[2] + Bl(a + 1)*V[1])
+    tot = numer(together(sum(c[j]*V[j]**2/(a + j - 1) for j in range(4))))
+    tot = Poly(expand(tot), x)
+    red = sum(co * (Rational(81, 80) ** (k // 2)) * (x if k % 2 else 1) for (k,), co in tot.terms())
+    oksym = simplify(red) == 0
+    hypL = rsolve_hyper([5*(2*a - 1)**2, -81*a*(a - 1), 81*a*(a - 1)], 0, a)
+    return okc, G0, charpoly, hyp, oksym, hypL
 
 if __name__ == '__main__':
-    okc, G0, charpoly, hyp = symbolic()
+    okc, G0, charpoly, hyp, oksym, hypL = symbolic()
     print('Zeilberger certificate of (3) (rational identity in n, a):', okc, '  G(0) =', G0)
     print('characteristic polynomial:', charpoly, '  hypergeometric solutions (rsolve_hyper):', hyp)
+    print('(6) F^2/(a-1) solves the homogeneous recurrence for every Legendre-recurrence solution F (x^2=81/80):', oksym,
+          '  hypergeometric solutions of the Legendre recurrence (gauge form 81a(a-1)(v(a+2)-v(a+1))+5(2a-1)^2 v(a)=0):', hypL)
     tot = 0; bad = []
     for p in primerange(19, PMAX):
         ok1, ok2, ok3, t = check_prime(p)

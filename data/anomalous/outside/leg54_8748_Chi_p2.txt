@@ -1,5 +1,6 @@
 Zeilberger certificate of (3) (rational identity in n, a): True   G(0) = -20*a - 10
 characteristic polynomial: (r - 1)*(4*r - 5)*(5*r - 4)   hypergeometric solutions (rsolve_hyper): 0
+(6) F^2/(a-1) solves the homogeneous recurrence for every Legendre-recurrence solution F (x^2=81/80): True   hypergeometric solutions of the Legendre recurrence (gauge form 81a(a-1)(v(a+2)-v(a+1))+5(2a-1)^2 v(a)=0): 0
 19 target True short-range/binomial form True relation (3) at 14 values of a, and (5): True
 23 target True short-range/binomial form True relation (3) at 18 values of a, and (5): True
 29 target True short-range/binomial form True relation (3) at 24 values of a, and (5): True
