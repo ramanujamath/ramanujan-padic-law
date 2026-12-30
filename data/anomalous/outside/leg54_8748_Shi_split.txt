@@ -1,0 +1,6 @@
+split identity: 88/88 primes 19 <= p < 500
+control: 21 lattice relation(s) on 60 primes, 1 valid at all 88 primes
+X1: 21 lattice relation(s) on 60 primes, 0 valid at all 88 primes
+X3: 21 lattice relation(s) on 60 primes, 0 valid at all 88 primes
+X13: 21 lattice relation(s) on 60 primes, 0 valid at all 88 primes
+SA: 21 lattice relation(s) on 60 primes, 0 valid at all 88 primes

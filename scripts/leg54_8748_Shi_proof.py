@@ -20,7 +20,14 @@ c_r = C(h,r) 80^{-r}.  Checks, at every prime 19 <= p < PMAX (exact integer arit
      H_[p/3] == -3/2 q_p(3), H_[p/6] == -2 q_p(2) - 3/2 q_p(3);  S(5/6) == -3 q_p(2);  s1 == 6 chi q_p(2);
  (5) obs:leg8748Shi2 (fitted): D2 == chi (-9216 q_p(2) + 2880 q_p(5)),
      hence (S_hi - t^h T_hi)/p^2 == chi (-2/5 q_p(2) + 1/3 q_p(5))  (mod p).
-Usage: python3 scripts/leg54_8748_Shi_proof.py [PMAX]   (default 400)"""
+ (6) --split [PMAX2] (rem:leg8748Shiloc): with f_k = (-1)^k g_k z^k, j = p-k and I_k(u) = sum_{m<=p-1-k} (17+160(k+m)) (-1/81)^m C(u,m),
+     exactly sum_{h<k<p} f_k I_k(h-k) = t^h (T_hi - p U_hi) - PI_tail, U_hi = sum_{h<k<p} g_k w0^k,
+     PI_tail = sum_{h<k<p} f_k sum_{r=j}^{h} C(h,r) y^r (1-y)^{j-1-r} (19+160p-162j+162r), and
+     S_hi == t^h T_hi + X1 + X2 + X3 (mod p^4), X1 = -p t^h U_hi, X2 = -PI_tail, X3 = -(p/2) sum f_k I_k'(h-k);
+     checked mod p^4; then lattice fits of X1/p^3, X3/p^3, (X1+X3)/p^3 and of S_A/p^3 (the part k > 2p/3 of S_hi)
+     modulo p in the basis {chi, chi_{-15}} x {q_l q_m, Li(-2), Li(1/5), Li(-1/5)} + {L(3-p,chi_{-3}), L(3-p,chi_{-15})}
+     on the first 60 admissible primes, each relation found then tested on all primes 19 <= p < PMAX2 (default 500).
+Usage: python3 scripts/leg54_8748_Shi_proof.py [PMAX] [--split [PMAX2]]   (default 400)"""
 import sys
 from fractions import Fraction as Fr
 from math import comb, factorial
@@ -117,7 +124,68 @@ def beta_identity(Nmax=60):
             n += 1
     return n
 
+def split_pieces(p):
+    P = p ** 4; h = (p - 1) // 2
+    z = md(Fr(1, 8748), P); y = md(Fr(1, 81), P); w0 = md(Fr(-1, 8640), P); th = pow(md(Fr(80, 81), P), h, P)
+    i2 = md(Fr(1, 2), P); iy = pow((1 - y) % P, -1, P)
+    g = [1]
+    for k in range(p - 1):
+        g.append(g[-1] * (2*k+2) * (2*k+1) * (3*k+3) * (3*k+2) * (3*k+1) * pow((k+1) ** 5, -1, P) % P)
+    S = T = U = Pt = P0 = P1 = SA = 0
+    for k in range(h + 1, p):
+        j = p - k; fk = (-1) ** k * g[k] * pow(z, k, P) % P
+        c = 1; zn = pow(z, k, P); E = 0
+        for n in range(k, p):
+            if n > k: c = c * (2*n - 1) % P * i2 % P * pow(n - k, -1, P) % P * 108 % P; zn = zn * z % P
+            E = (E + (17 + 160*n) * c * zn) % P
+        S = (S + (-1) ** k * g[k] * E) % P
+        if 3 * k > 2 * p: SA = (SA + (-1) ** k * g[k] * E) % P
+        T = (T + (18 + 162*k) * g[k] * pow(w0, k, P)) % P
+        U = (U + g[k] * pow(w0, k, P)) % P
+        Pt = (Pt + fk * sum(comb(h, r) * pow(y, r, P) * pow(iy, r - j + 1, P) * (19 + 160*p - 162*j + 162*r) for r in range(j, h + 1))) % P
+        u = h - k; cu = 1; I0 = I1 = 0; hs = 0
+        for m in range(p - k):
+            if m > 0: hs = (hs + pow(u - m + 1, -1, P)) % P; cu = cu * (u - m + 1) % P * pow(m, -1, P) % P
+            wgt = (17 + 160*(k+m)) * pow(-y, m, P) % P
+            I0 = (I0 + wgt * cu) % P; I1 = (I1 + wgt * cu * hs) % P
+        P0 = (P0 + fk * I0) % P
+        P1 = (P1 - fk * p * i2 * I1) % P
+    exact0 = (P0 - (th * (T - p * U) - Pt)) % P == 0
+    X1, X2, X3 = (-p * th * U) % P, (-Pt) % P, P1
+    return dict(ok=exact0 and (S - th * T - X1 - X2 - X3) % P == 0 and SA % p**3 == 0,
+                X1=X1 // p**3 % p, X3=X3 // p**3 % p, X13=(X1 + X3) // p**3 % p, SA=SA // p**3 % p, S=S)
+
+def split_main(PMAX2):
+    import os, math
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from leg54_8748_halves import tab
+    from fit_p3dilog import li2
+    from fit_p2 import lll_fit
+    L3, L15 = tab(-3), tab(-15)
+    PS = [p for p in primes(19, PMAX2) if p in L3 and p in L15]
+    data = {p: split_pieces(p) for p in PS}
+    print(f'split identity: {sum(d["ok"] for d in data.values())}/{len(PS)} primes 19 <= p < {PMAX2}')
+    def feats(p):
+        q2, q3, q5 = fq(2, p), fq(3, p), fq(5, p)
+        mon = [q2*q2, q3*q3, q5*q5, q2*q3, q2*q5, q3*q5, li2(Fr(-2), p), li2(Fr(1, 5), p), li2(Fr(-1, 5), p)]
+        return [leg(-3, p) * m % p for m in mon] + [leg(-15, p) * m % p for m in mon] + [L3[p], L15[p]]
+    F = {p: feats(p) for p in PS}; tr = PS[:60]
+    for p in PS:  # positive control: the p^3 digit of S_hi itself, after its fitted p^2 term chi B2 p^2 (q_l mod p^2)
+        P2 = p * p; ql = {l: (pow(l, p - 1, p ** 3) - 1) // p % P2 for l in (2, 3, 5)}
+        B2 = (md(Fr(4, 5), P2) * ql[2] - md(Fr(27, 5), P2) * ql[3] + md(Fr(10, 3), P2) * ql[5]) % P2
+        r = (data[p]['S'] - leg(-3, p) * B2 * P2) % p ** 4
+        data[p]['control'] = r // p ** 3 % p if r % p ** 3 == 0 else None
+    for key in ('control', 'X1', 'X3', 'X13', 'SA'):
+        rels = lll_fit([(p, data[p][key]) for p in tr], [[F[p][i] for p in tr] for i in range(20)])
+        good = 0
+        for r in rels:
+            if all((sum(r[i] * F[p][i] for i in range(20)) - r[20] * data[p][key]) % p == 0 for p in PS): good += 1
+        print(f'{key}: {len(rels)} lattice relation(s) on {len(tr)} primes, {good} valid at all {len(PS)} primes')
+
 if __name__ == '__main__':
+    if '--split' in sys.argv:
+        i = sys.argv.index('--split'); PMAX2 = int(sys.argv[i+1]) if len(sys.argv) > i + 1 else 500
+        split_main(PMAX2); sys.exit()
     PMAX = int(sys.argv[1]) if len(sys.argv) > 1 else 400
     PS = primes(19, PMAX)
     print(f'beta identity: {beta_identity()} exact cases checked')

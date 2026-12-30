@@ -35,14 +35,14 @@
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The two inputs for the pull-back families}}{59}{section*.13}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The deformed Lucas values modulo $p^4$}}{67}{section*.14}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{($\rho $) in all degrees}}{70}{section*.16}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{The $L$-value term for the C-families}}{96}{section*.20}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The $L$-value term for the C-families}}{97}{section*.20}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The link with Katz's $p$-adic Eisenstein series}}{107}{section*.23}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The natural truncation and the anomaly}}{111}{section*.25}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(E) from a deformed Lucas congruence}}{116}{section*.26}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L8}}{126}{section*.29}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9}}{129}{section*.31}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for Leg54}}{133}{section*.32}%
-\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{138}{section*.34}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L9, completed}}{139}{section*.34}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{(DL$_p$) for L5}}{139}{section*.35}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The digit expansion of the twisted transform}}{151}{section*.36}%
 \contentsline {subsubsection}{\tocsubsubsection {}{}{The $T_1$ law at supersingular primes: Dwork's lift}}{221}{section*.44}%
