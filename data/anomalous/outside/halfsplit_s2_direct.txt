@@ -1,0 +1,7 @@
+(W1) symbolic: (F(n,k-1)-F(n,k)-G(n+1,k)+G(n,k))/F(n,k) simplifies to 0
+(W1) exact on 0<=n<=12, 1<=k<=12: True
+(W3) symbolic (generic n,k): relation/F(n,k) simplifies to 0
+(W3) exact on 0<=n<=14, 1<=k<=14 (incl. n<k, binomials outside range = 0): True
+(M) E_n(1/4) = 4^{-n} L(-n,chi_{-8}) exactly for even 2<=n<=40: True
+primes 5 <= p < 400: 76
+every check passed at every prime (A, B, C, F termwise; all congruences mod p, p^2, p^3, p^4 as stated)
