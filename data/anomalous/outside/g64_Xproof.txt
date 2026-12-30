@@ -1,0 +1,5 @@
+# scripts/L8_micro/g64_Xproof.py 400  (2026-12-30, (G64) round 6)
+(1) WZ identity (rational functions in k, j): True
+(2) summands are F(k,0), F(k,-1/2): True
+(3) Phi(N)=0 exactly for N=/=2 mod 3: True;  Phi'(N)=0 exactly for N=/=0 mod 3: True (N<=60);  three-step recurrence (3<=N<=40): True
+(4) exact binomial forms: 74/74;  (5) termwise == c F(k, j*) mod p and truncation: 74/74;  (6) S_A == p L_A mod p^2: 74/74   (11<=p<400)
