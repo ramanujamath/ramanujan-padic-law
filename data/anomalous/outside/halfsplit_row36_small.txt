@@ -1,0 +1,9 @@
+Row 36 (Chudnovsky's series) of Table tab:series: longer search for the p^3 digit of the upper half S_hi.
+basis=small, PMAX=3500, 477 admissible primes 19<=p<3500; p^2 law re-checked at all (2s)
+  39 S-units x with 1-x an S-unit (height <= 64); Li_2,p at all primes ...
+  (4s)
+  45 L-value features (L(chi) and chi_d L(3-p,chi_Dt), Dt over 44 negative fundamental discriminants on S, |Dt|<=1000) (17s)
+  greedy reduction: 100 -> 71 features
+  kept: L(chi), chi13340(p)L(chi-3), chi280140(p)L(chi-7), chi80040(p)L(chi-8), chi440220(p)L(chi-11), chi2668(p)L(chi-15), chi760380(p)L(chi-19), chi1740(p)L(chi-23), chi26680(p)L(chi-24), chi56028(p)L(chi-35), chi16008(p)L(chi-40), chi88044(p)L(chi-55), chi560280(p)L(chi-56), chi460(p)L(chi-87), chi880440(p)L(chi-88), chi152076(p)L(chi-95), chi348(p)L(chi-115), chi5336(p)L(chi-120), chi5082540(p)L(chi-127), chi1520760(p)L(chi-152), chi6523260(p)L(chi-163), chi186760(p)L(chi-168), chi3480(p)L(chi-184), chi9660(p)L(chi-203), chi1027180(p)L(chi-231), chi2760(p)L(chi-232), chi293480(p)L(chi-264), chi112056(p)L(chi-280), chi15180(p)L(chi-319), chi1774220(p)L(chi-399), chi92(p)L(chi-435), chi176088(p)L(chi-440), chi506920(p)L(chi-456), chi4060(p)L(chi-483), chi26220(p)L(chi-551), chi1160(p)L(chi-552), chi6163080(p)L(chi-616), chi2788060(p)L(chi-627), chi1016508(p)L(chi-635), chi60(p)L(chi-667), chi920(p)L(chi-696), chi6380(p)L(chi-759), chi304152(p)L(chi-760), chi1304652(p)L(chi-815), chi696(p)L(chi-920), 1, q2q2, q2q3, q2q5, q2q23, q2q29, q3q3, q3q5, q3q23, q3q29, q5q5, q5q23, q5q29, q23q23, q23q29, q29q29, Li(-2), Li(-4), Li(-3/2), Li(-20/3), Li(-18/5), Li(-15/8), Li(-27/2), Li(-25/4), Li(-24/5), Li(-23/6)  (79s)
+  p^3: NO LAW (best 244/477, fitted on 243 primes) in 71 features
+  total 84s

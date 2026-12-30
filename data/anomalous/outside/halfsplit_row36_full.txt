@@ -1,0 +1,22 @@
+Row 36 (Chudnovsky's series) of Table tab:series: longer search for the p^3 digit of the upper half S_hi.
+basis=full, PMAX=4500, 598 admissible primes 19<=p<4500; p^2 law re-checked at all (3s)
+  228 S-units x with 1-x an S-unit (height <= 64); Li_2,p at all primes ...
+  (21s)
+  23 L-value features (L(chi) and chi_d L(3-p,chi_Dt), Dt over 22 negative fundamental discriminants on S, |Dt|<=200) (32s)
+    block 1: 25 kept
+    block 2: 50 kept
+    block 3: 75 kept
+    block 4: 89 kept
+    block 5: 94 kept
+    block 6: 100 kept
+    block 7: 107 kept
+    block 8: 107 kept
+    block 9: 107 kept
+    block 10: 107 kept
+    block 11: 107 kept
+    block 12: 108 kept
+    block 13: 109 kept
+  block reduction: 307 -> 109 features
+  kept: L(chi), chi13340(p)L(chi-3), chi280140(p)L(chi-7), chi80040(p)L(chi-8), chi440220(p)L(chi-11), chi2668(p)L(chi-15), chi760380(p)L(chi-19), chi1740(p)L(chi-23), chi26680(p)L(chi-24), chi56028(p)L(chi-35), chi16008(p)L(chi-40), chi88044(p)L(chi-55), chi560280(p)L(chi-56), chi460(p)L(chi-87), chi880440(p)L(chi-88), chi152076(p)L(chi-95), chi348(p)L(chi-115), chi5336(p)L(chi-120), chi5082540(p)L(chi-127), chi1520760(p)L(chi-152), chi6523260(p)L(chi-163), chi186760(p)L(chi-168), chi3480(p)L(chi-184), 1, q2q2, q2q3, q2q5, q2q7, q2q11, q2q19, q2q23, q2q29, q2q127, q2q163, q3q3, q3q5, q3q7, q3q11, q3q19, q3q23, q3q29, q3q127, q3q163, q5q5, q5q7, q5q11, q5q19, q5q23, q5q29, q5q127, q5q163, q7q7, q7q11, q7q19, q7q23, q7q29, q7q127, q7q163, q11q11, q11q19, q11q23, q11q29, q11q127, q11q163, q19q19, q19q23, q19q29, q19q127, q19q163, q23q23, q23q29, q23q127, q23q163, q29q29, q29q127, q29q163, q127q127, q127q163, q163q163, Li(-2), Li(-4), Li(-3/2), Li(-6), Li(-5/2), Li(-4/3), Li(-10), Li(-9/2), Li(-8/3), Li(-7/4), Li(-18), Li(-16/3), Li(-15/4), Li(-14/5), Li(-11/8), Li(-22), Li(-21/2), Li(-20/3), Li(-19/4), Li(-18/5), Li(-15/8), Li(-28), Li(-27/2), Li(-25/4), Li(-24/5), Li(-23/6), Li(-22/7), Li(-19/10), Li(-58/19), Li(-64/63)  (1687s)
+  p^3: NO LAW (best 358/598, fitted on 357 primes) in 109 features
+  total 1708s

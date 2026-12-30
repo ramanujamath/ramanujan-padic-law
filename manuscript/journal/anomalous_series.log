@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.30)  30 DEC 2026 09:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.30)  30 DEC 2026 09:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -873,11 +873,7 @@ r/m/n/10.95 (\OML/cmm/m/it/10.95 Aj \OMS/cmsy/m/n/10.95 ^^@
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [82]
-[83] [84] [85] [86]
-Underfull \vbox (badness 4024) has occurred while \output is active []
-
- [87]
-[88] [89]
+[83] [84] [85] [86] [87] [88] [89]
 Underfull \hbox (badness 3942) in paragraph at lines 2161--2162
 []\T1/cmr/bx/n/10.95 Lemma 4.94 \T1/cmr/m/n/10.95 (the trun-cated $[][]\OML/cmm
 /m/it/10.95 F[]\OT1/cmr/m/n/10.95 ([]\OML/cmm/m/it/10.95 ; []\OT1/cmr/m/n/10.95
@@ -934,7 +930,11 @@ Underfull \hbox (badness 3029) in paragraph at lines 2350--2351
 /10.95 (Row 5) we re-cov-ered Guillera's WZ pair ex-actly: with
  []
 
-[97] [98] [99] [100] [101]
+[97]
+Underfull \vbox (badness 3354) has occurred while \output is active []
+
+ [98]
+[99] [100] [101]
 Overfull \hbox (55.0pt too wide) detected at line 2424
 \OML/cmm/m/it/10.95 %[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 pv\OT1/cmr/m/n/1
 0.95 ) \OMS/cmsy/m/n/10.95 ^^Q [][]\OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 t[]\
@@ -969,16 +969,15 @@ Overfull \hbox (139.7684pt too wide) detected at line 2499
 [][]
  []
 
-[106]
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [106]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [107]
-[108] [109] [110] [111] [112] [113]
-Underfull \vbox (badness 1142) has occurred while \output is active []
-
- [114]
-[115] [116] [117] [118] [119] [120] [121] [122] [123] [124] [125] [126]
-[127]
+[108] [109] [110] [111] [112] [113] [114] [115] [116] [117] [118] [119]
+[120] [121] [122] [123] [124] [125] [126] [127]
 Overfull \hbox (90.99072pt too wide) detected at line 3004
 \OML/cmm/m/it/10.95 d[] \OMS/cmsy/m/n/10.95 ^^Q [] \OML/cmm/m/it/10.95 z[] p[][
 ]\OT1/cmr/m/n/10.95 4\OML/cmm/m/it/10.95 c T[] \OT1/cmr/m/n/10.95 + 4\OML/cmm/m
@@ -3161,10 +3160,10 @@ r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/sh
 are/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/sha
 re/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb>
-Output written on anomalous_series.pdf (638 pages, 5694994 bytes).
+Output written on anomalous_series.pdf (638 pages, 5696093 bytes).
 PDF statistics:
- 16592 PDF objects out of 18468 (max. 8388607)
- 14981 compressed objects within 150 object streams
+ 16596 PDF objects out of 18468 (max. 8388607)
+ 14985 compressed objects within 150 object streams
  2094 named destinations out of 2487 (max. 500000)
  433 words of extra memory for PDF output out of 10000 (max. 10000000)
 
