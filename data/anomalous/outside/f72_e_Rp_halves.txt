@@ -1,0 +1,6 @@
+total 178 primes: [{'B': '-3/1', 'q2^3': '-4/1', 'H3_4': '-1/1', 'Li3(2/1)': '2/1', 'Li3(-2/1)': '3/1', 'Li3(1/2)': '-2/1', 'Li3(-1/2)': '2/1', 'Li3(1/4)': '-4/1'}]
+k<h 178 primes: NO LAW
+k>=h 178 primes: NO LAW
+k<=p/3 178 primes: NO LAW
+k>2p/3 178 primes: NO LAW
+p/3<k<=2p/3 178 primes: NO LAW

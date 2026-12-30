@@ -1,0 +1,11 @@
+# R_p congruence of cor:eR ((e) of obs:f72Cclosed, hence (E) for (17,6,72), cor:Efrome) at every prime 11 <= p < 10^6
+# scripts/conjB_E_interp/f72_DL_reduction/e_fast/run.sh 1000000 (rp_check.c, gcc -O3 -fopenmp, 4 cores), 2026-12-30
+primes 11<=p<100000: 9588 hold, 0 fail
+  wall 5 s
+primes 100000<=p<300000: 16405 hold, 0 fail
+  wall 42 s
+primes 300000<=p<600000: 23101 hold, 0 fail
+  wall 143 s
+primes 600000<=p<1000000: 29400 hold, 0 fail
+  wall 269 s
+total: 78494 of 78494 primes hold, 0 fail; wall 459 s
