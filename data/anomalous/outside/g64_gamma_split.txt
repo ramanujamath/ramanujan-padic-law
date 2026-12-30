@@ -1,0 +1,9 @@
+# scripts/L8_micro/g64_gamma_split.py 11 400  (2026-12-30, brief D round 3)
+primes 11<=p<400: 74
+g = Y - S_A Sigma_A exactly: 74/74;  g equals the triangle-sum g(eps) (p<60): 13
+(a) Sigma_A, Sigma_B p-integral: 74/74
+(b) Sigma_B law [proved]: 74/74;  binomial forms of its proof: 74/74
+(c) Sigma_A law [numerical]: 74/74;  inverse-binomial form of Sigma_A: 74/74
+(c') p==1 mod 4: Sigma_A == (G/4) T_p with T_p = sum_(r<(p-1)/4) 16^r/((2r+1)^2 C(2r,r)^2), and T_p == -E_(p-3) [numerical]: 36/36
+(d) Y_p law mod p^2 [numerical]: 74/74
+(e) S_A law + (c) + (d) reproduce (G64), Gamma_p terms cancelling: 74/74

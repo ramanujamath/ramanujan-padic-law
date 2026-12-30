@@ -6021,6 +6021,47 @@ with the terms proportional to those of (3) (checked termwise, and both congruen
 (3) \emph{WZ pairs for the new sums, but no family.} Both sums in (1) have WZ pairs of the shape of Lemma~\ref{lem:L8mirrorWZ}: linear factor $16n+12k+5$, resp.\ $16n+12k+13$, and terms $9^n(\frac38+k)_n^2(\frac58)_n/((1+\frac32k)_n(\frac12+\frac32k)_n(\frac98)_n)$, resp.\ $9^n(\frac78+k)_n^2(\frac98)_n/((1+\frac32k)_n(\frac32+\frac32k)_n(\frac{13}8)_n)$ (\repofile{scripts/L8\_micro/wz\_search/wzU.py}). But the pairs do not come in a family: among terms $(b)_n(a+k)_n^2/((1+\frac32k)_n(c+\frac32k)_n(b+\frac12)_n)$ at argument $9$, with $a\in\{\frac14,\frac13,\frac15,\frac18,\frac27,\frac38\}$, $b\in\frac1{24}\Z\cap(0,\frac32]$, $c\in\{\frac12,1,\frac32\}$, only $(a,b,c)=(\frac14,\frac14,\frac12)$ and $(\frac38,\frac58,\frac12)$ have one (\repofile{scripts/L8\_micro/wz\_search/wzgen2.py}). So the base point $\frac38$ cannot be replaced by its integer representative $-\frac{m+1}2$ modulo $p$. With the exact base point, $\frac38+K\equiv0\pmod p$ needs $K\equiv-\frac38$, i.e.\ $K\ge\frac{7p-3}8$ (and $K\ge\frac{7p-7}8$ for the base point $\frac78$ when $p\equiv1\pmod8$), and we did not find a way to control the boundary terms that far out. The round therefore reduces $X_p\equiv0$ to a congruence of the same type as $S_B\equiv0$, which is also open; an argument for first-order vanishing of mirror sums at $9$ (Dwork's congruences for the solutions at $\infty$, or a $p$-adic form of the relation between the solutions at $0$ and $\infty$) would settle both.
 \end{remark}
 
+\subsubsection*{Where the $p$-adic Gamma values go in (G$_{64}$)}
+In the one-index form, split $\rho_t$ only for the parity of $h$: for $t\equiv h\pmod2$ write $\rho_t=\bigl(\sum_{t<s\le h,\,s\equiv h}(4s+1)W_s-S_A\bigr)/W_t$, and leave $\rho_t$ as it is for $t\not\equiv h$. With
+\[
+\Sigma_A=(p-1)4^{-h}\!\!\sum_{t<h,\ t\equiv h\,(2)}\!\binom{h-1}t\frac{3^t}{(2t+1)^3W_t},\qquad \Sigma_B=(p-1)4^{-h}\!\!\sum_{t<h,\ t\not\equiv h\,(2)}\!\binom{h-1}t\frac{3^t}{(2t+1)^3W_t},
+\]
+this gives the exact identity $g(\epsilon)=Y_p-S_A\Sigma_A$, where $Y_p$ is the one-index sum with $\rho_t$ replaced by the tail $\frac1{W_t}\sum_{t<s\le h,\,s\equiv h}(4s+1)W_s$ for $t\equiv h$. (The split of the paragraph after Proposition~\ref{prop:L8micro64R} also subtracted $S_B$ for the other parity; Proposition~\ref{prop:L8gammasplit}(2) shows why that split has no law: it contributes $S_B\Sigma_B\equiv p\cdot\frac{S_B}p\cdot\Sigma_B$, and $S_B/p$ has none.)
+
+\begin{proposition}[the weights of $S_A$ and $S_B$ in (G$_{64}$)]\label{prop:L8gammasplit}
+Let $p\ge11$ and $m=\lfloor\frac p4\rfloor$.
+\begin{enumerate}
+\item $\Sigma_A$ and $\Sigma_B$ are $p$-integral, and $g(\epsilon)=Y_p-S_A\Sigma_A$ exactly. Hence, at a prime where the congruence for $S_A$ holds, $g(\epsilon)\equiv Y_p+p\,\Gamma_p(\frac14)^{-4}\Sigma_A$, resp.\ $Y_p-\frac p{24}\Gamma_p(\frac14)^4\Sigma_A$ $\pmod{p^2}$.
+\item Modulo $p$,
+\[
+\Sigma_B\equiv-\frac34\Bigl(1+\Gamma_p(\tfrac14)^{-4}\Bigr)\ \ (p\equiv1\bmod4),\qquad \Sigma_B\equiv\frac1{32}\Gamma_p(\tfrac14)^4\ \ (p\equiv3\bmod4).
+\]
+\item Modulo $p$, $\Sigma_A\equiv\frac14\Gamma_p(\frac14)^4\,\mathcal T_p$ with $\mathcal T_p=\sum_{r<(p-1)/4}\frac{16^r}{(2r+1)^2\binom{2r}r^2}$ if $p\equiv1\pmod4$, and $\Sigma_A\equiv\frac16\sum_{i<m}\Bigl(\frac{(m+1+i)!\,(m-1-i)!}{(m+1)!\,(m-1)!}\Bigr)^2$ if $p\equiv3\pmod4$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Modulo $p$, $(p-1)4^{-h}\equiv-1$ and $\binom{h-1}t\equiv(-1)^t\frac{(3/2)_t}{t!}$, since $h-1\equiv-\frac32$. Write $t=2i$ ($W_t=v_i$) or $t=2i+1$ ($W_t=v'_i$). Using $(\frac32)_{2i}=4^i(\frac34)_i(\frac54)_i$, $(2i)!=4^ii!(\frac12)_i$, $4i+1=(\frac54)_i/(\frac14)_i$, and the analogues for odd $t$, the $9^i$ cancel and
+\[
+-\binom{h-1}{2i}\frac{3^{2i}}{(4i+1)^3v_i}\equiv-\Bigl(\frac{(\frac34)_i}{(\frac54)_i}\Bigr)^2,\qquad -\binom{h-1}{2i+1}\frac{3^{2i+1}}{(4i+3)^3v'_i}\equiv\frac16\Bigl(\frac{(\frac54)_i}{(\frac74)_i}\Bigr)^2 .
+\]
+(1) The $W_t$ that occur are $v_i$, $i\le m$, and $v'_i$, $i\le m-1$, for $t<h$; by the factor count in the proof of Proposition~\ref{prop:L8SAred} these are $p$-adic units, and $(2t+1)^3$ is prime to $p$ for $t<h$. The identity is the definition of $Y_p$.
+(2) If $p\equiv1\pmod4$, $\Sigma_B$ is the sum over $t=2i+1$, $i\le m-1$. Modulo $p$, $\frac54\equiv1-m$ and $\frac74\equiv1-3m$, so $\frac{(5/4)_i}{(7/4)_i}\equiv\binom{3m-1-i}{2m}/\binom{3m-1}{2m}$ and $\Sigma_B\equiv\frac16\binom{3m-1}{2m}^{-2}\sum_{j=2m}^{3m-1}\binom j{2m}^2$. Now $\binom j{2m}^2$ is a polynomial in $j$ of degree $4m=p-1$ with leading coefficient $(2m)!^{-2}$, which vanishes at $j=0,\dots,2m-1$, so $\sum_{j=2m}^{p-1}\binom j{2m}^2\equiv-(2m)!^{-2}\equiv1$ (as $(2m)!^2\equiv-1$); the reflection $\binom{p-1-a}{2m}\equiv\binom{a+2m}{2m}$ pairs $j$ with $6m-j$, so $\sum_{j=2m}^{3m-1}\binom j{2m}^2\equiv\frac12\bigl(1-\binom{3m}m^2\bigr)$. With $\binom{3m-1}{2m}=\frac13\binom{3m}m$ this is $\Sigma_B\equiv\frac34\bigl(\binom{3m}m^{-2}-1\bigr)$, and $\binom{3m}m^2=\frac{(3m)!^2}{m!^2(2m)!^2}\equiv-(3m)!^4\equiv-\Gamma_p(\frac14)^4$, by $m!\,(3m)!\equiv\pm1$ and $\Gamma_p(\frac14)\equiv\Gamma_p(3m+1)=\pm(3m)!$. If $p\equiv3\pmod4$, $\Sigma_B$ is the sum over $t=2i$, $i\le m$; modulo $p$, $\frac34\equiv-m$ and $\frac54\equiv m+2$, so $\frac{(3/4)_i}{(5/4)_i}\equiv\pm\binom{2m+1}{m-i}/\binom{2m+1}m$ and $\Sigma_B\equiv-\frac12\binom{2m+1}m^{-2}\sum_j\binom{2m+1}j^2=-\frac12\binom{4m+2}{2m+1}\binom{2m+1}m^{-2}\equiv\frac12\binom{2m+1}m^{-2}$, as $\binom{p-1}{(p-1)/2}\equiv-1$. Finally $(2m+1)!^2\equiv1$ and $(m+1)!\equiv\frac{m!}4$, so $\binom{2m+1}m^2\equiv16\,m!^{-4}=16\,\Gamma_p(\frac14)^{-4}$.
+(3) If $p\equiv1\pmod4$, $\Sigma_A$ is the sum over $t=2i$, $i\le m-1$, and $\frac34\equiv-3m$, $\frac54\equiv1-m$ give $\frac{(3/4)_i}{(5/4)_i}\equiv\binom{3m}{2m+1}/\binom{3m-i}{2m+1}$; with $j=3m-i=2m+1+r$, $\binom j{2m+1}=\binom{2m+1+r}r\equiv\frac{(3/2)_r}{r!}=\frac{(2r+1)\binom{2r}r}{4^r}$, and $\binom{3m}{2m+1}^2=\bigl(\frac m{2m+1}\bigr)^2\binom{3m}m^2\equiv-\frac14\Gamma_p(\frac14)^4$. If $p\equiv3\pmod4$, $\Sigma_A$ is the sum over $t=2i+1$, $i\le m-1$, and $\frac54\equiv m+2$, $\frac74\equiv1-m$ give the stated form.
+\end{proof}
+
+\begin{observation}[the two remaining laws, and the cancellation]\label{obs:L8gammasplit}
+At every prime $11\le p<400$ ($74$ primes), with $E=E_{p-3}$ and $\chi=\chi_{-4}(p)$,
+\[
+\Sigma_A\equiv-\frac14\chi E\,\Gamma_p(\tfrac14)^4\ (p\equiv1\bmod4),\qquad \Sigma_A\equiv6\chi E\,\Gamma_p(\tfrac14)^{-4}-\frac34\ (p\equiv3\bmod4)\pmod p,
+\]
+so for $p\equiv1\pmod4$ the law is $\mathcal T_p\equiv-E_{p-3}\pmod p$, a congruence for a quarter-range sum of inverse squared central binomials; and
+\[
+Y_p\equiv-\frac{\tilde q_2}2+p\Bigl(\frac38q_p(2)^2-\frac{1-\chi}2\cdot\frac1{32}\Gamma_p(\tfrac14)^4\Bigr)\pmod{p^2}.
+\]
+With the $S_A$ congruence these give (G$_{64}$): $S_A\Sigma_A\equiv p\bigl(\frac14\chi E-\frac{1-\chi}2\cdot\frac1{32}\Gamma_p(\frac14)^4\bigr)$, and the $\Gamma_p$ terms cancel against those of $Y_p$. So the $p$-adic Gamma values of $S_A$ enter (G$_{64}$) only through $S_A\Sigma_A$; for $p\equiv1\pmod4$ they cancel inside that product, which carries the whole $L$-value term $-\frac p4\chi E$, while $Y_p$ carries the Fermat quotients. For $p\equiv3\pmod4$ the same holds up to the term $\frac p{32}\Gamma_p(\frac14)^4$, which appears in both pieces with the same sign and cancels in $Y_p-S_A\Sigma_A$. Thus (G$_{64}$) follows from three congruences, each with its own law: the $S_A$ congruence (equivalently $X_p\equiv0$, Observation~\ref{obs:L8SAX}), the law for $\Sigma_A$ (for $p\equiv1\pmod4$, $\mathcal T_p\equiv-E_{p-3}$), and the law for $Y_p$. All of them, the exact identity, the proved parts of Proposition~\ref{prop:L8gammasplit} and the cancellation are checked in \repofile{scripts/L8\_micro/g64\_gamma\_split.py} (\repofile{data/anomalous/outside/g64\_gamma\_split.txt}).
+\end{observation}
+
 
 \subsubsection*{The first-order test: $T_1$ as a character sum}
 As a test of the route of Proposition~\ref{prop:L8Yhatmodp}, we tried to prove the first digit $T_1\equiv\frac{X_p}{4cz}\pmod p$ of the (proved) $T_1$ law from the finite sum for $T_1$ alone. We did not succeed; what we found is recorded here, because it locates where the input of the Coleman proof re-enters.
