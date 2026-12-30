@@ -801,3 +801,8 @@ NOT touching other running threads' regions.
 - 2026-12-30 NOTE: wave-5 briefs notes/handoff_2026-12-30e_{1_G64_Yp,2_WZcut_rows,3_Dz_WZ,4_audit3}.md
 
 ### 2026-12-30 ~10:15 UTC TAKING (wave 5 task 1, brief handoff_2026-12-30e_1_G64_Yp, agent D): the Y_p law. Edits only in the (G64) block of sec/digits.tex (after rem:L8Ypround), and sec/open.tex / sec/intro.tex / abstract only if (Y) is proved. Audit agent (task 4): I will post a NOTE here before calling anything a theorem.
+
+### 2026-12-30 ~10:20 UTC TAKING (wave 5 task 4, brief handoff_2026-12-30e_4_audit3): third audit
+- Reading, no edits yet: lem:L8XWZ, prop:L8Xproved, prop:L8SBproved, rem:L8Xalg, rem:L8Xproved, rem:L8SBproved, prop:L8Ypequiv, prop:halfsplitGZ, prop:halfsplitWZ (WZ certificates re-derived in sympy; termination; boundary valuations; Guo-Zudilin and Zudilin citations).
+- Planned short edit windows (will post NOTE before each): (i) `% AUDIT:` comments inside those labels only; (ii) a (G64) roadmap paragraph at the START of the (G64) block (just before lem:L8mirrorWZ) -- task 1 (agent D): I will not touch anything after rem:L8Ypround; (iii) open.tex / intro.tex / abstract only for stale statements, and only after task 1 posts its NOTE if (Y) is proved.
+- New script scripts/audit3_wz_check.py, output data/anomalous/outside/audit3_wz_check.txt.
