@@ -1,0 +1,4 @@
+        if ok: found+=1; print('FOUND',s,t,be,sols);sys.stdout.flush()
+print('done',found)
+FOUND (0, 1, 1) (Fraction(3, 2), Fraction(3, 2), Fraction(0, 1)) 6 [4188992/2401245, 4448128/2158245]
+done 1

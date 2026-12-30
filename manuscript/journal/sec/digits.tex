@@ -5937,6 +5937,64 @@ So the generating function exchanges the roles of the two factors: the source of
 so $B$ has a double zero at $y=0$; this is the pairing $\sum_nc_n\phi^{(1)}_n$ with the solution $\phi^{(1)}=\sum_s\frac{256^s}{(2s+1)^2\binom{2s}s^2}x^{2s+1}$ of $D_G\phi^{(1)}=x$, and with $(\frac12)_n/n!$ in place of $(-1)^n\binom hn$ its value is $\frac{\sqrt3\,\pi}{24}$. Likewise $\sum_{n\le h}c_n[x^n]G_0\equiv0$, whose twin is Ramanujan's $\sum(8k+1)\frac{(\frac14)_k(\frac12)_k(\frac34)_k}{k!^3}9^{-k}=\frac{2\sqrt3}\pi$. The twin of $T$ itself is $\sum_n\frac{(\frac12)_n}{n!}12^{-n}(4n+1)\phi_n=\frac{\sqrt3\,G}\pi-\frac{\sqrt3}4\log2$, which is Observation~\ref{obs:L8arch} in the variable of $\Phi$; so in all three sums the terms with a factor $\pi^{\pm1}$ have image $0$ and only $\log2\mapsto q_p(2)$ survives. Apart from the double zero, $B$ shows no structure (its factorisation over $\F_p$ for $p<60$ is generic) (\repofile{scripts/L8\_micro/genfun/l8\_t1\_dual\_node.py}, \repofile{data/anomalous/outside/l8\_t1\_dual\_node.txt}). Since the first digit is out of reach this way, we did not carry the method to $\hat Y$.
 \end{remark}
 
+\subsubsection*{The truncation value $S_A$: a WZ pair for the mirror series}
+We prove the $S_A$ congruence above up to one explicit finite sum (Proposition~\ref{prop:L8SAred}); that sum is $\equiv0\pmod{p^2}$ numerically (Observation~\ref{obs:L8SAX}). Recall $v_i=\frac{9^i(\frac14)_i^3}{i!(\frac12)_i(\frac34)_i}$ and $v'_i=\frac{9^i(\frac34)_i^3}{i!(\frac32)_i(\frac54)_i}$ (Proposition~\ref{prop:L8micro64R}), so that $S_A=\sum_{i\le m}(8i+1)v_i$ with $m=\frac{p-1}4$ if $p\equiv1\pmod4$, and $S_A=\sum_{i\le m}(8i+5)v'_i$ with $m=\frac{p-3}4$ if $p\equiv3\pmod4$. In both cases $a+m=\frac p4$ for the base point $a=\frac14$, resp.\ $a=\frac34$, of the mirror term: $m$ is the length at which Dwork's truncation of the solution with exponent $a$ at $\infty$ stops.
+
+\begin{lemma}[two WZ pairs for the mirror series]\label{lem:L8mirrorWZ}
+For $a\in\{\frac14,\frac34\}$ put $b=1$, $e_a(n)=(4n-1)(4n-3)$ and $N_a(k)=\frac{(\frac12)_k(\frac14)_k^2}{k!\,(\frac13)_k(\frac23)_k}$ if $a=\frac14$, and $b=2$, $e_a(n)=(4n-1)(4n+1)$ and $N_a(k)=\frac{(\frac12)_k(\frac34)_k^2}{k!\,(\frac23)_k(\frac43)_k}$ if $a=\frac34$, and let
+\[
+F_a(n,k)=N_a(k)\,(8n+6k+8a-1)\frac{36^n(a)_n(a+k)_n^2}{(b+3k)_{2n}(a+\frac12)_n},\qquad
+G_a(n,k)=N_a(k)\,\frac{e_a(n)}{3(2k-1)}\,\frac{36^{n-1}(a)_{n-1}(a+k)_{n-1}^2}{(b+3k)_{2n-2}(a+\frac12)_{n-1}} .
+\]
+Then $F_a(n,k-1)-F_a(n,k)=G_a(n+1,k)-G_a(n,k)$ for $n,k\ge1$; $F_{1/4}(n,0)=(8n+1)v_n$, $F_{3/4}(n,0)=(8n+5)v'_n$; and $G_{1/4}(1,k)=\frac{N_{1/4}(k)}{2k-1}$, $G_{3/4}(1,k)=\frac{5N_{3/4}(k)}{2k-1}$.
+\end{lemma}
+
+\begin{proof}
+Divide both sides by $H(n,k)=N_a(k)36^n(a)_n(a+k)_n^2/((b+3k)_{2n}(a+\frac12)_n)$. Since $N_a(k)/N_a(k-1)=\frac{9(2k-1)(4k-3)^2}{32k(3k-1)(3k-2)}$, resp.\ $\frac{9(2k-1)(4k-1)^2}{32k(3k-1)(3k+1)}$, and all shifts of the Pochhammer symbols are by integers, every quotient is a rational function of $n$ and $k$, and the relation becomes a rational-function identity, which we verified symbolically (\repofile{scripts/L8\_micro/g64\_proof.py}). At $k=0$, $(b)_{2n}=(2n+b-1)!=4^nn!\,(b-\frac12)_n$, which gives $F_a(n,0)$; the values of $G_a(1,k)$ are the definition with $e_{1/4}(1)=3$, $e_{3/4}(1)=15$.
+\end{proof}
+
+The pairs were found by solving the WZ equation, for fixed rational $k$, with an undetermined ratio $N_a(k-1)/N_a(k)$ and a polynomial certificate of degree $\le4$, over terms $(8n+\beta k+8a-1)9^n\prod_{i=1}^3(a+s_ik)_n/((1+t_1k)_n(2a+t_2k)_n(a+\frac12+t_3k)_n)$ with $\beta\in\frac12\Z$, $|\beta|\le12$: for $a=\frac14$, all $s,t\in\{-1,0,1\}^3$, and five patterns $s$ with $t\in\{0,\pm\frac12,\dots,\pm2\}^3$; up to the shift $n\mapsto n+k$ this is the only pair, and with $t_1=0$ no further pair appears after adding a factor $(c+\alpha k)_n/(c+\alpha'k)_n$, $c\in\{\frac14,\frac12,\frac34,1,\frac54,\frac32,\frac13,\frac23\}$, $\alpha,\alpha'\in\{0,\pm\frac12,\pm1,\pm\frac32\}$ (\repofile{scripts/L8\_micro/wz\_search/}). The pair for $a=\frac34$ came from the same search.
+
+\begin{proposition}[$S_A$ modulo $p^2$ up to one finite sum]\label{prop:L8SAred}
+Let $p\ge11$, let $a$, $m$ be as above, and put $X_p=\sum_{n=1}^mF_a(n,m)$ and
+\[
+\Psi_p=\frac{(\frac1{12}-\frac p4)_m(\frac56)_m}{(\frac13)_m(\frac7{12}-\frac p4)_m}\ (p\equiv1\bmod 4),\qquad
+\Psi_p=5\,\frac{(-\frac1{12}-\frac p4)_m(\frac76)_m}{(\frac23)_m(\frac5{12}-\frac p4)_m}\ (p\equiv3\bmod 4).
+\]
+Then:
+\begin{enumerate}
+\item $S_A\equiv\Psi_p+X_p\pmod{p^2}$;
+\item $\Psi_p\equiv-p\,\Gamma_p(\frac14)^{-4}$ if $p\equiv1\pmod4$, and $\Psi_p\equiv\frac p{24}\Gamma_p(\frac14)^4$ if $p\equiv3\pmod4$, modulo $p^2$;
+\item every term of $X_p$ is $\equiv0\pmod p$, and modulo $p$, with a unit $c_p$ independent of $n$,
+\[
+\frac{F_a(n,m)}p\equiv c_p\binom{n-1}{m-n}\frac{(4n+m)(-36)^n}{\binom{m+n}{m+1}}\ (p\equiv1\bmod4),\qquad
+\frac{F_a(n,m)}p\equiv c_p\,(n-1)\binom{n-2}{m-n}\frac{(4n+m+1)(-36)^n}{\binom{m+n+1}{m+2}}\ (p\equiv3\bmod4).
+\]
+\end{enumerate}
+So the congruence for $S_A$ is equivalent to $X_p\equiv0\pmod{p^2}$, that is, to the vanishing modulo $p$ of the sum over $1\le n\le m$ of the binomial terms in (3).
+\end{proposition}
+
+\begin{proof}
+(1) Sum the relation of Lemma~\ref{lem:L8mirrorWZ} over $1\le n\le m$ and $1\le k\le m$:
+\[
+S_A=F_a(0,0)+\sum_{n=1}^mF_a(n,0)=F_a(0,0)+X_p+\sum_{k=1}^mG_a(m+1,k)-\sum_{k=1}^mG_a(1,k),
+\]
+an exact identity. Since $\frac{(\frac12)_k}{2k-1}=-(-\frac12)_k$, the values of $G_a(1,k)$ give $F_a(0,0)-\sum_kG_a(1,k)=T_p$ with $T_p=\sum_{k=0}^m\frac{(-\frac12)_k(\frac14)_k^2}{k!(\frac13)_k(\frac23)_k}$, resp.\ $T_p=5\sum_{k=0}^m\frac{(-\frac12)_k(\frac34)_k^2}{k!(\frac23)_k(\frac43)_k}$. Next, $G_a(m+1,k)\equiv0\pmod{p^2}$ for $1\le k\le m$: $e_a(m+1)$ has the factor $4m+1$, resp.\ $4m+3$, which is $p$; $(a+k)_m^2$ contains $(a+m)^2=\frac{p^2}{16}$; $(b+3k)_{2m}$ contains at most one multiple of $p$, since its factors lie in $[1,5m+2]$ and $5m+2<2p$; and $N_a(k)$, $(a)_m$, $(a+\frac12)_m$, $2k-1$ are prime to $p$ for $k\le m$. So $S_A\equiv T_p+X_p$.
+Now $T_p$ is a truncated balanced ${}_3F_2(1)$. Write $u=\frac p4$, so $a=-m+u$. For $k\le m$ put $\alpha_i=-m+i$; then $(a)_k^2=\prod_{i<k}(\alpha_i+u)^2$ and $(-m)_k(a+u)_k=\prod_{i<k}\alpha_i(\alpha_i+2u)=\prod_{i<k}\bigl((\alpha_i+u)^2-u^2\bigr)$, and since the $\alpha_i$ are integers, $(a)_k^2\equiv(-m)_k(a+u)_k\pmod{u^2}$. The other factors of the terms of $T_p$ are $p$-adic units for $k\le m$, so $T_p\equiv{}_3F_2(-m,a+u,-\frac12;\gamma,\delta;1)\pmod{p^2}$ with $(\gamma,\delta)=(\frac13,\frac23)$, resp.\ $(\frac23,\frac43)$ (times $5$). This series terminates and is balanced, since $1+(a+u)-\frac12-\gamma-m=\delta$, so Pfaff--Saalsch\"utz gives $\frac{(\gamma-a-u)_m(\gamma+\frac12)_m}{(\gamma)_m(\gamma-a-u+\frac12)_m}=\Psi_p$.
+
+(2) Use $(x)_n=(-1)^n\frac{\Gamma_p(x+n)}{\Gamma_p(x)}\prod_{j<n,\,p\mid x+j}(x+j)$, $\Gamma_p(x+pz)\equiv\Gamma_p(x)\pmod p$, $\Gamma_p(x+1)=-x\Gamma_p(x)$ for units $x$, the reflection formula $\Gamma_p(x)\Gamma_p(1-x)=\pm1$, and the multiplication formula modulo $p$, $\Gamma_p(x)\Gamma_p(x+\frac13)\Gamma_p(x+\frac23)\equiv\Gamma_p(\frac13)\Gamma_p(\frac23)\,3^{1-R(3x)}\Gamma_p(3x)$, where $R(y)\in\{1,\dots,p\}$ is the residue of $y$. (Proof of the last: the quotient $\varphi(x)$ of the two sides depends only on $x\bmod p$, and $\varphi(x+\frac13)\equiv\varphi(x)$, since the factors are $-x$, $3$ and $-\frac1{3x}$ if $p\nmid x$, and $-1$, $3^{1-p}$ and $-1$ if $p\mid x$; as $\frac13$ generates $\Z/p$, $\varphi\equiv\varphi(0)=1$.) Let $p\equiv1\pmod4$, so $m\equiv-\frac14$. The only factor divisible by $p$ in the four Pochhammer symbols of $\Psi_p$ is $\frac1{12}-\frac p4+\frac{p-1}{12}=-\frac p6$ if $p\equiv1\pmod{12}$, and $\frac56+\frac{p-5}6=\frac p6$ if $p\equiv5\pmod{12}$. Hence $\Psi_p/p\equiv\frac{\epsilon}6\frac{\Gamma_p(-\frac16)\Gamma_p(\frac7{12})^2}{\Gamma_p(\frac1{12})^2\Gamma_p(\frac56)}=\epsilon\frac{\Gamma_p(\frac7{12})^2}{\Gamma_p(\frac1{12})^2}$, with $\epsilon=\mp1$ for $p\equiv1,5\pmod{12}$. The multiplication formula at $x=\frac1{12}$ and the reflection formula for $(\frac5{12},\frac7{12})$, $(\frac13,\frac23)$, $(\frac14,\frac34)$ give $\Gamma_p(\frac7{12})^2/\Gamma_p(\frac1{12})^2\equiv9^{R(1/4)-1}\Gamma_p(\frac14)^{-4}$, and $R(\frac14)=3m+1$, so $9^{R(1/4)-1}=3^{3(p-1)/2}\equiv(\frac3p)$. As $\epsilon(\frac3p)=-1$ in both classes, $\Psi_p\equiv-p\Gamma_p(\frac14)^{-4}$. For $p\equiv3\pmod4$ the same steps give $\Psi_p/p\equiv5\cdot\frac{\epsilon'}6\cdot\bigl(-\frac1{60}\bigr)\frac{\Gamma_p(\frac5{12})^2}{\Gamma_p(\frac{11}{12})^2}$, where the factor divisible by $p$ is $-\frac p6$ (from $(-\frac1{12}-\frac p4)_m$, $p\equiv11\pmod{12}$) or $\frac p6$ (from $(\frac76)_m$, $p\equiv7\pmod{12}$), and the multiplication formula at $x=\frac5{12}$ gives $\Gamma_p(\frac5{12})^2/\Gamma_p(\frac{11}{12})^2\equiv9^{2-R(5/4)}\Gamma_p(\frac14)^4$ with $R(\frac54)=\frac{p+5}4$, so $9^{2-R(5/4)}\equiv3(\frac3p)$; with $-\epsilon'(\frac3p)=1$ this is $\frac p{24}\Gamma_p(\frac14)^4$.
+
+(3) For $p\equiv1\pmod4$: $(a+m)_n^2=\frac{p^2}{16}(1+\frac p4)_{n-1}^2$, and $(1+3m)_{2n}$ contains the multiple $3m+(m+1)=p$ of $p$ exactly when $2n\ge m+1$; the other factors are units. Modulo $p$, $(\frac14)_n\equiv(-m)_n$, $(\frac34)_n\equiv(-3m)_n$, $8n+6m+1\equiv2(4n+m)$, $(1+3m)_{2n}/p\equiv-(2n-m-1)!/(3m)!$ and $(3m-n)!\equiv(-1)^{m+n+1}/(m+n)!$ (Wilson); collecting factors gives the stated form with $c_p=(-1)^mN_a(m)/(8(m+1))$, and the binomial vanishes exactly when $2n<m+1$, where $F_a(n,m)\equiv0\pmod{p^2}$. For $p\equiv3\pmod4$ the same computation, with $(2+3m)_{2n}\ni3m+2+(m+1)=p$, $(\frac34)_n\equiv(-m)_n$, $(\frac54)_n\equiv(m+2)_n$ and $8n+6m+5\equiv2(4n+m+1)$, gives $c_p=-N_a(m)\,m!\,(m+1)!\,(3m+1)!/(8(m+2)!)$.
+\end{proof}
+
+\begin{observation}[the remaining sum]\label{obs:L8SAX}
+At every prime $11\le p<400$ ($74$ primes), $X_p\equiv0\pmod{p^2}$; equivalently, with $p=4m+1$, resp.\ $p=4m+3$,
+\[
+\sum_{n=1}^m\binom{n-1}{m-n}\frac{(4n+m)(-36)^n}{\binom{m+n}{m+1}}\equiv0,\qquad\text{resp.}\qquad\sum_{n=2}^m(n-1)\binom{n-2}{m-n}\frac{(4n+m+1)(-36)^n}{\binom{m+n+1}{m+2}}\equiv0\pmod p .
+\]
+The same script checks every step of Proposition~\ref{prop:L8SAred} at these primes: the exact identity $S_A=T_p+X_p+\sum_kG_a(m+1,k)$, $v_p(G_a(m+1,k))\ge2$, $T_p\equiv\Psi_p\pmod{p^2}$, the $\Gamma_p$ values of $\Psi_p$, and the termwise form of $X_p$ in (3) (\repofile{scripts/L8\_micro/g64\_proof.py}, \repofile{data/anomalous/outside/g64\_proof.txt}). The two sums are not $\equiv0$ as rational numbers modulo $4m+1$ when $4m+1$ is composite ($m=11,12$), so the vanishing is a property of primes. The WZ step thus trades the $\Gamma_p$-valued truncation $S_A$ for a sum whose value is $0$; it does not by itself prove the congruence for $S_A$.
+\end{observation}
+
 
 \subsubsection*{The first-order test: $T_1$ as a character sum}
 As a test of the route of Proposition~\ref{prop:L8Yhatmodp}, we tried to prove the first digit $T_1\equiv\frac{X_p}{4cz}\pmod p$ of the (proved) $T_1$ law from the finite sum for $T_1$ alone. We did not succeed; what we found is recorded here, because it locates where the input of the Coleman proof re-enters.
