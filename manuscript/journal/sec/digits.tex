@@ -2362,6 +2362,93 @@ Row & $z$ & $\chi$ & $P_2$ & $c_{\rm hi}$ / $c$\\
 \end{tabular}
 \end{table}
 
+\emph{Reflections for $s=3,4$, and the full law of Row~12.} Lemma~\ref{lem:s34refl} is the analogue of Lemma~\ref{lem:s2refl} for $s=3,4$; Proposition~\ref{prop:row12full} cuts the pair of Lemma~\ref{lem:halfsplitWZ12} at $p$ instead of $\frac{p-1}2$ and reduces the full law of Row~12 to one congruence modulo $p$; Remark~\ref{rem:s34refl} records the calibration on Rows~11 and~12 and why the same does not work for the rows with $s=3$.
+
+\begin{lemma}[reflections of the upper half for $s=3,4$]\label{lem:s34refl}
+Let $s\in\{3,4\}$, $p\ge5$ prime, and $a_k$, $h$, $J$, $N=h-J-1$, $\mu_s$, $S_{\rm mid}$, $S_{\rm top}$ and $a\in\{\frac1s,1-\frac1s\}$ with $a\equiv J+1\pmod p$ as in Lemmas~\ref{lem:halftop} and~\ref{lem:halfmid}, for a series $\sum(Ak+B)a_kz^k$ with $A,B\in\Z_{(p)}$ and $z$ a $p$-adic unit.
+\begin{enumerate}
+\item[(a)] (The top range.) Under $j\mapsto i=J+1-j$,
+\[
+\frac{S_{\rm top}}{p^3}\equiv\mu_s\,c_{\rm top}\,z^{-J}\sum_{i=1}^{J}\bigl(Ai-Aa+B\bigr)\frac{(i-1)!\,(\frac12-a)_i(1-2a)_i}{(1-a)_i^3}\,z^i\pmod p,\qquad c_{\rm top}=\frac{J!^3}{(\frac12)_{J+1}(1-a)_J(a)_{J+1}},
+\]
+termwise. The summand is, up to a constant, the value at $n=-i$ of the summand $(a)_n^3/(n!\,(a+\frac12)_n(2a)_n)\,w^n$, $w=\frac1z$, of the Clausen square of Lemma~\ref{lem:halfmid} (with $(x)_{-i}=(-1)^i/(1-x)_i$ and $\frac1{(-i)!}$ replaced by its residue $(-1)^{i-1}(i-1)!$). So the middle and top ranges are the two ends, $0\le n\le N$ and $-J\le n\le-1$, of one truncated bilateral Clausen series in $w$; the end $n<0$ enters one $p$-adic digit later.
+\item[(b)] (The middle range.) Exactly,
+\[
+\sum_{n=0}^{N}(-1)^n\bigl(B-A(J+1+n)\bigr)\frac{(J+n)!^3(N-n)!}{n!\,(2J+1+n)!}w^n=(-1)^N\frac{(h-1)!^3}{N!\,(h+J)!}w^N\sum_{m=0}^{N}\bigl(Am+B-Ah\bigr)\frac{m!\,(-N)_m(-h-J)_m}{(1-h)_m^3}z^m,
+\]
+and consequently
+\[
+\frac{S_{\rm mid}}{p^2}\equiv\kappa\sum_{m=0}^{N}\Bigl(Am+B+\frac A2\Bigr)\frac{m!\,(a+\frac12)_m(\frac32-a)_m}{(\frac32)_m^3}\,z^m\pmod p,\qquad\kappa=-(-1)^N\frac{(h-1)!^3}{2s\,h!\,N!\,(h+J)!}z^{1-h}.
+\]
+For $s=4$ the summand is $(4m+1)\binom{4m}{2m}\big/\bigl((2m+1)^3\binom{2m}m^2\bigr)$, independently of $a$; for $s=3$ it is $m!(\frac56)_m(\frac76)_m/(\frac32)_m^3$. So the reflection $n\mapsto N-n$ pairs the middle range at $w=\frac1z$ with a truncated series at $z$ itself, in parallel with the pairing $z\leftrightarrow\frac1z$ of Lemma~\ref{lem:s2refl}.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) By Lemma~\ref{lem:halftop}(c), $S_{\rm top}/p^3\equiv\mu_sz\sum_{j\le J}(Aj-B)z^{-j}(j-1)!^3/((\frac12)_j(x_s)_j(x_b)_j)$, with $x_s=1-a\equiv-J$ and $x_b=a\equiv J+1$ as in the proof of Lemma~\ref{lem:halfmid}. Put $j=J+1-i$ and use $(c)_{M-i}=(c)_M(-1)^i/(1-c-M)_i$: with $M=J$ for $(j-1)!=(1)_{J-i}$ and for $(x_s)_j=(x_s)_{J-(i-1)}$, and $M=J+1$ for $(\frac12)_j$ and $(x_b)_j$. Modulo $p$, $1-1-J\equiv x_s$, $1-x_s-J\equiv1$, $-\frac12-J\equiv x_s-\frac12$ and $-x_b-J\equiv2x_s-1$, and all symbols involved are units for $i\le J$ (as $J<h$ and $(x_b)_{J+1}$, $(\frac12)_{J+1}$ contain no factor $p$). This gives $(j-1)!^3/((\frac12)_j(x_s)_j(x_b)_j)\equiv-c_{\rm top}(i-1)!(x_s-\frac12)_i(2x_s-1)_i/(x_s)_i^3$, the signs giving $(-1)^{3i-i-(i-1)-i}=-1$, while $Aj-B\equiv-(Ai-Aa+B)$ and $z^{1-j}=z^{-J}z^i$. The statement about the Clausen summand is $(a)_{-i}^3/((a+\frac12)_{-i}(2a)_{-i})=(-1)^i(\frac12-a)_i(1-2a)_i/(1-a)_i^3$.
+(b) Put $n=N-m$. With $J+N=h-1$ and $2J+1+N=h+J$, the identity $(c)_{M-m}=(c)_M(-1)^m/(1-c-M)_m$ at $c=1$ gives $(h-1-m)!=(h-1)!(-1)^m/(1-h)_m$, $(N-m)!=N!(-1)^m/(-N)_m$ and $(h+J-m)!=(h+J)!(-1)^m/(-h-J)_m$, and $B-A(J+1+N-m)=Am+B-Ah$; this is the exact identity. Modulo $p$, $1-h\equiv\frac32$, $-N\equiv a+\frac12$ (as $J+1\equiv a$, $h\equiv-\frac12$) and $-h-J\equiv\frac32-a$, all symbols are units for $m\le N$ (since $\frac32+i$, $a+\frac12+i$ and $\frac32-a+i$ vanish modulo $p$ only at $i=h-1$, $N$ and $h+J$), and $-Ah\equiv\frac A2$. Insert into Lemma~\ref{lem:halfmid}, whose prefactor is $-z^{-J}/(2s\,h!)$, with $z^{-J}w^N=z^{1-h}$. For $s=4$, $(\frac34)_m(\frac54)_m=(\frac32)_{2m}4^{-m}$ and $(\frac32)_k=(2k+1)!/(4^kk!)$ give the binomial form.
+\end{proof}
+
+\begin{proposition}[the full law of Row~12 from its WZ pair, up to one congruence modulo $p$]\label{prop:row12full}
+Let $F$, $G$ be the pair of Lemma~\ref{lem:halfsplitWZ12}, $p\ge5$ prime, $h=\frac{p-1}2$, $\chi=\chi_{-3}$, $q_\ell=q_p(\ell)$, $C_k=\binom{2k}k$, and $S_p=\sum_{k<p}(8k+1)a_k9^{-k}$ the truncation of Row~12. Put
+\[
+X=\sum_{n=h}^{p-1}F(n,h),\qquad \Gamma=\sum_{k=1}^{h}G(p,k),\qquad \Sigma_3=\sum_{j=1}^{h}\frac{3^j}{j^2C_j}.
+\]
+\begin{enumerate}
+\item[(a)] $S_p=X+\Gamma$ exactly, and $X=F(h,h)\bigl(1+\frac{3p}4\Sigma_p\bigr)$ exactly, where
+\[
+\Sigma_p=\sum_{j=1}^h\frac{8j+3p-2}{2j(2j-1)\,9^j}\,E_j,\qquad E_j=\prod_{m=1}^{2j-2}\Bigl(1+\frac{3p}{2m}\Bigr)\prod_{i=1}^{j}\Bigl(1+\frac p{2i-1}\Bigr)^{-2}.
+\]
+\item[(b)] $X\equiv\chi(p)\,p\pmod{p^4}$ (for $p\ge7$ by a finite-dilogarithm certificate, for $p=5$ by direct computation).
+\item[(c)] $\Gamma\equiv-\frac14\chi(p)\,p^3\,\Sigma_3\pmod{p^4}$.
+\end{enumerate}
+Consequently $S_p\equiv\chi(p)p-\frac14\chi(p)p^3\Sigma_3\pmod{p^4}$ by elementary means, in particular $S_p\equiv\chi(p)p\pmod{p^3}$ from the WZ pair alone, without \cite{GuoZudilinMicro}, and the full law $S_p\equiv\chi(p)p-\frac{15}8p^3L(3-p,\chi_{-3})\pmod{p^4}$ of \cite[Theorem~1.1]{Jha} is equivalent to
+\[
+\text{(II)}\qquad\sum_{j=1}^{(p-1)/2}\frac{3^j}{j^2\binom{2j}j}\equiv\frac{15}2\Bigl(\frac{-3}p\Bigr)L(3-p,\chi_{-3})\pmod p .
+\]
+So (II) holds for every prime $p\ge5$, by \cite{Jha}; and a proof of (II) by other means would give the full law of Row~12, and with Proposition~\ref{prop:row12p3} its upper half, without \cite{Jha}.
+\end{proposition}
+
+\begin{proof}
+(a) Summing the relation of Lemma~\ref{lem:halfsplitWZ12} over $0\le n\le p-1$ and $1\le k\le h$ gives $\sum_{n<p}(F(n,0)-F(n,h))=\sum_{k\le h}(G(p,k)-G(0,k))=\Gamma$, and $F(n,h)=0$ for $n<h$. For $n=h+j$, $j\ge1$: $(\frac12)_{3h+2j}=(\frac12)_{3h}(\frac{3p-2}2)_{2j}$ and $(\frac{3p-2}2)_{2j}=\frac{3p-2}2\cdot\frac{3p}2\,(2j-2)!\prod_{m\le2j-2}(1+\frac{3p}{2m})$; $(h+j)!=h!\,(\frac12)_j\prod_{i\le j}(1+\frac p{2i-1})$, since $h+i=\frac{2i-1}2(1+\frac p{2i-1})$; and $(2j-2)!/(j!(\frac12)_j)=4^j/(2j(2j-1))$. With $C_0=(\frac43)^h(\frac12)_{3h}/(36^hh!^2(\frac12)_h)$ this gives $F(h,h)=C_0(3p-2)$ and $F(h+j,h)=C_0(3p-2)\frac{3p}4\frac{(8j+3p-2)E_j}{2j(2j-1)9^j}$.
+
+(b) $F(h,h)\equiv(\frac{-1}p)p(\frac{16}{27})^h\pmod{p^4}$ has valuation $1$ (Lemma~\ref{lem:halfsplitWZ12}), and $\Sigma_p$ is $p$-integral. Since $(\frac3p)3^h=(1+pq_3)^{1/2}$ and $4^{p-1}=(1+pq_2)^2$, $\chi(p)p/F(h,h)\equiv(1+pq_3)^{3/2}(1+pq_2)^{-2}\pmod{p^3}$, so (b) is equivalent to
+\[
+\text{(I)}\qquad\Sigma_p\equiv2q_3-\tfrac83q_2+p\bigl(\tfrac12q_3^2-4q_2q_3+4q_2^2\bigr)\pmod{p^2}
+\]
+($q_\ell$ modulo $p^2$ in the first two terms). Modulo $p^2$, $E_j\equiv1+p(\frac32H_{2j-2}-2O_j)$ with $O_j=\sum_{i\le j}\frac1{2i-1}$, so $\Sigma_p\equiv P_0+pP_1$ with
+\[
+P_0=\sum_{j\le h}\frac1{9^j}\Bigl(\frac1j+\frac2{2j-1}\Bigr)=\tfrac43\Li_{1,p}(\tfrac13)+\tfrac23\Li_{1,p}(-\tfrac13),\qquad P_1=\sum_{j\le h}\frac1{9^j}\Bigl(\frac3{2j(2j-1)}+\Bigl(\frac1j+\frac2{2j-1}\Bigr)\Bigl(\frac32H_{2j-2}-2O_j\Bigr)\Bigr),
+\]
+the first exactly (split $\sum_{m<p}x^m/m$ by parity at $x=\pm\frac13$). By $\Li_{1,p}(x)\equiv Q(x)-p\Li_{2,p}(1-x)\pmod{p^2}$, $Q(x)=(1-x^p-(1-x)^p)/p$ (proof of Proposition~\ref{prop:leg576Fp}(2)), and $3^{-p}=\frac13(1+pq_3)^{-1}$, $2^p=2(1+pq_2)$,
+\[
+P_0\equiv2q_3-\tfrac83q_2+p\bigl(-2q_3^2+\tfrac83q_2q_3-\tfrac89q_2^2-\tfrac43\Li_{2,p}(\tfrac23)-\tfrac23\Li_{2,p}(\tfrac43)\bigr)\pmod{p^2}.
+\]
+In $P_1$ put $m=2j$ in the terms with $\frac1j$ and $m=2j-1$ in those with $\frac2{2j-1}$; then $H_{2j-2}$ and $O_j$ become $H_{m-1}$ and the odd harmonic numbers $\sum_{i<m,\,i\ \rm odd}\frac1i$, up to the single terms $\frac1{m-1}$, $\frac1m$, and the parities of $m$ and $i$ are selected by $x\mapsto\pm x$, $y=\pm1$. So $P_1$ is a combination of $\sum_{0<i<m<p}x^my^i/(im)$ at $x=\pm\frac13$, $y=\pm1$, of $\Li_{2,p}(\pm\frac13)$ and of $\Li_{1,p}(\pm\frac13)$; Lemma~\ref{lem:row12FE}(1) (with $y=-1$, $c=\frac12$, and its second formula for $y=1$) and (4) give
+\[
+P_1\equiv-\tfrac23\Li_{2,p}(\tfrac23)+\tfrac13\Li_{2,p}(\tfrac43)-\tfrac{10}3\Li_{2,p}(\tfrac13)+4\Li_{2,p}(\tfrac12)+\tfrac23\Li_{2,p}(-\tfrac13)+\tfrac{16}3q_2^2-4q_2q_3\pmod p
+\]
+(the terms linear in $q_\ell$ cancel). So (I) is equivalent to $R\equiv0$, where
+\[
+R=-2\Li_{2,p}(\tfrac23)-\tfrac13\Li_{2,p}(\tfrac43)-\tfrac{10}3\Li_{2,p}(\tfrac13)+4\Li_{2,p}(\tfrac12)+\tfrac23\Li_{2,p}(-\tfrac13)+\tfrac49q_2^2+\tfrac83q_2q_3-\tfrac52q_3^2 .
+\]
+$R$ is an exact $\Q$-linear combination of $22$ instances of the five-term relation Lemma~\ref{lem:row12FE}(2) at pairs $(x,y)$ of $\{2,3\}$-units with $1-x$, $1-y$ also $\{2,3\}$-units, with $\Li_{1,p}$ evaluated by Lemma~\ref{lem:row12FE}(4) and $\Li_{2,p}(\pm1)\equiv0$ (the certificate is listed in the data file below; the arguments include $-8,-3,-2,-\frac12,-\frac18,\frac14,\frac32,4$). Its coefficients have denominators divisible only by $2,3,5$, so $R\equiv0$ for $p\ge7$, and (b) holds for $p\ge7$; for $p=5$ it is checked directly.
+
+(c) Let $1\le k\le h$. By the proof of Lemma~\ref{lem:halftop}(b) with $x=\frac12$, $(\frac12)_{p-k}/(p-k)!\equiv-\frac p2(k-1)!/(\frac12)_k\pmod{p^2}$. Next $(\frac12)_{2p+k-1}=(\frac12)_{2p}(2p+\frac12)_{k-1}$, where $(\frac12)_{2p}$ has the factors $\frac p2$, $\frac{3p}2$ and $2p-2$ units that run twice through the non-zero residues, so $(\frac12)_{2p}\equiv\frac34p^2\pmod{p^3}$, and $(2p+\frac12)_{k-1}\equiv(\frac12)_{k-1}$; also $(p-1)!^2\equiv1$ and $36^p\equiv36$. Hence $G(p,k)/p^3\equiv-\frac3{16}(\frac43)^k(k-1)!(\frac12)_{k-1}/(\frac12)_k^2=-\frac38(\frac{16}3)^k/(k(2k-1)C_k)\pmod p$. By ($*$) in the proof of Proposition~\ref{prop:halfsplitS2direct}, $16^k/(k(2k-1)C_k)\equiv2(\frac{-1}p)/((k^*)^2C_{k^*})$ with $k^*=h+1-k$, and $3^{-k}=3^{-h-1}3^{k^*}$ with $3^{-h}\equiv(\frac3p)$; summing gives (c).
+
+The consequences: $S_p=X+\Gamma$ with (b) and (c). As $\Sigma_3$ is $p$-integral, $S_p\equiv\chi(p)p\pmod{p^3}$. The law of \cite{Jha} for Row~12 has $c=-\frac{15}8$, and $-\frac14\chi(p)\Sigma_3\equiv-\frac{15}8L(3-p,\chi_{-3})$ is (II).
+\end{proof}
+
+\begin{remark}\label{rem:s34refl}
+(1) Calibration on Rows~11 and~12. For Row~12, $S_{\rm top}\equiv0$ and $S_{\rm mid}\equiv S_{\rm hi}\equiv0\pmod{p^3}$ (Proposition~\ref{prop:halfsplitGZ}), so Lemma~\ref{lem:s34refl}(b) gives $\sum_{m\le N}(8m+5)\frac{(4m+1)\binom{4m}{2m}}{(2m+1)^3\binom{2m}m^2}9^{-m}\equiv0\pmod p$, the reflected form of the truncated Clausen-square congruence of Proposition~\ref{prop:halfsplitGZ}. For Row~11, $S_{\rm hi}\equiv-(\frac{-1}p)q_p(2)p^2\pmod{p^3}$ (Proposition~\ref{prop:halfsplitWZ}) gives $\kappa\sum_{m\le N}(20m+13)\frac{(4m+1)\binom{4m}{2m}}{(2m+1)^3\binom{2m}m^2}(-\frac14)^m\equiv-(\frac{-1}p)q_p(2)\pmod p$. Row~11's upper half is also elementary modulo $p^4$ by subtraction, since its full law has a WZ proof in the literature and its lower half is Proposition~\ref{prop:halfsplitWZ} (see \repofile{notes/literature/prior\_results\_36.md}). For Row~12, Proposition~\ref{prop:row12full} replaces \cite{Jha} in Proposition~\ref{prop:row12p3} by the single congruence (II).
+
+(2) Why the cut at $p$ works for Row~12. In the other cut, $S_p=F(p-1,p-1)+\sum_{k=1}^{p-1}G(p,k)$, the pieces $F(p-1,p-1)$ and $\sum_{k\ge h+2}G(p,k)$ have valuation $2$ and $G(p,h+1)$ valuation $1$ (checked); $X$ is their sum, and Proposition~\ref{prop:row12full}(b) says it carries no $L$-value at all. The whole $L$-value of Row~12 sits in $\Gamma$, which is $p^3$ times the reciprocal central binomial sum $\Sigma_3$, an analogue at $t=3$ of Sun's sums $\sum_{k\le h}t^k/(k^2\binom{2k}k)$ at $t=1,4$ used in Proposition~\ref{prop:halfsplitS2direct}; its archimedean counterpart is $\sum_{k\ge1}3^k/(k^2\binom{2k}k)=2\arcsin^2\frac{\sqrt3}2=\frac{2\pi^2}9$. By Proposition~\ref{prop:row12p3}(iii), (II) is equivalent, for $p\ge11$, to $\Sigma_3\equiv\frac16(-4q_2^2+12q_2q_3+4\Li_{2,p}(-2)+6Y)\pmod p$ with $Y=\sum_{j\le h}(-3)^j/j^2$, a finite-dilogarithm evaluation over $\Q(\sqrt{-3})$ of the kind certified there; a proof would go through Mattarei and Tauraso's congruence for $p\sum_{k<p}t^k/(k^2\binom{2k}k)$ modulo $p^3$ \cite[Theorem~6.1, (28)]{MattareiTauraso} at $t=3$ and the terms $k>h$ to second order. We did not find (II) in the papers we opened (\cite{MattareiTauraso}, and those of Remark~\ref{rem:halfsplitGZ}(1)).
+
+(3) The rows with $s=3$. No terminating WZ pair is known for them (Remark~\ref{rem:halfsplitWZrows}(1)), so there is no elementary lower half to start from, and the scheme of Zudilin for the full sum, $S_p=\sum_{n<p}G(n,K)-\sum_{k<K}F(p,k)$ for Guillera's pairs ($G(n,k+1)-G(n,k)=F(n+1,k)-F(n,k)$, $F(0,k)=0$), fails: for Row~9 and both of Guillera's pairs \cite[(25)--(26), (29)--(30)]{Gui09}, $F(p,k)$ has valuation $1$ for many $k<p$ and $2$ for most others, and the partial sums $\sum_{n<p}G(n,K)$, $0\le K<p$, have valuation $1$, occasionally $2$, never $3$ (checked at $p=19,23,29,31$), so no choice of $K$ isolates a piece divisible by $p^3$. So a first elementary mod-$p^4$ law at level $3$ is not reached here; Lemma~\ref{lem:s34refl} is the only general result, and it reduces neither digit of the middle range beyond the $p^2$ digit of Lemma~\ref{lem:halfmid}.
+
+(4) Checks (\repofile{scripts/halfsplit\_s34\_refl.py}, \repofile{data/anomalous/outside/halfsplit\_s34\_refl.txt}), in exact arithmetic: Lemma~\ref{lem:s34refl}(a) termwise and summed and (b) exactly and modulo $p$, with the binomial form for $s=4$, for all $21$ rows with $s\in\{3,4\}$ at all admissible primes $19\le p<400$ ($69$ to $71$ per row), and the two calibrations of (1); the WZ relation of both of Guillera's Row-9 pairs on $0\le n<8$, $0\le k<6$, and the valuations in (3); and at all $76$ primes $5\le p<400$: both exact identities of Proposition~\ref{prop:row12full}(a), (I), (b), the termwise congruence for $G(p,k)$, ($*$), (c), (II) and the law of $S_p$ modulo $p^4$, with $L$ from \repofile{data/lvals/odd\_-3.txt}; the forms of $P_0$ and $P_1$ at all primes $5\le p<200$; and the $22$ five-term instances of the certificate, the formal identity $\sum c_i(\text{instance}_i)=R$ and $R\equiv0$ at all primes $5\le p<200$.
+\end{remark}
+
 
 \emph{What follows, for Leg54 at $\frac1{8748}$.} The results from here to Remark~\ref{rem:leg8748Shiloc} concern the four halves $S_{\rm lo},S_{\rm hi},T_{\rm lo},T_{\rm hi}$ of Remark~\ref{rem:rhoall}(3), with $h=\frac{p-1}2$, $t=\frac{80}{81}$ and $\mathrm{LO}=S_{\rm lo}-t^hT_{\rm lo}$. \emph{Proved} are: the law of $T_p=T_{\rm lo}+T_{\rm hi}$ modulo $p^4$ (Row~10 of \cite[Theorem~1.1]{Jha}) and that of $S_p$ modulo $p^3$ (Corollary~\ref{cor:leggoodside}); exact single-sum forms of $S_p$ and $S_{\rm lo}$, and $\mathrm{LO}\equiv-\chi_{-3}(p)p\pmod{p^2}$ (Lemma~\ref{lem:leg8748LO}); the exact $V$-form of $S_{\rm lo}$ and the values of the single sums $K$ and $\Sigma$ (Lemmas~\ref{lem:leg8748LOv}, \ref{lem:leg8748K}, \ref{lem:leg8748Sigma}); the exact reflection $k=p-j$ and the reduction of $T_{\rm hi}$ modulo $p^4$ to two upside-down sums $\Sigma_{\rm A},\Sigma_{\rm B}$ (Lemma~\ref{lem:leg8748refl}, Proposition~\ref{prop:leg8748Thi}); the reduction of the $p^2$ term of $S_{\rm hi}-t^hT_{\rm hi}$ to $960s_1+D_2$ (Proposition~\ref{prop:leg8748Shi2}), and $s_1\equiv6\chi_{-3}(p)q_p(2)$ (Lemma~\ref{lem:leg8748s1}). \emph{Fitted, not proved}, are the laws of the four halves modulo $p^4$ (Remark~\ref{rem:rhoall}(3)) and of $\mathrm{LO}$ modulo $p^4$ (Observation~\ref{obs:leg8748LO}), and the three congruences to which their next digits are reduced: $(C_{\rm hi})$ modulo $p^2$, equivalent to the law of $T_{\rm hi}$ (Proposition~\ref{prop:leg8748Thi}(3)); $(\delta)$ modulo $p^2$, equivalent to the $p^2$ term of $\mathrm{LO}$ (Proposition~\ref{prop:leg8748LO2}, Observation~\ref{obs:leg8748delta}); and the law of $D_2$ modulo $p$, equivalent to the $p^2$ term of $S_{\rm hi}-t^hT_{\rm hi}$ (Proposition~\ref{prop:leg8748Shi2}, Lemma~\ref{lem:leg8748s1}, Observation~\ref{obs:leg8748Shi2}). They are related as follows. Since $\mathrm{LO}=(S_p-t^hT_p)-(S_{\rm hi}-t^hT_{\rm hi})$ and $S_p$, $T_p$ are known modulo $p^3$, the $p^2$ terms of $\mathrm{LO}$ and of $S_{\rm hi}-t^hT_{\rm hi}$ are equivalent; hence $(\delta)$ and the law of $D_2$ are equivalent to each other. $(C_{\rm hi})$ modulo $p$ is the $p^2$ term of $T_{\rm hi}$ (hence of $T_{\rm lo}$), and it is independent of them: in the variable $n=h-j$ of Observation~\ref{obs:leg8748Shi2}, $D_2$ is the sum of $(C_{\rm hi})$ modulo $p$ weighted by partial sums $P_n$. So the $p^2$ digits of all four halves follow from two open congruences modulo $p$, $(C_{\rm hi})$ and $D_2$ (or $(\delta)$). At the $p^3$ digit, $(C_{\rm hi})$ modulo $p^2$ gives $T_{\rm hi}$ and $T_{\rm lo}$, while for $S_{\rm hi}$ and $\mathrm{LO}$ no reduction is proved (Remark~\ref{rem:leg8748Shiloc}). Remarks~\ref{rem:leg8748Thi}(3)--(5) and~\ref{rem:leg8748Shiloc} and Observation~\ref{obs:leg8748Shi2} record the routes that were tried and failed: the split at $\frac p3$, deformed WZ certificates, the terminating split of $T_{\rm lo}$, the splits of $S_{\rm hi}$, and weights other than that of the Ramanujan series for $D_2$. Remarks~\ref{rem:leg8748Chi} and~\ref{rem:leg8748Chinegz} record the attempts on $(C_{\rm hi})$ modulo $p$: the short-sum form and the order-three recurrence in the parameter (a symmetric square of a Legendre recurrence), the negative-$z$ siblings, Guillera's WZ pair at $-\frac9{16}$, a $\Gamma_p$ round on its boundary sums, and the Clausen square of Lemma~\ref{lem:halfmid}.
 

@@ -1,0 +1,91 @@
+# halfsplit_s34_refl.py, PMAX=400
+row  5 s=3 z=-9/16: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71
+row  6 s=3 z=1/2: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71
+row  7 s=3 z=2/27: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71
+row  8 s=3 z=4/125: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71
+row  9 s=3 z=-1/16: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71
+row 10 s=3 z=-1/80: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71
+row 11 s=4 z=-1/4: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71, s=4 binomial form 71; (c) calibration 71
+row 12 s=4 z=1/9: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71, s=4 binomial form 71; (c) calibration 71
+row 13 s=4 z=-1/48: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71, s=4 binomial form 71
+row 14 s=4 z=1/81: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71, s=4 binomial form 71
+row 15 s=4 z=32/81: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71, s=4 binomial form 71
+row 16 s=4 z=-256/3969: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71, s=4 binomial form 71
+row 17 s=4 z=-1/324: primes 70; (a) termwise 70, sum 70; (b) exact 70, mod p 70, s=4 binomial form 70
+row 18 s=4 z=1/2401: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71, s=4 binomial form 71
+row 19 s=4 z=1/9801: primes 70; (a) termwise 70, sum 70; (b) exact 70, mod p 70, s=4 binomial form 70
+row 20 s=4 z=1/96059601: primes 70; (a) termwise 70, sum 70; (b) exact 70, mod p 70, s=4 binomial form 70
+row 21 s=4 z=-1/777924: primes 69; (a) termwise 69, sum 69; (b) exact 69, mod p 69, s=4 binomial form 69
+row 22 s=4 z=-1/25920: primes 69; (a) termwise 69, sum 69; (b) exact 69, mod p 69, s=4 binomial form 69
+row 23 s=3 z=-1/1024: primes 69; (a) termwise 69, sum 69; (b) exact 69, mod p 69
+row 24 s=3 z=-1/3024: primes 71; (a) termwise 71, sum 71; (b) exact 71, mod p 71
+row 25 s=3 z=-1/250000: primes 69; (a) termwise 69, sum 69; (b) exact 69, mod p 69
+# (d) Row 9, Guillera pairs [Gui09]: G(n,k+1)-G(n,k)=F(n+1,k)-F(n,k); valuations of F(p,k), k = 0..p-1
+  sol1 (25)-(26): WZ relation fails at 0 of 48 points (n<8, k<6); G(n,0) = Row-9 summand: True
+    p=19: v_p F(p,k) = [1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+    p=19: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    p=23: v_p F(p,k) = [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+    p=23: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    p=29: v_p F(p,k) = [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    p=29: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    p=31: v_p F(p,k) = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    p=31: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  sol2 (29)-(30): WZ relation fails at 0 of 48 points (n<8, k<6); G(n,0) = Row-9 summand: True
+    p=19: v_p F(p,k) = [1, 1, 1, 1, 1, 3, 1, 2, 2, 2, 2, 2, 1, 2, 2, 3, 3, 3, 3]
+    p=19: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1]
+    p=23: v_p F(p,k) = [1, 1, 1, 1, 1, 1, 2, 1, 2, 2, 2, 2, 2, 2, 2, 1, 3, 2, 3, 3, 3, 3, 3]
+    p=23: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    p=29: v_p F(p,k) = [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2, 2, 3, 2, 2, 2, 2, 2, 2, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+    p=29: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    p=31: v_p F(p,k) = [1, 1, 1, 1, 2, 1, 1, 1, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+    p=31: v_p sum_(n<p) G(n,K), K=0..p-1 = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+# (e) Row 12 pair of lem:halfsplitWZ12 cut at p: S_p = F(p-1,p-1) + sum_{k=1}^{p-1} G(p,k) exactly
+  p=19: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=23: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=29: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=31: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=37: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=41: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=43: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=47: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=53: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=59: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=61: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=67: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=71: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=73: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+  p=79: identity True; v(F(p-1,p-1))=2, v(sum k<=h)=3, v(G(p,h+1))=1, v(sum k>=h+2)=2
+# (f) Row 12: X = sum_{n=h}^{p-1} F(n,h) = F(h,h)(1 + (3p/4) Sigma_p) exactly; Glo = sum_{k<=h} G(p,k);
+#     (I)  Sigma_p == 2q3 - 8/3 q2 + p(q3^2/2 - 4 q2 q3 + 4 q2^2) (mod p^2)   [<=> X == chi_-3(p) p (mod p^4)]
+#     (II) sum_{j<=h} 3^j/(j^2 C(2j,j)) == (15/2) chi_-3(p) L(3-p,chi_-3) (mod p)   [<=> Glo == -(15/8) p^3 L (mod p^4)]
+  primes 5<=p<400: 76; X = F(h,h)(1+(3p/4)Sigma_p) exactly: 76; (I): 76; X == chi p (mod p^4): 76;
+  G(p,k)/p^3 == -(3/8)(16/3)^k/(k(2k-1)C_k) termwise: 76; reflection (*): 76; (II): 76; Glo == -(15/8)p^3 L: 76; S_p == chi p - (15/8)p^3 L (mod p^4): 76
+# (g) (I) modulo p^2: P0 + p P1 with P0 = (4/3)l1(1/3)+(2/3)l1(-1/3) exactly; P1 reduced by lem:row12FE(1) to Li2 at {2,3}-units;
+#     the remaining relation R == 0 is a combination of instances of lem:row12FE(1)+stuffle (D(x,y)+D(y,x)=l1(x)l1(y)-Li2(xy)) and of inversion
+  instances 322 (stuffle pairs over the 15 {2,3}-units t with 1-t a {2,3}-unit, and inversion); R in their span: True; formal check sum = R: True
+  certificate R = sum c_i (instance_i):
+    -58/9 * ('stuffle', Fraction(-8, 1), Fraction(-1, 2))
+    131/15 * ('stuffle', Fraction(-8, 1), Fraction(-1, 8))
+    -103/45 * ('stuffle', Fraction(-8, 1), Fraction(1, 4))
+    451/270 * ('stuffle', Fraction(-3, 1), Fraction(-3, 1))
+    -19/90 * ('stuffle', Fraction(-3, 1), Fraction(-2, 1))
+    -7771/540 * ('stuffle', Fraction(-3, 1), Fraction(-1, 1))
+    131/10 * ('stuffle', Fraction(-3, 1), Fraction(-1, 2))
+    -19/45 * ('stuffle', Fraction(-3, 1), Fraction(1, 2))
+    19/180 * ('stuffle', Fraction(-3, 1), Fraction(3, 1))
+    2587/540 * ('stuffle', Fraction(-2, 1), Fraction(-2, 1))
+    2359/180 * ('stuffle', Fraction(-2, 1), Fraction(-1, 1))
+    -3979/180 * ('stuffle', Fraction(-2, 1), Fraction(-1, 2))
+    -131/15 * ('stuffle', Fraction(-2, 1), Fraction(-1, 8))
+    536/135 * ('stuffle', Fraction(-2, 1), Fraction(1, 4))
+    749/270 * ('stuffle', Fraction(-2, 1), Fraction(1, 2))
+    19/45 * ('stuffle', Fraction(-2, 1), Fraction(3, 4))
+    -121/540 * ('stuffle', Fraction(-2, 1), Fraction(3, 2))
+    -23/9 * ('stuffle', Fraction(-1, 1), Fraction(-1, 1))
+    3301/270 * ('stuffle', Fraction(-1, 1), Fraction(-1, 2))
+    -71/18 * ('stuffle', Fraction(-1, 1), Fraction(1, 2))
+    -19/90 * ('stuffle', Fraction(-1, 1), Fraction(4, 1))
+    -76/45 * ('stuffle', Fraction(1, 4), Fraction(3, 2))
+  each instance used, and R itself, == 0 (mod p) at all primes 5<=p<200: 44 of 44
+  P0 == 2q3-8q2/3+p(-2q3^2+8q2q3/3-8q2^2/9-(4/3)Li2(2/3)-(2/3)Li2(4/3)) (mod p^2): 44 of 44 primes 5<=p<200;
+  Sigma_p == P0+pP1 (mod p^2) and P1 == -(2/3)Li2(2/3)+(1/3)Li2(4/3)-(10/3)Li2(1/3)+4Li2(1/2)+(2/3)Li2(-1/3)+16q2^2/3-4q2q3 (mod p): 44 of 44
