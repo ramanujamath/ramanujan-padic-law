@@ -1,0 +1,108 @@
+Row 4 (42k+5): the lower half without [Jha] (AG-free task 1; prop:halfsplitRow4, rem:halfsplitRow4).
+
+S_p = sum_{k<p} (42k+5) a_k 64^{-k},  a_k = C(2k,k)^3/64^k,  h = (p-1)/2,  x = p/2,  C_s = binom(x, s).
+  S_lo = sum_{k<=h},  S_hi = S_p - S_lo.
+Exact identities checked at every prime 5 <= p < PMAX:
+  (a) partial sums (lem:leg4032red(1) at m = h+1):  S_lo = 32 (h+1) C(p+1,h+1) 16^{-h-1} u,  u = sum_{s=0}^{p} C_s^2,
+      and (h+1) C(p+1,h+1) = 2p C(p-1,h), so S_lo = 4p C(p-1,h) 16^{-h} u;
+  (b) A := prod_{j=1}^{p-1} (1 - p/(2j)) = 2 C_p = (-1)^h C(p-1,h)/16^h;
+  (c) Vandermonde sum_{s=0}^{p} C_s C_{p-s} = 1 and  4u = (2-A)^2 + 4 + 4 sum_{s=1}^{h} E_s^2,  E_s = C_s - C_{p-s};
+      hence S_lo = (-1)^h p A ((2-A)^2 + 4 + 4 sum E_s^2).
+Congruences:
+  (d) Wolstenholme-type: H^(1)_{p-1} == 0 (p^2), H^(2)_{p-1} == 0 (p); for p >= 7: H^(3)_{p-1} == 0 (p^2), H^(4)_{p-1} == 0 (p),
+      H^(4)_h == 0 (p);
+  (e) A == 1 (p^3);  for p >= 7: A == 1 - p H_{p-1}/4 (p^5);
+  (f) E_s == 0 (p^2) and E_s == (-1)^s p^2/(4 s^2) (p^3), 1 <= s <= h;
+  (g) S_lo == 5 (-1/p) p (p^4)  [Van Hamme (K.2), Osburn-Zudilin];
+      S_lo == (-1/p)(5p - (3/4) p^2 H_{p-1}) (p^6)  [Sun's (2.23) with n = 1];  also == (-1/p)(5p + p^4 B_{p-3}/4) (p^5);
+  (h) full law: S_hi == -p^3 E_{p-3} and S_p == 5(-1/p)p - p^3 E_{p-3} (p^4);  (U3) of prop:halfsplitS2 recomputed:
+      sum_{j<=h} (42j-5) 4096^j/(j^3 C(2j,j)^3) == -512 E_{p-3} (p).
+Osburn-Zudilin's cut (J. Math. Anal. Appl. 433 (2016)), Guillera's pair with (1/2)_{-m} = 1/(1/2-m)_m and 1/m! = 0 for m < 0:
+  F(n,k) = (84n^2-56nk+4k^2+52n-12k+5) (-1)^k (1/2)_n (1/2)_{n+k} (1/2)_{n-k}^2 / (16^n n!^2 (2n-k+1)!),
+  G(n,k) = 64 n^2 (-1)^k (1/2)_n (1/2)_{n+k-1} (1/2)_{n-k}^2 / (16^n n!^2 (2n-k)!),
+  (i) F(n,k-1) - F(n,k) = G(n+1,k) - G(n,k) symbolically (sympy, rational identity after division by G(n,k));
+      exactly for 0 <= n, k < 14; F(n,0) = (42n+5) a_n 64^{-n};
+  (j) exact cut S_lo = F(h,p) + sum_{k=1}^{p} G(h+1,k); F(h,p) == 6(-1/p)p and sum_k G(h+1,k) == -(-1/p)p (p^4).
+
+(i) symbolic WZ relation: True
+    exact relation 0<=n<14, 1<=k<14: True;  F(n,0) = (42n+5) a_n 64^-n for n<14: True
+
+   p  (a)  (b)  (c)  (d)  (e)  (f)  (g:p4) (g:p6) (g:p5) (h)  (j)
+   5  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+   7  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  11  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  13  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  17  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  19  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  23  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  29  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  31  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  37  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  41  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  43  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  47  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  53  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  59  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  61  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  67  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  71  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  73  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  79  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  83  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  89  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+  97  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 101  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 103  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 107  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 109  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 113  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 127  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 131  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 137  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 139  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 149  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 151  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 157  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 163  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 167  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 173  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 179  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 181  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 191  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 193  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 197  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 199  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 211  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 223  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 227  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 229  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 233  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 239  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 241  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 251  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 257  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 263  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 269  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 271  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 277  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 281  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 283  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 293  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 307  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 311  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 313  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 317  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 331  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 337  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 347  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 349  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 353  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 359  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 367  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 373  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 379  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 383  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 389  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+ 397  ok   ok   ok   ok   ok   ok   ok   ok   ok   ok   ok 
+
+all checks pass: True
