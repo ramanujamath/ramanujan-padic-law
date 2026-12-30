@@ -1,0 +1,3 @@
+# scripts/L8_micro/g64_Yproof.py 400  (2026-12-30, (G64) Y_p round 8)
+WZ pair for Ramanujan's level-4 series at 1/9 (rational identity): True
+parity-h part termwise: 74/74;  other parity termwise: 74/74;  weights == C(h-1,r)^-2, C(h,v)^2: 74/74;  dual form == Y_p == -q_p(2)/2 mod p: 74/74   (11<=p<400)
