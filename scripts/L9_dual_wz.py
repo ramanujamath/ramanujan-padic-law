@@ -7,6 +7,7 @@ Parts (helpers in scripts/yhat_L9/wz/):
   3. Shape of D(s~) mod p^2: exact Fermat quotients + p L only, or quadratic/dilog terms too (shape.py).
   4. Archimedean twins I_u, I_s of D(u), D(s~) for the six series with z < 0 (arch_ode.py, ODE at dps digits;
      arch.py, the two L9 series through the tau-expansion of Lemma fourcomp(3) at 40 digits; ram.py).
+  5. Lemma L9T1transport and rem:L9T1first (t1first.py, t1classes.py).
 Usage: python3 scripts/L9_dual_wz.py [dps]   (writes nothing; redirect to data/anomalous/outside/L9_dual_wz.txt)
 """
 import os, sys, subprocess
@@ -28,3 +29,6 @@ print('== 4. archimedean twins, dps', dps, '==')
 run(['arch_ode.py', dps])
 run(['arch.py'])
 run(['ram.py'])
+print('== 5. first digit of the T_1 law at -1/54: level-one transport, W(h), class pieces ==')
+run(['t1first.py'])
+run(['t1classes.py'])
