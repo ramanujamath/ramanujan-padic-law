@@ -771,3 +771,5 @@ NOT touching other running threads' regions.
 ### 2026-12-30 ~08:05 UTC TAKING (wave 3, brief handoff_2026-12-30c_4_levelone_halves): half-split survey, level one (Rows 26-36)
 - sec/digits.tex: lem:halftop (statement and proof extended from s=2,3,4 to s=6; new part (d) for the middle range mod p^3), the last paragraph of obs:halfsplit ("The level-one series ... were not surveyed"), and a NEW observation + table right after tab:halfsplit (before "What follows, for Leg54 at 1/8748"). Briefs 1 and 3: if you add text after tab:halfsplit, please put it after my new table or tell me here.
 - Scripts scripts/halfsplit_levelone.py; data data/anomalous/outside/halfsplit_levelone.{txt,json}.
+### 2026-12-30 ~08:05 UTC TAKING (wave 3 task 3, brief handoff_2026-12-30c_3_quadlog_rows): positive-z rows 6,7,8,14,15,16,18,19,20 and Row 12
+- sec/digits.tex: only (i) NEW remark/lemma right after \end{observation} of obs:halfsplit (before tab:halfsplit), (ii) the lower part of tab:halfsplit and the Row 12 entry, (iii) item (2) of obs:halfsplit if a statement there changes. Scripts scripts/halfsplit_quadlog.py, data data/anomalous/outside/halfsplit_quadlog.txt.
