@@ -20,6 +20,9 @@ c_r = C(h,r) 80^{-r}.  Checks, at every prime 19 <= p < PMAX (exact integer arit
      H_[p/3] == -3/2 q_p(3), H_[p/6] == -2 q_p(2) - 3/2 q_p(3);  S(5/6) == -3 q_p(2);  s1 == 6 chi q_p(2);
  (5) obs:leg8748Shi2 (fitted): D2 == chi (-9216 q_p(2) + 2880 q_p(5)),
      hence (S_hi - t^h T_hi)/p^2 == chi (-2/5 q_p(2) + 1/3 q_p(5))  (mod p).
+ (5b) --D2 [PMAX3] (round 4): D2 == 216 chi sum_{n<h} (11+18n) b_n (-1/80)^n P_n (mod p), b_n = (5/6)_n (7/6)_n n!/(3/2)_n^3,
+     P_n = sum_{s<=n} (1/2)_s (-80)^s/s!; and lattice fits (basis chi{q2,q3,q5,1}) of the unweighted pieces
+     D2_0 = sum b_n x^n P_n, D2_1 = sum n b_n x^n P_n, x = -1/80, tested at all primes 40 <= p < PMAX3 (default 400).
  (6) --split [PMAX2] (rem:leg8748Shiloc): with f_k = (-1)^k g_k z^k, j = p-k and I_k(u) = sum_{m<=p-1-k} (17+160(k+m)) (-1/81)^m C(u,m),
      exactly sum_{h<k<p} f_k I_k(h-k) = t^h (T_hi - p U_hi) - PI_tail, U_hi = sum_{h<k<p} g_k w0^k,
      PI_tail = sum_{h<k<p} f_k sum_{r=j}^{h} C(h,r) y^r (1-y)^{j-1-r} (19+160p-162j+162r), and
@@ -182,7 +185,38 @@ def split_main(PMAX2):
             if all((sum(r[i] * F[p][i] for i in range(20)) - r[20] * data[p][key]) % p == 0 for p in PS): good += 1
         print(f'{key}: {len(rels)} lattice relation(s) on {len(tr)} primes, {good} valid at all {len(PS)} primes')
 
+def poch(a, n, p):
+    r = 1
+    for i in range(n): r = r * md(Fr(a) + i, p) % p
+    return r
+
+def D2_uform(p):
+    h = (p - 1) // 2; x = md(Fr(-1, 80), p); P = tot = d0 = d1 = 0
+    for n in range(h):
+        P = (P + poch(Fr(1, 2), n, p) * pow(-80, n, p) * pow(poch(1, n, p), -1, p)) % p
+        bn = poch(Fr(5, 6), n, p) * poch(Fr(7, 6), n, p) * poch(1, n, p) * pow(poch(Fr(3, 2), n, p) ** 3, -1, p) * pow(x, n, p) % p
+        tot = (tot + (11 + 18*n) * bn * P) % p; d0 = (d0 + bn * P) % p; d1 = (d1 + n * bn * P) % p
+    return 216 * leg(-3, p) * tot % p, d0, d1
+
+def D2_main(PMAX3):
+    import os
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from fit_p2 import lll_fit
+    PS = primes(40, PMAX3); ok = 0; rows0 = []; rows1 = []
+    for p in PS:
+        _, _, s1, D2, _, _ = pieces(p); u, d0, d1 = D2_uform(p)
+        ok += u == D2; chi = leg(-3, p); rows0.append((p, chi * d0 % p)); rows1.append((p, chi * d1 % p))
+    print(f'D2 u-form: {ok}/{len(PS)} primes 40 <= p < {PMAX3}')
+    F = [[fq(l, p) for p in PS] for l in (2, 3, 5)] + [[1] * len(PS)]
+    for nm, rows in (('D2_0', rows0), ('D2_1', rows1)):
+        tr = rows[:40]; rels = lll_fit(tr, [f[:40] for f in F])
+        good = sum(all((sum(r[i] * F[i][k] for i in range(4)) - r[4] * rows[k][1]) % rows[k][0] == 0 for k in range(len(rows))) for r in rels)
+        print(f'{nm}: {good} relation(s) in chi*{{q2,q3,q5,1}} valid at all {len(PS)} primes')
+
 if __name__ == '__main__':
+    if '--D2' in sys.argv:
+        i = sys.argv.index('--D2'); PMAX3 = int(sys.argv[i+1]) if len(sys.argv) > i + 1 else 400
+        D2_main(PMAX3); sys.exit()
     if '--split' in sys.argv:
         i = sys.argv.index('--split'); PMAX2 = int(sys.argv[i+1]) if len(sys.argv) > i + 1 else 500
         split_main(PMAX2); sys.exit()
