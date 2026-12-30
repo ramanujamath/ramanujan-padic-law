@@ -1849,13 +1849,14 @@ For the $25$ rational series $S_p=\sum_{k<p}(Ak+B)a_kz^k$ of levels $4,3,2$ ($s=
 \[
 \sum_{j\le h}\frac{(6j-1)(-512)^j}{j^3\binom{2j}j^3}\equiv-64\Bigl(L(3-p,\chi_{-8})-\frac12\Bigl(\frac2p\Bigr)L(3-p,\chi_{-4})\Bigr)\pmod p .
 \]
+All four are proved, for every prime $p\ge5$, in Proposition~\ref{prop:halfsplitS2}, so the half laws of Rows~1--4 are theorems.
 \end{enumerate}
-The level-one series (Rows 26--36) were not surveyed. Nothing in this observation is proved except Lemma~\ref{lem:halftop} and the reduction in its first paragraph.
+The level-one series (Rows 26--36) were not surveyed. Nothing in this observation is proved except Lemma~\ref{lem:halftop}, the reduction in its first paragraph, and the half laws of Rows~1--4 (Proposition~\ref{prop:halfsplitS2}).
 \end{observation}
 
 \begin{table}[ht]
 \centering\small
-\caption{Upper halves $S_{\rm hi}=\sum_{h<k<p}$ of Rows 1--25 of \cite{Jha} (Observation~\ref{obs:halfsplit}). $P_2$: the $p^2$ digit of $\chi(p)S_{\rm hi}$; $c_{\rm hi}$: the coefficient of $p^3L(3-p,\chi)$ in $S_{\rm hi}$; ``moves'': further $L$-values in $S_{\rm hi}$. Fitted, checked at all admissible primes $19\le p<1200$.}
+\caption{Upper halves $S_{\rm hi}=\sum_{h<k<p}$ of Rows 1--25 of \cite{Jha} (Observation~\ref{obs:halfsplit}). $P_2$: the $p^2$ digit of $\chi(p)S_{\rm hi}$; $c_{\rm hi}$: the coefficient of $p^3L(3-p,\chi)$ in $S_{\rm hi}$; ``moves'': further $L$-values in $S_{\rm hi}$. Rows~1--4: proved for every prime $p\ge5$ (Proposition~\ref{prop:halfsplitS2}); the other rows: fitted, checked at all admissible primes $19\le p<1200$.}
 \label{tab:halfsplit}
 \begin{tabular}{@{}rrlllll@{}}
 \toprule
@@ -1890,6 +1891,78 @@ Row & $s$ & $z$ & $\chi$ & $P_2$ & $c_{\rm hi}$ / $c$ & moves\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\begin{lemma}[reflection of the upside-down sums for $s=2$]\label{lem:s2refl}
+Let $p\ge5$ be prime, $h=\frac{p-1}2$, $a_k=\binom{2k}k^3/64^k$, let $z$ be a $p$-adic unit and $A,B\in\Z_{(p)}$, and put
+\[
+U_p(z;A,B)=\sum_{j=1}^{h}\frac{(Aj-B)\,(64/z)^j}{j^3\binom{2j}j^3},\qquad S_{\rm hi}(z;A,B)=\sum_{h<k<p}(Ak+B)\,a_kz^k ,
+\]
+so that $S_{\rm hi}(z;A,B)\equiv\frac z8\,p^3\,U_p(z;A,B)\pmod{p^4}$ by Lemma~\ref{lem:halftop}(c).
+\begin{enumerate}
+\item[(a)] $\binom{2j}j\equiv(-4)^j\binom hj\pmod p$ for $0\le j\le h$, hence $U_p(z;A,B)\equiv\sum_{j=1}^h(Aj-B)(-\frac1z)^j\big/\bigl(j^3\binom hj^3\bigr)\pmod p$.
+\item[(b)] For $1\le j\le h$ the term of $U_p(z;A,B)$ of index $h+1-j$ is congruent modulo $p$ to $(-\frac1z)^{h+1}$ times the term of $U_p(\frac1z;-A,B-\frac A2)$ of index $j$. Hence
+\[
+U_p(z;A,B)\equiv-\Bigl(\frac{-z}p\Bigr)\frac1z\,U_p\Bigl(\frac1z;-A,B-\frac A2\Bigr)\pmod p .
+\]
+\item[(c)] $S_{\rm hi}(z;A,B)\equiv-\bigl(\frac{-z}p\bigr)\,z\,S_{\rm hi}(\frac1z;-A,B-\frac A2)\pmod{p^4}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) $\binom{2j}j=(-4)^j\binom{-1/2}j$, and $\binom{-1/2}j\equiv\binom hj\pmod p$ because $-\frac12\equiv h$ and $j!$ is a unit for $j\le h$.
+
+(b) Put $j'=h+1-j$, so $j\mapsto j'$ is an involution of $\{1,\dots,h\}$. The identity $(h+1-j)\binom h{j-1}=j\binom hj$ gives $j'\binom h{j'}=j\binom hj$ exactly. Moreover $Aj'-B\equiv(-A)j-(B-\frac A2)\pmod p$, since $h+1\equiv\frac12$, and $(-\frac1z)^{j'}=(-\frac1z)^{h+1}(-z)^j$, where $-z=-1/(1/z)$. By (a) the term of index $j'$ of $U_p(z;A,B)$ is therefore $(-\frac1z)^{h+1}$ times $\bigl((-A)j-(B-\frac A2)\bigr)(-z)^j/(j^3\binom hj^3)$, which is the term of index $j$ of $U_p(\frac1z;-A,B-\frac A2)$ by (a) again. Summing over $j$ and using Euler's criterion, $(-\frac1z)^{h+1}=-\frac1z(-z^{-1})^h\equiv-\frac1z\bigl(\frac{-z}p\bigr)$, since $-z^{-1}=-z\cdot z^{-2}$.
+
+(c) Lemma~\ref{lem:halftop}(c) for both sides: $S_{\rm hi}(z;A,B)\equiv\frac z8p^3U_p(z;A,B)$ and $S_{\rm hi}(\frac1z;A',B')\equiv\frac1{8z}p^3U_p(\frac1z;A',B')\pmod{p^4}$; insert (b).
+\end{proof}
+
+\begin{proposition}[the truncated upside-down congruences for $s=2$]\label{prop:halfsplitS2}
+Let $p\ge5$ be prime and $h=\frac{p-1}2$. Then, modulo $p$,
+\begin{align*}
+\text{(U1)}\quad&\sum_{j\le h}\frac{(4j-1)(-64)^j}{j^3\binom{2j}j^3}\equiv0,\\
+\text{(U2)}\quad&\sum_{j\le h}\frac{(6j-1)256^j}{j^3\binom{2j}j^3}\equiv-64L(3-p,\chi_{-4}),\\
+\text{(U3)}\quad&\sum_{j\le h}\frac{(42j-5)4096^j}{j^3\binom{2j}j^3}\equiv-1024L(3-p,\chi_{-4}),\\
+\text{(U4)}\quad&\sum_{j\le h}\frac{(6j-1)(-512)^j}{j^3\binom{2j}j^3}\equiv-64\Bigl(L(3-p,\chi_{-8})-\frac12\Bigl(\frac2p\Bigr)L(3-p,\chi_{-4})\Bigr).
+\end{align*}
+Consequently the half laws of Table~\ref{tab:halfsplit} for Rows~1--4 hold at every prime $p\ge5$: with $a_k=\binom{2k}k^3/64^k$ and $L_D=L(3-p,\chi_D)$, the upper halves are, modulo $p^4$,
+\[
+S_{\rm hi}^{(1)}\equiv0,\qquad S_{\rm hi}^{(2)}\equiv S_{\rm hi}^{(4)}\equiv-2p^3L_{-4},\qquad S_{\rm hi}^{(3)}\equiv p^3\Bigl(L_{-8}-\frac12\Bigl(\frac2p\Bigr)L_{-4}\Bigr),
+\]
+and the lower halves are
+\begin{align*}
+\sum_{k\le h}(4k+1)a_k(-1)^k&\equiv\Bigl(\frac{-1}p\Bigr)p+2p^3L_{-4},\\
+\sum_{k\le h}(6k+1)a_k4^{-k}&\equiv\Bigl(\frac{-1}p\Bigr)p,\\
+\sum_{k\le h}(6k+1)a_k\Bigl(-\frac18\Bigr)^k&\equiv\Bigl(\frac{-2}p\Bigr)p+\frac12\Bigl(\frac2p\Bigr)p^3L_{-4},\\
+\sum_{k\le h}(42k+5)a_k64^{-k}&\equiv5\Bigl(\frac{-1}p\Bigr)p\pmod{p^4}.
+\end{align*}
+In particular, for Rows~2, 3 and~4 the $L$-value $c\,p^3L(3-p,\chi)$ of \cite[Theorem~1.1]{Jha} lies entirely in the upper half, and for Row~1 entirely in the lower half.
+\end{proposition}
+
+\begin{proof}
+We use $L(3-p,\chi_{-4})=\frac12E_{p-3}$ (the values of the Dirichlet beta function at negative odd integers are $\beta(-m)=\frac12E_m$), and the four rows $(A,B,z)=(4,1,-1)$, $(6,1,\frac14)$, $(6,1,-\frac18)$, $(42,5,\frac1{64})$; the sum in (U$i$) is $U_p(z;A,B)$ of Lemma~\ref{lem:s2refl}, and $S_p=S_{\rm lo}+S_{\rm hi}$ satisfies \cite[Theorem~1.1]{Jha} for every $p\ge5$, $S_p\equiv B\chi(p)p+c\,p^3L(3-p,\chi)\pmod{p^4}$ with $c=2,-2,1,-2$.
+
+(U1). For $z=-1$ and $(A,B)=(4,1)$ we have $(-A,B-\frac A2)=-(A,B)$ and $-(\frac{1}p)(-1)^{-1}=1$, so Lemma~\ref{lem:s2refl}(b) gives $U_p\equiv-U_p$, i.e.\ the involution $j\mapsto h+1-j$ changes the sign of every term modulo $p$.
+
+(U3). For $z=\frac1{64}$, Lemma~\ref{lem:s2refl}(b) gives $U_p(\frac1{64};42,5)\equiv-64(\frac{-1}p)U_p(64;-42,-16)=128(\frac{-1}p)\sum_{k\le h}\frac{21k-8}{k^3\binom{2k}k^3}$. By Sun \cite[Theorem~1.4, (1.14)]{Tau10} the last sum is $\equiv(-1)^{(p+1)/2}4E_{p-3}=-4(\frac{-1}p)E_{p-3}\pmod p$, so $U_p\equiv-512E_{p-3}=-1024L(3-p,\chi_{-4})$.
+
+(U2). Long proved van Hamme's congruence $\sum_{k\le h}(6k+1)a_k4^{-k}\equiv(\frac{-1}p)p\pmod{p^4}$ \cite[Theorem~3]{LongPJM}. With Row~2 of \cite[Theorem~1.1]{Jha} this gives $S_{\rm hi}\equiv-2p^3L(3-p,\chi_{-4})\pmod{p^4}$, and $S_{\rm hi}\equiv\frac1{32}p^3U_p$ by Lemma~\ref{lem:halftop}(c).
+
+(U4). Mao proved $\sum_{k\le h}(6k+1)a_k(-\frac18)^k\equiv(\frac{-2}p)p+\frac{p^3}4(\frac2p)E_{p-3}\pmod{p^4}$ \cite{MaoActa}, a conjecture of Sun \cite[Conjecture~5.1]{SunEul}. With Row~3 of \cite[Theorem~1.1]{Jha} ($c=1$, $\chi=\chi_{-8}$) this gives $S_{\rm hi}\equiv p^3L(3-p,\chi_{-8})-\frac12(\frac2p)p^3L(3-p,\chi_{-4})$, and $S_{\rm hi}\equiv-\frac1{64}p^3U_p$.
+
+The upper halves follow from (U1)--(U4) and Lemma~\ref{lem:halftop}(c), $S_{\rm hi}\equiv\frac z8p^3U_p$, and the lower halves are $S_p-S_{\rm hi}$.
+\end{proof}
+
+\begin{remark}\label{rem:halfsplitS2}
+(1) Row~1. The vanishing $S_{\rm hi}\equiv0\pmod{p^4}$ at $z=-1$ is the antisymmetry of (U1) under $j\mapsto h+1-j$; among the series $\sum(Ak+B)a_kz^k$ with $s=2$, Lemma~\ref{lem:s2refl}(b) forces $U_p\equiv0$ at every $p$ only for $z=-1$ and $A=4B$, the weight that $(A,B)\mapsto(-A,B-\frac A2)$ sends to its negative. It is equivalent to the agreement of the two truncations of van Hamme's series modulo $p^4$, which Sun proved, together with the value $(\frac{-1}p)p+p^3E_{p-3}$, by other means \cite{SunVHM}. The power $p^4$ is sharp: $S_{\rm hi}/p^4\bmod p$ is not $0$ in general ($6$ at $p=7$, $10$ at $p=11$). Lemma~\ref{lem:s2refl} reproves only the vanishing; the value of the common truncation is \cite[Theorem~1.1]{Jha} (or \cite{SunVHM}).
+
+(2) Duality $z\leftrightarrow\frac1z$. Lemma~\ref{lem:s2refl}(c) pairs the upper half of a series at $z$ with that of the series at $\frac1z$ with weight $(-A,B-\frac A2)$. For Rows~2, 4 and~3 the partners are the ``divergent'' series $\sum(3k+1)\binom{2k}k^3/16^k$ ($z=4$), $\sum(21k+8)\binom{2k}k^3$ ($z=64$) and $\sum(3k+1)\binom{2k}k^3/(-8)^k$ ($z=-8$), whose upside-down sums are $\sum(3k-1)16^k/(k^3\binom{2k}k^3)$, $\sum(21k-8)/(k^3\binom{2k}k^3)$ (Amdeberhan and Zeilberger's series for $\zeta(2)$, see \cite{Tau10}) and $\sum(3k-1)(-8)^k/(k^3\binom{2k}k^3)$. So (U3) is equivalent to Sun's (1.14) of \cite{Tau10}, and (U2) and (U4) are equivalent to
+\[
+\sum_{k\le h}\frac{(3k-1)16^k}{k^3\binom{2k}k^3}\equiv-4\Bigl(\frac{-1}p\Bigr)E_{p-3},\qquad\sum_{k\le h}\frac{(3k-1)(-8)^k}{k^3\binom{2k}k^3}\equiv4\Bigl(\frac2p\Bigr)L(3-p,\chi_{-8})-E_{p-3},
+\]
+respectively, modulo $p$ (checked in the script below). We used the reflection only for (U1) and (U3).
+
+(3) What the proof uses. (U1) is elementary. (U3) rests on Sun's congruence, whose proof goes through the lower half $\sum_{k\le h}(21k+8)\binom{2k}k^3$ modulo $p^4$ \cite[Theorem~1.4, (1.13)]{Tau10}, that is, through Lemma~\ref{lem:halftop} at the partner point $z=64$. (U2) and (U4) rest on the lower-half laws of Long and Mao combined with \cite[Theorem~1.1]{Jha}. So the proposition shows that the $L$-value is in the upper half for Rows~2--4, but its proof does not produce the $L$-value from the upside-down sum itself; a direct proof modulo $p$ (for instance Guillera's WZ pairs run upside down, as in the archimedean proof of Guillera and Rogers \cite{GuilleraRogers}) was not attempted. We found no direct evaluation of (U1), (U2) or (U4) modulo $p$ in the literature. Every congruence above, the reflection of Lemma~\ref{lem:s2refl} termwise and in the $p^4$ form (c) (for the four rows and random $(z,A,B)$), and the four literature inputs are checked in exact arithmetic at all primes $5\le p<400$ (\repofile{scripts/halfsplit_s2_proof.py}, \repofile{data/anomalous/outside/halfsplit_s2_proof.txt}).
+\end{remark}
 
 
 \emph{What follows, for Leg54 at $\frac1{8748}$.} The results from here to Remark~\ref{rem:leg8748Shiloc} concern the four halves $S_{\rm lo},S_{\rm hi},T_{\rm lo},T_{\rm hi}$ of Remark~\ref{rem:rhoall}(3), with $h=\frac{p-1}2$, $t=\frac{80}{81}$ and $\mathrm{LO}=S_{\rm lo}-t^hT_{\rm lo}$. \emph{Proved} are: the law of $T_p=T_{\rm lo}+T_{\rm hi}$ modulo $p^4$ (Row~10 of \cite[Theorem~1.1]{Jha}) and that of $S_p$ modulo $p^3$ (Corollary~\ref{cor:leggoodside}); exact single-sum forms of $S_p$ and $S_{\rm lo}$, and $\mathrm{LO}\equiv-\chi_{-3}(p)p\pmod{p^2}$ (Lemma~\ref{lem:leg8748LO}); the exact $V$-form of $S_{\rm lo}$ and the values of the single sums $K$ and $\Sigma$ (Lemmas~\ref{lem:leg8748LOv}, \ref{lem:leg8748K}, \ref{lem:leg8748Sigma}); the exact reflection $k=p-j$ and the reduction of $T_{\rm hi}$ modulo $p^4$ to two upside-down sums $\Sigma_{\rm A},\Sigma_{\rm B}$ (Lemma~\ref{lem:leg8748refl}, Proposition~\ref{prop:leg8748Thi}); the reduction of the $p^2$ term of $S_{\rm hi}-t^hT_{\rm hi}$ to $960s_1+D_2$ (Proposition~\ref{prop:leg8748Shi2}), and $s_1\equiv6\chi_{-3}(p)q_p(2)$ (Lemma~\ref{lem:leg8748s1}). \emph{Fitted, not proved}, are the laws of the four halves modulo $p^4$ (Remark~\ref{rem:rhoall}(3)) and of $\mathrm{LO}$ modulo $p^4$ (Observation~\ref{obs:leg8748LO}), and the three congruences to which their next digits are reduced: $(C_{\rm hi})$ modulo $p^2$, equivalent to the law of $T_{\rm hi}$ (Proposition~\ref{prop:leg8748Thi}(3)); $(\delta)$ modulo $p^2$, equivalent to the $p^2$ term of $\mathrm{LO}$ (Proposition~\ref{prop:leg8748LO2}, Observation~\ref{obs:leg8748delta}); and the law of $D_2$ modulo $p$, equivalent to the $p^2$ term of $S_{\rm hi}-t^hT_{\rm hi}$ (Proposition~\ref{prop:leg8748Shi2}, Lemma~\ref{lem:leg8748s1}, Observation~\ref{obs:leg8748Shi2}). They are related as follows. Since $\mathrm{LO}=(S_p-t^hT_p)-(S_{\rm hi}-t^hT_{\rm hi})$ and $S_p$, $T_p$ are known modulo $p^3$, the $p^2$ terms of $\mathrm{LO}$ and of $S_{\rm hi}-t^hT_{\rm hi}$ are equivalent; hence $(\delta)$ and the law of $D_2$ are equivalent to each other. $(C_{\rm hi})$ modulo $p$ is the $p^2$ term of $T_{\rm hi}$ (hence of $T_{\rm lo}$), and it is independent of them: in the variable $n=h-j$ of Observation~\ref{obs:leg8748Shi2}, $D_2$ is the sum of $(C_{\rm hi})$ modulo $p$ weighted by partial sums $P_n$. So the $p^2$ digits of all four halves follow from two open congruences modulo $p$, $(C_{\rm hi})$ and $D_2$ (or $(\delta)$). At the $p^3$ digit, $(C_{\rm hi})$ modulo $p^2$ gives $T_{\rm hi}$ and $T_{\rm lo}$, while for $S_{\rm hi}$ and $\mathrm{LO}$ no reduction is proved (Remark~\ref{rem:leg8748Shiloc}). Remarks~\ref{rem:leg8748Thi}(3)--(5) and~\ref{rem:leg8748Shiloc} and Observation~\ref{obs:leg8748Shi2} record the routes that were tried and failed: the split at $\frac p3$, deformed WZ certificates, the terminating split of $T_{\rm lo}$, the splits of $S_{\rm hi}$, and weights other than that of the Ramanujan series for $D_2$.
