@@ -1,0 +1,32 @@
+Half-split survey for the level-one series, Rows 26-36 of Table tab:series of the main paper (s = 6, Chudnovsky = Row 36).
+part quad, PMAX=1200
+A. lem:halfmid (s = 6): S_mid/p^2 == -(1/12) J!^3 N!/(h!(2J+1)!) z^(-J) sum_{n<=N} (B-A(J+1+n)) t_n z^(-n) (mod p)
+  Row 26: 189/189
+  Row 27: 189/189
+  Row 28: 189/189
+  Row 29: 189/189
+  Row 30: 189/189
+  Row 31: 188/188
+  Row 32: 187/187
+  Row 33: 188/188
+  Row 34: 187/187
+  Row 35: 187/187
+  Row 36: 184/184
+C. p^3 digit of S_hi, z > 0 rows, with quadratic-field dilogarithms (halfsplit_quadlog.run_row_C)
+  Row 27 (z=27/125, chi_-20, m=-1, c=-15/2, basis primes [2, 3, 5], 189 primes 19<=p<1200):
+     p^2:  S_hi/p^2 == chi*[(-3)*lam[-1](5)]   (lam -> lam^nat for the p^3 digit)
+     p^3:  (S_hi - chi p^2 P2^nat - c p^3 L(3-p,chi))/p^3 == chi*[(279/80)*q2q2 + (27/8)*q2q5 + (9/16)*q5q5 + (-63/80)*Li2(-4) + (-45/4)*lam[-1](5)*q2 + (9/2)*lam[-1](5)*q5 + (45/4)*lam[-1](5)^2 + (9/2)*ReLi2(-2+sqrt(-1)) + (45/2)*ReLi2(-1+sqrt(-1)) + (-15)*ReLi2(sqrt(-1))]   (189/189; 28 independent features)
+  Row 29 (z=4/125, chi_-15, m=-1, c=-5/8, basis primes [2, 3, 5], 189 primes 19<=p<1200):
+     p^2:  S_hi/p^2 == chi*[(2/3)*lam[-1](5)]   (lam -> lam^nat for the p^3 digit)
+     p^3:  (S_hi - chi p^2 P2^nat - c p^3 L(3-p,chi))/p^3 == chi*[(-259/144)*q2q2 + (-1/60)*q2q3 + (-3/4)*q2q5 + (1/20)*q3q3 + (-1/8)*q5q5 + (-2/9)*Li2(-2) + (47/120)*Li2(-4) + (4/15)*Li2(-3/2) + (19/6)*lam[-1](5)*q2 + (-1)*lam[-1](5)*q3 + (-1)*lam[-1](5)*q5 + (-5/2)*lam[-1](5)^2 + (-1)*ReLi2(-2+sqrt(-1)) + (-22/3)*ReLi2(-1+sqrt(-1)) + (9/2)*ReLi2(sqrt(-1)) + (-1/6)*ReLi2(-3+3sqrt(-1))]   (189/189; 28 independent features)
+  Row 30 (z=8/1331, chi_-132, m=-2, c=-5/4, basis primes [2, 3, 11], 189 primes 19<=p<1200):
+     p^2:  S_hi/p^2 == chi*[(3)*lam[-2](3) + (-1)*lam[-2](11)]   (lam -> lam^nat for the p^3 digit)
+     p^3:  (S_hi - chi p^2 P2^nat - c p^3 L(3-p,chi))/p^3 == chi*[(3203/176)*q2q2 + (-2775/176)*q2q3 + (-39/16)*q2q11 + (47475/1408)*q3q3 + (-1719/64)*q3q11 + (453/128)*q11q11 + (307/32)*Li2(-2) + (-549/176)*Li2(-9/2) + (-315/176)*Li2(-8/3) + (105/2)*lam[-2](3)*q2 + (-27/2)*lam[-2](3)*q3 + (-81/4)*lam[-2](3)*q11 + (-585/16)*lam[-2](3)^2 + (48)*lam[-2](11)*q2 + (-57/4)*lam[-2](11)*q3 + (-6)*lam[-2](11)*q11 + (-657/16)*lam[-2](11)^2 + (-261/8)*lam[-2](3)*lam[-2](11) + (-15/16)*ReLi2(-1+2sqrt(-2)) + (-9/16)*ReLi2(-7+4sqrt(-2)) + (-3/2)*ReLi2(4sqrt(-2)) + (-9/2)*ReLi2(-2+3sqrt(-2)) + (129/4)*ReLi2(-1+sqrt(-2)) + (-21/4)*ReLi2(-3+sqrt(-2)) + (-3/8)*ReLi2(-16+2sqrt(-2)) + (-63/16)*ReLi2(-1+4sqrt(-2))]   (189/189; 43 independent features)
+  Row 33 (z=64/614125, chi_-255, m=-1, c=-5/81, basis primes [2, 3, 5, 17], 188 primes 19<=p<1200):
+     p^2:  S_hi/p^2 == chi*[(-16/27)*lam[-1](5) + (-8/27)*lam[-1](17)]   (lam -> lam^nat for the p^3 digit)
+     p^3:  (S_hi - chi p^2 P2^nat - c p^3 L(3-p,chi))/p^3 == chi*[(45002/48195)*q2q2 + (722/459)*q2q3 + (-19/357)*q2q5 + (-100/189)*q2q17 + (52/153)*q3q3 + (-52/51)*q3q5 + (-4/9)*q3q17 + (194/1071)*q5q5 + (23/63)*q5q17 + (149/1512)*q17q17 + (40/81)*Li2(-2) + (-268/315)*Li2(-4) + (-16/27)*Li2(-3/2) + (319/8568)*Li2(-16) + (8/153)*Li2(-15/2) + (-40/153)*Li2(-12/5) + (-230/63)*lam[-1](5)*q2 + (8/9)*lam[-1](5)*q3 + (32/21)*lam[-1](5)*q5 + (22/63)*lam[-1](5)*q17 + (40/63)*lam[-1](5)^2 + (-26/63)*lam[-1](17)*q2 + (22/63)*lam[-1](17)*q5 + (20/63)*lam[-1](17)*q17 + (607/378)*lam[-1](17)^2 + (-68/21)*lam[-1](5)*lam[-1](17) + (-8/9)*ReLi2(-3+sqrt(-1)) + (8/9)*ReLi2(-2+sqrt(-1)) + (544/63)*ReLi2(-1+sqrt(-1)) + (-302/63)*ReLi2(sqrt(-1)) + (2/9)*ReLi2(-8+2sqrt(-1)) + (-4/27)*ReLi2(-5+3sqrt(-1)) + (-2/63)*ReLi2(-4+3sqrt(-1)) + (4/27)*ReLi2(-3+3sqrt(-1)) + (11/63)*ReLi2(-1+4sqrt(-1)) + (-31/126)*ReLi2(4sqrt(-1))]   (188/188; 54 independent features)
+L. is L(3-p,chi) in the span of the same basis (10 quadratic dilogarithms, as in C)?  If not, c_hi = c is forced.
+  Row 27: best 114/189 in 28 features -> not in span
+  Row 29: best 115/189 in 28 features -> not in span
+  Row 30: best 141/189 in 37 features -> not in span
+  Row 33: best 158/188 in 46 features -> not in span

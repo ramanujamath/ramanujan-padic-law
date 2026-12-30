@@ -1,0 +1,8 @@
+Half-split survey for the level-one series, Rows 26-36 of Table tab:series of the main paper (s = 6, Chudnovsky = Row 36).
+PMAX=3500, basis primes: S' = primes of 6z
+FFT L-values vs tables (D=-15,-120,-132,-163; 19<=p<400): 283/283
+Row 36: s=6, (545140134n+13591409) z=-1/151931373056000, chi_-40020, c=5/36992;  S=[2, 3, 5, 23, 29];  477 primes 19<=p<3500
+  lem:halftop, s=6: (a) 477/477; (b) 477/477 (130649 terms); (d) 477/477 (261784 terms)
+  hi: p^2 = chi*[(19)*q2 + (-21/2)*q3 + (-13/2)*q5 + (11/2)*q23 + (-5/2)*q29];  p^3: NO LAW (134/477) in 34 features
+  mid: p^2 = chi*[(19)*q2 + (-21/2)*q3 + (-13/2)*q5 + (11/2)*q23 + (-5/2)*q29];  p^3: NO LAW (132/477) in 34 features
+  top: p^2 = chi*[0];  p^3: NO LAW (133/477) in 34 features
