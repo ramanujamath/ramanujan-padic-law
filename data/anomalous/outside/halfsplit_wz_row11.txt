@@ -1,6 +1,7 @@
 halfsplit_wz_row11.py PMAX=400
 Row 11 WZ relation F(n,k-1)-F(n,k) = G(n+1,k)-G(n,k): symbolic True; exact for n,k<12: True
 Row 11 at all primes 5 <= p < 400 (76): (a) exact split identities 76/76; (b) valuations 76/76; (c) termwise G(h+1,k)/p^2 and H_h == -2q_2: 76/76; (d) S_hi/p^2 == -(-1/p)q_2, S_lo == (-1/p)(3p+p^2 q_2) mod p^3: 76/76
+Row 11, p^3 digit, at all primes 5 <= p < 400 (76): (e) F(h,h) closed form, Jacobsthal, C(2p-2,h) product, Lehmer, F(h,h) == 3(-1/p)p mod p^4: 76/76; (f) termwise G(h+1,k) mod p^4, K, the odd-harmonic sum, sum G(h+1,k) == (-1/p)p^2 q/2^(p-1) mod p^4: 76/76; (g) S_lo == (-1/p)p(4-2^(1-p)), S_hi == -(-1/p)p(1-2^(1-p)) + 3p^3 E_(p-3) mod p^4: 76/76; (h) observed sum F(n,h) == 0, sum G(p,k) == 3p^3 E_(p-3) mod p^4: 76/76
 Row 13 Guillera pair: G(n,k+1)-G(n,k) = F(n+1,k)-F(n,k) exact for n,k<10: True; F(0,k)=0: True; G(n,0) = (28n+3) a_n (-1/48)^n: True
 Row 13: v_p of sum_{h<n<p} G(n,K), sum_{k<K} F(p,k), sum_{k<K} F(h+1,k)  (S_hi has v_p = 2):
   p=29 v(S_hi)=2  K=1:(1,1,1) K=2:(1,1,1) K=4:(2,1,1) K=5:(2,1,1) K=7:(1,1,1) K=14:(1,1,1) K=15:(0,1,0) K=28:(1,1,1) K=29:(2,1,1)
