@@ -1,0 +1,1 @@
+primes 13<=p<400, p==1 mod 4: 36;  U-sum == 0 mod p: 36/36;  termwise proportional to the binomial form: 36/36
